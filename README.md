@@ -3,7 +3,10 @@
 Terjemahan **Bahasa Indonesia 100% penuh** untuk *Pokémon Legends: Z-A* (Base Game **v1.0.0**, Update **v2.0.2**, hingga **DLC *Mega Dimension***).  
 *(Full 100% Indonesian localization for Pokémon Legends: Z-A, supporting ZA Recomp, Switch CFW, and Emulators.)*
 
-👉 **Unduh paket siap pakai di halaman [Releases](https://github.com/kagefortysix/pokeza-bahasa-indonesia/releases/latest).**
+👉 **Unduh paket siap pakai:**
+- **[GitHub Releases](https://github.com/kagefortysix/pokeza-bahasa-indonesia/releases/latest)**
+- **[Nexus Mods](https://www.nexusmods.com/pokemonlegendsza/mods/65)**
+- **[GameBanana](https://gamebanana.com/mods/749744)**
 
 ---
 
