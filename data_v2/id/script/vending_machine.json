@@ -1,0 +1,115 @@
+{
+  "category": "script",
+  "stem": "vending_machine",
+  "rel_dat_path": "ik_message/dat/English/script/vending_machine.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "vending_machine_start",
+      "flags": 4,
+      "text": "Ada mesin penjual otomatis! Mau minum apa?"
+    },
+    {
+      "index": 1,
+      "label": "vending_machine_menu_item",
+      "flags": 0,
+      "text": "Fresh Water{VAR:BD03:0000} {SYM:E300}{VAR:0202:0002}"
+    },
+    {
+      "index": 2,
+      "label": "vending_machine_menu_item_00",
+      "flags": 0,
+      "text": "Soda Pop{VAR:BD03:0000} {SYM:E300}{VAR:0202:0003}"
+    },
+    {
+      "index": 3,
+      "label": "vending_machine_menu_item_01",
+      "flags": 0,
+      "text": "Lemonade{VAR:BD03:0000} {SYM:E300}{VAR:0202:0004}"
+    },
+    {
+      "index": 4,
+      "label": "vending_machine_how",
+      "flags": 0,
+      "text": "Mau bayar pakai uang tunai atau LP?"
+    },
+    {
+      "index": 5,
+      "label": "vending_machine_menu_money",
+      "flags": 4,
+      "text": "Pakai uang tunai"
+    },
+    {
+      "index": 6,
+      "label": "vending_machine_menu_lp",
+      "flags": 4,
+      "text": "Pakai LP"
+    },
+    {
+      "index": 7,
+      "label": "vending_machine_menu_cancel",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 8,
+      "label": "vending_machine_cancel",
+      "flags": 4,
+      "text": "Oke, lain kali saja."
+    },
+    {
+      "index": 9,
+      "label": "vending_machine_not_have",
+      "flags": 0,
+      "text": "Kamu tidak bisa membawa lebih banyak lagi!"
+    },
+    {
+      "index": 10,
+      "label": "vending_machine_not_money",
+      "flags": 0,
+      "text": "Uangmu tidak cukup!"
+    },
+    {
+      "index": 11,
+      "label": "vending_machine_not_lp",
+      "flags": 0,
+      "text": "LP milikmu tidak cukup!"
+    },
+    {
+      "index": 12,
+      "label": "vending_machine_appear_item",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010A:0001}\njatuh keluar!"
+    },
+    {
+      "index": 13,
+      "label": "vending_machine_next",
+      "flags": 0,
+      "text": "Mau beli satu lagi?"
+    },
+    {
+      "index": 14,
+      "label": "msg_de86e2213c51c5948e54e76b847734b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_49e21d8ee420cc3d9d386009d6c5153f",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "vending_machine_select_01",
+      "flags": 0,
+      "text": "Beli satu lagi"
+    },
+    {
+      "index": 17,
+      "label": "vending_machine_select_02",
+      "flags": 0,
+      "text": "Beli yang lain"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "category": "script",
+  "stem": "bench",
+  "rel_dat_path": "ik_message/dat/English/script/bench.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_bench_00",
+      "flags": 0,
+      "text": "Bangku yang nyaman!"
+    },
+    {
+      "index": 1,
+      "label": "msg_bench_01",
+      "flags": 0,
+      "text": "Mau berdiri sekarang?"
+    },
+    {
+      "index": 2,
+      "label": "msg_bench_02",
+      "flags": 0,
+      "text": "Mau bersantai di sini sampai malam?"
+    },
+    {
+      "index": 3,
+      "label": "msg_bench_03",
+      "flags": 0,
+      "text": "Mau bersantai di sini sampai pagi?"
+    },
+    {
+      "index": 4,
+      "label": "msg_bench_04",
+      "flags": 4,
+      "text": "Sudah selesai pakai kameranya?"
+    },
+    {
+      "index": 5,
+      "label": "msg_select_time",
+      "flags": 0,
+      "text": "Habiskan waktu di sini"
+    },
+    {
+      "index": 6,
+      "label": "msg_select_poke",
+      "flags": 0,
+      "text": "Bersantai bersama Pokémon-mu"
+    },
+    {
+      "index": 7,
+      "label": "msg_select_end",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 8,
+      "label": "msg_select_yes",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 9,
+      "label": "msg_select_no",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 10,
+      "label": "msg_killtime_cannot_01",
+      "flags": 0,
+      "text": "Sekarang bukan waktunya duduk santai!"
+    },
+    {
+      "index": 11,
+      "label": "msg_killtime_cannot_02",
+      "flags": 0,
+      "text": "Battle Zone bukan tempat untuk bersantai!"
+    }
+  ]
+}

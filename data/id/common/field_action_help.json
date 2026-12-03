@@ -1,0 +1,145 @@
+{
+  "category": "common",
+  "stem": "field_action_help",
+  "rel_dat_path": "ik_message/dat/English/common/field_action_help.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ui_field_help_01",
+      "flags": 4,
+      "text": "Periksa"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_field_help_02",
+      "flags": 0,
+      "text": "Duduk"
+    },
+    {
+      "index": 2,
+      "label": "msg_ui_field_help_03",
+      "flags": 0,
+      "text": "Istirahat"
+    },
+    {
+      "index": 3,
+      "label": "msg_ui_field_help_04",
+      "flags": 0,
+      "text": "Bicara"
+    },
+    {
+      "index": 4,
+      "label": "msg_ui_field_help_05",
+      "flags": 4,
+      "text": "Masuk"
+    },
+    {
+      "index": 5,
+      "label": "msg_ui_field_help_06",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 6,
+      "label": "msg_ui_field_help_07",
+      "flags": 0,
+      "text": "Naik"
+    },
+    {
+      "index": 7,
+      "label": "msg_ui_field_help_08",
+      "flags": 0,
+      "text": "Berpegangan"
+    },
+    {
+      "index": 8,
+      "label": "msg_ui_field_help_09",
+      "flags": 0,
+      "text": "Ambil"
+    },
+    {
+      "index": 9,
+      "label": "msg_ui_field_help_10",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 10,
+      "label": "msg_ui_field_help_11",
+      "flags": 0,
+      "text": "Serangan Dadakan"
+    },
+    {
+      "index": 11,
+      "label": "msg_ui_field_help_12",
+      "flags": 0,
+      "text": "Panjat Naik"
+    },
+    {
+      "index": 12,
+      "label": "msg_ui_field_help_13",
+      "flags": 0,
+      "text": "Panjat Turun"
+    },
+    {
+      "index": 13,
+      "label": "msg_ui_field_help_14",
+      "flags": 0,
+      "text": "Naik Lift"
+    },
+    {
+      "index": 14,
+      "label": "msg_ui_field_help_15",
+      "flags": 0,
+      "text": "Konfirmasi"
+    },
+    {
+      "index": 15,
+      "label": "msg_ui_field_help_17",
+      "flags": 0,
+      "text": "Tukar Kartu"
+    },
+    {
+      "index": 16,
+      "label": "field_action_help_01_02",
+      "flags": 0,
+      "text": "(Nama Toko di sini)"
+    },
+    {
+      "index": 17,
+      "label": "field_action_help_01_04",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 18,
+      "label": "msg_ui_field_help_18",
+      "flags": 0,
+      "text": "Pilih"
+    },
+    {
+      "index": 19,
+      "label": "msg_ui_field_help_19",
+      "flags": 0,
+      "text": "Roto-Glide"
+    },
+    {
+      "index": 20,
+      "label": "msg_ui_field_help_20",
+      "flags": 4,
+      "text": "Interaksi"
+    },
+    {
+      "index": 21,
+      "label": "msg_d011df189aaa8604eb430283b4d3d1cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_25d346397f65ce39c43c62e05670483a",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

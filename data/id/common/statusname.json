@@ -1,0 +1,43 @@
+{
+  "category": "common",
+  "stem": "statusname",
+  "rel_dat_path": "ik_message/dat/English/common/statusname.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "statusname_01_01",
+      "flags": 4,
+      "text": "Attack"
+    },
+    {
+      "index": 1,
+      "label": "statusname_01_02",
+      "flags": 0,
+      "text": "Defense"
+    },
+    {
+      "index": 2,
+      "label": "statusname_01_03",
+      "flags": 0,
+      "text": "Sp. Atk"
+    },
+    {
+      "index": 3,
+      "label": "statusname_01_04",
+      "flags": 0,
+      "text": "Sp. Def"
+    },
+    {
+      "index": 4,
+      "label": "statusname_01_05",
+      "flags": 0,
+      "text": "Speed"
+    },
+    {
+      "index": 5,
+      "label": "statusname_10_01",
+      "flags": 0,
+      "text": "HP"
+    }
+  ]
+}

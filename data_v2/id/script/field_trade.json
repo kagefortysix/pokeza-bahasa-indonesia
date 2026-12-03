@@ -1,0 +1,61 @@
+{
+  "category": "script",
+  "stem": "field_trade",
+  "rel_dat_path": "ik_message/dat/English/script/field_trade.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_field_trade_system_01",
+      "flags": 0,
+      "text": "Pokémon itu tidak memenuhi syarat pertukaran!"
+    },
+    {
+      "index": 1,
+      "label": "msg_field_trade_a_01",
+      "flags": 0,
+      "text": "Kamu punya Pokémon bernama Flabébé? Mereka bisa\nmembawa bunga beda-beda warna, kan?{VAR:BE01}\nMau tukar Flabébé dengan Snom milikku?\nWarna bunganya apa saja boleh, kok!"
+    },
+    {
+      "index": 2,
+      "label": "msg_field_trade_a_02",
+      "flags": 0,
+      "text": "Kamu mau menukar Flabébé itu denganku?"
+    },
+    {
+      "index": 3,
+      "label": "msg_field_trade_a_03",
+      "flags": 4,
+      "text": "Yah, sayang sekali! Ya sudah, kabari aku kalau\nkamu berubah pikiran!"
+    },
+    {
+      "index": 4,
+      "label": "msg_field_trade_a_04",
+      "flags": 0,
+      "text": "Wah, kecil sekali... Imut banget... Caranya\nduduk di atas bunga itu bikin... Mmm!{VAR:BE01}\n...Fiuh. Snom juga menggemaskan sekali, jadi\nrawat dia baik-baik, ya!"
+    },
+    {
+      "index": 5,
+      "label": "msg_field_trade_a_05",
+      "flags": 0,
+      "text": "Flabébé benar-benar imut! Mungkin aku bakal\ntangkap semua Flabébé yang beda warna itu!"
+    },
+    {
+      "index": 6,
+      "label": "msg_field_trade_a_06",
+      "flags": 0,
+      "text": "Kamu tidak bisa bertukar jika hanya membawa\nsatu Pokémon!{VAR:BE01}\nDatang lagi kalau kamu sudah bawa minimal dua\nPokémon di timmu!"
+    },
+    {
+      "index": 7,
+      "label": "msg_field_trade_a_nickname",
+      "flags": 0,
+      "text": "Snowsalot"
+    },
+    {
+      "index": 8,
+      "label": "msg_field_trade_a_parent_01",
+      "flags": 0,
+      "text": "Glen"
+    }
+  ]
+}

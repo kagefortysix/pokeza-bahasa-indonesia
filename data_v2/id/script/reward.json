@@ -1,0 +1,1261 @@
+{
+  "category": "script",
+  "stem": "reward",
+  "rel_dat_path": "ik_message/dat/English/script/reward.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_reward_01",
+      "flags": 4,
+      "text": "Jika ingin ikut Reward Match, kamu harus\nmendapatkan Challenger’s Ticket lebih dulu.{VAR:BE01}\nKumpulkan Ticket Points dengan bertarung di\nBattle Zone Infinite Z-A Royale."
+    },
+    {
+      "index": 1,
+      "label": "msg_reward_02",
+      "flags": 4,
+      "text": "Oh, kamu sudah punya Challenger’s Ticket.\nApakah kamu ingin mengikuti Reward Match?"
+    },
+    {
+      "index": 2,
+      "label": "msg_reward_select_01",
+      "flags": 0,
+      "text": "Ya, ayo mulai!"
+    },
+    {
+      "index": 3,
+      "label": "msg_reward_select_02",
+      "flags": 4,
+      "text": "Eh, nggak dulu deh..."
+    },
+    {
+      "index": 4,
+      "label": "msg_reward_07",
+      "flags": 0,
+      "text": "Kalau begitu, mari kita lihat siapa lawanmu!"
+    },
+    {
+      "index": 5,
+      "label": "msg_reward_03",
+      "flags": 4,
+      "text": "Baik! Akan kupanggil lawanmu ke arena,\nlalu kalian bisa langsung mulai bertarung."
+    },
+    {
+      "index": 6,
+      "label": "msg_reward_04",
+      "flags": 0,
+      "text": "Sayang sekali... Silakan coba lagi nanti\nsetelah punya Challenger’s Ticket lagi."
+    },
+    {
+      "index": 7,
+      "label": "msg_reward_05",
+      "flags": 0,
+      "text": "Selamat! Kamu kini sudah memenangkan\n{VAR:0206:0002,002C} Reward Match!"
+    },
+    {
+      "index": 8,
+      "label": "msg_reward_08",
+      "flags": 0,
+      "text": "Ini hadiahmu!"
+    },
+    {
+      "index": 9,
+      "label": "msg_reward_06",
+      "flags": 0,
+      "text": "Kembalilah dan coba Reward Match lagi kalau\nkamu sudah dapat Challenger’s Ticket baru."
+    },
+    {
+      "index": 10,
+      "label": "msg_reward_speech_01",
+      "flags": 0,
+      "text": "Daftar Reward Match\ndi sini! {ICON:Text_icon1}"
+    },
+    {
+      "index": 11,
+      "label": "msg_reward_speech_02",
+      "flags": 0,
+      "text": "Quasartico Inc. hadir untuk\nmendukung kemajuan kota ini."
+    },
+    {
+      "index": 12,
+      "label": "msg_5b07db4560e85e96c2a0b3aefaa49128",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_b8c2e3aa3375e5b75b5fcf1fff7571c6",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_reward_01_btl01_f",
+      "flags": 0,
+      "text": "Nggak ada yang lebih bikin aku dan Pokémon-ku\nbersemangat selain duel lawan Trainer terbaik!{VAR:0114:0006}"
+    },
+    {
+      "index": 15,
+      "label": "msg_2d8d700fb0ee18a4faadc93adad30021",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_7bfd319cd861107c29e8583f5350ff24",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_reward_01_btl01_m",
+      "flags": 0,
+      "text": "Nggak ada yang lebih seru buat aku dan timku\nselain duel lawan Trainer terbaik yang kukenal!{VAR:0114:0005}"
+    },
+    {
+      "index": 18,
+      "label": "msg_bac9109a453560038a9d2ee4b21a88b3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_reward_02_01",
+      "flags": 0,
+      "text": "Detektif Emma, pelindung kedamaian dan\nkeadilan di Lumiose, siap bertarung!{VAR:0114:0008}"
+    },
+    {
+      "index": 20,
+      "label": "msg_reward_02_btl01",
+      "flags": 0,
+      "text": "Aku dan Pokémon-ku tidak sendirian—semangat\npara mentorku selalu menyertai kami!{VAR:0114:0008}"
+    },
+    {
+      "index": 21,
+      "label": "msg_reward_02_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Aku senang sekali kamu datang ke Lumiose,\n{VAR:0100:0000}!{VAR:0114:0008}"
+    },
+    {
+      "index": 22,
+      "label": "msg_reward_03_01",
+      "flags": 4,
+      "text": "Duel rasanya cara paling pas untuk membalas\nbudi padamu, bukankah begitu?{VAR:0114:000B}"
+    },
+    {
+      "index": 23,
+      "label": "msg_reward_03_btl01",
+      "flags": 4,
+      "text": "Ayo, Scrafty! Mari kerahkan kekuatanmu setelah\nMega Evolve hingga maksimal!{VAR:0114:000B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_reward_03_02",
+      "flags": 0,
+      "text": "Yah, soal fesyen dan menjahit, aku masih\nbisa mengalahkanmu!{VAR:0114:000B}"
+    },
+    {
+      "index": 25,
+      "label": "msg_reward_04_01",
+      "flags": 0,
+      "text": "Siap-siap lihat gerakan tari Mega Starmie!{VAR:0114:000C}"
+    },
+    {
+      "index": 26,
+      "label": "msg_reward_04_btl01",
+      "flags": 0,
+      "text": "Ayo, Starmie! Tunjukin gimana kerennya\ngerakan kita di sini!{VAR:0114:000C}"
+    },
+    {
+      "index": 27,
+      "label": "msg_reward_04_02",
+      "flags": 4,
+      "text": "Aku masih bersyukur banget sama kakakku\nyang bikin aku terinspirasi jadi penari!{VAR:0114:000C}"
+    },
+    {
+      "index": 28,
+      "label": "msg_reward_05_01",
+      "flags": 0,
+      "text": "Hmm. Rasanya ini pertama kalinya kita\nberhadapan setara sesama peserta.{VAR:0114:000E}"
+    },
+    {
+      "index": 29,
+      "label": "msg_reward_05_btl01",
+      "flags": 0,
+      "text": "Tunjukkan apa yang sudah kaupelajari\nselama hidupmu, Drampa! Aku percaya padamu!{VAR:0114:000E}"
+    },
+    {
+      "index": 30,
+      "label": "msg_reward_05_02",
+      "flags": 0,
+      "text": "Bagus sekali. Kurasakan kekuatan dan\nketeguhan Trainer penyelamat kota kita.{VAR:0114:000E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_reward_06_01",
+      "flags": 4,
+      "text": "Aku harus menang Infinite Z-A Royale biar\nDYN4MO bisa gelar turnamen video game!{VAR:0114:000F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_reward_06_btl01",
+      "flags": 0,
+      "text": "Dari Tynamo ke DYN4MO, aku dan Eelektross\nudah penuh daya dan siap beraksi!{VAR:0114:000F}"
+    },
+    {
+      "index": 33,
+      "label": "msg_reward_06_02",
+      "flags": 0,
+      "text": "Yah, kalah gak buruk amat kok. Fans juga\nbutuh tim kuda hitam buat didukung, kan?{VAR:0114:000F}"
+    },
+    {
+      "index": 34,
+      "label": "msg_reward_07_01",
+      "flags": 0,
+      "text": "Kamu emang jago ngelewatin lintasan perancah\nterbaikku, tapi kita lihat skill tarungmu!{VAR:0114:0010}"
+    },
+    {
+      "index": 35,
+      "label": "msg_reward_07_btl01",
+      "flags": 0,
+      "text": "Ayo, Excadrill! Saatnya tunjukin ke bocah\nini kehebatan bormu!{VAR:0114:0010}"
+    },
+    {
+      "index": 36,
+      "label": "msg_reward_07_02",
+      "flags": 0,
+      "text": "Begitu ada kesempatan, bakal kubangun jalur\nyang lebih rumit! Aku bakal terus berlatih!{VAR:0114:0010}"
+    },
+    {
+      "index": 37,
+      "label": "msg_reward_08_01",
+      "flags": 0,
+      "text": "Apa Prism Tower yang awalnya bikin banyak\nPokémon liar berdatangan ke Lumiose?{VAR:0114:0011}"
+    },
+    {
+      "index": 38,
+      "label": "msg_reward_08_btl01",
+      "flags": 0,
+      "text": "Falinks! Mari kita tembus batas keadilan\ndengan Mega Evolution!{VAR:0114:0011}"
+    },
+    {
+      "index": 39,
+      "label": "msg_reward_08_02",
+      "flags": 4,
+      "text": "Jika Pokémon mengamuk lagi di Lumiose,\njangan takut! Aku akan melindungi warga!{VAR:0114:0011}"
+    },
+    {
+      "index": 40,
+      "label": "msg_reward_09_01",
+      "flags": 0,
+      "text": "Kenapa aku bertarung di Z-A Royale...?\nKarena aku lebih suka malam...{VAR:0114:0012}"
+    },
+    {
+      "index": 41,
+      "label": "msg_reward_09_btl01",
+      "flags": 0,
+      "text": "Chandelure... Mega Evolve dan bakar semua...{VAR:0114:0012}"
+    },
+    {
+      "index": 42,
+      "label": "msg_reward_09_02",
+      "flags": 4,
+      "text": "Sebenarnya... aku bertarung di Z-A Royale\nbuat mengawasi Ivor...{VAR:0114:0012}"
+    },
+    {
+      "index": 43,
+      "label": "msg_reward_10_01",
+      "flags": 4,
+      "text": "Biar Lumiose makin baik, aku harus menang.\nKalau perlu akali aturan sedikit, biar saja!{VAR:0114:0013}"
+    },
+    {
+      "index": 44,
+      "label": "msg_reward_10_btl01",
+      "flags": 0,
+      "text": "Tunjukkan cara kita bekerja, Scolipede!{VAR:0114:0013}"
+    },
+    {
+      "index": 45,
+      "label": "msg_reward_10_02",
+      "flags": 4,
+      "text": "Kalau aku jadi yang terkuat, makin banyak\norang yang bisa kusuruh bekerja untukku.{VAR:0114:0013}"
+    },
+    {
+      "index": 46,
+      "label": "msg_reward_11_01",
+      "flags": 0,
+      "text": "Mengalahkanmu bakal bikin bos senang...\natau malah marah? Entahlah...{VAR:0114:0014}"
+    },
+    {
+      "index": 47,
+      "label": "msg_reward_11_btl01",
+      "flags": 0,
+      "text": "Ayo, Skarmory. Bantu aku bertarung jantan.{VAR:0114:0014}"
+    },
+    {
+      "index": 48,
+      "label": "msg_reward_11_02",
+      "flags": 4,
+      "text": "Aku tak suka kalah darimu, tapi setidaknya\nmungkin aku terhindar dari amarah bos.{VAR:0114:0014}"
+    },
+    {
+      "index": 49,
+      "label": "msg_reward_12_01",
+      "flags": 0,
+      "text": "Infinite Z-A Royale memang acara yang bagus,\ntapi sudah jelas tak ada yang lebih disukai{VAR:BE00}\npublik selain turnamen hebat buatanku!{VAR:0114:0015}"
+    },
+    {
+      "index": 50,
+      "label": "msg_reward_12_btl01",
+      "flags": 4,
+      "text": "Sudah jadi tanggung jawab kita sebagai\nkaum elit untuk membimbing rakyat, Clefable!{VAR:0114:0015}"
+    },
+    {
+      "index": 51,
+      "label": "msg_reward_12_02",
+      "flags": 4,
+      "text": "Aku punya ide brilian: turnamen khusus\nClefable untuk mencari Clefable terkuat!{VAR:0114:0015}"
+    },
+    {
+      "index": 52,
+      "label": "msg_reward_13_01",
+      "flags": 0,
+      "text": "Infinite Z-A Royale itu seru... Bisa bikin\naku lupa sejenak soal Lady Jacinthe...{VAR:0114:0016}"
+    },
+    {
+      "index": 53,
+      "label": "msg_reward_13_btl01",
+      "flags": 0,
+      "text": "Saatnya senjata rahasia kita! Mega Evolve\nbiar kita libas bocah ini, Dragalge!{VAR:0114:0016}"
+    },
+    {
+      "index": 54,
+      "label": "msg_reward_13_02",
+      "flags": 0,
+      "text": "Tarung lawan kamu juga asyik... Pengalih\nperhatian yang pas dari Lady Jacinthe...{VAR:0114:0016}"
+    },
+    {
+      "index": 55,
+      "label": "msg_reward_14_01",
+      "flags": 0,
+      "text": "Di hari senjata pamungkas itu ditembakkan,\nsemua warna lenyap dari hidup kami...{VAR:BE01}\nLucunya, nama sandiku dulu Gris. Jelas\nhidupku berakhir kelabu seperti abu.{VAR:BE01}\nTapi aku bakal merebut kembali warna itu\nsaat aku mengalahkanmu dalam pertarungan!{VAR:0114:0017}"
+    },
+    {
+      "index": 56,
+      "label": "msg_reward_14_btl01",
+      "flags": 4,
+      "text": "Meski masa mudaku penuh abu dan kehancuran,\nitu tak sia-sia! Ayo bakar dunia, Charizard!{VAR:0114:0017}"
+    },
+    {
+      "index": 57,
+      "label": "msg_reward_14_02",
+      "flags": 4,
+      "text": "Aku akan terus bertarung setelah ini.{VAR:BE01}\nAku bertarung agar orang mengenal diriku—\ndan agar aku lihat warna asli dunia ini!{VAR:0114:0017}"
+    },
+    {
+      "index": 58,
+      "label": "msg_reward_15_01",
+      "flags": 4,
+      "text": "Kalau kali ini aku menang, kamu harus kerja\ndi Nouveau Café sebagai pesuruhku!{VAR:0114:0018}"
+    },
+    {
+      "index": 59,
+      "label": "msg_reward_15_btl01",
+      "flags": 0,
+      "text": "Kita harus menang! Habis itu kita lanjut\nmenyajikan kopi bagi yang kurang beruntung!{VAR:0114:0018}"
+    },
+    {
+      "index": 60,
+      "label": "msg_reward_15_02",
+      "flags": 0,
+      "text": "Haaah... Nouveau Café lagi laris manis,\ntapi bikin antrean cepat jalan mulai susah.{VAR:0114:0018}"
+    },
+    {
+      "index": 61,
+      "label": "msg_reward_16_01",
+      "flags": 4,
+      "text": "Aku dipanggil Le Z Éternel karena Z itu\npamungkas—akhir dari segala yang ada!{VAR:0114:002F}"
+    },
+    {
+      "index": 62,
+      "label": "msg_reward_16_btl01",
+      "flags": 0,
+      "text": "Pokémon terakhirku... Ini akan jadi huruf Z,\ntantangan pamungkasku untukmu!{VAR:0114:002F}"
+    },
+    {
+      "index": 63,
+      "label": "msg_reward_16_02",
+      "flags": 4,
+      "text": "Bahkan setelah akhirnya naik peringkat,\nrasanya aku tak pernah berhenti kalah darimu!{VAR:0114:002F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_reward_17_01",
+      "flags": 0,
+      "text": "Ayo cepat selesaikan saja.{VAR:0114:0030}"
+    },
+    {
+      "index": 65,
+      "label": "msg_reward_17_btl01",
+      "flags": 4,
+      "text": "Tak kubiarkan kamu mengakhirinya secepat itu!{VAR:0114:0030}"
+    },
+    {
+      "index": 66,
+      "label": "msg_reward_17_02",
+      "flags": 4,
+      "text": "Asal tahu ya, aku belum menyerah soal\nmimpiku bikin maraton Lumiose City!{VAR:0114:0030}"
+    },
+    {
+      "index": 67,
+      "label": "msg_reward_18_01",
+      "flags": 0,
+      "text": "Kamu lagi? Mengejutkan, padahal dulu pas\npertama ketemu aura kamu “Rank X” banget.{VAR:0114:0031}"
+    },
+    {
+      "index": 68,
+      "label": "msg_reward_18_btl01",
+      "flags": 0,
+      "text": "Terdesak ke pojok bikin aku jadi serius!\nKedengaran keren banget gak pas aku bilang?{VAR:0114:0031}"
+    },
+    {
+      "index": 69,
+      "label": "msg_reward_18_02",
+      "flags": 4,
+      "text": "Sekarang aku paham kenapa kamu bisa sampai\nke Rank A.{VAR:0114:0031}"
+    },
+    {
+      "index": 70,
+      "label": "msg_reward_19_01",
+      "flags": 4,
+      "text": "Aku bakal bikin Restaurant Le Nah jadi\nrestoran bintang tiga! Lihat saja nanti!{VAR:0114:0032}"
+    },
+    {
+      "index": 71,
+      "label": "msg_reward_19_btl01",
+      "flags": 0,
+      "text": "Sedihnya sampai di hidangan terakhir...\nNgerinya tinggal punya satu Pokémon...{VAR:0114:0032}"
+    },
+    {
+      "index": 72,
+      "label": "msg_reward_19_02",
+      "flags": 4,
+      "text": "Setidaknya restoranku bisa bangga stafnya\npernah melawan Trainer Rank A pertama.{VAR:BE00}\nItu juga alasan buat terkenal, kan?{VAR:0114:0032}"
+    },
+    {
+      "index": 73,
+      "label": "msg_reward_20_01",
+      "flags": 4,
+      "text": "Aku, Josée—mungkin murid terkuat kelima di\nFist of Justice—siap bertarung habis-habisan!{VAR:0114:0033}"
+    },
+    {
+      "index": 74,
+      "label": "msg_reward_20_btl01",
+      "flags": 4,
+      "text": "Aku takkan panik meski tampak terdesak.\nKubuktikan hasil didikan Ivor-sensei!{VAR:0114:0033}"
+    },
+    {
+      "index": 75,
+      "label": "msg_reward_20_02",
+      "flags": 0,
+      "text": "Terima kasih atas tarungnya! Mampir ke dojo\nkapan pun kamu mau melatih Plus Moves!{VAR:0114:0033}"
+    },
+    {
+      "index": 76,
+      "label": "msg_reward_21_01",
+      "flags": 0,
+      "text": "Wawasan luas yang kuasah sebagai master\nkuis ini bakal membawaku meraih kemenangan!{VAR:0114:0035}"
+    },
+    {
+      "index": 77,
+      "label": "msg_reward_21_btl01",
+      "flags": 4,
+      "text": "Kuyakin pengetahuanku sempurna, tapi entah\nkenapa aku tinggal punya satu Pokémon...{VAR:0114:0035}"
+    },
+    {
+      "index": 78,
+      "label": "msg_reward_21_02",
+      "flags": 4,
+      "text": "Soal pilihan ganda tak pernah meleset, tapi\nmemilih jurus yang tepat ternyata rumit.{VAR:0114:0035}"
+    },
+    {
+      "index": 79,
+      "label": "msg_reward_22_01",
+      "flags": 0,
+      "text": "Apa ini? Kalau menang tarung ini, apa aku\nbakal terlihat makin stylish?{VAR:0114:003A}"
+    },
+    {
+      "index": 80,
+      "label": "msg_reward_22_btl01",
+      "flags": 4,
+      "text": "Pokémon terakhirku bakal mengalahkanmu...\ndengan penuh gaya!{VAR:0114:003A}"
+    },
+    {
+      "index": 81,
+      "label": "msg_reward_22_02",
+      "flags": 0,
+      "text": "Jangan lupa—kamu bisa tampil sekeren aku\nkalau belanja di Boutique Couture!{VAR:0114:003A}"
+    },
+    {
+      "index": 82,
+      "label": "msg_4d9e4d81e3f3bc72943ad22c90c82930",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_reward_01_11_f",
+      "flags": 0,
+      "text": "Beruntung banget kita punya rival kuat\nsatu sama lain dan bisa tarung habis-habisan!{VAR:0114:0006}"
+    },
+    {
+      "index": 84,
+      "label": "msg_reward_01_btl11_f",
+      "flags": 4,
+      "text": "Senang bisa bertarung lawan kamu—ini bikin\nkami melampaui batas yang kami kira ada!{VAR:0114:0006}"
+    },
+    {
+      "index": 85,
+      "label": "msg_reward_01_12_f",
+      "flags": 4,
+      "text": "Ugh. Kalah itu nyesek... tapi bertarung\nlawan kamu seru banget!{VAR:BE01}\nPerasaanku campur aduk, tapi satu hal yang\npasti... kamu memang yang terbaik!{VAR:0114:0006}"
+    },
+    {
+      "index": 86,
+      "label": "msg_reward_01_11_m",
+      "flags": 0,
+      "text": "Beruntung banget, kan? Gak banyak yang bisa\ntarung habis-habisan lawan rival terkuatnya!{VAR:0114:0005}"
+    },
+    {
+      "index": 87,
+      "label": "msg_reward_01_btl11_m",
+      "flags": 4,
+      "text": "Senang bisa bertarung lawan kamu—ini bikin\nkami melampaui batas yang kami kira ada!{VAR:0114:0005}"
+    },
+    {
+      "index": 88,
+      "label": "msg_reward_01_12_m",
+      "flags": 4,
+      "text": "Ugh. Sebel banget kalah... tapi bertarung\nlawan kamu seru banget!{VAR:BE01}\nPerasaanku campur aduk, tapi satu hal yang\npasti... kamu memang yang terbaik!{VAR:0114:0005}"
+    },
+    {
+      "index": 89,
+      "label": "msg_reward_02_11",
+      "flags": 4,
+      "text": "Aku di sini untuk membuktikan kekuatanku\nsebagai kepala detektif Looker Bureau!{VAR:0114:0008}"
+    },
+    {
+      "index": 90,
+      "label": "msg_reward_02_btl11",
+      "flags": 4,
+      "text": "Aku harus kuat demi menepati janjiku untuk\nmenjaga kedamaian di Lumiose!{VAR:0114:0008}"
+    },
+    {
+      "index": 91,
+      "label": "msg_reward_02_12",
+      "flags": 4,
+      "text": "Semoga aku bisa mengandalkan bantuanmu\nkalau ada masalah, {VAR:0100:0000}.{VAR:BE01}\nLagipula, kamu kan semacam asisten kehormatan\ndi Looker Bureau!{VAR:0114:0008}"
+    },
+    {
+      "index": 92,
+      "label": "msg_reward_03_11",
+      "flags": 0,
+      "text": "Lucu ya... Baru kemarin aku bantu kamu jadi\nCanari Quiz Whiz. Kita udah sejauh ini.{VAR:0114:000B}"
+    },
+    {
+      "index": 93,
+      "label": "msg_reward_03_btl11",
+      "flags": 0,
+      "text": "Semua timku pantas berada di Team MZ!\nScrafty, tunjukin gimana cara kita!{VAR:0114:000B}"
+    },
+    {
+      "index": 94,
+      "label": "msg_reward_03_12",
+      "flags": 0,
+      "text": "Yah, soal fashion dan menjahit aku masih\nunggul... plus pengetahuanku sebagai Canatic!{VAR:0114:000B}"
+    },
+    {
+      "index": 95,
+      "label": "msg_reward_04_11",
+      "flags": 4,
+      "text": "Aku bakal ngalahin kamu sebelum kamu sempat\nkagum sama gerakan dansa Mega Starmie!{VAR:0114:000C}"
+    },
+    {
+      "index": 96,
+      "label": "msg_reward_04_btl11",
+      "flags": 4,
+      "text": "Oke, Starmie! Semua di Team MZ mendukungmu.\nTunjukin langkah Mega Evolution milikmu!{VAR:0114:000C}"
+    },
+    {
+      "index": 97,
+      "label": "msg_reward_04_12",
+      "flags": 4,
+      "text": "Gak peduli hasilku di Infinite Z-A Royale.\nAku cuma pengin kakakku lihat aku menari!{VAR:0114:000C}"
+    },
+    {
+      "index": 98,
+      "label": "msg_reward_05_11",
+      "flags": 4,
+      "text": "Maaf, kali ini aku harus menang. Ini\npermintaan langsung dari putriku tersayang.{VAR:0114:000E}"
+    },
+    {
+      "index": 99,
+      "label": "msg_reward_05_btl11",
+      "flags": 0,
+      "text": "Drampa, hati kita sudah seirama! Ayo kita\ntunjukkan kekuatan asli Mega Evolution!{VAR:0114:000E}"
+    },
+    {
+      "index": 100,
+      "label": "msg_reward_05_12",
+      "flags": 0,
+      "text": "Putriku juga memintaku menjadikan kota ini\ntempat kita hidup berdampingan dengan Pokémon.{VAR:BE01}\nTentu tugas itu memang sudah kuemban.\nNamun aku makin bersemangat mendengar{VAR:BE00}\npermintaan itu langsung dari putri kecilku.{VAR:0114:000E}"
+    },
+    {
+      "index": 101,
+      "label": "msg_reward_06_11",
+      "flags": 0,
+      "text": "Aku dan timku lebih suka tarung jarak dekat.\nSiap-siap aja kalah, ya!{VAR:0114:000F}"
+    },
+    {
+      "index": 102,
+      "label": "msg_reward_06_btl11",
+      "flags": 0,
+      "text": "Aku dan Eelektross bakal bikin kamu syok berat\nlewat Mega Evolution kami yang tak terkalahkan!{VAR:0114:000F}"
+    },
+    {
+      "index": 103,
+      "label": "msg_reward_06_12",
+      "flags": 0,
+      "text": "Kita harus hargai jarak masing-masing—kita\nmungkin mau dekat, tapi orang lain belum tentu.{VAR:BE01}\nBaik Pokémon maupun manusia, semua punya\nbatas nyamannya sendiri.{VAR:0114:000F}"
+    },
+    {
+      "index": 104,
+      "label": "msg_reward_07_11",
+      "flags": 4,
+      "text": "Aku bakal borong kemenangan di Infinite Z-A\nRoyale biar bisa rombak kota ini sesukaku!{VAR:0114:0010}"
+    },
+    {
+      "index": 105,
+      "label": "msg_reward_07_btl11",
+      "flags": 0,
+      "text": "Soal bikin lintasan atau Mega Evolve, tak ada\nyang bisa ngalahin Excadrill milikku!{VAR:0114:0010}"
+    },
+    {
+      "index": 106,
+      "label": "msg_reward_07_12",
+      "flags": 0,
+      "text": "Kota ini memang agak kacau beberapa tahun\nterakhir. Tapi di saat sulit begitulah{VAR:BE00}\nkamu tahu siapa yang bisa diandalkan!{VAR:0114:0010}"
+    },
+    {
+      "index": 107,
+      "label": "msg_reward_08_11",
+      "flags": 4,
+      "text": "Seseorang harus kuat untuk meraih kemenangan.\nTapi... kekuatan seperti apa yang dibutuhkan?{VAR:0114:0011}"
+    },
+    {
+      "index": 108,
+      "label": "msg_reward_08_btl11",
+      "flags": 0,
+      "text": "Falinks! Mega Evolve menjadi wujud keadilan!{VAR:0114:0011}"
+    },
+    {
+      "index": 109,
+      "label": "msg_reward_08_12",
+      "flags": 0,
+      "text": "Jauh di lubuk hati, aku sudah tahu. Kekuatan\nhati jauh lebih penting daripada otot jika{VAR:BE00}\ningin hidup selaras bersama Pokémon...{VAR:0114:0011}"
+    },
+    {
+      "index": 110,
+      "label": "msg_reward_09_11",
+      "flags": 0,
+      "text": "Kemenangan pasti jadi milikku.{VAR:0114:0012}"
+    },
+    {
+      "index": 111,
+      "label": "msg_reward_09_btl11",
+      "flags": 0,
+      "text": "Chandelure... Mega Evolve demi keadilan...{VAR:0114:0012}"
+    },
+    {
+      "index": 112,
+      "label": "msg_reward_09_12",
+      "flags": 4,
+      "text": "Lain kali akan kubalas.{VAR:0114:0012}"
+    },
+    {
+      "index": 113,
+      "label": "msg_reward_10_11",
+      "flags": 4,
+      "text": "Aku cuma nyuruh orang kerja di organisasiku\nbiar mereka lebih menghargai kota kita!{VAR:BE01}\nDan aku punya segudang daftar tugas buat\nsiapa saja yang kalah dariku!{VAR:0114:0013}"
+    },
+    {
+      "index": 114,
+      "label": "msg_reward_10_btl11",
+      "flags": 0,
+      "text": "Scolipede! Mega Evolve dan tunjukkan pada\nmereka sekuat apa ikatan kita!{VAR:0114:0013}"
+    },
+    {
+      "index": 115,
+      "label": "msg_reward_10_12",
+      "flags": 4,
+      "text": "Aneh juga daya tarik kota ini, ya? Bahkan\npendatang sepertiku saja jadi cinta kota ini.{VAR:0114:0013}"
+    },
+    {
+      "index": 116,
+      "label": "msg_reward_11_11",
+      "flags": 4,
+      "text": "Aku akan lakukan apa pun demi mendukung bos—\nitulah kewajiban pengikut yang setia.{VAR:0114:0014}"
+    },
+    {
+      "index": 117,
+      "label": "msg_reward_11_btl11",
+      "flags": 0,
+      "text": "Skarmory, tunjukkan diri kita sebelum bertemu\nbos—ganas dan tak kenal ampun!{VAR:0114:0014}"
+    },
+    {
+      "index": 118,
+      "label": "msg_reward_11_12",
+      "flags": 4,
+      "text": "Sebaiknya aku laporkan hasil pertarungan kita\npada Tuan Corbeau.{VAR:BE01}\nMendengar soal pertarungan melawanmu\nselalu membuatnya senang sekali.{VAR:0114:0014}"
+    },
+    {
+      "index": 119,
+      "label": "msg_reward_12_11",
+      "flags": 4,
+      "text": "Memajukan kota berarti memajukan warganya.{VAR:BE01}\nItulah tugas kaum elit, dan itulah alasan\nkenapa aku harus mengalahkanmu!{VAR:0114:0015}"
+    },
+    {
+      "index": 120,
+      "label": "msg_reward_12_btl11",
+      "flags": 0,
+      "text": "Saksikan puncak kekuatan SBC! Bersiaplah\nterpukau oleh Mega Evolution kami yang megah!{VAR:0114:0015}"
+    },
+    {
+      "index": 121,
+      "label": "msg_reward_12_12",
+      "flags": 4,
+      "text": "Aku ingin menang agar bisa menciptakan sesuatu\nyang lebih seru dari Infinite Z-A Royale{VAR:BE00}\natau Le Super-Tournoi de Jacinthe Infinite!{VAR:0114:0015}"
+    },
+    {
+      "index": 122,
+      "label": "msg_reward_13_11",
+      "flags": 0,
+      "text": "Menang di Infinite Z-A Royale bakal memberiku\nkekuatan untuk bebas dari Jacinthe!{VAR:0114:0016}"
+    },
+    {
+      "index": 123,
+      "label": "msg_reward_13_btl11",
+      "flags": 0,
+      "text": "Pertarungan itu untuk mendobrak batas dirimu!\nDragalge, kerahkan semua kemampuanmu!{VAR:0114:0016}"
+    },
+    {
+      "index": 124,
+      "label": "msg_reward_13_12",
+      "flags": 0,
+      "text": "Jauh di lubuk hati... aku tahu Jacinthe peduli.\nCaranya saja yang memang aneh.{VAR:0114:0016}"
+    },
+    {
+      "index": 125,
+      "label": "msg_reward_14_11",
+      "flags": 4,
+      "text": "Namaku memang Gris—kelabu bagai abu—tapi\napiku belum padam.{VAR:BE01}\nKobaran harapan terus menyala di hatiku! Dan\nitulah sebabnya aku akan terus menantangmu!{VAR:0114:0017}"
+    },
+    {
+      "index": 126,
+      "label": "msg_reward_14_btl11",
+      "flags": 0,
+      "text": "Kita akan menyala terang hingga menyilaukan.\nAyo kobarkan Mega Evolution, Charizard!{VAR:0114:0017}"
+    },
+    {
+      "index": 127,
+      "label": "msg_reward_14_12",
+      "flags": 4,
+      "text": "Tiap kali bertarung habis-habisan melawanmu,\napi yang berkobar di hatiku terasa lebih tenang...{VAR:BE00}\nlalu menyala lebih stabil dan lebih kuat lagi.{VAR:0114:0017}"
+    },
+    {
+      "index": 128,
+      "label": "msg_reward_15_11",
+      "flags": 4,
+      "text": "Aku nggak akan menyerah! Kalau menang kali ini,\nkamu harus kerja di Nouveau Café jadi suruhanku!{VAR:0114:0018}"
+    },
+    {
+      "index": 129,
+      "label": "msg_reward_15_btl11",
+      "flags": 0,
+      "text": "Nouveau itu soal membangun hidup baru bagi kita!\nAyo Mega Evolve menjadi sesuatu yang baru!{VAR:0114:0018}"
+    },
+    {
+      "index": 130,
+      "label": "msg_reward_15_12",
+      "flags": 4,
+      "text": "Mimpiku jauh lebih besar dari Nouveau Café.\nAku ingin bisa menolong lebih banyak orang lagi!{VAR:0114:0018}"
+    },
+    {
+      "index": 131,
+      "label": "msg_reward_16_11",
+      "flags": 0,
+      "text": "Sebagai sopir taksi hebat, ada satu hal yang\nkusadari...{VAR:BE01}\nPertarungan Pokémon itu seperti menyetir mobil—\nsemuanya soal mengendalikan situasi.{VAR:0114:002F}"
+    },
+    {
+      "index": 132,
+      "label": "msg_reward_16_btl11",
+      "flags": 0,
+      "text": "Waduh! Sepertinya tangkiku hampir kosong!{VAR:0114:002F}"
+    },
+    {
+      "index": 133,
+      "label": "msg_reward_16_12",
+      "flags": 4,
+      "text": "Oke, aku memang sopir taksi hebat, tapi kayaknya\naku ditakdirkan tetap jadi Trainer kelas teri.{VAR:0114:002F}"
+    },
+    {
+      "index": 134,
+      "label": "msg_reward_17_11",
+      "flags": 0,
+      "text": "Cepat selesaikan saja, deh.{VAR:BE01}\nBiasanya aku mikir begitu, tapi tidak kali ini...\nAku akan menikmati pertarungan ini pelan-pelan!{VAR:0114:0030}"
+    },
+    {
+      "index": 135,
+      "label": "msg_reward_17_btl11",
+      "flags": 4,
+      "text": "Kalau berhenti berlari, kamu takkan sampai garis\nfinis! Kita harus terus melaju!{VAR:0114:0030}"
+    },
+    {
+      "index": 136,
+      "label": "msg_reward_17_12",
+      "flags": 0,
+      "text": "Kasihan maraton Lumiose City milikku...{VAR:BE01}\nMungkin kalau kubilang orang-orang bisa ikut\nbersama Pokémon mereka, bakal ada yang dukung?{VAR:0114:0030}"
+    },
+    {
+      "index": 137,
+      "label": "msg_reward_18_11",
+      "flags": 0,
+      "text": "Kita sudah melampaui era peringkat! Sekarang era\ntak terbatas—dunia pertarungan tanpa akhir!{VAR:0114:0031}"
+    },
+    {
+      "index": 138,
+      "label": "msg_reward_18_btl11",
+      "flags": 0,
+      "text": "Ditakdirkan kalah berulang kali... Ya, itu salah\nsatu cara bikin pertarungan terasa tanpa akhir...{VAR:0114:0031}"
+    },
+    {
+      "index": 139,
+      "label": "msg_reward_18_12",
+      "flags": 0,
+      "text": "Apa kamu bakal menyesal kalau seumur hidupmu\nbertarung tapi tak pernah jadi master?{VAR:BE01}\nAku sih tidak. Jalan menuju master tak berujung.\nItulah arti sebenarnya dari tak terbatas!{VAR:0114:0031}"
+    },
+    {
+      "index": 140,
+      "label": "msg_reward_19_11",
+      "flags": 4,
+      "text": "Memang sudah sering kubilang, tapi sumpah,\nRestaurant Le Nah akan kujadikan bintang tiga!{VAR:0114:0032}"
+    },
+    {
+      "index": 141,
+      "label": "msg_reward_19_btl11",
+      "flags": 0,
+      "text": "Harus ada yang biasa saja sebagai pembanding,\nkalau tidak mana tahu rasanya yang luar biasa!{VAR:0114:0032}"
+    },
+    {
+      "index": 142,
+      "label": "msg_reward_19_12",
+      "flags": 0,
+      "text": "Bagaimana kalau kujadikan Restaurant Le Nah\nyang terbaik dari semua restoran bintang satu?{VAR:BE00}\nBukankah itu serasa kualitas bintang tiga juga?{VAR:0114:0032}"
+    },
+    {
+      "index": 143,
+      "label": "msg_reward_20_11",
+      "flags": 0,
+      "text": "Aku beneran suka membuka Plus Moves, atau cuma\nhobi ngumpulin Seeds of Mastery, ya?{VAR:BE01}\nAku, Josée, tepis keraguan ini demi bertarung!{VAR:0114:0033}"
+    },
+    {
+      "index": 144,
+      "label": "msg_reward_20_btl11",
+      "flags": 4,
+      "text": "Aku akan terus bertarung, demi semua Pokémon\nyang sudah berjuang habis-habisan untukku!{VAR:0114:0033}"
+    },
+    {
+      "index": 145,
+      "label": "msg_reward_20_12",
+      "flags": 0,
+      "text": "Mau tahu kenapa aku suka Seeds of Mastery?\nSudah turunan keluarga. Kami semua menyukainya!{VAR:0114:0033}"
+    },
+    {
+      "index": 146,
+      "label": "msg_reward_21_11",
+      "flags": 4,
+      "text": "Akan kubuktikan pengabdianku pada Canari tercinta\nlewat dominasi mutlak di pertarungan ini!{VAR:0114:0035}"
+    },
+    {
+      "index": 147,
+      "label": "msg_reward_21_btl11",
+      "flags": 4,
+      "text": "Aku harus pertaruhkan segalanya dengan satu\nPokémon terakhirku ini!{VAR:0114:0035}"
+    },
+    {
+      "index": 148,
+      "label": "msg_reward_21_12",
+      "flags": 0,
+      "text": "Kamu sempat ikut jumpa fans hologram Canari\nbeberapa hari lalu?{VAR:BE01}\nTentu aku sadar kalau yang di balik hologram itu\nTarragon, tapi itu tak menghentikanku datang.{VAR:BE01}\nDemi Canari, aku rela bayar mahal... bahkan\nuntuk salaman gratis sama kakek penipu itu!{VAR:0114:0035}"
+    },
+    {
+      "index": 149,
+      "label": "msg_reward_22_11",
+      "flags": 0,
+      "text": "Tak ada yang lebih vogue selain mengalahkan\nsemua penantangku di Z-A Royale!{VAR:0114:003A}"
+    },
+    {
+      "index": 150,
+      "label": "msg_reward_22_btl11",
+      "flags": 4,
+      "text": "Pokémon terakhirku bakal mengalahkanmu...\ndengan penuh gaya!{VAR:0114:003A}"
+    },
+    {
+      "index": 151,
+      "label": "msg_reward_22_12",
+      "flags": 0,
+      "text": "Ayo belanja di Boutique Couture. Kamu akan lebih\nmemahami dirimu sendiri—dan cara bertarung.{VAR:BE01}\nKita hidup di zaman saat tiap orang menentukan\nsendiri apa yang benar-benar stylish.{VAR:0114:003A}"
+    },
+    {
+      "index": 152,
+      "label": "msg_reward_23_11",
+      "flags": 0,
+      "text": "Tren bertarung itu datang dan pergi, sama seperti\ndunia fashion.{VAR:BE01}\nSemua orang harus tentukan gayanya sendiri, entah\nbertarung sesuai selera atau terus mengejar{VAR:BE00}\nstrategi terbaru agar tetap in vogue.{VAR:0114:003A}"
+    },
+    {
+      "index": 153,
+      "label": "msg_reward_23_btl11",
+      "flags": 4,
+      "text": "Walau terpojok, selama kita tetap tampil chic,\nkita tetap stylish!{VAR:0114:003A}"
+    },
+    {
+      "index": 154,
+      "label": "msg_reward_23_12",
+      "flags": 0,
+      "text": "Trop chic! Sungguh sangat stylish!{VAR:BE01}\nTetap anggun sambil mengikuti tren terkini...\nFleksibilitas itu benar-benar très stylish!{VAR:0114:003A}"
+    },
+    {
+      "index": 155,
+      "label": "msg_reward_24_11",
+      "flags": 0,
+      "text": "Bertarung melawanku itu kenangan pertamamu di\nLumiose, kan?{VAR:BE01}\nNah, ayo kita bernostalgia!{VAR:0114:002C}"
+    },
+    {
+      "index": 156,
+      "label": "msg_reward_24_btl11",
+      "flags": 0,
+      "text": "Bukan cuma kamu yang jadi tambah kuat!\nKutunjukkan seberapa bedanya aku dari dulu!{VAR:0114:002C}"
+    },
+    {
+      "index": 157,
+      "label": "msg_reward_24_12",
+      "flags": 0,
+      "text": "Kamu masih saja tangguh di pertarungan... tapi\ntetap saja kalah darimu rasanya ngeselin!{VAR:0114:002C}"
+    },
+    {
+      "index": 158,
+      "label": "msg_d2e40611c6886be152198c9462639433",
+      "flags": 0,
+      "text": "{VAR:BDFF:009E}"
+    },
+    {
+      "index": 159,
+      "label": "msg_reward_d_01_13_f",
+      "flags": 0,
+      "text": "Aku dan Pokémon-ku akan melawanmu dengan\nsepenuh hati dan seluruh kekuatan kami!{VAR:0114:0006}"
+    },
+    {
+      "index": 160,
+      "label": "msg_reward_d_01_btl13_f",
+      "flags": 4,
+      "text": "Senang bisa melawanmu—dan terus melampaui\nbatas yang kami kira tak tertembus!{VAR:0114:0006}"
+    },
+    {
+      "index": 161,
+      "label": "msg_reward_d_01_13_m",
+      "flags": 0,
+      "text": "Aku dan Pokémon-ku akan melawanmu dengan\nsepenuh hati dan seluruh kekuatan kami!{VAR:0114:0005}"
+    },
+    {
+      "index": 162,
+      "label": "msg_reward_d_01_btl13_m",
+      "flags": 4,
+      "text": "Senang bisa melawanmu—dan terus melampaui\nbatas yang kami kira tak tertembus!{VAR:0114:0005}"
+    },
+    {
+      "index": 163,
+      "label": "msg_reward_d_02_13",
+      "flags": 4,
+      "text": "Aku di sini untuk membuktikan kekuatanku\nsebagai kepala detektif Looker Bureau!{VAR:0114:0008}"
+    },
+    {
+      "index": 164,
+      "label": "msg_reward_d_02_btl12",
+      "flags": 4,
+      "text": "Aku harus kuat demi menepati janjiku untuk\nmenjaga kedamaian di Lumiose!{VAR:0114:0008}"
+    },
+    {
+      "index": 165,
+      "label": "msg_reward_d_03_13",
+      "flags": 0,
+      "text": "Semua yang kita capai bersama di Team MZ\nmembuatku dan Pokémon-ku jauh lebih kuat!{VAR:0114:000B}"
+    },
+    {
+      "index": 166,
+      "label": "msg_reward_d_03_btl12",
+      "flags": 0,
+      "text": "Rasakan rasa terima kasihku, Scrafty! Biar\nkekuatan Mega Evolution mengalir padamu!{VAR:0114:000B}"
+    },
+    {
+      "index": 167,
+      "label": "msg_reward_d_04_13",
+      "flags": 4,
+      "text": "Hari-hari kita di Lumiose seru banget sampai\nbikin aku makin kuat dalam segala hal!{VAR:0114:000C}"
+    },
+    {
+      "index": 168,
+      "label": "msg_reward_d_04_btl12",
+      "flags": 0,
+      "text": "Siap-siap lihat aksi terbaik kami! Ayo,\nStarmie—Mega Evolve dan tunjukkan gayamu!{VAR:0114:000C}"
+    },
+    {
+      "index": 169,
+      "label": "msg_reward_d_05_13",
+      "flags": 0,
+      "text": "Lumiose City memang kota metropolitan hebat.\nAkan kubuat lebih hebat lagi usai menang!{VAR:0114:000E}"
+    },
+    {
+      "index": 170,
+      "label": "msg_reward_d_05_btl12",
+      "flags": 0,
+      "text": "Drampa, hati kita sudah seirama! Ayo kita\ntunjukkan kekuatan asli Mega Evolution!{VAR:0114:000E}"
+    },
+    {
+      "index": 171,
+      "label": "msg_reward_d_06_13",
+      "flags": 4,
+      "text": "Bakal kupower-up DYN4MO... dengan ngalahin\nkamu dan rekrut Team MZ ke kubu kami!{VAR:0114:000F}"
+    },
+    {
+      "index": 172,
+      "label": "msg_reward_d_06_btl12",
+      "flags": 0,
+      "text": "Aku dan Eelektross bakal bikin kamu syok berat\nlewat Mega Evolution kami yang tak terkalahkan!{VAR:0114:000F}"
+    },
+    {
+      "index": 173,
+      "label": "msg_reward_d_07_13",
+      "flags": 4,
+      "text": "Bakal kukumpulin kemenangan di Infinite Z-A\nRoyale biar kota ini sesuai selera semua!{VAR:0114:0010}"
+    },
+    {
+      "index": 174,
+      "label": "msg_reward_d_07_btl12",
+      "flags": 0,
+      "text": "Tahu gak gimana Excadrill bisa Mega Evolve?\nIkatan kami lahir dari tekad buat menang!{VAR:0114:0010}"
+    },
+    {
+      "index": 175,
+      "label": "msg_reward_d_08_13",
+      "flags": 0,
+      "text": "Kalian mengajarkanku kekuatan yang belum pernah\nkutahu. Pertarungan ini ucapan terima kasihku!{VAR:0114:0011}"
+    },
+    {
+      "index": 176,
+      "label": "msg_reward_d_08_btl12",
+      "flags": 0,
+      "text": "Falinks! Mega Evolve menjadi wujud keadilan!{VAR:0114:0011}"
+    },
+    {
+      "index": 177,
+      "label": "msg_reward_d_09_13",
+      "flags": 4,
+      "text": "Aku akan menang.{VAR:0114:0012}"
+    },
+    {
+      "index": 178,
+      "label": "msg_reward_d_09_btl12",
+      "flags": 0,
+      "text": "Chandelure... Mega Evolve demi keadilan...{VAR:0114:0012}"
+    },
+    {
+      "index": 179,
+      "label": "msg_reward_d_10_13",
+      "flags": 0,
+      "text": "Mengalahkanmu langkah awal rencanaku agar\nsemua bekerja membangun Lumiose lebih baik!{VAR:0114:0013}"
+    },
+    {
+      "index": 180,
+      "label": "msg_reward_d_10_btl12",
+      "flags": 4,
+      "text": "Ikatan kami ditempa suka dan duka, jadi\nbersiaplah menghadapi yang sesungguhnya!{VAR:0114:0013}"
+    },
+    {
+      "index": 181,
+      "label": "msg_reward_d_11_13",
+      "flags": 4,
+      "text": "Aku sangat berterima kasih, tapi semua itu\nkutinggalkan saat kita menginjak arena tarung.{VAR:0114:0014}"
+    },
+    {
+      "index": 182,
+      "label": "msg_reward_d_11_btl12",
+      "flags": 0,
+      "text": "Skarmory, tunjukkan diri kita sebelum bertemu\nbos—ganas dan tak kenal ampun!{VAR:0114:0014}"
+    },
+    {
+      "index": 183,
+      "label": "msg_reward_d_12_13",
+      "flags": 0,
+      "text": "Saat bertarung sepenuh tenaga, mau tak mau\nkau mengagumi Pokémon dan Trainer lawan...{VAR:BE00}\nBegitulah keajaiban pertarungan!{VAR:0114:0015}"
+    },
+    {
+      "index": 184,
+      "label": "msg_reward_d_12_btl12",
+      "flags": 0,
+      "text": "Saksikan puncak kekuatan SBC! Bersiaplah\nterpukau oleh Mega Evolution kami yang megah!{VAR:0114:0015}"
+    },
+    {
+      "index": 185,
+      "label": "msg_reward_d_13_13",
+      "flags": 0,
+      "text": "Menang di Infinite Z-A Royale adalah caraku\nmengabadikan perubahanku sejak kita bertemu!{VAR:0114:0016}"
+    },
+    {
+      "index": 186,
+      "label": "msg_reward_d_13_btl12",
+      "flags": 0,
+      "text": "Pertarungan itu untuk mendobrak batas dirimu!\nDragalge, kerahkan semua kemampuanmu!{VAR:0114:0016}"
+    },
+    {
+      "index": 187,
+      "label": "msg_reward_d_14_13",
+      "flags": 0,
+      "text": "Bertemu denganmu dan teman-temanmu membuat\napi dalam diriku berkobar terang!{VAR:0114:0017}"
+    },
+    {
+      "index": 188,
+      "label": "msg_reward_d_14_btl12",
+      "flags": 0,
+      "text": "Kita akan menyala terang hingga menyilaukan.\nAyo kobarkan Mega Evolution, Charizard!{VAR:0114:0017}"
+    },
+    {
+      "index": 189,
+      "label": "msg_reward_d_15_13",
+      "flags": 0,
+      "text": "Bersiaplah menerima gelombang panas\nterima kasihku!{VAR:0114:0018}"
+    },
+    {
+      "index": 190,
+      "label": "msg_reward_d_15_btl12",
+      "flags": 0,
+      "text": "Nouveau itu soal membangun hidup baru bagi kita!\nAyo Mega Evolve menjadi sesuatu yang baru!{VAR:0114:0018}"
+    },
+    {
+      "index": 191,
+      "label": "msg_reward_d_16_13",
+      "flags": 0,
+      "text": "Sebagai sopir taksi hebat, ada satu hal yang\nkusadari...{VAR:BE01}\nPertarungan Pokémon itu seperti menyetir mobil—\nsemuanya soal mengendalikan situasi.{VAR:0114:002F}"
+    },
+    {
+      "index": 192,
+      "label": "msg_reward_d_16_btl12",
+      "flags": 4,
+      "text": "Aku melatih Pokémon-ku naik satu level penuh,\njadi tenagaku hampir habis!{VAR:0114:002F}"
+    },
+    {
+      "index": 193,
+      "label": "msg_reward_d_17_13",
+      "flags": 0,
+      "text": "Cepat selesaikan saja, deh.{VAR:BE01}\nBiasanya aku mikir begitu, tapi tidak kali ini...\nAku akan menikmati pertarungan ini pelan-pelan!{VAR:0114:0030}"
+    },
+    {
+      "index": 194,
+      "label": "msg_reward_d_17_btl12",
+      "flags": 4,
+      "text": "Kalau berhenti berlari, kamu takkan sampai garis\nfinis! Kita harus terus melaju!{VAR:0114:0030}"
+    },
+    {
+      "index": 195,
+      "label": "msg_reward_d_18_13",
+      "flags": 0,
+      "text": "Kita sudah melampaui era peringkat! Sekarang era\ntak terbatas—dunia pertarungan tanpa akhir!{VAR:0114:0031}"
+    },
+    {
+      "index": 196,
+      "label": "msg_reward_d_18_btl12",
+      "flags": 0,
+      "text": "Ditakdirkan kalah berulang kali... Ya, itu salah\nsatu cara bikin pertarungan terasa tanpa akhir...{VAR:0114:0031}"
+    },
+    {
+      "index": 197,
+      "label": "msg_reward_d_19_13",
+      "flags": 4,
+      "text": "Memang sudah sering kubilang, tapi sumpah,\nRestaurant Le Nah akan kujadikan bintang tiga!{VAR:0114:0032}"
+    },
+    {
+      "index": 198,
+      "label": "msg_reward_d_19_btl12",
+      "flags": 0,
+      "text": "Harus ada yang biasa saja sebagai pembanding,\nkalau tidak mana tahu rasanya yang luar biasa!{VAR:0114:0032}"
+    },
+    {
+      "index": 199,
+      "label": "msg_reward_d_20_13",
+      "flags": 0,
+      "text": "Aku beneran suka membuka Plus Moves, atau cuma\nhobi ngumpulin Seeds of Mastery, ya?{VAR:BE01}\nAku, Josée, tepis keraguan ini demi bertarung!{VAR:0114:0033}"
+    },
+    {
+      "index": 200,
+      "label": "msg_reward_d_20_btl12",
+      "flags": 4,
+      "text": "Aku akan terus bertarung, demi semua Pokémon\nyang sudah berjuang habis-habisan untukku!{VAR:0114:0033}"
+    },
+    {
+      "index": 201,
+      "label": "msg_reward_d_21_13",
+      "flags": 4,
+      "text": "Akan kubuktikan pengabdianku pada Canari tercinta\nlewat dominasi mutlak di pertarungan ini!{VAR:0114:0035}"
+    },
+    {
+      "index": 202,
+      "label": "msg_reward_d_21_btl12",
+      "flags": 4,
+      "text": "Aku harus pertaruhkan segalanya dengan satu\nPokémon terakhirku ini!{VAR:0114:0035}"
+    },
+    {
+      "index": 203,
+      "label": "msg_reward_d_23_13",
+      "flags": 0,
+      "text": "Tren bertarung itu datang dan pergi, sama seperti\ndunia fashion.{VAR:BE01}\nSemua orang harus tentukan gayanya sendiri, entah\nbertarung sesuai selera atau terus mengejar{VAR:BE00}\nstrategi terbaru agar tetap in vogue.{VAR:0114:003A}"
+    },
+    {
+      "index": 204,
+      "label": "msg_reward_d_23_btl12",
+      "flags": 4,
+      "text": "Walau terpojok, selama kita tetap tampil chic,\nkita tetap stylish!{VAR:0114:003A}"
+    },
+    {
+      "index": 205,
+      "label": "msg_reward_d_24_13",
+      "flags": 0,
+      "text": "Bertarung melawanku itu kenangan pertamamu di\nLumiose, kan?{VAR:BE01}\nNah, ayo kita bernostalgia!{VAR:0114:002C}"
+    },
+    {
+      "index": 206,
+      "label": "msg_reward_d_24_btl12",
+      "flags": 0,
+      "text": "Bukan cuma kamu yang jadi tambah kuat!\nKutunjukkan seberapa bedanya aku dari dulu!{VAR:0114:002C}"
+    },
+    {
+      "index": 207,
+      "label": "msg_reward_d_25_13",
+      "flags": 0,
+      "text": "Saatnya penampilan besar Lady Korrina!{VAR:0114:0192}"
+    },
+    {
+      "index": 208,
+      "label": "msg_reward_d_25_btl12",
+      "flags": 0,
+      "text": "Menjadi Pokémon Trainer artinya benar-benar\nsehati, bebas... dan mengerahkan segalanya!{VAR:0114:0192}"
+    }
+  ]
+}

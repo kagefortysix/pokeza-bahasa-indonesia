@@ -1,0 +1,265 @@
+{
+  "category": "common",
+  "stem": "ryl",
+  "rel_dat_path": "ik_message/dat/English/common/ryl.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "ryl_01_01",
+      "flags": 0,
+      "text": "{VAR:0189:0000}"
+    },
+    {
+      "index": 1,
+      "label": "ryl_01_04",
+      "flags": 0,
+      "text": "Challenger’s Ticket berikutnya dalam"
+    },
+    {
+      "index": 2,
+      "label": "ryl_01_05",
+      "flags": 0,
+      "text": "{VAR:0206:0000,002C} poin"
+    },
+    {
+      "index": 3,
+      "label": "ryl_01_07",
+      "flags": 0,
+      "text": "Battle Zone"
+    },
+    {
+      "index": 4,
+      "label": "ryl_01_08",
+      "flags": 0,
+      "text": "Pertandingan Promosi"
+    },
+    {
+      "index": 5,
+      "label": "ryl_01_09",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 6,
+      "label": "msg_33d590a8a3c50fc7000d3d1f5dcf485d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "ryl_01_15",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 8,
+      "label": "ryl_01_16",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 9,
+      "label": "ryl_01_17",
+      "flags": 0,
+      "text": "Bonus Card"
+    },
+    {
+      "index": 10,
+      "label": "ryl_01_19",
+      "flags": 0,
+      "text": "Buang"
+    },
+    {
+      "index": 11,
+      "label": "ryl_01_20",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 12,
+      "label": "ryl_01_21",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 13,
+      "label": "ryl_01_22",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 14,
+      "label": "ryl_01_23",
+      "flags": 0,
+      "text": "{VAR:0201:0000}:{VAR:0201:0001}"
+    },
+    {
+      "index": 15,
+      "label": "ryl_01_24",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}"
+    },
+    {
+      "index": 16,
+      "label": "ryl_01_25",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 17,
+      "label": "ryl_01_26",
+      "flags": 0,
+      "text": "{VAR:0204:0001,002C}"
+    },
+    {
+      "index": 18,
+      "label": "ryl_01_27",
+      "flags": 0,
+      "text": "{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 19,
+      "label": "ryl_01_28",
+      "flags": 0,
+      "text": "Prize Medal"
+    },
+    {
+      "index": 20,
+      "label": "ryl_01_29",
+      "flags": 0,
+      "text": "Pengali Hadiah Uang"
+    },
+    {
+      "index": 21,
+      "label": "ryl_01_30",
+      "flags": 0,
+      "text": "×{VAR:0201:0000}.{VAR:0200:0001}"
+    },
+    {
+      "index": 22,
+      "label": "ryl_01_31",
+      "flags": 0,
+      "text": "Ganti Foto"
+    },
+    {
+      "index": 23,
+      "label": "ryl_02_01",
+      "flags": 4,
+      "text": "Kumpulkan Ticket Point agar kamu dapat tiket\nuntuk ikut pertandingan promosi berikutnya"
+    },
+    {
+      "index": 24,
+      "label": "ryl_02_02",
+      "flags": 0,
+      "text": "Harap tunggu hingga Battle Zone berikutnya\naktif saat matahari terbenam."
+    },
+    {
+      "index": 25,
+      "label": "ryl_02_03",
+      "flags": 0,
+      "text": "Kumpulkan tiket hingga lawan untuk\npertandingan promosimu berikutnya ditentukan."
+    },
+    {
+      "index": 26,
+      "label": "ryl_02_04",
+      "flags": 0,
+      "text": "Kamu berhasil mendapatkan tiket!\nHarap tunggu hingga lawan berikutnya ditentukan."
+    },
+    {
+      "index": 27,
+      "label": "ryl_02_05",
+      "flags": 0,
+      "text": "Kamu berhasil mendapatkan tiket!\nSaatnya pertandingan promosi!"
+    },
+    {
+      "index": 28,
+      "label": "ryl_02_06",
+      "flags": 0,
+      "text": "Kamu telah mencapai Royale Rank tertinggi.\nKamulah Trainer terkuat."
+    },
+    {
+      "index": 29,
+      "label": "ryl_02_07",
+      "flags": 0,
+      "text": "Kamu mendapatkan Challenger’s Ticket berikutnya!"
+    },
+    {
+      "index": 30,
+      "label": "ryl_03_01",
+      "flags": 0,
+      "text": "Ambil foto baru"
+    },
+    {
+      "index": 31,
+      "label": "ryl_03_03",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 32,
+      "label": "ryl_04_01",
+      "flags": 0,
+      "text": "Mau ambil ulang foto profil\nZ-A Royale milikmu?"
+    },
+    {
+      "index": 33,
+      "label": "ryl_04_02",
+      "flags": 4,
+      "text": "Pakai foto ini sebagai foto profil barumu?"
+    },
+    {
+      "index": 34,
+      "label": "ryl_04_03",
+      "flags": 0,
+      "text": "Foto profilmu sudah diperbarui!"
+    },
+    {
+      "index": 35,
+      "label": "ryl_04_05",
+      "flags": 0,
+      "text": "Foto profil kembali ke foto bawaan."
+    },
+    {
+      "index": 36,
+      "label": "msg_1c3ad1d52dafb98c6cb1bab24d0b894d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "ryl_06_01",
+      "flags": 0,
+      "text": "Pertandingan Hadiah"
+    },
+    {
+      "index": 38,
+      "label": "ryl_06_02",
+      "flags": 0,
+      "text": "???"
+    },
+    {
+      "index": 39,
+      "label": "ryl_06_03",
+      "flags": 0,
+      "text": "Kemenangan Pertandingan Hadiah:"
+    },
+    {
+      "index": 40,
+      "label": "ryl_06_04",
+      "flags": 0,
+      "text": "{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 41,
+      "label": "ryl_07_01",
+      "flags": 0,
+      "text": "Rank maksimal tercapai."
+    },
+    {
+      "index": 42,
+      "label": "ryl_07_02",
+      "flags": 0,
+      "text": "Harap tunggu hingga Battle Zone berikutnya aktif."
+    }
+  ]
+}

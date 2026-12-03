@@ -1,0 +1,385 @@
+{
+  "category": "sk",
+  "stem": "sub_171",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_171.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_171_001_talk_01",
+      "flags": 0,
+      "text": "Halo, {VAR:0100:0000}!{VAR:0114:0011}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_171_001_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}? Jadi kamu\nrivalnya Ivor-sensei!{VAR:0114:01C8}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_171_001_talk_03",
+      "flags": 0,
+      "text": "Kami sudah dengar banyak tentangmu.{VAR:0114:01C9}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_171_001_talk_04",
+      "flags": 4,
+      "text": "Aku Lence—penggemar setia Pokémon\nbernama Throh. Senang bertemu denganmu.{VAR:0114:01C9}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_171_001_talk_05",
+      "flags": 0,
+      "text": "Hmph! Main serobot memperkenalkan diri\npadahal aku yang duluan bicara dengan\ndia, ya?{VAR:BE01}\nLicik sekali, persis seperti kelakuan\npenggemar Throh!{VAR:0114:01C8}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_171_001_talk_06",
+      "flags": 4,
+      "text": "Aku Freppe, pengikut abadi Pokémon\nbernama Sawk!{VAR:0114:01C8}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_171_001_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu datang di saat yang cukup seru,\n{VAR:0100:0000}. Biar kujelaskan.{VAR:0114:0011}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_171_001_talk_08",
+      "flags": 0,
+      "text": "Mereka berdua ini penggemar berat Sawk\ndan Throh.{VAR:0114:0011}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_171_001_talk_09",
+      "flags": 4,
+      "text": "Masing-masing yakin Pokémon mereka lebih\nkuat, jadi mereka ingin membuktikannya\nlewat pertandingan antar tim.{VAR:0114:0011}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_171_001_talk_10",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}\nAku punya tim berisi empat Throh, tapi\nbutuh satu lagi.{VAR:BE01}\nMaukah kamu melengkapi barisan kami\ndengan Throh milikmu, {VAR:0100:0000}?\nKamu boleh jadi kapten di laga final!{VAR:0114:01C9}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_171_001_talk_11",
+      "flags": 0,
+      "text": "Tuh kan, mencuri panggungku lagi!\nDasar penggemar Throh yang licik!{VAR:0114:01C8}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_171_001_talk_12",
+      "flags": 4,
+      "text": "Aku juga sedang mencari Sawk kelima,\ntahu!{VAR:0114:01C8}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_171_001_talk_13",
+      "flags": 0,
+      "text": "Sudahlah, kalian berdua—tenang dulu.{VAR:0114:0011}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_171_001_talk_14",
+      "flags": 0,
+      "text": "Bagaimana, {VAR:0100:0000}?{VAR:BE01}\nApa kamu tertarik mendukung salah satu\ndari mereka berdua?{VAR:0114:0011}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_171_001_talk_15",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tolong pinjamkan kekuatanmu untuk\nSawk Squad, {VAR:0100:0000}!{VAR:0114:01C8}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_171_001_talk_16",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Berikan dukunganmu untuk Throh Throng,\n{VAR:0100:0000}!{VAR:0114:01C9}"
+    },
+    {
+      "index": 16,
+      "label": "msg_9cdffb7008172c2cbf9a98b43ae0427a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_171_010_talk_01",
+      "flags": 0,
+      "text": "Untuk memilih tim, bicara lagi denganku\ndengan hanya membawa satu Sawk atau satu\nThroh saja di dalam party.{VAR:0114:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_171_010_talk_02",
+      "flags": 4,
+      "text": "Wah, kamu membawa Sawk. Berarti kamu\nakan bergabung dengan Sawk Squad?{VAR:0114:0011}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_171_010_talk_03",
+      "flags": 4,
+      "text": "Wah, kamu membawa Throh. Berarti kamu\nakan bergabung dengan Throh Throng?{VAR:0114:0011}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_171_010_select_01",
+      "flags": 0,
+      "text": "Ya, masukkan aku!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_171_010_select_02",
+      "flags": 0,
+      "text": "Sebentar..."
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_171_010_talk_04",
+      "flags": 4,
+      "text": "Tentu! Pikirkan baik-baik kubu mana yang\ningin kamu bela.{VAR:0114:0011}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_171_010_talk_05",
+      "flags": 0,
+      "text": "Selamat atas bertambahnya anggota\nSawk Squad, Freppe.{VAR:0114:0011}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_171_010_talk_06",
+      "flags": 4,
+      "text": "Kemenangan kami sudah pasti!{VAR:0114:01C8}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_171_010_talk_07",
+      "flags": 0,
+      "text": "Selamat atas bertambahnya anggota\nThroh Throng, Lence.{VAR:0114:0011}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_171_010_talk_08",
+      "flags": 0,
+      "text": "Terima kasih sudah memilih Throh Throng!\nSuatu kehormatan besar bisa merekrutmu!{VAR:0114:01C9}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_171_010_talk_09",
+      "flags": 0,
+      "text": "Kalau begitu, saatnya pertandingan kita\ndimulai.{VAR:0114:0011}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_171_010_talk_10",
+      "flags": 4,
+      "text": "Izinkan aku mendapat kehormatan sebagai\nsaksi sekaligus wasit!{VAR:0114:0011}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_171_010_talk_11",
+      "flags": 0,
+      "text": "Mari pastikan kita semua paham aturannya.{VAR:BE01}\nAkan ada lima ronde, dengan kapten tim\nmemimpin ronde terakhir. Tim yang paling{VAR:BE00}\nbanyak menang akan keluar sebagai juara.{VAR:0114:0011}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_171_010_talk_12",
+      "flags": 0,
+      "text": "Sekarang, mulai!{VAR:0114:0011}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_171_010_talk_13",
+      "flags": 4,
+      "text": "Kontestan pertama kita: Sawk si Angin\nCepat dan Throh si Langkah Kilat!{VAR:0114:0011}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_171_010_talk_14",
+      "flags": 4,
+      "text": "Ippon!{VAR:0114:0011}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_171_010_talk_15",
+      "flags": 0,
+      "text": "Sawk si Angin Cepat menang!{VAR:0114:0011}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_171_010_talk_16",
+      "flags": 4,
+      "text": "Laga kedua kita: Sawk si Ombak Bergelora\nmelawan Throh si Berkobar!{VAR:0114:0011}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_171_010_talk_17",
+      "flags": 0,
+      "text": "Dua waza-ari!{VAR:0114:0011}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_171_010_talk_18",
+      "flags": 0,
+      "text": "Throh si Pembara keluar sebagai pemenang!{VAR:0114:0011}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_171_010_talk_19",
+      "flags": 0,
+      "text": "Laga ketiga: Sawk si Tak Tergoyahkan\nmelawan Throh Jurus Kaki!{VAR:0114:0011}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_171_010_talk_20",
+      "flags": 0,
+      "text": "Waza-ari!{VAR:0114:0011}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_171_010_talk_21",
+      "flags": 0,
+      "text": "Pemenangnya adalah Throh Jurus Kaki!\nPasukan Throh unggul dua banding satu.{VAR:0114:0011}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_171_010_talk_22",
+      "flags": 4,
+      "text": "Laga keempat mempertemukan Sawk Pukulan\nBrutal vs Throh Gerak Kaki Indah!{VAR:0114:0011}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_171_010_talk_23",
+      "flags": 4,
+      "text": "Ippon!{VAR:0114:0011}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_171_010_talk_24",
+      "flags": 0,
+      "text": "Sawk Pukulan Brutal merebut kemenangan!\nSkor kini imbang dua sama.{VAR:0114:0011}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_171_010_talk_25",
+      "flags": 4,
+      "text": "Saatnya menentukan pemenang. Para kapten,\nsilakan ambil posisi bersama Pokémon kalian.{VAR:0114:0011}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_171_010_talk_26",
+      "flags": 0,
+      "text": "Inilah laga penentuan! Sawk Peserta Dadakan\nmelawan Throh Iblis Merah.{VAR:0114:0011}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_171_010_talk_27",
+      "flags": 0,
+      "text": "Inilah laga penentuan! Sawk Iblis Biru\nmelawan Throh Peserta Dadakan.{VAR:0114:0011}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_171_010_talk_28",
+      "flags": 0,
+      "text": "Bertarung!{VAR:0114:0011}"
+    },
+    {
+      "index": 47,
+      "label": "msg_fe1e4a19dc7eaad2de9ea23e67fa81de",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_171_020_talk_01",
+      "flags": 4,
+      "text": "Ippon!!!{VAR:0114:0011}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_171_020_talk_02",
+      "flags": 0,
+      "text": "Pemenangnya adalah Skuad Sawk dan kapten\ntim mereka, {VAR:0100:0000}!{VAR:0114:0011}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_171_020_talk_03",
+      "flags": 0,
+      "text": "Kamu berhasil! Bersama-sama, kita sudah\nmembuktikan kejayaan Sawk!{VAR:0114:01C8}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_171_020_talk_04",
+      "flags": 0,
+      "text": "Pertarunganmu sungguh mengagumkan.{VAR:0114:01C9}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_171_020_talk_05",
+      "flags": 0,
+      "text": "Terima kasih—tapi kemenangan ini sejatinya\nmilik {VAR:0100:0000}.{VAR:BE01}\nJujur, pertandingan tadi bikin aku makin\nkagum pada Throh. Kuharap kamu mau ngajarin{VAR:BE00}\nlebih banyak soal hal keren darinya!{VAR:0114:01C8}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_171_020_talk_06",
+      "flags": 0,
+      "text": "Pemenangnya adalah Pasukan Throh dan\nkapten tim mereka, {VAR:0100:0000}!{VAR:0114:0011}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_171_020_talk_07",
+      "flags": 0,
+      "text": "Kamu berhasil! Ini kemenangan bagi semua\nThroh!{VAR:0114:01C9}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_171_020_talk_08",
+      "flags": 0,
+      "text": "Pertarunganmu luar biasa. Bantingan Throh\nmemang selalu sangat memukau.{VAR:0114:01C8}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_171_020_talk_09",
+      "flags": 0,
+      "text": "Terima kasih—tapi kami takkan bisa menang\ntanpa bantuan {VAR:0100:0000}.{VAR:BE01}\nSungguh, laga kita tadi bikin aku makin\nkagum pada Sawk. Semoga kamu mau ngajarin{VAR:BE00}\nlebih banyak soal kehebatannya!{VAR:0114:01C9}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_171_020_talk_10",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Memuji lawan meski kalah adalah sikap\nsportif yang luar biasa!{VAR:BE01}\nHari ini kita telah mewujudkan jiwa bela\ndiri sejati. Terima kasih atas bantuanmu,\n{VAR:0100:0000}!{VAR:0114:0011}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_171_020_talk_11",
+      "flags": 0,
+      "text": "Target Skuad Sawk berikutnya adalah merekrut\n{VAR:0100:0000} sebagai anggota tetap!{VAR:0114:01C8}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_171_020_talk_12",
+      "flags": 4,
+      "text": "Dan Pasukan Throh akan menyiapkan kursi\nkapten tim permanen untuk {VAR:0100:0000}!{VAR:0114:01C9}"
+    },
+    {
+      "index": 60,
+      "label": "msg_a71c7c13b0742393505ce03fd0432d87",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_171_255_talk_01",
+      "flags": 0,
+      "text": "Target Skuad Sawk berikutnya adalah merekrut\n{VAR:0100:0000} sebagai anggota tetap!{VAR:0114:01C8}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_171_255_talk_02",
+      "flags": 0,
+      "text": "Pasukan Throh akan menyiapkan posisi\nkapten tim permanen untuk {VAR:0100:0000}!{VAR:0114:01C9}"
+    }
+  ]
+}

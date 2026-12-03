@@ -1,0 +1,163 @@
+{
+  "category": "script",
+  "stem": "sub_086",
+  "rel_dat_path": "ik_message/dat/English/script/sub_086.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_22486ffb9d3f7214f60132bd9b24fbc4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_086_001_talk_01",
+      "flags": 0,
+      "text": "Hai! Aku desainer lensa kontak warna! Mungkin\nkamu pernah pakai salah satu desainku?{VAR:0114:0173}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_086_001_talk_02",
+      "flags": 4,
+      "text": "Aku butuh sedikit lagi inspirasi mega, seperti\nwaktu kamu tunjukkan Mega Camerupt dulu.{VAR:0114:0173}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_086_001_talk_03",
+      "flags": 0,
+      "text": "Nah, lensa kontak warna kan buat apa? Buat mata!\nJadi aku tertarik banget lihat Pokémon dengan{VAR:BE00}\nmata yang besar...{VAR:0114:0173}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_086_001_talk_04",
+      "flags": 0,
+      "text": "SABLEYE!{VAR:0114:0173}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_086_001_talk_05",
+      "flags": 4,
+      "text": "Khususnya, aku mau lihat matanya. Kilaunya pasti\nmemberiku inspirasi yang berkilauan.{VAR:0114:0173}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_086_001_talk_06",
+      "flags": 4,
+      "text": "Jadi aku mau minta tolong... Maukah kamu\ntunjukkan Mega Sableye dalam pertarungan?{VAR:0114:0173}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_086_001_talk_07",
+      "flags": 4,
+      "text": "Kalau kamu butuh Mega Stone milik Sableye,\ncoba saja mampir ke Quasartico.{VAR:0114:0173}"
+    },
+    {
+      "index": 8,
+      "label": "msg_c9de36a621c7093d5d217633519f6011",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_086_002_talk_01",
+      "flags": 4,
+      "text": "Aku mau kamu bertarung denganku dan tunjukkan\nMega Sableye!{VAR:BE01}\nKamu harus bawa Sableye yang memegang Mega\nStone-nya di timmu untuk itu.{VAR:0114:0173}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_086_002_talk_02",
+      "flags": 4,
+      "text": "Aku mau kamu bertarung denganku dan tunjukkan\nMega Sableye!{VAR:BE01}\nKamu harus membiarkan Sableye-mu memegang\nMega Stone-nya untuk itu.{VAR:0114:0173}"
+    },
+    {
+      "index": 11,
+      "label": "msg_b55062ec8de0345fcf06ded9faf8a156",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_086_010_talk_01",
+      "flags": 0,
+      "text": "Tunjukkan Mega Sableye di pertarungan kita!{VAR:0114:0173}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_086_010_select_01",
+      "flags": 0,
+      "text": "Boleh banget!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_086_010_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_086_010_talk_02",
+      "flags": 0,
+      "text": "Tolong ya! Aku butuh inspirasi untuk bikin lensa\nkontak warna baru yang segar buat semua orang!{VAR:0114:0173}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_086_010_talk_03",
+      "flags": 0,
+      "text": "Mega Sableye-mu pasti bakal memberiku kilauan\nyang kubutuhkan untuk bikin lensa kontak baru!{VAR:0114:0173}"
+    },
+    {
+      "index": 17,
+      "label": "msg_d85188708d629cb60b6cf1e204506944",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_086_011_talk_01",
+      "flags": 0,
+      "text": "Percuma kita bertarung kalau kamu tak tunjukkan\nMega Sableye! Kita harus coba lagi!{VAR:0114:0173}"
+    },
+    {
+      "index": 19,
+      "label": "msg_480006ce75376da89b7315c9cf92823d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_086_020_talk_01",
+      "flags": 0,
+      "text": "Kamu lihat mata berbintang milik Sableye itu?!{VAR:0114:0173}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_086_020_talk_02",
+      "flags": 4,
+      "text": "Dan kontras tubuhnya, bagai kehampaan hitam...\nCocok sekali untuk Pokémon Kegelapan!{VAR:0114:0173}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_086_020_talk_03",
+      "flags": 4,
+      "text": "Aku siap menghadirkan pengalaman baru bagi tiap\npenggemar lensa kontak warna di Lumiose!{VAR:0114:0173}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_086_020_sys_01",
+      "flags": 0,
+      "text": "Kamu menerima lensa kontak warna desain baru:\n“mata berbintang” dan “kehampaan hitam”!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_086_020_talk_04",
+      "flags": 4,
+      "text": "Kurasa petualangan Mega Mata-volusiku belum\nberakhir sampai di sini...{VAR:0114:0173}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_086_020_talk_05",
+      "flags": 4,
+      "text": "Pasti kalau aku lihat lebih banyak Mega Evolution,\nideku bakal makin banyak lagi!{VAR:BE01}\nKamu juga bisa ganti lensa kontak warnamu sendiri\ndari menu utama kapan saja!{VAR:BE01}\nCukup tekan {ICON:Minus} untuk “Outfit & Looks”, lalu {ICON:ZR}\nuntuk semua cara mengubah penampilanmu!{VAR:0114:0173}"
+    }
+  ]
+}

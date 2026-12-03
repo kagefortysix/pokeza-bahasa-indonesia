@@ -1,0 +1,133 @@
+{
+  "category": "common",
+  "stem": "ryl_bonus",
+  "rel_dat_path": "ik_message/dat/English/common/ryl_bonus.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "ryl_bonus_02_00",
+      "flags": 0,
+      "text": "{VAR:0201:0000}/{VAR:0201:0001}"
+    },
+    {
+      "index": 1,
+      "label": "msg_d066b5e90993ec51b10b15e306c669b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "ryl_m_title_01_01",
+      "flags": 0,
+      "text": "Menyelinap dan mulai pertarungan\nsebelum lawan melihatmu!"
+    },
+    {
+      "index": 3,
+      "label": "ryl_m_title_01_02",
+      "flags": 0,
+      "text": "Menyelinap dan mulai pertarungan\ndengan jurus tipe {VAR:0103:0000}!"
+    },
+    {
+      "index": 4,
+      "label": "ryl_m_title_01_03",
+      "flags": 4,
+      "text": "Langsung tumbangkan lawan yang lengah\ndengan serangan pertamamu!"
+    },
+    {
+      "index": 5,
+      "label": "ryl_m_title_02_01",
+      "flags": 4,
+      "text": "Pakai jurus yang sangat efektif!\nJenis apa pun boleh!"
+    },
+    {
+      "index": 6,
+      "label": "ryl_m_title_04_01",
+      "flags": 0,
+      "text": "Serang lawan dengan jurus tipe\n{VAR:0103:0000}!"
+    },
+    {
+      "index": 7,
+      "label": "ryl_m_title_04_02",
+      "flags": 0,
+      "text": "Lakukan serangan sangat efektif\ndengan jurus tipe {VAR:0103:0000}!"
+    },
+    {
+      "index": 8,
+      "label": "ryl_m_title_04_04",
+      "flags": 0,
+      "text": "Tumbangkan lawan menggunakan\njurus tipe {VAR:0103:0000}!"
+    },
+    {
+      "index": 9,
+      "label": "ryl_m_title_11_01",
+      "flags": 0,
+      "text": "Buat Pokémon lawan lumpuh!"
+    },
+    {
+      "index": 10,
+      "label": "ryl_m_title_11_02",
+      "flags": 0,
+      "text": "Buat Pokémon lawan\nmengantuk!"
+    },
+    {
+      "index": 11,
+      "label": "ryl_m_title_11_03",
+      "flags": 0,
+      "text": "Buat Pokémon lawan membeku!"
+    },
+    {
+      "index": 12,
+      "label": "ryl_m_title_11_04",
+      "flags": 0,
+      "text": "Buat Pokémon lawan terbakar!"
+    },
+    {
+      "index": 13,
+      "label": "ryl_m_title_11_05",
+      "flags": 0,
+      "text": "Buat Pokémon lawan keracunan!"
+    },
+    {
+      "index": 14,
+      "label": "ryl_m_title_12_01",
+      "flags": 0,
+      "text": "Buat Pokémon lawan bingung!"
+    },
+    {
+      "index": 15,
+      "label": "ryl_m_title_13_01",
+      "flags": 0,
+      "text": "Serang lawan dengan Pokémon\nyang sudah Mega Evolve!"
+    },
+    {
+      "index": 16,
+      "label": "ryl_m_title_13_02",
+      "flags": 0,
+      "text": "Tumbangkan lawan dengan Pokémon\nyang sudah Mega Evolve!"
+    },
+    {
+      "index": 17,
+      "label": "ryl_m_title_14_01",
+      "flags": 4,
+      "text": "Lancarkan Plus Move ke\nlawanmu!"
+    },
+    {
+      "index": 18,
+      "label": "ryl_m_title_14_02",
+      "flags": 0,
+      "text": "Berikan damage sangat efektif\ndengan Plus Move!"
+    },
+    {
+      "index": 19,
+      "label": "ryl_m_title_14_03",
+      "flags": 0,
+      "text": "Tumbangkan Pokémon lawan\ndengan Plus Move!"
+    },
+    {
+      "index": 20,
+      "label": "ryl_m_title_15_01",
+      "flags": 0,
+      "text": "Kalahkan Trainer yang rank-nya\nlebih tinggi darimu!"
+    }
+  ]
+}

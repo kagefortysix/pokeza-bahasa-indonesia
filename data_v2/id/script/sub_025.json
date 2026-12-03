@@ -1,0 +1,247 @@
+{
+  "category": "script",
+  "stem": "sub_025",
+  "rel_dat_path": "ik_message/dat/English/script/sub_025.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_653fcf9e378b6bc2707173f9ba3d8be0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_025_001_talk_01",
+      "flags": 0,
+      "text": "Sudah berapa kali kubilang? Tak ada Pokémon\nyang lebih kuat dari Arbok punyaku, ngerti!{VAR:0114:001B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_025_001_talk_03",
+      "flags": 0,
+      "text": "Cih! Yang seram cuma pola konyol di perutnya!\nGlalie sejuta kali lebih sangar!{VAR:0114:001C}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_025_001_talk_04",
+      "flags": 0,
+      "text": "Hah? Apa lihat-lihat?!{VAR:0114:001B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_025_001_talk_05",
+      "flags": 4,
+      "text": "Pas banget, kamu bantu kami selesaikan ini!{VAR:0114:001C}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_025_001_talk_06",
+      "flags": 4,
+      "text": "Kamu tinggal bertarung melawan kami.\nGampang, kan?{VAR:0114:001C}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_025_001_talk_07",
+      "flags": 0,
+      "text": "Pertama, satu Pokémon milikmu melawan Arbok\npunyaku, satu lawan satu.{VAR:0114:001B}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_025_001_talk_08",
+      "flags": 0,
+      "text": "Lalu, sama dengannya. Satu Pokémon milikmu\nmelawan Glalie miliknya.{VAR:0114:001B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_025_001_talk_09",
+      "flags": 4,
+      "text": "Sudah diputuskan! Kami akan buktikan Pokémon\nsiapa yang terkuat—lewat bertarung denganmu!{VAR:0114:001C}"
+    },
+    {
+      "index": 9,
+      "label": "msg_582cff1302191197752588ef2b94dc66",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_025_010_talk_01",
+      "flags": 0,
+      "text": "Kamu melawanku duluan! Satu lawan satu\ndengan Arbok punyaku!{VAR:0114:001B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_025_010_select_01",
+      "flags": 4,
+      "text": "Aku pasti menang"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_025_010_select_02",
+      "flags": 4,
+      "text": "Aku belum siap"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_025_010_talk_02",
+      "flags": 0,
+      "text": "Ayo cepat! Pakai Pokémon mana saja yang kamu\nmau dan hadapi aku!{VAR:0114:001B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_025_010_talk_03",
+      "flags": 0,
+      "text": "Tunggu, aku cuma bawa Arbok! Aturannya kamu\njuga harus bertarung pakai satu Pokémon saja.{VAR:0114:001B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_025_010_talk_04",
+      "flags": 0,
+      "text": "Cepat kalah sana!{VAR:0114:001B}"
+    },
+    {
+      "index": 16,
+      "label": "msg_33a54fc182093d891765e0ce4013e86e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_025_011_talk_01",
+      "flags": 0,
+      "text": "Hajar pecundang ini habis-habisan!{VAR:0114:001C}"
+    },
+    {
+      "index": 18,
+      "label": "msg_e73e51b5f6a50f845051ada7ea912305",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_025_020_talk_01",
+      "flags": 0,
+      "text": "Arbok punyaku... kalah...{VAR:0114:001B}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_025_020_talk_02",
+      "flags": 0,
+      "text": "Bahahaha! Siapa sangka, ya? Berarti Glalie\npunyaku memang yang paling kuat!{VAR:0114:001C}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_025_020_talk_05",
+      "flags": 0,
+      "text": "Sekarang giliran Pokémon milikmu dan Glalie\npunyaku bertarung satu lawan satu!{VAR:0114:001C}"
+    },
+    {
+      "index": 22,
+      "label": "msg_0e8c4d295aae68ef2da130564c1d4995",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_025_030_talk_01",
+      "flags": 0,
+      "text": "Berikutnya kamu lawan aku dan Glalie!\nSatu lawan satu, tentunya.{VAR:0114:001C}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_025_030_select_01",
+      "flags": 0,
+      "text": "Bakal menang lagi"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_025_030_select_02",
+      "flags": 4,
+      "text": "Masih perlu persiapan"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_025_030_talk_02",
+      "flags": 0,
+      "text": "Oh ya? Berarti aku anggap saja Glalie\npunyaku yang paling kuat.{VAR:0114:001C}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_025_030_talk_03",
+      "flags": 0,
+      "text": "Bagian mana dari “satu lawan satu” yang\ntidak kamu mengerti?{VAR:0114:001C}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_025_030_talk_04",
+      "flags": 0,
+      "text": "Kamu tak punya peluang!{VAR:0114:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_c579e19c35ac406b0dff9315642f8f15",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_025_031_talk_01",
+      "flags": 0,
+      "text": "Sial... Si... siapa sebenarnya kamu ini?{VAR:0114:001B}"
+    },
+    {
+      "index": 31,
+      "label": "msg_5a14bbcbd84e5dfa17a890dec1bda926",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_025_040_talk_01",
+      "flags": 4,
+      "text": "Tak kusangka... Bahkan Glalie punyaku kalah\nbegitu saja...{VAR:0114:001C}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_025_040_talk_02",
+      "flags": 0,
+      "text": "Bagus sekali! Kita berdua malah babak belur!{VAR:0114:001B}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_025_040_talk_03",
+      "flags": 0,
+      "text": "Artinya cuma satu... Arbok punyaku bukan\nyang terkuat, Glalie punyamu juga bukan.{VAR:0114:001B}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_025_040_talk_10",
+      "flags": 0,
+      "text": "Benar! Yang terkuat adalah partner anak ini,\n{VAR:0101:0002}!{VAR:0114:001C}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_025_040_talk_06",
+      "flags": 0,
+      "text": "Kita cuma Magikarp besar di kolam kecil...{VAR:0114:001B}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_025_040_talk_07",
+      "flags": 4,
+      "text": "Tapi sekarang aku tahu apa tujuanku—berkat\nkamu, Nak!{VAR:0114:001C}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_025_040_talk_08",
+      "flags": 0,
+      "text": "Betul! Dan aku bakal berlatih lebih keras\nbiar pecundang ini dan Glalie-nya tertinggal!{VAR:0114:001B}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_025_040_talk_09",
+      "flags": 4,
+      "text": "Mana mau aku kalah darimu! Ayo terus\nbertarung biar tahu siapa yang lebih hebat!{VAR:0114:001C}"
+    }
+  ]
+}

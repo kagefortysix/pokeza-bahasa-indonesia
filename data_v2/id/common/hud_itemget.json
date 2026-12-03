@@ -1,0 +1,31 @@
+{
+  "category": "common",
+  "stem": "hud_itemget",
+  "rel_dat_path": "ik_message/dat/English/common/hud_itemget.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_itemget_01_01",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 1,
+      "label": "hud_itemget_01_02",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 2,
+      "label": "hud_itemget_01_03",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 3,
+      "label": "hud_itemget_02_01",
+      "flags": 0,
+      "text": "Medali Hadiah"
+    }
+  ]
+}

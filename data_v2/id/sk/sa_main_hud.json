@@ -1,0 +1,301 @@
+{
+  "category": "sk",
+  "stem": "sa_main_hud",
+  "rel_dat_path": "ik_message/dat/English/sk/sa_main_hud.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_sa_main_002100_hud_00",
+      "flags": 0,
+      "text": "Kita harus cepat menemukan\nAnsha, kasihan dia!"
+    },
+    {
+      "index": 1,
+      "label": "msg_sa_main_002100_hud_01",
+      "flags": 0,
+      "text": "Menurutmu tempat ini mirip\nbanget sama Lumiose, kan?"
+    },
+    {
+      "index": 2,
+      "label": "msg_sa_main_002100_hud_02_f",
+      "flags": 4,
+      "text": "Aduh, aku nggak paham... Kok kita\nbisa ADA di tempat seperti ini?"
+    },
+    {
+      "index": 3,
+      "label": "msg_sa_main_002100_hud_02_m",
+      "flags": 0,
+      "text": "Kalian juga ngerasa aneh kan kita\nbisa ADA di tempat seperti ini?"
+    },
+    {
+      "index": 4,
+      "label": "msg_sa_main_002100_hud_03",
+      "flags": 4,
+      "text": "Semoga Ansha baik-baik saja,\ndi mana pun dia berada..."
+    },
+    {
+      "index": 5,
+      "label": "msg_sa_main_002100_hud_04",
+      "flags": 4,
+      "text": "Duh, Ansha...\nKamu di mana?"
+    },
+    {
+      "index": 6,
+      "label": "msg_sa_main_002100_hud_05",
+      "flags": 4,
+      "text": "Aku nggak lihat siapa-siapa\ndi sini, apalagi Ansha..."
+    },
+    {
+      "index": 7,
+      "label": "msg_sa_main_002100_hud_06",
+      "flags": 0,
+      "text": "Dia nggak ada di sini juga..."
+    },
+    {
+      "index": 8,
+      "label": "msg_b43fbff3654cd5b929bc6b4bdcb02039",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_sa_main_061000_hud_01_f",
+      "flags": 0,
+      "text": "Tempat ini agak\nseram juga, ya?"
+    },
+    {
+      "index": 10,
+      "label": "msg_sa_main_061000_hud_01_m",
+      "flags": 0,
+      "text": "Tempat ini bikin\naku merinding..."
+    },
+    {
+      "index": 11,
+      "label": "msg_sa_main_061000_hud_02",
+      "flags": 4,
+      "text": "Nggak nyangka malam ini\nbisa segelap ini!"
+    },
+    {
+      "index": 12,
+      "label": "msg_sa_main_061000_hud_03_f",
+      "flags": 0,
+      "text": "Darkrai... Sebenarnya dia\nPokémon macam apa sih?"
+    },
+    {
+      "index": 13,
+      "label": "msg_sa_main_061000_hud_03_m",
+      "flags": 0,
+      "text": "Darkrai... Sebenarnya dia\nPokémon macam apa sih?"
+    },
+    {
+      "index": 14,
+      "label": "msg_sa_main_061000_hud_04",
+      "flags": 0,
+      "text": "Si... siapa di sana?"
+    },
+    {
+      "index": 15,
+      "label": "msg_0858bc0c442cd48c4d94e8befeae9940",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_sa_main_012000_hud_01",
+      "flags": 0,
+      "text": "Kita sebaiknya balik ke\nHotel Z buat stok donat lagi!"
+    },
+    {
+      "index": 17,
+      "label": "msg_cdf39a514a372486818f855de4265007",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_sa_main_013000_hud_01",
+      "flags": 0,
+      "text": "Siapkan donat yang\nenak banget, ya!"
+    },
+    {
+      "index": 19,
+      "label": "msg_797e08deeedb9f6c253b6a001930371c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_sa_main_022000_hud_01",
+      "flags": 0,
+      "text": "Cek tiap distorsi sebelum\nmasuk. Lebih baik siap sedia."
+    },
+    {
+      "index": 21,
+      "label": "msg_7da69633da0534081d73819b06b4c460",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_sa_main_022100_hud_01",
+      "flags": 4,
+      "text": "Aku duluan ke distorsinya.\nBawa donatnya, ya!"
+    },
+    {
+      "index": 23,
+      "label": "msg_1c358eac9b725ce1c91e517d51a49716",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_sa_main_031000_hud_01",
+      "flags": 0,
+      "text": "Kami mengandalkanmu untuk terus\nmelanjutkan survei hyperspace."
+    },
+    {
+      "index": 25,
+      "label": "msg_f783bd0b0fcdf48f22c81bdfa2b125ec",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_sa_main_031200_hud_01_f",
+      "flags": 4,
+      "text": "Aku tunggu di tempat sushi.\nKamu urus kebutuhan donat kita ya!"
+    },
+    {
+      "index": 27,
+      "label": "msg_sa_main_031200_hud_01_m",
+      "flags": 4,
+      "text": "Aku tunggu di tempat sushi.\nKamu urus kebutuhan donat kita ya!"
+    },
+    {
+      "index": 28,
+      "label": "msg_f8acd031c5853229d97552705e6b0a03",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_sa_main_041000_hud_01",
+      "flags": 0,
+      "text": "Tolong lanjutkan surveinya, ya.\nKami mengandalkan usahamu."
+    },
+    {
+      "index": 30,
+      "label": "msg_e2b7d4b550a16c0fa3186d803edee824",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_sa_main_042000_hud_01",
+      "flags": 0,
+      "text": "Minta Ansha bikinin donat\nyang mantap buat kita!"
+    },
+    {
+      "index": 32,
+      "label": "msg_1f615173795baf3b4be5c1135dc4fb7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_sa_main_051000_hud_01",
+      "flags": 0,
+      "text": "Tolong selidiki distorsinya.\nDatanya sangat penting."
+    },
+    {
+      "index": 34,
+      "label": "msg_1da8d97d320258ee64b202b363705c7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_sa_main_051100_hud_01",
+      "flags": 0,
+      "text": "Gorengkan donat yang mantap\nbuat kita, oke?"
+    },
+    {
+      "index": 36,
+      "label": "msg_5c76b24fe2b9fc89f01205593c952139",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_sa_main_060200_hud_01",
+      "flags": 0,
+      "text": "Kerjakan survei hyperspace itu\ndengan benar, ya."
+    },
+    {
+      "index": 38,
+      "label": "msg_ca3926d12fd78d996dba3b7226459522",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_sa_main_060300_hud_01",
+      "flags": 0,
+      "text": "Corbeau lagi menuju ke\nHotel Z. Sebaiknya kamu datang."
+    },
+    {
+      "index": 40,
+      "label": "msg_597301dbf0780e38b9b09f3fce3482b1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_sa_main_0071000_hud_01",
+      "flags": 0,
+      "text": "Kami masih butuh bantuanmu.\nJangan sampai mengecewakan kami."
+    },
+    {
+      "index": 42,
+      "label": "msg_36002ccf5718d4498146bbba9f16d111",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_sa_main_0071300_hud_01",
+      "flags": 0,
+      "text": "Berikutnya Kyogre, ya? Ayo\nketemuan di distorsi safir!"
+    },
+    {
+      "index": 44,
+      "label": "msg_sa_main_0071300_hud_02",
+      "flags": 0,
+      "text": "Berikutnya Groudon, ya? Ayo\nketemuan di distorsi rubi!"
+    },
+    {
+      "index": 45,
+      "label": "msg_bd6f8c2404521e87b3e8b8b08b80da91",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_sa_main_0074000_hud_01",
+      "flags": 0,
+      "text": "Cepat! Semua kumpul di\nHotel Z buat dengar cerita Ansha!"
+    },
+    {
+      "index": 47,
+      "label": "msg_2cb7a0edfc0592e1011853c835de68ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_sa_main_075000_hud_01",
+      "flags": 0,
+      "text": "Corbeau datang ke Hotel Z.\nLagi. Tolong cepat ke sini."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "category": "script",
+  "stem": "sub_006",
+  "rel_dat_path": "ik_message/dat/English/script/sub_006.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_f27e3b76451dd366199be621e40fe7e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_006_001_talk_01",
+      "flags": 0,
+      "text": "Kamu tahu Ekans, si Pokémon Ular yang melata?{VAR:0114:012A}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_006_001_talk_02",
+      "flags": 0,
+      "text": "Batas ekornya di mana ya? Badannya yang panjang,\nekornya yang panjang, atau SEMUANYA badan?{VAR:0114:012A}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_006_001_talk_03",
+      "flags": 0,
+      "text": "Mungkin aku bisa tahu kalau lihat dari dekat!{VAR:0114:012A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_006_001_talk_04",
+      "flags": 0,
+      "text": "Kata ibuku, Pokémon di Wild Zone berbahaya\nkalau didekati...{VAR:0114:012A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_006_001_talk_05",
+      "flags": 0,
+      "text": "Tapi kalau melihat Pokémon punyamu dari dekat,\npasti aman dong, ya kan?{VAR:0114:012A}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_006_001_talk_06",
+      "flags": 4,
+      "text": "Kalau kamu menangkap Ekans, boleh lihat tidak?{VAR:0114:012A}"
+    },
+    {
+      "index": 7,
+      "label": "msg_4890ccb31278aebab2077255d2fbd232",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_006_002_talk_01",
+      "flags": 0,
+      "text": "Hai lagi! Sudah tangkap Ekans? Masukkan ke\nparty-mu dan tunjukkan padaku!{VAR:0114:012A}"
+    },
+    {
+      "index": 9,
+      "label": "msg_eea39d949aa89fee5fca010201276465",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_006_010_talk_01",
+      "flags": 4,
+      "text": "Ya ampun, Ekans! Kamu benar-benar membawanya!\nMakasih banyak ya!{VAR:0114:012A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_006_010_talk_04",
+      "flags": 0,
+      "text": "Hai, Ekans! Boleh aku elus sebentar?{VAR:0114:012A}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_006_010_talk_05",
+      "flags": 0,
+      "text": "Kansss!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_006_010_talk_06",
+      "flags": 4,
+      "text": "Aku pelan-pelan kok...{VAR:0114:012A}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_006_010_talk_07",
+      "flags": 4,
+      "text": "Wah! Ternyata agak lembut juga ya!{VAR:0114:012A}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_006_010_talk_08",
+      "flags": 4,
+      "text": "Oh, sisiknya juga licin banget!{VAR:0114:012A}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_006_010_talk_09",
+      "flags": 0,
+      "text": "Tahu hal nomor satu yang kupelajari soal\nEkans? Dia IMUT BANGET!{VAR:0114:012A}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_006_010_talk_10",
+      "flags": 0,
+      "text": "Kansss! ♪"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_006_010_talk_11",
+      "flags": 4,
+      "text": "Aku senang banget bisa lihat Ekans dari dekat.\nSeru sekali!{VAR:0114:012A}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_006_010_talk_13",
+      "flags": 4,
+      "text": "Suatu hari nanti, aku mau tangkap Ekans sendiri.\nBiar aku bisa belajar lebih banyak tentangnya!{VAR:0114:012A}"
+    },
+    {
+      "index": 20,
+      "label": "msg_8e9bd1209920e2c519dae521af1eb9ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_006_255_talk_01_f",
+      "flags": 4,
+      "text": "Suatu hari nanti, aku mau tangkap Ekans sendiri.\nBiar aku bisa belajar lebih banyak tentangnya!{VAR:0114:012A}"
+    }
+  ]
+}

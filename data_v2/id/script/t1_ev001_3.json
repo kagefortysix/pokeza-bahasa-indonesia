@@ -1,0 +1,139 @@
+{
+  "category": "script",
+  "stem": "t1_ev001_3",
+  "rel_dat_path": "ik_message/dat/English/script/t1_ev001_3.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t1_ev001_3_speech_01",
+      "flags": 0,
+      "text": "Di balik gerbang ini... {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_t1_ev001_3_talk_01",
+      "flags": 0,
+      "text": "Di balik gerbang ini, kehidupan gemilang\npenuh Pokémon menantimu!{VAR:BE01}\nKalau kamu pendatang, siap-siap saja—\npemandangan Lumiose bakal bikin kamu terpukau!"
+    },
+    {
+      "index": 2,
+      "label": "msg_t1_ev001_3_speech_02",
+      "flags": 4,
+      "text": "Aku siap buat pertarungan\nPokémon seru! {ICON:Text_icon1}"
+    },
+    {
+      "index": 3,
+      "label": "msg_t1_ev001_3_talk_02",
+      "flags": 4,
+      "text": "Aku berharap bisa merasakan pertarungan Pokémon\nyang menggugah semangat di Lumiose City!"
+    },
+    {
+      "index": 4,
+      "label": "msg_t1_ev001_3_talk_03",
+      "flags": 0,
+      "text": "Kafe di Lumiose banyak banget. Ayahku bakal\nbutuh sejam sendiri cuma buat milih tempat."
+    },
+    {
+      "index": 5,
+      "label": "msg_t1_ev001_3_talk_04",
+      "flags": 4,
+      "text": "Istirahat sebentar di kafe pasti nikmat\nbanget nih!"
+    },
+    {
+      "index": 6,
+      "label": "msg_t1_ev001_3_talk_05",
+      "flags": 0,
+      "text": "Habis terbang 13 jam di pesawat, wajar saja\nkalau rasanya agak capek..."
+    },
+    {
+      "index": 7,
+      "label": "msg_t1_ev001_3_talk_06",
+      "flags": 4,
+      "text": "Aku nggak sabar pengen lihat Pokémon apa\naja yang bakal kita temui!"
+    },
+    {
+      "index": 8,
+      "label": "msg_t1_ev001_3_talk_07",
+      "flags": 0,
+      "text": "Kamu bisa nemu Pokémon liar bahkan di\ndalam kota ini lho!"
+    },
+    {
+      "index": 9,
+      "label": "msg_t1_ev001_3_speech_08",
+      "flags": 0,
+      "text": "Lumiose City!\nAkhirnya sampai juga! {ICON:Text_icon1}"
+    },
+    {
+      "index": 10,
+      "label": "msg_t1_ev001_3_talk_08",
+      "flags": 0,
+      "text": "Tas travel-mu gede banget. Semoga kamu\nbetah jalan-jalan di Lumiose!"
+    },
+    {
+      "index": 11,
+      "label": "msg_t1_ev001_3_talk_09",
+      "flags": 4,
+      "text": "Kudengar Lumiose banyak berubah akhir-akhir\nini. Aku pengen cari tahu lebih banyak."
+    },
+    {
+      "index": 12,
+      "label": "msg_t1_ev001_3_talk_21",
+      "flags": 0,
+      "text": "Lumiose bukan cuma punya sejarah—tapi juga\nambisi. Mereka selalu coba hal-hal baru di sini!"
+    },
+    {
+      "index": 13,
+      "label": "msg_t1_ev001_3_speech_10",
+      "flags": 4,
+      "text": "Aku tiba, Lumiose!\nSambut aku dengan “bienvenue!” {ICON:Text_icon1}"
+    },
+    {
+      "index": 14,
+      "label": "msg_t1_ev001_3_talk_10",
+      "flags": 4,
+      "text": "Aku bakal nikmatin semua yang ada di Lumiose!\nKota ini bakal senang aku datang!"
+    },
+    {
+      "index": 15,
+      "label": "msg_t1_ev001_3_speech_11",
+      "flags": 0,
+      "text": "Kayaknya taruh tas di hotel dulu,\nlalu jalan-jalan santai ah."
+    },
+    {
+      "index": 16,
+      "label": "msg_t1_ev001_3_speech_12",
+      "flags": 4,
+      "text": "Rasanya benar-benar... khas Kalos! {ICON:Text_icon1}"
+    },
+    {
+      "index": 17,
+      "label": "msg_t1_ev001_3_talk_12",
+      "flags": 0,
+      "text": "Pemandangan dari jendela kereta luar biasa!\nBenar-benar terasa inti dari region Kalos!"
+    },
+    {
+      "index": 18,
+      "label": "msg_t1_ev001_3_talk_13",
+      "flags": 0,
+      "text": "Ternyata bandaranya lebih jauh dari kota\ndaripada yang kita duga, ya?"
+    },
+    {
+      "index": 19,
+      "label": "msg_t1_ev001_3_speech_14",
+      "flags": 4,
+      "text": "Aku bisa jalan-jalan sendirian, kok!\nApalagi bareng Pokémon-ku!"
+    },
+    {
+      "index": 20,
+      "label": "msg_t1_ev001_3_speech_15",
+      "flags": 0,
+      "text": "Guncangan keretanya lembut banget,\nsampai aku langsung tertidur pulas."
+    },
+    {
+      "index": 21,
+      "label": "msg_8a081726f3741a97d80f4c6776947925",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    }
+  ]
+}

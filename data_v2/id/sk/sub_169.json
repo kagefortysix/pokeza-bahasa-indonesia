@@ -1,0 +1,289 @@
+{
+  "category": "sk",
+  "stem": "sub_169",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_169.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_169_01_talk_01",
+      "flags": 0,
+      "text": "Kok bisa dia sekuat itu padahal sikapnya\naneh banget? Aku benar-benar nggak habis pikir.{VAR:0114:0016}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_169_01_talk_02",
+      "flags": 0,
+      "text": "Memang dia punya keunggulan tipe, tapi itu\nnggak menjelaskan kenapa aku selalu kalah...{VAR:0114:0016}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_169_01_talk_03",
+      "flags": 4,
+      "text": "Lagian apa sih “elit”-nya dia? Jelas-jelas\ndia curang pakai Jacinthe Zone segala...{VAR:0114:0016}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_169_01_talk_04",
+      "flags": 0,
+      "text": "Ya ampun, Lebanne!{VAR:0114:0015}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_169_01_talk_05",
+      "flags": 0,
+      "text": "“Sikap aneh”? “Curang”? Apa maksudmu\ndengan kata-kata itu, hm?{VAR:0114:0015}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_169_01_talk_06",
+      "flags": 4,
+      "text": "Eh... Apa?! I-itu yang Anda dengar?{VAR:0114:0016}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_169_01_talk_07",
+      "flags": 0,
+      "text": "Pasti ada yang rusak di Holo Caster\nmilik Nona Jacinthe!{VAR:0114:0016}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_169_01_talk_08",
+      "flags": 4,
+      "text": "Aku cuma memuji “sikap anggun” Nona\ndan bilang kalau Jacinthe Zone milik Nona{VAR:BE00}\nsungguh “cemerlang”!{VAR:0114:0016}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_169_01_talk_09",
+      "flags": 4,
+      "text": "Begitu... Jadi Holo Caster-ku yang salah, ya.{VAR:0114:0015}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_169_01_talk_10",
+      "flags": 0,
+      "text": "Aneh sekali—rasanya tadi aku mendengar\ntuduhan “sikap aneh” dan “curang”.{VAR:0114:0015}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_169_01_talk_11",
+      "flags": 4,
+      "text": "A-aku cuma meluapkan sedikit unek-unek\nyang terpendam, itu saja kok!{VAR:0114:0016}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_169_01_talk_12",
+      "flags": 0,
+      "text": "Pastinya semua itu bisa langsung sembuh\ndengan pertarungan Pokémon yang seru!{VAR:0114:0016}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_169_01_talk_13",
+      "flags": 4,
+      "text": "Begitu rupanya. Tampaknya kamu masih\nperlu dididik lebih lanjut.{VAR:0114:0015}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_169_01_talk_14",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kalau begitu, Lebanne. Ayo bertarung—\nkamu dan hologramku melawan\n{VAR:0100:0000} sayang dan aku.{VAR:0114:0015}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_169_01_talk_17",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Apakah kamu setuju,\n{VAR:0100:0000}?{VAR:0114:0015}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_164_01_select_01",
+      "flags": 0,
+      "text": "Mari kita mulai!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_164_01_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_169_01_talk_15",
+      "flags": 0,
+      "text": "Mana bisa menunda pertarungan semegah\nini, dengan aku sebagai kawan sekaligus\nlawan! Kita harus segera mulai!{VAR:0114:0015}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_169_01_talk_16",
+      "flags": 4,
+      "text": "Hanya kaum elit sepertiku yang bisa\nmemberimu kesempatan bertarung di sisiku\nsekaligus melawanku di saat bersamaan!{VAR:0114:0015}"
+    },
+    {
+      "index": 19,
+      "label": "msg_f707cb41f3bf8130367cf05ed2d1ac3f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_169_10_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Silakan bertarung melawan hologramku,\n{VAR:0100:0000}.{VAR:0114:0015}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_169_10_talk_02",
+      "flags": 4,
+      "text": "Kalau kita bertarung, mungkin Nona\nJacinthe bakal lupa soal masalah tadi!{VAR:0114:0016}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_169_10_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_169_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_169_10_talk_03",
+      "flags": 0,
+      "text": "Menjengkelkan sekali membuatku menunggu...\nKuharap jawaban setujumu segera kudengar!{VAR:0114:0015}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_169_10_talk_04",
+      "flags": 0,
+      "text": "Dengan Lebanne di sisiku, kemenangan sudah\npasti di tangan!{VAR:0114:0015}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_169_10_talk_05",
+      "flags": 4,
+      "text": "Kalau mau membantuku, ayo lawan aku!\nAyo dong!{VAR:0114:0016}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_169_10_talk_06",
+      "flags": 4,
+      "text": "Mantap! Mungkin kalau aku fokus\nmenyerang Nona Jacinthe, kejadian tadi\nbisa dianggap tidak pernah ada...{VAR:0114:0016}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_169_10_talk_07",
+      "flags": 4,
+      "text": "Aku sanggup menghadapi seluruh dunia\nselama ada kamu di timku!{VAR:0114:0015}"
+    },
+    {
+      "index": 29,
+      "label": "msg_8924c98694badb676045bad0057a9bab",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_169_10_btl_01",
+      "flags": 4,
+      "text": "Sudah jadi tanggung jawab kita sebagai\nkaum elit untuk membimbing rakyat, Clefable!{VAR:0114:0015}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_169_10_btl_02",
+      "flags": 0,
+      "text": "Saatnya senjata rahasia kita! Mega Evolve\ndan libas mereka berdua, Dragalge!{VAR:0114:0016}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_169_10_btl_03",
+      "flags": 0,
+      "text": "Bahkan aku sendiri kurang paham bagaimana\nhologramku bisa memakai Mega Evolution!{VAR:0114:0015}"
+    },
+    {
+      "index": 33,
+      "label": "msg_fe1eb7709d0dae61c1ffbc7ad8e23faf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_169_11_talk_01",
+      "flags": 4,
+      "text": "Sesuai dugaan, kemenangan ada di tanganku!{VAR:0114:0015}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_169_11_talk_02",
+      "flags": 0,
+      "text": "Nah, Lebanne. Aku rasa rasa kesalmu\nmungkin berasal dari ketidakpuasan atas{VAR:BE00}\nkeadaanmu saat ini, bukan?{VAR:0114:0015}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_169_11_talk_03",
+      "flags": 0,
+      "text": "Tapi aku benar-benar tak habis pikir\nkenapa berada di dekatku bisa membuatmu\nmerasa semenderita itu.{VAR:0114:0015}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_169_11_talk_04",
+      "flags": 4,
+      "text": "Aku kesal dengan diriku sendiri, Nona\nJacinthe. Aku frustrasi karena tidak\npernah bisa mengalahkanmu...{VAR:0114:0016}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_169_11_talk_05",
+      "flags": 4,
+      "text": "dan rasa frustrasi itu keluar dengan\ncara yang... aneh. Aku harus lebih tekun.{VAR:0114:0016}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_169_11_talk_06",
+      "flags": 4,
+      "text": "Kalau begitu perasaanmu, kurasa kita\nharus berlatih dua kali lebih keras\ndari sebelumnya!{VAR:0114:0015}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_169_11_talk_07",
+      "flags": 0,
+      "text": "Mulai sekarang, kamu bisa berlatih\nmelawanku dan hologramku—dan jadilah\ndua kali lebih kuat!{VAR:0114:0015}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_169_11_talk_08",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}, terimalah ini sebagai\ntanda terima kasihku atas bantuanmu\nhari ini.{VAR:0114:0015}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_169_11_talk_09",
+      "flags": 0,
+      "text": "Kamu menerima pilihan warna tambahan\nuntuk Jacinthe’s Dress!"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_169_11_talk_10",
+      "flags": 4,
+      "text": "Aku sarankan untuk memakai gaya rambutku\njuga agar penampilan ini makin sempurna.{VAR:0114:0015}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_169_11_wait_01",
+      "flags": 0,
+      "text": "Bertarung melawan hologramku sendiri\nmembuatku makin sadar betapa luar\nbiasanya diriku ini.{VAR:0114:0015}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_169_11_wait_02",
+      "flags": 0,
+      "text": "Meski cuma hologram, aku tetaplah aku—\nsatu-satunya yang tiada duanya dan\nsungguh memesona!{VAR:0114:0015}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_169_11_wait_03",
+      "flags": 4,
+      "text": "Aku harus lebih pintar menyimpan\nunek-unekku... Kalau tidak, urusannya\nbisa jadi runyam.{VAR:0114:0016}"
+    }
+  ]
+}

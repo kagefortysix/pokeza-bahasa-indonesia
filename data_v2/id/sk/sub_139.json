@@ -1,0 +1,445 @@
+{
+  "category": "sk",
+  "stem": "sub_139",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_139.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_139_01_talk_01",
+      "flags": 4,
+      "text": "Ah, sang inspirasiku kembali lagi! Terima kasih\nsudah membantuku menulis novel romansa kemarin.{VAR:BE01}\nCeritanya mau difilmkan! Kamu tahu siapa\npemeran utamanya? Brycen dan Sabrina!{VAR:0114:01B5}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_139_01_select_01",
+      "flags": 0,
+      "text": "Tunggu, apa?!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_139_01_select_02",
+      "flags": 0,
+      "text": "Wah, selamat ya!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_139_01_talk_02",
+      "flags": 0,
+      "text": "Untuk kisah berikutnya, aku kepikiran bikin...\nnovel misteri! Aku butuh bantuanmu lagi, nih.{VAR:0114:01B5}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_139_01_talk_03",
+      "flags": 4,
+      "text": "Aku sudah punya gambaran Pokémon yang kubutuhkan.\nBisakah kamu mengumpulkannya untukku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_139_01_talk_04",
+      "flags": 0,
+      "text": "Pertama, kita butuh Pokémon alpha lagi.\nKedua, Pokémon tipe Normal.{VAR:BE01}\nKetiga, harus Pokémon tipe Dark.\nKeempat, harus bisa jurus Teleport...{VAR:BE01}\nDan kelima, wajib Pokémon tipe Fighting.\nBisa tunjukkan semuanya padaku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_139_01_talk_05",
+      "flags": 4,
+      "text": "Aku mengandalkanmu, sumber inspirasiku!{VAR:BE01}\nBawa kelimanya di timmu lalu temui aku, ya?\nAku bisa ulangi daftarnya kapan pun kamu mau.{VAR:0114:01B5}"
+    },
+    {
+      "index": 7,
+      "label": "msg_e3ba45e9a6dc9449a558970a9204de03",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_139_10_talk_01",
+      "flags": 0,
+      "text": "Sudah bawa lima Pokémon khusus yang kubutuhkan\nuntuk novelku berikutnya?{VAR:0114:01B5}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_139_10_select_01",
+      "flags": 4,
+      "text": "Sudah kubawa"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_139_10_select_02",
+      "flags": 0,
+      "text": "Sebutkan lagi daftarnya"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_139_10_select_03",
+      "flags": 0,
+      "text": "Belum lengkap..."
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_139_10_talk_02",
+      "flags": 4,
+      "text": "Kali ini aku minta kamu mengumpulkan lima\nPokémon tertentu untukku.{VAR:0114:01B5}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_139_10_talk_33",
+      "flags": 0,
+      "text": "Pertama, kita butuh Pokémon alpha lagi.{VAR:0114:01B5}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_139_10_talk_34",
+      "flags": 0,
+      "text": "Kedua, harus Pokémon tipe Normal.{VAR:0114:01B5}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_139_10_talk_35",
+      "flags": 0,
+      "text": "Ketiga, harus Pokémon tipe Dark.{VAR:0114:01B5}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_139_10_talk_36",
+      "flags": 0,
+      "text": "Keempat, wajib menguasai jurus Teleport.{VAR:0114:01B5}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_139_10_talk_37",
+      "flags": 4,
+      "text": "Dan kelima, harus Pokémon tipe Fighting.{VAR:0114:01B5}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_139_10_talk_03",
+      "flags": 4,
+      "text": "Kubutuhkan kelimanya demi novel sempurnaku.{VAR:BE01}\nMasukkan ke timmu lalu temui aku, ya?\nAku bisa ulangi daftarnya kapan pun kamu mau.{VAR:0114:01B5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_139_10_talk_04",
+      "flags": 0,
+      "text": "Jumlah Pokémon kamu belum sampai lima!\nKisah menegangkan ini takkan terajut tanpanya!{VAR:0114:01B5}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_139_10_talk_05",
+      "flags": 4,
+      "text": "Setidaknya jumlah Pokémon-mu sudah cukup.\nTapi apakah mereka memenuhi syaratku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_139_10_talk_06",
+      "flags": 0,
+      "text": "Ayo mulai dengan mantap. Mana Pokémon alpha\npilihan kita?{VAR:0114:01B5}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_139_10_select_10",
+      "flags": 0,
+      "text": "{VAR:0102:0002}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_139_10_select_11",
+      "flags": 0,
+      "text": "{VAR:0102:0003}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_139_10_select_12",
+      "flags": 0,
+      "text": "{VAR:0102:0004}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_139_10_select_13",
+      "flags": 0,
+      "text": "{VAR:0102:0005}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_139_10_select_14",
+      "flags": 0,
+      "text": "{VAR:0102:0006}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_139_10_select_15",
+      "flags": 0,
+      "text": "{VAR:0102:0007}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_139_10_select_16",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_139_10_talk_07",
+      "flags": 4,
+      "text": "Aku ingin kamu tunjukkan Pokémon ALPHA.\nKurasa poin ini sudah sangat jelas, kan?{VAR:0114:01B5}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_139_10_talk_08",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0008}! Pilihan yang bagus.\nOh ya, ide-ide mulai bermunculan...{VAR:0114:01B5}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_139_10_talk_47",
+      "flags": 0,
+      "text": "Berikutnya, kita butuh tipe Normal. Pokémonmu\nyang mana nih yang cocok memerankannya?{VAR:0114:01B5}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_139_10_talk_09",
+      "flags": 0,
+      "text": "Itu bukan Pokémon tipe Normal. Aku kan bilang\nbutuhnya tipe Normal!{VAR:0114:01B5}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_139_10_talk_10",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0009}! Luar biasa! Inspirasiku\nmengalir begitu deras—tak ada yang normal!{VAR:0114:01B5}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_139_10_talk_48",
+      "flags": 0,
+      "text": "Lanjut ke karakter berikutnya. Siapa Pokémon\ntipe Dark untuk skenario kali ini?{VAR:0114:01B5}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_139_10_talk_11",
+      "flags": 4,
+      "text": "Pokoknya wajib Pokémon tipe Dark. Kisah misteri\nini memang menuntut kehadirannya.{VAR:0114:01B5}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_139_10_talk_12",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ya! {VAR:0101:000A}! Adegan-adegannya\nmulai terbayang jelas sekarang!{VAR:0114:01B5}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_139_10_talk_49",
+      "flags": 0,
+      "text": "Mana karakter keempat kita—Pokémon yang bisa\njurus Teleport?{VAR:0114:01B5}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_139_10_talk_13",
+      "flags": 0,
+      "text": "Kumohon, harus bisa Teleport. Aku bersikeras!{VAR:0114:01B5}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_139_10_talk_14",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:000B}! Ya! Dialognya seolah\nmengalir begitu saja!{VAR:0114:01B5}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_139_10_talk_50",
+      "flags": 4,
+      "text": "Lalu karakter kelima? Siapa Pokémon tipe\nFighting kita dalam adu kecerdikan ini?{VAR:0114:01B5}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_139_10_talk_15",
+      "flags": 0,
+      "text": "Kumohon! Aku wajib punya karakter\ntipe Fighting!{VAR:0114:01B5}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_139_10_talk_16",
+      "flags": 4,
+      "text": "Dan {VAR:0101:000C}! Sempurna!{VAR:BE01}\nKamu berhasil mengumpulkan pemeran yang ideal\nuntukku! Aku sangat berterima kasih!{VAR:0114:01B5}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_139_10_talk_17",
+      "flags": 0,
+      "text": "Sekarang, izinkan aku menyusun alur cerita\nnovel misteri megahku ini...{VAR:0114:01B5}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_139_10_talk_18",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Latarnya adalah sebuah puri jauh di pegunungan\nregion Kalos.{VAR:BE01}\nPuri itu dimiliki oleh jutawan terkenal,\n{VAR:0102:0002}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_139_10_talk_38",
+      "flags": 4,
+      "text": "Di dalamnya kini ada tiga tamu... dan sebuah\nharta karun tertentu.{VAR:0114:01B5}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_139_10_talk_19",
+      "flags": 0,
+      "text": "Tamu pertama adalah seorang Trainer bernama\n{VAR:0102:0003}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_139_10_talk_39",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Lalu ada mantan kekasih sang jutawan,\n{VAR:0102:0004}, serta seorang kolektor\npermata bernama {VAR:0102:0005}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_139_10_talk_40",
+      "flags": 0,
+      "text": "Kepala pelayan puri, {VAR:018B:0001}, tak mencolok\ntapi selalu sigap melayani semua kebutuhan tamu.{VAR:0114:01B5}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_139_10_talk_20",
+      "flags": 4,
+      "text": "Suatu malam, seluruh tamu dipanggil berkumpul ke\nsebuah ruangan yang sangat istimewa di puri itu.{VAR:0114:01B5}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_139_10_talk_41",
+      "flags": 0,
+      "text": "Ruangan ini berfungsi sebagai brankas raksasa,\nsaking kokohnya jurus Rage Fist pun takkan mempan.{VAR:BE00}\nBegitu jelas sang kepala pelayan, {VAR:018B:0001}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_139_10_talk_21",
+      "flags": 4,
+      "text": "Di tengah brankas, terpajang megah di tempat\nutama, berkilau permata agung yang disebut...{VAR:BE00}\n“Air Mata {VAR:0102:0006}.”{VAR:0114:01B5}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_139_10_talk_42",
+      "flags": 0,
+      "text": "Harta mistis ini konon adalah hadiah dari mantan\nraja negeri ini, AZ.{VAR:BE01}\nPemilik puri menatapnya setiap pagi dan petang\nuntuk menjaga semangatnya tetap menyala.{VAR:0114:01B5}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_139_10_talk_22",
+      "flags": 0,
+      "text": "Mentari baru saja terbit keesokan paginya...\nketika lolongan mengerikan menggema di seluruh{VAR:BE00}\npuri milik {VAR:0102:0002}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_139_10_talk_43",
+      "flags": 0,
+      "text": "Para tamu berkumpul di depan ruang brankas\ntempat harta disimpan, terpancing suara itu.{VAR:BE01}\nDi sana sang jutawan berseru, “Hartaku telah\ndicuri!”{VAR:0114:01B5}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_139_10_talk_44",
+      "flags": 0,
+      "text": "“Pasti salah satu tamuku yang melakukannya!”{VAR:0114:01B5}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_139_10_talk_23",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tak terima dituduh begitu, {VAR:0102:0004}\nmenuntut, “Kenapa kami? Kenapa bukan kepala\npelayanmu saja?”{VAR:0114:01B5}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_139_10_talk_45",
+      "flags": 0,
+      "text": "Namun kepala pelayan {VAR:018B:0001} punya alibi\nkuat—dia bermain kartu dengan majikannya\nsemalaman.{VAR:0114:01B5}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_139_10_talk_24",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0003} dan {VAR:0102:0005}\nlangsung setuju agar tubuh dan barang\nbawaan mereka digeledah.{VAR:0114:01B5}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_139_10_talk_46",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Namun setelah semua tamu diperiksa, tak ada\njejak permata curian itu sama sekali.{VAR:BE01}\nHanya {VAR:0102:0003} yang kedapatan membawa\nsesuatu... Cuma sebuah Poké Ball—barang yang\nsangat wajar dibawa seorang Pokémon Trainer.{VAR:0114:01B5}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_139_10_talk_25",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Jadi, siapa yang mencuri harta bernama\nAir Mata {VAR:0102:0006} itu?{VAR:0114:01B5}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_139_10_select_20",
+      "flags": 0,
+      "text": "{VAR:0102:0003}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_139_10_select_21",
+      "flags": 0,
+      "text": "{VAR:0102:0004}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_139_10_select_22",
+      "flags": 0,
+      "text": "{VAR:0102:0005}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_139_10_talk_26",
+      "flags": 0,
+      "text": "Ck-ck. Masa sih? Apa triknya terlalu sulit\nuntuk kamu pecahkan?{VAR:0114:01B5}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_139_10_talk_27",
+      "flags": 0,
+      "text": "Haha! Khas kamu sekali bisa langsung menembus\nsemua trikku, wahai sumber inspirasiku!{VAR:0114:01B5}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_139_10_talk_28",
+      "flags": 0,
+      "text": "Trainer jahat itu meninggalkan satu Pokémon-nya\ndi ruangan untuk menunggu semua pergi agar bisa{VAR:BE00}\nmencuri harta itu untuk tuannya!{VAR:BE01}\nSaat semua berkumpul keesokan paginya, si pencuri\nlicik diam-diam memanggil Pokémon itu kembali ke{VAR:BE00}\ndalam Poké Ball, menyembunyikan Pokémon beserta{VAR:BE00}\nhartanya demi menghilangkan jejak!{VAR:0114:01B5}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_139_10_talk_29",
+      "flags": 0,
+      "text": "Hebat, bukan? Rencana yang berani dan rumit,\npantas untuk seorang jenius kriminal!{VAR:0114:01B5}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_139_10_select_30",
+      "flags": 4,
+      "text": "Benar-benar mahakarya!"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_139_10_select_31",
+      "flags": 4,
+      "text": "Bukannya agak terlalu jelas?"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_139_10_talk_30",
+      "flags": 0,
+      "text": "Hmm. Kalau dipikir-pikir lagi, apa aku sempat\nmelewatkan celah dalam alurku yang rapat ini?{VAR:BE00}\nWah, mengecewakan sekali kalau iya.{VAR:0114:01B5}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_139_10_talk_31",
+      "flags": 0,
+      "text": "Namun berkat dukunganmu yang tak kenal lelah,\naku bisa merangkai novel-novel sekreatif ini.{VAR:BE01}\nKamu pasti penggemar beratku, sampai rela susah\npayah mendukung karier menulisku!{VAR:0114:01B5}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_139_10_talk_32",
+      "flags": 0,
+      "text": "Sebagai tanda terima kasih, aku senang hati\nmenggubah ulang kisahku untukmu dengan Pokémon{VAR:BE00}\nberbeda pilihanmu sebagai pemeran utamanya.{VAR:BE01}\nAjak aku bicara kapan saja kalau kamu siap\nmenikmati kisah-kisah memukauku lagi!{VAR:0114:01B5}"
+    }
+  ]
+}

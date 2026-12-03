@@ -1,0 +1,157 @@
+{
+  "category": "script",
+  "stem": "sub_053",
+  "rel_dat_path": "ik_message/dat/English/script/sub_053.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_98735fcbf590067c5c0db25f0c11972a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_053_000_talk_01",
+      "flags": 0,
+      "text": "Hm? Aku lagi ngerjain perbaikan di sini.\nYa, sekarang lagi istirahat sih, tapi tetap aja."
+    },
+    {
+      "index": 2,
+      "label": "msg_e673c537b195408144fb655bc258f759",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_053_001_talk_01",
+      "flags": 4,
+      "text": "Oh, kamu mau pakai Holovator?{VAR:0114:0155}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_053_001_talk_02",
+      "flags": 0,
+      "text": "Maaf, masih dalam perbaikan nih! Lagian aku\njuga lagi jam istirahat sekarang.{VAR:0114:0155}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_053_001_talk_03",
+      "flags": 4,
+      "text": "Oh, aku tahu! Gimana kalau kita bertarung\nPokémon saja?{VAR:0114:0155}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_053_001_talk_04",
+      "flags": 4,
+      "text": "Kalau bisa bertarung, itu sudah cukup buat\nistirahatku. Habis itu aku langsung kerja lagi!{VAR:0114:0155}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_053_001_talk_05",
+      "flags": 0,
+      "text": "Kabari saja kalau kamu mau bertarung.{VAR:0114:0155}"
+    },
+    {
+      "index": 8,
+      "label": "msg_d4476163072088686d04a3669df03c66",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_053_010_talk_01",
+      "flags": 4,
+      "text": "Aku janji bakal beresin Holovator ini dalam\nsekejap kalau kamu mau bertarung denganku!{VAR:0114:0155}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_053_010_select_01",
+      "flags": 4,
+      "text": "Aku bakal menang dalam sekejap!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_053_010_select_02",
+      "flags": 4,
+      "text": "Nggak dulu deh"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_053_010_talk_02",
+      "flags": 0,
+      "text": "Sayang sekali. Ya sudah, aku istirahat santai\nyang lama dulu buat melepas penat.{VAR:0114:0155}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_053_010_talk_03",
+      "flags": 0,
+      "text": "Sip, aku memang lagi pengin bertarung! Ayo\nmulai!{VAR:0114:0155}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_053_010_talk_04",
+      "flags": 4,
+      "text": "Ayolah—mana bisa aku disuruh perbaiki Holovator\nitu kalau lagi ada di dalam Battle Zone!{VAR:0114:0155}"
+    },
+    {
+      "index": 15,
+      "label": "msg_e05322fc7390a3c4484a53f6f501229f",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_053_020_talk_01",
+      "flags": 0,
+      "text": "Pertarungan yang seru! Kayaknya sudah waktunya\naku menyudahi jam istirahatku.{VAR:0114:0155}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_053_020_talk_02",
+      "flags": 0,
+      "text": "Nah, sekarang biar kuberesin Holovator-nya.\nNggak sampai semenit kok!{VAR:0114:0155}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_053_020_talk_03",
+      "flags": 4,
+      "text": "Daaan beres! Holovator-nya sudah nyala lagi.{VAR:0114:0155}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_053_020_talk_04",
+      "flags": 0,
+      "text": "Tahu Pokémon yang kupakai bertarung tadi?\nSemuanya kutangkap di atas atap gedung lho!{VAR:0114:0155}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_053_020_talk_05",
+      "flags": 4,
+      "text": "Ketemunya pas aku lagi kerja juga lagi!{VAR:BE01}\nSaking asyiknya nangkap mereka, aku sampai\nhampir lupa jam istirahat!{VAR:0114:0155}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_053_020_talk_06",
+      "flags": 0,
+      "text": "Intinya, kamu bisa nemu berbagai macam Pokémon\ndi atap gedung sekitar kota. Coba deh lihat-{VAR:BE00}\nlihat lain kali pas kamu naik ke atas sana.{VAR:0114:0155}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_053_020_talk_07",
+      "flags": 4,
+      "text": "Tuh kan, kubilang juga apa, aku bisa beresin\nini dalam sekejap!{VAR:0114:0155}"
+    },
+    {
+      "index": 23,
+      "label": "msg_5ad00d47becc738cefcd22101e5d5038",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_053_255_talk_01",
+      "flags": 0,
+      "text": "Kamu bisa nemu berbagai macam Pokémon di atas\natap gedung. Coba deh lihat-lihat!{VAR:0114:0155}"
+    }
+  ]
+}

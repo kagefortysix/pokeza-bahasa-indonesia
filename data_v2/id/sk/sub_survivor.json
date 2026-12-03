@@ -1,0 +1,163 @@
+{
+  "category": "sk",
+  "stem": "sub_survivor",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_survivor.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_survivor_10_talk_01",
+      "flags": 0,
+      "text": "Siap ninggalin Pokémon dan Poké Ball kamu,\ndan jadi Defenseless Dodger?{VAR:0114:000F}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_survivor_10_select_01",
+      "flags": 4,
+      "text": "Siap BANGET!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_survivor_10_select_03",
+      "flags": 4,
+      "text": "Belum siap sama sekali"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_survivor_10_talk_02",
+      "flags": 0,
+      "text": "Huuu, gak seru ah. Ya udah, balik kapan-kapan.{VAR:0114:000F}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_survivor_10_talk_03",
+      "flags": 0,
+      "text": "Siap-siap rasain sengatan seru bertegangan\ntinggi—waktunya Defenseless Dodger!{VAR:0114:000F}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_survivor_10_talk_04",
+      "flags": 0,
+      "text": "Siaaap...{VAR:0114:000F}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_survivor_10_talk_05",
+      "flags": 0,
+      "text": "MULAI!!!{VAR:0114:000F}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_survivor_10_talk_06",
+      "flags": 0,
+      "text": "Rekormu {VAR:0201:0002}:{VAR:0201:0003}:{VAR:0201:0004}!\nKira-kira bisa kamu pecahin gak?{VAR:0114:000F}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_survivor_10_talk_07",
+      "flags": 0,
+      "text": "Kamu udah bertahan {VAR:0203:0005,002C} detik!{VAR:0114:000F}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_survivor_10_talk_08",
+      "flags": 4,
+      "text": "Oke, kamu kejagoan. Aku stop ngitung ya.{VAR:0114:000F}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_survivor_10_talk_09",
+      "flags": 0,
+      "text": "Sisa {VAR:FF00:0006}30 detik{VAR:FF00:0000} lagi!{VAR:0114:000F}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_survivor_10_talk_10",
+      "flags": 0,
+      "text": "Sisa {VAR:FF00:0006}20 detik{VAR:FF00:0000} lagi!{VAR:0114:000F}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_survivor_10_talk_11",
+      "flags": 0,
+      "text": "Sisa {VAR:FF00:0006}10 detik{VAR:FF00:0000} lagi!{VAR:0114:000F}"
+    },
+    {
+      "index": 13,
+      "label": "msg_a42cd349258f4a3868dbd6f7c11fb47b",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_survivo_255_talk_01",
+      "flags": 0,
+      "text": "Kali ini kamu bertahan {VAR:0201:0002}:{VAR:0201:0003}:{VAR:0201:0004}!{VAR:0114:000F}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_survivo_255_talk_02",
+      "flags": 0,
+      "text": "Gila, rekormu sendiri pecah! Kamu terus\nberevolusi aja nih, {VAR:0100:0000}?{VAR:0114:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_survivo_255_talk_03",
+      "flags": 0,
+      "text": "Rekormu {VAR:0201:0006}:{VAR:0201:0007}:{VAR:0201:0008}. Gak puas sama hasilnya?\nAyo buktiin dong!{VAR:0114:000F}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_survivo_255_talk_04",
+      "flags": 0,
+      "text": "Ayo jadi Defenseless Dodger lagi kapan-kapan!{VAR:0114:000F}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_survivo_255_talk_05",
+      "flags": 0,
+      "text": "Bertahan 30 detik aja gak sanggup, nih?{VAR:BE01}\nAuto L tuh. Coba lagi lain kali ya.{VAR:0114:000F}"
+    },
+    {
+      "index": 19,
+      "label": "msg_b504a63cf77950314920cf8e74cbd166",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_survivo_stop_talk_01",
+      "flags": 0,
+      "text": "Barusan pencet {ICON:Sp_1}, ya? Mau nyerah nih?{VAR:0114:000F}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_survivo_stop_talk_02",
+      "flags": 0,
+      "text": "Ngajak ngobrol aku artinya nyerah, lho.\nYakin mau lanjut?{VAR:0114:000F}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_survivo_stop_select_01",
+      "flags": 4,
+      "text": "Aku nyerah! Nyerah deh!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_survivo_stop_select_02",
+      "flags": 4,
+      "text": "Aku GAK BAKAL nyerah"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_survivo_stop_talk_03",
+      "flags": 0,
+      "text": "Huuu. Chat pada teriak nyuruh lanjut tuh.\nTapi yaudah deh.{VAR:0114:000F}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_survivo_stop_talk_04",
+      "flags": 0,
+      "text": "Huuu. Chat udah gatel pengen liat kamu\nbertahan 30 detik.{VAR:0114:000F}"
+    }
+  ]
+}

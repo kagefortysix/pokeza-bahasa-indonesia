@@ -1,0 +1,391 @@
+{
+  "category": "sk",
+  "stem": "sub_187",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_187.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_187_01_talk_01",
+      "flags": 0,
+      "text": "Kew kew! ♪"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_187_01_talk_02",
+      "flags": 0,
+      "text": "Kamu menerima sebotol Protein dari Cubone!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_187_01_talk_03",
+      "flags": 0,
+      "text": "Selamaaaat!{VAR:0114:01E1}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_187_01_talk_04",
+      "flags": 0,
+      "text": "Kami lagi bagi-bagi Protein gratis dalam\nrangka promo spesial!{VAR:0114:01E1}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_187_01_talk_05",
+      "flags": 0,
+      "text": "Boleh minta waktumu sebentar saja?{VAR:0114:01E1}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_187_01_select_01",
+      "flags": 0,
+      "text": "Boleh..."
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_187_01_select_02",
+      "flags": 4,
+      "text": "Aku sibuk"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_187_01_talk_06",
+      "flags": 0,
+      "text": "Ayolah, belum sempat bilang nggak udah kelar!{VAR:0114:01E1}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_187_01_talk_07",
+      "flags": 0,
+      "text": "Makasiiih!{VAR:0114:01E1}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_187_01_talk_08",
+      "flags": 4,
+      "text": "Oke sip! Yuk kita mulai survei jalanan\ntentang Protein!{VAR:0114:01E1}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_187_01_talk_09",
+      "flags": 0,
+      "text": "Kamu tahu apa itu Protein?{VAR:0114:01E1}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_187_01_select_11",
+      "flags": 4,
+      "text": "Tahu banget dong!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_187_01_select_12",
+      "flags": 4,
+      "text": "Tahu sih, kurang lebih"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_187_01_select_13",
+      "flags": 4,
+      "text": "Nggak tahu sama sekali"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_187_01_talk_10",
+      "flags": 4,
+      "text": "Oh begitu! Nah, Protein itu minuman bergizi.{VAR:0114:01E1}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_187_01_talk_11",
+      "flags": 0,
+      "text": "Dari mana kamu tahu soal Protein?{VAR:0114:01E1}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_187_01_select_21",
+      "flags": 0,
+      "text": "Dari media sosial"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_187_01_select_22",
+      "flags": 0,
+      "text": "Dari teman"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_187_01_select_23",
+      "flags": 0,
+      "text": "Dari poster"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_187_01_select_24",
+      "flags": 0,
+      "text": "Dari Pokémon Center"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_187_01_select_25",
+      "flags": 0,
+      "text": "Dari kamu..."
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_187_01_talk_12",
+      "flags": 0,
+      "text": "Dicatat! Sumber informasi itu memang penting,\nya kan?{VAR:0114:01E1}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_187_01_talk_13",
+      "flags": 0,
+      "text": "Menurutmu harga {SYM:E300}5.000 untuk sebotol\nProtein itu mahal nggak?{VAR:0114:01E1}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_187_01_select_31",
+      "flags": 0,
+      "text": "Mahal banget!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_187_01_select_32",
+      "flags": 0,
+      "text": "Kurang paham"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_187_01_select_33",
+      "flags": 0,
+      "text": "Murah banget!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_187_01_talk_14",
+      "flags": 4,
+      "text": "Begitu ya! Tiap orang memang punya standar\nnilai masing-masing.{VAR:0114:01E1}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_187_01_talk_15",
+      "flags": 0,
+      "text": "Kamu tahu minuman lain yang mirip sama\nProtein nggak?{VAR:0114:01E1}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_187_01_select_41",
+      "flags": 4,
+      "text": "Aku tahu Iron"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_187_01_select_42",
+      "flags": 4,
+      "text": "Pernah dengar Calcium"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_187_01_select_43",
+      "flags": 4,
+      "text": "Aku familier sama Zinc"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_187_01_select_44",
+      "flags": 4,
+      "text": "Aku tahu soal Carbos"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_187_01_select_45",
+      "flags": 4,
+      "text": "Nggak tahu yang lain"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_187_01_talk_16",
+      "flags": 0,
+      "text": "Oke deh. Produknya memang banyak banget,\njadi susah diingat semua ya?{VAR:0114:01E1}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_187_01_talk_17",
+      "flags": 0,
+      "text": "Kapan kamu mau kasih Pokémon-mu minum\nsebotol Protein?{VAR:0114:01E1}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_187_01_select_51",
+      "flags": 0,
+      "text": "Pas mau naikin Attack-nya"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_187_01_select_52",
+      "flags": 0,
+      "text": "Pas mau naikin Defense-nya"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_187_01_select_53",
+      "flags": 0,
+      "text": "Pas mau naikin Sp. Atk-nya"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_187_01_select_54",
+      "flags": 0,
+      "text": "Pas mau naikin Sp. Def-nya"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_187_01_select_55",
+      "flags": 0,
+      "text": "Pas mau naikin Speed-nya"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_187_01_talk_18",
+      "flags": 0,
+      "text": "Dicatat! Pastikan ikuti aturan pakainya\njuga ya!{VAR:0114:01E1}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_187_01_talk_19",
+      "flags": 0,
+      "text": "Menurutmu rasa Protein itu kayak gimana?{VAR:0114:01E1}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_187_01_select_61",
+      "flags": 0,
+      "text": "Enak...?"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_187_01_select_62",
+      "flags": 0,
+      "text": "Manis?"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_187_01_select_63",
+      "flags": 0,
+      "text": "Pahit?"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_187_01_select_64",
+      "flags": 0,
+      "text": "Tidak tahu"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_187_01_talk_20",
+      "flags": 4,
+      "text": "Ooh gitu! Jangan lupa kasih tahu pendapatmu\nke Pokémon-mu ya!{VAR:0114:01E1}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_187_01_talk_21",
+      "flags": 0,
+      "text": "Kamu bakal rekomendasiin Protein ke teman?{VAR:0114:01E1}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_187_01_select_71",
+      "flags": 0,
+      "text": "Iya, pasti dong!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_187_01_select_72",
+      "flags": 0,
+      "text": "Oke, ayo"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_187_01_select_73",
+      "flags": 0,
+      "text": "Kayaknya nggak"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_187_01_select_74",
+      "flags": 4,
+      "text": "Entahlah"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_187_01_talk_22",
+      "flags": 0,
+      "text": "Sip. Mau merekomendasikan atau nggak memang\ntergantung lawan bicaranya ya!{VAR:0114:01E1}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_187_01_talk_23",
+      "flags": 4,
+      "text": "Daaan segitu aja survei kita! Terima kasih\nbanyak atas waktunya!{VAR:0114:01E1}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_187_01_talk_24",
+      "flags": 4,
+      "text": "Kamu pasti penasaran kan kenapa ada Cubone\nimut ini di sebelahku!{VAR:0114:01E1}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_187_01_talk_25",
+      "flags": 0,
+      "text": "Kew! Kew! ♪"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_187_01_talk_26",
+      "flags": 4,
+      "text": "Selama aku bareng Cubone, semua orang\nmampir ngobrol, jadi banyak yang ikut survei!{VAR:0114:01E1}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_187_01_talk_27",
+      "flags": 0,
+      "text": "Makasih udah jawab semua pertanyaan kami!\nIni sedikit tanda terima kasih dari kami.{VAR:0114:01E1}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_187_01_talk_28",
+      "flags": 0,
+      "text": "Kamu menerima banyak item dari Cubone!"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_187_01_talk_29",
+      "flags": 0,
+      "text": "Kew kew! ♪"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_187_01_talk_30",
+      "flags": 0,
+      "text": "Mungkin surveiku berikutnya tentang Iron!{VAR:0114:01E1}"
+    },
+    {
+      "index": 61,
+      "label": "msg_e385905236def26dcef592a06feb8d31",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_187_255_talk_01",
+      "flags": 0,
+      "text": "Mungkin surveiku berikutnya tentang Iron!{VAR:0114:01E1}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_187_255_talk_02",
+      "flags": 0,
+      "text": "Kew kew! ♪"
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+{
+  "category": "sk",
+  "stem": "sub_180",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_180.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_180_001_talk_01",
+      "flags": 0,
+      "text": "Hei, Nak!{VAR:0114:002B}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_180_001_talk_02",
+      "flags": 0,
+      "text": "Ada waktu sebentar?{VAR:0114:002B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_180_001_talk_03",
+      "flags": 0,
+      "text": "Semoga kamu baik-baik saja. Sekali lagi maaf\nsoal kejadian Goomy di bangku waktu itu.{VAR:0114:002B}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_180_001_talk_04",
+      "flags": 0,
+      "text": "Itu saja—aku cuma lihat kamu dan kepikiran\nuntuk minta maaf. Nggak ada interogasi kok.{VAR:0114:002B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_180_001_talk_05",
+      "flags": 4,
+      "text": "Apalagi sekarang. Aku lagi sibuk mengurus\nkasus perampokan di Lumiose Museum ini.{VAR:0114:002B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_180_001_select_01",
+      "flags": 0,
+      "text": "Kedengarannya serius!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_180_001_select_02",
+      "flags": 0,
+      "text": "Butuh bantuan?"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_180_001_talk_06",
+      "flags": 4,
+      "text": "Oh, maaf. Bukan perampokan SUNGGUHAN—ini\nskenario latihan. Semua anggota harus ikut.{VAR:0114:002B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_180_001_talk_07",
+      "flags": 0,
+      "text": "Kami simulasi cara menghentikan perampokan di\nLumiose Museum seandainya benar-benar terjadi.{VAR:0114:002B}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_180_001_talk_08",
+      "flags": 0,
+      "text": "Tapi kalau dipikir-pikir...{VAR:0114:002B}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_180_001_talk_09",
+      "flags": 4,
+      "text": "Aku tahu kamu punya skill—sudah lihat sendiri.\nMungkin kamu bisa membantuku!{VAR:0114:002B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_180_001_talk_10",
+      "flags": 0,
+      "text": "Kamu bisa berperan jadi perampok dan pura-pura\nmembobol museum buatku!{VAR:0114:002B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_180_001_talk_11",
+      "flags": 0,
+      "text": "Beri tahu kalau kamu siap main sandiwara—eh,\nmaksudku, main rampok-rampokan!{VAR:0114:002B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_1f4d55e921dae98351d86e8db6f6074a",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_180_010_talk_01",
+      "flags": 0,
+      "text": "Siap main sandiwara? Atau lebih tepatnya...\nmain rampok-rampokan?{VAR:0114:002B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_180_010_select_01",
+      "flags": 4,
+      "text": "Aku siap!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_180_010_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_180_010_talk_02",
+      "flags": 0,
+      "text": "Siap laksanakan. Biar latihan ini berguna,\nkamu harus siap tampil habis-habisan.{VAR:0114:002B}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_180_010_talk_03",
+      "flags": 0,
+      "text": "Kalau begitu, ayo kita mulai latihannya!{VAR:0114:002B}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_180_010_talk_04",
+      "flags": 0,
+      "text": "Tugas pertamamu adalah “menyerbu” museum.\nMasuk saja lewat pintu depan.{VAR:BE01}\nBegitu masuk, kamu harus “mencuri” kostum dari\npameran Sinnoh kuno di lantai dua.{VAR:BE01}\nDi jalan, petugas akan mencoba menghentikanmu.\nHadapi mereka kalau menantangmu bertarung.{VAR:0114:002B}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_180_010_talk_05",
+      "flags": 0,
+      "text": "Hati-hati saja—petugas yang akan kamu hadapi\nadalah anggota terbaik Lumiose City.{VAR:0114:002B}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_180_010_talk_06",
+      "flags": 0,
+      "text": "Kalau sudah siap berangkat, lompat saja dari\natap ini untuk memulai skenario latihan!{VAR:0114:002B}"
+    },
+    {
+      "index": 22,
+      "label": "msg_2fb760059709718c5aaedf87acd65ab4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_180_stop_talk_01",
+      "flags": 0,
+      "text": "Lupa rencananya? “Serbu” museumnya lewat\npintu depan.{VAR:0114:002B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_e3cedb3188e42c6ec7ef1fee8ef51fc5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_180_020_talk_01",
+      "flags": 0,
+      "text": "Berhenti di situ—atau hadapi aku dalam\npertarungan Pokémon!{VAR:BE01}\nBegitu kan dialogku?{VAR:0114:01CD}"
+    },
+    {
+      "index": 26,
+      "label": "msg_c44fd916cb8f4d1a59875221130e0820",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_180_lose_talk_02",
+      "flags": 4,
+      "text": "Ups. Senang sih petugas kami tampil bagus,\ntapi skenarionya bukan begitu. Coba lagi!{VAR:0114:002B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_72391f0698ed0b70947795f75b007a86",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_180_021_talk_01",
+      "flags": 0,
+      "text": "Ini Première! Perampok membobol pintu\ndepan dan menerobos masuk ke museum!{VAR:BE01}\nDaaan... cut!{VAR:0114:01CD}"
+    },
+    {
+      "index": 30,
+      "label": "msg_912f5265ffe6d963df6c800b1b472627",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_180_022_talk_01",
+      "flags": 4,
+      "text": "Gawat! Ada pencuri! Kita dirampok!{VAR:0114:0023}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_180_022_talk_02",
+      "flags": 0,
+      "text": "Dia pasti mengincar pakaian ritual\nSinnoh kuno di lantai dua!{VAR:0114:0023}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_180_022_speech_01",
+      "flags": 0,
+      "text": "Tolong! Tolong!\nKita dirampok! {ICON:Text_icon1}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_180_022_speech_02",
+      "flags": 0,
+      "text": "Jangan pakaian Sinnoh kuno\ndi lantai dua! {ICON:Text_icon1}"
+    },
+    {
+      "index": 35,
+      "label": "msg_a46b1e12ccbd13969d4f6a9146972ceb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_180_030_talk_01",
+      "flags": 0,
+      "text": "Berhenti, penjahat! Kamu boleh saja lolos\ndari pintu depan, tapi aksimu berakhir di sini!{VAR:0114:01CD}"
+    },
+    {
+      "index": 37,
+      "label": "msg_679c00a9b501fb9523653b357e0b3a11",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_180_031_talk_01",
+      "flags": 0,
+      "text": "Si “penyusup” menerobos pertahanan lagi!\nDia sudah melewati meja resepsionis!{VAR:0114:01CD}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_180_031_talk_02",
+      "flags": 0,
+      "text": "Ini cuma latihan pura-pura, jadi kuharap\nkomandan tidak beneran mencabut lencanaku...{VAR:0114:01CD}"
+    },
+    {
+      "index": 40,
+      "label": "msg_ef55c870332269c1b8cca3a2c56dd0dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_180_040_talk_01",
+      "flags": 0,
+      "text": "Cukup sampai di situ.{VAR:0114:01CD}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_180_040_talk_02",
+      "flags": 0,
+      "text": "Lupakan latihannya! Aku tantang kamu\ndalam pertarungan SUNGGUHAN!{VAR:0114:01CD}"
+    },
+    {
+      "index": 43,
+      "label": "msg_de07b55278cc29f2628e8711ca4039ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_180_041_talk_01",
+      "flags": 0,
+      "text": "Kamu “mencuri” pakaian Sinnoh kuno!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_180_041_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Penjahat kelas kakap {VAR:0100:0000} kabur\nmembawa pakaian Sinnoh kuno yang tak ternilai!{VAR:BE01}\nBuat blokade! Jangan sampai gembong kriminal ini\nkeluar dari Lumiose dan lolos dari keadilan!{VAR:0114:01CD}"
+    },
+    {
+      "index": 46,
+      "label": "msg_765f3a1c648bb8a387ee65e389e47ca0",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_180_042_talk_01",
+      "flags": 0,
+      "text": "Ini latihan yang bagus, tapi menulis laporan\nsoal kegagalan kita bakal berat juga...{VAR:0114:01CD}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_180_042_talk_02",
+      "flags": 4,
+      "text": "Pasti para atasan bakal bikin latihan kita\nlebih berat lagi lain kali.{VAR:0114:01CD}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_180_042_talk_03",
+      "flags": 4,
+      "text": "Petugas Licier—izin bicara!{VAR:BE01}\nBukankah latihan ini bakal jauh lebih lancar\nkalau tidak merekrut Trainer sekuat ini?{VAR:0114:01CD}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_180_042_talk_04",
+      "flags": 0,
+      "text": "Y-yah, kita jadi tahu mana yang perlu dibenahi...\ndan bukankah itu tujuan latihan yang baik?!{VAR:0114:002B}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_180_042_talk_05",
+      "flags": 0,
+      "text": "Sepertinya tim kita masih punya banyak PR\nkalau mau melindungi kota ini dengan baik.{VAR:0114:002B}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_180_042_talk_06",
+      "flags": 0,
+      "text": "Kalau begitu, kami pamit dulu. Makasih sudah\nsabar membantuku lagi, Nak!{VAR:0114:002B}"
+    }
+  ]
+}

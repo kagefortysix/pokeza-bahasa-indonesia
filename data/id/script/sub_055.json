@@ -1,0 +1,151 @@
+{
+  "category": "script",
+  "stem": "sub_055",
+  "rel_dat_path": "ik_message/dat/English/script/sub_055.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_12fdcd9937aa016ef2dafebb5d7f60da",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_055_000_talk_01",
+      "flags": 0,
+      "text": "Yang ini masih dalam perbaikan."
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_055_000_talk_02",
+      "flags": 0,
+      "text": "Hei, kamu! Ada waktu sebentar?{VAR:0114:0156}"
+    },
+    {
+      "index": 3,
+      "label": "msg_16a72cb336d198ca29d9af05f157ded0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_055_001_talk_01",
+      "flags": 0,
+      "text": "Lihat ke sana—kamu lihat gundukan tanah itu?{VAR:0114:0156}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_055_001_talk_02",
+      "flags": 4,
+      "text": "Kayaknya ada Pokémon liar yang bikin sarang\ndi situ.{VAR:0114:0156}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_055_001_talk_03",
+      "flags": 0,
+      "text": "Masalahnya, jadi tidak ada yang bisa pakai\nHolovator ini...{VAR:0114:0156}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_055_001_talk_04",
+      "flags": 0,
+      "text": "Bisa tolong usir Pokémon itu? Agak kasihan\nsih, tapi kita tidak punya pilihan lain...{VAR:0114:0156}"
+    },
+    {
+      "index": 8,
+      "label": "msg_7883ae57ba95e91ff6bb07547b5596db",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_055_002_talk_01",
+      "flags": 0,
+      "text": "Kira-kira kamu bisa mengusir Pokémon yang\nbikin sarang di depan Holovator itu?{VAR:0114:0156}"
+    },
+    {
+      "index": 10,
+      "label": "msg_c247905e32cb0a97b964eaaef62ad9b1",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_055_010_talk_01",
+      "flags": 4,
+      "text": "Pokémon liar telah membuat sarang di sini.\nLawan dan usir Pokémon itu?"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_055_010_select_01",
+      "flags": 4,
+      "text": "Aku akan mengusirnya"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_055_010_select_02",
+      "flags": 4,
+      "text": "Biarkan saja"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_055_010_talk_03",
+      "flags": 0,
+      "text": "Pokémon itu melompat menerjangmu!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_055_010_talk_02",
+      "flags": 0,
+      "text": "GALIIIIII!!!"
+    },
+    {
+      "index": 16,
+      "label": "msg_ccf14913555692ac728b24a68fa758ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_055_020_talk_01",
+      "flags": 0,
+      "text": "Jadi sarang itu punya Diggersby, ya?{VAR:0114:0156}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_055_020_talk_02",
+      "flags": 0,
+      "text": "Masuk akal juga, sih. Diggersby memang bisa\nmenggali sampai ke sini dari Wild Zone.{VAR:0114:0156}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_055_020_talk_03",
+      "flags": 4,
+      "text": "Pokoknya, makasih sudah beresin masalahnya!\nSekarang semua bisa pakai Holovator!{VAR:0114:0156}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_055_020_talk_05",
+      "flags": 0,
+      "text": "Tenang soal lubang Diggersby. Sudah kututup\ntadi waktu kamu bertarung!{VAR:0114:0156}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_055_020_talk_04",
+      "flags": 4,
+      "text": "Sekarang kamu bisa ke atap juga! Dari sana,\npemandangan menaranya keren—coba cek nanti!{VAR:0114:0156}"
+    },
+    {
+      "index": 22,
+      "label": "msg_1ce2fff8936a46b65ee6454cb61a8bb3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_055_255_talk_01",
+      "flags": 0,
+      "text": "Tuh, kan? Pemandangan menara dari atas sini\nbagus banget!{VAR:0114:0156}"
+    }
+  ]
+}

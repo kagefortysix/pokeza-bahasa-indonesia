@@ -1,0 +1,175 @@
+{
+  "category": "sk",
+  "stem": "sub_143",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_143.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_143_010_talk_01",
+      "flags": 0,
+      "text": "Bersiaplah memulai pemindaian spesial!{VAR:0114:0013}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_143_010_select_01",
+      "flags": 0,
+      "text": "Spesial?"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_143_010_select_02",
+      "flags": 0,
+      "text": "Pemindaian?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_143_010_talk_02",
+      "flags": 4,
+      "text": "Oke, biar kujelaskan.{VAR:BE01}\nKamu tahu kan celah Hyperspace Lumiose\nmasih terus bermunculan?{VAR:0114:0013}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_143_010_talk_03",
+      "flags": 0,
+      "text": "Sebagian di antaranya tak pernah kita\nlihat sebelumnya!{VAR:0114:0013}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_143_010_talk_04",
+      "flags": 0,
+      "text": "Jadi kami membuat sistem pelacak distorsi\nyang menuju ke celah hyperspace baru itu.{VAR:BE01}\nNamanya... sistem {VAR:FF00:0006}pemindaian spesial{VAR:FF00:0000}!{VAR:0114:0013}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_143_010_talk_05",
+      "flags": 0,
+      "text": "Yah, kubilang “kami”, tapi yang bikin\npara ilmuwan hebat di Quasartico itu.{VAR:0114:0013}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_143_010_talk_06",
+      "flags": 0,
+      "text": "Saat pemindaian spesial dijalankan, sistem\nakan melacak distorsi langka ke celah asing{VAR:BE00}\ndi Hyperspace Lumiose!{VAR:0114:0013}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_143_010_talk_07",
+      "flags": 0,
+      "text": "Tapi sistemnya belum siap—makanya aku\nbutuh kamu.{VAR:BE01}\nKerjakan tugas survei hyperspace supaya\ndata kita cukup untuk pemindaian spesial.{VAR:0114:0013}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_143_010_talk_08",
+      "flags": 0,
+      "text": "Selesaikan tugas hyperspace agar data kita\ncukup untuk merampungkan pemindaian spesial!{VAR:0114:0013}"
+    },
+    {
+      "index": 10,
+      "label": "msg_4fd8901b990af1a3c80f9b35739e498d",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_143_020_talk_01",
+      "flags": 0,
+      "text": "Kerja kerasmu sangat kami hargai.{VAR:0114:0014}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_143_020_talk_02",
+      "flags": 0,
+      "text": "Data yang kamu kumpulkan sudah cukup\nuntuk memenuhi permintaan Bos.{VAR:0114:0014}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_143_020_talk_03",
+      "flags": 0,
+      "text": "Silakan kembali ke kantor Tuan Corbeau.{VAR:0114:0014}"
+    },
+    {
+      "index": 14,
+      "label": "msg_bcf8b8d0f1d86d10f8f5be3e3b5168b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_143_030_talk_01",
+      "flags": 0,
+      "text": "Kerja bagus di luar sana.{VAR:0114:0013}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_143_030_talk_02",
+      "flags": 0,
+      "text": "Biar kumasukkan dulu data yang kamu\nkumpulkan ke dalam sistem...{VAR:0114:0013}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_143_030_talk_03",
+      "flags": 4,
+      "text": "Beres! Akhirnya kita siap membuat\nsesuatu yang besar terjadi.{VAR:0114:0013}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_143_030_talk_04",
+      "flags": 0,
+      "text": "Tunggu apa lagi? Jalankan pemindaian spesial\ndan cari distorsi hyperspace yang langka!{VAR:0114:0013}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_143_030_talk_05",
+      "flags": 0,
+      "text": "Silakan bicara padaku jika sudah siap\nmemakai sistem pemindaian spesial.{VAR:0114:0014}"
+    },
+    {
+      "index": 20,
+      "label": "msg_98982abf7896cda6f0e6bf4ebba19bbb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_143_040_talk_01",
+      "flags": 4,
+      "text": "Bagus sekali!{VAR:0114:0013}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_143_040_talk_02",
+      "flags": 0,
+      "text": "Celah Hyperspace Lumiose ini sangat\nsulit dilacak tanpa pemindaian ini.{VAR:BE01}\nJadi besar kemungkinan kamu akan menemukan\nPokémon spesial di dalamnya!{VAR:0114:0013}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_143_040_talk_03",
+      "flags": 4,
+      "text": "Tapi satu hal—kamu harus mengumpulkan data\nbaru untuk setiap pemindaian spesial.{VAR:0114:0013}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_143_040_talk_04",
+      "flags": 4,
+      "text": "Memang butuh usaha keras—tapi ini kamu.\nAku tahu kamu sanggup menghadapinya!{VAR:0114:0013}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_143_040_talk_05",
+      "flags": 0,
+      "text": "Kamu perlu mengumpulkan poin riset lagi\ndari data di Hyperspace Lumiose sebelum{VAR:BE00}\nkita bisa melakukan pemindaian spesial lagi.{VAR:0114:0014}"
+    },
+    {
+      "index": 26,
+      "label": "msg_d41d8cd98f00b204e9800998ecf8427e",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_143_stop",
+      "flags": 0,
+      "text": "Corbeau memintamu datang ke kantornya.\nSebaiknya segera ke markas Rust Syndicate!"
+    }
+  ]
+}

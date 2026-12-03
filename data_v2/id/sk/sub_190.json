@@ -1,0 +1,157 @@
+{
+  "category": "sk",
+  "stem": "sub_190",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_190.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_190_001_talk_01",
+      "flags": 0,
+      "text": "Hei, Trainer. Pernah perhatikan waktu\nyang dibutuhkan jurus untuk mengisi daya?{VAR:0114:01E5}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_190_001_talk_02",
+      "flags": 0,
+      "text": "Semakin lama jurus mengisi daya...{VAR:0114:01E5}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_190_001_talk_03",
+      "flags": 0,
+      "text": "Semakin KERAS!{VAR:0114:01E5}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_190_001_talk_04",
+      "flags": 4,
+      "text": "HANTAMANNYA!{VAR:0114:01E5}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_190_001_talk_05",
+      "flags": 0,
+      "text": "Ayo bertarung Pokémon. Kutunjukkan betapa\nbedanya kalau sudah mengisi daya penuh!{VAR:0114:01E5}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_190_001_talk_06",
+      "flags": 0,
+      "text": "Ajak ngobrol kalau sudah siap. Aku tunggu\ndi sini sambil kumpulkan tenaga!{VAR:0114:01E5}"
+    },
+    {
+      "index": 6,
+      "label": "msg_0a182a8a059b9b290a09d7262206bcf1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_190_010_talk_01",
+      "flags": 4,
+      "text": "Tenagaku sudah terisi penuh!{VAR:0114:01E5}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_190_010_talk_02",
+      "flags": 0,
+      "text": "Siap bertarung?{VAR:0114:01E5}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_190_010_select_01",
+      "flags": 0,
+      "text": "Terjang aku!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_190_010_select_02",
+      "flags": 0,
+      "text": "Belum, nanti dulu"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_190_010_talk_03",
+      "flags": 0,
+      "text": "Sip. Aku di sini aja... isi daya LEBIH BANYAK.{VAR:0114:01E5}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_190_010_talk_04",
+      "flags": 0,
+      "text": "AYO! KITA!{VAR:0114:01E5}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_190_010_talk_05",
+      "flags": 0,
+      "text": "MULAI!!!{VAR:0114:01E5}"
+    },
+    {
+      "index": 14,
+      "label": "msg_578a967d3cbdfefd4c0bc0243b7c9b3f",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_190_020_talk_01",
+      "flags": 4,
+      "text": "Dayaku habis total...{VAR:0114:01E5}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_190_020_talk_02",
+      "flags": 0,
+      "text": "Tapi KAMU!{VAR:0114:01E5}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_190_020_talk_03",
+      "flags": 0,
+      "text": "Kamu JAGO!{VAR:0114:01E5}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_190_020_talk_04",
+      "flags": 0,
+      "text": "Nih, ambil TM ini dan coba isi daya juga!{VAR:0114:01E5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_190_020_talk_05",
+      "flags": 0,
+      "text": "Itu bisa ajarkan {VAR:FF00:0006}Skull Bash{VAR:FF00:0000} ke Pokémon-mu!{VAR:0114:01E5}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_190_020_talk_06",
+      "flags": 4,
+      "text": "Jurus ini naikkan Defense saat isi daya,\nlalu lepaskan hantaman telak!{VAR:0114:01E5}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_190_020_talk_07",
+      "flags": 4,
+      "text": "Pakai baik-baik!{VAR:0114:01E5}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_190_020_talk_08",
+      "flags": 0,
+      "text": "Bikin aku bangga!{VAR:0114:01E5}"
+    },
+    {
+      "index": 23,
+      "label": "msg_7025e15863c37973805bc55baf87678a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_190_255_talk_01",
+      "flags": 4,
+      "text": "Katanya kalau Pokémon pegang Quick Claw,\nwaktu isi dayanya bisa jadi lebih singkat...{VAR:BE01}\nPengen coba sih, tapi sayang juga kalau\nkehilangan momen isi daya yang mantap itu.{VAR:0114:01E5}"
+    }
+  ]
+}

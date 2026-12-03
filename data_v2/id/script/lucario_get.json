@@ -1,0 +1,49 @@
+{
+  "category": "script",
+  "stem": "lucario_get",
+  "rel_dat_path": "ik_message/dat/English/script/lucario_get.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "lucario_get_talk_01",
+      "flags": 0,
+      "text": "Ada Poké Ball berisi Lucario di atas meja.\nApakah kamu ingin membawanya bersamamu?"
+    },
+    {
+      "index": 1,
+      "label": "lucario_get_select_01",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 2,
+      "label": "lucario_get_select_02",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 3,
+      "label": "lucario_get_talk_02",
+      "flags": 0,
+      "text": "Box-mu sudah penuh!"
+    },
+    {
+      "index": 4,
+      "label": "lucario_get_talk_05",
+      "flags": 0,
+      "text": "Kamu membawa Lucario bersamamu!"
+    },
+    {
+      "index": 5,
+      "label": "lucario_get_talk_03",
+      "flags": 0,
+      "text": "Ada surat dari AZ di dekat Poké Ball itu."
+    },
+    {
+      "index": 6,
+      "label": "lucario_get_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}\nUntuk {VAR:0100:0000}—{VAR:BE01}\nKutinggalkan Lucario milikku untukmu sebagai\nsimbol rasa terima kasih dan hormatku.{VAR:BE01}\nLucario ini diberikan padaku oleh seorang Trainer\nyang berharap ia bisa menjagaku tetap aman.{VAR:BE01}\nJika suatu hari kamu bertemu dengannya, tolong\nsampaikan bahwa aku menjaganya hingga akhir.{VAR:BE01}\nHarus kuakui, menurutku kamu adalah seorang\nPokémon Trainer dengan kemampuan terbaik.{VAR:BE01}\nSelama tiga ribu tahun aku mengembara di dunia\nini, tak pernah terbayang akan bertemu manusia\nyang mencapai Mega Evolution bersama Zygarde.{VAR:BE01}\nBegitu banyak kenangan yang terlintas di benakku\nsekarang, di penghujung segalanya...{VAR:BE01}\nAku teringat ibuku memberikanku Floette-ku,\nyang menggenggam bunga hitam langkanya.{VAR:BE01}\nAku teringat kobaran api perang yang merenggut\nsegalanya dariku.{VAR:BE01}\nAku teringat rasa takjub dan bahagia saat\npertama kali menyaksikan Mega Evolution.{VAR:BE01}\nAku teringat pertemuanku dengan para Pokémon\nLegendaris di Kalos.{VAR:BE01}\nAku teringat saat hari kelam menimpa Galar...{VAR:BE01}\nSemua yang berlalu ke masa lampau akan lenyap.\nKenangan ini akan memudar. Begitu pula diriku.{VAR:BE01}\nKisahmu baru saja dimulai, {VAR:0100:0000}.\nAku berdoa agar kamu menjalani hidup tanpa\npenyesalan.{VAR:BE01}\nAku sungguh bersyukur telah mengenalmu.\nTerima kasih."
+    }
+  ]
+}

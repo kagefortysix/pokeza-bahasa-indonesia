@@ -1,0 +1,157 @@
+{
+  "category": "sk",
+  "stem": "sub_179",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_179.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_179_001_talk_01",
+      "flags": 0,
+      "text": "Pokémon-ku, Palossand, kokohnya luar biasa!{VAR:0114:01D8}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_179_001_talk_02",
+      "flags": 0,
+      "text": "Lololosss!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_179_001_talk_03",
+      "flags": 4,
+      "text": "Kalau kamu bisa kalahkan Palossand-ku dalam\n30 detik atau kurang, aku akui kehebatanmu.{VAR:0114:01D8}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_179_001_talk_04",
+      "flags": 0,
+      "text": "Kalau sudah siap kalah dari Palossand-ku,\nbilang saja ya.{VAR:0114:01D8}"
+    },
+    {
+      "index": 4,
+      "label": "msg_7c7d02ecaefe6783966207a7c82c0daa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_179_010_talk_01",
+      "flags": 0,
+      "text": "Yakin bisa kalahkan sahabatku Palossand dalam\n30 detik atau kurang?{VAR:0114:01D8}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_179_010_select_01",
+      "flags": 4,
+      "text": "Tentu saja yakin!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_179_010_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar..."
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_179_010_talk_02",
+      "flags": 0,
+      "text": "Menantang lawan tangguh akan makin berat kalau\nkamu kurang percaya diri.{VAR:0114:01D8}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_179_010_talk_03",
+      "flags": 0,
+      "text": "Kamu bakal terdesak oleh waktu dan pertahanan\nkerasnya! Seperti apa hasilnya nanti?{VAR:0114:01D8}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_179_010_talk_04",
+      "flags": 0,
+      "text": "Lololossssss!"
+    },
+    {
+      "index": 11,
+      "label": "msg_645e8a7b9ced2eb073fb364c7f95a282",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_179_011_talk_01",
+      "flags": 0,
+      "text": "Berapa lama waktumu tadi...?{VAR:0114:01D8}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_179_011_talk_02",
+      "flags": 4,
+      "text": "Ternyata {VAR:0202:0002} detik!{VAR:0114:01D8}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_179_011_talk_03",
+      "flags": 4,
+      "text": "Sudah kuduga kamu nggak bakal bisa mengalahkan\nPalossand-ku secepat itu. Coba lagi saja nanti.{VAR:0114:01D8}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_179_011_talk_04",
+      "flags": 0,
+      "text": "Lololosss!"
+    },
+    {
+      "index": 16,
+      "label": "msg_19e2651e568ff4d549491a9285f5f966",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_179_012_talk_01",
+      "flags": 0,
+      "text": "Berapa lama waktumu tadi...?{VAR:0114:01D8}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_179_012_talk_02",
+      "flags": 4,
+      "text": "Ternyata {VAR:0202:0002} detik!{VAR:0114:01D8}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_179_012_talk_03",
+      "flags": 0,
+      "text": "Tunggu—cuma {VAR:0202:0002} detik?! Berarti...\nkamu lulus tantanganku?!{VAR:0114:01D8}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_179_012_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mengalahkan sahabatku Palossand—dalam\nwaktu kurang dari 30 detik pula...{VAR:BE01}\nAku mengakuinya. Dengan senang hati. Kamu,\n{VAR:0100:0000}, benar-benar Trainer hebat.{VAR:0114:01D8}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_179_012_talk_05",
+      "flags": 0,
+      "text": "Losssssss!"
+    },
+    {
+      "index": 22,
+      "label": "msg_bb79dff6cefeb786c1d4526df86b2c24",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_179_255_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu benar-benar luar biasa, {VAR:0100:0000},\nbisa mengalahkan sahabatku Palossand dalam\nwaktu secepat itu!{VAR:0114:01D8}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_179_255_talk_02",
+      "flags": 0,
+      "text": "Lololosss!"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "category": "sk",
+  "stem": "sub_123",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_123.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_123_001_talk_10",
+      "flags": 0,
+      "text": "Bunu!"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_123_001_talk_20",
+      "flags": 0,
+      "text": "Yo! Ingat aku, kan? Aku sih ingat banget sama\nkamu yang bantu soal Bunnelby jumbo itu!{VAR:0114:0126}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_123_001_talk_30",
+      "flags": 0,
+      "text": "Waktu itu aku cuma bisa diam menonton kamu\nbertarung melawan si raksasa, nggak berguna.{VAR:0114:0126}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_123_001_talk_40",
+      "flags": 4,
+      "text": "Rasa itu menyalakan API semangat di hatiku!{VAR:0114:0126}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_123_001_talk_50",
+      "flags": 4,
+      "text": "Aku mau jadi sekuat kamu!{VAR:0114:0126}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_123_001_talk_60",
+      "flags": 4,
+      "text": "Sejak saat itu, aku latihan keras banget,\nlho.{VAR:BE01}\nAku sadar harus mulai dari nol lagi, baik\nsebagai Trainer maupun pengelana.{VAR:0114:0126}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_123_001_talk_70",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sekarang saatnya lihat hasilnya!\n{VAR:0100:0000}! Kali ini kamu bakal\nmelawan AKU!{VAR:0114:0126}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_123_001_talk_80",
+      "flags": 4,
+      "text": "Kuperlihatkan kehebatan tim sahabatku yang\npunya ikatan super kuat denganku!{VAR:0114:0126}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_123_001_talk_90",
+      "flags": 4,
+      "text": "Uuuh, aku merinding. Atau ini cuma gugup\nsebelum bertarung, ya?{VAR:BE01}\nPokoknya, bilang aja kalau kamu sudah siap\nuntuk pertarungan besar!{VAR:0114:0126}"
+    },
+    {
+      "index": 9,
+      "label": "msg_db9fbaa3ba9276cb54c214449fcaa329",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_123_010_talk_10",
+      "flags": 0,
+      "text": "Kamu nyamperin aku begini, artinya sudah\nsiap bertarung, kan?{VAR:0114:0126}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_123_010_select_01",
+      "flags": 0,
+      "text": "Siap banget!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_123_010_select_02",
+      "flags": 0,
+      "text": "Bukan begitu tepatnya"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_123_010_talk_20",
+      "flags": 4,
+      "text": "Oke! Langsung kita mulai saja, yuk!{VAR:0114:0126}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_123_010_talk_21",
+      "flags": 0,
+      "text": "BUNAAAL!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_123_010_talk_30",
+      "flags": 0,
+      "text": "Ini dia...{VAR:0114:0126}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_123_010_talk_40",
+      "flags": 0,
+      "text": "SAKSIKANLAH...{VAR:0114:0126}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_123_010_talk_50",
+      "flags": 4,
+      "text": "IKATAN BESAR...{VAR:0114:0126}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_123_010_talk_60",
+      "flags": 0,
+      "text": "KAMIII!!!{VAR:0114:0126}"
+    },
+    {
+      "index": 19,
+      "label": "msg_d41d8cd98f00b204e9800998ecf8427e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_123_010_btl01_talk_10",
+      "flags": 0,
+      "text": "Ayo, Bunnelby! Ikatan kita yang paling besar\ndan terhebat! Tunjukkan pada mereka!{VAR:0114:0126}"
+    },
+    {
+      "index": 21,
+      "label": "msg_b01521c41b7969f0c0a4758fb25b033f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_123_011_talk_10",
+      "flags": 0,
+      "text": "Harus diakui, menangkap dan melatih semua\nalpha itu usaha yang besar banget, kan?{VAR:0114:0126}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_123_011_talk_20",
+      "flags": 0,
+      "text": "Alpha itu punya daya tarik tersendiri. Rasanya\nseperti mereka meluap oleh kekuatan alam!{VAR:0114:0126}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_123_011_talk_30",
+      "flags": 4,
+      "text": "Apa dulu seluruh dunia dipenuhi alpha, ya...\nKebayang nggak sih?{VAR:0114:0126}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_123_011_talk_40",
+      "flags": 0,
+      "text": "Ada banyak sekali hal untuk dilihat dan\nditemukan di luar sana... Bikin takjub!{VAR:BE01}\nAku lahir dan besar di Lumiose, tapi rasa takjub\nitu yang bikin aku mulai berkelana.{VAR:0114:0126}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_123_011_talk_50",
+      "flags": 0,
+      "text": "Sekarang aku tahu, penemuan baru tetap\nmenantiku bahkan di kampung halaman.{VAR:0114:0126}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_123_011_talk_60",
+      "flags": 4,
+      "text": "Itu bikin aku sadar sesuatu, tahu nggak?{VAR:0114:0126}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_123_011_talk_70",
+      "flags": 0,
+      "text": "Nggak peduli di negeri asing atau halaman\nrumah sendiri. Tiap hari bisa jadi petualangan!{VAR:BE01}\nYang penting itu apa yang kamu dapat dari\npengalamanmu, di mana pun kamu berada.{VAR:0114:0126}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_123_011_talk_80",
+      "flags": 4,
+      "text": "Kayaknya aku mau santai lebih lama di rumah\ndan lihat ke mana hidup membawaku.{VAR:0114:0126}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_123_011_talk_90",
+      "flags": 0,
+      "text": "Bun bun!"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_123_011_talk_100",
+      "flags": 0,
+      "text": "Makasih pertarungannya, Sobat. Suatu hari aku\npasti bisa mengalahkanmu—lihat saja nanti!{VAR:0114:0126}"
+    }
+  ]
+}

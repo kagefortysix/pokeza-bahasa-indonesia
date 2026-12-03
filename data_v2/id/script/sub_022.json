@@ -1,0 +1,121 @@
+{
+  "category": "script",
+  "stem": "sub_022",
+  "rel_dat_path": "ik_message/dat/English/script/sub_022.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_eaa66218957666b279b7ea528f76b8b5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_022_001_talk_01",
+      "flags": 0,
+      "text": "Lagi! LAGI! Aku butuh api yang lebih panas!{VAR:0114:013B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_022_001_talk_03",
+      "flags": 4,
+      "text": "Ehem. Kayaknya kamu dengar aku bicara\nsendiri cukup keras barusan, ya...{VAR:0114:013B}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_022_001_talk_04",
+      "flags": 0,
+      "text": "Masalahnya, aku tidak bisa dapat api yang\ncukup panas di dapurku.{VAR:BE01}\nLitleo ini pemasok api kami, tapi ia belum\nbisa membara maksimal tanpa bertarung dulu!{VAR:0114:013B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_022_001_talk_05",
+      "flags": 0,
+      "text": "Jadi aku harus minta bantuanmu, kawan baik!{VAR:BE01}\nMaukah kamu bertarung panas denganku dan\nLitleo-ku agar semangatnya menyala?{VAR:0114:013B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_022_001_talk_06",
+      "flags": 0,
+      "text": "Bilang saja kalau kamu sudah siap untuk\npertarungan Pokémon yang panas membara!{VAR:0114:013B}"
+    },
+    {
+      "index": 6,
+      "label": "msg_13a6d9ec8e976a96d4f5cde6ef6f09ac",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_022_010_talk_01",
+      "flags": 0,
+      "text": "Maukah kamu melawan Litleo-ku supaya api\ndi dapurku bisa makin membara?{VAR:0114:013B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_022_010_select_01",
+      "flags": 4,
+      "text": "Kubuat apinya menyala!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_022_010_select_02",
+      "flags": 0,
+      "text": "Bukan gayaku"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_022_010_talk_02",
+      "flags": 4,
+      "text": "Duh, dingin sekali penolakanmu... Kalau begini,\npelangganku bakal dapat makanan dingin juga...{VAR:0114:013B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_022_010_talk_03",
+      "flags": 0,
+      "text": "Ayo bertarung sepanas rasanya terpanggang\njurus Flare Blitz!{VAR:0114:013B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_141011e3de1d8b40cacce97912ccb3b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_022_020_talk_01",
+      "flags": 0,
+      "text": "Pertarungan yang luar biasa sengit! Aku\nsampai hampir ikut terbakar!{VAR:0114:013B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_022_020_talk_04",
+      "flags": 0,
+      "text": "Gimana nih, Litleo?{VAR:BE01}\nSetelah pertarungan tadi, pasti kamu bisa\nkeluarkan api terpanasmu, kan?{VAR:0114:013B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_022_020_talk_06",
+      "flags": 0,
+      "text": "Graa-raowr!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_022_020_talk_07",
+      "flags": 0,
+      "text": "Nah, itu baru semangat, Litleo!{VAR:BE01}\nKita butuh api terpanasmu buat memanggang\nsteak hari ini sampai matang sempurna!{VAR:0114:013B}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_022_020_talk_08",
+      "flags": 0,
+      "text": "Terima kasih banyak! Ini hadiah atas laga\nseru tadi. Pakai pada Pokémon yang terbakar.{VAR:0114:013B}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_022_020_talk_09",
+      "flags": 0,
+      "text": "Ayo kita kembali ke dapur, Litleo.{VAR:BE01}\nPelangganku hari ini beruntung! Mereka bakal\nmenikmati steak dengan panggangan sempurna!{VAR:0114:013B}"
+    }
+  ]
+}

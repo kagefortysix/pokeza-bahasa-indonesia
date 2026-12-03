@@ -1,0 +1,295 @@
+{
+  "category": "script",
+  "stem": "sub_089",
+  "rel_dat_path": "ik_message/dat/English/script/sub_089.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_bf56bd9aa69668190f1b0cf52f095b32",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_089_001_talk_01",
+      "flags": 0,
+      "text": "Pokémon favoritku itu Flabébé!{VAR:0114:0174}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_089_001_talk_02",
+      "flags": 0,
+      "text": "Begitu lahir, tiap Flabébé mencari bunga\nyang disukainya, lalu merawat bunga itu{VAR:BE00}\nseumur hidupnya!{VAR:0114:0174}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_089_001_talk_03",
+      "flags": 0,
+      "text": "Ada lima warna bunga yang bisa dipilih Flabébé:\nmerah, kuning, oranye, biru, atau putih.{VAR:0114:0174}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_089_001_talk_04",
+      "flags": 4,
+      "text": "Aku pengin banget lihat semua warna bunga\nyang bisa dimiliki Flabébé!{VAR:0114:0174}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_089_001_talk_07",
+      "flags": 0,
+      "text": "Melihat Flabébé memegang kelima bunga itu pasti\nbisa memberiku ide warna rambut baru juga.{VAR:0114:0174}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_089_001_talk_08",
+      "flags": 0,
+      "text": "Tolong ya, maukah kamu tunjukkan lima Flabébé,\nmasing-masing dengan warna bunga berbeda?{VAR:0114:0174}"
+    },
+    {
+      "index": 7,
+      "label": "msg_3445451f1648847f8049ca9e4dc3daff",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_089_010_talk_01",
+      "flags": 0,
+      "text": "Katanya Flabébé bisa ditemukan di dekat petak\nbunga dan di atap yang jarang didatangi orang.{VAR:BE01}\nTolong tunjukkan lima Flabébé dengan tiap\nwarna bunganya ya!{VAR:0114:0174}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_089_010_select_01",
+      "flags": 4,
+      "text": "Aku punya Flabébé Bunga Merah"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_089_010_select_02",
+      "flags": 4,
+      "text": "Aku punya Flabébé Bunga Kuning"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_089_010_select_03",
+      "flags": 4,
+      "text": "Aku punya Flabébé Bunga Oranye"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_089_010_select_04",
+      "flags": 4,
+      "text": "Aku punya Flabébé Bunga Biru"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_089_010_select_05",
+      "flags": 4,
+      "text": "Aku punya Flabébé Bunga Putih"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_089_010_select_06",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_089_010_talk_02",
+      "flags": 4,
+      "text": "Wah, yang merah ya? Aku tak sabar melihatnya!{VAR:0114:0174}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_089_010_talk_03",
+      "flags": 4,
+      "text": "Wah, yang kuning ya? Aku tak sabar melihatnya!{VAR:0114:0174}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_089_010_talk_04",
+      "flags": 4,
+      "text": "Wah, yang oranye ya? Aku tak sabar melihatnya!{VAR:0114:0174}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_089_010_talk_05",
+      "flags": 4,
+      "text": "Wah, yang putih ya? Aku tak sabar melihatnya!{VAR:0114:0174}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_089_010_talk_06",
+      "flags": 4,
+      "text": "Wah, yang biru ya? Aku tak sabar melihatnya!{VAR:0114:0174}"
+    },
+    {
+      "index": 20,
+      "label": "msg_fbaa3970e17b81c840b6ab2b4fae7884",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_089_010_talk_11",
+      "flags": 0,
+      "text": "Benar, ini Flabébé Bunga Merah. Terima kasih!{VAR:0114:0174}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_089_010_talk_12",
+      "flags": 0,
+      "text": "Merah itu kesannya penuh gairah, ya kan? Cocok\nbanget nih buat jadi warna rambut baru.{VAR:0114:0174}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_089_010_sys_01",
+      "flags": 0,
+      "text": "Warna rambut merah kini tersedia di salon\nrambut."
+    },
+    {
+      "index": 24,
+      "label": "msg_e34fdce633cfc23681da3c9d807f1a45",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_089_010_talk_21",
+      "flags": 0,
+      "text": "Benar, ini Flabébé Bunga Kuning.\nTerima kasih!{VAR:0114:0174}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_089_010_talk_22",
+      "flags": 0,
+      "text": "Kuning itu ceria banget, ya kan? Cocok banget\nnih buat jadi warna rambut baru.{VAR:0114:0174}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_089_010_sys_02",
+      "flags": 0,
+      "text": "Warna rambut kuning lemon kini tersedia di\nsalon rambut."
+    },
+    {
+      "index": 28,
+      "label": "msg_c34814e7fef15c8ed000f1c8d6d4769a",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_089_010_talk_31",
+      "flags": 0,
+      "text": "Benar, ini Flabébé Bunga Oranye.\nTerima kasih!{VAR:0114:0174}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_089_010_talk_32",
+      "flags": 4,
+      "text": "Oranye mengingatkanku pada musim gugur...\nCocok banget nih buat jadi warna rambut baru.{VAR:0114:0174}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_089_010_sys_03",
+      "flags": 0,
+      "text": "Warna rambut oranye kini tersedia di salon\nrambut."
+    },
+    {
+      "index": 32,
+      "label": "msg_662e43b33f0a60ce84f93bbec1ab6d35",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_089_010_talk_41",
+      "flags": 0,
+      "text": "Benar, ini Flabébé Bunga Biru. Terima kasih!{VAR:0114:0174}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_089_010_talk_42",
+      "flags": 0,
+      "text": "Biru bikin terasa bebas banget, ya kan? Cocok\nbanget nih buat jadi warna rambut baru.{VAR:0114:0174}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_089_010_sys_04",
+      "flags": 0,
+      "text": "Warna rambut biru kini tersedia di salon\nrambut."
+    },
+    {
+      "index": 36,
+      "label": "msg_bf20fb6550e071ed136557f9c6069f8f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_089_010_talk_51",
+      "flags": 0,
+      "text": "Benar, ini Flabébé Bunga Putih.\nTerima kasih!{VAR:0114:0174}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_089_010_talk_52",
+      "flags": 0,
+      "text": "Putih mengingatkanku pada salju... Cocok banget\nnih buat jadi warna rambut baru.{VAR:0114:0174}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_089_010_sys_05",
+      "flags": 0,
+      "text": "Warna rambut putih kini tersedia di salon\nrambut."
+    },
+    {
+      "index": 40,
+      "label": "msg_43e600e02caba36ab26f9c02f7974ab0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_089_020_talk_01",
+      "flags": 4,
+      "text": "Oh, makasih sudah menunjukkan semua Flabébé itu!\nPaduannya seperti pelangi yang indah banget!{VAR:0114:0174}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_089_020_talk_02",
+      "flags": 0,
+      "text": "Membayangkan si manis penuh warna itu bikin aku\ningin meracik lebih banyak lagi warna rambut!{VAR:0114:0174}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_089_020_talk_03",
+      "flags": 0,
+      "text": "Mumpung idenya masih segar... biar kubuatkan\nbeberapa warna baru buat kamu coba!{VAR:0114:0174}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_089_020_sys_01",
+      "flags": 0,
+      "text": "Warna rambut aqua, ungu, dan pink menyala kini\ntersedia di salon rambut."
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_089_020_talk_05",
+      "flags": 0,
+      "text": "Melihat semua Flabébé itu bikin aku jadi ingin\nmerawatnya sendiri juga!{VAR:0114:0174}"
+    },
+    {
+      "index": 46,
+      "label": "msg_8c125ffd990167c7cf48be5cdf7e4d4e",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_089_255_talk_01",
+      "flags": 4,
+      "text": "Setelah kamu tunjukkan semua Flabébé itu,\naku pergi menangkap beberapa sendiri!{VAR:0114:0174}"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "category": "script",
+  "stem": "sub_073",
+  "rel_dat_path": "ik_message/dat/English/script/sub_073.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_8464680b3d716191f7a80197bb5decd4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_073_001_talk_01",
+      "flags": 0,
+      "text": "Orang cenderung menilai dari penampilan\nsecara tidak sadar, meski tak bermaksud begitu.{VAR:0114:016B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_073_001_talk_02",
+      "flags": 4,
+      "text": "Bisakah kamu melihat jati diri di balik\npenampilan luar? Kalau ya, lawanlah aku.{VAR:BE01}\nPokémon-ku sangat luar biasa kuat, sampai\naku sendiri bingung mengendalikannya!{VAR:0114:016B}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_073_001_talk_03",
+      "flags": 0,
+      "text": "Silakan temui aku lagi kalau kamu sudah\nsiap untuk pertarungan Pokémon kita.{VAR:0114:016B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_34986e01ad4373bd9a8c47697e0c0e2a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_073_010_talk_01",
+      "flags": 0,
+      "text": "Kamu tetap mau melawanku meski sudah\nkuperingatkan soal kekuatan Pokémon-ku?{VAR:0114:016B}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_073_010_select_01",
+      "flags": 4,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_073_010_select_02",
+      "flags": 0,
+      "text": "Tidak, terima kasih"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_073_010_talk_02",
+      "flags": 0,
+      "text": "Ya, keputusan yang bijak.{VAR:BE01}\nKalau belum yakin bisa membaca lawan,\nlebih baik hindari pertarungan sia-sia.{VAR:0114:016B}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_073_010_talk_03",
+      "flags": 0,
+      "text": "Jadi kamu yakin bisa melihat wujud asli\nPokémon-ku yang luar biasa kuat itu, hm?{VAR:BE00}\nBaiklah, aku menantikan pertarungan ini!{VAR:0114:016B}"
+    },
+    {
+      "index": 10,
+      "label": "msg_ec9f7bd0946e00ee7a207b8ab842b876",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_073_020_talk_01",
+      "flags": 0,
+      "text": "Walau kelihatannya begitu, semua Pokémon-ku\npetarung tangguh yang kenyang pengalaman{VAR:BE00}\ndan penuh kekuatan.{VAR:0114:016B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_073_020_talk_02",
+      "flags": 0,
+      "text": "Banyak lawan lengah begitu melihat wajah\nimut mereka, dan akhirnya langsung kami{VAR:BE00}\nhabisi dengan telak!{VAR:0114:016B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_073_020_talk_03",
+      "flags": 0,
+      "text": "Hal itu tidak berlaku bagi Trainer yang\nserius bertarung.{VAR:BE01}\nMereka bisa langsung menangkap kekuatan\nsejati Pokémon saat melihatnya beraksi.{VAR:0114:016B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_073_020_talk_04",
+      "flags": 0,
+      "text": "Kita sering dilarang menilai dari luar,\ntapi tetap saja melakukannya karena...{VAR:BE00}\nkita tak pernah tahu apa yang ada di dalam.{VAR:BE01}\nKarena itu aku dan Pokémon-ku akan terus\nmemanfaatkan siapa pun yang cukup bodoh{VAR:BE00}\nuntuk meremehkan kami!{VAR:0114:016B}"
+    }
+  ]
+}

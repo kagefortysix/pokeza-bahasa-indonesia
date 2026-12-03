@@ -1,0 +1,43 @@
+{
+  "category": "common",
+  "stem": "trade_demo",
+  "rel_dat_path": "ik_message/dat/English/common/trade_demo.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "trade_demo_01_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Mengirim {VAR:0102:0000} ke\n{VAR:0100:0001}. Selamat tinggal,\n{VAR:0102:0000}!"
+    },
+    {
+      "index": 1,
+      "label": "msg_593de8880919ac471861a35469d26be4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "trade_demo_02_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0001} mengirimkan\n{VAR:0102:0002}."
+    },
+    {
+      "index": 3,
+      "label": "trade_demo_02_02",
+      "flags": 0,
+      "text": "Jaga {VAR:0102:0002} baik-baik ya!"
+    },
+    {
+      "index": 4,
+      "label": "msg_50083b68667ab73ed6e64c720eb0bcde",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_eb63d784e3e154744e74be3cd5055593",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    }
+  ]
+}

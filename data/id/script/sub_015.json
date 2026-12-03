@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "sub_015",
+  "rel_dat_path": "ik_message/dat/English/script/sub_015.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_e807423ecb6b35762288e8f6f16e211a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_015_001_talk_01",
+      "flags": 0,
+      "text": "Halo! Kira-kira bisa bantu aku sebentar?{VAR:BE01}\nJadi aku baru buka jasa angkut Gogoat, tapi\nsemua Gogoat-ku ukurannya agak kecil.{VAR:0114:0133}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_015_001_talk_02",
+      "flags": 0,
+      "text": "Yang kubutuhkan itu Gogoat besar yang kuat\nmembawa paket berukuran besar untuk pelanggan.{VAR:0114:0133}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_015_001_talk_03",
+      "flags": 0,
+      "text": "Bisa tolong tangkapkan Gogoat berukuran ekstra\nbesar untukku?{VAR:BE01}\nKalau mau tahu ukuran Pokémon, cek saja di\nringkasannya! Pasti tertera di sana!{VAR:0114:0133}"
+    },
+    {
+      "index": 4,
+      "label": "msg_b0e72e9c0dd74657c7cedb503a088d93",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_015_010_talk_01",
+      "flags": 0,
+      "text": "Sudah bawa Gogoat ekstra besar untukku?{VAR:0114:0133}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_015_010_select_01",
+      "flags": 0,
+      "text": "Sudah—ada di sini!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_015_010_select_02",
+      "flags": 0,
+      "text": "Belum nih, maaf"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_015_010_talk_14",
+      "flags": 4,
+      "text": "Wah! Mari kita lihat kalau begitu!{VAR:0114:0133}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_015_010_talk_02",
+      "flags": 0,
+      "text": "Kabari aku ya kalau kamu berhasil menangkap\nGogoat ekstra besar, oke?{VAR:0114:0133}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_015_010_talk_03",
+      "flags": 4,
+      "text": "Waduh. Yang ini kurang besar, maaf ya. Aku\nbutuh Gogoat dengan kategori ukuran XL!{VAR:0114:0133}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_015_010_talk_04",
+      "flags": 0,
+      "text": "Nah, ini baru Gogoat raksasa! Benar-benar\nkehebatan ekstra besar yang luar biasa!{VAR:0114:0133}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_015_010_talk_06",
+      "flags": 0,
+      "text": "ASTAGA?! Besar sekali! Jauh lebih besar dari\nyang pernah kubayangkan!{VAR:0114:0133}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_015_010_talk_08",
+      "flags": 0,
+      "text": "Dengan bantuan jagoan sekeren ini, kita pasti\nbisa angkut paket besar tanpa masalah!{VAR:BE01}\nSenang bekerja sama denganmu, Gogoat!{VAR:0114:0133}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_015_010_talk_09",
+      "flags": 0,
+      "text": "Gogooo!!!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_015_010_talk_10",
+      "flags": 0,
+      "text": "Geeeh..."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_015_010_talk_11",
+      "flags": 4,
+      "text": "Eh, jangan khawatir, rekan-rekan kecilku! Aku\nnggak bakal melupakan kalian kok!{VAR:0114:0133}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_015_010_talk_12",
+      "flags": 0,
+      "text": "Pengalaman di Gogoat Shuttle membuat kalian\ntahu segalanya tentang Lumiose!{VAR:BE01}\nAku mengandalkan kalian untuk mengajari anak\nbaru ini, oke? Aku percaya pada kalian!{VAR:0114:0133}"
+    },
+    {
+      "index": 18,
+      "label": "msg_e2259119783d4757947a9ad993dea699",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_015_255_talk_01",
+      "flags": 0,
+      "text": "Dulu kami mengelola layanan transportasi\nGogoat Shuttle hingga beberapa tahun lalu.{VAR:BE01}\nTapi Lumiose berubah, jadi waktunya memulai\nhal baru untukku dan para Pokémon-ku!{VAR:0114:0133}"
+    }
+  ]
+}

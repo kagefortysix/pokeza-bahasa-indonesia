@@ -1,0 +1,595 @@
+{
+  "category": "script",
+  "stem": "restaurant",
+  "rel_dat_path": "ik_message/dat/English/script/restaurant.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_restaurant_01_talk_01",
+      "flags": 0,
+      "text": "Selamat datang di Restaurant Le Nah. Cita rasa\nkami tak akan pernah membuat lidahmu kewalahan."
+    },
+    {
+      "index": 1,
+      "label": "msg_restaurant_01_sub_talk_01",
+      "flags": 0,
+      "text": "Kami senang hati menyajikan jamuan tiga hidangan\npenuh pertarungan Pokémon di tempat kami.{VAR:BE01}\nCicipan pertama dari sajian pertarungan lezat\nini gratis. Apakah kamu mau mencobanya?"
+    },
+    {
+      "index": 2,
+      "label": "msg_restaurant_01_talk_02",
+      "flags": 0,
+      "text": "Kami senang hati menyajikan jamuan tiga hidangan\npenuh pertarungan Pokémon di tempat kami hanya{VAR:BE00}\nseharga {SYM:E300}3,000. Apakah kamu mau mencobanya?"
+    },
+    {
+      "index": 3,
+      "label": "msg_restaurant_01_select_01",
+      "flags": 4,
+      "text": "Aku mau coba"
+    },
+    {
+      "index": 4,
+      "label": "msg_restaurant_01_select_02",
+      "flags": 0,
+      "text": "Jelaskan lebih lanjut"
+    },
+    {
+      "index": 5,
+      "label": "msg_restaurant_01_select_03",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 6,
+      "label": "msg_restaurant_01_talk_03",
+      "flags": 4,
+      "text": "Senang mendengarnya. Silakan lewat sini."
+    },
+    {
+      "index": 7,
+      "label": "msg_restaurant_01_talk_04",
+      "flags": 4,
+      "text": "Ah, ya... tapi, maaf... uangmu belum cukup\nuntuk itu.{VAR:BE01}\nKami menghargai selera humormu, tapi kami\nmenjalankan bisnis yang serius di sini..."
+    },
+    {
+      "index": 8,
+      "label": "msg_restaurant_01_talk_05",
+      "flags": 4,
+      "text": "Jika ikut serta, kamu harus mengalahkan\ntiga Trainer pencinta kuliner berturut-turut{VAR:BE00}\ntanpa menyembuhkan Pokémon-mu di sela duel."
+    },
+    {
+      "index": 9,
+      "label": "msg_restaurant_01_talk_06",
+      "flags": 0,
+      "text": "Kami tunggu kedatanganmu kembali."
+    },
+    {
+      "index": 10,
+      "label": "msg_restaurant_01_talk_07",
+      "flags": 0,
+      "text": "Untuk hidangan pertama, kami sajikan\nPokémon milik Audrey.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 11,
+      "label": "msg_restaurant_01_talk_08",
+      "flags": 0,
+      "text": "Untuk hidangan kedua, kami sajikan\nPokémon milik Thomas.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 12,
+      "label": "msg_restaurant_01_talk_09",
+      "flags": 4,
+      "text": "Dan untuk hidangan ketiga, kami sajikan\nPokémon milik Thierry.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 13,
+      "label": "msg_restaurant_01_talk_10",
+      "flags": 0,
+      "text": "Selamat, pelanggan terhormat. Kamu sudah\nmenikmati seluruh sajian duel kami!"
+    },
+    {
+      "index": 14,
+      "label": "msg_restaurant_01_talk_11",
+      "flags": 0,
+      "text": "Silakan terima hadiah ini."
+    },
+    {
+      "index": 15,
+      "label": "msg_restaurant_01_talk_12",
+      "flags": 0,
+      "text": "Kami menantikan kunjunganmu berikutnya."
+    },
+    {
+      "index": 16,
+      "label": "msg_restaurant_01_talk_13",
+      "flags": 0,
+      "text": "Kamu tidak punya Pokémon lagi yang bisa\nbertarung."
+    },
+    {
+      "index": 17,
+      "label": "msg_restaurant_01_talk_15",
+      "flags": 0,
+      "text": "Kamu tidak bisa bergerak lagi..."
+    },
+    {
+      "index": 18,
+      "label": "msg_restaurant_01_talk_14",
+      "flags": 0,
+      "text": "Sayang sekali kamu belum bisa menghabiskan\nsemua sajian duel Pokémon. Meski begitu,{VAR:BE00}\nkami harap kamu berkunjung lagi nanti."
+    },
+    {
+      "index": 19,
+      "label": "msg_restaurant_01_sub_talk_02",
+      "flags": 0,
+      "text": "Magnifique!{VAR:BE01}\nIni sedikit tanda terima kasih karena kamu\nsudah menikmati semua sajian restoran kami."
+    },
+    {
+      "index": 20,
+      "label": "msg_restaurant_01_sub_talk_03",
+      "flags": 0,
+      "text": "Mulai kunjungan berikutnya, tarif normal\n{SYM:E300}3,000 berlaku, tapi kami harap kamu kembali."
+    },
+    {
+      "index": 21,
+      "label": "msg_59d2908548d8e0ee5e80f33d927ef23b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_restaurant_02_talk_01",
+      "flags": 0,
+      "text": "Selamat datang dan terima kasih sudah mampir!\nIni Restaurant Le Yeah, ya kan?{VAR:BE01}\nHidangan dan layanan kami sekelas bintang dua—\nmau coba sendiri?"
+    },
+    {
+      "index": 23,
+      "label": "msg_restaurant_02_sub_talk_01",
+      "flags": 0,
+      "text": "Dengan bangga, Le Yeah menyajikan pesta\nlima hidangan duel Pokémon sekaligus.{VAR:BE01}\nCicipan pertama sajian duel istimewa ini\ngratis, lho—mau coba?"
+    },
+    {
+      "index": 24,
+      "label": "msg_restaurant_02_talk_02",
+      "flags": 0,
+      "text": "Dengan bangga, Le Yeah menyajikan pesta\nlima hidangan duel Pokémon seharga {SYM:E300}15,000.{VAR:BE00}\nMau coba?"
+    },
+    {
+      "index": 25,
+      "label": "msg_restaurant_02_select_01",
+      "flags": 4,
+      "text": "Aku mau coba"
+    },
+    {
+      "index": 26,
+      "label": "msg_restaurant_02_select_02",
+      "flags": 0,
+      "text": "Jelaskan lebih lanjut"
+    },
+    {
+      "index": 27,
+      "label": "msg_restaurant_02_select_03",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 28,
+      "label": "msg_restaurant_02_talk_03",
+      "flags": 0,
+      "text": "Ya, kan? Kalau begitu, silakan lewat sini."
+    },
+    {
+      "index": 29,
+      "label": "msg_restaurant_02_talk_04",
+      "flags": 4,
+      "text": "Aduh, agak susah bilangnya, tapi sepertinya\nuangmu belum cukup, ya?"
+    },
+    {
+      "index": 30,
+      "label": "msg_restaurant_02_talk_05",
+      "flags": 4,
+      "text": "Kalau ikut, kamu harus mengalahkan lima\nTrainer berturut-turut tanpa menyembuhkan{VAR:BE00}\nPokémon-mu di sela pertarungan, ya."
+    },
+    {
+      "index": 31,
+      "label": "msg_restaurant_02_talk_06",
+      "flags": 0,
+      "text": "Kami tunggu kedatanganmu kembali."
+    },
+    {
+      "index": 32,
+      "label": "msg_restaurant_02_talk_07",
+      "flags": 0,
+      "text": "Untuk hidangan pertama, dengan bangga kami\nsajikan Pokémon milik Talia.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 33,
+      "label": "msg_restaurant_02_talk_08",
+      "flags": 0,
+      "text": "Untuk hidangan kedua, dengan bangga kami\nsajikan Pokémon milik Georges.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 34,
+      "label": "msg_restaurant_02_talk_09",
+      "flags": 0,
+      "text": "Untuk hidangan ketiga, dengan bangga kami\nsajikan Pokémon milik Michelle.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 35,
+      "label": "msg_restaurant_02_talk_10",
+      "flags": 0,
+      "text": "Untuk hidangan keempat, dengan bangga kami\nsajikan Pokémon milik Adeline.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 36,
+      "label": "msg_restaurant_02_talk_11",
+      "flags": 0,
+      "text": "Untuk hidangan kelima, dengan bangga kami\nsajikan Pokémon milik Yannick.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 37,
+      "label": "msg_restaurant_02_talk_12",
+      "flags": 0,
+      "text": "Selamat! Kamu benar-benar sudah menikmati\nseluruh sajian duel kami!"
+    },
+    {
+      "index": 38,
+      "label": "msg_restaurant_02_talk_13",
+      "flags": 0,
+      "text": "Ini, silakan ambil hadiahnya."
+    },
+    {
+      "index": 39,
+      "label": "msg_restaurant_02_talk_14",
+      "flags": 0,
+      "text": "Mampir lagi lain kali, ya!"
+    },
+    {
+      "index": 40,
+      "label": "msg_restaurant_02_talk_15",
+      "flags": 0,
+      "text": "Kamu tidak punya Pokémon lagi yang bisa\nbertarung."
+    },
+    {
+      "index": 41,
+      "label": "msg_restaurant_02_talk_17",
+      "flags": 0,
+      "text": "Kamu tidak bisa bergerak lagi..."
+    },
+    {
+      "index": 42,
+      "label": "msg_restaurant_02_talk_16",
+      "flags": 4,
+      "text": "Sayang sekali kamu belum sanggup melahap habis\nsemua duel Pokémon-nya. Mampir lagi nanti, ya!"
+    },
+    {
+      "index": 43,
+      "label": "msg_restaurant_02_sub_talk_02",
+      "flags": 0,
+      "text": "Fantastique!{VAR:BE01}\nIni sedikit tanda terima kasih karena sudah\nmenikmati semua sajian restoran kami, ya."
+    },
+    {
+      "index": 44,
+      "label": "msg_restaurant_02_sub_talk_03",
+      "flags": 0,
+      "text": "Di kunjungan berikutnya ada biaya normal\n{SYM:E300}15,000, tapi kami harap kamu datang lagi."
+    },
+    {
+      "index": 45,
+      "label": "msg_b346d00eb514b20fbb856f8518217f43",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_restaurant_03_talk_01",
+      "flags": 0,
+      "text": "Kami bangga hanya menyajikan yang terbaik.\nSelamat datang di Restaurant Le Wow."
+    },
+    {
+      "index": 47,
+      "label": "msg_restaurant_03_sub_talk_01",
+      "flags": 4,
+      "text": "Sajian utama kami untuk para penikmat sejati\nadalah perjamuan 10 hidangan duel Pokémon.{VAR:BE01}\nTantangan duel kuliner ini gratis untuk\ntamu pertama kali. Berminat mencobanya?"
+    },
+    {
+      "index": 48,
+      "label": "msg_restaurant_03_talk_02",
+      "flags": 4,
+      "text": "Sajian utama kami untuk para penikmat sejati\nadalah perjamuan 10 hidangan duel Pokémon{VAR:BE00}\nhanya {SYM:E300}100,000. Berminat mencobanya?"
+    },
+    {
+      "index": 49,
+      "label": "msg_restaurant_03_select_01",
+      "flags": 4,
+      "text": "Aku mau coba"
+    },
+    {
+      "index": 50,
+      "label": "msg_restaurant_03_select_02",
+      "flags": 0,
+      "text": "Jelaskan lebih lanjut"
+    },
+    {
+      "index": 51,
+      "label": "msg_restaurant_03_select_03",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 52,
+      "label": "msg_restaurant_03_talk_03",
+      "flags": 0,
+      "text": "Luar biasa. Kalau begitu, silakan lewat sini."
+    },
+    {
+      "index": 53,
+      "label": "msg_restaurant_03_talk_04",
+      "flags": 4,
+      "text": "Mohon maaf sekali, sepertinya restoran kami\nbelum sesuai dengan anggaranmu saat ini..."
+    },
+    {
+      "index": 54,
+      "label": "msg_restaurant_03_talk_05",
+      "flags": 4,
+      "text": "Di restoran kami, kamu harus menaklukkan\n10 Trainer berturut-turut tanpa menyembuhkan{VAR:BE00}\nPokémon di timmu di sela pertarungan."
+    },
+    {
+      "index": 55,
+      "label": "msg_restaurant_03_talk_06",
+      "flags": 0,
+      "text": "Kami tunggu kedatanganmu kembali."
+    },
+    {
+      "index": 56,
+      "label": "msg_restaurant_03_talk_07",
+      "flags": 0,
+      "text": "Untuk hidangan pertama, suatu kehormatan\nmenyajikan Pokémon milik Joelle.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 57,
+      "label": "msg_restaurant_03_talk_08",
+      "flags": 0,
+      "text": "Untuk hidangan kedua, suatu kehormatan\nmenyajikan Pokémon milik Julius.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 58,
+      "label": "msg_restaurant_03_talk_09",
+      "flags": 0,
+      "text": "Untuk hidangan ketiga, suatu kehormatan\nmenyajikan Pokémon milik Sevra.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 59,
+      "label": "msg_restaurant_03_talk_10",
+      "flags": 0,
+      "text": "Untuk hidangan keempat, suatu kehormatan\nmenyajikan Pokémon milik Perceval.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 60,
+      "label": "msg_restaurant_03_talk_11",
+      "flags": 0,
+      "text": "Untuk hidangan kelima, suatu kehormatan\nmenyajikan Pokémon milik Germain.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 61,
+      "label": "msg_restaurant_03_talk_12",
+      "flags": 0,
+      "text": "Untuk hidangan keenam, suatu kehormatan\nmenyajikan Pokémon milik Estelle.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 62,
+      "label": "msg_restaurant_03_talk_13",
+      "flags": 0,
+      "text": "Untuk hidangan ketujuh, suatu kehormatan\nmenyajikan Pokémon milik Fabia.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 63,
+      "label": "msg_restaurant_03_talk_14",
+      "flags": 0,
+      "text": "Untuk hidangan kedelapan, suatu kehormatan\nmenyajikan Pokémon milik Paula.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 64,
+      "label": "msg_restaurant_03_talk_15",
+      "flags": 0,
+      "text": "Untuk hidangan kesembilan, suatu kehormatan\nmenyajikan Pokémon milik Maisie.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 65,
+      "label": "msg_restaurant_03_talk_16",
+      "flags": 0,
+      "text": "Untuk hidangan kesepuluh, suatu kehormatan\nmenyajikan Pokémon milik Christophe.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 66,
+      "label": "msg_restaurant_03_talk_17",
+      "flags": 0,
+      "text": "Selamat! Kamu benar-benar sudah menikmati\nseluruh perjamuan duel kami."
+    },
+    {
+      "index": 67,
+      "label": "msg_restaurant_03_talk_18",
+      "flags": 0,
+      "text": "Mohon terima persembahan sederhana ini."
+    },
+    {
+      "index": 68,
+      "label": "msg_restaurant_03_talk_19",
+      "flags": 0,
+      "text": "Kami menantikan kunjunganmu berikutnya."
+    },
+    {
+      "index": 69,
+      "label": "msg_restaurant_03_talk_20",
+      "flags": 0,
+      "text": "Kamu tidak punya Pokémon lagi yang bisa\nbertarung."
+    },
+    {
+      "index": 70,
+      "label": "msg_restaurant_03_talk_22",
+      "flags": 0,
+      "text": "Kamu tidak bisa bergerak lagi..."
+    },
+    {
+      "index": 71,
+      "label": "msg_restaurant_03_talk_21",
+      "flags": 0,
+      "text": "Sayang sekali kamu belum bisa menikmati habis\npesta duel Pokémon-mu... namun kami harap{VAR:BE00}\nkamu berkenan datang kembali."
+    },
+    {
+      "index": 72,
+      "label": "msg_restaurant_03_sub_talk_02",
+      "flags": 4,
+      "text": "Incroyable!{VAR:BE01}\nIni sedikit tanda terima kasih karena kamu\nsudah menikmati seluruh sajian restoran kami."
+    },
+    {
+      "index": 73,
+      "label": "msg_restaurant_03_sub_talk_03",
+      "flags": 0,
+      "text": "Pada kunjungan berikutnya berlaku tarif normal\n{SYM:E300}100,000, dan kami harap bertemu lagi."
+    },
+    {
+      "index": 74,
+      "label": "msg_b6fe23d2151f284a356b2019bd4bdd9f",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "msg_restaurant_04_talk_01",
+      "flags": 0,
+      "text": "Selamat datang, selamat datang! Ayo masuk!"
+    },
+    {
+      "index": 76,
+      "label": "msg_restaurant_04_sub_talk_01",
+      "flags": 0,
+      "text": "Satu-satunya restoran di kota yang bikin kamu\nbergerak! Selamat datang di Sushi High Roller!{VAR:BE01}\nMau pesan apa? Tertarik coba lima duel\nsuper segar secara beruntun?{VAR:BE01}\nCicipan pertama tentu gratis—tapi lawanmu\nnanti adalah para Pokémon!"
+    },
+    {
+      "index": 77,
+      "label": "msg_restaurant_04_talk_02",
+      "flags": 0,
+      "text": "Satu-satunya restoran di kota yang bikin kamu\nbergerak! Selamat datang di Sushi High Roller!{VAR:BE01}\nMau pesan apa? Kami punya lima duel super\nsegar beruntun, harganya cuma {SYM:E300}30,000.{VAR:BE00}\nGimana? Siap meluncur?"
+    },
+    {
+      "index": 78,
+      "label": "msg_restaurant_04_select_01",
+      "flags": 4,
+      "text": "Aku mau coba"
+    },
+    {
+      "index": 79,
+      "label": "msg_restaurant_04_select_02",
+      "flags": 0,
+      "text": "Jelaskan lebih lanjut"
+    },
+    {
+      "index": 80,
+      "label": "msg_restaurant_04_select_03",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 81,
+      "label": "msg_restaurant_04_talk_03",
+      "flags": 0,
+      "text": "Siap! Kalau begitu, ikuti aku ke sini."
+    },
+    {
+      "index": 82,
+      "label": "msg_restaurant_04_talk_04",
+      "flags": 4,
+      "text": "Wah, agak nggak enak bilangnya, tapi sepertinya\nuangmu belum cukup, nih."
+    },
+    {
+      "index": 83,
+      "label": "msg_restaurant_04_talk_05",
+      "flags": 4,
+      "text": "Kalau ikut, kamu harus menang lima duel\nberuntun tanpa menyembuhkan Pokémon di timmu{VAR:BE00}\ndi sela pertarungan."
+    },
+    {
+      "index": 84,
+      "label": "msg_restaurant_04_talk_06",
+      "flags": 0,
+      "text": "Kami tunggu kedatanganmu lagi!"
+    },
+    {
+      "index": 85,
+      "label": "msg_restaurant_04_talk_07",
+      "flags": 0,
+      "text": "Untuk hidangan pertama, nikmati sajian Pokémon\nserangga dengan hiasan Meadow Pattern.{VAR:BE01}\nBon appétit!"
+    },
+    {
+      "index": 86,
+      "label": "msg_restaurant_04_talk_08",
+      "flags": 0,
+      "text": "Untuk hidangan kedua, nikmati pilihan\nPokémon dari Miroir Way.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 87,
+      "label": "msg_restaurant_04_talk_09",
+      "flags": 0,
+      "text": "Untuk hidangan ketiga, nikmati pilihan\nPokémon dari Lost Hotel.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 88,
+      "label": "msg_restaurant_04_talk_10",
+      "flags": 0,
+      "text": "Untuk hidangan keempat, nikmati pilihan\nPokémon dari Winding Woods.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 89,
+      "label": "msg_restaurant_04_talk_11",
+      "flags": 0,
+      "text": "Untuk hidangan kelima, nikmati pilihan Pokémon\nyang menyukai batu evolusi.{VAR:BE01}\nBon appétit."
+    },
+    {
+      "index": 90,
+      "label": "msg_restaurant_04_talk_12",
+      "flags": 0,
+      "text": "Selamat! Kamu sudah melahap habis semua\nsajian duel super segar kami!"
+    },
+    {
+      "index": 91,
+      "label": "msg_restaurant_04_talk_13",
+      "flags": 0,
+      "text": "Ini ada sedikit hadiah buat kamu."
+    },
+    {
+      "index": 92,
+      "label": "msg_restaurant_04_talk_14",
+      "flags": 0,
+      "text": "Sampai ketemu lagi lain kali!"
+    },
+    {
+      "index": 93,
+      "label": "msg_restaurant_04_talk_15",
+      "flags": 0,
+      "text": "Kamu tidak punya Pokémon lagi yang bisa\nbertarung."
+    },
+    {
+      "index": 94,
+      "label": "msg_restaurant_04_talk_17",
+      "flags": 0,
+      "text": "Kamu tidak bisa bergerak lagi..."
+    },
+    {
+      "index": 95,
+      "label": "msg_restaurant_04_talk_16",
+      "flags": 4,
+      "text": "Sayang sekali kamu nggak sanggup melahap\npesta duel Pokémon tadi. Tapi kami harap kamu{VAR:BE00}\nmampir lagi nanti!"
+    },
+    {
+      "index": 96,
+      "label": "msg_restaurant_04_sub_talk_02",
+      "flags": 0,
+      "text": "Pasti kenyang banget sampai begah, kan?{VAR:BE01}\nIni sedikit tanda terima kasih karena kamu\nsudah menikmati semua sajian kami. Ambil, ya!"
+    },
+    {
+      "index": 97,
+      "label": "msg_restaurant_04_sub_talk_03",
+      "flags": 0,
+      "text": "Lain kali tarif normal {SYM:E300}30,000 berlaku, ya,\ntapi kami harap banget kamu balik lagi!"
+    }
+  ]
+}

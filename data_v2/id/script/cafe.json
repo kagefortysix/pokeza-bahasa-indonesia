@@ -1,0 +1,889 @@
+{
+  "category": "script",
+  "stem": "cafe",
+  "rel_dat_path": "ik_message/dat/English/script/cafe.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_waitress_01",
+      "flags": 0,
+      "text": "Mau pesan apa?"
+    },
+    {
+      "index": 1,
+      "label": "msg_waitress_select_01",
+      "flags": 0,
+      "text": "Sesuatu dari menu kopi"
+    },
+    {
+      "index": 2,
+      "label": "msg_waitress_select_02",
+      "flags": 0,
+      "text": "Sesuatu dari menu teh"
+    },
+    {
+      "index": 3,
+      "label": "msg_waitress_select_03",
+      "flags": 0,
+      "text": "Sesuatu yang lain"
+    },
+    {
+      "index": 4,
+      "label": "msg_waitress_select_04",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 5,
+      "label": "msg_waitress_02",
+      "flags": 0,
+      "text": "Kami tunggu kedatangannya kembali."
+    },
+    {
+      "index": 6,
+      "label": "msg_waitress_07",
+      "flags": 0,
+      "text": "Totalnya {SYM:E300}{VAR:0206:0000,002C}, ya?"
+    },
+    {
+      "index": 7,
+      "label": "msg_waitress_08",
+      "flags": 0,
+      "text": "Mau pesan apa?"
+    },
+    {
+      "index": 8,
+      "label": "msg_waitress_03",
+      "flags": 0,
+      "text": "Maaf, sepertinya uangmu tidak cukup."
+    },
+    {
+      "index": 9,
+      "label": "msg_waitress_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Satu {VAR:01CF:0000},\nsegera datang. Silakan duduk dulu\nselagi aku menyiapkan minumanmu."
+    },
+    {
+      "index": 10,
+      "label": "msg_waitress_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini dia {VAR:01CF:0000}\npesananmu. Selamat menikmati."
+    },
+    {
+      "index": 11,
+      "label": "msg_waitress_06",
+      "flags": 4,
+      "text": "Sudah siap untuk pergi?"
+    },
+    {
+      "index": 12,
+      "label": "msg_cafe_cmn_yes",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 13,
+      "label": "msg_cafe_cmn_no",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 14,
+      "label": "msg_d5cce031fbd0207d2d6bfa1f365331c9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_waiter_01",
+      "flags": 0,
+      "text": "Hari ini mau pesan apa?"
+    },
+    {
+      "index": 16,
+      "label": "msg_waiter_select_01",
+      "flags": 0,
+      "text": "Sesuatu dari menu kopi"
+    },
+    {
+      "index": 17,
+      "label": "msg_waiter_select_02",
+      "flags": 0,
+      "text": "Sesuatu dari menu teh"
+    },
+    {
+      "index": 18,
+      "label": "msg_waiter_select_03",
+      "flags": 0,
+      "text": "Sesuatu yang lain"
+    },
+    {
+      "index": 19,
+      "label": "msg_waiter_select_04",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 20,
+      "label": "msg_waiter_02",
+      "flags": 4,
+      "text": "Baik! Kami tunggu kedatangannya lagi."
+    },
+    {
+      "index": 21,
+      "label": "msg_waiter_07",
+      "flags": 0,
+      "text": "Totalnya {SYM:E300}{VAR:0206:0000,002C}. Bagaimana, setuju?"
+    },
+    {
+      "index": 22,
+      "label": "msg_waiter_08",
+      "flags": 0,
+      "text": "Hari ini mau pesan apa?"
+    },
+    {
+      "index": 23,
+      "label": "msg_waiter_03",
+      "flags": 4,
+      "text": "Maaf, tapi uangmu tidak cukup untuk\nmembayar minuman yang kamu pilih."
+    },
+    {
+      "index": 24,
+      "label": "msg_waiter_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Satu {VAR:01CF:0000},\nkalau begitu. Silakan duduk selagi aku\nmenyiapkannya untukmu."
+    },
+    {
+      "index": 25,
+      "label": "msg_waiter_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini dia: satu\n{VAR:01CF:0000}!"
+    },
+    {
+      "index": 26,
+      "label": "msg_waiter_06",
+      "flags": 4,
+      "text": "Sudah siap untuk pergi?"
+    },
+    {
+      "index": 27,
+      "label": "msg_bbcc4af200235ea9e349bfd7a062a526",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_nuvoboss_01",
+      "flags": 0,
+      "text": "Mau pesan apa?"
+    },
+    {
+      "index": 29,
+      "label": "msg_nuvoboss_select_01",
+      "flags": 0,
+      "text": "Sesuatu dari menu kopi"
+    },
+    {
+      "index": 30,
+      "label": "msg_nuvoboss_select_02",
+      "flags": 0,
+      "text": "Sesuatu dari menu teh"
+    },
+    {
+      "index": 31,
+      "label": "msg_nuvoboss_select_03",
+      "flags": 0,
+      "text": "Sesuatu yang lain"
+    },
+    {
+      "index": 32,
+      "label": "msg_nuvoboss_select_04",
+      "flags": 0,
+      "text": "Sama seperti terakhir kali"
+    },
+    {
+      "index": 33,
+      "label": "msg_nuvoboss_select_05",
+      "flags": 0,
+      "text": "Seperti biasa"
+    },
+    {
+      "index": 34,
+      "label": "msg_nuvoboss_select_06",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 35,
+      "label": "msg_nuvoboss_02",
+      "flags": 4,
+      "text": "Ck. Kalau begitu buat apa ke sini?"
+    },
+    {
+      "index": 36,
+      "label": "msg_nuvoboss_11",
+      "flags": 0,
+      "text": "Harganya {SYM:E300}{VAR:0206:0000,002C}."
+    },
+    {
+      "index": 37,
+      "label": "msg_nuvoboss_12",
+      "flags": 0,
+      "text": "Mau pesan apa?"
+    },
+    {
+      "index": 38,
+      "label": "msg_nuvoboss_03",
+      "flags": 0,
+      "text": "Lihat dirimu—beli satu minuman saja tak\nmampu, ya? Mau buang-buang waktuku, hah?"
+    },
+    {
+      "index": 39,
+      "label": "msg_nuvoboss_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Satu {VAR:01CF:0000},\nsegera datang. Tunggu di situ!"
+    },
+    {
+      "index": 40,
+      "label": "msg_nuvoboss_05",
+      "flags": 0,
+      "text": "Ini dia, satu Ember Roast! Nikmati\nrasanya—sensasi getirnya datang dari\nsedikit bakaran pada bijinya."
+    },
+    {
+      "index": 41,
+      "label": "msg_nuvoboss_06",
+      "flags": 0,
+      "text": "Ini dia, satu Flamethrower Roast!\nNikmati paduan rasa asam, pahit, dan\nmanisnya."
+    },
+    {
+      "index": 42,
+      "label": "msg_nuvoboss_07",
+      "flags": 0,
+      "text": "Ini dia, satu Fire Blast Roast! Yang\nini kurang asam—sajian pahit yang harum\ndan nikmat."
+    },
+    {
+      "index": 43,
+      "label": "msg_nuvoboss_08",
+      "flags": 0,
+      "text": "Ini dia, satu Burn Up Roast! Ini jenis\npaling gelap yang kami punya—sangat\npekat dan pahit."
+    },
+    {
+      "index": 44,
+      "label": "msg_nuvoboss_09",
+      "flags": 4,
+      "text": "Baik, satu Panchamomile Tea! Rasanya\nkaya dengan aroma manis yang harum—plus\nnendang banget!"
+    },
+    {
+      "index": 45,
+      "label": "msg_nuvoboss_13",
+      "flags": 4,
+      "text": "Baik, satu Wooloolong Tea! Segar sih,\nmeskipun memang agak tercium bau seperti\nwol basah."
+    },
+    {
+      "index": 46,
+      "label": "msg_nuvoboss_14",
+      "flags": 4,
+      "text": "Baik, satu Roserade Tea! Yang ini lembut\ndengan aroma yang mantap. Populer juga\ndi Alola."
+    },
+    {
+      "index": 47,
+      "label": "msg_nuvoboss_15",
+      "flags": 4,
+      "text": "Baik, satu Moomoo Milk! Penuh sekali\ndengan nilai gizi."
+    },
+    {
+      "index": 48,
+      "label": "msg_nuvoboss_16",
+      "flags": 4,
+      "text": "Baik, satu Fresh Water! Katanya milik kami\npunya lebih banyak magnesium dari wilayah lain."
+    },
+    {
+      "index": 49,
+      "label": "msg_nuvoboss_17",
+      "flags": 4,
+      "text": "Baik, satu Sparkling Water! Rasakan sensasi\nyang beda dari air mineral biasa."
+    },
+    {
+      "index": 50,
+      "label": "msg_nuvoboss_10",
+      "flags": 4,
+      "text": "Sudah siap untuk pergi?"
+    },
+    {
+      "index": 51,
+      "label": "msg_addf8ce61558846d7b28bcb156e35584",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_cafe_welcome_01",
+      "flags": 0,
+      "text": "Selamat datang di Café Introversion! Tempatnya\norang yang suka ngobrol—asal nggak tatap muka."
+    },
+    {
+      "index": 53,
+      "label": "msg_cafe_welcome_02",
+      "flags": 0,
+      "text": "Selamat datang di Café Cyclone, tempat\nberkumpulnya semua orang paling menarik!"
+    },
+    {
+      "index": 54,
+      "label": "msg_cafe_welcome_03",
+      "flags": 0,
+      "text": "Selamat datang di Café Classe, kafe untuk para\nfashionista dan mereka yang hidup penuh gaya."
+    },
+    {
+      "index": 55,
+      "label": "msg_cafe_welcome_04",
+      "flags": 0,
+      "text": "Selamat datang di Café Woof, tempatnya bagi\nmereka yang tergila-gila sama Furfrou."
+    },
+    {
+      "index": 56,
+      "label": "msg_cafe_welcome_05",
+      "flags": 0,
+      "text": "Selamat datang di Café Soleil, tempat paling\nhits di sekitar sini!"
+    },
+    {
+      "index": 57,
+      "label": "msg_cafe_welcome_06",
+      "flags": 0,
+      "text": "Selamat datang di Shutterbug Café, tempatnya\npara penggila kamera yang hobi motret!"
+    },
+    {
+      "index": 58,
+      "label": "msg_cafe_welcome_07",
+      "flags": 0,
+      "text": "Selamat datang di Café Rouleau, rumah bagi\nchocolate tarte paling disukai di kota ini!"
+    },
+    {
+      "index": 59,
+      "label": "msg_cafe_welcome_08",
+      "flags": 0,
+      "text": "Selamat datang di Café Gallant, kafe dengan\npesona kelam nan elegan bagi penikmatnya."
+    },
+    {
+      "index": 60,
+      "label": "msg_cafe_welcome_09",
+      "flags": 0,
+      "text": "Selamat datang di Café Pokémon-Amie! Di sini\nkita semua suka banget main bareng Pokémon!"
+    },
+    {
+      "index": 61,
+      "label": "msg_cafe_welcome_10",
+      "flags": 0,
+      "text": "Selamat datang di Café Triste... tempat kami\nlebih suka suasana yang tenang."
+    },
+    {
+      "index": 62,
+      "label": "msg_cafe_welcome_11",
+      "flags": 0,
+      "text": "Selamat datang di Café Kizuna, tempat para tamu\nsuka bercerita soal ikatan dengan Pokémonnya."
+    },
+    {
+      "index": 63,
+      "label": "msg_cafe_welcome_12",
+      "flags": 0,
+      "text": "Selamat datang di Café Ultimo, tempat bagi\npencari pengalaman ngopi paling sempurna."
+    },
+    {
+      "index": 64,
+      "label": "msg_cafe_welcome_13",
+      "flags": 0,
+      "text": "Selamat datang di Café Action! Tempatnya buat\nyang mau ambil foto biar rame dan viral!"
+    },
+    {
+      "index": 65,
+      "label": "msg_cafe_welcome_14",
+      "flags": 0,
+      "text": "Selamat datang di Café Bataille, tempat bagi\npara pencinta pertarungan Pokémon!"
+    },
+    {
+      "index": 66,
+      "label": "msg_cafe_welcome_15",
+      "flags": 0,
+      "text": "Ini adalah Nouveau Café."
+    },
+    {
+      "index": 67,
+      "label": "msg_cafe_welcome_16",
+      "flags": 0,
+      "text": "Makasih sudah mampir! Ini Truk No. 2 dari\nNouveau Café, siap menyajikan kehangatan!"
+    },
+    {
+      "index": 68,
+      "label": "msg_cafe_welcome_17",
+      "flags": 0,
+      "text": "Makasih sudah mampir! Ini Truk No. 3 dari\nNouveau Café, siap menyajikan kehangatan!"
+    },
+    {
+      "index": 69,
+      "label": "msg_b79ee38cde4621f5209d61cbb8ff516b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_cof_01",
+      "flags": 0,
+      "text": "Flaaffe Latte"
+    },
+    {
+      "index": 71,
+      "label": "msg_cof_02",
+      "flags": 0,
+      "text": "Kopi Robustaryu"
+    },
+    {
+      "index": 72,
+      "label": "msg_cof_03",
+      "flags": 0,
+      "text": "Kopi Komala"
+    },
+    {
+      "index": 73,
+      "label": "msg_cof_04",
+      "flags": 4,
+      "text": "Introversion Blend"
+    },
+    {
+      "index": 74,
+      "label": "msg_cof_05",
+      "flags": 4,
+      "text": "Introversion au Lait"
+    },
+    {
+      "index": 75,
+      "label": "msg_cof_06",
+      "flags": 0,
+      "text": "Cyclone Blend"
+    },
+    {
+      "index": 76,
+      "label": "msg_cof_07",
+      "flags": 0,
+      "text": "Classe au Lait"
+    },
+    {
+      "index": 77,
+      "label": "msg_cof_08",
+      "flags": 0,
+      "text": "Natural Blend"
+    },
+    {
+      "index": 78,
+      "label": "msg_cof_09",
+      "flags": 0,
+      "text": "Heart Blend"
+    },
+    {
+      "index": 79,
+      "label": "msg_cof_10",
+      "flags": 0,
+      "text": "Star Blend"
+    },
+    {
+      "index": 80,
+      "label": "msg_cof_11",
+      "flags": 0,
+      "text": "Diamond Blend"
+    },
+    {
+      "index": 81,
+      "label": "msg_cof_12",
+      "flags": 0,
+      "text": "Debutante Blend"
+    },
+    {
+      "index": 82,
+      "label": "msg_cof_13",
+      "flags": 0,
+      "text": "Matron Blend"
+    },
+    {
+      "index": 83,
+      "label": "msg_cof_14",
+      "flags": 0,
+      "text": "Dandy Blend"
+    },
+    {
+      "index": 84,
+      "label": "msg_cof_15",
+      "flags": 0,
+      "text": "La Reine Blend"
+    },
+    {
+      "index": 85,
+      "label": "msg_cof_16",
+      "flags": 0,
+      "text": "Kabuki Blend"
+    },
+    {
+      "index": 86,
+      "label": "msg_cof_17",
+      "flags": 0,
+      "text": "Pharaoh Blend"
+    },
+    {
+      "index": 87,
+      "label": "msg_cof_18",
+      "flags": 0,
+      "text": "Soleil Blend"
+    },
+    {
+      "index": 88,
+      "label": "msg_cof_19",
+      "flags": 0,
+      "text": "Shutterbug Blend"
+    },
+    {
+      "index": 89,
+      "label": "msg_cof_20",
+      "flags": 0,
+      "text": "Shutterbug au Lait"
+    },
+    {
+      "index": 90,
+      "label": "msg_cof_21",
+      "flags": 0,
+      "text": "Rouleau Blend"
+    },
+    {
+      "index": 91,
+      "label": "msg_cof_22",
+      "flags": 0,
+      "text": "Gallant Dark Roast"
+    },
+    {
+      "index": 92,
+      "label": "msg_cof_23",
+      "flags": 0,
+      "text": "Kopi Drip Triste"
+    },
+    {
+      "index": 93,
+      "label": "msg_cof_24",
+      "flags": 0,
+      "text": "Kizuna Blend"
+    },
+    {
+      "index": 94,
+      "label": "msg_cof_25",
+      "flags": 4,
+      "text": "Kopi Ultimo"
+    },
+    {
+      "index": 95,
+      "label": "msg_cof_26",
+      "flags": 0,
+      "text": "Bataille Blend"
+    },
+    {
+      "index": 96,
+      "label": "msg_cof_27",
+      "flags": 0,
+      "text": "Bataille au Lait"
+    },
+    {
+      "index": 97,
+      "label": "msg_cof_28",
+      "flags": 4,
+      "text": "Ember Roast"
+    },
+    {
+      "index": 98,
+      "label": "msg_cof_29",
+      "flags": 0,
+      "text": "Flamethrower Roast"
+    },
+    {
+      "index": 99,
+      "label": "msg_cof_30",
+      "flags": 0,
+      "text": "Fire Blast Roast"
+    },
+    {
+      "index": 100,
+      "label": "msg_cof_31",
+      "flags": 0,
+      "text": "Burn Up Roast"
+    },
+    {
+      "index": 101,
+      "label": "msg_tea_01",
+      "flags": 0,
+      "text": "Teh Panchamomile"
+    },
+    {
+      "index": 102,
+      "label": "msg_tea_02",
+      "flags": 0,
+      "text": "Teh Wooloolong"
+    },
+    {
+      "index": 103,
+      "label": "msg_tea_03",
+      "flags": 0,
+      "text": "Teh Roserade"
+    },
+    {
+      "index": 104,
+      "label": "msg_tea_04",
+      "flags": 0,
+      "text": "Sinis-Tea"
+    },
+    {
+      "index": 105,
+      "label": "msg_tea_05",
+      "flags": 0,
+      "text": "Teh Clamperl Gray"
+    },
+    {
+      "index": 106,
+      "label": "msg_tea_06",
+      "flags": 0,
+      "text": "Teh Pumpkabrew"
+    },
+    {
+      "index": 107,
+      "label": "msg_tea_07",
+      "flags": 0,
+      "text": "Moomoo Milk Tea"
+    },
+    {
+      "index": 108,
+      "label": "msg_tea_08",
+      "flags": 4,
+      "text": "Racikan Teh Action!"
+    },
+    {
+      "index": 109,
+      "label": "msg_tea_09",
+      "flags": 0,
+      "text": "Teh Galarian Breakfast"
+    },
+    {
+      "index": 110,
+      "label": "msg_tea_10",
+      "flags": 0,
+      "text": "Teh Mint du Jour"
+    },
+    {
+      "index": 111,
+      "label": "msg_tea_11",
+      "flags": 4,
+      "text": "Teh Oran"
+    },
+    {
+      "index": 112,
+      "label": "msg_tea_12",
+      "flags": 0,
+      "text": "Teh Pecha"
+    },
+    {
+      "index": 113,
+      "label": "msg_tea_13",
+      "flags": 0,
+      "text": "Teh Cheri"
+    },
+    {
+      "index": 114,
+      "label": "msg_tea_14",
+      "flags": 0,
+      "text": "Teh Racikan"
+    },
+    {
+      "index": 115,
+      "label": "msg_tea_15",
+      "flags": 0,
+      "text": "Teh Pantrio"
+    },
+    {
+      "index": 116,
+      "label": "msg_etc_01",
+      "flags": 0,
+      "text": "Moomoo Milk"
+    },
+    {
+      "index": 117,
+      "label": "msg_etc_02",
+      "flags": 0,
+      "text": "Moomoo Milk Hangat"
+    },
+    {
+      "index": 118,
+      "label": "msg_etc_03",
+      "flags": 0,
+      "text": "Fresh Water"
+    },
+    {
+      "index": 119,
+      "label": "msg_etc_04",
+      "flags": 0,
+      "text": "Sparkling Water"
+    },
+    {
+      "index": 120,
+      "label": "msg_7697c8f73edb7b4b4355a76a251a5ea7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0078}"
+    },
+    {
+      "index": 121,
+      "label": "msg_cafe_photo_01",
+      "flags": 4,
+      "text": "Sudah selesai pakai kameranya?"
+    },
+    {
+      "index": 122,
+      "label": "msg_cafe_photo_02",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 123,
+      "label": "msg_cafe_photo_03",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 124,
+      "label": "msg_4b1a1f1e12686df522a8724f141c1c3f",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "msg_cafe_welcome_18",
+      "flags": 0,
+      "text": "Selamat datang di Café Triste. Tolong, tolong\njangan pesan paket kombo sushi dan kopi."
+    },
+    {
+      "index": 126,
+      "label": "msg_560d7ece1e0bdea11564f74b0aa5df31",
+      "flags": 0,
+      "text": "{VAR:BDFF:007E}"
+    },
+    {
+      "index": 127,
+      "label": "msg_Ev_sub_salon_01_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}! Siapa yang mau kita\nbawa ke dunia mimpi indah hari ini?{VAR:0114:01BB}"
+    },
+    {
+      "index": 128,
+      "label": "msg_Ev_sub_salon_01_select_01",
+      "flags": 0,
+      "text": "Aku!"
+    },
+    {
+      "index": 129,
+      "label": "msg_Ev_sub_salon_01_select_02",
+      "flags": 0,
+      "text": "{VAR:0102:0002}"
+    },
+    {
+      "index": 130,
+      "label": "msg_Ev_sub_salon_01_select_03",
+      "flags": 0,
+      "text": "{VAR:0102:0003}"
+    },
+    {
+      "index": 131,
+      "label": "msg_Ev_sub_salon_01_select_04",
+      "flags": 0,
+      "text": "{VAR:0102:0004}"
+    },
+    {
+      "index": 132,
+      "label": "msg_Ev_sub_salon_01_select_05",
+      "flags": 0,
+      "text": "{VAR:0102:0005}"
+    },
+    {
+      "index": 133,
+      "label": "msg_Ev_sub_salon_01_select_06",
+      "flags": 0,
+      "text": "{VAR:0102:0006}"
+    },
+    {
+      "index": 134,
+      "label": "msg_Ev_sub_salon_01_select_07",
+      "flags": 0,
+      "text": "{VAR:0102:0007}"
+    },
+    {
+      "index": 135,
+      "label": "msg_Ev_sub_salon_01_select_08",
+      "flags": 0,
+      "text": "Sudah cukup"
+    },
+    {
+      "index": 136,
+      "label": "msg_Ev_sub_salon_01_talk_02",
+      "flags": 0,
+      "text": "Datang lagi kapan saja kalau butuh\nbantuan untuk tidur!{VAR:0114:01BB}"
+    },
+    {
+      "index": 137,
+      "label": "msg_Ev_sub_salon_01_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Nah—silakan nikmati secangkir kopi dan\nsantai dulu selagi menunggu, {VAR:0100:0000}.{VAR:BE01}\nMusharna, kamu tahu tugasmu!{VAR:0114:01BB}"
+    },
+    {
+      "index": 138,
+      "label": "msg_Ev_sub_salon_01_talk_04",
+      "flags": 0,
+      "text": "Shashasha! ♪"
+    },
+    {
+      "index": 139,
+      "label": "msg_Ev_sub_salon_01_talk_05",
+      "flags": 0,
+      "text": "Tidur siang yang nyenyak, kan? Datang lagi\nkapan saja kalau butuh tidur lagi!{VAR:0114:01BB}"
+    },
+    {
+      "index": 140,
+      "label": "msg_Ev_sub_salon_01_talk_06",
+      "flags": 0,
+      "text": "Nah—Musharna, kamu tahu tugasmu!{VAR:0114:01BB}"
+    },
+    {
+      "index": 141,
+      "label": "msg_Ev_sub_salon_01_talk_07",
+      "flags": 0,
+      "text": "Shashasha! ♪"
+    },
+    {
+      "index": 142,
+      "label": "msg_Ev_sub_salon_01_talk_08",
+      "flags": 0,
+      "text": "Mau membangunkan Pokémon kamu?"
+    },
+    {
+      "index": 143,
+      "label": "msg_Ev_sub_salon_01_select_09",
+      "flags": 0,
+      "text": "Bangunkan"
+    },
+    {
+      "index": 144,
+      "label": "msg_Ev_sub_salon_01_select_10",
+      "flags": 0,
+      "text": "Biarkan tidur"
+    },
+    {
+      "index": 145,
+      "label": "msg_Ev_sub_salon_01_talk_09",
+      "flags": 0,
+      "text": "Tidur siang yang nyenyak, kan? Datang lagi\nkapan saja kalau timmu butuh tidur lagi!{VAR:0114:01BB}"
+    },
+    {
+      "index": 146,
+      "label": "msg_Ev_sub_salon_01_wait_01",
+      "flags": 0,
+      "text": "Shashasha."
+    }
+  ]
+}

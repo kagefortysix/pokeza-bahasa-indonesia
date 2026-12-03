@@ -1,0 +1,115 @@
+{
+  "category": "script",
+  "stem": "t1_i012_2",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i012_2.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t1_i012_2_talk_01",
+      "flags": 4,
+      "text": "Ini bagan turnamen ultra-mewah yang memakai\nteknologi holo yang sama dengan Jacinthe zone."
+    },
+    {
+      "index": 1,
+      "label": "msg_t1_i012_2_talk_100",
+      "flags": 4,
+      "text": "Aku menggelar turnamenku sendiri,\nuntuk diriku sendiri!{VAR:BE01}\nJelas semua terhibur! Kurasa ini akan jadi\nide terbaik dan acara paling seru dariku!{VAR:0114:0015}"
+    },
+    {
+      "index": 2,
+      "label": "msg_t1_i012_2_talk_101",
+      "flags": 0,
+      "text": "Kondisi Prism Tower saat ini jelas menjadi\nancaman besar bagi Lumiose City!{VAR:0114:0015}"
+    },
+    {
+      "index": 3,
+      "label": "msg_t1_i012_2_talk_102",
+      "flags": 0,
+      "text": "Bagaimana caraku memajukan Lumiose City?\nAlors, sungguh besar tanggung jawabku ini!{VAR:0114:0015}"
+    },
+    {
+      "index": 4,
+      "label": "msg_t1_i012_2_talk_103",
+      "flags": 4,
+      "text": "Selama Nona Jacinthe mendapatkan yang beliau\ninginkan, semuanya akan baik-baik saja...{VAR:0114:0016}"
+    },
+    {
+      "index": 5,
+      "label": "msg_t1_i012_2_talk_104",
+      "flags": 4,
+      "text": "Super-Tournoi de Jacinthe kedua... Aku tak\nminat mengadakannya, apalagi ikut bertanding...{VAR:0114:0016}"
+    },
+    {
+      "index": 6,
+      "label": "msg_t1_i012_2_talk_105",
+      "flags": 0,
+      "text": "Apa pun yang terjadi, aku pasti melindungi\nNona Jacinthe—dan semua orang—dengan nyawaku!{VAR:0114:0016}"
+    },
+    {
+      "index": 7,
+      "label": "msg_t1_i012_2_talk_106",
+      "flags": 0,
+      "text": "Berurusan dengan Nona Jacinthe bisa jadi beban\nbesar—dan aku sudah terlalu hafal rasanya...{VAR:0114:0016}"
+    },
+    {
+      "index": 8,
+      "label": "msg_t1_i012_2_speech_01",
+      "flags": 0,
+      "text": "Pasti ada jumlah penduduk yang\npaling ideal bagi Lumiose."
+    },
+    {
+      "index": 9,
+      "label": "msg_t1_i012_2_speech_02",
+      "flags": 4,
+      "text": "Menurutku, makin banyak Pokémon,\nmakin nyaman dan bahagia rasanya."
+    },
+    {
+      "index": 10,
+      "label": "msg_t1_i012_2_talk_03",
+      "flags": 0,
+      "text": "Hidup berdampingan erat dengan Pokémon di kota\nmemacu kita mengasah skill Trainer, bukan?"
+    },
+    {
+      "index": 11,
+      "label": "msg_t1_i012_2_talk_04",
+      "flags": 0,
+      "text": "Nona Jacinthe sangat paham kekuatan yang\ndibutuhkan untuk mengubah sebuah kota."
+    },
+    {
+      "index": 12,
+      "label": "msg_t1_i012_2_talk_05",
+      "flags": 0,
+      "text": "Tak mungkin ada kota yang bisa memuaskan semua\npenghuninya, baik manusia maupun Pokémon."
+    },
+    {
+      "index": 13,
+      "label": "msg_t1_i012_2_talk_06",
+      "flags": 4,
+      "text": "Penting untuk membuat semua orang merasa bahwa\nhal yang mustahil pun bisa terjadi!"
+    },
+    {
+      "index": 14,
+      "label": "msg_t1_i012_2_talk_07",
+      "flags": 4,
+      "text": "Kota yang baik itu harus praktis, bukan?\nSemoga rencana tata ulang kota mewujudkannya."
+    },
+    {
+      "index": 15,
+      "label": "msg_t1_i012_2_speech_08",
+      "flags": 0,
+      "text": "Kota ini berubah... Tahu-tahu,\nsemuanya sudah terlihat berbeda."
+    },
+    {
+      "index": 16,
+      "label": "msg_t1_i012_2_talk_09",
+      "flags": 4,
+      "text": "Kalau tamu tak suka hidangan kami, reputasi\nhotel bisa rusak... Bikin deg-degan sekali."
+    },
+    {
+      "index": 17,
+      "label": "msg_t1_i012_2_speech_10",
+      "flags": 4,
+      "text": "Berurusan dengan orang kaya\nitu gampang sekali."
+    }
+  ]
+}

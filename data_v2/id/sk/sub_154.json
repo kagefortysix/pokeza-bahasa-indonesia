@@ -1,0 +1,223 @@
+{
+  "category": "sk",
+  "stem": "sub_154",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_154.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_154_01_talk_01",
+      "flags": 0,
+      "text": "Hai, kawan! Namaku Thelo! Aku sudah keliling\nberbagai region buat cari Pokémon langka.{VAR:0114:01C1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_154_01_talk_02",
+      "flags": 0,
+      "text": "Yang ada di sini ini namanya Gimmighoul.{VAR:0114:01C1}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_154_01_talk_03",
+      "flags": 0,
+      "text": "Gimme."
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_154_01_talk_04",
+      "flags": 4,
+      "text": "Aku dapat peti kecil menggemaskan ini\nwaktu jalan-jalan di region Paldea.{VAR:0114:01C1}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_154_01_talk_05",
+      "flags": 0,
+      "text": "Masalahnya, kamu butuh Gimmighoul Coins\nuntuk mengevolusikan Gimmighoul.{VAR:0114:01C1}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_154_01_talk_06",
+      "flags": 4,
+      "text": "Dan butuhnya bukan sedikit, lho.\nJumlahnya itu...{VAR:0114:01C1}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_154_01_talk_07",
+      "flags": 0,
+      "text": "999 KOIN!{VAR:0114:01C1}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_154_01_talk_08",
+      "flags": 0,
+      "text": "Tapi aku belum nemu satu pun Gimmighoul Coin\ndi Lumiose City ini.{VAR:0114:01C1}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_154_01_talk_09",
+      "flags": 0,
+      "text": "Tolong bantu aku, ya? Kuberi Gimmighoul\nmilikku asal kamu mau mengevolusikannya!{VAR:0114:01C1}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_154_01_select_01",
+      "flags": 4,
+      "text": "Bisa kuurus"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_154_01_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu..."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_154_01_talk_10",
+      "flags": 0,
+      "text": "Serius nih? Kenapa orang Lumiose dingin\nbanget? Aku kan cuma mau berbagi rezeki...{VAR:0114:01C1}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_154_01_talk_11",
+      "flags": 0,
+      "text": "Sepertinya Box kamu penuh semua. Kosongkan\nsatu tempat buat Pokémon langkaku, ya?{VAR:0114:01C1}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_154_01_talk_12",
+      "flags": 4,
+      "text": "Tentu saja kamu mau jalan bareng Pokémon\nlangka begini—kesempatan emas, nih!{VAR:0114:01C1}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_154_01_talk_16",
+      "flags": 0,
+      "text": "Kamu menerima Gimmighoul!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_154_01_talk_17",
+      "flags": 0,
+      "text": "Kamu menerima 413 Gimmighoul Coins!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_154_01_talk_13",
+      "flags": 0,
+      "text": "Tolong evolusikan Gimmighoul milikku, ya!{VAR:0114:01C1}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_154_01_talk_14",
+      "flags": 0,
+      "text": "Ini semua Gimmighoul Coins yang berhasil\nkukumpulkan di Paldea.{VAR:0114:01C1}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_154_01_talk_15",
+      "flags": 0,
+      "text": "Tunjukkan padaku kalau Gimmighoul milikku\nsudah berhasil berevolusi!{VAR:BE01}\nKamu bisa mengevolusikannya begitu punya\n999 Gimmighoul Coins!{VAR:0114:01C1}"
+    },
+    {
+      "index": 19,
+      "label": "msg_87caf6bce52e314c987390aebd17c48b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_154_10_talk_01",
+      "flags": 4,
+      "text": "Kalau Gimmighoul sudah berhasil berevolusi,\nbawa hasil evolusinya ke sini, ya!{VAR:0114:01C1}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_154_10_talk_02",
+      "flags": 0,
+      "text": "Sudah mengevolusikan Gimmighoul? Lihat dong!{VAR:0114:01C1}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_154_10_talk_03",
+      "flags": 0,
+      "text": "Waaah. Silau... banget.{VAR:0114:01C1}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_154_10_talk_04",
+      "flags": 0,
+      "text": "Dengar, aku tahu ini kedengaran agak\nberlebihan, tapi aku harus tanya...{VAR:0114:01C1}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_154_10_talk_05",
+      "flags": 0,
+      "text": "Minta Gholdengo itu dong! Kumohon! Pliiis!{VAR:0114:01C1}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_154_10_select_01",
+      "flags": 0,
+      "text": "Boleh, ambil saja"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_154_10_select_02",
+      "flags": 0,
+      "text": "Tunggu—apaan nih?"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_154_10_talk_06",
+      "flags": 0,
+      "text": "G-gak jadi deh... Seharusnya aku gak\nminta begitu...{VAR:0114:01C1}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_154_10_talk_07",
+      "flags": 4,
+      "text": "Sebagai gantinya, aku akan kumpulkan koin\nsendiri buat mengevolusikan Gimmighoul!{VAR:0114:01C1}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_154_10_talk_08",
+      "flags": 0,
+      "text": "Ayo melaju se-emas mungkin!{VAR:0114:01C1}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_154_10_talk_09",
+      "flags": 0,
+      "text": "Kilau Gholdengo bikin AKU ikut bersinar!{VAR:0114:01C1}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_154_10_talk_10",
+      "flags": 4,
+      "text": "Entah bagaimana cara membalas usahamu\ndalam mengevolusikan Gimmighoul.{VAR:0114:01C1}"
+    },
+    {
+      "index": 32,
+      "label": "msg_c3d52d1ae7948f4008d663ec5a243f22",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_154_255_talk_01",
+      "flags": 4,
+      "text": "Aku berhasil punya partner Gholdengo,\nsemua berkat kerja kerasmu!{VAR:BE01}\nMakasih, kawan! Semoga tanda terima\nkasihku ini sepadan.{VAR:0114:01C1}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_154_255_talk_02",
+      "flags": 0,
+      "text": "Go go go!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_154_255_talk_03",
+      "flags": 0,
+      "text": "Suatu hari nanti aku bakal evolusikan\nGimmighoul sendiri. Tunggu saja!{VAR:0114:01C1}"
+    }
+  ]
+}

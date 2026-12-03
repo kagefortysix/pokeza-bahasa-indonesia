@@ -1,0 +1,745 @@
+{
+  "category": "sk",
+  "stem": "sub_131",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_131.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_131_001_talk_01",
+      "flags": 0,
+      "text": "Lagi! LAGI! Kurang panas! Harus lebih membara!{VAR:0114:013B}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_131_001_talk_02",
+      "flags": 0,
+      "text": "Restaurant Le Yeah bakal mentok di bintang dua\nselamanya kalau kita tak menambah kekuatan api!{VAR:0114:013B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_131_001_talk_03",
+      "flags": 0,
+      "text": "Karena itu aku sudah menemukan cara sempurna\nuntuk merebut bintang ketiga itu.{VAR:0114:013B}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_131_001_talk_04",
+      "flags": 0,
+      "text": "PANAS YANG MEMBARA!{VAR:0114:013B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_131_001_talk_05",
+      "flags": 0,
+      "text": "Kamu tampak bingung, kawanku. Biar kujelaskan!{VAR:0114:013B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_131_001_talk_06",
+      "flags": 0,
+      "text": "Kami bakal menyajikan menu terpedas bagi\npencinta pedas, dari pencinta pedas sejati...{VAR:0114:013B}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_131_001_talk_11",
+      "flags": 4,
+      "text": "FIESTA PEDAS!{VAR:0114:013B}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_131_001_talk_07",
+      "flags": 0,
+      "text": "Tapi hidangan pedas biasa takkan cukup untuk\nmemukau para pemburu pedas tingkat ekstrem.{VAR:0114:013B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_131_001_talk_08",
+      "flags": 0,
+      "text": "Jadi aku butuh asisten spesial agar acara ini\nberjalan sukses!{VAR:BE01}\nKumohon, kamu harus membawakan aku Pokémon\nbernama {VAR:FF00:0006}Scovillain{VAR:FF00:0000}!{VAR:0114:013B}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_131_001_talk_09",
+      "flags": 4,
+      "text": "Kalau Scovillain mau memakai jurus {VAR:FF00:0006}Spicy Extract{VAR:FF00:0000}\nke masakanku, kita bisa menciptakan level pedas{VAR:BE00}\nyang diburu semua maniak pedas sejati!{VAR:0114:013B}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_131_001_talk_10",
+      "flags": 0,
+      "text": "Kumohon! Bisa bawakan aku {VAR:FF00:0006}Scovillain{VAR:FF00:0000} yang\nmenguasai jurus {VAR:FF00:0006}Spicy Extract{VAR:FF00:0000}?{VAR:0114:013B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_265a12ef1dc2c1bce7ecf5bd530451d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_131_010_talk_01",
+      "flags": 0,
+      "text": "Kumohon! Aku butuh {VAR:FF00:0006}Scovillain{VAR:FF00:0000} yang\nmenguasai jurus {VAR:FF00:0006}Spicy Extract{VAR:FF00:0000}!{VAR:0114:013B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_131_010_talk_02",
+      "flags": 0,
+      "text": "Mantap! Itu jelas Scovillain!{VAR:BE01}\nIa bisa jurus Spicy Extract! Punya dua wajah\nyang tampak pedas pula! SEMPURNA!{VAR:0114:013B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_131_010_talk_03",
+      "flags": 0,
+      "text": "Ayo nyalakan api Fiesta Pedas ini!{VAR:0114:013B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_131_010_select_01",
+      "flags": 4,
+      "text": "Aku siap!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_131_010_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu..."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_131_010_talk_04",
+      "flags": 0,
+      "text": "Belum siap menghadapi panasnya, ya? Memang\nmenegangkan sih, kabari saja kalau sudah siap.{VAR:0114:013B}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_131_010_talk_05",
+      "flags": 0,
+      "text": "Siap memasak, ya? Aku suka semangatmu! Ayo\nmulai membumbui hidangan semua orang!{VAR:0114:013B}"
+    },
+    {
+      "index": 19,
+      "label": "msg_181cd6f5379fbcd2530fb87d9308fd09",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_131_011_talk_01",
+      "flags": 0,
+      "text": "Para maniak pedas, penantian kalian berakhir!{VAR:BE01}\nSaatnya menikmati hidangan yang dibuat...\nUNTUK pencinta pedas!{VAR:BE01}\nOLEH pencinta pedas!{VAR:BE01}\nDengan CINTA TERPEDAS!{VAR:0114:013B}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_131_011_talk_02",
+      "flags": 0,
+      "text": "Fiesta Pedas resmi dimulai!{VAR:0114:013B}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_131_011_talk_03",
+      "flags": 0,
+      "text": "PEDAAAAAAS!!!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_131_011_talk_04",
+      "flags": 4,
+      "text": "Dengan segala hormat, {VAR:0100:0000}...{VAR:0114:013B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_131_011_talk_05",
+      "flags": 0,
+      "text": "lepaskan Spicy Extract ke semua hidangan\npelanggan kami! Allez cuisine!{VAR:0114:013B}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_131_011_wait_01",
+      "flags": 0,
+      "text": "Jangan malu-malu! Tak usah ditahan-tahan.\nSemua orang ini menginginkan Spicy Extract!{VAR:0114:013B}"
+    },
+    {
+      "index": 26,
+      "label": "msg_6c12cc87e9bab16c9054f0ad3f0e9379",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_131_giveup_01",
+      "flags": 0,
+      "text": "Jangan malu-malu! Tak usah ditahan-tahan.\nSemua orang ini menginginkan Spicy Extract!{VAR:BE01}\nAtau kamu mau bicara sesuatu denganku?{VAR:0114:013B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_131_giveup_select_01",
+      "flags": 0,
+      "text": "Enggak, ayo lanjut saja!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_131_giveup_select_02",
+      "flags": 4,
+      "text": "Kayaknya aku sudah kepedasan..."
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_131_giveup_02",
+      "flags": 4,
+      "text": "Aku paham. Tak semua orang kuat menahan panas\nseperti ini lama-lama.{VAR:BE01}\nKembalilah saat kamu siap, dan ayo tuntaskan\nFiesta Pedas ini hingga akhir yang gemilang!{VAR:0114:013B}"
+    },
+    {
+      "index": 31,
+      "label": "msg_57224b18fb8f74a07f68c332bced57e5",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_131_020_1_speech_01",
+      "flags": 0,
+      "text": "Ayo! Bagi dong\nSpicy Extract-nya!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_131_020_1_speech_02",
+      "flags": 0,
+      "text": "Spi-cy Ex-tract!\nSpi-cy Ex-tract!"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_131_020_1_speech_90",
+      "flags": 0,
+      "text": "WHOA!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_131_020_1_speech_91",
+      "flags": 0,
+      "text": "MANTAP!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_131_020_1_speech_11",
+      "flags": 4,
+      "text": "A-aku tak kuat pedasnya!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_131_020_1_speech_12",
+      "flags": 0,
+      "text": "Ampun! Tolong ampun!\nMulutku serasa terbakar!"
+    },
+    {
+      "index": 38,
+      "label": "msg_2f24b96cbc0cb7fa1ec0593ccaacb438",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_131_020_2_speech_01",
+      "flags": 4,
+      "text": "Ini mimpi terpedas\nbagi pencinta pedas!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_131_020_2_speech_90",
+      "flags": 4,
+      "text": "PEDAS! BANGET! GILAAA!!!"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_131_020_2_speech_11",
+      "flags": 0,
+      "text": "Ya! Memang harusnya\nseperti ini Spicy Extract itu!"
+    },
+    {
+      "index": 42,
+      "label": "msg_6555bc3edfebe4eb41038869d0a5fa61",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_131_020_3_speech_01",
+      "flags": 0,
+      "text": "Cepat semprotkan\nSpicy Extract itu ke sini!"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_131_020_3_speech_02",
+      "flags": 0,
+      "text": "Spicy Extract di sini!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_131_020_3_speech_90",
+      "flags": 0,
+      "text": "PEDASNYA MANTAP!"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_131_020_3_speech_91",
+      "flags": 0,
+      "text": "C’est épicé!"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_131_020_3_speech_11",
+      "flags": 4,
+      "text": "Ide Armie kali ini\nbenar-benar brilian!"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_131_020_3_speech_12",
+      "flags": 4,
+      "text": "Wah, aku sampai\nbanjir keringat begini..."
+    },
+    {
+      "index": 49,
+      "label": "msg_35e3df80011a1503326b7b46e382d32f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_131_020_4_speech_01",
+      "flags": 4,
+      "text": "Biar kunilai dulu, apa pedasmu\nmemang layak dicoba."
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_131_020_4_speech_02",
+      "flags": 0,
+      "text": "Ayo maju, Nak!"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_131_020_4_speech_90",
+      "flags": 0,
+      "text": "Sensasi menyengat dari ekstrak itu\nbikin semangatku makin membara!{VAR:0114:0017}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_131_020_4_speech_91",
+      "flags": 0,
+      "text": "Nendang banget rasanya!{VAR:0114:0010}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_131_020_4_speech_11",
+      "flags": 4,
+      "text": "Entah bagaimana menggambarkan panasnya!\nRasanya ada api berkobar di dalam tubuhku!{VAR:0114:0017}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_131_020_4_speech_12",
+      "flags": 0,
+      "text": "Wah, ini bikin aku kepikiran...\nCanari Bread super pedas pasti laris manis!{VAR:0114:0010}"
+    },
+    {
+      "index": 56,
+      "label": "msg_6eeb32f7b457a828da409c94226124c5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0038}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_131_020_5_speech_01",
+      "flags": 0,
+      "text": "Sekeluarga datang ke sini,\nsiap merasakan pedasnya bersama!"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_131_020_5_speech_02",
+      "flags": 0,
+      "text": "Tapi aku kan nggak\nsuka makanan pedas..."
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_131_020_5_speech_03",
+      "flags": 0,
+      "text": "Pedas itu enak!\nPedas itu mantap!"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_131_020_5_speech_04",
+      "flags": 0,
+      "text": "Mau lomba siapa yang paling\nkuat menahan pedasnya?"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_131_020_5_speech_93",
+      "flags": 0,
+      "text": "WOAH!!!"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_131_020_5_speech_11",
+      "flags": 0,
+      "text": "Astaga Gulpin, ini baru\nyang namanya PEDAS!"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_131_020_5_speech_12",
+      "flags": 4,
+      "text": "UGHHH!"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_131_020_5_speech_13",
+      "flags": 0,
+      "text": "Itu yang paling mantap!"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_131_020_5_speech_14",
+      "flags": 0,
+      "text": "Pedasnya benar-benar\nindah sekali! ♪"
+    },
+    {
+      "index": 66,
+      "label": "msg_967bbbd16b01054a153b039d8d26039a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_131_020_6_speech_01",
+      "flags": 0,
+      "text": "Ayo, Scovillain! Semprotkan terus\nekstrak itu tanpa henti!"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_131_020_6_speech_02",
+      "flags": 0,
+      "text": "Rasa pedas adalah jalan menuju\nkebahagiaan sejati!"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_131_020_6_speech_03",
+      "flags": 0,
+      "text": "Yah, kalau terlalu pedas sih\ncuma bikin sengsara..."
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_131_020_6_speech_04",
+      "flags": 4,
+      "text": "Aku penilai pedas profesional.\nBiar kutentukan kamu layak atau tidak."
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_131_020_6_speech_05",
+      "flags": 4,
+      "text": "Panas membara! ♪\nMenyengat dan perih! ♪"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_131_020_6_speech_90",
+      "flags": 0,
+      "text": "AYO, SCOVILLAIN!!!"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_131_020_6_speech_11",
+      "flags": 4,
+      "text": "Hebat, Scovillain!"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_131_020_6_speech_12",
+      "flags": 0,
+      "text": "Panas ini! Rasanya seperti\nsudah melayang ke surga!"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_131_020_6_speech_13",
+      "flags": 0,
+      "text": "Ini bukan pedas lagi!\nIni sih penyiksaan!"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_sub_131_020_6_speech_14",
+      "flags": 0,
+      "text": "Di balik semua pedasnya,\nada rasa agak manis buahnya..."
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_131_020_6_speech_15",
+      "flags": 0,
+      "text": "Wah! Entah kenapa,\naku jadi bersemangat!"
+    },
+    {
+      "index": 78,
+      "label": "msg_19c172bbb24074d65a20628064ed3c03",
+      "flags": 0,
+      "text": "{VAR:BDFF:004E}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_sub_131_020_7_speech_01",
+      "flags": 0,
+      "text": "Siram aku dengan\nSpicy Extract itu!"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_sub_131_020_7_speech_90",
+      "flags": 0,
+      "text": "SPICY EXTRACT!"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_sub_131_020_7_speech_11",
+      "flags": 0,
+      "text": "Baru kali ini seumur hidup aku\nmerasa ada yang TERLALU pedas!"
+    },
+    {
+      "index": 82,
+      "label": "msg_ba58be19ff9e175d07ae4aaa09cfbf9f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_sub_131_020_8_speech_01",
+      "flags": 0,
+      "text": "Perutku terbuat dari baja!\nPedas apa pun takkan mempan!"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_sub_131_020_8_speech_02",
+      "flags": 4,
+      "text": "Jujur saja, aku sebenarnya\nnggak terlalu suka pedas..."
+    },
+    {
+      "index": 85,
+      "label": "msg_Ev_sub_131_020_8_speech_90",
+      "flags": 4,
+      "text": "Kena MATAKU! Aduh, Scovillain, dasar nakal!"
+    },
+    {
+      "index": 86,
+      "label": "msg_Ev_sub_131_020_8_speech_11",
+      "flags": 4,
+      "text": "Kayaknya perutku mau\nmenyerah deh..."
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_sub_131_020_8_speech_12",
+      "flags": 4,
+      "text": "Uuuh, pedas banget, tapi aku\nnggak bisa berhenti menyuap!"
+    },
+    {
+      "index": 88,
+      "label": "msg_d6ca75321c3beab77461bc6e77f80200",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_Ev_sub_131_020_9_speech_01",
+      "flags": 4,
+      "text": "Minta yang paling pedas, ya! ♪"
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_sub_131_020_9_speech_90",
+      "flags": 0,
+      "text": "Ya! Ya! Ini dia! INI DIA!"
+    },
+    {
+      "index": 91,
+      "label": "msg_Ev_sub_131_020_9_speech_11",
+      "flags": 0,
+      "text": "Hmm. Jujur, aku berharap\nnendangnya lebih keras dari ini."
+    },
+    {
+      "index": 92,
+      "label": "msg_9e9098c7f52b961bfd3c1b304fc1009b",
+      "flags": 0,
+      "text": "{VAR:BDFF:005C}"
+    },
+    {
+      "index": 93,
+      "label": "msg_Ev_sub_131_020_10_speech_01",
+      "flags": 0,
+      "text": "Spice Fiesta harusnya jadi acara\nterkenal yang menarik orang ke Lumiose!"
+    },
+    {
+      "index": 94,
+      "label": "msg_Ev_sub_131_020_10_speech_02",
+      "flags": 0,
+      "text": "Kalau sampai mengecewakan, kupastikan\ntempat ini cuma tinggal satu bintang!"
+    },
+    {
+      "index": 95,
+      "label": "msg_Ev_sub_131_020_10_speech_91",
+      "flags": 0,
+      "text": "Jurus yang membara! Pedasnya luar biasa!"
+    },
+    {
+      "index": 96,
+      "label": "msg_Ev_sub_131_020_10_speech_11",
+      "flags": 0,
+      "text": "Panasnya serasa meledak\nmenembus ubun-ubunku!"
+    },
+    {
+      "index": 97,
+      "label": "msg_Ev_sub_131_020_10_speech_12",
+      "flags": 4,
+      "text": "Kurasa hari saat Le Yeah meraih\nbintang ketiganya sudah tak lama lagi!"
+    },
+    {
+      "index": 98,
+      "label": "msg_e16dac1c9c20fb24f8c36a8fc8463973",
+      "flags": 0,
+      "text": "{VAR:BDFF:0062}"
+    },
+    {
+      "index": 99,
+      "label": "msg_Ev_sub_131_020_11_speech_01",
+      "flags": 4,
+      "text": "Perutku lumayan sensitif sih,\ntapi aku mau coba semuanya sekali."
+    },
+    {
+      "index": 100,
+      "label": "msg_Ev_sub_131_020_11_speech_90",
+      "flags": 0,
+      "text": "Baru lihat tampilan Spicy Extract yang\nmembara itu saja perutku sudah mulai sakit!"
+    },
+    {
+      "index": 101,
+      "label": "msg_Ev_sub_131_020_11_speech_11",
+      "flags": 0,
+      "text": "Pedasnya MEMANG istimewa. Sepadanlah\nkalau nanti malam perutku melilit..."
+    },
+    {
+      "index": 102,
+      "label": "msg_11edd79704f2a131dc9c120979bba023",
+      "flags": 0,
+      "text": "{VAR:BDFF:0066}"
+    },
+    {
+      "index": 103,
+      "label": "msg_Ev_sub_131_020_12_speech_01",
+      "flags": 4,
+      "text": "Entahlah ya...\nScovillain agak menyeramkan."
+    },
+    {
+      "index": 104,
+      "label": "msg_Ev_sub_131_020_12_speech_02",
+      "flags": 0,
+      "text": "Masa sih? Aku suka aroma yang\ntercium dari Scovillain."
+    },
+    {
+      "index": 105,
+      "label": "msg_Ev_sub_131_020_12_speech_91",
+      "flags": 0,
+      "text": "Aroma itu!"
+    },
+    {
+      "index": 106,
+      "label": "msg_Ev_sub_131_020_12_speech_11",
+      "flags": 4,
+      "text": "O-oh! Kamu benar! Kayaknya aku\nbakal jadi penggemar Scovillain nih!"
+    },
+    {
+      "index": 107,
+      "label": "msg_Ev_sub_131_020_12_speech_12",
+      "flags": 0,
+      "text": "Aromanya sangat memikat!\nAku suka banget sama Scovillain!"
+    },
+    {
+      "index": 108,
+      "label": "msg_7271c9310023ef10c189a86d7009866b",
+      "flags": 0,
+      "text": "{VAR:BDFF:006C}"
+    },
+    {
+      "index": 109,
+      "label": "msg_Ev_sub_131_020_13_speech_01",
+      "flags": 4,
+      "text": "Spice Fiesta, ya? Kedengarannya\nacara gila yang cocok buatku."
+    },
+    {
+      "index": 110,
+      "label": "msg_Ev_sub_131_020_13_speech_02",
+      "flags": 0,
+      "text": "Serius nih? Siapa yang punya\nide gila begini?"
+    },
+    {
+      "index": 111,
+      "label": "msg_Ev_sub_131_020_13_speech_90",
+      "flags": 0,
+      "text": "WOO-HOO!!!"
+    },
+    {
+      "index": 112,
+      "label": "msg_Ev_sub_131_020_13_speech_11",
+      "flags": 0,
+      "text": "Spicy Extract itu benar-benar\njurus yang luar biasa!"
+    },
+    {
+      "index": 113,
+      "label": "msg_Ev_sub_131_020_13_speech_12",
+      "flags": 4,
+      "text": "Rasanya setiap sel di tubuhku\nlangsung tersentak bangun!"
+    },
+    {
+      "index": 114,
+      "label": "msg_847c378b762fe6b0b84bb7a8c971a064",
+      "flags": 0,
+      "text": "{VAR:BDFF:0072}"
+    },
+    {
+      "index": 115,
+      "label": "msg_Ev_sub_131_021_talk_01",
+      "flags": 0,
+      "text": "Kamu berhasil menyemprotkan Spicy Extract ke\nsetiap meja tanpa terkecuali, ya?{VAR:0114:013B}"
+    },
+    {
+      "index": 116,
+      "label": "msg_Ev_sub_131_021_talk_02",
+      "flags": 0,
+      "text": "Untuk pencinta pedas!"
+    },
+    {
+      "index": 117,
+      "label": "msg_Ev_sub_131_021_talk_03",
+      "flags": 0,
+      "text": "Oleh pencinta pedas!"
+    },
+    {
+      "index": 118,
+      "label": "msg_Ev_sub_131_021_talk_04",
+      "flags": 0,
+      "text": "Dengan cinta terpedas!"
+    },
+    {
+      "index": 119,
+      "label": "msg_Ev_sub_131_021_talk_05",
+      "flags": 0,
+      "text": "Benar-benar SPICE FIESTA!"
+    },
+    {
+      "index": 120,
+      "label": "msg_Ev_sub_131_021_talk_06",
+      "flags": 0,
+      "text": "Tahu nggak, aku masih ingin meraih bintang\nketiga, tapi melihat semua orang ceria hari ini{VAR:BE00}\nsudah terasa sangat memuaskan.{VAR:0114:013B}"
+    },
+    {
+      "index": 121,
+      "label": "msg_Ev_sub_131_021_talk_07",
+      "flags": 0,
+      "text": "Semua ini takkan terwujud tanpa bantuanmu\ndan Scovillain, {VAR:0100:0000}.{VAR:0114:013B}"
+    },
+    {
+      "index": 122,
+      "label": "msg_Ev_sub_131_021_talk_08",
+      "flags": 4,
+      "text": "Spice Fiesta kita sukses besar! Terima kasih\nbanyak sudah membantu!{VAR:0114:013B}"
+    }
+  ]
+}

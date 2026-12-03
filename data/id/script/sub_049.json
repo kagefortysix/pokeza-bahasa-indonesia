@@ -1,0 +1,91 @@
+{
+  "category": "script",
+  "stem": "sub_049",
+  "rel_dat_path": "ik_message/dat/English/script/sub_049.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ev_sub_049_001_talk_01",
+      "flags": 4,
+      "text": "Aku beda dari yang lain, dan Pokémon tak biasa\ndi timku ini buktinya!{VAR:BE01}\nAyo lawan aku biar kamu tahu sendiri maksudku.{VAR:0114:0151}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ev_sub_049_001_talk_02",
+      "flags": 4,
+      "text": "Kalau mau menghadapi Pokémon tak biasaku\ndalam pertarungan, bilang saja!{VAR:0114:0151}"
+    },
+    {
+      "index": 2,
+      "label": "msg_6b1e2a547228b6c5ce29760deec2462f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_ev_sub_049_010_talk_01",
+      "flags": 4,
+      "text": "Sudah siap melawan Pokémon tak biasaku?{VAR:0114:0151}"
+    },
+    {
+      "index": 4,
+      "label": "msg_ev_sub_049_010_select_01",
+      "flags": 0,
+      "text": "Ayo mulai, Dek!"
+    },
+    {
+      "index": 5,
+      "label": "msg_ev_sub_049_010_select_02",
+      "flags": 4,
+      "text": "Lagi nggak mood nih"
+    },
+    {
+      "index": 6,
+      "label": "msg_ev_sub_049_010_talk_02",
+      "flags": 0,
+      "text": "Ngomongnya sih gitu, tapi kelihatan kok—kamu\nsebenarnya penasaran sama Pokémon-ku, kan?{VAR:0114:0151}"
+    },
+    {
+      "index": 7,
+      "label": "msg_ev_sub_049_010_talk_03",
+      "flags": 0,
+      "text": "Kalau gitu, lihat baik-baik Pokémon yang nggak\nbakal kamu temukan di Lumiose ini!{VAR:0114:0151}"
+    },
+    {
+      "index": 8,
+      "label": "msg_e211e83a427342b84e2c3827e00a430e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_ev_sub_049_020_talk_01",
+      "flags": 4,
+      "text": "Aku ketemu Pokémon-ku pas liburan tahun lalu.\nCuma ada di Galar lho—keren, kan?{VAR:0114:0151}"
+    },
+    {
+      "index": 10,
+      "label": "msg_ev_sub_049_020_talk_02",
+      "flags": 0,
+      "text": "Galarian Slowpoke tinggal di tempat bernama\nIsle of Armor, dan baunya agak pedas karena{VAR:BE00}\nsering makan Galarica. Aneh banget deh!{VAR:0114:0151}"
+    },
+    {
+      "index": 11,
+      "label": "msg_ev_sub_049_020_talk_03",
+      "flags": 4,
+      "text": "Terus mereka berevolusi kalau dikasih aksesori\ndari Galarica Twig! Aneh banget, kan?{VAR:0114:0151}"
+    },
+    {
+      "index": 12,
+      "label": "msg_ev_sub_049_020_talk_04",
+      "flags": 0,
+      "text": "Ranting itu adanya di Isle of Armor. Kamu nggak\nbakal kebayang berapa banyak yang kukumpulkan{VAR:BE00}\nbuat mengevolusikan Slowpoke-ku...{VAR:0114:0151}"
+    },
+    {
+      "index": 13,
+      "label": "msg_ev_sub_049_020_talk_05",
+      "flags": 0,
+      "text": "Mungkin aku belum bisa pamer kekuatan Pokémon\nGalar-ku, tapi mereka tetap partner berhargaku.{VAR:BE00}\nKetemu mereka adalah hal terbaik dalam hidupku!{VAR:0114:0151}"
+    }
+  ]
+}

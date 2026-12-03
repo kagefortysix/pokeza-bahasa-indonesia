@@ -1,0 +1,85 @@
+{
+  "category": "sk",
+  "stem": "sub_134",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_134.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_134_001_talk_01",
+      "flags": 0,
+      "text": "Gulpin sedang duduk di atas meja kecil."
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_134_001_talk_02",
+      "flags": 4,
+      "text": "Oh ya, tamu Gulpin kita! Kata Lida ia terpikat\naroma menggiurkan dari donat buatanku, ya?{VAR:0114:01A5}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_134_001_talk_03",
+      "flags": 0,
+      "text": "Maukah kamu berbagi donat dengannya,\n{VAR:0100:0000}?{VAR:0114:01A5}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_134_001_talk_04",
+      "flags": 0,
+      "text": "Mau beri Gulpin donat?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_134_001_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_134_001_select_02",
+      "flags": 0,
+      "text": "Lain kali aja"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_134_001_talk_12",
+      "flags": 0,
+      "text": "Kamu tidak punya donat untuk diberikan!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_134_001_talk_13",
+      "flags": 0,
+      "text": "Sepertinya ia lagi tidak mau makan donat..."
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_134_001_talk_05",
+      "flags": 0,
+      "text": "*nyam nyam* *glek*"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_134_001_talk_08",
+      "flags": 0,
+      "text": "Gulpin terlihat puas sekali!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_134_001_talk_09",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ia memberimu\n{VAR:010A:0002}!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_134_001_talk_10",
+      "flags": 0,
+      "text": "Senangnya! Tamu Gulpin kita kelihatan senang\nsekarang.{VAR:BE01}\nKalau kamu punya donat yang tidak terpakai,\nkasih saja ke Gulpin lagi, ya!{VAR:0114:01A5}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_134_001_talk_11",
+      "flags": 0,
+      "text": "Kamu tidak bisa memberi Gulpin donat itu!{VAR:0114:01A5}"
+    }
+  ]
+}

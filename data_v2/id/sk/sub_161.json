@@ -1,0 +1,241 @@
+{
+  "category": "sk",
+  "stem": "sub_161",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_161.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_161_01_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Oh, lihat—sekarang {VAR:0100:0000}\njuga ada di sini!{VAR:0114:000F}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_161_01_talk_02",
+      "flags": 0,
+      "text": "Ngapain kamu nyelonong ke waktu keluarga\nkami yang berharga di hyperspace, Nak?{VAR:0114:0010}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_161_01_talk_03",
+      "flags": 0,
+      "text": "Kek, ini juga bukan quality time kali...{VAR:0114:000F}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_161_01_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tunggu sebentar! Ada yang mau kusampaikan\nke kamu, Canari!{VAR:BE01}\n{VAR:0100:0000} bisa sering mengobrol denganmu,\ntapi aku tidak pernah dapat kesempatan...{VAR:BE01}\nApa ini cuma soal membuktikan kemampuanku?{VAR:0114:000B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_161_01_talk_05",
+      "flags": 4,
+      "text": "Kalau begitu, aku tantang kalian bertarung\ndua lawan dua, para pemimpin DYN4MO!{VAR:0114:000B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_161_01_talk_06",
+      "flags": 0,
+      "text": "Boleh, aku ayo aja kalau {VAR:0100:0000} ikut.{VAR:0114:000F}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_161_01_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_161_01_select_02",
+      "flags": 0,
+      "text": "Lain kali aja?"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_161_01_talk_07",
+      "flags": 0,
+      "text": "Kita nggak perlu tunda kalau kamu nggak\nmerusak kesempatanku begini...{VAR:0114:000B}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_161_01_talk_08",
+      "flags": 0,
+      "text": "Bersama Scrafty dan timku lainnya, aku tahu\naku bisa—nggak, PASTI—menang!{VAR:0114:000B}"
+    },
+    {
+      "index": 10,
+      "label": "msg_55d0aedaaa46c2ced1db43704051813e",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_161_10_talk_01",
+      "flags": 0,
+      "text": "Yah, selama di sini, aku ladenin aja\nCanatic mana pun yang menantangku.{VAR:0114:000F}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_161_10_talk_02",
+      "flags": 4,
+      "text": "Aku sering menggantikan Canari sampai nyaris\njadi yang asli! Jadi anggap aja kamu lawan\nDUA Canari sekaligus!{VAR:BE00}\nBeruntung banget kamu, Nak!{VAR:0114:0010}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_161_10_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_161_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_161_10_talk_03",
+      "flags": 0,
+      "text": "Ayolah—lawan aku! Kamu beneran mau buang\nkesempatan ini? Cih...{VAR:0114:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_161_10_talk_04",
+      "flags": 4,
+      "text": "Aku bakal lawan kamu, tapi nggak akan kubiarkan\nkamu menang!{VAR:0114:000F}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_161_10_talk_05",
+      "flags": 0,
+      "text": "Ngapain sih kamu datang ke sini, Nak?{VAR:0114:0010}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_161_10_talk_06",
+      "flags": 4,
+      "text": "Kalau kami menang, kamu kusuruh nguleni adonan\nbuat Canari Bread!{VAR:0114:0010}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_161_10_talk_07",
+      "flags": 0,
+      "text": "Cepat bersiap untuk bertarung.{VAR:0114:000B}"
+    },
+    {
+      "index": 20,
+      "label": "msg_4389d1c0195631017bf3e5d2d1765a68",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_161_10_btl_01",
+      "flags": 4,
+      "text": "Cukup main-mainnya! Eelektross, ayo naikkan\ntegangannya pakai Mega Evolution!{VAR:0114:000F}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_161_10_btl_02",
+      "flags": 4,
+      "text": "Excadrill, ayo Mega Evolve! Tunjukkan pada\nanak ini kehebatan kita!{VAR:0114:0010}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_161_10_btl_03",
+      "flags": 4,
+      "text": "Ayo, Scrafty! Mari kerahkan kekuatanmu setelah\nMega Evolve hingga maksimal!{VAR:0114:000B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_781bdcd4eef043dc2c4262d0fed78fd4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_161_11_talk_01",
+      "flags": 0,
+      "text": "Kita berhasil!{VAR:0114:000B}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_161_11_talk_02",
+      "flags": 4,
+      "text": "Oke, MZ Canatic. Apa yang mau kamu sampaikan?{VAR:0114:000F}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_161_11_talk_03",
+      "flags": 4,
+      "text": "A-aku mau bikin setelan pakaian yang suatu hari\nnanti kamu pakai, Canari!{VAR:0114:000B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_161_11_talk_04",
+      "flags": 0,
+      "text": "Boleh aja. Asal aku nggak benci desainnya.{VAR:0114:000F}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_161_11_talk_05",
+      "flags": 0,
+      "text": "Buatin aku satu juga dong, Nak!{VAR:BE01}\nKalau mau memerankan Canari, aku harus paham\ndia—dan gayanya—lebih dari siapa pun!{VAR:0114:0010}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_161_11_talk_06",
+      "flags": 0,
+      "text": "NGGAK PERLU.{VAR:0114:000F}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_161_11_talk_07",
+      "flags": 0,
+      "text": "Yah, mumpung sebentar lagi aku dapat kostum\nbaru... nih, ambil ini, {VAR:0100:0000}.{VAR:0114:000F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_161_11_talk_11",
+      "flags": 0,
+      "text": "Kamu menerima Canari’s Tracksuit Set!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_161_11_talk_08",
+      "flags": 4,
+      "text": "Dan buat kamu... nih, Canari Bread.\nDibuat penuh cinta sama Kakek.{VAR:0114:000F}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_161_11_talk_09",
+      "flags": 0,
+      "text": "C-Canari Bread?! Terima kasih. Akan kusimpan\nbaik-baik!{VAR:0114:000B}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_161_11_talk_10",
+      "flags": 4,
+      "text": "Atau langsung makan aja kali.{VAR:0114:000F}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_161_11_wait_01",
+      "flags": 4,
+      "text": "Nggak nyangka aku dan timku masih belum bisa\nmengalahkanmu padahal udah latihan keras...{VAR:0114:000F}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_161_11_wait_02",
+      "flags": 0,
+      "text": "Canari Bread laris manis, nih! Aku kepikiran\nmau buka toko pop-up di mana-mana!{VAR:0114:0010}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_161_11_wait_03",
+      "flags": 0,
+      "text": "Sekarang tinggal bilang hal yang sama ke Canari\ndi dunia nyata. Suatu saat... aku pasti berani.{VAR:0114:000B}"
+    }
+  ]
+}

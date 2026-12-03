@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "sub_064",
+  "rel_dat_path": "ik_message/dat/English/script/sub_064.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_f2a3ebdd2cdea3f06e70b0e858018697",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_064_001_talk_01",
+      "flags": 4,
+      "text": "Sekali lihat saja aku tahu kamu itu\nPokémon Trainer yang tangguh.{VAR:0114:0163}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_064_001_talk_02",
+      "flags": 0,
+      "text": "Untuk mengalahkan Trainer sepertimu, harus\nfokus total pada satu strategi!{VAR:BE01}\nJadi aku akan menyerangmu dengan tipe favoritku\ndari semua tipe Pokémon: tipe Bug!{VAR:0114:0163}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_064_001_talk_03",
+      "flags": 0,
+      "text": "Berdedikasi pada satu hal yang dicintai\nmemaksamu kreatif menutupi kelemahannya,{VAR:BE00}\ndan kreativitas itu menghasilkan kekuatan sejati!{VAR:BE01}\nAyo lawan aku dan buktikan sendiri!{VAR:0114:0163}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_064_001_talk_04",
+      "flags": 4,
+      "text": "Kalau kamu mau bertarung, bersiaplah lalu\nbilang saja padaku!{VAR:0114:0163}"
+    },
+    {
+      "index": 5,
+      "label": "msg_147689f63977eecc2ab818c33f6054bd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_064_010_talk_01",
+      "flags": 0,
+      "text": "Ayolah! Lawan aku dan Pokémon tipe Bug\nmilikku! Ya?{VAR:0114:0163}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_064_010_select_01",
+      "flags": 4,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_064_010_select_02",
+      "flags": 0,
+      "text": "Enggak dulu, makasih"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_064_010_talk_02",
+      "flags": 0,
+      "text": "Apaaa? Ayolah! Tipe Bug punya banyak banget\nkelemahan—Fire, Rock, Flying...{VAR:0114:0163}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_064_010_talk_03",
+      "flags": 0,
+      "text": "Sekadar info, aku akan memakai Mega Evolution\nuntuk mengeluarkan potensi para seranggaku!{VAR:0114:0163}"
+    },
+    {
+      "index": 11,
+      "label": "msg_4eede770a909692ffa09f5742668a3a8",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_064_020_talk_01",
+      "flags": 0,
+      "text": "Kerja bagus semuanya—terutama Pinsir!\nMantap banget Mega Evolution tadi!{VAR:0114:0163}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_064_020_talk_02",
+      "flags": 0,
+      "text": "Kayaknya akhir-akhir ini makin banyak Trainer\nyang memakai Mega Evolution, ya?{VAR:0114:0163}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_064_020_talk_03",
+      "flags": 4,
+      "text": "Aku dengar rumor—cuma rumor sih, ingat ya—\nkatanya ada orang mencurigakan yang mengajari{VAR:BE00}\nQuasartico cara membuat Mega Ring.{VAR:BE01}\nKabarnya, nama orang itu adalah... AZ.{VAR:0114:0163}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_064_020_select_01",
+      "flags": 0,
+      "text": "Wah, aku tak bakal menyangka!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_064_020_select_02",
+      "flags": 0,
+      "text": "Wah, rumor yang menarik sekali"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_064_020_talk_04",
+      "flags": 0,
+      "text": "Ceritanya, orang bernama AZ ini pergi jauh\nsekali ke wilayah bernama Hoenn.{VAR:BE01}\nDi sana, dia meneliti asal-usul Mega\nEvolution demi memuaskan rasa penasarannya.{VAR:0114:0163}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_064_020_talk_05",
+      "flags": 4,
+      "text": "Katanya dia berbagi risetnya ke Quasartico.\nTapi sebenarnya apa yang ingin dia capai?{VAR:0114:0163}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_064_020_talk_06",
+      "flags": 4,
+      "text": "Tapi aku sih tak ada keluhan selama bisa\nMega Evolve Pokémon kesayanganku!{VAR:BE01}\nKita syukuri saja anugerah berharga yang kita\nmiliki ini.{VAR:0114:0163}"
+    }
+  ]
+}

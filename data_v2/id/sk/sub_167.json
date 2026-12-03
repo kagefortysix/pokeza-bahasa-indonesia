@@ -1,0 +1,253 @@
+{
+  "category": "sk",
+  "stem": "sub_167",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_167.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_167_01_talk_01",
+      "flags": 0,
+      "text": "Katakan—untuk apa kamu mengejar kekuatan?{VAR:0114:0011}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_167_01_talk_02",
+      "flags": 0,
+      "text": "Untuk diriku. Hanya diriku sendiri.{VAR:0114:0016}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_167_01_talk_03",
+      "flags": 4,
+      "text": "Aku mengejar kekuatan demi melindungi Gwynn\ndan orang tersayang. Alasan bagus, bukan?{VAR:0114:0011}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_167_01_talk_04",
+      "flags": 0,
+      "text": "Hm. Memang aku belum menang lawan Jacinthe,\njadi caraku mungkin belum membuahkan hasil.{VAR:0114:0016}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_167_01_talk_05",
+      "flags": 0,
+      "text": "Tapi semua yang kulalui sekarang pasti bakal\nbikin aku makin kuat nanti. Aku yakin itu.{VAR:0114:0016}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_167_01_talk_06",
+      "flags": 4,
+      "text": "Begitu aku mengalahkan Jacinthe, aku yakin\nnggak akan kalah lagi. Jadi aku akan terus{VAR:BE00}\nbertarung sampai saat itu tiba.{VAR:0114:0016}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_167_01_talk_07",
+      "flags": 0,
+      "text": "Jadi kamu memang bertarung demi diri sendiri.{VAR:0114:0011}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_167_01_talk_08",
+      "flags": 0,
+      "text": "Apa sikap begitu pantas bagi Pokémon Trainer?!{VAR:0114:0011}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_167_01_talk_09",
+      "flags": 0,
+      "text": "Kamu. Sini.{VAR:0114:0012}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_167_01_talk_10",
+      "flags": 4,
+      "text": "Aku mau pakai kamu buat akhiri cekcok mereka.{VAR:0114:0012}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_167_01_talk_11",
+      "flags": 0,
+      "text": "Hei. {VAR:0100:0000} sudah di sini.{VAR:BE01}\nSekarang kita bisa bertarung dan menentukan\nsiapa yang benar.{VAR:0114:0012}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_162_01_select_01",
+      "flags": 4,
+      "text": "Aku siap bertarung!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_162_01_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_167_01_talk_12",
+      "flags": 4,
+      "text": "Kalau mau makin kuat, buktikan ucapanmu\ndengan tindakan!{VAR:0114:0016}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_167_01_talk_13",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Bantu aku buktikan caraku benar,\n{VAR:0100:0000}! Ayo kalahkan Fist of Justice!{VAR:0114:0016}"
+    },
+    {
+      "index": 15,
+      "label": "msg_b41bff8492f6d09a8a761026fee53e7c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_167_10_talk_01",
+      "flags": 4,
+      "text": "Aku pun menginginkan pertarungan!{VAR:0114:0011}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_167_10_talk_02",
+      "flags": 0,
+      "text": "Ayo bertarung biar aku bisa pulang.{VAR:0114:0012}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_167_10_select_01",
+      "flags": 4,
+      "text": "Aku siap bertarung!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_167_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_167_10_talk_03",
+      "flags": 0,
+      "text": "Ada tempat dalam hidup yang tak bisa dicapai\ntanpa melampaui lawan-lawan yang tangguh.{VAR:0114:0011}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_167_10_talk_04",
+      "flags": 0,
+      "text": "Kekuatan adalah kuasa!{VAR:0114:0011}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_167_10_talk_05",
+      "flags": 4,
+      "text": "Kukira kamu orang yang lebih tegas.{VAR:0114:0012}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_167_10_talk_06",
+      "flags": 0,
+      "text": "Kekuatan adalah keadilan!{VAR:0114:0012}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_167_10_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Bantu aku buktikan caraku benar,\n{VAR:0100:0000}! Ayo kalahkan Fist of Justice!{VAR:0114:0016}"
+    },
+    {
+      "index": 25,
+      "label": "msg_888bf438bd84f59b32ff3f2bea89a8d6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_167_10_btl_01",
+      "flags": 0,
+      "text": "Saatnya Mega Evolve, Falinks! Keadilan PASTI\nakan menang!{VAR:0114:0011}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_167_10_btl_02",
+      "flags": 0,
+      "text": "Chandelure... Mega Evolve. Habisi mereka.{VAR:0114:0012}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_167_10_btl_03",
+      "flags": 0,
+      "text": "Saatnya senjata rahasia kita! Mega Evolve\ndan libas mereka berdua, Dragalge!{VAR:0114:0016}"
+    },
+    {
+      "index": 29,
+      "label": "msg_f5afa449a00ef960837cb123b7599bb1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_167_11_talk_01",
+      "flags": 0,
+      "text": "Mungkin tidak ada yang lebih mulia antara\nbertarung demi orang lain atau diri sendiri.{VAR:0114:0011}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_167_11_talk_02",
+      "flags": 4,
+      "text": "Seharusnya aku tak menjadikannya soal moral.{VAR:0114:0011}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_167_11_talk_03",
+      "flags": 0,
+      "text": "Ya, mungkin. Tapi melindungi orang lain itu\nmulia, dan kelihatan bikin hatimu tenang kok!{VAR:0114:0016}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_167_11_talk_04",
+      "flags": 0,
+      "text": "Kata-kata dan pertarungan kita menggugahku.\nTerimalah seragam dojo kami sebagai hadiah.{VAR:0114:0011}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_167_11_talk_05",
+      "flags": 0,
+      "text": "Maaf. Aku bersumpah tetap memakai seragam ini\nsampai aku menang dan bebas dari Jacinthe.{VAR:0114:0016}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_167_11_talk_06",
+      "flags": 4,
+      "text": "Dimengerti. Kalau begitu sekali lagi, aku\nberikan pakaian ini padamu, {VAR:0100:0000}.{VAR:0114:0011}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_167_11_talk_07",
+      "flags": 0,
+      "text": "Kamu mendapat pilihan warna tambahan\nuntuk Set Gi Ivor!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_167_11_talk_08",
+      "flags": 4,
+      "text": "Katanya orang-orang aneh bahkan ikut meniru\ngaya rambut Ivor biar serasi sama set gi-nya.{VAR:0114:0012}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_167_11_wait_01",
+      "flags": 0,
+      "text": "Jalan menuju kekuatan tiada akhir. Ayo kita\nbertarung lagi kalau ada kesempatan nanti!{VAR:0114:0011}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_167_11_wait_02",
+      "flags": 4,
+      "text": "Rasanya, Lebanne malah lebih cocok masuk\ndojo kami daripada aku.{VAR:0114:0012}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_167_11_wait_03",
+      "flags": 4,
+      "text": "Kayaknya aku dan Ivor pernah adu jotos di\nring tarung waktu kami masih kecil dulu...{VAR:0114:0016}"
+    }
+  ]
+}

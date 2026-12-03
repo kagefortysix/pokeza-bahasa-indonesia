@@ -1,0 +1,133 @@
+{
+  "category": "common",
+  "stem": "message_error",
+  "rel_dat_path": "ik_message/dat/English/common/message_error.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "error_o_serial_0031",
+      "flags": 4,
+      "text": "Terjadi kesalahan pada server\nautentikasi kode.\nTunggu sebentar, lalu coba lagi."
+    },
+    {
+      "index": 1,
+      "label": "error_o_serial_0091",
+      "flags": 0,
+      "text": "Tidak bisa terhubung ke server autentikasi\nkode karena sedang ada pemeliharaan.\nTunggu sebentar, lalu coba lagi."
+    },
+    {
+      "index": 2,
+      "label": "error_o_serial_0092",
+      "flags": 0,
+      "text": "Layanan ini telah dihentikan."
+    },
+    {
+      "index": 3,
+      "label": "error_o_serial_0098",
+      "flags": 4,
+      "text": "Terjadi kesalahan pada server\nautentikasi kode.\nTunggu sebentar, lalu coba lagi."
+    },
+    {
+      "index": 4,
+      "label": "error_o_serial_0099",
+      "flags": 4,
+      "text": "Terjadi kesalahan pada server\nautentikasi kode.\nTunggu sebentar, lalu coba lagi."
+    },
+    {
+      "index": 5,
+      "label": "error_o_serial_http500",
+      "flags": 0,
+      "text": "Server autentikasi kode sedang sibuk.\nTunggu sebentar, lalu coba lagi."
+    },
+    {
+      "index": 6,
+      "label": "error_bcat_01",
+      "flags": 0,
+      "text": "Komunikasi dengan server terputus."
+    },
+    {
+      "index": 7,
+      "label": "error_comm_01",
+      "flags": 0,
+      "text": "Komunikasi terhenti karena kesalahan."
+    },
+    {
+      "index": 8,
+      "label": "error_comm_03",
+      "flags": 0,
+      "text": "Komunikasi dengan server terputus."
+    },
+    {
+      "index": 9,
+      "label": "error_comm_05",
+      "flags": 0,
+      "text": "Gagal terhubung dengan Trainer lain.\nSilakan mulai ulang dari awal."
+    },
+    {
+      "index": 10,
+      "label": "error_comm_07",
+      "flags": 0,
+      "text": "Komunikasi dengan Trainer lain\nterputus."
+    },
+    {
+      "index": 11,
+      "label": "error_comm_11",
+      "flags": 4,
+      "text": "Terjadi kesalahan sistem."
+    },
+    {
+      "index": 12,
+      "label": "error_fatal_save_00",
+      "flags": 4,
+      "text": "Terjadi kesalahan.\nPenukaran Pokémon tidak berhasil.\n\nTekan Tombol HOME untuk menutup game."
+    },
+    {
+      "index": 13,
+      "label": "erro_fatal_storage",
+      "flags": 0,
+      "text": "Data simpanan di konsol tidak terbaca.\n\nMatikan konsol, lalu coba lagi."
+    },
+    {
+      "index": 14,
+      "label": "error_comm_22",
+      "flags": 0,
+      "text": "Kamu tidak bisa ikut karena sesi\npendaftaran peserta sudah ditutup."
+    },
+    {
+      "index": 15,
+      "label": "error_comm_24",
+      "flags": 0,
+      "text": "Kamu tidak bisa ikut karena jumlah\nmaksimal peserta sudah terpenuhi."
+    },
+    {
+      "index": 16,
+      "label": "error_comm_25",
+      "flags": 0,
+      "text": "Rekan komunikasi tidak ditemukan."
+    },
+    {
+      "index": 17,
+      "label": "error_comm_27",
+      "flags": 0,
+      "text": "Gagal terhubung ke internet.\n\nSilakan coba lagi."
+    },
+    {
+      "index": 18,
+      "label": "error_validation_common",
+      "flags": 4,
+      "text": "Terjadi kesalahan pada server.\nSilakan coba lagi."
+    },
+    {
+      "index": 19,
+      "label": "error_validation_http503",
+      "flags": 0,
+      "text": "Server sedang dalam pemeliharaan.\nSilakan coba lagi beberapa saat lagi."
+    },
+    {
+      "index": 20,
+      "label": "error_btlstpot_01",
+      "flags": 0,
+      "text": "Kamu sudah ikut dengan data simpanan lain."
+    }
+  ]
+}

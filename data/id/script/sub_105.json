@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "sub_105",
+  "rel_dat_path": "ik_message/dat/English/script/sub_105.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_bc35f777337b0a4cc70a4a2098f8e236",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_105_000_talk_01",
+      "flags": 0,
+      "text": "Numel-ku!{VAR:0114:0180}"
+    },
+    {
+      "index": 2,
+      "label": "msg_609c00c5d7c52530cfe39fca4787ad59",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_105_001_talk_01",
+      "flags": 0,
+      "text": "Numel-ku membeku di dalam balok es padat!{VAR:0114:0180}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_105_001_talk_03",
+      "flags": 0,
+      "text": "Kami lagi jalan-jalan di Wild Zone...{VAR:0114:0180}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_105_001_talk_04",
+      "flags": 0,
+      "text": "Eh, tiba-tiba kami terjebak di tengah-tengah\nPokémon liar yang lagi saling serang!{VAR:BE00}\nNumel kena, kayaknya, 10 kali Ice Beam!{VAR:0114:0180}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_105_001_talk_05",
+      "flags": 0,
+      "text": "Numel kan tipe Fire, tapi esnya nggak mencair\nsama sekali!{VAR:0114:0180}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_105_001_talk_06",
+      "flags": 0,
+      "text": "Ice Heal saja nggak mempan. Satu-satunya cara\nya pakai jurus tipe Fire yang super panas!{VAR:0114:0180}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_105_001_talk_07",
+      "flags": 0,
+      "text": "Jadi tolong, kamu harus membantuku!{VAR:BE01}\nCairkan Numel dengan serangan jurus tipe Fire\nyang super panas!{VAR:0114:0180}"
+    },
+    {
+      "index": 9,
+      "label": "msg_6f9e8018a14f2dbb3d80393000f9140c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_105_002_talk_01",
+      "flags": 4,
+      "text": "Kurasa esnya bakal meleleh kalau kena jurus\ntipe Fire yang kuat, seperti Flamethrower.{VAR:BE01}\nAku khawatir banget sama Numel... Walau dia\ntipe Fire, gimana kalau dia masuk angin?!{VAR:0114:0180}"
+    },
+    {
+      "index": 11,
+      "label": "msg_7d1b9c5a6d9211260c1f6caaac532a29",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_105_010_talk_01",
+      "flags": 0,
+      "text": "Jurus itu nggak mempan! Cuma jurus tipe Fire\nyang panas membara yang bisa mencairkan esnya!{VAR:0114:0180}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_105_010_talk_02",
+      "flags": 0,
+      "text": "Berhasil—semua esnya meleleh! Aduh, makasih\nbanyak ya!{VAR:0114:0180}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_105_010_talk_03",
+      "flags": 4,
+      "text": "Kamu nggak apa-apa, Numel?!{VAR:0114:0180}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_105_010_talk_04",
+      "flags": 0,
+      "text": "Tunggu... Selama membeku tadi kamu malah\nngemil Berry?!{VAR:0114:0180}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_105_010_talk_05",
+      "flags": 0,
+      "text": "Mrph."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_105_010_talk_06",
+      "flags": 4,
+      "text": "Yah, cocok sih... Numel kan memang Pokémon\nMati Rasa.{VAR:0114:0180}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_105_010_talk_08",
+      "flags": 0,
+      "text": "Mrph!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_105_010_talk_09",
+      "flags": 0,
+      "text": "Makasih banyak sudah menyelamatkan Numel,\nTrainer!{VAR:0114:0180}"
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "category": "common",
+  "stem": "hud",
+  "rel_dat_path": "ik_message/dat/English/common/hud.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_01_01",
+      "flags": 0,
+      "text": "Nama Misi Dummy"
+    },
+    {
+      "index": 1,
+      "label": "hud_01_02",
+      "flags": 0,
+      "text": "Deskripsi Misi Dummy"
+    },
+    {
+      "index": 2,
+      "label": "hud_01_03",
+      "flags": 0,
+      "text": "Tujuan dummy"
+    },
+    {
+      "index": 3,
+      "label": "hud_01_04",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 4,
+      "label": "hud_01_05",
+      "flags": 0,
+      "text": "{VAR:0101:0000}"
+    },
+    {
+      "index": 5,
+      "label": "hud_01_06",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}/{VAR:0204:0001,002C}"
+    },
+    {
+      "index": 6,
+      "label": "hud_02_01",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 7,
+      "label": "hud_03_03",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 8,
+      "label": "hud_03_04",
+      "flags": 4,
+      "text": "Aktifkan Panduan"
+    },
+    {
+      "index": 9,
+      "label": "hud_03_05",
+      "flags": 0,
+      "text": "Panduan Aktif"
+    },
+    {
+      "index": 10,
+      "label": "hud_03_06",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 11,
+      "label": "hud_03_07",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 12,
+      "label": "hud_03_08",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 13,
+      "label": "hud_03_09",
+      "flags": 0,
+      "text": "Uang Hadiah"
+    },
+    {
+      "index": 14,
+      "label": "msg_1bb2d252af060f74faddedaff02e56f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "hud_03_11",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 16,
+      "label": "hud_04_01",
+      "flags": 0,
+      "text": "{VAR:0101:0000}"
+    },
+    {
+      "index": 17,
+      "label": "hud_04_02",
+      "flags": 0,
+      "text": "No. {VAR:0202:0000}"
+    },
+    {
+      "index": 18,
+      "label": "hud_04_03",
+      "flags": 0,
+      "text": "TERDAFTAR!"
+    },
+    {
+      "index": 19,
+      "label": "hud_04_04",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 20,
+      "label": "hud_06_01",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 21,
+      "label": "hud_06_02",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 22,
+      "label": "hud_06_03",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 23,
+      "label": "hud_06_04",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 24,
+      "label": "hud_07_01",
+      "flags": 0,
+      "text": "Data baru ini membantu banget!\nJangan lupa klaim hadiah kamu."
+    },
+    {
+      "index": 25,
+      "label": "hud_07_02",
+      "flags": 4,
+      "text": "Aku punya riset baru yang bisa\nkamu kerjakan. Cek daftarnya ya!"
+    },
+    {
+      "index": 26,
+      "label": "hud_08_01",
+      "flags": 0,
+      "text": "Hyperrogue Ange Floette"
+    },
+    {
+      "index": 27,
+      "label": "hud_09_01",
+      "flags": 0,
+      "text": "{VAR:0105:0000}"
+    },
+    {
+      "index": 28,
+      "label": "hud_10_01",
+      "flags": 0,
+      "text": "Mode Foto"
+    },
+    {
+      "index": 29,
+      "label": "hud_10_02",
+      "flags": 0,
+      "text": "Berdiri"
+    },
+    {
+      "index": 30,
+      "label": "hud_10_03",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 31,
+      "label": "hud_bossFORM_359",
+      "flags": 0,
+      "text": "Rogue Mega Absol (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 32,
+      "label": "hud_bossFORM_080",
+      "flags": 0,
+      "text": "Rogue Mega Slowbro (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 33,
+      "label": "hud_bossFORM_323",
+      "flags": 0,
+      "text": "Rogue Mega Camerupt (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 34,
+      "label": "hud_bossFORM_071",
+      "flags": 0,
+      "text": "Rogue Mega Victreebel (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 35,
+      "label": "hud_bossFORM_015",
+      "flags": 0,
+      "text": "Rogue Mega Beedrill (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 36,
+      "label": "hud_bossFORM_701",
+      "flags": 0,
+      "text": "Rogue Mega Hawlucha (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 37,
+      "label": "hud_bossFORM_354",
+      "flags": 0,
+      "text": "Rogue Mega Banette (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 38,
+      "label": "hud_bossFORM_181",
+      "flags": 0,
+      "text": "Rogue Mega Ampharos (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 39,
+      "label": "hud_bossFORM_689",
+      "flags": 0,
+      "text": "Rogue Mega Barbaracle (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 40,
+      "label": "hud_bossFORM_303",
+      "flags": 0,
+      "text": "Rogue Mega Mawile (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 41,
+      "label": "hud_bossFORM_478",
+      "flags": 0,
+      "text": "Rogue Mega Froslass (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 42,
+      "label": "hud_bossFORM_334",
+      "flags": 0,
+      "text": "Rogue Mega Altaria (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 43,
+      "label": "hud_bossFORM_003",
+      "flags": 0,
+      "text": "Rogue Mega Venusaur (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 44,
+      "label": "hud_bossFORM_149",
+      "flags": 0,
+      "text": "Rogue Mega Dragonite (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 45,
+      "label": "hud_bossFORM_248",
+      "flags": 0,
+      "text": "Rogue Mega Tyranitar (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 46,
+      "label": "hud_bossFORM_121",
+      "flags": 0,
+      "text": "Rogue Mega Starmie (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 47,
+      "label": "hud_ziFORM_718_002",
+      "flags": 0,
+      "text": "Zygarde (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 48,
+      "label": "hud_ziFORM_718_003",
+      "flags": 0,
+      "text": "Zygarde (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 49,
+      "label": "hud_ziFORM_718_004",
+      "flags": 0,
+      "text": "Zygarde (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 50,
+      "label": "hud_bossFORM_359_z",
+      "flags": 0,
+      "text": "Rogue Mega Absol Z"
+    },
+    {
+      "index": 51,
+      "label": "hud_bossFORM_398",
+      "flags": 0,
+      "text": "Rogue Mega Staraptor"
+    },
+    {
+      "index": 52,
+      "label": "hud_bossFORM_952",
+      "flags": 0,
+      "text": "Rogue Mega Tatsugiri"
+    },
+    {
+      "index": 53,
+      "label": "hud_bossFORM_678",
+      "flags": 0,
+      "text": "Rogue Mega Meowstic"
+    },
+    {
+      "index": 54,
+      "label": "hud_bossFORM_485",
+      "flags": 0,
+      "text": "Rogue Mega Heatran"
+    },
+    {
+      "index": 55,
+      "label": "hud_bossFORM_491_n",
+      "flags": 0,
+      "text": "Darkrai"
+    },
+    {
+      "index": 56,
+      "label": "hud_bossFORM_491",
+      "flags": 0,
+      "text": "Rogue Mega Darkrai"
+    },
+    {
+      "index": 57,
+      "label": "hud_bossFORM_383_n",
+      "flags": 0,
+      "text": "Groudon"
+    },
+    {
+      "index": 58,
+      "label": "hud_bossFORM_383",
+      "flags": 0,
+      "text": "Rogue Primal Groudon"
+    },
+    {
+      "index": 59,
+      "label": "hud_bossFORM_382_n",
+      "flags": 0,
+      "text": "Kyogre"
+    },
+    {
+      "index": 60,
+      "label": "hud_bossFORM_382",
+      "flags": 0,
+      "text": "Rogue Primal Kyogre"
+    },
+    {
+      "index": 61,
+      "label": "hud_bossFORM_384_n",
+      "flags": 0,
+      "text": "Rayquaza"
+    },
+    {
+      "index": 62,
+      "label": "hud_bossFORM_384",
+      "flags": 0,
+      "text": "Rogue Mega Rayquaza"
+    },
+    {
+      "index": 63,
+      "label": "hud_bossFORM_807",
+      "flags": 0,
+      "text": "Rogue Mega Zeraora"
+    },
+    {
+      "index": 64,
+      "label": "hud_bossFORM_359_re",
+      "flags": 0,
+      "text": "Rogue Mega Absol"
+    },
+    {
+      "index": 65,
+      "label": "hud_bossFORM_080_re",
+      "flags": 0,
+      "text": "Rogue Mega Slowbro"
+    },
+    {
+      "index": 66,
+      "label": "hud_bossFORM_323_re",
+      "flags": 0,
+      "text": "Rogue Mega Camerupt"
+    },
+    {
+      "index": 67,
+      "label": "hud_bossFORM_071_re",
+      "flags": 0,
+      "text": "Rogue Mega Victreebel"
+    },
+    {
+      "index": 68,
+      "label": "hud_bossFORM_015_re",
+      "flags": 0,
+      "text": "Rogue Mega Beedrill"
+    },
+    {
+      "index": 69,
+      "label": "hud_bossFORM_701_re",
+      "flags": 0,
+      "text": "Rogue Mega Hawlucha"
+    },
+    {
+      "index": 70,
+      "label": "hud_bossFORM_354_re",
+      "flags": 0,
+      "text": "Rogue Mega Banette"
+    },
+    {
+      "index": 71,
+      "label": "hud_bossFORM_181_re",
+      "flags": 0,
+      "text": "Rogue Mega Ampharos"
+    },
+    {
+      "index": 72,
+      "label": "hud_bossFORM_689_re",
+      "flags": 0,
+      "text": "Rogue Mega Barbaracle"
+    },
+    {
+      "index": 73,
+      "label": "hud_bossFORM_303_re",
+      "flags": 0,
+      "text": "Rogue Mega Mawile"
+    },
+    {
+      "index": 74,
+      "label": "hud_bossFORM_478_re",
+      "flags": 0,
+      "text": "Rogue Mega Froslass"
+    },
+    {
+      "index": 75,
+      "label": "hud_bossFORM_334_re",
+      "flags": 0,
+      "text": "Rogue Mega Altaria"
+    },
+    {
+      "index": 76,
+      "label": "hud_bossFORM_003_re",
+      "flags": 0,
+      "text": "Rogue Mega Venusaur"
+    },
+    {
+      "index": 77,
+      "label": "hud_bossFORM_149_re",
+      "flags": 0,
+      "text": "Rogue Mega Dragonite"
+    },
+    {
+      "index": 78,
+      "label": "hud_bossFORM_248_re",
+      "flags": 0,
+      "text": "Rogue Mega Tyranitar"
+    },
+    {
+      "index": 79,
+      "label": "hud_bossFORM_121_re",
+      "flags": 0,
+      "text": "Rogue Mega Starmie"
+    },
+    {
+      "index": 80,
+      "label": "hud_bossFORM_359_z_sim",
+      "flags": 0,
+      "text": "Rogue Mega Absol Z (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 81,
+      "label": "hud_bossFORM_398_sim",
+      "flags": 0,
+      "text": "Rogue Mega Staraptor (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 82,
+      "label": "hud_bossFORM_952_sim",
+      "flags": 0,
+      "text": "Rogue Mega Tatsugiri (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 83,
+      "label": "hud_bossFORM_678_sim",
+      "flags": 0,
+      "text": "Rogue Mega Meowstic (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 84,
+      "label": "hud_bossFORM_485_sim",
+      "flags": 0,
+      "text": "Rogue Mega Heatran (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 85,
+      "label": "hud_bossFORM_491_n_sim",
+      "flags": 0,
+      "text": "Darkrai (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 86,
+      "label": "hud_bossFORM_491_sim",
+      "flags": 0,
+      "text": "Rogue Mega Darkrai (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 87,
+      "label": "hud_bossFORM_383_n_sim",
+      "flags": 0,
+      "text": "Groudon (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 88,
+      "label": "hud_bossFORM_383_sim",
+      "flags": 0,
+      "text": "Rogue Primal Groudon (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 89,
+      "label": "hud_bossFORM_382_n_sim",
+      "flags": 0,
+      "text": "Kyogre (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 90,
+      "label": "hud_bossFORM_382_sim",
+      "flags": 0,
+      "text": "Rogue Primal Kyogre (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 91,
+      "label": "hud_bossFORM_384_n_sim",
+      "flags": 0,
+      "text": "Rayquaza (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 92,
+      "label": "hud_bossFORM_384_sim",
+      "flags": 0,
+      "text": "Rogue Mega Rayquaza (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 93,
+      "label": "hud_bossFORM_807_sim",
+      "flags": 0,
+      "text": "Rogue Mega Zeraora (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 94,
+      "label": "hud_boss_LV",
+      "flags": 0,
+      "text": "(Lv. {VAR:0202:0000})"
+    }
+  ]
+}

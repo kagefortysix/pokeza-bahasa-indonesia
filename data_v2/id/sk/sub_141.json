@@ -1,0 +1,301 @@
+{
+  "category": "sk",
+  "stem": "sub_141",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_141.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_141_01_talk_01",
+      "flags": 0,
+      "text": "*huuuft*{VAR:0114:000C}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_141_01_talk_02",
+      "flags": 4,
+      "text": "Eh! {VAR:0100:0000}!{VAR:0114:000C}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_141_01_select_01",
+      "flags": 0,
+      "text": "Hei Lida, kenapa?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_141_01_select_02",
+      "flags": 0,
+      "text": "Helaan napasnya berat banget"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_141_01_talk_03",
+      "flags": 4,
+      "text": "Eh, enggak apa-apa kok! Cuma lagi mikir aja.{VAR:BE01}\nKayak soal Ansha! Keren banget, kan? Dia berhasil\nmewujudkan mimpinya soal Rayquaza...{VAR:0114:000C}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_141_01_select_03",
+      "flags": 0,
+      "text": "Ayolah, ada apa sih?"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_141_01_select_04",
+      "flags": 0,
+      "text": "Serius, cerita aja ke aku"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_141_01_talk_04",
+      "flags": 0,
+      "text": "Heh. Iya... gimana ya...{VAR:0114:000C}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_141_01_talk_05",
+      "flags": 4,
+      "text": "Kayaknya aku cuma merasa... tertinggal aja.{VAR:BE01}\nIngat enggak soal teman sekamarku waktu baru\npindah ke sini? Yang ikut audisi agensi bakat{VAR:BE00}\ndan keterima itu?{VAR:0114:000C}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_141_01_talk_06",
+      "flags": 0,
+      "text": "Terus ada kakakku—eh, saudara seayah sih.\nIbu kami beda.{VAR:0114:000C}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_141_01_select_05",
+      "flags": 0,
+      "text": "Memangnya dia kenapa?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_141_01_select_06",
+      "flags": 0,
+      "text": "Dia orangnya kayak apa?"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_141_01_talk_07",
+      "flags": 0,
+      "text": "Yah, aku belum pernah ketemu atau ngobrol sama\ndia... tapi namanya Tierno, dan dia penari sukses.{VAR:0114:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_141_01_talk_08",
+      "flags": 4,
+      "text": "Orang-orang di sekitarku pada meraih mimpinya,\nterus aku kayak... kok aku belum ya?{VAR:0114:000C}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_141_01_select_07",
+      "flags": 4,
+      "text": "Enggak apa-apa—kamu udah hebat kok"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_141_01_select_08",
+      "flags": 0,
+      "text": "Kamu enggak perlu membuktikan apa-apa"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_141_01_talk_09",
+      "flags": 0,
+      "text": "Makasih udah bilang gitu. Tapi, ya... kamu kan\nTrainer yang hebat banget, {VAR:0100:0000}.{VAR:BE01}\nPercaya diri itu lebih gampang muncul kalau kamu\nemang udah jago, tahu enggak?{VAR:0114:000C}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_141_01_talk_10",
+      "flags": 0,
+      "text": "Hmm. Tapi mungkin...{VAR:0114:000C}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_141_01_talk_11",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Mau tolongin aku bertarung bareng,\n{VAR:0100:0000}?{VAR:BE01}\nKayaknya pertarungan seru bisa bikin aku lebih\nyakin sama diri sendiri.{VAR:0114:000C}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_141_01_talk_12",
+      "flags": 4,
+      "text": "Aku tunggu di tempat latihanku.\nSampai ketemu di sana!{VAR:0114:000C}"
+    },
+    {
+      "index": 20,
+      "label": "msg_477b2896a02fab5baf8e50fd37f7220e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_141_10_talk_01",
+      "flags": 0,
+      "text": "Hei, {VAR:0100:0000}. Siap bertarung?{VAR:0114:000C}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_141_10_select_01",
+      "flags": 0,
+      "text": "Ya, ayo mulai!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_141_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_141_10_talk_02",
+      "flags": 4,
+      "text": "Oke! Duh, aku jadi gugup banget...{VAR:0114:000C}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_141_10_talk_03",
+      "flags": 4,
+      "text": "Oke! Mulai ya!{VAR:0114:000C}"
+    },
+    {
+      "index": 26,
+      "label": "msg_b525178e8cf4a71df7da168a073817d1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_141_10_btl_01",
+      "flags": 0,
+      "text": "Maju, Starmie! Bersinarlah seperti bintang sejati!"
+    },
+    {
+      "index": 28,
+      "label": "msg_a42479f729901f7bc099256904d58d37",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_141_11_talk_01",
+      "flags": 0,
+      "text": "Lidaaa! Keren bangeeet!{VAR:0114:0192}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_141_11_talk_02",
+      "flags": 0,
+      "text": "Korrina?! Sejak kapan kamu di situ?{VAR:0114:000C}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_141_11_talk_03",
+      "flags": 0,
+      "text": "Sejak pertarungan kalian baru mulai dong!{VAR:0114:0192}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_141_11_talk_04",
+      "flags": 0,
+      "text": "Eh, emangnya kenapa kalian tadi bertarung?{VAR:0114:0192}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_141_11_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Belakangan aku lagi stres. Kupikir\npertarungan seru lawan {VAR:0100:0000} bisa bikin\nsemangatku balik lagi.{VAR:0114:000C}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_141_11_talk_06",
+      "flags": 0,
+      "text": "Tahu enggak pendapatku, Lida? Kamu itu hebat!{VAR:0114:0192}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_141_11_talk_07",
+      "flags": 0,
+      "text": "Hah?{VAR:0114:000C}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_141_11_talk_08",
+      "flags": 0,
+      "text": "Kamu bagian dari Team MZ—tim yang udah\nmenyelamatkan seluruh Lumiose!{VAR:0114:0192}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_141_11_talk_09",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kalau kamu bisa mengimbangi orang sekuat\n{VAR:0100:0000}, berarti kamu PASTI hebat!{VAR:0114:0192}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_141_11_talk_10",
+      "flags": 0,
+      "text": "Lagipula, kamu punya ciri khasmu sendiri—\ntarianmu! Kamu dan Starmie bergerak sehati{VAR:BE00}\nbanget!{VAR:0114:0192}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_141_11_talk_11",
+      "flags": 0,
+      "text": "Wah, Korrina... Itu berarti banget buatku.{VAR:0114:000C}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_141_11_talk_12",
+      "flags": 0,
+      "text": "Stres yang kamu bilang itu, Lida? Jadi ingat\nwaktu aku pertama kali jadi penerus Mega{VAR:BE00}\nEvolution...{VAR:0114:0192}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_141_11_talk_13",
+      "flags": 4,
+      "text": "Banyak banget yang harus kupelajari soal Mega\nEvolution! Dan MASIH banyak yang belum kutahu!{VAR:0114:0192}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_141_11_talk_14",
+      "flags": 4,
+      "text": "Nantinya juga bakal ada penerus lagi, jadi aku\nharus mikirin apa yang harus kuwariskan...{VAR:0114:0192}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_141_11_talk_15",
+      "flags": 0,
+      "text": "Tapi aku putuskan fokus sama apa yang pasti bisa\nkulakukan. Itu bikin aku terus maju.{VAR:0114:0192}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_141_11_talk_16",
+      "flags": 0,
+      "text": "Dengar itu bikin lega. Makasih ya, Korrina.{VAR:0114:000C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_141_11_talk_17",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu juga, {VAR:0100:0000}—kamu teman\nyang baik. Makasih ya!{VAR:0114:000C}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_141_11_talk_18",
+      "flags": 0,
+      "text": "Syukurlah bisa bantu! Sekarang aku balik lagi\nmikirin masalahku sendiri deh.{VAR:0114:0192}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_141_11_talk_19",
+      "flags": 0,
+      "text": "Masalah apa tuh?{VAR:0114:000C}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_141_11_talk_20",
+      "flags": 0,
+      "text": "Mega Evolution malah makin misterius buatku\ndibanding pas awal dulu!{VAR:BE01}\nCoba aja ada yang jelasin semuanya ke aku!!!{VAR:0114:0192}"
+    }
+  ]
+}

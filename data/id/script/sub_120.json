@@ -1,0 +1,229 @@
+{
+  "category": "script",
+  "stem": "sub_120",
+  "rel_dat_path": "ik_message/dat/English/script/sub_120.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_bbcf13db82621539ad25b3f8e02572f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_120_001_talk_01",
+      "flags": 0,
+      "text": "Sebagian mesin kembali menyala merespons\nkehadiranmu..."
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_120_001_talk_02",
+      "flags": 4,
+      "text": "Memulai protokol keamanan...{VAR:BE01}\nMega Stone terdeteksi. Memulihkan daya ke\nsistem penting."
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_120_001_talk_03",
+      "flags": 4,
+      "text": "Mengaktifkan Project M.{VAR:BE01}\nProyek ini sangat berbahaya. Apakah kamu\ntetap ingin membuka kuncinya?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_120_001_select_01",
+      "flags": 0,
+      "text": "Buka kuncinya"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_120_001_select_02",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_120_001_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Eits, {VAR:0100:0000}, memangnya\nkamu pikir mau ngapain?{VAR:0114:0007}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_120_001_talk_05",
+      "flags": 0,
+      "text": "Mewtwo itu Pokémon yang sangat berbahaya.\nKamu berniat melawan makhluk itu?{VAR:0114:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_120_001_talk_06",
+      "flags": 0,
+      "text": "Kalau begitu, jangan sampai gagal\nmenangkapnya!{VAR:0114:0007}"
+    },
+    {
+      "index": 9,
+      "label": "msg_96e5b5a9369239a67b3d02b0125e20aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_120_010_talk_01",
+      "flags": 0,
+      "text": "Tangkap Mewtwo itu! Jangan sampai\nkamu gagal di sini, Nak!{VAR:0114:0007}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_120_010_talk_02",
+      "flags": 0,
+      "text": "Mew!"
+    },
+    {
+      "index": 12,
+      "label": "msg_094013335fef9a7c429c2bd70583947e",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_120_020_talk_01",
+      "flags": 0,
+      "text": "Kamu tidak dengar aku bilang kamu HARUS\nmenangkap Mewtwo itu?! Aku tidak main-main!{VAR:0114:0007}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_120_030_talk_01",
+      "flags": 0,
+      "text": "Iya, semua juga tahu kamu kuat—tak usah\npamer dengan mengalahkan Legendary Pokémon!{VAR:BE01}\nAku mau kamu MENANGKAP Mewtwo, bukan\nmembuatnya pingsan!{VAR:0114:0007}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_120_040_talk_01",
+      "flags": 4,
+      "text": "Oh, berhasil ditangkap? Bagus. Sebentar...{VAR:0114:0007}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_120_040_talk_02",
+      "flags": 4,
+      "text": "Haduh. Melihat tempat ini hancur begini...{VAR:BE01}\nJujur saja—rasanya campur aduk,\nberapa lama pun waktu berlalu.{VAR:0114:0007}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_120_040_talk_03",
+      "flags": 4,
+      "text": "Kurasa situasi begini butuh teknologi holo.\nPanggilan suara terasa kurang personal.{VAR:0114:0007}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_120_040_talk_04",
+      "flags": 0,
+      "text": "Nah, sekarang biar Tante Mable jelaskan\nkenapa kamu sampai bertarung melawan Mewtwo\ndi Lysandre Labs!{VAR:0114:0007}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_120_040_select_01",
+      "flags": 0,
+      "text": "Ceritakan lebih lanjut, Tante Mable"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_120_040_select_02",
+      "flags": 4,
+      "text": "Sepertinya kamu lagi kurang kerjaan, ya"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_120_040_talk_05",
+      "flags": 0,
+      "text": "Bagus sekali. Aku memang suka pendengar\nyang baik dan penuh perhatian.{VAR:0114:0007}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_120_040_talk_06",
+      "flags": 0,
+      "text": "Bukan jawaban yang kuharapkan, tapi biar\nsajalah! Aku tetap mau cerita.{VAR:0114:0007}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_120_040_talk_07",
+      "flags": 0,
+      "text": "Jadi, Mewtwo itu Pokémon ciptaan seorang\nilmuwan yang meneliti DNA Pokémon.{VAR:0114:0007}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_120_040_talk_08",
+      "flags": 4,
+      "text": "Kekuatannya luar biasa, sampai menarik\nperhatian Team Flare.{VAR:BE01}\nKami sempat berpikir untuk memanfaatkan\nMewtwo pada senjata pamungkas.{VAR:0114:0007}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_120_040_talk_09",
+      "flags": 0,
+      "text": "Saat mendengar kabar Mewtwo terlihat di\nUnknown Dungeon Kalos, kami menangkapnya.{VAR:0114:0007}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_120_040_talk_10",
+      "flags": 0,
+      "text": "Jujur, kami juga masih tidak tahu kenapa\nMewtwo bisa muncul di wilayah Kalos.{VAR:0114:0007}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_120_040_talk_11",
+      "flags": 4,
+      "text": "Salah satu teorinya, Mewtwo datang mencari\nkekuatan Mega Evolution.{VAR:BE01}\nTapi meski kami berlima ikut menyelidiki,\nkami tetap tak menemukan jawabannya.{VAR:0114:0007}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_120_040_talk_12",
+      "flags": 0,
+      "text": "Kami punya pecahan Mewtwonite X dan\nMewtwonite Y, tapi saat kami mencobanya,{VAR:BE00}\nMewtwo tidak pernah Mega Evolve.{VAR:0114:0007}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_120_040_talk_13",
+      "flags": 0,
+      "text": "Karena Mewtwo biasanya cuma berdiam diri,\nmenyimpan energi untuk bertarung nanti...{VAR:0114:0007}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_120_040_talk_14",
+      "flags": 0,
+      "text": "kami pun menunda Project M lalu akhirnya\nmelupakannya.{VAR:0114:0007}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_120_040_talk_15",
+      "flags": 0,
+      "text": "Tapi Mewtwo memang suka bikin aku bertanya-\ntanya, ya? Kenapa baru terbangun sekarang?{VAR:0114:0007}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_120_040_talk_16",
+      "flags": 0,
+      "text": "Apa ia cuma bereaksi terhadap Mewtwonite X\ndan Mewtwonite Y yang kamu bawa?{VAR:0114:0007}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_120_040_talk_17",
+      "flags": 0,
+      "text": "Yang jadi pertanyaan berikutnya: kenapa\nkamu bisa punya dua Mega Stone itu?{VAR:0114:0007}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_120_040_talk_18",
+      "flags": 0,
+      "text": "Entahlah, mana aku tahu?{VAR:0114:0007}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_120_040_talk_19",
+      "flags": 0,
+      "text": "Siapa tahu Mewtwo mau jadi Pokémon manis\ndan patuh pada Trainer sehebat kamu.{VAR:0114:0007}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_120_040_talk_20",
+      "flags": 4,
+      "text": "Pokoknya, pelaksana tugas direktur ini\nmasih punya setumpuk kerjaan.{VAR:BE01}\nJadi aku tutup dulu, ya. Dadaaah.{VAR:0114:0007}"
+    }
+  ]
+}

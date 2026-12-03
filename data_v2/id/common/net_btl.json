@@ -1,0 +1,1003 @@
+{
+  "category": "common",
+  "stem": "net_btl",
+  "rel_dat_path": "ik_message/dat/English/common/net_btl.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_86560abe07c6c3bc3a1a2788938a5522",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_2bbbbc8a874af82f541f2a64ddb98949",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "msg_5b3d4130edfe36660b4956a3e300d15c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "netbtl_battletype_04",
+      "flags": 0,
+      "text": "Pertarungan Privat"
+    },
+    {
+      "index": 4,
+      "label": "netbtl_roomselect_01",
+      "flags": 0,
+      "text": "Buat Room"
+    },
+    {
+      "index": 5,
+      "label": "netbtl_roomselect_02",
+      "flags": 0,
+      "text": "Gabung Room"
+    },
+    {
+      "index": 6,
+      "label": "netbtl_roomselect_guide_01",
+      "flags": 4,
+      "text": "Undang teman ke room buatanmu!"
+    },
+    {
+      "index": 7,
+      "label": "netbtl_roomselect_guide_02",
+      "flags": 4,
+      "text": "Pakai kode sandi dari teman untuk masuk ke room mereka!"
+    },
+    {
+      "index": 8,
+      "label": "netbtl_playername_00",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 9,
+      "label": "netbtl_playername_05",
+      "flags": 0,
+      "text": "???"
+    },
+    {
+      "index": 10,
+      "label": "msg_f2446abe310b1a41d610e88619c9c811",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_ff36f7eae5ead86ccc7bba3c79cd419f",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_11222844b881cb3568e87876984808ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_0dd5f3049e5bd7a59cf9ea88b916f7cb",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_5f8f0ce769c17656eab7469096abe0f9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_c9c67ac8d12c1266fb2560e7da1606f9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_f660bffc72c11b43b404b95615c21743",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_10ec35b90031f24df0a116c512b65e01",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_aafdb1baa8225b4b8a45c675f0f70f70",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_a4fbc69a2fe564ee714f80771c83952c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_a5e70cbeb183f83d7acd2e7d51f5abc5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_a611386ae76834d026a334dad9c6b5f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_91ea9a43820fe10c06fca7de46c3154e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_df65e93b6d54b201f0b4ab5d15d324ff",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_13bf151b5aefac087259efed8b0ddf56",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_71bf39b479699d841412a6ab1ff05d39",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_1012eed9a6d3ed0a9116ef8a0470df31",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "netbtl_message_17",
+      "flags": 0,
+      "text": "Aturan pertarungan perlu dipilih ulang karena\nsetidaknya satu orang tak bisa ikut bertarung.{VAR:BE01}"
+    },
+    {
+      "index": 28,
+      "label": "netbtl_message_18",
+      "flags": 4,
+      "text": "Jika tak bisa bertarung dengan aturan ini,\npakai opsi “Ubah Aturan”.{VAR:BE01}"
+    },
+    {
+      "index": 29,
+      "label": "msg_4695cd578978468684c3b03976f60895",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_55ad3f37638c8b8a5f97c2c10277d7e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_64633c22436426691c878a2262aa92e1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_a40bbdff617bb02777349ada515faecc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "netbtl_message_23",
+      "flags": 0,
+      "text": "Mau lanjut bermain?"
+    },
+    {
+      "index": 34,
+      "label": "netbtl_message_24",
+      "flags": 0,
+      "text": "Menunggu pemain lain..."
+    },
+    {
+      "index": 35,
+      "label": "netbtl_message_25",
+      "flags": 0,
+      "text": "Aturan yang sama akan dipakai lagi untuk\npertarungan berikutnya!"
+    },
+    {
+      "index": 36,
+      "label": "netbtl_message_26",
+      "flags": 4,
+      "text": "Aturan yang berbeda akan dipakai untuk\npertarungan berikutnya.{VAR:BE01}"
+    },
+    {
+      "index": 37,
+      "label": "netbtl_select_00",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 38,
+      "label": "netbtl_select_01",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 39,
+      "label": "msg_18d392c5a0e1b9f1ea58c7d893d8251e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_2a00cae3a731ae3ab41b4f367be5947e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_940da48388459712c8ebd3e92994cda0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_03fb7ed8bc944f642450da8c05f90908",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_f0d35a8eac268d1a6b220abe08244f0d",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_d98d99509c47d3c64c134aac9d6b32f2",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_f11744fe4e7e90e0736711a50f03a349",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "netbtl_select_09",
+      "flags": 0,
+      "text": "Bertarung lagi dengan aturan yang sama"
+    },
+    {
+      "index": 47,
+      "label": "netbtl_select_10",
+      "flags": 0,
+      "text": "Bertarung lagi dengan aturan berbeda"
+    },
+    {
+      "index": 48,
+      "label": "msg_97ba2506dc5777ce6a83b8c9cf747313",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_dfb19e37ed9c77f7b7c89688c8a5a7db",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_bf190d3a6537de29436bd93f4b9e7714",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_082d40da2e73380ce235cbf4c0a08cea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_e4f2d321eca6cdc36865bf63a8db338e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_325f31df9c5f8e71b4c07ed7ba790bc2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0035}"
+    },
+    {
+      "index": 54,
+      "label": "msg_5c511dc9e7c09a5e36971714c6b97302",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_8d97c009d0cf700345860743565d9a67",
+      "flags": 0,
+      "text": "{VAR:BDFF:0037}"
+    },
+    {
+      "index": 56,
+      "label": "msg_442f8dd8be588867b90ff65518487293",
+      "flags": 0,
+      "text": "{VAR:BDFF:0038}"
+    },
+    {
+      "index": 57,
+      "label": "msg_67e256d4ddc36af7b3cd2c3b74842d00",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_22f57ff52bd6331ff2352f3f87b53efb",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_ece828a9b25e765afb7613bdf3f99e2f",
+      "flags": 0,
+      "text": "{VAR:BDFF:003B}"
+    },
+    {
+      "index": 60,
+      "label": "netbtl_button_04",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 61,
+      "label": "msg_8e75e0d781498f9627c8c7bcf5b259d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "msg_2d03f00b410a54c63779bab9c7d36d93",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_e24d2be5e7106ccddb72a2c9fe6c4b63",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_db3de5fd22a935c1a5818a31b3539b37",
+      "flags": 0,
+      "text": "{VAR:BDFF:0040}"
+    },
+    {
+      "index": 65,
+      "label": "msg_de76616d2ea314dfdfccd9d9a42670ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_eb0f3e368748b3bcfafe2ea0be2103b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_ca92ef8e1c6dd685ce5f3b88fc1b0933",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_772e01d51ebaa1ad3b631ba4dbb9d106",
+      "flags": 0,
+      "text": "{VAR:BDFF:0044}"
+    },
+    {
+      "index": 69,
+      "label": "msg_bfcf84838dbbdc5391613ecb7fcceac4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "netbtl_team_00",
+      "flags": 0,
+      "text": "Battle Team Peserta"
+    },
+    {
+      "index": 71,
+      "label": "netbtl_team_01",
+      "flags": 0,
+      "text": "Belum Dipilih"
+    },
+    {
+      "index": 72,
+      "label": "netbtl_team_02",
+      "flags": 0,
+      "text": "{VAR:01BF:0000}"
+    },
+    {
+      "index": 73,
+      "label": "netbtl_bgm_00",
+      "flags": 0,
+      "text": "BGM Pertarungan"
+    },
+    {
+      "index": 74,
+      "label": "netbtl_bgm_01",
+      "flags": 0,
+      "text": "{VAR:01C3:0000}"
+    },
+    {
+      "index": 75,
+      "label": "msg_70ee49d6607af42f7f3c87bf678dfbc6",
+      "flags": 0,
+      "text": "{VAR:BDFF:004B}"
+    },
+    {
+      "index": 76,
+      "label": "netbtl_message_28",
+      "flags": 0,
+      "text": "Ada masalah dengan aturan yang kamu terima.\nAturan akan dipilih ulang sekarang.{VAR:BE01}"
+    },
+    {
+      "index": 77,
+      "label": "netbtl_message_29",
+      "flags": 0,
+      "text": "Data aturan yang kamu terima rusak.\nAturan akan dipilih ulang sekarang.{VAR:BE01}"
+    },
+    {
+      "index": 78,
+      "label": "msg_54f354a375176bbc39a36e88f09bb226",
+      "flags": 0,
+      "text": "{VAR:BDFF:004E}"
+    },
+    {
+      "index": 79,
+      "label": "msg_6861b2e61f4b207d1722bc9fcd7d276f",
+      "flags": 0,
+      "text": "{VAR:BDFF:004F}"
+    },
+    {
+      "index": 80,
+      "label": "netbtl_message_32",
+      "flags": 0,
+      "text": "Ada masalah dengan aturan yang kamu kirim.\nCoba pilih aturan pertarungan yang baru.{VAR:BE01}"
+    },
+    {
+      "index": 81,
+      "label": "netbtl_message_33",
+      "flags": 0,
+      "text": "Data aturan yang kamu kirim rusak.\nCoba pilih aturan pertarungan yang baru.{VAR:BE01}"
+    },
+    {
+      "index": 82,
+      "label": "msg_fd84ab2529f9683216643f10ffdb234e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "netbtl_message_35",
+      "flags": 0,
+      "text": "Ada masalah dengan Battle Team\nyang kamu pilih."
+    },
+    {
+      "index": 84,
+      "label": "netbtl_message_36",
+      "flags": 0,
+      "text": "Ada masalah dengan Battle Team milik\npemain lain."
+    },
+    {
+      "index": 85,
+      "label": "msg_a4ef0228e79e811e01b549f6126682c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0055}"
+    },
+    {
+      "index": 86,
+      "label": "msg_d44201036a6e6211af7d8442ce8f0177",
+      "flags": 0,
+      "text": "{VAR:BDFF:0056}"
+    },
+    {
+      "index": 87,
+      "label": "msg_d7f68e188f26b29017f2d9aee4a31d52",
+      "flags": 0,
+      "text": "{VAR:BDFF:0057}"
+    },
+    {
+      "index": 88,
+      "label": "msg_3db63e61c0341003c0854bb334493a89",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_d92af6df06c743bcfabc138b476729a7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "msg_0835bbbb8fbe5eca2aa0563c6ba6c644",
+      "flags": 0,
+      "text": "{VAR:BDFF:005A}"
+    },
+    {
+      "index": 91,
+      "label": "msg_84f9c657f7a1cf43f989386b9b4918c9",
+      "flags": 0,
+      "text": "{VAR:BDFF:005B}"
+    },
+    {
+      "index": 92,
+      "label": "msg_5a61a785abbe2fee43eee8860d8bcfc7",
+      "flags": 0,
+      "text": "{VAR:BDFF:005C}"
+    },
+    {
+      "index": 93,
+      "label": "msg_382c0d5178779981725e5cc75e712456",
+      "flags": 0,
+      "text": "{VAR:BDFF:005D}"
+    },
+    {
+      "index": 94,
+      "label": "msg_6ff4af34ba34fab5656716c0b833e6db",
+      "flags": 0,
+      "text": "{VAR:BDFF:005E}"
+    },
+    {
+      "index": 95,
+      "label": "msg_5606f87fb8f05da4551425b4143daf6d",
+      "flags": 0,
+      "text": "{VAR:BDFF:005F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_b62e75c7ce0df037557bbb335a17450c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0060}"
+    },
+    {
+      "index": 97,
+      "label": "msg_5dadce69557965aa9bd82e38a589712d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0061}"
+    },
+    {
+      "index": 98,
+      "label": "msg_d01c39c80ec337b3e2ee8765f82f059a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0062}"
+    },
+    {
+      "index": 99,
+      "label": "netbtl_rule_03",
+      "flags": 0,
+      "text": "{VAR:01D5:0000}"
+    },
+    {
+      "index": 100,
+      "label": "netbtl_change_00",
+      "flags": 0,
+      "text": "Ubah Aturan"
+    },
+    {
+      "index": 101,
+      "label": "netbtl_change_01",
+      "flags": 0,
+      "text": "Tak Bisa Ikut"
+    },
+    {
+      "index": 102,
+      "label": "netbtl_nickname_00",
+      "flags": 0,
+      "text": "Lawanmu akan bisa melihat julukan\nPokémon milikmu dalam pertarungan ini.{VAR:BE01}"
+    },
+    {
+      "index": 103,
+      "label": "msg_e5351271d270c8ee66317f3e62a46a63",
+      "flags": 0,
+      "text": "{VAR:BDFF:0067}"
+    },
+    {
+      "index": 104,
+      "label": "netbtl_icon_01",
+      "flags": 0,
+      "text": "Kamu"
+    },
+    {
+      "index": 105,
+      "label": "netbtl_icon_02",
+      "flags": 0,
+      "text": "Memilih..."
+    },
+    {
+      "index": 106,
+      "label": "msg_cf5e16ba9b9632de9201b038a8c4d999",
+      "flags": 0,
+      "text": "{VAR:BDFF:006A}"
+    },
+    {
+      "index": 107,
+      "label": "netbtl_icon_04",
+      "flags": 4,
+      "text": "Siap!"
+    },
+    {
+      "index": 108,
+      "label": "netbtl_icon_05",
+      "flags": 0,
+      "text": "Mencari..."
+    },
+    {
+      "index": 109,
+      "label": "netbtl_message_001",
+      "flags": 4,
+      "text": "Giliranmu menentukan aturan pertarungan!{VAR:BE01}"
+    },
+    {
+      "index": 110,
+      "label": "msg_3b1e23258f9ce10e489d1d57064a029d",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "netbtl_message_003",
+      "flags": 0,
+      "text": "{VAR:0100:0000} sedang memilih aturan pertarungan..."
+    },
+    {
+      "index": 112,
+      "label": "msg_9374fe1ad3c3a04d73ed81462a38115a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0070}"
+    },
+    {
+      "index": 113,
+      "label": "netbtl_message_005",
+      "flags": 0,
+      "text": "Aturan pertarungan sudah ditetapkan!"
+    },
+    {
+      "index": 114,
+      "label": "netbtl_message_006",
+      "flags": 0,
+      "text": "Pemilihan Aturan Pertarungan"
+    },
+    {
+      "index": 115,
+      "label": "netbtl_message_007",
+      "flags": 4,
+      "text": "Aturan ini sudah oke?"
+    },
+    {
+      "index": 116,
+      "label": "netbtl_message_008",
+      "flags": 0,
+      "text": "Aturan tersebut tidak bisa dipilih!"
+    },
+    {
+      "index": 117,
+      "label": "netbtl_message_009",
+      "flags": 0,
+      "text": "Pilih Battle Team yang mau dipakai"
+    },
+    {
+      "index": 118,
+      "label": "netbtl_message_010",
+      "flags": 0,
+      "text": "Menunggu semua persiapan selesai..."
+    },
+    {
+      "index": 119,
+      "label": "msg_de5706cbfc4ab35979f51de29fa5c85c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0077}"
+    },
+    {
+      "index": 120,
+      "label": "netbtl_message_012",
+      "flags": 0,
+      "text": "Kamu mau berhenti bertarung?"
+    },
+    {
+      "index": 121,
+      "label": "netbtl_message_013",
+      "flags": 0,
+      "text": "Ada pemain yang terputus!\nKembali ke menu...{VAR:BE01}"
+    },
+    {
+      "index": 122,
+      "label": "msg_244b0a1a47adc456e1c6a023e1de65c3",
+      "flags": 0,
+      "text": "{VAR:BDFF:007A}"
+    },
+    {
+      "index": 123,
+      "label": "msg_8c4670782f0be84ea88785fff64e162b",
+      "flags": 0,
+      "text": "{VAR:BDFF:007B}"
+    },
+    {
+      "index": 124,
+      "label": "msg_8c25e4428259e31a8ba9e1c662944d87",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "netbtl_message_017",
+      "flags": 0,
+      "text": "Kamu mau mengubah aturan pertarungan?"
+    },
+    {
+      "index": 126,
+      "label": "netbtl_message_018",
+      "flags": 0,
+      "text": "Mau minta ubah aturan pertarungan?"
+    },
+    {
+      "index": 127,
+      "label": "netbtl_message_019",
+      "flags": 4,
+      "text": "Jika tak bisa bertarung dengan aturan ini,\npakai opsi “Tak Bisa Ikut”.{VAR:BE01}"
+    },
+    {
+      "index": 128,
+      "label": "netbtl_button_10",
+      "flags": 4,
+      "text": "Siap!"
+    },
+    {
+      "index": 129,
+      "label": "netbtl_message_49",
+      "flags": 0,
+      "text": "Mencari..."
+    },
+    {
+      "index": 130,
+      "label": "netbtl_message_50",
+      "flags": 0,
+      "text": "Room tidak ditemukan!\nPeriksa kode sandinya lalu coba lagi."
+    },
+    {
+      "index": 131,
+      "label": "netbtl_message_51",
+      "flags": 4,
+      "text": "Room ditemukan!"
+    },
+    {
+      "index": 132,
+      "label": "netbtl_message_52",
+      "flags": 0,
+      "text": "Pembuat room terputus dari koneksi,\njadi room ini akan ditutup.{VAR:BE01}"
+    },
+    {
+      "index": 133,
+      "label": "netbtl_01_01",
+      "flags": 0,
+      "text": "Masukkan kode sandi di bawah ini."
+    },
+    {
+      "index": 134,
+      "label": "netbtl_02_01",
+      "flags": 0,
+      "text": "Kode Sandi Room"
+    },
+    {
+      "index": 135,
+      "label": "netbtl_02_02",
+      "flags": 0,
+      "text": "{VAR:0131:0000}"
+    },
+    {
+      "index": 136,
+      "label": "netbtl_02_03",
+      "flags": 0,
+      "text": "Bagikan kode sandi ini ke teman yang mau kamu ajak bertarung."
+    },
+    {
+      "index": 137,
+      "label": "netbtl_02_04",
+      "flags": 0,
+      "text": "Mencari lawan untuk bertarung..."
+    },
+    {
+      "index": 138,
+      "label": "netbtl_02_05",
+      "flags": 0,
+      "text": "Pilih Aturan Pertarungan"
+    },
+    {
+      "index": 139,
+      "label": "netbtl_03_01",
+      "flags": 0,
+      "text": "Party Saat Ini"
+    },
+    {
+      "index": 140,
+      "label": "netbtl_04_01",
+      "flags": 0,
+      "text": "Atur Tim"
+    },
+    {
+      "index": 141,
+      "label": "netbtl_04_02",
+      "flags": 0,
+      "text": "Mau pakai tim ini?"
+    },
+    {
+      "index": 142,
+      "label": "netbtl_05_01",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 143,
+      "label": "netbtl_06_01",
+      "flags": 0,
+      "text": "Mulai Pertarungan"
+    },
+    {
+      "index": 144,
+      "label": "netbtl_06_02",
+      "flags": 0,
+      "text": "Mau mulai pertarungan dengan grup ini?"
+    },
+    {
+      "index": 145,
+      "label": "netbtl_06_03",
+      "flags": 0,
+      "text": "Memulai pertarungan dengan anggota saat ini!"
+    },
+    {
+      "index": 146,
+      "label": "netbtl_07_01",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 147,
+      "label": "netbtl_08_01",
+      "flags": 0,
+      "text": "Ubah Aturan"
+    },
+    {
+      "index": 148,
+      "label": "netbtl_08_02",
+      "flags": 0,
+      "text": "Tak Bisa Ikut"
+    },
+    {
+      "index": 149,
+      "label": "netbtl_09_01",
+      "flags": 0,
+      "text": "Pilih opsi di bawah ini"
+    },
+    {
+      "index": 150,
+      "label": "netbtl_10_01",
+      "flags": 0,
+      "text": "Beberapa anggota saat ini ingin bertarung\ndengan aturan berbeda kali ini."
+    },
+    {
+      "index": 151,
+      "label": "netbtl_20_01",
+      "flags": 0,
+      "text": "Setidaknya ada satu Pokémon dengan jurus\nyang dilarang.{VAR:BE01}"
+    },
+    {
+      "index": 152,
+      "label": "netbtl_20_02",
+      "flags": 0,
+      "text": "Jumlah Pokémon di tim ini tidak sesuai\ndengan syarat aturan saat ini.{VAR:BE01}"
+    },
+    {
+      "index": 153,
+      "label": "netbtl_20_03",
+      "flags": 4,
+      "text": "Egg tidak boleh ikut.{VAR:BE01}"
+    },
+    {
+      "index": 154,
+      "label": "netbtl_20_04",
+      "flags": 0,
+      "text": "Jumlah Pokémon di tim ini melebihi batas\nuntuk ikut aturan saat ini.{VAR:BE01}"
+    },
+    {
+      "index": 155,
+      "label": "msg_e33c7c5ca801468ff11b3455cb6e15ec",
+      "flags": 0,
+      "text": "{VAR:BDFF:009B}"
+    },
+    {
+      "index": 156,
+      "label": "netbtl_20_06",
+      "flags": 4,
+      "text": "Satu atau beberapa Pokémon milikmu tak\nbisa ikut.{VAR:BE01}"
+    },
+    {
+      "index": 157,
+      "label": "netbtl_20_07",
+      "flags": 0,
+      "text": "Setidaknya ada satu Pokémon dengan Item\nDipegang yang dilarang.{VAR:BE01}"
+    },
+    {
+      "index": 158,
+      "label": "netbtl_20_08",
+      "flags": 0,
+      "text": "Level Pokémon tidak memenuhi syarat.{VAR:BE01}"
+    },
+    {
+      "index": 159,
+      "label": "netbtl_20_09",
+      "flags": 0,
+      "text": "Ada dua atau lebih Pokémon dari spesies\nyang sama.{VAR:BE01}"
+    },
+    {
+      "index": 160,
+      "label": "netbtl_20_10",
+      "flags": 0,
+      "text": "Ada dua atau lebih Pokémon dengan Item\nDipegang yang sama.{VAR:BE01}"
+    },
+    {
+      "index": 161,
+      "label": "netbtl_20_11",
+      "flags": 0,
+      "text": "Jumlah Pokémon spesial milikmu melebihi\nbatas yang diizinkan.{VAR:BE01}"
+    },
+    {
+      "index": 162,
+      "label": "msg_a9b572e5ba5bc33a8fb29e6c77c75372",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A2}"
+    },
+    {
+      "index": 163,
+      "label": "msg_04a1e92d9aaa891546535922a93ad094",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A3}"
+    },
+    {
+      "index": 164,
+      "label": "netbtl_button_08",
+      "flags": 0,
+      "text": "Ganti Gelar"
+    },
+    {
+      "index": 165,
+      "label": "netbtl_11_01",
+      "flags": 4,
+      "text": "Terjadi gangguan koneksi.{VAR:BE01}"
+    }
+  ]
+}

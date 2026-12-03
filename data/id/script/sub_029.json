@@ -1,0 +1,685 @@
+{
+  "category": "script",
+  "stem": "sub_029",
+  "rel_dat_path": "ik_message/dat/English/script/sub_029.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_191e42d1a7eed3ed82627dcd40aa3a86",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_029_001_talk_01",
+      "flags": 0,
+      "text": "Sylviii..."
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_029_001_talk_02",
+      "flags": 4,
+      "text": "Sepertinya Sylvie-ku menangkap emosi yang\nkuat di sekitar sini.{VAR:0114:0140}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_029_001_talk_05",
+      "flags": 0,
+      "text": "Sylveon bisa memakai pitanya untuk\nmemancarkan aura yang sangat menenangkan.{VAR:0114:0140}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_029_001_talk_06",
+      "flags": 4,
+      "text": "Itu sangat berguna untuk menghentikan\npertengkaran dan perkelahian!{VAR:0114:0140}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_029_001_talk_07",
+      "flags": 4,
+      "text": "Aku sendiri juga sangat peka terhadap\nenergi.{VAR:0114:0140}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_029_001_talk_08",
+      "flags": 0,
+      "text": "Udaranya berdenyut penuh amarah! Pasti ada\npertengkaran hebat di sekitar sini!{VAR:0114:0140}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_029_001_talk_09",
+      "flags": 0,
+      "text": "Maukah kamu membantu kami melakukan\nsesuatu untuk mengatasinya?{VAR:0114:0140}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_029_001_talk_10",
+      "flags": 0,
+      "text": "Ayo, Nak—kita gunakan kekuatan Sylvie untuk\nmeredakan amarah dan mengakhiri pertengkaran!{VAR:0114:0140}"
+    },
+    {
+      "index": 9,
+      "label": "msg_8790f2b82bc7e71bc575905e54482363",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_029_002_talk_01",
+      "flags": 0,
+      "text": "Bisakah kamu mencari orang-orang yang butuh\naura penenang dari Sylvie?{VAR:0114:0140}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_029_002_talk_02",
+      "flags": 4,
+      "text": "Aku merasakan setidaknya lima kelompok yang\nsedang bertengkar hebat. Kita harus cepat!{VAR:0114:0140}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_029_002_talk_03",
+      "flags": 4,
+      "text": "Aku merasakan setidaknya empat kelompok yang\nsedang bertengkar hebat. Kita harus cepat!{VAR:0114:0140}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_029_002_talk_04",
+      "flags": 4,
+      "text": "Aku merasakan setidaknya tiga kelompok yang\nsedang bertengkar hebat. Kita harus cepat!{VAR:0114:0140}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_029_002_talk_05",
+      "flags": 4,
+      "text": "Aku merasakan setidaknya dua kelompok yang\nsedang bertengkar hebat. Kita harus cepat!{VAR:0114:0140}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_029_002_talk_06",
+      "flags": 4,
+      "text": "Aku merasakan setidaknya satu kelompok yang\nsedang bertengkar hebat. Kita harus cepat!{VAR:0114:0140}"
+    },
+    {
+      "index": 16,
+      "label": "msg_0b89564a03cd8f0159632191e5919338",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_029_010_speech_01",
+      "flags": 4,
+      "text": "Sudah kubilang,\nSkrelp kamu! {ICON:Text_icon1}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_029_010_speech_02",
+      "flags": 0,
+      "text": "Enggak! Ini\nBinacle kamu! {ICON:Text_icon1}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_029_010_talk_01",
+      "flags": 0,
+      "text": "Kamu tuh nggak ngerti apa-apa!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_029_010_talk_02",
+      "flags": 0,
+      "text": "Justru KAMU yang nggak ngerti apa-apa!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_029_010_talk_03",
+      "flags": 4,
+      "text": "Ahhh... Pertengkaran yang sungguh miris...{VAR:0114:0140}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_029_010_talk_04",
+      "flags": 4,
+      "text": "Baiklah, Sylvie—hujani mereka berdua\ndengan kasih sayang!{VAR:0114:0140}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_029_010_talk_05",
+      "flags": 0,
+      "text": "Sylviaaa! ♥"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_029_010_talk_06",
+      "flags": 0,
+      "text": "Skrelp kamu JAUH lebih kuat pastinya!"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_029_010_talk_07",
+      "flags": 0,
+      "text": "Enggak! Binacle kamu juga sama hebatnya!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_029_010_talk_08",
+      "flags": 4,
+      "text": "Soalnya, Skrelp-ku dan Binacle-mu selalu\nseri setiap kali bertarung!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_029_010_talk_09",
+      "flags": 0,
+      "text": "Hmph—baiklah! Berarti Pokémon kita BERDUA\nsama-sama kuat! Puas sekarang?"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_029_010_talk_10",
+      "flags": 0,
+      "text": "Ya ampun! Mereka bukannya bertengkar—malah\nsaling memuji ternyata!{VAR:BE01}\nKalau begitu, ayo lanjut? Aku merasakan ada\nkonflik di tempat lain yang perlu dibantu.{VAR:0114:0140}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_029_010_talk_11",
+      "flags": 0,
+      "text": "Ya ampun! Mereka bukannya bertengkar—malah\nsaling memuji ternyata!{VAR:0114:0140}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_029_010_talk_12",
+      "flags": 0,
+      "text": "Masih ada {VAR:0200:0002} pertikaian tersisa di area ini."
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_029_010_talk_13",
+      "flags": 0,
+      "text": "Ternyata sebenarnya tidak ada konflik..."
+    },
+    {
+      "index": 32,
+      "label": "msg_be9e0165462c875e46897fb23b3f553e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_029_011_speech_01",
+      "flags": 0,
+      "text": "Sudah sana! Tinggalkan\nsaja aku! {ICON:Text_icon1}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_029_011_speech_02",
+      "flags": 0,
+      "text": "Bukan itu yang\nAyah janjikan! {ICON:Text_icon1}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_029_011_talk_01",
+      "flags": 4,
+      "text": "Dunia di luar sana keras—kamu tak bisa\nterus menahan diri! Maksimalkan potensimu!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_029_011_talk_02",
+      "flags": 0,
+      "text": "Lalu bagaimana dengan janji Ayah? Jangan\nbilang Ayah tak berniat menepatinya!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_029_011_talk_03",
+      "flags": 4,
+      "text": "Ahhh... Pertengkaran yang sungguh miris...{VAR:0114:0140}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_029_011_talk_04",
+      "flags": 4,
+      "text": "Baiklah, Sylvie—hujani mereka berdua\ndengan kasih sayang!{VAR:0114:0140}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_029_011_talk_05",
+      "flags": 0,
+      "text": "Sylviaaa! ♥"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_029_011_talk_06",
+      "flags": 0,
+      "text": "Kamu yang berbakat di sini. Lanjutkan saja\ntugas Riset Mable tanpa Ayah!"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_029_011_talk_07",
+      "flags": 0,
+      "text": "Nggak mau, Yah! Ayah janji kita akan kerja\nsama mencapai level riset tertinggi bareng!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_029_011_talk_08",
+      "flags": 4,
+      "text": "Ayah tahu janji Ayah...{VAR:BE01}\nTapi kamu sudah cukup kuat untuk masuk ke\nWild Zone mana pun, sementara Pokémon Ayah{VAR:BE00}\nbelum sampai sana. Sebelum kulatih lagi,\nAyah cuma akan menghambatmu."
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_029_011_talk_09",
+      "flags": 4,
+      "text": "Aduh, Yah... Pokémon-ku memang lebih\nterlatih, tapi aku tetap mau kita riset\nbareng!{VAR:BE01}\nLalu kita bersaing memperebutkan posisi\ndirektur Pokémon Research Lab berikutnya!"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_029_011_talk_10",
+      "flags": 0,
+      "text": "Wah, ternyata. Mereka cuma terbawa emosi\nkarena sangat ingin saling mendukung!{VAR:BE01}\nKalau begitu, ayo lanjut? Aku merasakan ada\nkonflik di tempat lain yang perlu dibantu.{VAR:0114:0140}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_029_011_talk_11",
+      "flags": 0,
+      "text": "Wah, ternyata. Mereka cuma terbawa emosi\nkarena sangat ingin saling mendukung!{VAR:0114:0140}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_029_011_talk_12",
+      "flags": 0,
+      "text": "Masih ada {VAR:0200:0002} pertikaian tersisa di area ini."
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_029_011_talk_13",
+      "flags": 0,
+      "text": "Ternyata sebenarnya tidak ada konflik..."
+    },
+    {
+      "index": 48,
+      "label": "msg_4478e850dc49acf9d0b09e809ee59e69",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_029_012_speech_01",
+      "flags": 0,
+      "text": "Kamu harus\nmemilih! {ICON:Text_icon1}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_029_012_speech_02",
+      "flags": 4,
+      "text": "Nggak bisa! Keduanya\nsama pentingnya! {ICON:Text_icon1}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_029_012_talk_01",
+      "flags": 4,
+      "text": "Maaf, tapi sudah waktunya kamu menentukan\nmana yang lebih penting buatmu!"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_029_012_talk_02",
+      "flags": 0,
+      "text": "Dua-duanya penting! Mana mungkin aku bisa\nmemilih di antara mereka!"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_029_012_talk_03",
+      "flags": 4,
+      "text": "Ahhh... Pertengkaran yang sungguh miris...{VAR:0114:0140}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_029_012_talk_04",
+      "flags": 4,
+      "text": "Baiklah, Sylvie—hujani mereka berdua\ndengan kasih sayang!{VAR:0114:0140}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_029_012_talk_05",
+      "flags": 0,
+      "text": "Sylviaaa! ♥"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_029_012_talk_06",
+      "flags": 0,
+      "text": "KAMU yang menangkap Noibat, jadi kamu harus\nlebih sering meluangkan waktu dengannya!{VAR:BE01}\nBukan aku terus yang mengurus si manis itu\nsetiap saat!"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_029_012_talk_07",
+      "flags": 0,
+      "text": "Sayang, kamu tahu aku sayang kamu dan\nNoibat lebih dari apa pun, tapi aku nggak\nbisa bawa Noibat ke kantor!"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_029_012_talk_08",
+      "flags": 0,
+      "text": "Kalau begitu... coba tanya bosmu apa boleh\nkerja dari rumah beberapa hari?"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_029_012_talk_09",
+      "flags": 0,
+      "text": "Ide bagus tuh!{VAR:BE01}\nSenang sekali kalau bisa lebih sering sama\nNoibat dan kamu di hari kerja. Besok kutanya!"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_029_012_talk_10",
+      "flags": 0,
+      "text": "Astaga. Mereka berdua cuma berdiskusi cara\nterbaik merawat Pokémon kesayangan mereka!{VAR:BE01}\nKalau begitu, ayo lanjut? Aku merasakan ada\nkonflik di tempat lain yang perlu dibantu.{VAR:0114:0140}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_029_012_talk_11",
+      "flags": 0,
+      "text": "Astaga. Mereka berdua cuma berdiskusi cara\nterbaik merawat Pokémon kesayangan mereka!{VAR:0114:0140}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_029_012_talk_12",
+      "flags": 0,
+      "text": "Masih ada {VAR:0200:0002} pertikaian tersisa di area ini."
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_029_012_talk_13",
+      "flags": 0,
+      "text": "Ternyata sebenarnya tidak ada konflik..."
+    },
+    {
+      "index": 64,
+      "label": "msg_e4890900891fa78504521249a0138ff4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0040}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_029_013_speech_01",
+      "flags": 0,
+      "text": "Nah, itu baru\nMENGEJUTKAN! {ICON:Text_icon1}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_029_013_speech_02",
+      "flags": 4,
+      "text": "Cuma segitu kemampuanmu?!\nKeluarkan LAGI! {ICON:Text_icon1}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_029_013_talk_01",
+      "flags": 0,
+      "text": "Memangnya kenapa sih? Aku sudah hafal\nsemuanya—tinggal punchline-nya saja!"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_029_013_talk_02",
+      "flags": 0,
+      "text": "Ya, tapi itu bagian PALING penting! Jangan\nberharap Dedenne terus yang menolongmu!"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_029_013_talk_03",
+      "flags": 4,
+      "text": "Ahhh... Pertengkaran yang sungguh miris...{VAR:0114:0140}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_029_013_talk_04",
+      "flags": 4,
+      "text": "Baiklah, Sylvie—hujani mereka berdua\ndengan kasih sayang!{VAR:0114:0140}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_029_013_talk_05",
+      "flags": 0,
+      "text": "Sylviaaa! ♥"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_029_013_talk_06",
+      "flags": 0,
+      "text": "Nah, ITU baru bikin tersengat!"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_029_013_talk_07",
+      "flags": 0,
+      "text": "MANTAP! Timing dan pembawaanmu SEMPURNA!\nUcapkan persis seperti itu di panggung nanti!"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_029_013_talk_08",
+      "flags": 0,
+      "text": "Makasih, bro! Tahun ini, aku pasti rebut\ngelar Jagoan Komedi Canari!"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_029_013_talk_09",
+      "flags": 0,
+      "text": "Nah, gitu dong! Tinggal asah lagi lawakan\nlistrik Dedenne, kemenangan pasti di tangan!"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_sub_029_013_talk_10",
+      "flags": 4,
+      "text": "Oh! Rupanya mereka cuma sedang latihan\nkomedi tunggal...{VAR:BE01}\nKalau begitu, mari lanjut jalan. Aku merasa\nada konflik lain yang harus kita bantu.{VAR:0114:0140}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_029_013_talk_11",
+      "flags": 4,
+      "text": "Oh! Rupanya mereka cuma sedang latihan\nkomedi tunggal...{VAR:0114:0140}"
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_sub_029_013_talk_12",
+      "flags": 0,
+      "text": "Masih ada {VAR:0200:0002} pertikaian tersisa di area ini."
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_sub_029_013_talk_13",
+      "flags": 0,
+      "text": "Ternyata sebenarnya tidak ada konflik..."
+    },
+    {
+      "index": 80,
+      "label": "msg_51772d8d333f163fdc267395f9736b5c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0050}"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_sub_029_014_talk_12",
+      "flags": 0,
+      "text": "Apa yang kamu\nlihat-lihat? {ICON:Text_icon1}"
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_sub_029_014_talk_13",
+      "flags": 0,
+      "text": "Bukan, bukan,\nsalah begitu! {ICON:Text_icon1}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_sub_029_014_talk_01",
+      "flags": 0,
+      "text": "Lagi lihatin APA kamu?!"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_sub_029_014_talk_02",
+      "flags": 0,
+      "text": "Enggak, enggak, SALAH!"
+    },
+    {
+      "index": 85,
+      "label": "msg_Ev_sub_029_014_talk_03",
+      "flags": 4,
+      "text": "Ahhh... Pertengkaran yang sungguh miris...{VAR:0114:0140}"
+    },
+    {
+      "index": 86,
+      "label": "msg_Ev_sub_029_014_talk_04",
+      "flags": 4,
+      "text": "Baiklah, Sylvie—hujani mereka berdua\ndengan kasih sayang!{VAR:0114:0140}"
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_sub_029_014_talk_05",
+      "flags": 0,
+      "text": "Sylviaaa! ♥"
+    },
+    {
+      "index": 88,
+      "label": "msg_Ev_sub_029_014_talk_06",
+      "flags": 0,
+      "text": "Apa LIHAT-LIHAT, hah?!"
+    },
+    {
+      "index": 89,
+      "label": "msg_Ev_sub_029_014_talk_07",
+      "flags": 4,
+      "text": "Ooh, jauh lebih bagus! Terasa sangarnya.{VAR:BE01}\nIngat—kamu harus bikin orang segan kalau\nmau jadi anggota Rust Syndicate!"
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_sub_029_014_talk_08",
+      "flags": 0,
+      "text": "Makasih sarannya, suhu! Aku janji enggak\nbakal ngecewain!"
+    },
+    {
+      "index": 91,
+      "label": "msg_Ev_sub_029_014_talk_09",
+      "flags": 0,
+      "text": "Pasti dong! Ayo latihan terus sampai mahir—\nbos dan yang lainnya mengandalkan kita!"
+    },
+    {
+      "index": 92,
+      "label": "msg_Ev_sub_029_014_talk_10",
+      "flags": 0,
+      "text": "Astaga! Kukira mereka benar-benar bertengkar,\nternyata cuma latihan semacam itu.{VAR:BE01}\nKalau begitu, mari lanjut jalan. Aku merasa\nada konflik lain yang harus kita bantu.{VAR:0114:0140}"
+    },
+    {
+      "index": 93,
+      "label": "msg_Ev_sub_029_014_talk_11",
+      "flags": 0,
+      "text": "Astaga! Kukira mereka benar-benar bertengkar,\nternyata cuma latihan semacam itu.{VAR:0114:0140}"
+    },
+    {
+      "index": 94,
+      "label": "msg_Ev_sub_029_014_talk_14",
+      "flags": 0,
+      "text": "Masih ada {VAR:0200:0002} pertikaian tersisa di area ini."
+    },
+    {
+      "index": 95,
+      "label": "msg_Ev_sub_029_014_talk_15",
+      "flags": 0,
+      "text": "Ternyata sebenarnya tidak ada konflik..."
+    },
+    {
+      "index": 96,
+      "label": "msg_c477e7bb72d2b8d46e48ed968effe190",
+      "flags": 0,
+      "text": "{VAR:BDFF:0060}"
+    },
+    {
+      "index": 97,
+      "label": "msg_Ev_sub_029_020_talk_01",
+      "flags": 0,
+      "text": "Ya ampun! Tidak ada satu pun yang bertengkar!{VAR:0114:0140}"
+    },
+    {
+      "index": 98,
+      "label": "msg_Ev_sub_029_020_talk_02",
+      "flags": 0,
+      "text": "Sylvie kelihatan kesal sekali karena belum\nbisa menggunakan auranya...{VAR:0114:0140}"
+    },
+    {
+      "index": 99,
+      "label": "msg_Ev_sub_029_020_talk_03",
+      "flags": 0,
+      "text": "Sylviii!"
+    },
+    {
+      "index": 100,
+      "label": "msg_Ev_sub_029_020_talk_04",
+      "flags": 0,
+      "text": "Jujur saja, kamu mestinya bisa berbuat lebih\nbanyak untuk menolong semua orang, Sylvie!{VAR:BE01}\nOrang-orang selalu butuh ketenangan! Kamu\nharusnya lebih memaksakan kekuatanmu!{VAR:0114:0140}"
+    },
+    {
+      "index": 101,
+      "label": "msg_Ev_sub_029_020_talk_05",
+      "flags": 0,
+      "text": "Sylviii!"
+    },
+    {
+      "index": 102,
+      "label": "msg_Ev_sub_029_020_select_01",
+      "flags": 0,
+      "text": "Hei—jangan bertengkar!"
+    },
+    {
+      "index": 103,
+      "label": "msg_Ev_sub_029_020_select_02",
+      "flags": 0,
+      "text": "Tolong tenang dulu"
+    },
+    {
+      "index": 104,
+      "label": "msg_Ev_sub_029_020_talk_12",
+      "flags": 0,
+      "text": "Astaga, kenapa aku jadi begini? Harusnya aku\ntidak melampiaskan kekesalan ke Sylvie.{VAR:0114:0140}"
+    },
+    {
+      "index": 105,
+      "label": "msg_Ev_sub_029_020_talk_13",
+      "flags": 4,
+      "text": "Aku benar-benar minta maaf. Maukah kamu\nmemaafkanku, Sylvie?{VAR:0114:0140}"
+    },
+    {
+      "index": 106,
+      "label": "msg_Ev_sub_029_020_talk_14",
+      "flags": 0,
+      "text": "Sylviaaa! ♥"
+    },
+    {
+      "index": 107,
+      "label": "msg_Ev_sub_029_020_talk_06",
+      "flags": 0,
+      "text": "Terima kasih untuk semuanya!{VAR:BE01}\nSekarang kamu pasti jadi ingin menghabiskan\nsetiap hari bersama Sylveon, kan?{VAR:0114:0140}"
+    },
+    {
+      "index": 108,
+      "label": "msg_Ev_sub_029_020_talk_07",
+      "flags": 4,
+      "text": "Kalau iya, ajari Eevee Move tipe Fairy!{VAR:0114:0140}"
+    },
+    {
+      "index": 109,
+      "label": "msg_Ev_sub_029_020_talk_08",
+      "flags": 0,
+      "text": "Lalu, setelah kamu mencurahkan kasih sayang,\nkamu mungkin akan diberkati Sylveon penenang{VAR:BE00}\nmilikmu sendiri!{VAR:0114:0140}"
+    },
+    {
+      "index": 110,
+      "label": "msg_Ev_sub_029_020_talk_11",
+      "flags": 0,
+      "text": "Baiklah, Sylvie. Ayo terus sebarkan cinta dan\nsukacita ke seluruh penjuru Lumiose, ya?{VAR:0114:0140}"
+    },
+    {
+      "index": 111,
+      "label": "msg_77934cac4fc8fdec6800a9d5a60c0ef1",
+      "flags": 0,
+      "text": "{VAR:BDFF:006F}"
+    },
+    {
+      "index": 112,
+      "label": "msg_Ev_sub_029_255_talk_01",
+      "flags": 0,
+      "text": "Sekarang kita hidup dekat dengan Pokémon,\njadi mari buka hati kita untuk kasih sayang.{VAR:0114:0140}"
+    }
+  ]
+}

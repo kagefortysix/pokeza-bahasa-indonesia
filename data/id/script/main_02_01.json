@@ -1,0 +1,4219 @@
+{
+  "category": "script",
+  "stem": "main_02_01",
+  "rel_dat_path": "ik_message/dat/English/script/main_02_01.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_m02_0010_sys_01",
+      "flags": 0,
+      "text": "Keesokan harinya..."
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_m02_0010_sys_02",
+      "flags": 0,
+      "text": "Alarmmu berbunyi..."
+    },
+    {
+      "index": 2,
+      "label": "msg_55cac07c0d00b1300f3dc0686cccfb4a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_m02_0020_talk_01",
+      "flags": 0,
+      "text": "Kyururu."
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_m02_0020_talk_02_f",
+      "flags": 0,
+      "text": "Hai!{VAR:0114:0006}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_m02_0020_talk_02_m",
+      "flags": 0,
+      "text": "Pagi!{VAR:0114:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_m02_0020_talk_03_f",
+      "flags": 0,
+      "text": "Hari yang berat ya kemarin?{VAR:BE01}\nTasmu dicuri, lalu kamu terseret masuk ke\nZ-A Royale...{VAR:0114:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_m02_0020_talk_03_m",
+      "flags": 0,
+      "text": "Kemarin benar-benar kacau, ya?{VAR:BE01}\nTasmu dicuri, lalu terseret ke Z-A Royale...\nPasti berat banget buat dihadapi.{VAR:0114:0005}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_m02_0020_select_01",
+      "flags": 0,
+      "text": "Ceritakan tentang Z-A Royale ini"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_m02_0020_select_02",
+      "flags": 0,
+      "text": "Istilah itu muncul terus..."
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_m02_0020_talk_04_f",
+      "flags": 0,
+      "text": "Z-A Royale itu turnamen pertarungan Pokémon\nbesar yang lagi menggemparkan Lumiose!{VAR:0114:0006}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_m02_0020_talk_04_m",
+      "flags": 0,
+      "text": "Z-A Royale itu turnamen pertarungan Pokémon\nbesar yang sedang menggemparkan Lumiose!{VAR:0114:0005}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_m02_0020_talk_05_f",
+      "flags": 4,
+      "text": "Sebenarnya, aku juga ikut bertanding lho!{VAR:0114:0006}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_m02_0020_talk_05_m",
+      "flags": 4,
+      "text": "Sebenarnya, aku juga ikut berkompetisi!{VAR:0114:0005}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_m02_0020_select_03",
+      "flags": 0,
+      "text": "Kamu suka banget bertarung, ya?"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_m02_0020_select_04",
+      "flags": 0,
+      "text": "Kenapa kamu mau ikut?"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_m02_0020_talk_06_f",
+      "flags": 4,
+      "text": "Aku berusaha jadi Trainer terkuat supaya bisa\nikut melindungi Lumiose.{VAR:0114:0006}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_m02_0020_talk_06_m",
+      "flags": 4,
+      "text": "Aku berusaha menjadi Trainer terkuat agar\nbisa ikut melindungi Lumiose.{VAR:0114:0005}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_m02_0020_talk_07_f",
+      "flags": 0,
+      "text": "Sebenarnya, ini soal bantuan yang aku minta.\nIngat obrolan kita semalam di atap?{VAR:BE01}\nTahu sih ini mendadak, tapi mau ikut\nZ-A Royale juga nggak, {VAR:0100:0000}?{VAR:0114:0006}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_m02_0020_talk_07_m",
+      "flags": 0,
+      "text": "Sebenarnya, ini hal yang butuh bantuanmu.\nIngat obrolan kita semalam di atap?{VAR:BE01}\nMemang mendadak, tapi bisakah kamu ikut\nZ-A Royale juga, {VAR:0100:0000}?{VAR:0114:0005}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_m02_0020_select_05",
+      "flags": 0,
+      "text": "Gimana?"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_m02_0020_select_06",
+      "flags": 0,
+      "text": "Aku, ikut bertanding?"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_m02_0020_talk_08",
+      "flags": 0,
+      "text": "Rotom Phone-mu bergetar. Kamu menerima\npesan baru!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_m02_0020_talk_09",
+      "flags": 0,
+      "text": "Kepada {VAR:0100:0000},{VAR:BE01}\nKamu diundang untuk mengikuti Z-A Royale,\nturnamen pertarungan untuk menentukan{VAR:BE00}\nTrainer Pokémon terbaik di Lumiose City.{VAR:BE01}\nSiapa pun yang mencapai peringkat tertinggi,\n{VAR:FF00:0006}Rank A{VAR:FF00:0000}, berhak menyandang gelar sebagai{VAR:BE00}\nsalah satu Trainer terkuat Lumiose dan akan{VAR:BE00}\npermintaannya dikabulkan sesuai kuasa kami.{VAR:BE01}\nJika ingin ikut, buka berkas terlampir untuk\nmemasang aplikasi Z-A Royale di perangkatmu.{VAR:BE01}\nKami menantikan pendaftaranmu.\nHormat kami, staf Z-A Royale"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_m02_0020_talk_10_f",
+      "flags": 4,
+      "text": "Pasti itu undangan ke Z-A Royale, kan?\nPas banget waktunya!{VAR:BE01}\nUdah kuduga mereka bakal mengundangmu, habis\nkamu jago banget padahal belum daftar.{VAR:0114:0006}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_m02_0020_talk_10_m",
+      "flags": 0,
+      "text": "Itu undanganmu ya? Pas banget waktunya!{VAR:BE01}\nSudah kuduga kamu bakal diundang, soalnya kamu\nbisa mengimbangi padahal belum mendaftar.{VAR:0114:0005}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_m02_0020_talk_11_f",
+      "flags": 0,
+      "text": "Mereka tahu kamu punya bakat jadi Trainer!{VAR:0114:0006}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_m02_0020_talk_11_m",
+      "flags": 0,
+      "text": "Mereka mau kamu ikut karena yakin kamu bisa\nbikin kompetisinya makin seru.{VAR:0114:0005}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_m02_0020_talk_12_f",
+      "flags": 4,
+      "text": "Aku juga tiba-tiba dapat pesan itu habis\nbertarung di Lumiose. Kaget banget deh.{VAR:0114:0006}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_m02_0020_talk_12_m",
+      "flags": 4,
+      "text": "Aku juga tiba-tiba dapat pesan itu setelah\nbertarung beberapa kali di Lumiose.{VAR:0114:0005}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_m02_0020_select_07",
+      "flags": 0,
+      "text": "Serius?"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_m02_0020_select_08",
+      "flags": 0,
+      "text": "Lumiose gokil banget!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_m02_0020_talk_13_f",
+      "flags": 0,
+      "text": "Para petinggi di sini memang lagi nyari banyak\nTrainer tangguh!{VAR:0114:0006}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_m02_0020_talk_13_m",
+      "flags": 0,
+      "text": "Para petinggi di sini memang ingin mencari\nbanyak Trainer tangguh!{VAR:0114:0005}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_m02_0020_talk_90_f",
+      "flags": 0,
+      "text": "Pinjam Rotom Phone-mu sebentar, biar kupasang\naplikasinya! Sekalian kumasukkan info{VAR:BE00}\nkontakku juga ya.{VAR:0114:0006}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_m02_0020_talk_90_m",
+      "flags": 0,
+      "text": "Pinjam Rotom Phone-mu sebentar, biar kupasang\naplikasinya! Sekalian kumasukkan info{VAR:BE00}\nkontakku juga.{VAR:0114:0005}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_m02_0020_talk_14_f",
+      "flags": 0,
+      "text": "Itu tombol pasangnya... Ayo kita pencet!{VAR:0114:0006}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_m02_0020_talk_14_m",
+      "flags": 0,
+      "text": "Itu tombol pasangnya... Voilà!{VAR:0114:0005}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_m02_0020_sys_15",
+      "flags": 4,
+      "text": "Memasang..."
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_m02_0020_sys_16",
+      "flags": 0,
+      "text": "Aplikasi Z-A Royale berhasil dipasang."
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_m02_0020_talk_50_f",
+      "flags": 4,
+      "text": "Oke, aplikasinya sudah siap. Kalau kamu?{VAR:0114:0006}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_m02_0020_talk_50_m",
+      "flags": 4,
+      "text": "Oke, aplikasinya sudah siap. Kalau kamu?{VAR:0114:0005}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_m02_0020_talk_51_f",
+      "flags": 4,
+      "text": "Aku nggak bisa maksa, tapi aku mohon banget!{VAR:BE01}\nAyo gabung denganku dan {VAR:FF00:0006}Team MZ{VAR:FF00:0000} untuk berjuang\nmemenangkan Z-A Royale!{VAR:0114:0006}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_m02_0020_talk_51_m",
+      "flags": 4,
+      "text": "Aku nggak bisa memaksa, tapi aku mohon banget!{VAR:BE01}\nBergabunglah denganku dan {VAR:FF00:0006}Team MZ{VAR:FF00:0000} untuk\nberjuang menjuarai Z-A Royale!{VAR:0114:0005}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_m02_0020_talk_52_f",
+      "flags": 0,
+      "text": "Kamu punya bakat jadi Trainer hebat, dan aku\nsenang banget kalau kamu mau bantu aku—{VAR:BE00}\nbantu seluruh Lumiose juga!{VAR:0114:0006}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_m02_0020_talk_52_m",
+      "flags": 0,
+      "text": "Kamu punya bakat jadi Trainer hebat, dan aku\nberharap kamu mau pakai kemampuanmu untuk{VAR:BE00}\nmembantuku—membantu seluruh Lumiose!{VAR:0114:0005}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_m02_0020_select_11",
+      "flags": 4,
+      "text": "Baiklah, aku ikut"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_m02_0020_select_12",
+      "flags": 0,
+      "text": "Ini terlalu banyak sekaligus..."
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_m02_0020_talk_53_f",
+      "flags": 4,
+      "text": "Aku tahu aku agak maksa, tapi ini memang\npenting banget! Tolong ya!{VAR:0114:0006}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_m02_0020_talk_53_m",
+      "flags": 4,
+      "text": "Aku tahu aku terdengar memaksa, tapi ini\nmemang sangat penting! Kumohon!{VAR:0114:0005}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_m02_0020_talk_54_f",
+      "flags": 4,
+      "text": "Wah, serius nih? Aku senang banget sampai\nmerinding gini!{VAR:0114:0006}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_m02_0020_talk_54_m",
+      "flags": 0,
+      "text": "Serius? Duh, aku lega banget sampai mau\nnangis rasanya!{VAR:0114:0005}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_m02_0020_talk_55_f",
+      "flags": 0,
+      "text": "Terima kasih. Ini sangat berarti!{VAR:BE01}\nSelamat datang di Team MZ.\nKami beruntung punya kamu!{VAR:0114:0006}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_m02_0020_talk_55_m",
+      "flags": 0,
+      "text": "Terima kasih. Ini sangat berarti!{VAR:BE01}\nSelamat datang di Team MZ. Aku nggak sabar\nlihat aksimu!{VAR:0114:0005}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_m02_0020_talk_56_f",
+      "flags": 0,
+      "text": "Ayo daftarkan dirimu di aplikasi Z-A.{VAR:0114:0006}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_m02_0020_talk_56_m",
+      "flags": 0,
+      "text": "Ayo selesaikan pendaftaranmu di aplikasi Z-A.{VAR:0114:0005}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_m02_0020_talk_57_f",
+      "flags": 4,
+      "text": "Dan foto profilmu harus pakai gaya khas\nTeam MZ dong!{VAR:BE01}\nIni dia—perlengkapan resmi Team MZ.\nBukti kalau kamu bagian dari kami!{VAR:0114:0006}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_m02_0020_talk_57_m",
+      "flags": 4,
+      "text": "Dan foto profilmu harus tampil dengan gaya\nTeam MZ juga!{VAR:BE01}\nIni—perlengkapan resmi Team MZ buatmu.\nBukti bahwa kamu salah satu dari kami!{VAR:0114:0005}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_m02_0020_sys_30",
+      "flags": 0,
+      "text": "Kamu menerima jaket Team MZ!"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_m02_0020_sys_31",
+      "flags": 0,
+      "text": "Kamu menerima Tas!"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_m02_0020_talk_33_f",
+      "flags": 0,
+      "text": "Mana bisa bertarung sambil bawa tas travel\nbesar itu, kan? Tas ini nggak bakal ngeganggu.{VAR:0114:0006}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_m02_0020_talk_33_m",
+      "flags": 0,
+      "text": "Nggak mungkin bertarung sambil bawa tas travel\nbesar itu, kan? Tas ini praktis dan nggak ribet.{VAR:0114:0005}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_m02_0020_talk_34_f",
+      "flags": 4,
+      "text": "Coba pakai jaketnya juga! Ayo!{VAR:0114:0006}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_m02_0020_talk_34_m",
+      "flags": 0,
+      "text": "Nah, tunggu apa lagi? Coba pakai sekalian\nsama jaketnya!{VAR:0114:0005}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_m02_0020_talk_35_f",
+      "flags": 0,
+      "text": "Kereeen. Cocok banget!{VAR:0114:0006}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_m02_0020_talk_35_m",
+      "flags": 0,
+      "text": "Wah, keren banget!{VAR:0114:0005}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_m02_0020_talk_58_f",
+      "flags": 4,
+      "text": "Oke! Sekarang siap buat foto profilmu.{VAR:0114:0006}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_m02_0020_talk_58_m",
+      "flags": 0,
+      "text": "Ayo ambil foto buat profilmu.{VAR:0114:0005}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_m02_0020_talk_60_f",
+      "flags": 4,
+      "text": "Kukirim sekarang biar kamu bisa selesaikan\npendaftarannya!{VAR:0114:0006}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_m02_0020_talk_60_m",
+      "flags": 4,
+      "text": "Biar kukirim supaya kamu bisa selesaikan\npendaftarannya!{VAR:0114:0005}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_m02_0020_sys_17",
+      "flags": 0,
+      "text": "Kamu kini resmi terdaftar di Z-A Royale!"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_m02_0020_talk_18_f",
+      "flags": 0,
+      "text": "Sip—beres semua! Seperti yang terlihat,\nkamu mulai dari Rank Z.{VAR:0114:0006}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_m02_0020_talk_18_m",
+      "flags": 0,
+      "text": "Nah—sudah beres! Seperti yang tertera,\nkamu mulai dari Rank Z.{VAR:0114:0005}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_m02_0020_talk_19_f",
+      "flags": 4,
+      "text": "Dan tujuanmu adalah naik dari dasar sampai\nke puncak tertinggi, Rank A.{VAR:0114:0006}"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_m02_0020_talk_19_m",
+      "flags": 4,
+      "text": "Dan tujuanmu adalah meniti peringkat dari bawah\nsampai puncak di Rank A.{VAR:0114:0005}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_m02_0020_talk_20",
+      "flags": 0,
+      "text": "Senang sekali melihat semangat sebesar ini\ndi pagi hari.{VAR:0114:000A}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_m02_0020_talk_21",
+      "flags": 4,
+      "text": "Maaf, aku tadi tidak sengaja mendengar.{VAR:0114:000A}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_m02_0020_talk_22",
+      "flags": 4,
+      "text": "Hatiku terasa tenang mengetahui kamu akan\nbergabung di Z-A Royale, {VAR:0100:0000}.{VAR:0114:000A}"
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_m02_0020_talk_23",
+      "flags": 0,
+      "text": "Hari ini Lumiose ramai oleh Pokémon dan\nwarga, tapi di baliknya ada duka mendalam.{VAR:0114:000A}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_m02_0020_talk_24",
+      "flags": 4,
+      "text": "Kuharap kamu bisa menang di Z-A Royale...\nagar Lumiose akhirnya bisa terbebas.{VAR:0114:000A}"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_m02_0020_talk_25",
+      "flags": 0,
+      "text": "Untuk itu, jelajahilah kota ini siang\ndan malam.{VAR:BE01}\nKenali Pokémon dan warganya. Ikatan itu\npasti akan membantumu.{VAR:0114:000A}"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_m02_0020_talk_26",
+      "flags": 0,
+      "text": "Kyururu."
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_m02_0020_talk_39_f",
+      "flags": 0,
+      "text": "Tenang aja. Aku bakal ajarin semua yang\nkamu butuhin!{VAR:0114:0006}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_m02_0020_talk_39_m",
+      "flags": 0,
+      "text": "Tenang aja. Aku akan ajarin semua yang\nkamu butuhkan!{VAR:0114:0005}"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_m02_0020_talk_40_f",
+      "flags": 0,
+      "text": "Kita mulai dari dasarnya: “Pokémon Trainer”\nitu orang yang bertarung bersama Pokémon!{VAR:0114:0006}"
+    },
+    {
+      "index": 85,
+      "label": "msg_Ev_m02_0020_talk_40_m",
+      "flags": 0,
+      "text": "Pertama-tama, “Pokémon Trainer” itu sebutan\nuntuk orang yang bertarung bersama Pokémon!{VAR:0114:0005}"
+    },
+    {
+      "index": 86,
+      "label": "msg_Ev_m02_0020_talk_70_f",
+      "flags": 4,
+      "text": "Dan hal paling utama yang wajib Trainer di\nLumiose kuasai adalah... cara {VAR:FF00:0006}berguling{VAR:FF00:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_m02_0020_talk_70_m",
+      "flags": 4,
+      "text": "Dan hal nomor satu yang wajib Trainer di\nLumiose tahu adalah... cara {VAR:FF00:0006}berguling{VAR:FF00:0000}!{VAR:0114:0005}"
+    },
+    {
+      "index": 88,
+      "label": "msg_Ev_m02_0020_select_13",
+      "flags": 0,
+      "text": "Cara berguling?"
+    },
+    {
+      "index": 89,
+      "label": "msg_Ev_m02_0020_select_14",
+      "flags": 0,
+      "text": "Lanjut..."
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_m02_0020_talk_71_f",
+      "flags": 0,
+      "text": "Soalnya, pas Pokémon liar menyerangmu, kamu\nharus menghindar! Sini, aku kasih lihat...{VAR:0114:0006}"
+    },
+    {
+      "index": 91,
+      "label": "msg_Ev_m02_0020_talk_71_m",
+      "flags": 0,
+      "text": "Begini, saat Pokémon liar menyerangmu, kamu\nharus menghindar! Nih, aku tunjukin...{VAR:0114:0005}"
+    },
+    {
+      "index": 92,
+      "label": "msg_Ev_m02_0020_talk_72",
+      "flags": 0,
+      "text": "Kyururu. ♪"
+    },
+    {
+      "index": 93,
+      "label": "msg_Ev_m02_0020_talk_73_f",
+      "flags": 4,
+      "text": "Nah, gitu caranya berguling menghindari\nserangan!{VAR:0114:0006}"
+    },
+    {
+      "index": 94,
+      "label": "msg_Ev_m02_0020_talk_73_m",
+      "flags": 4,
+      "text": "Nah, begitulah cara berguling untuk\nmenghindari serangan!{VAR:0114:0005}"
+    },
+    {
+      "index": 95,
+      "label": "msg_Ev_m02_0020_talk_74",
+      "flags": 0,
+      "text": "{VAR:018B:0001}, suaranya bisa dikecilin dikit gak?{VAR:0114:0004}"
+    },
+    {
+      "index": 96,
+      "label": "msg_Ev_m02_0020_talk_75",
+      "flags": 0,
+      "text": "Tegur mereka kek, AZ! Marahin dikit gitu?{VAR:0114:0004}"
+    },
+    {
+      "index": 97,
+      "label": "msg_Ev_m02_0020_talk_76",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tidak pantas bagiku berteriak dan memarahi...\napalagi aku menikmati tingkah mereka.{VAR:BE01}\n{VAR:018B:0001} sedang mengajari anggota baru\nTeam MZ pelajaran yang penting.{VAR:0114:000A}"
+    },
+    {
+      "index": 98,
+      "label": "msg_Ev_m02_0020_talk_77",
+      "flags": 0,
+      "text": "Anggota baru?!{VAR:0114:0004}"
+    },
+    {
+      "index": 99,
+      "label": "msg_Ev_m02_0020_talk_78_f",
+      "flags": 0,
+      "text": "Tadi bukannya kamu yang komplain aku\nberisik, Lida?{VAR:0114:0006}"
+    },
+    {
+      "index": 100,
+      "label": "msg_Ev_m02_0020_talk_78_m",
+      "flags": 0,
+      "text": "Bukannya barusan kamu protes aku berisik,\nLida?{VAR:0114:0005}"
+    },
+    {
+      "index": 101,
+      "label": "msg_Ev_m02_0020_talk_79",
+      "flags": 0,
+      "text": "Iya juga! Maaf!{VAR:BE01}\nJadi, ini anggota barunya?{VAR:0114:000C}"
+    },
+    {
+      "index": 102,
+      "label": "msg_Ev_m02_0020_talk_80_f",
+      "flags": 0,
+      "text": "Yap. Kenalin, ini {VAR:0100:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 103,
+      "label": "msg_Ev_m02_0020_talk_80_m",
+      "flags": 0,
+      "text": "Yap. Kenalin, ini {VAR:0100:0000}!{VAR:0114:0005}"
+    },
+    {
+      "index": 104,
+      "label": "msg_Ev_m02_0020_select_15",
+      "flags": 0,
+      "text": "Salam kenal!"
+    },
+    {
+      "index": 105,
+      "label": "msg_Ev_m02_0020_select_16",
+      "flags": 4,
+      "text": "Enchanté!"
+    },
+    {
+      "index": 106,
+      "label": "msg_Ev_m02_0020_talk_81",
+      "flags": 0,
+      "text": "Salam kenal juga! Aku Lida.{VAR:BE01}\nAku penari yang datang ke Lumiose buat kejar\nmimpi jadi pro! Terus, kakakku juga—{VAR:0114:000C}"
+    },
+    {
+      "index": 107,
+      "label": "msg_Ev_m02_0020_talk_82_f",
+      "flags": 0,
+      "text": "Cerita panjangnya nanti aja ya? Sekarang aku\nharus ajarin anak baru kita dulu nih!{VAR:0114:0006}"
+    },
+    {
+      "index": 108,
+      "label": "msg_Ev_m02_0020_talk_82_m",
+      "flags": 0,
+      "text": "Cerita panjangnya nanti aja, ya? Sekarang aku\nharus kasih pembekalan ke anggota baru kita!{VAR:0114:0005}"
+    },
+    {
+      "index": 109,
+      "label": "msg_Ev_m02_0020_talk_42_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Oke, {VAR:0100:0000}. Habis berguling,\nselanjutnya pertarungan Pokémon!{VAR:0114:0006}"
+    },
+    {
+      "index": 110,
+      "label": "msg_Ev_m02_0020_talk_42_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Oke, {VAR:0100:0000}. Setelah berguling,\nselanjutnya pertarungan Pokémon!{VAR:0114:0005}"
+    },
+    {
+      "index": 111,
+      "label": "msg_Ev_m02_0020_talk_43_f",
+      "flags": 0,
+      "text": "Temui aku di depan Hotel Z ya!{VAR:0114:0006}"
+    },
+    {
+      "index": 112,
+      "label": "msg_Ev_m02_0020_talk_43_m",
+      "flags": 0,
+      "text": "Temui aku di depan Hotel Z!{VAR:0114:0005}"
+    },
+    {
+      "index": 113,
+      "label": "msg_14c31b07dab015315760672b9cdb7cbd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0071}"
+    },
+    {
+      "index": 114,
+      "label": "msg_main_020000_400_talk_08",
+      "flags": 4,
+      "text": "Pertarungan Pokémon itu hal yang indah.{VAR:BE01}\nKamu bisa mengenal seseorang dari Pokémon\nyang diajaknya bertarung dan caranya beraksi.{VAR:0114:000A}"
+    },
+    {
+      "index": 115,
+      "label": "msg_e08650a101f66f267ea16787fce38754",
+      "flags": 0,
+      "text": "{VAR:BDFF:0073}"
+    },
+    {
+      "index": 116,
+      "label": "msg_main_020500_000_talk_01_f",
+      "flags": 0,
+      "text": "Bilang aja kalau kamu udah siap bertarung.{VAR:0114:0006}"
+    },
+    {
+      "index": 117,
+      "label": "msg_main_020500_000_talk_01_m",
+      "flags": 0,
+      "text": "Kasih tahu aku kalau kamu siap bertarung.{VAR:0114:0005}"
+    },
+    {
+      "index": 118,
+      "label": "msg_stopper_020500_talk_01_f",
+      "flags": 0,
+      "text": "Hei, mau ke mana? Kita harus bertarung dulu!{VAR:0114:0006}"
+    },
+    {
+      "index": 119,
+      "label": "msg_stopper_020500_talk_01_m",
+      "flags": 0,
+      "text": "Hei, jangan pergi dulu! Kita harus bertarung!{VAR:0114:0005}"
+    },
+    {
+      "index": 120,
+      "label": "msg_Ev_m02_0030_talk_01_f",
+      "flags": 0,
+      "text": "Siap bertarung Pokémon denganku?{VAR:0114:0006}"
+    },
+    {
+      "index": 121,
+      "label": "msg_Ev_m02_0030_talk_01_m",
+      "flags": 0,
+      "text": "Sudah siap bertarung Pokémon melawanku?{VAR:0114:0005}"
+    },
+    {
+      "index": 122,
+      "label": "msg_Ev_m02_0030_select_01",
+      "flags": 0,
+      "text": "Ayo!"
+    },
+    {
+      "index": 123,
+      "label": "msg_Ev_m02_0030_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 124,
+      "label": "msg_Ev_m02_0030_talk_02_f",
+      "flags": 4,
+      "text": "Yah, ayolah. Masih banyak yang harus\nkita lakuin!{VAR:0114:0006}"
+    },
+    {
+      "index": 125,
+      "label": "msg_Ev_m02_0030_talk_02_m",
+      "flags": 0,
+      "text": "Ayolah, kita bertarung sekarang aja!{VAR:0114:0005}"
+    },
+    {
+      "index": 126,
+      "label": "msg_Ev_m02_0030_talk_03_f",
+      "flags": 0,
+      "text": "Bagus! Di Z-A Royale, semuanya bergantung pada\nkemampuan bertarungmu, jadi ayo kita coba!{VAR:0114:0006}"
+    },
+    {
+      "index": 127,
+      "label": "msg_Ev_m02_0030_talk_03_m",
+      "flags": 0,
+      "text": "Mantap! Di Z-A Royale, kemampuan bertarung itu\nsegalanya—ayo kita lihat aksimu!{VAR:0114:0005}"
+    },
+    {
+      "index": 128,
+      "label": "msg_49b849c0e1796a63eef088bcc9790870",
+      "flags": 0,
+      "text": "{VAR:BDFF:0080}"
+    },
+    {
+      "index": 129,
+      "label": "msg_Ev_m02_0030_btl01_talk_01_f",
+      "flags": 4,
+      "text": "Gak nyangka kamu bisa bikin Totodile pingsan...\ntapi kita belum selesai!{VAR:0114:0006}"
+    },
+    {
+      "index": 130,
+      "label": "msg_Ev_m02_0030_btl01_talk_01_m",
+      "flags": 4,
+      "text": "Gak nyangka Totodile bisa kamu kalahin!\nTapi pertarungan belum selesai!{VAR:0114:0005}"
+    },
+    {
+      "index": 131,
+      "label": "msg_Ev_m02_0030_btl01_talk_02_f",
+      "flags": 4,
+      "text": "Gak nyangka kamu bisa bikin Chikorita\npingsan... tapi kita belum selesai!{VAR:0114:0006}"
+    },
+    {
+      "index": 132,
+      "label": "msg_Ev_m02_0030_btl01_talk_02_m",
+      "flags": 4,
+      "text": "Gak nyangka Chikorita bisa kamu kalahin!\nTapi pertarungan belum selesai!{VAR:0114:0005}"
+    },
+    {
+      "index": 133,
+      "label": "msg_Ev_m02_0030_btl01_talk_03_f",
+      "flags": 4,
+      "text": "Gak nyangka kamu bisa bikin Tepig pingsan...\ntapi kita belum selesai!{VAR:0114:0006}"
+    },
+    {
+      "index": 134,
+      "label": "msg_Ev_m02_0030_btl01_talk_03_m",
+      "flags": 4,
+      "text": "Gak nyangka Tepig bisa kamu kalahin!\nTapi pertarungan belum selesai!{VAR:0114:0005}"
+    },
+    {
+      "index": 135,
+      "label": "msg_640a0bc53ca9990264bf7352e8db96ad",
+      "flags": 0,
+      "text": "{VAR:BDFF:0087}"
+    },
+    {
+      "index": 136,
+      "label": "msg_Ev_m02_0040_talk_01_f",
+      "flags": 0,
+      "text": "Dari pertarungan tadi aku yakin satu hal:\nkamu bakal jadi Trainer yang hebat banget!{VAR:0114:0006}"
+    },
+    {
+      "index": 137,
+      "label": "msg_Ev_m02_0040_talk_01_m",
+      "flags": 0,
+      "text": "Pertarungan tadi bikin aku yakin satu hal:\nkamu pasti bakal jadi Trainer yang hebat!{VAR:0114:0005}"
+    },
+    {
+      "index": 138,
+      "label": "msg_main_020500_010_talk_05_f",
+      "flags": 0,
+      "text": "Jangan berkecil hati ya. Ini cuma soal\npengalaman aja kok.{VAR:0114:0006}"
+    },
+    {
+      "index": 139,
+      "label": "msg_main_020500_010_talk_05_m",
+      "flags": 0,
+      "text": "Jangan patah semangat. Aku cuma lebih\nberpengalaman sebagai Trainer, itu aja.{VAR:0114:0005}"
+    },
+    {
+      "index": 140,
+      "label": "msg_Ev_m02_0040_talk_02_f",
+      "flags": 4,
+      "text": "Kayaknya masa depan Lumiose bakal jauh lebih\naman kalau ada kamu.{VAR:0114:0006}"
+    },
+    {
+      "index": 141,
+      "label": "msg_Ev_m02_0040_talk_02_m",
+      "flags": 4,
+      "text": "Kurasa masa depan Lumiose bakal jauh lebih\naman dengan adanya kamu.{VAR:0114:0005}"
+    },
+    {
+      "index": 142,
+      "label": "msg_Ev_m02_0040_select_01",
+      "flags": 0,
+      "text": "Masa depan Lumiose?"
+    },
+    {
+      "index": 143,
+      "label": "msg_Ev_m02_0040_select_02",
+      "flags": 0,
+      "text": "Lebih aman?"
+    },
+    {
+      "index": 144,
+      "label": "msg_Ev_m02_0040_talk_03_f",
+      "flags": 0,
+      "text": "Iya. Nanti kita bahas lebih lanjut lagi ya.{VAR:0114:0006}"
+    },
+    {
+      "index": 145,
+      "label": "msg_Ev_m02_0040_talk_03_m",
+      "flags": 0,
+      "text": "Iya. Nanti kita obrolin lebih lanjut.{VAR:0114:0005}"
+    },
+    {
+      "index": 146,
+      "label": "msg_Ev_m02_0040_talk_04_f",
+      "flags": 0,
+      "text": "Sebelum itu, kita harus siapin kamu buat\nikut Z-A Royale dulu!{VAR:0114:0006}"
+    },
+    {
+      "index": 147,
+      "label": "msg_Ev_m02_0040_talk_04_m",
+      "flags": 0,
+      "text": "Sebelum itu, kita harus siapin kamu untuk\nikut serta di Z-A Royale!{VAR:0114:0005}"
+    },
+    {
+      "index": 148,
+      "label": "msg_Ev_m02_0040_talk_05_f",
+      "flags": 0,
+      "text": "Makin banyak Pokémon yang kamu punya, makin\nbesar juga peluang menangmu.{VAR:0114:0006}"
+    },
+    {
+      "index": 149,
+      "label": "msg_Ev_m02_0040_talk_05_m",
+      "flags": 0,
+      "text": "Makin banyak Pokémon yang kamu punya, makin\nbesar peluangmu untuk menang.{VAR:0114:0005}"
+    },
+    {
+      "index": 150,
+      "label": "msg_Ev_m02_0040_talk_06_f",
+      "flags": 0,
+      "text": "Jadi kita harus ke Wild Zone buat menangkap\nPokémon! Tapi sebelumnya, ada tempat yang{VAR:BE00}\nlebih penting untuk kutunjukin...{VAR:0114:0006}"
+    },
+    {
+      "index": 151,
+      "label": "msg_Ev_m02_0040_talk_06_m",
+      "flags": 0,
+      "text": "Jadi kita harus ke Wild Zone buat menangkap\nPokémon! Tapi ada tempat lain yang harus{VAR:BE00}\nkita tuju duluan.{VAR:0114:0005}"
+    },
+    {
+      "index": 152,
+      "label": "msg_Ev_m02_0040_talk_07_f",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Pokémon Center{VAR:FF00:0000}! Tempat beristirahat yang\nnyaman buat para Trainer yang kelelahan!{VAR:0114:0006}"
+    },
+    {
+      "index": 153,
+      "label": "msg_Ev_m02_0040_talk_07_m",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Pokémon Center{VAR:FF00:0000}! Tempat istirahat yang\nnyaman bagi para Trainer yang kelelahan!{VAR:0114:0005}"
+    },
+    {
+      "index": 154,
+      "label": "msg_Ev_m02_0040_talk_08_f",
+      "flags": 0,
+      "text": "Peta di Rotom Phone-mu bakal nunjukin letak\nsemua Pokémon Center.{VAR:0114:0006}"
+    },
+    {
+      "index": 155,
+      "label": "msg_Ev_m02_0040_talk_08_m",
+      "flags": 0,
+      "text": "Peta di Rotom Phone milikmu akan nunjukin\nlokasi semua Pokémon Center.{VAR:0114:0005}"
+    },
+    {
+      "index": 156,
+      "label": "msg_Ev_m02_0040_talk_09_f",
+      "flags": 4,
+      "text": "Kalau suatu saat tersesat, kamu bisa balik ke\nsini buat cek arah lagi.{VAR:0114:0006}"
+    },
+    {
+      "index": 157,
+      "label": "msg_Ev_m02_0040_talk_09_m",
+      "flags": 4,
+      "text": "Kalau sewaktu-waktu tersesat, kamu selalu bisa\nkembali ke sini untuk mencari arah.{VAR:0114:0005}"
+    },
+    {
+      "index": 158,
+      "label": "msg_Ev_m02_0040_talk_10_f",
+      "flags": 0,
+      "text": "Ayo berangkat!{VAR:0114:0006}"
+    },
+    {
+      "index": 159,
+      "label": "msg_Ev_m02_0040_talk_10_m",
+      "flags": 0,
+      "text": "Sekarang ayo jalan!{VAR:0114:0005}"
+    },
+    {
+      "index": 160,
+      "label": "msg_cee2d05971c6db8545ed09e57df59973",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A0}"
+    },
+    {
+      "index": 161,
+      "label": "msg_Ev_m02_0050_talk_01_f",
+      "flags": 0,
+      "text": "Wah, gawat nih...{VAR:0114:0006}"
+    },
+    {
+      "index": 162,
+      "label": "msg_Ev_m02_0050_talk_01_m",
+      "flags": 0,
+      "text": "Yah, gawat nih...{VAR:0114:0005}"
+    },
+    {
+      "index": 163,
+      "label": "msg_Ev_m02_0050_talk_02_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Menurutmu ini kenapa ya,\n{VAR:0100:0000}?{VAR:0114:0006}"
+    },
+    {
+      "index": 164,
+      "label": "msg_Ev_m02_0050_talk_02_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Menurutmu ada apa di sini,\n{VAR:0100:0000}?{VAR:0114:0005}"
+    },
+    {
+      "index": 165,
+      "label": "msg_Ev_m02_0050_select_01",
+      "flags": 4,
+      "text": "Sekawanan batu liar?"
+    },
+    {
+      "index": 166,
+      "label": "msg_Ev_m02_0050_select_02",
+      "flags": 0,
+      "text": "Semacam instalasi seni?"
+    },
+    {
+      "index": 167,
+      "label": "msg_Ev_m02_0050_talk_03_f",
+      "flags": 0,
+      "text": "Apa pun asalnya, yang jelas ini batu besar!\nMungkin ada Pokémon yang naruh di jalanan.{VAR:0114:0006}"
+    },
+    {
+      "index": 168,
+      "label": "msg_Ev_m02_0050_talk_03_m",
+      "flags": 0,
+      "text": "Apa pun penyebabnya, jelas ini batu besar.\nApa ada Pokémon liar pakai jurus di sini?{VAR:0114:0005}"
+    },
+    {
+      "index": 169,
+      "label": "msg_Ev_m02_0050_talk_04_f",
+      "flags": 0,
+      "text": "Mana mungkin hotel dapat tamu kalau jalanan\nketutup kayak gini.{VAR:0114:0006}"
+    },
+    {
+      "index": 170,
+      "label": "msg_Ev_m02_0050_talk_04_m",
+      "flags": 4,
+      "text": "Udah tamu lagi sepi, eh malah kehalang beginian.\nGak bakal ada yang datang kalau begini terus.{VAR:0114:0005}"
+    },
+    {
+      "index": 171,
+      "label": "msg_Ev_m02_0050_talk_07_f",
+      "flags": 4,
+      "text": "Ya udahlah. Aku tahu jalan pintas spesial buat\nmemutar. Ikut aku!{VAR:0114:0006}"
+    },
+    {
+      "index": 172,
+      "label": "msg_Ev_m02_0050_talk_07_m",
+      "flags": 4,
+      "text": "Ya sudahlah. Aku tahu rute rahasia buat jalan\nmemutar. Ikuti aku!{VAR:0114:0005}"
+    },
+    {
+      "index": 173,
+      "label": "msg_f1a16d10e6e7829f9043e7fdce8b1076",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AD}"
+    },
+    {
+      "index": 174,
+      "label": "msg_Ev_m02_0060_talk_03_f",
+      "flags": 0,
+      "text": "Eh, mau ke mana?! Aku di atas sini!{VAR:0114:0006}"
+    },
+    {
+      "index": 175,
+      "label": "msg_Ev_m02_0060_talk_03_m",
+      "flags": 0,
+      "text": "Hei! Di atas sini!{VAR:0114:0005}"
+    },
+    {
+      "index": 176,
+      "label": "msg_63b19fd4e9896a8d9a24b14b6b638c54",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B0}"
+    },
+    {
+      "index": 177,
+      "label": "msg_Ev_m02_0070_talk_01_f",
+      "flags": 0,
+      "text": "Cuacanya enak ya di atas sini?{VAR:0114:0006}"
+    },
+    {
+      "index": 178,
+      "label": "msg_Ev_m02_0070_talk_01_m",
+      "flags": 0,
+      "text": "Cuacanya cerah banget ya di atas sini?{VAR:0114:0005}"
+    },
+    {
+      "index": 179,
+      "label": "msg_Ev_m02_0070_talk_02_f",
+      "flags": 0,
+      "text": "Kita tinggal turun di sebelah sana, terus udah\ndekat sama Pokémon Center deh.{VAR:0114:0006}"
+    },
+    {
+      "index": 180,
+      "label": "msg_Ev_m02_0070_talk_02_m",
+      "flags": 0,
+      "text": "Kita tinggal turun lewat sana, nanti udah\ndekat dengan Pokémon Center.{VAR:0114:0005}"
+    },
+    {
+      "index": 181,
+      "label": "msg_95a10da47517ddcb1a0d8513aa7a5507",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B5}"
+    },
+    {
+      "index": 182,
+      "label": "msg_main_020500_030_talk_03_f",
+      "flags": 0,
+      "text": "Hei, fokus! Ikuti aku!{VAR:0114:0006}"
+    },
+    {
+      "index": 183,
+      "label": "msg_main_020500_030_talk_03_m",
+      "flags": 0,
+      "text": "Hei, fokus! Ikuti aku!{VAR:0114:0005}"
+    },
+    {
+      "index": 184,
+      "label": "msg_d61c9809766c5dfd974978361eed5b45",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B8}"
+    },
+    {
+      "index": 185,
+      "label": "msg_Ev_m02_0090_talk_01_f",
+      "flags": 4,
+      "text": "Jelas itu jalur satu arah, jadi nanti kita\ncari jalan lain buat pulang. Tapi seru juga{VAR:BE00}\nkan lewat atap-atap gedung begitu?{VAR:0114:0006}"
+    },
+    {
+      "index": 186,
+      "label": "msg_Ev_m02_0090_talk_01_m",
+      "flags": 4,
+      "text": "Jelas itu semacam jalur satu arah, jadi kita\npulang ke hotel lewat jalan lain nanti. Tapi{VAR:BE00}\nkamu jadi tahu jalan pintas kota ini, kan!{VAR:0114:0005}"
+    },
+    {
+      "index": 187,
+      "label": "msg_Ev_m02_0090_talk_03_f",
+      "flags": 0,
+      "text": "Sekarang kita hampir sampai! Ayo menuju\nPokémon Center!{VAR:0114:0006}"
+    },
+    {
+      "index": 188,
+      "label": "msg_Ev_m02_0090_talk_03_m",
+      "flags": 4,
+      "text": "Yah, jalan memutarnya beres. Aku tunjukkan\nsisa jalan menuju Pokémon Center!{VAR:0114:0005}"
+    },
+    {
+      "index": 189,
+      "label": "msg_a476e38683b73a4ba5c34f1e2841c392",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BD}"
+    },
+    {
+      "index": 190,
+      "label": "msg_Ev_m02_0100_01_f",
+      "flags": 0,
+      "text": "Ta-da! Ini dia Pokémon Center!{VAR:0114:0006}"
+    },
+    {
+      "index": 191,
+      "label": "msg_Ev_m02_0100_01_m",
+      "flags": 0,
+      "text": "Kita sampai! Ini dia Pokémon Center!{VAR:0114:0005}"
+    },
+    {
+      "index": 192,
+      "label": "msg_Ev_m02_0100_02_f",
+      "flags": 0,
+      "text": "Coba bicara dengan kakak di konter itu.{VAR:0114:0006}"
+    },
+    {
+      "index": 193,
+      "label": "msg_Ev_m02_0100_02_m",
+      "flags": 0,
+      "text": "Coba bicara dengan kakak di konter itu.{VAR:0114:0005}"
+    },
+    {
+      "index": 194,
+      "label": "msg_Ev_m02_0100_03_f",
+      "flags": 0,
+      "text": "Hei! Kamu ke mana? Sini temui aku di\nPokémon Center!{VAR:0114:0006}"
+    },
+    {
+      "index": 195,
+      "label": "msg_Ev_m02_0100_03_m",
+      "flags": 0,
+      "text": "Hei! Sini temui aku di Pokémon Center!{VAR:0114:0005}"
+    },
+    {
+      "index": 196,
+      "label": "msg_a294c7b3a926b22294da39f3d3b5a2d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C4}"
+    },
+    {
+      "index": 197,
+      "label": "msg_main_020600_000_talk_08_f",
+      "flags": 0,
+      "text": "Mau ke mana kamu? Pokémon Center-nya di\nsini!{VAR:0114:0006}"
+    },
+    {
+      "index": 198,
+      "label": "msg_main_020600_000_talk_08_m",
+      "flags": 0,
+      "text": "Hei! Kamu sengaja melewatkan Pokémon Center,\nya? Tempatnya di sini, lho!{VAR:0114:0005}"
+    },
+    {
+      "index": 199,
+      "label": "msg_Ev_m02_0110_talk_01",
+      "flags": 4,
+      "text": "Enchantée! Baru pertama kali berkunjung ke\nPokémon Center di kota ini, ya?{VAR:BE01}\nKalau kamu bawa Pokémon yang terluka, akan\nkami sembuhkan gratis. Kami juga jual item."
+    },
+    {
+      "index": 200,
+      "label": "msg_Ev_m02_0110_talk_02",
+      "flags": 4,
+      "text": "Lalu, bolehkah aku sarankan untuk menginstal\naplikasi {VAR:FF00:0006}Pokédex{VAR:FF00:0000} di ponselmu?"
+    },
+    {
+      "index": 201,
+      "label": "msg_Ev_m02_0110_talk_04",
+      "flags": 0,
+      "text": "Kebetulan lagi ada promo—kalau kamu menangkap\nlima spesies Pokémon dan mendaftarkannya ke{VAR:BE00}\nPokédex, ada hadiah menantimu!"
+    },
+    {
+      "index": 202,
+      "label": "msg_Ev_m02_0110_talk_05",
+      "flags": 4,
+      "text": "Alors—bagaimana? Siap menginstal aplikasi\nPokédex?"
+    },
+    {
+      "index": 203,
+      "label": "msg_Ev_m02_0110_select_01",
+      "flags": 0,
+      "text": "Siap!"
+    },
+    {
+      "index": 204,
+      "label": "msg_Ev_m02_0110_select_02",
+      "flags": 4,
+      "text": "Nanti saja"
+    },
+    {
+      "index": 205,
+      "label": "msg_Ev_m02_0110_talk_06",
+      "flags": 0,
+      "text": "Terima kasih banyak!"
+    },
+    {
+      "index": 206,
+      "label": "msg_Ev_m02_0110_talk_07",
+      "flags": 4,
+      "text": "Oh, jangan sungkan—gratis kok! Sini, aku\nbantu pasangkan."
+    },
+    {
+      "index": 207,
+      "label": "msg_Ev_m02_0110_sys_08",
+      "flags": 0,
+      "text": "Aplikasi Pokédex sudah terpasang di\nRotom Phone milikmu!"
+    },
+    {
+      "index": 208,
+      "label": "msg_Ev_m02_0110_talk_12_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Coba keluarkan rekan barumu sebentar,\n{VAR:0100:0000}.{VAR:0114:0006}"
+    },
+    {
+      "index": 209,
+      "label": "msg_Ev_m02_0110_talk_12_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Coba keluarkan rekan barumu sebentar,\n{VAR:0100:0000}.{VAR:0114:0005}"
+    },
+    {
+      "index": 210,
+      "label": "msg_Ev_m02_0110_talk_13",
+      "flags": 0,
+      "text": "Mendaftarkan Pokémon..."
+    },
+    {
+      "index": 211,
+      "label": "msg_Ev_m02_0110_talk_14",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Data {VAR:0101:0002} telah ditambahkan ke\ndalam Pokédex!"
+    },
+    {
+      "index": 212,
+      "label": "msg_Ev_m02_0110_talk_15",
+      "flags": 0,
+      "text": "Wah, langsung pakai aplikasi Pokédex barumu,\nya! Terima kasih banyak!"
+    },
+    {
+      "index": 213,
+      "label": "msg_Ev_m02_0110_talk_10",
+      "flags": 4,
+      "text": "Begitu kamu menangkap lima spesies Pokémon\nyang berbeda dan mendaftarkannya ke Pokédex,{VAR:BE00}\nsilakan lapor ke Pokémon Research Lab, ya."
+    },
+    {
+      "index": 214,
+      "label": "msg_Ev_m02_0110_talk_11_f",
+      "flags": 4,
+      "text": "Baik banget ya mereka kasih hadiah. Bikin\nmakin semangat menangkap Pokémon!{VAR:BE01}\nSekarang ayo kita menuju Wild Zone itu!{VAR:0114:0006}"
+    },
+    {
+      "index": 215,
+      "label": "msg_Ev_m02_0110_talk_11_m",
+      "flags": 0,
+      "text": "Asyik juga mereka kasih hadiah.{VAR:BE01}\nAyo kita ke Wild Zone itu dan mulai\nmenangkap Pokémon!{VAR:0114:0005}"
+    },
+    {
+      "index": 216,
+      "label": "msg_Ev_m02_0110_talk_16_f",
+      "flags": 0,
+      "text": "Ayo, kita ketemuan di Wild Zone!{VAR:0114:0006}"
+    },
+    {
+      "index": 217,
+      "label": "msg_Ev_m02_0110_talk_16_m",
+      "flags": 0,
+      "text": "Kita mau ke Wild Zone, ingat kan?{VAR:0114:0005}"
+    },
+    {
+      "index": 218,
+      "label": "msg_4a736ce37cdede0387e01dae6a2d00c2",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DA}"
+    },
+    {
+      "index": 219,
+      "label": "msg_main_021100_010_talk_01_f",
+      "flags": 0,
+      "text": "Jadi aplikasi Pokédex-nya sudah terinstal!{VAR:0114:0006}"
+    },
+    {
+      "index": 220,
+      "label": "msg_main_021100_010_talk_01_m",
+      "flags": 0,
+      "text": "Jadi aplikasi Pokédex-nya sudah terinstal!{VAR:0114:0005}"
+    },
+    {
+      "index": 221,
+      "label": "msg_main_021100_010_talk_02_f",
+      "flags": 0,
+      "text": "Katanya kamu harus tangkap lima spesies\nPokémon buat dapat hadiahnya, kan?{VAR:0114:0006}"
+    },
+    {
+      "index": 222,
+      "label": "msg_main_021100_010_talk_02_m",
+      "flags": 0,
+      "text": "Katanya kamu harus tangkap lima spesies\nPokémon buat dapat hadiahnya, kan?{VAR:0114:0005}"
+    },
+    {
+      "index": 223,
+      "label": "msg_main_021100_010_talk_03_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Jadi termasuk rekan barumu {VAR:0101:0002},\nkamu tinggal cari empat lagi.{VAR:0114:0006}"
+    },
+    {
+      "index": 224,
+      "label": "msg_main_021100_010_talk_03_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Jadi termasuk rekan barumu {VAR:0101:0002},\nkamu tinggal cari empat lagi.{VAR:0114:0005}"
+    },
+    {
+      "index": 225,
+      "label": "msg_main_021100_010_talk_04_f",
+      "flags": 0,
+      "text": "Ayo kita menuju Wild Zone yang muncul di\nsebelah sana.{VAR:0114:0006}"
+    },
+    {
+      "index": 226,
+      "label": "msg_main_021100_010_talk_04_m",
+      "flags": 0,
+      "text": "Ayo kita menuju Wild Zone yang muncul di\nsebelah sana.{VAR:0114:0005}"
+    },
+    {
+      "index": 227,
+      "label": "msg_Ev_m02_0120_talk_01_f",
+      "flags": 0,
+      "text": "Di mana pun kamu lihat cahaya hijau itu,\nitu penanda batas Wild Zone!{VAR:0114:0006}"
+    },
+    {
+      "index": 228,
+      "label": "msg_Ev_m02_0120_talk_01_m",
+      "flags": 0,
+      "text": "Di mana pun kamu lihat cahaya hijau itu,\nitu penanda batas Wild Zone!{VAR:0114:0005}"
+    },
+    {
+      "index": 229,
+      "label": "msg_Ev_m02_0120_talk_02_f",
+      "flags": 0,
+      "text": "Itu area tempat kamu bisa bertarung dan\nmenangkap Pokémon liar di kota ini.{VAR:0114:0006}"
+    },
+    {
+      "index": 230,
+      "label": "msg_Ev_m02_0120_talk_02_m",
+      "flags": 0,
+      "text": "Itu area tempat kamu bisa bertarung dan\nmenangkap Pokémon liar di kota ini.{VAR:0114:0005}"
+    },
+    {
+      "index": 231,
+      "label": "msg_Ev_m02_0120_talk_03_f",
+      "flags": 0,
+      "text": "Pokémon liar di Lumiose makin banyak, jadi\nWild Zone dibuat sebagai tempat tinggalnya.{VAR:0114:0006}"
+    },
+    {
+      "index": 232,
+      "label": "msg_Ev_m02_0120_talk_03_m",
+      "flags": 0,
+      "text": "Pokémon liar di Lumiose makin banyak, jadi\nWild Zone dibuat sebagai tempat tinggalnya.{VAR:0114:0005}"
+    },
+    {
+      "index": 233,
+      "label": "msg_Ev_m02_0120_talk_04_f",
+      "flags": 0,
+      "text": "Setiap Wild Zone dihuni oleh jenis Pokémon\nyang berbeda-beda.{VAR:0114:0006}"
+    },
+    {
+      "index": 234,
+      "label": "msg_Ev_m02_0120_talk_04_m",
+      "flags": 0,
+      "text": "Setiap Wild Zone dihuni oleh jenis Pokémon\nyang berbeda-beda.{VAR:0114:0005}"
+    },
+    {
+      "index": 235,
+      "label": "msg_Ev_m02_0120_talk_05_f",
+      "flags": 0,
+      "text": "Sekarang ayo tangkap beberapa Pokémon. Kamu\npasti lebih tenang kalau timnya lebih besar!{VAR:0114:0006}"
+    },
+    {
+      "index": 236,
+      "label": "msg_Ev_m02_0120_talk_05_m",
+      "flags": 0,
+      "text": "Sekarang ayo tangkap beberapa Pokémon. Kamu\npasti lebih tenang kalau timnya lebih besar!{VAR:0114:0005}"
+    },
+    {
+      "index": 237,
+      "label": "msg_Ev_m02_0120_talk_06_f",
+      "flags": 4,
+      "text": "Ayo masuk ke Wild Zone!{VAR:BE01}\nJangan lupa—kalau Pokémon liar menyerangmu,\nsiap-siap berguling dan hindari serangannya.{VAR:0114:0006}"
+    },
+    {
+      "index": 238,
+      "label": "msg_Ev_m02_0120_talk_06_m",
+      "flags": 4,
+      "text": "Ayo masuk ke Wild Zone!{VAR:BE01}\nJangan lupa—kalau Pokémon liar menyerangmu,\nsiap-siap berguling dan hindari serangannya.{VAR:0114:0005}"
+    },
+    {
+      "index": 239,
+      "label": "msg_db298d93b00c218b4d4e2d8aafa3e2f6",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EF}"
+    },
+    {
+      "index": 240,
+      "label": "msg_Ev_m02_0131_talk_05_f",
+      "flags": 0,
+      "text": "Lihat Pokémon kecil yang muncul dari balik\ntaksi itu? Itu Fletchling—coba kamu{VAR:BE00}\ntangkap dia!{VAR:0114:0006}"
+    },
+    {
+      "index": 241,
+      "label": "msg_Ev_m02_0131_talk_05_m",
+      "flags": 0,
+      "text": "Lihat Pokémon kecil yang muncul dari balik\ntaksi itu? Itu Fletchling—coba kamu{VAR:BE00}\ntangkap dia!{VAR:0114:0005}"
+    },
+    {
+      "index": 242,
+      "label": "msg_Ev_m02_0131_talk_06_f",
+      "flags": 4,
+      "text": "Dia cukup tenang, jadi takkan kabur kalau\ntidak diserang. Pas buat latihan menangkap!{VAR:0114:0006}"
+    },
+    {
+      "index": 243,
+      "label": "msg_Ev_m02_0131_talk_06_m",
+      "flags": 4,
+      "text": "Dia cukup tenang, jadi takkan kabur kalau\ntidak diserang. Pas buat latihan menangkap!{VAR:0114:0005}"
+    },
+    {
+      "index": 244,
+      "label": "msg_Ev_m02_0131_talk_21_f",
+      "flags": 0,
+      "text": "Nih, aku kasih beberapa Poké Ball!{VAR:0114:0006}"
+    },
+    {
+      "index": 245,
+      "label": "msg_Ev_m02_0131_talk_21_m",
+      "flags": 0,
+      "text": "Ini dia—beberapa Poké Ball buatmu!{VAR:0114:0005}"
+    },
+    {
+      "index": 246,
+      "label": "msg_Ev_m02_0131_talk_07_f",
+      "flags": 0,
+      "text": "Tekan dan tahan {ICON:ZR} untuk membidik Poké Ball,\nlalu lepaskan untuk melemparnya.{VAR:0114:0006}"
+    },
+    {
+      "index": 247,
+      "label": "msg_Ev_m02_0131_talk_07_m",
+      "flags": 0,
+      "text": "Tekan dan tahan {ICON:ZR} untuk membidik Poké Ball,\nlalu lepaskan untuk melemparnya.{VAR:0114:0005}"
+    },
+    {
+      "index": 248,
+      "label": "msg_Ev_m02_0131_talk_08_f",
+      "flags": 0,
+      "text": "Kamu juga bisa fokus ke target dengan tekan\ndan tahan {ICON:ZL}. Jadi lebih gampang membidik.{VAR:0114:0006}"
+    },
+    {
+      "index": 249,
+      "label": "msg_Ev_m02_0131_talk_08_m",
+      "flags": 0,
+      "text": "Kamu juga bisa fokus ke target dengan tekan\ndan tahan {ICON:ZL}. Jadi lebih gampang membidik.{VAR:0114:0005}"
+    },
+    {
+      "index": 250,
+      "label": "msg_Ev_m02_0131_talk_09_f",
+      "flags": 0,
+      "text": "Kamu masih harus menangkap Fletchling itu!{VAR:0114:0006}"
+    },
+    {
+      "index": 251,
+      "label": "msg_Ev_m02_0131_talk_09_m",
+      "flags": 0,
+      "text": "Coba tangkap Fletchling itu dulu buat\nawalan!{VAR:0114:0005}"
+    },
+    {
+      "index": 252,
+      "label": "msg_Ev_m02_0131_talk_10_f",
+      "flags": 0,
+      "text": "Mau tangkap Bunnelby itu nggak nih?{VAR:0114:0006}"
+    },
+    {
+      "index": 253,
+      "label": "msg_Ev_m02_0131_talk_10_m",
+      "flags": 0,
+      "text": "Kamu harus tangkap Bunnelby itu!{VAR:0114:0005}"
+    },
+    {
+      "index": 254,
+      "label": "msg_Ev_m02_0131_talk_01_f",
+      "flags": 4,
+      "text": "Kalau ada pertanyaan soal menangkap Pokémon,\nakan aku jelaskan semua yang aku tahu!{VAR:0114:0006}"
+    },
+    {
+      "index": 255,
+      "label": "msg_Ev_m02_0131_talk_01_m",
+      "flags": 4,
+      "text": "Kalau ada pertanyaan soal menangkap Pokémon,\nakan aku jelaskan semua yang aku tahu!{VAR:0114:0005}"
+    },
+    {
+      "index": 256,
+      "label": "msg_Ev_m02_0131_select_01",
+      "flags": 0,
+      "text": "Bagaimana cara melempar Poké Ball?"
+    },
+    {
+      "index": 257,
+      "label": "msg_Ev_m02_0131_select_02",
+      "flags": 4,
+      "text": "Ada tips untuk menangkap?"
+    },
+    {
+      "index": 258,
+      "label": "msg_Ev_m02_0131_select_03",
+      "flags": 4,
+      "text": "Sudah paham, makasih"
+    },
+    {
+      "index": 259,
+      "label": "msg_Ev_m02_0131_talk_02_f",
+      "flags": 0,
+      "text": "Tekan dan tahan {ICON:ZR} untuk membidik Poké Ball!\nLepaskan {ICON:ZR} untuk melemparnya!{VAR:0114:0006}"
+    },
+    {
+      "index": 260,
+      "label": "msg_Ev_m02_0131_talk_02_m",
+      "flags": 0,
+      "text": "Tekan dan tahan {ICON:ZR} untuk membidik Poké Ball!\nLepaskan {ICON:ZR} untuk melemparnya!{VAR:0114:0005}"
+    },
+    {
+      "index": 261,
+      "label": "msg_Ev_m02_0131_talk_03_f",
+      "flags": 0,
+      "text": "Kamu bisa pakai {ICON:ZL} untuk fokus ke target.\nItu bantu banget biar bidikanmu tetap akurat.{VAR:0114:0006}"
+    },
+    {
+      "index": 262,
+      "label": "msg_Ev_m02_0131_talk_03_m",
+      "flags": 0,
+      "text": "Kamu bisa pakai {ICON:ZL} untuk fokus ke target.\nItu bantu banget biar bidikanmu tetap akurat.{VAR:0114:0005}"
+    },
+    {
+      "index": 263,
+      "label": "msg_Ev_m02_0131_talk_04_f",
+      "flags": 0,
+      "text": "Kamu pasti langsung paham begitu mencobanya!{VAR:0114:0006}"
+    },
+    {
+      "index": 264,
+      "label": "msg_Ev_m02_0131_talk_04_m",
+      "flags": 4,
+      "text": "Aku yakin kamu langsung jago begitu dicoba!{VAR:0114:0005}"
+    },
+    {
+      "index": 265,
+      "label": "msg_Ev_m02_0131_talk_20_f",
+      "flags": 0,
+      "text": "Poké Ball kamu habis? Ya sudah, kamu boleh\npakai punyaku lagi.{VAR:BE01}\nTapi fokus sama bidikanmu, ya! Ini aku ambil\ndari stok Poké Ball pribadiku, lho!{VAR:0114:0006}"
+    },
+    {
+      "index": 266,
+      "label": "msg_Ev_m02_0131_talk_20_m",
+      "flags": 0,
+      "text": "Poké Ball kamu habis? Baiklah... Boleh pakai\npunyaku lagi.{VAR:BE01}\nTapi fokus sama bidikanmu, ya! Ini aku ambil\ndari stok Poké Ball pribadiku, lho!{VAR:0114:0005}"
+    },
+    {
+      "index": 267,
+      "label": "msg_Ev_m02_0131_speech_01_f",
+      "flags": 0,
+      "text": "Tahan {ICON:ZR} untuk membidik,\nlalu lepas untuk melempar! {ICON:Text_icon1}{VAR:0114:0006}"
+    },
+    {
+      "index": 268,
+      "label": "msg_Ev_m02_0131_speech_01_m",
+      "flags": 0,
+      "text": "Tahan {ICON:ZR} untuk membidik,\nlalu lepas untuk melempar! {ICON:Text_icon1}{VAR:0114:0005}"
+    },
+    {
+      "index": 269,
+      "label": "msg_231e68486ac615c881af89b55b96cc2d",
+      "flags": 0,
+      "text": "{VAR:BDFF:010D}"
+    },
+    {
+      "index": 270,
+      "label": "msg_Ev_m02_0132_talk_01_f",
+      "flags": 4,
+      "text": "Untuk menangkap Fletchling, kamu cukup lempar\nPoké Ball pakai {ICON:ZR}!{VAR:0114:0006}"
+    },
+    {
+      "index": 271,
+      "label": "msg_Ev_m02_0132_talk_01_m",
+      "flags": 4,
+      "text": "Untuk menangkap Fletchling, kamu cukup lempar\nPoké Ball pakai {ICON:ZR}!{VAR:0114:0005}"
+    },
+    {
+      "index": 272,
+      "label": "msg_65d40a6f3cb4a804ba8f0add5e890072",
+      "flags": 0,
+      "text": "{VAR:BDFF:0110}"
+    },
+    {
+      "index": 273,
+      "label": "msg_Ev_m02_0133_talk_01_f",
+      "flags": 0,
+      "text": "Hampir saja!{VAR:0114:0006}"
+    },
+    {
+      "index": 274,
+      "label": "msg_Ev_m02_0133_talk_01_m",
+      "flags": 0,
+      "text": "Hampir saja!{VAR:0114:0005}"
+    },
+    {
+      "index": 275,
+      "label": "msg_Ev_m02_0133_talk_02_f",
+      "flags": 0,
+      "text": "Seperti yang kamu lihat, kena Poké Ball belum\ntentu langsung tertangkap.{VAR:0114:0006}"
+    },
+    {
+      "index": 276,
+      "label": "msg_Ev_m02_0133_talk_02_m",
+      "flags": 0,
+      "text": "Seperti yang kamu lihat, kena Poké Ball belum\ntentu langsung tertangkap.{VAR:0114:0005}"
+    },
+    {
+      "index": 277,
+      "label": "msg_Ev_m02_0133_talk_03_f",
+      "flags": 0,
+      "text": "Tapi tenang aja! Satu lemparan Poké Ball\nyang pas lagi, pasti langsung dapat!{VAR:0114:0006}"
+    },
+    {
+      "index": 278,
+      "label": "msg_Ev_m02_0133_talk_03_m",
+      "flags": 0,
+      "text": "Tapi tenang aja! Satu lemparan Poké Ball\nyang pas lagi, pasti langsung dapat!{VAR:0114:0005}"
+    },
+    {
+      "index": 279,
+      "label": "msg_2719a858194ced9ebaf5acd4a410e82a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0117}"
+    },
+    {
+      "index": 280,
+      "label": "msg_Ev_m02_0134_talk_01_f",
+      "flags": 0,
+      "text": "Mantap! Fletchling berhasil ditangkap!{VAR:0114:0006}"
+    },
+    {
+      "index": 281,
+      "label": "msg_Ev_m02_0134_talk_01_m",
+      "flags": 0,
+      "text": "Selamat! Kamu berhasil menangkap Fletchling!{VAR:0114:0005}"
+    },
+    {
+      "index": 282,
+      "label": "msg_Ev_m02_0134_talk_02_f",
+      "flags": 0,
+      "text": "Pokémon yang kamu tangkap akan masuk tim dan\nbertarung bersamamu!{VAR:0114:0006}"
+    },
+    {
+      "index": 283,
+      "label": "msg_Ev_m02_0134_talk_02_m",
+      "flags": 0,
+      "text": "Pokémon yang kamu tangkap akan masuk tim dan\nbertarung bersamamu!{VAR:0114:0005}"
+    },
+    {
+      "index": 284,
+      "label": "msg_Ev_m02_0134_talk_03_f",
+      "flags": 0,
+      "text": "Mengumpulkan lebih banyak Pokémon untuk\nbertarung bakal bikin kamu jadi Trainer hebat!{VAR:0114:0006}"
+    },
+    {
+      "index": 285,
+      "label": "msg_Ev_m02_0134_talk_03_m",
+      "flags": 0,
+      "text": "Mengumpulkan lebih banyak Pokémon untuk\nbertarung bakal bikin kamu jadi Trainer\nyang lebih hebat!{VAR:0114:0005}"
+    },
+    {
+      "index": 286,
+      "label": "msg_Ev_m02_0134_talk_04_f",
+      "flags": 4,
+      "text": "Kayaknya kamu udah siap buat tantangan\nyang lebih seru.{VAR:0114:0006}"
+    },
+    {
+      "index": 287,
+      "label": "msg_Ev_m02_0134_talk_04_m",
+      "flags": 0,
+      "text": "Berikutnya, coba lihat apakah kamu sanggup\nmenghadapi Pokémon yang lebih kuat.{VAR:0114:0005}"
+    },
+    {
+      "index": 288,
+      "label": "msg_Ev_m02_0134_talk_05_f",
+      "flags": 0,
+      "text": "Pokémon itu namanya Bunnelby.{VAR:0114:0006}"
+    },
+    {
+      "index": 289,
+      "label": "msg_Ev_m02_0134_talk_05_m",
+      "flags": 0,
+      "text": "Pokémon itu namanya Bunnelby.{VAR:0114:0005}"
+    },
+    {
+      "index": 290,
+      "label": "msg_Ev_m02_0134_talk_06_f",
+      "flags": 4,
+      "text": "Dia lebih agresif, jadi kalau melihatmu,\ndia bakal langsung menyerang.{VAR:0114:0006}"
+    },
+    {
+      "index": 291,
+      "label": "msg_Ev_m02_0134_talk_06_m",
+      "flags": 4,
+      "text": "Dia lebih agresif, jadi kalau melihatmu,\ndia bakal langsung menyerang.{VAR:0114:0005}"
+    },
+    {
+      "index": 292,
+      "label": "msg_Ev_m02_0134_talk_08_f",
+      "flags": 0,
+      "text": "Tapi tenang aja—kamu tinggal suruh Pokémon\nandalanmu serang dia dan kurangi HP-nya!{VAR:0114:0006}"
+    },
+    {
+      "index": 293,
+      "label": "msg_Ev_m02_0134_talk_08_m",
+      "flags": 0,
+      "text": "Tapi tenang aja—kamu tinggal suruh Pokémon\nandalanmu serang dia dan kurangi HP-nya!{VAR:0114:0005}"
+    },
+    {
+      "index": 294,
+      "label": "msg_Ev_m02_0134_talk_12_f",
+      "flags": 0,
+      "text": "Langkah awal buat menangkap Pokémon agresif\nadalah mengirim keluar Pokémon partnermu!{VAR:0114:0006}"
+    },
+    {
+      "index": 295,
+      "label": "msg_Ev_m02_0134_talk_12_m",
+      "flags": 0,
+      "text": "Kamu harus panggil Pokémon partnermu supaya\nbisa menangkap Bunnelby liar ini!{VAR:0114:0005}"
+    },
+    {
+      "index": 296,
+      "label": "msg_Ev_m02_0134_talk_11_f",
+      "flags": 0,
+      "text": "Bunnelby itu masih harus ditangkap, lho!{VAR:0114:0006}"
+    },
+    {
+      "index": 297,
+      "label": "msg_Ev_m02_0134_talk_11_m",
+      "flags": 0,
+      "text": "Bunnelby itu masih harus ditangkap, lho!{VAR:0114:0005}"
+    },
+    {
+      "index": 298,
+      "label": "msg_47b39fbd76c1ed4f41f48d2c0f474709",
+      "flags": 0,
+      "text": "{VAR:BDFF:012A}"
+    },
+    {
+      "index": 299,
+      "label": "msg_Ev_m02_0135_talk_01_f",
+      "flags": 4,
+      "text": "Tekan dan tahan {ICON:ZL} untuk fokus agar\nterlihat Move yang bisa dipakai Pokémonmu.{VAR:0114:0006}"
+    },
+    {
+      "index": 300,
+      "label": "msg_Ev_m02_0135_talk_01_m",
+      "flags": 4,
+      "text": "Tekan dan tahan {ICON:ZL} untuk fokus agar\nterlihat Move yang bisa dipakai Pokémonmu.{VAR:0114:0005}"
+    },
+    {
+      "index": 301,
+      "label": "msg_Ev_m02_0135_talk_02_f",
+      "flags": 0,
+      "text": "Kurangi HP-nya dulu untuk menangkap Pokémon!\nKamu tetap dapat peluang tangkap\nmeski dia pingsan!{VAR:0114:0006}"
+    },
+    {
+      "index": 302,
+      "label": "msg_Ev_m02_0135_talk_02_m",
+      "flags": 0,
+      "text": "Kurangi HP-nya dulu untuk menangkap Pokémon!\nKamu tetap dapat peluang tangkap\nmeski dia pingsan!{VAR:0114:0005}"
+    },
+    {
+      "index": 303,
+      "label": "msg_b8da92f5b338b4f70cac4e74b542e61a",
+      "flags": 0,
+      "text": "{VAR:BDFF:012F}"
+    },
+    {
+      "index": 304,
+      "label": "msg_Ev_m02_0136_talk_01_f",
+      "flags": 0,
+      "text": "Sekarang peluang tangkapnya! Cepat tangkap!{VAR:0114:0006}"
+    },
+    {
+      "index": 305,
+      "label": "msg_Ev_m02_0136_talk_01_m",
+      "flags": 0,
+      "text": "Sekarang peluang tangkapnya! Tangkap, cepat!{VAR:0114:0005}"
+    },
+    {
+      "index": 306,
+      "label": "msg_Ev_m02_0136_talk_02_f",
+      "flags": 4,
+      "text": "Tekan {ICON:ZR} untuk lempar Poké Ball sebelum\npeluang tangkapnya berakhir!{VAR:0114:0006}"
+    },
+    {
+      "index": 307,
+      "label": "msg_Ev_m02_0136_talk_02_m",
+      "flags": 4,
+      "text": "Tekan {ICON:ZR} untuk lempar Poké Ball sebelum\npeluang tangkapnya berakhir!{VAR:0114:0005}"
+    },
+    {
+      "index": 308,
+      "label": "msg_d9eb61785f972df307d9ecab080fcd0c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0134}"
+    },
+    {
+      "index": 309,
+      "label": "msg_Ev_m02_0136a_talk_10_f",
+      "flags": 0,
+      "text": "Kamu harus tahan {ICON:ZL} buat fokus ke Pokémon\nliar dan perintahkan partnermu pakai Move!{VAR:BE01}\nTetap fokus biar timmu nggak pingsan!{VAR:0114:0006}"
+    },
+    {
+      "index": 310,
+      "label": "msg_Ev_m02_0136a_talk_10_m",
+      "flags": 0,
+      "text": "Kamu harus tahan {ICON:ZL} buat fokus ke Pokémon\nliar dan perintahkan partnermu pakai Move!{VAR:BE01}\nTetap waspada biar timmu nggak pingsan!{VAR:0114:0005}"
+    },
+    {
+      "index": 311,
+      "label": "msg_Ev_m02_0136a_talk_20_f",
+      "flags": 0,
+      "text": "Ya... Pokémon liar juga bakal menyerang kita,\npara Trainer. Kirim Pokémonmu dan lawan!{VAR:0114:0006}"
+    },
+    {
+      "index": 312,
+      "label": "msg_Ev_m02_0136a_talk_20_m",
+      "flags": 0,
+      "text": "Ya... Pokémon liar juga bakal menyerang kita,\npara Trainer. Kirim Pokémonmu dan lawan!{VAR:0114:0005}"
+    },
+    {
+      "index": 313,
+      "label": "msg_3f8151bbeff32e2715297b9b44fa5e22",
+      "flags": 0,
+      "text": "{VAR:BDFF:0139}"
+    },
+    {
+      "index": 314,
+      "label": "msg_Ev_m02_0137_talk_01_f",
+      "flags": 0,
+      "text": "Keren, kamu udah jago!{VAR:0114:0006}"
+    },
+    {
+      "index": 315,
+      "label": "msg_Ev_m02_0137_talk_01_m",
+      "flags": 0,
+      "text": "Kereeen!{VAR:0114:0005}"
+    },
+    {
+      "index": 316,
+      "label": "msg_Ev_m02_0137_talk_02_f",
+      "flags": 0,
+      "text": "Nah, begitulah cara menangkap Pokémon liar!{VAR:0114:0006}"
+    },
+    {
+      "index": 317,
+      "label": "msg_Ev_m02_0137_talk_02_m",
+      "flags": 0,
+      "text": "Nah, begitulah cara menangkap Pokémon liar!{VAR:0114:0005}"
+    },
+    {
+      "index": 318,
+      "label": "msg_Ev_m02_0137_talk_10_f",
+      "flags": 4,
+      "text": "Satu lagi—{VAR:FF00:0006}merunduk{VAR:FF00:0000} sangat membantu\nsaat kamu mau mengendap dan menangkap Pokémon.{VAR:BE01}\nPokémon bakal lebih susah melihatmu kalau\nkamu merunduk di balik rumput tinggi!{VAR:0114:0006}"
+    },
+    {
+      "index": 319,
+      "label": "msg_Ev_m02_0137_talk_10_m",
+      "flags": 4,
+      "text": "Satu lagi—{VAR:FF00:0006}merunduk{VAR:FF00:0000} sangat membantu\nsaat kamu mau mengendap dan menangkap Pokémon.{VAR:BE01}\nPokémon bakal lebih susah melihatmu kalau\nkamu merunduk di balik rumput tinggi!{VAR:0114:0005}"
+    },
+    {
+      "index": 320,
+      "label": "msg_Ev_m02_0137_talk_11_f",
+      "flags": 0,
+      "text": "Kamu pasti nggak sabar pakai lebih banyak\nPoké Ball buat tangkap Pokémon, kan? Nih!{VAR:0114:0006}"
+    },
+    {
+      "index": 321,
+      "label": "msg_Ev_m02_0137_talk_11_m",
+      "flags": 0,
+      "text": "Kamu udah nggak sabar mau lempar lebih banyak\nPoké Ball, kan? Nih, buat kamu!{VAR:0114:0005}"
+    },
+    {
+      "index": 322,
+      "label": "msg_Ev_m02_0137_talk_12_f",
+      "flags": 4,
+      "text": "Kalau sampai kehabisan, kamu bisa beli lagi\ndi Pokémon Center!{VAR:0114:0006}"
+    },
+    {
+      "index": 323,
+      "label": "msg_Ev_m02_0137_talk_12_m",
+      "flags": 4,
+      "text": "Kalau butuh lagi, kamu bisa beli di Pokémon\nCenter.{VAR:0114:0005}"
+    },
+    {
+      "index": 324,
+      "label": "msg_Ev_m02_0137_talk_05_f",
+      "flags": 0,
+      "text": "Kamu cuma butuh lima spesies Pokémon buat\ndapat hadiahnya, kan? Ayo tangkap dan pergi{VAR:BE00}\nke lab riset itu!{VAR:0114:0006}"
+    },
+    {
+      "index": 325,
+      "label": "msg_Ev_m02_0137_talk_05_m",
+      "flags": 0,
+      "text": "Kamu cuma butuh lima spesies Pokémon buat\ndapat hadiahnya, kan? Ayo tangkap dan pergi{VAR:BE00}\nke lab riset itu!{VAR:0114:0005}"
+    },
+    {
+      "index": 326,
+      "label": "msg_Ev_m02_0139_speech_01_f",
+      "flags": 4,
+      "text": "Gunakan Move Pokémonmu\nuntuk melemahkan Bunnelby! {ICON:Text_icon1}{VAR:0114:0006}"
+    },
+    {
+      "index": 327,
+      "label": "msg_Ev_m02_0139_speech_01_m",
+      "flags": 4,
+      "text": "Gunakan Move Pokémonmu\nuntuk melemahkan Bunnelby! {ICON:Text_icon1}{VAR:0114:0005}"
+    },
+    {
+      "index": 328,
+      "label": "msg_Ev_m02_0138_speech_01_f",
+      "flags": 0,
+      "text": "Lempar Poké Ball saat\npeluang tangkap muncul!{VAR:0114:0006}"
+    },
+    {
+      "index": 329,
+      "label": "msg_Ev_m02_0138_speech_01_m",
+      "flags": 0,
+      "text": "Lempar Poké Ball saat\npeluang tangkap muncul!{VAR:0114:0005}"
+    },
+    {
+      "index": 330,
+      "label": "msg_d7ef4253e5f38db168ec744de4e109a4",
+      "flags": 0,
+      "text": "{VAR:BDFF:014A}"
+    },
+    {
+      "index": 331,
+      "label": "msg_Ev_m02_0139_talk_01_f",
+      "flags": 0,
+      "text": "Peluang tangkapnya nggak lama, lho!{VAR:0114:0006}"
+    },
+    {
+      "index": 332,
+      "label": "msg_Ev_m02_0139_talk_01_m",
+      "flags": 0,
+      "text": "Peluang tangkapnya nggak bertahan selamanya!{VAR:0114:0005}"
+    },
+    {
+      "index": 333,
+      "label": "msg_Ev_m02_0139_talk_02_f",
+      "flags": 0,
+      "text": "Begitu muncul, langsung lempar Poké Ball-mu!{VAR:0114:0006}"
+    },
+    {
+      "index": 334,
+      "label": "msg_Ev_m02_0139_talk_02_m",
+      "flags": 0,
+      "text": "Begitu muncul, langsung lempar Poké Ball-mu!{VAR:0114:0005}"
+    },
+    {
+      "index": 335,
+      "label": "msg_Ev_m02_0139_talk_03_f",
+      "flags": 0,
+      "text": "Lihat, ada Bunnelby lagi! Pasti kena kali ini!{VAR:0114:0006}"
+    },
+    {
+      "index": 336,
+      "label": "msg_Ev_m02_0139_talk_03_m",
+      "flags": 0,
+      "text": "Ini ada Bunnelby lagi. Pasti kena kali ini!{VAR:0114:0005}"
+    },
+    {
+      "index": 337,
+      "label": "msg_5eb12c3c27564e06ac5a70c9e90ce1d2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0151}"
+    },
+    {
+      "index": 338,
+      "label": "msg_Ev_m02_0140_talk_01_f",
+      "flags": 0,
+      "text": "Gimana kabarnya? Udah dapat lima spesies\nPokémon?{VAR:0114:0006}"
+    },
+    {
+      "index": 339,
+      "label": "msg_Ev_m02_0140_talk_01_m",
+      "flags": 0,
+      "text": "Kamu udah berhasil menangkap lima spesies\nPokémon?{VAR:0114:0005}"
+    },
+    {
+      "index": 340,
+      "label": "msg_Ev_m02_0140_talk_02_f",
+      "flags": 4,
+      "text": "Kalau kehabisan Poké Ball, mampir aja ke\nPokémon Center buat beli stok lagi!{VAR:BE01}\nTerus kalau kehabisan uang buat beli...\njual aja Tiny Mushroom atau barang lain!{VAR:0114:0006}"
+    },
+    {
+      "index": 341,
+      "label": "msg_Ev_m02_0140_talk_02_m",
+      "flags": 4,
+      "text": "Kalau kehabisan Poké Ball, mampir aja ke\nPokémon Center buat beli stok lagi!{VAR:BE01}\nTerus kalau kehabisan uang buat beli...\njual aja Tiny Mushroom atau barang lain!{VAR:0114:0005}"
+    },
+    {
+      "index": 342,
+      "label": "msg_Ev_m02_0140_talk_03_f",
+      "flags": 0,
+      "text": "Udah, ya?! Keren! Sekarang tinggal masuk ke\nlab dan ambil hadiahnya!{VAR:0114:0006}"
+    },
+    {
+      "index": 343,
+      "label": "msg_Ev_m02_0140_talk_03_m",
+      "flags": 0,
+      "text": "Udah, ya?! Keren! Sekarang tinggal masuk ke\nlab dan ambil hadiahnya!{VAR:0114:0005}"
+    },
+    {
+      "index": 344,
+      "label": "msg_Ev_m02_0140_talk_04_f",
+      "flags": 4,
+      "text": "Aku ada urusan lain dulu, jadi nanti aku\nmenyusul, ya!{VAR:0114:0006}"
+    },
+    {
+      "index": 345,
+      "label": "msg_Ev_m02_0140_talk_04_m",
+      "flags": 4,
+      "text": "Aku ada urusan lain dulu, jadi nanti aku\nmenyusul, ya!{VAR:0114:0005}"
+    },
+    {
+      "index": 346,
+      "label": "msg_Ev_m02_0140_talk_06_f",
+      "flags": 4,
+      "text": "Nanti aku kabari kalau ada apa-apa.{VAR:0114:0006}"
+    },
+    {
+      "index": 347,
+      "label": "msg_Ev_m02_0140_talk_06_m",
+      "flags": 4,
+      "text": "Nanti aku kabari kalau ada apa-apa.{VAR:0114:0005}"
+    },
+    {
+      "index": 348,
+      "label": "msg_Ev_m02_0140_talk_07_f",
+      "flags": 0,
+      "text": "Move Pokémon nggak cuma buat bertarung—ada\njuga yang bisa menghancurkan batu besar!{VAR:0114:0006}"
+    },
+    {
+      "index": 349,
+      "label": "msg_Ev_m02_0140_talk_07_m",
+      "flags": 0,
+      "text": "Move Pokémon nggak cuma buat bertarung—ada\njuga yang bisa menghancurkan batu besar!{VAR:0114:0005}"
+    },
+    {
+      "index": 350,
+      "label": "msg_2dc21e59ec51272ef7dbf72516c88d86",
+      "flags": 0,
+      "text": "{VAR:BDFF:015E}"
+    },
+    {
+      "index": 351,
+      "label": "msg_main_021110_000_talk_08_f",
+      "flags": 0,
+      "text": "Bukannya kamu lagi mau tangkap lima spesies\nPokémon buat hadiah itu? Mau ke mana?{VAR:BE01}\nKalau kehabisan Poké Ball, mampir aja ke\nPokémon Center buat beli stok lagi!{VAR:BE01}\nTerus kalau kehabisan uang buat beli...\njual aja Tiny Mushroom atau barang lain!{VAR:0114:0006}"
+    },
+    {
+      "index": 352,
+      "label": "msg_main_021110_000_talk_08_m",
+      "flags": 0,
+      "text": "Kamu lagi mau tangkap lima spesies Pokémon\nbuat hadiah itu, kan? Jadi mau ke mana?{VAR:BE01}\nKalau kehabisan Poké Ball, mampir aja ke\nPokémon Center buat beli stok lagi!{VAR:BE01}\nTerus kalau kehabisan uang buat beli...\njual aja Tiny Mushroom atau barang lain!{VAR:0114:0005}"
+    },
+    {
+      "index": 353,
+      "label": "msg_f0593f1a219728da1eb20b3dd822acd8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0161}"
+    },
+    {
+      "index": 354,
+      "label": "msg_Ev_m02_1020_talk_01",
+      "flags": 0,
+      "text": "Selamat datang di Pokémon Research Lab."
+    },
+    {
+      "index": 355,
+      "label": "msg_Ev_m02_1020_talk_02",
+      "flags": 4,
+      "text": "Sepertinya kamu datang untuk hadiah\npendaftaran Pokédex, ya?"
+    },
+    {
+      "index": 356,
+      "label": "msg_Ev_m02_1020_talk_03",
+      "flags": 0,
+      "text": "Kamu sudah menyelesaikan tantangan lima\nPokémon? Kerja bagus!{VAR:BE01}\nSilakan naik ke lantai tiga. Pejabat\ndirektur kami akan memberikan hadiahmu!"
+    },
+    {
+      "index": 357,
+      "label": "msg_0f25f3aa940072536b414b608c805618",
+      "flags": 0,
+      "text": "{VAR:BDFF:0165}"
+    },
+    {
+      "index": 358,
+      "label": "msg_main_020800_000_talk_05",
+      "flags": 4,
+      "text": "Permisi. Apakah kamu datang untuk hadiah\nPokédex? Aku bisa bantu di meja depan ini."
+    },
+    {
+      "index": 359,
+      "label": "msg_main_020800_000_talk_04",
+      "flags": 0,
+      "text": "Terima kasih sudah datang ke Pokémon\nResearch Lab.{VAR:BE01}\nPejabat direktur kami sedang mencari asisten\nriset, lho."
+    },
+    {
+      "index": 360,
+      "label": "msg_1b32d45d65da755bbddf1654f19e9ad6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0168}"
+    },
+    {
+      "index": 361,
+      "label": "msg_Ev_m02_1030_talk_01",
+      "flags": 0,
+      "text": "Dasar DUNGU picik!"
+    },
+    {
+      "index": 362,
+      "label": "msg_Ev_m02_1030_talk_02",
+      "flags": 0,
+      "text": "Wali kota bodoh itu malah mengucurkan LEBIH\nBANYAK dana untuk rencana pembangunan ulang\nkota yang konyol ini?!"
+    },
+    {
+      "index": 363,
+      "label": "msg_Ev_m02_1030_talk_03",
+      "flags": 0,
+      "text": "Oke, bagus sih—makin banyak Pokémon! Aku suka!\nTapi nggak bisa asal lempar mereka ke\nWild Zone lalu selesai!"
+    },
+    {
+      "index": 364,
+      "label": "msg_Ev_m02_1030_talk_04",
+      "flags": 0,
+      "text": "Tidak, harus ada ilmuwan yang MENYURVEI dan\nMENELITI semuanya untuk memastikan aman!{VAR:BE01}\nTapi siapa yang sanggup mengejar kerjanya\nkalau Wild Zone terus ditambah tiap saat?!"
+    },
+    {
+      "index": 365,
+      "label": "msg_121b42e9dd3defb93a8720aa349898c0",
+      "flags": 0,
+      "text": "{VAR:BDFF:016D}"
+    },
+    {
+      "index": 366,
+      "label": "msg_Ev_m02_1040_talk_01",
+      "flags": 4,
+      "text": "Oh, oh, oh? Sepertinya ada tamu.{VAR:BE01}\nKamu datang sendirian?"
+    },
+    {
+      "index": 367,
+      "label": "msg_Ev_m02_1040_select_01",
+      "flags": 0,
+      "text": "Ya, aku sendiri saja"
+    },
+    {
+      "index": 368,
+      "label": "msg_Ev_m02_1040_select_02",
+      "flags": 0,
+      "text": "Tidak, aku nggak sendirian"
+    },
+    {
+      "index": 369,
+      "label": "msg_Ev_m02_1040_talk_06",
+      "flags": 4,
+      "text": "Oooh, kejamnya! Pokémonmu bahkan nggak\nkamu anggap?"
+    },
+    {
+      "index": 370,
+      "label": "msg_Ev_m02_1040_talk_07",
+      "flags": 0,
+      "text": "Tentu saja tidak! Kamu kan bersama\nPokémonmu, ya?"
+    },
+    {
+      "index": 371,
+      "label": "msg_Ev_m02_1040_talk_02",
+      "flags": 4,
+      "text": "Aku pejabat direktur di sini. Panggil saja\nMable.{VAR:0114:0007}"
+    },
+    {
+      "index": 372,
+      "label": "msg_Ev_m02_1040_talk_03",
+      "flags": 4,
+      "text": "Dan kalau kamu jauh-jauh ke sini menemuiku...\nberarti kamu datang untuk hadiahnya, ya?{VAR:BE01}\nTentu saja itu alasannya. Jadi, mari kita\nlihat apa yang sudah kamu capai!{VAR:0114:0007}"
+    },
+    {
+      "index": 373,
+      "label": "msg_Ev_m02_1040_talk_04",
+      "flags": 0,
+      "text": "Sejauh ini, kamu sudah menangkap...{VAR:0114:0007}"
+    },
+    {
+      "index": 374,
+      "label": "msg_Ev_m02_1040_talk_05",
+      "flags": 4,
+      "text": "Oooh, sampai {VAR:0202:0002} spesies! Lihat itu!{VAR:0114:0007}"
+    },
+    {
+      "index": 375,
+      "label": "msg_Ev_m02_1040_talk_21",
+      "flags": 4,
+      "text": "Aku memang berharap orang sepertimu muncul.{VAR:0114:0007}"
+    },
+    {
+      "index": 376,
+      "label": "msg_Ev_m02_1040_select_05",
+      "flags": 0,
+      "text": "Orang sepertiku?"
+    },
+    {
+      "index": 377,
+      "label": "msg_Ev_m02_1040_select_06",
+      "flags": 0,
+      "text": "Maksudnya gimana?"
+    },
+    {
+      "index": 378,
+      "label": "msg_Ev_m02_1040_talk_22",
+      "flags": 4,
+      "text": "Oh, kamu mau tahu, ya? Kalau begitu akan\nkujelaskan semua kekacauan ini.{VAR:0114:0007}"
+    },
+    {
+      "index": 379,
+      "label": "msg_Ev_m02_1040_talk_23",
+      "flags": 0,
+      "text": "Begini, entah kenapa, belakangan ini banyak\nPokémon liar berdatangan ke Lumiose City.{VAR:BE01}\nItulah sebabnya semua Wild Zone ini\ndibangun—supaya mereka bisa hidup aman\ndi kota.{VAR:0114:0007}"
+    },
+    {
+      "index": 380,
+      "label": "msg_Ev_m02_1040_talk_24",
+      "flags": 0,
+      "text": "Tapi aku kewalahan menanganinya—aku bahkan\ntidak tahu spesies apa saja yang sedang\nmeningkat jumlahnya belakangan ini.{VAR:0114:0007}"
+    },
+    {
+      "index": 381,
+      "label": "msg_Ev_m02_1040_talk_25",
+      "flags": 0,
+      "text": "Tapi sekarang kamu muncul!{VAR:0114:0007}"
+    },
+    {
+      "index": 382,
+      "label": "msg_Ev_m02_1040_talk_26",
+      "flags": 0,
+      "text": "Kamu punya kemampuan untuk menyelesaikan\ntantangan kami! Karena kamu jelas punya rasa\ningin tahu soal Pokémon!{VAR:0114:0007}"
+    },
+    {
+      "index": 383,
+      "label": "msg_Ev_m02_1040_talk_27",
+      "flags": 0,
+      "text": "Kamu tipe orang yang kami butuhkan untuk\nmembantu pekerjaan survei kami!{VAR:0114:0007}"
+    },
+    {
+      "index": 384,
+      "label": "msg_Ev_m02_1040_talk_28",
+      "flags": 4,
+      "text": "Dan kamu PASTI mau membantu. Benar, kan?{VAR:0114:0007}"
+    },
+    {
+      "index": 385,
+      "label": "msg_Ev_m02_1040_select_07",
+      "flags": 4,
+      "text": "Kayaknya sih..."
+    },
+    {
+      "index": 386,
+      "label": "msg_Ev_m02_1040_select_08",
+      "flags": 4,
+      "text": "Eh... iya?"
+    },
+    {
+      "index": 387,
+      "label": "msg_Ev_m02_1040_talk_29",
+      "flags": 0,
+      "text": "Baik sekali kamu! Entah kenapa aku sudah\nyakin kamu bakal setuju.{VAR:0114:0007}"
+    },
+    {
+      "index": 388,
+      "label": "msg_Ev_m02_1040_talk_30",
+      "flags": 0,
+      "text": "Karena namaku Mable, kita sebut saja ini\n{VAR:FF00:0006}Riset Mable{VAR:FF00:0000}, hm?{VAR:0114:0007}"
+    },
+    {
+      "index": 389,
+      "label": "msg_Ev_m02_1040_talk_31",
+      "flags": 4,
+      "text": "Mulai sekarang, aku bakal kirim berbagai macam\npermintaan riset ke kamu. Paham? Bagus!{VAR:0114:0007}"
+    },
+    {
+      "index": 390,
+      "label": "msg_Ev_m02_1040_talk_32",
+      "flags": 4,
+      "text": "Sebenarnya, sudah ada beberapa hal yang mau\nkuminta kamu cek. Nanti kukirim detailnya.{VAR:0114:0007}"
+    },
+    {
+      "index": 391,
+      "label": "msg_Ev_m02_1040_talk_33",
+      "flags": 0,
+      "text": "Kamu menerima permintaan riset baru dari Mable!"
+    },
+    {
+      "index": 392,
+      "label": "msg_Ev_m02_1040_talk_34",
+      "flags": 0,
+      "text": "Karena sekarang kita kerja bareng, kayaknya\naku boleh jujur soal promo ini—aku cuma ngarang{VAR:BE00}\nbiar orang-orang mau bantu kerjaan risetku.{VAR:0114:0007}"
+    },
+    {
+      "index": 393,
+      "label": "msg_Ev_m02_1040_talk_35",
+      "flags": 0,
+      "text": "Kerjain tugasnya bikin kamu dapat poin riset—\nnah lihat tuh, kamu sudah punya sedikit!{VAR:0114:0007}"
+    },
+    {
+      "index": 394,
+      "label": "msg_Ev_m02_1040_talk_36",
+      "flags": 4,
+      "text": "Malah poinmu sudah cukup buat naik dari peneliti\nlevel satu ke level dua! Hari yang bersejarah!{VAR:0114:0007}"
+    },
+    {
+      "index": 395,
+      "label": "msg_Ev_m02_1040_talk_37",
+      "flags": 4,
+      "text": "Sebagai hadiah karena level risetmu naik,\nkamu tetap dapat hadiah keren kok!{VAR:0114:0007}"
+    },
+    {
+      "index": 396,
+      "label": "msg_Ev_m02_1040_talk_38",
+      "flags": 0,
+      "text": "Tekan {ICON:Sp_1} untuk buka menu utama, lalu cek\n“Riset Mable” untuk klaim hadiahmu dariku.{VAR:0114:0007}"
+    },
+    {
+      "index": 397,
+      "label": "msg_Ev_m02_1040_talk_39",
+      "flags": 0,
+      "text": "Hei, kita belum selesai. Masih ada lagi yang\nharus kujelaskan soal pekerjaan riset ini.{VAR:0114:0007}"
+    },
+    {
+      "index": 398,
+      "label": "msg_ce42c17d7c3c843774facf66d49d306b",
+      "flags": 0,
+      "text": "{VAR:BDFF:018E}"
+    },
+    {
+      "index": 399,
+      "label": "msg_Ev_m02_1045_talk_01",
+      "flags": 0,
+      "text": "Selesaikan lebih banyak tugas dariku, dan kamu\nbisa terus menaikkan level risetmu...{VAR:0114:0007}"
+    },
+    {
+      "index": 400,
+      "label": "msg_Ev_m02_1045_talk_02",
+      "flags": 4,
+      "text": "dan dapat hadiah yang leeeebih kece lagi!{VAR:0114:0007}"
+    },
+    {
+      "index": 401,
+      "label": "msg_Ev_m02_1045_talk_03",
+      "flags": 0,
+      "text": "Risetku maju, kamu makin paham soal Pokémon—\nkita berdua sama-sama untung!{VAR:0114:0007}"
+    },
+    {
+      "index": 402,
+      "label": "msg_Ev_m02_1045_talk_04",
+      "flags": 4,
+      "text": "Lalu {VAR:FF00:0006}TM{VAR:FF00:0000} yang baru kukasih tadi? Kamu bisa\npakai itu buat langsung ajari Pokémon move-nya!{VAR:BE01}\nTM juga bisa dipakai berkali-kali ke sebanyak\nmungkin Pokémon sesukamu. Baik kan aku?{VAR:0114:0007}"
+    },
+    {
+      "index": 403,
+      "label": "msg_Ev_m02_1045_talk_05",
+      "flags": 0,
+      "text": "Walau tentu saja, tidak semua Pokémon bisa\nmempelajari setiap move yang ada.{VAR:0114:0007}"
+    },
+    {
+      "index": 404,
+      "label": "msg_Ev_m02_1045_talk_06",
+      "flags": 4,
+      "text": "Pokoknya, semangat! Ayo keluar dan pelajari\nsemua tentang tetangga Pokémon baru kita!{VAR:0114:0007}"
+    },
+    {
+      "index": 405,
+      "label": "msg_4136e9271d339574cf61acfc0f1ccb77",
+      "flags": 0,
+      "text": "{VAR:BDFF:0195}"
+    },
+    {
+      "index": 406,
+      "label": "msg_Ev_m02_1050_talk_01",
+      "flags": 0,
+      "text": "Hm. Jaket berlogo Team MZ..."
+    },
+    {
+      "index": 407,
+      "label": "msg_Ev_m02_1050_talk_02",
+      "flags": 0,
+      "text": "Apakah kamu {VAR:0100:0000}?"
+    },
+    {
+      "index": 408,
+      "label": "msg_Ev_m02_1050_select_01",
+      "flags": 0,
+      "text": "Iya, benar"
+    },
+    {
+      "index": 409,
+      "label": "msg_Ev_m02_1050_select_02",
+      "flags": 0,
+      "text": "Kok bisa tahu?"
+    },
+    {
+      "index": 410,
+      "label": "msg_Ev_m02_1050_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Hmm. Jadi kamu anggota baru yang bikin\n{VAR:018B:0001} senang sekali bisa bergabung."
+    },
+    {
+      "index": 411,
+      "label": "msg_Ev_m02_1050_talk_04",
+      "flags": 4,
+      "text": "Aku mengenalimu dari jaket itu—aku yang\nmenyulam logo itu di sana."
+    },
+    {
+      "index": 412,
+      "label": "msg_Ev_m02_1050_talk_05",
+      "flags": 0,
+      "text": "Namaku Naveen. Aku juga anggota Team MZ.\nJadi kita rekan setim, kurasa.{VAR:0114:000B}"
+    },
+    {
+      "index": 413,
+      "label": "msg_Ev_m02_1050_talk_06",
+      "flags": 4,
+      "text": "Kulihat kamu ada urusan di lab. Lagi bantu\nriset Mable, ya?{VAR:0114:000B}"
+    },
+    {
+      "index": 414,
+      "label": "msg_Ev_m02_1050_talk_07",
+      "flags": 4,
+      "text": "Heran dia bisa dapat orang yang mau bantu.\nTapi kurasa itu lumayan menguntungkan buatmu.{VAR:0114:000B}"
+    },
+    {
+      "index": 415,
+      "label": "msg_Ev_m02_1050_talk_08",
+      "flags": 4,
+      "text": "Lagi pula, kamu bakal lebih unggul di Z-A Royale\nkalau Pokémon-mu menguasai beragam move.{VAR:0114:000B}"
+    },
+    {
+      "index": 416,
+      "label": "msg_Ev_m02_1050_talk_09",
+      "flags": 0,
+      "text": "TM yang kamu dapat sebagai hadiah membantu\nriset Mable bakal berguna banget untuk itu.{VAR:0114:000B}"
+    },
+    {
+      "index": 417,
+      "label": "msg_Ev_m02_1050_talk_15",
+      "flags": 0,
+      "text": "Nah, soal penampilanmu... Masih kurang sesuatu.{VAR:0114:000B}"
+    },
+    {
+      "index": 418,
+      "label": "msg_Ev_m02_1050_talk_13",
+      "flags": 0,
+      "text": "Bagaimana menurutmu soal topi ini?{VAR:0114:000B}"
+    },
+    {
+      "index": 419,
+      "label": "msg_Ev_m02_1050_talk_16",
+      "flags": 0,
+      "text": "Kamu mendapatkan Striped Trilby!"
+    },
+    {
+      "index": 420,
+      "label": "msg_Ev_m02_1050_talk_14",
+      "flags": 0,
+      "text": "Tak usah berterima kasih. Itu bukan ukuranku.{VAR:0114:000B}"
+    },
+    {
+      "index": 421,
+      "label": "msg_Ev_m02_1050_talk_10",
+      "flags": 4,
+      "text": "Oh, kalau jaket itu bukan gayamu, ganti saja\ndengan baju lain kapan pun kamu mau.{VAR:0114:000B}"
+    },
+    {
+      "index": 422,
+      "label": "msg_Ev_m02_1050_talk_11",
+      "flags": 4,
+      "text": "Kalau begitu, aku harus pergi. Sampai nanti.{VAR:0114:000B}"
+    },
+    {
+      "index": 423,
+      "label": "msg_Ev_m02_1050_talk_12_f",
+      "flags": 0,
+      "text": "Hei hei—kamu sudah dapat hadiahmu?{VAR:0114:0006}"
+    },
+    {
+      "index": 424,
+      "label": "msg_Ev_m02_1050_talk_12_m",
+      "flags": 0,
+      "text": "Hei hei—kamu sudah dapat hadiahmu?{VAR:0114:0005}"
+    },
+    {
+      "index": 425,
+      "label": "msg_Ev_m02_1050_select_03",
+      "flags": 0,
+      "text": "Sudah dong!"
+    },
+    {
+      "index": 426,
+      "label": "msg_Ev_m02_1050_select_04",
+      "flags": 4,
+      "text": "Dapat TM!"
+    },
+    {
+      "index": 427,
+      "label": "msg_Ev_m02_1050_talk_20_f",
+      "flags": 4,
+      "text": "Aha, jadi kamu dapat TM Rock Smash? Lumayan!\nTernyata bantu riset Mable ada gunanya juga!{VAR:0114:0006}"
+    },
+    {
+      "index": 428,
+      "label": "msg_Ev_m02_1050_talk_20_m",
+      "flags": 0,
+      "text": "TM pertama yang kamu dapat dari Mable itu\nRock Smash, kan?{VAR:0114:0005}"
+    },
+    {
+      "index": 429,
+      "label": "msg_Ev_m02_1050_talk_21_f",
+      "flags": 0,
+      "text": "Coba ajari move itu ke Bunnelby barumu!\nNanti dia bisa hancurin batu-batu di jalanan!{VAR:0114:0006}"
+    },
+    {
+      "index": 430,
+      "label": "msg_Ev_m02_1050_talk_21_m",
+      "flags": 0,
+      "text": "Sebaiknya ajari move itu ke Bunnelby biar dia\nbisa hancurkan batu-batu yang menghalangi!{VAR:0114:0005}"
+    },
+    {
+      "index": 431,
+      "label": "msg_Ev_m02_1050_talk_22_f",
+      "flags": 0,
+      "text": "Ayo balik ke Hotel Z kalau kamu sudah selesai\nmenghancurkan batu!{VAR:0114:0006}"
+    },
+    {
+      "index": 432,
+      "label": "msg_Ev_m02_1050_talk_22_m",
+      "flags": 4,
+      "text": "Kalau sudah puas menghancurkan batu,\nlangsung balik ke Hotel Z ya.{VAR:0114:0005}"
+    },
+    {
+      "index": 433,
+      "label": "msg_bc8ee246bf841d932f0f7ced53c81ffe",
+      "flags": 0,
+      "text": "{VAR:BDFF:01B1}"
+    },
+    {
+      "index": 434,
+      "label": "msg_main_025000_000_talk_02_f",
+      "flags": 0,
+      "text": "Ada yang mau kuobrolin soal Z-A Royale!{VAR:0114:0006}"
+    },
+    {
+      "index": 435,
+      "label": "msg_main_025000_000_talk_02_m",
+      "flags": 0,
+      "text": "Ada hal soal Z-A Royale yang mau kubahas!{VAR:0114:0005}"
+    },
+    {
+      "index": 436,
+      "label": "msg_016872a35ebe723748810bb3e3448be3",
+      "flags": 0,
+      "text": "{VAR:BDFF:01B4}"
+    },
+    {
+      "index": 437,
+      "label": "msg_Ev_m02_2010_talk_01_f",
+      "flags": 0,
+      "text": "Selamat datang kembali!{VAR:BE01}\nAku beli makanan enak nih. Yuk makan dulu!{VAR:0114:0006}"
+    },
+    {
+      "index": 438,
+      "label": "msg_Ev_m02_2010_talk_01_m",
+      "flags": 0,
+      "text": "Selamat datang kembali!{VAR:BE01}\nAku sudah siapkan makanan enak. Ayo makan!{VAR:0114:0005}"
+    },
+    {
+      "index": 439,
+      "label": "msg_Ev_m02_2010_talk_02_f",
+      "flags": 0,
+      "text": "Pernah celupin croissant hangat ke café au lait?\nSiap-siap deh. Enak banget!{VAR:0114:0006}"
+    },
+    {
+      "index": 440,
+      "label": "msg_Ev_m02_2010_talk_02_m",
+      "flags": 0,
+      "text": "Kamu pernah celupin croissant hangat ke café au\nlait? Nikmat tiada dua. Siap-siap ya.{VAR:0114:0005}"
+    },
+    {
+      "index": 441,
+      "label": "msg_Ev_m02_2010_talk_03_f",
+      "flags": 0,
+      "text": "Sudah mulai terbiasa sama Lumiose? Awalnya\nmemang agak bikin bingung sih.{VAR:0114:0006}"
+    },
+    {
+      "index": 442,
+      "label": "msg_Ev_m02_2010_talk_03_m",
+      "flags": 0,
+      "text": "Sudah mulai terbiasa dengan Lumiose? Awalnya\nmemang bisa terasa agak membingungkan.{VAR:0114:0005}"
+    },
+    {
+      "index": 443,
+      "label": "msg_Ev_m02_2010_select_01",
+      "flags": 4,
+      "text": "Seru kok!"
+    },
+    {
+      "index": 444,
+      "label": "msg_Ev_m02_2010_select_02",
+      "flags": 4,
+      "text": "Agak kewalahan"
+    },
+    {
+      "index": 445,
+      "label": "msg_Ev_m02_2010_talk_04_f",
+      "flags": 0,
+      "text": "Wild Zone pasti bikin kaget banget, ya kan?{VAR:BE01}\nMenurutku itu bukan contoh paling sempurna soal\nhidup berdampingan manusia dan Pokémon sih,{VAR:BE00}\ntapi baguslah kita punya tempat itu.{VAR:0114:0006}"
+    },
+    {
+      "index": 446,
+      "label": "msg_Ev_m02_2010_talk_04_m",
+      "flags": 0,
+      "text": "Wild Zone pasti bikin kamu kaget banget, kan?{VAR:BE01}\nMenurutku itu bukan cara paling ideal buat\nmanusia dan Pokémon hidup berdampingan,{VAR:BE00}\ntapi untunglah tempat itu ada.{VAR:0114:0005}"
+    },
+    {
+      "index": 447,
+      "label": "msg_Ev_m02_2010_talk_05_f",
+      "flags": 4,
+      "text": "Ooh, ada notif masuk tuh. Itu aplikasi Z-A?{VAR:0114:0006}"
+    },
+    {
+      "index": 448,
+      "label": "msg_Ev_m02_2010_talk_05_m",
+      "flags": 0,
+      "text": "Itu notifikasi dari aplikasi Z-A kamu, ya?{VAR:0114:0005}"
+    },
+    {
+      "index": 449,
+      "label": "msg_Ev_m02_2010_sys_06",
+      "flags": 0,
+      "text": "Ini adalah pengumuman pertandingan promosi\nuntuk Trainer {VAR:0100:0000} (Rank Z)."
+    },
+    {
+      "index": 450,
+      "label": "msg_Ev_m02_2010_sys_07",
+      "flags": 0,
+      "text": "Lawan untuk pertandingan promosimu berikutnya\ntelah ditentukan."
+    },
+    {
+      "index": 451,
+      "label": "msg_Ev_m02_2010_sys_08",
+      "flags": 0,
+      "text": "Kamu akan melawan Trainer Zach (Rank Z)."
+    },
+    {
+      "index": 452,
+      "label": "msg_Ev_m02_2010_sys_10",
+      "flags": 0,
+      "text": "Trainer yang menang akan naik ke {VAR:FF00:0006}Rank Y{VAR:FF00:0000}."
+    },
+    {
+      "index": 453,
+      "label": "msg_Ev_m02_2010_sys_09",
+      "flags": 0,
+      "text": "Untuk ikut pertandingan promosi, kamu harus\nmengumpulkan Ticket Points yang cukup demi{VAR:BE00}\nmendapatkan Challenger’s Ticket."
+    },
+    {
+      "index": 454,
+      "label": "msg_Ev_m02_2010_talk_11_f",
+      "flags": 0,
+      "text": "Waktunya pertandingan promosi, nih?{VAR:0114:0006}"
+    },
+    {
+      "index": 455,
+      "label": "msg_Ev_m02_2010_talk_11_m",
+      "flags": 0,
+      "text": "Sudah waktunya pertandingan promosi pertamamu.{VAR:0114:0005}"
+    },
+    {
+      "index": 456,
+      "label": "msg_Ev_m02_2010_select_03",
+      "flags": 0,
+      "text": "Apa itu pertandingan promosi?"
+    },
+    {
+      "index": 457,
+      "label": "msg_Ev_m02_2010_select_04",
+      "flags": 0,
+      "text": "Tadi disebut “Challenger’s Ticket”?"
+    },
+    {
+      "index": 458,
+      "label": "msg_Ev_m02_2010_talk_12_f",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Pertandingan promosi{VAR:FF00:0000} itu sesuai namanya.\nKalau kamu menang battle, peringkatmu naik ke{VAR:BE00}\nrank berikutnya di Z-A Royale.{VAR:0114:0006}"
+    },
+    {
+      "index": 459,
+      "label": "msg_Ev_m02_2010_talk_12_m",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Pertandingan promosi{VAR:FF00:0000} itu sesuai namanya.\nKalau kamu menang battle, kamu bakal naik ke{VAR:BE00}\nrank berikutnya di Z-A Royale.{VAR:0114:0005}"
+    },
+    {
+      "index": 460,
+      "label": "msg_Ev_m02_2010_talk_13_f",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Challenger’s Ticket{VAR:FF00:0000} itu tiket buat ikut\npertandingan promosi.{VAR:BE01}\nBegitu Ticket Points-mu sudah cukup,\nChallenger’s Ticket akan muncul di aplikasi Z-A.{VAR:0114:0006}"
+    },
+    {
+      "index": 461,
+      "label": "msg_Ev_m02_2010_talk_13_m",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Challenger’s Ticket{VAR:FF00:0000} adalah syarat buat\nikut pertandingan promosi.{VAR:BE01}\nSetelah Ticket Points-mu cukup, Challenger’s\nTicket bakal muncul di aplikasi Z-A.{VAR:0114:0005}"
+    },
+    {
+      "index": 462,
+      "label": "msg_Ev_m02_2010_talk_14_f",
+      "flags": 0,
+      "text": "Buat dapat Ticket Points, kamu harus kalahin\nTrainer lain yang ikut Royale! Yang sering{VAR:BE00}\nnongkrong di Battle Zone itu tuh!{VAR:0114:0006}"
+    },
+    {
+      "index": 463,
+      "label": "msg_Ev_m02_2010_talk_14_m",
+      "flags": 0,
+      "text": "Untuk dapat Ticket Points, kamu harus kalahkan\nTrainer lain yang ikut Royale—mereka yang{VAR:BE00}\nada di dalam Battle Zone!{VAR:0114:0005}"
+    },
+    {
+      "index": 464,
+      "label": "msg_Ev_m02_2010_talk_15_f",
+      "flags": 4,
+      "text": "Kamu pasti masih ingat dong rasanya masuk\nBattle Zone semalam.{VAR:0114:0006}"
+    },
+    {
+      "index": 465,
+      "label": "msg_Ev_m02_2010_talk_15_m",
+      "flags": 4,
+      "text": "Kamu pasti masih ingat pengalaman pertamamu\ndi Battle Zone semalam, kan?{VAR:0114:0005}"
+    },
+    {
+      "index": 466,
+      "label": "msg_Ev_m02_2010_talk_16_f",
+      "flags": 4,
+      "text": "Dan hari juga sudah mulai malam...{VAR:BE01}\nBegitu malam tiba, Battle Zone muncul dan\nZ-A Royale pun dimulai.{VAR:0114:0006}"
+    },
+    {
+      "index": 467,
+      "label": "msg_Ev_m02_2010_talk_16_m",
+      "flags": 4,
+      "text": "Dan matahari hampir terbenam...{VAR:BE01}\nSaat malam tiba, Battle Zone akan muncul dan\nZ-A Royale dimulai.{VAR:0114:0005}"
+    },
+    {
+      "index": 468,
+      "label": "msg_Ev_m02_2010_talk_17_f",
+      "flags": 4,
+      "text": "Aku tunggu di luar ya. Kalau kamu sudah siap\nberangkat ke luar malam ini, temui aku.{VAR:0114:0006}"
+    },
+    {
+      "index": 469,
+      "label": "msg_Ev_m02_2010_talk_17_m",
+      "flags": 4,
+      "text": "Aku tunggu di luar, ya. Kalau kamu sudah siap\nkeluar malam ini, langsung temui aku.{VAR:0114:0005}"
+    },
+    {
+      "index": 470,
+      "label": "msg_12048f5c54da7556ba9ddbb8a1d01de4",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D6}"
+    },
+    {
+      "index": 471,
+      "label": "msg_main_025100_000_talk_13",
+      "flags": 0,
+      "text": "Berhati-hatilah agar tidak memaksa Pokémon-mu\nmelampaui batasnya.{VAR:BE01}\nKepercayaan yang retak sulit dipulihkan...{VAR:0114:000A}"
+    },
+    {
+      "index": 472,
+      "label": "msg_59f87f26b9682a4ea6a10caf5d4dba5e",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D8}"
+    },
+    {
+      "index": 473,
+      "label": "msg_Ev_m02_2020_talk_01_f",
+      "flags": 0,
+      "text": "Siap keluar dan resmi bertarung di Z-A Royale?\nMentalnya sudah siap?{VAR:0114:0006}"
+    },
+    {
+      "index": 474,
+      "label": "msg_Ev_m02_2020_talk_01_m",
+      "flags": 0,
+      "text": "Sudah siap menghadapi Z-A Royale?{VAR:0114:0005}"
+    },
+    {
+      "index": 475,
+      "label": "msg_Ev_m02_2020_select_01",
+      "flags": 0,
+      "text": "Siap banget!"
+    },
+    {
+      "index": 476,
+      "label": "msg_Ev_m02_2020_select_02",
+      "flags": 4,
+      "text": "Eh... tunggu sebentar"
+    },
+    {
+      "index": 477,
+      "label": "msg_Ev_m02_2020_talk_02_f",
+      "flags": 0,
+      "text": "Oke—tapi waktunya jalan terus nih!{VAR:0114:0006}"
+    },
+    {
+      "index": 478,
+      "label": "msg_Ev_m02_2020_talk_02_m",
+      "flags": 0,
+      "text": "Jangan buang-buang waktu gara-gara ragu!{VAR:0114:0005}"
+    },
+    {
+      "index": 479,
+      "label": "msg_Ev_m02_2020_talk_03_f",
+      "flags": 0,
+      "text": "Sip! Kamu pasti bisa!{VAR:0114:0006}"
+    },
+    {
+      "index": 480,
+      "label": "msg_Ev_m02_2020_talk_03_m",
+      "flags": 0,
+      "text": "Bagus! Kamu pasti bisa!{VAR:0114:0005}"
+    },
+    {
+      "index": 481,
+      "label": "msg_Ev_m02_2020_talk_04_f",
+      "flags": 0,
+      "text": "Ada yang mau kuobrolin soal Z-A Royale!{VAR:0114:0006}"
+    },
+    {
+      "index": 482,
+      "label": "msg_Ev_m02_2020_talk_04_m",
+      "flags": 0,
+      "text": "Ada hal soal Z-A Royale yang mau kubahas!{VAR:0114:0005}"
+    },
+    {
+      "index": 483,
+      "label": "msg_cc25a05eb6c2533edea3f2625eb01711",
+      "flags": 0,
+      "text": "{VAR:BDFF:01E3}"
+    },
+    {
+      "index": 484,
+      "label": "msg_Ev_m02_2030_talk_01_f",
+      "flags": 0,
+      "text": "Ini tips Z-A Royale: begitu malam tiba,\ncek petamu!{VAR:0114:0006}"
+    },
+    {
+      "index": 485,
+      "label": "msg_Ev_m02_2030_talk_01_m",
+      "flags": 0,
+      "text": "Tips Z-A Royale: saat malam tiba,\nperiksa petamu!{VAR:0114:0005}"
+    },
+    {
+      "index": 486,
+      "label": "msg_Ev_m02_2030_talk_02_f",
+      "flags": 0,
+      "text": "Area merah di petamu itu Battle Zone malam ini!{VAR:0114:0006}"
+    },
+    {
+      "index": 487,
+      "label": "msg_Ev_m02_2030_talk_02_m",
+      "flags": 0,
+      "text": "Area merah menyala di petamu itulah\nBattle Zone!{VAR:0114:0005}"
+    },
+    {
+      "index": 488,
+      "label": "msg_Ev_m02_2030_talk_03_f",
+      "flags": 0,
+      "text": "Kayaknya lokasinya sama kayak semalam.\nJadi kamu sudah hafal tempatnya!{VAR:0114:0006}"
+    },
+    {
+      "index": 489,
+      "label": "msg_Ev_m02_2030_talk_03_m",
+      "flags": 0,
+      "text": "Sepertinya lokasinya sama seperti semalam.\nSyukurlah tempatnya sudah kamu kenal!{VAR:0114:0005}"
+    },
+    {
+      "index": 490,
+      "label": "msg_Ev_m02_2030_talk_04_f",
+      "flags": 4,
+      "text": "Sip! Battle Zone, kami datang!{VAR:0114:0006}"
+    },
+    {
+      "index": 491,
+      "label": "msg_Ev_m02_2030_talk_04_m",
+      "flags": 0,
+      "text": "Ayo langsung menuju ke sana sekarang!{VAR:0114:0005}"
+    },
+    {
+      "index": 492,
+      "label": "msg_Ev_m02_2030_talk_05",
+      "flags": 0,
+      "text": "Jadi kamu akan turun ke pertarungan resmimu\nyang pertama di Z-A Royale.{VAR:BE01}\nJangan gentar. Rekan-rekanmu ada bersamamu.{VAR:0114:000A}"
+    },
+    {
+      "index": 493,
+      "label": "msg_Ev_m02_2030_talk_06",
+      "flags": 0,
+      "text": "Kyuuururu."
+    },
+    {
+      "index": 494,
+      "label": "msg_a758742f15f6ab0db6b8849e11689cec",
+      "flags": 0,
+      "text": "{VAR:BDFF:01EE}"
+    },
+    {
+      "index": 495,
+      "label": "msg_Ev_m02_2040_talk_07",
+      "flags": 0,
+      "text": "Jadi kamu juga ikutan Z-A Royale, nih?{VAR:0114:000B}"
+    },
+    {
+      "index": 496,
+      "label": "msg_Ev_m02_2040_talk_08",
+      "flags": 0,
+      "text": "Kami enggak bakal ajak dia masuk tim kalau\ndia enggak bakal ikut bertanding, Naveen.{VAR:0114:000C}"
+    },
+    {
+      "index": 497,
+      "label": "msg_Ev_m02_2040_talk_09_f",
+      "flags": 0,
+      "text": "Betul. Dia juga bakal butuh dukungan dari\nkalian berdua.{VAR:0114:0006}"
+    },
+    {
+      "index": 498,
+      "label": "msg_Ev_m02_2040_talk_09_m",
+      "flags": 0,
+      "text": "Benar. Dia juga bakal butuh dukungan dari\nkalian berdua.{VAR:0114:0005}"
+    },
+    {
+      "index": 499,
+      "label": "msg_Ev_m02_2040_talk_01_f",
+      "flags": 0,
+      "text": "Nah, soal Challenger’s Ticket yang kamu\nbutuhin itu...{VAR:0114:0006}"
+    },
+    {
+      "index": 500,
+      "label": "msg_Ev_m02_2040_talk_01_m",
+      "flags": 0,
+      "text": "Nah, soal Challenger’s Ticket yang kamu\nperlukan itu...{VAR:0114:0005}"
+    },
+    {
+      "index": 501,
+      "label": "msg_Ev_m02_2040_talk_02_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Karena kamu masih Rank Z, {VAR:0100:0000},\nkamu butuh 1.000 Ticket Points buat\ndapetin Challenger’s Ticket.{VAR:0114:0006}"
+    },
+    {
+      "index": 502,
+      "label": "msg_Ev_m02_2040_talk_02_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Karena kamu masih Rank Z, {VAR:0100:0000},\nkamu perlu 1.000 Ticket Points untuk\nmeraih Challenger’s Ticket.{VAR:0114:0005}"
+    },
+    {
+      "index": 503,
+      "label": "msg_Ev_m02_2040_talk_03_f",
+      "flags": 0,
+      "text": "Kamu pasti bisa ngumpulin sebanyak itu\ndengan ngalahin Trainer di Battle Zone ini!{VAR:0114:0006}"
+    },
+    {
+      "index": 504,
+      "label": "msg_Ev_m02_2040_talk_03_m",
+      "flags": 0,
+      "text": "Kamu pasti bisa ngumpulin poin sebanyak itu\ndengan ngalahin Trainer di Battle Zone ini!{VAR:0114:0005}"
+    },
+    {
+      "index": 505,
+      "label": "msg_Ev_m02_2040_talk_04_f",
+      "flags": 4,
+      "text": "Di dalam Battle Zone, kalau Pokémon Trainer\nlihat kamu, langsung mulai bertarung deh.{VAR:0114:0006}"
+    },
+    {
+      "index": 506,
+      "label": "msg_Ev_m02_2040_talk_04_m",
+      "flags": 4,
+      "text": "Di dalam Battle Zone, begitu Pokémon Trainer\nmelihatmu, pertarungan langsung dimulai.{VAR:0114:0005}"
+    },
+    {
+      "index": 507,
+      "label": "msg_Ev_m02_2040_talk_05_f",
+      "flags": 0,
+      "text": "Kamu pasti bisa! Ayo kumpulin poin bareng\nPokémon-mu!{VAR:0114:0006}"
+    },
+    {
+      "index": 508,
+      "label": "msg_Ev_m02_2040_talk_05_m",
+      "flags": 0,
+      "text": "Percaya sama Pokémon-mu dan berjuanglah!\nKemenangan pasti jadi milikmu!{VAR:0114:0005}"
+    },
+    {
+      "index": 509,
+      "label": "msg_Ev_m02_2040_talk_06_f",
+      "flags": 4,
+      "text": "Terus, kalau Pokémon-mu kenapa-napa, balik\naja ke aku buat dipulihin!{VAR:0114:0006}"
+    },
+    {
+      "index": 510,
+      "label": "msg_Ev_m02_2040_talk_06_m",
+      "flags": 4,
+      "text": "Dan kalau terjadi sesuatu pada Pokémon-mu,\nkembalilah ke aku untuk memulihkannya!{VAR:0114:0005}"
+    },
+    {
+      "index": 511,
+      "label": "msg_Ev_m02_2040_talk_10",
+      "flags": 0,
+      "text": "Jangan lupa—begitu pagi tiba, waktumu\nhabis.{VAR:0114:000B}"
+    },
+    {
+      "index": 512,
+      "label": "msg_Ev_m02_2040_talk_11",
+      "flags": 0,
+      "text": "Semoga beruntung! Temui aku di dalam, ya.{VAR:0114:000C}"
+    },
+    {
+      "index": 513,
+      "label": "msg_Ev_m02_2040_speech_12_f",
+      "flags": 0,
+      "text": "Butuh pemulihan?\nMampir aja kapan pun! {ICON:Text_icon1}{VAR:0114:0006}"
+    },
+    {
+      "index": 514,
+      "label": "msg_Ev_m02_2040_speech_12_m",
+      "flags": 0,
+      "text": "Butuh pemulihan?\nKe sini saja kapan pun! {ICON:Text_icon1}{VAR:0114:0005}"
+    },
+    {
+      "index": 515,
+      "label": "msg_ddef8ec6d5dca9beb7eb8eae7102a67e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0203}"
+    },
+    {
+      "index": 516,
+      "label": "msg_Ev_m02_2041_talk_01_f",
+      "flags": 0,
+      "text": "Mau mulihin Pokémon-mu? Serahin ke aku!{VAR:0114:0006}"
+    },
+    {
+      "index": 517,
+      "label": "msg_Ev_m02_2041_talk_01_m",
+      "flags": 0,
+      "text": "Mau memulihkan Pokémon-mu? Serahkan padaku!{VAR:0114:0005}"
+    },
+    {
+      "index": 518,
+      "label": "msg_a01d359eef03723e8d6df5215bbeb5e7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0206}"
+    },
+    {
+      "index": 519,
+      "label": "msg_main_025400_020_talk_08_f",
+      "flags": 0,
+      "text": "Rekanmu kelihatan sehat dan ceria!\nAyo tantang para Trainer!{VAR:0114:0006}"
+    },
+    {
+      "index": 520,
+      "label": "msg_main_025400_020_talk_08_m",
+      "flags": 0,
+      "text": "Rekanmu terlihat sehat dan ceria!\nAyo kalahkan para Trainer!{VAR:0114:0005}"
+    },
+    {
+      "index": 521,
+      "label": "msg_main_025400_020_talk_09_f",
+      "flags": 0,
+      "text": "Kamu enggak bakal dapet Ticket Points kalau\nlewat situ!{VAR:0114:0006}"
+    },
+    {
+      "index": 522,
+      "label": "msg_main_025400_020_talk_09_m",
+      "flags": 4,
+      "text": "Kayaknya kamu enggak bakal dapet Ticket\nPoints di sebelah sana!{VAR:0114:0005}"
+    },
+    {
+      "index": 523,
+      "label": "msg_14d53cf15d74d76472004688391fab78",
+      "flags": 0,
+      "text": "{VAR:BDFF:020B}"
+    },
+    {
+      "index": 524,
+      "label": "msg_main_025400_030_talk_03_f",
+      "flags": 0,
+      "text": "Berhubung aku baik hati, sini kubantu.{VAR:BE01}\nPokémon-mu udah kupulihin, ya!{VAR:0114:0006}"
+    },
+    {
+      "index": 525,
+      "label": "msg_main_025400_030_talk_03_m",
+      "flags": 4,
+      "text": "Pokémon-mu sudah sehat dan bugar lagi, nih.{VAR:0114:0005}"
+    },
+    {
+      "index": 526,
+      "label": "msg_main_025400_030_talk_04_f",
+      "flags": 4,
+      "text": "Kalau Pokémon-mu hampir pingsan, pergi ke\nPokémon Center atau pakai Potion, ya.{VAR:0114:0006}"
+    },
+    {
+      "index": 527,
+      "label": "msg_main_025400_030_talk_04_m",
+      "flags": 4,
+      "text": "Kalau terdesak seperti itu lagi, pergi ke\nPokémon Center atau pakai Potion, ya.{VAR:0114:0005}"
+    },
+    {
+      "index": 528,
+      "label": "msg_5701f2f05b9d91aa65380a200c68107c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0210}"
+    },
+    {
+      "index": 529,
+      "label": "msg_Ev_m02_2042_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Dengar, {VAR:0100:0000}! Kalau ada yang\nlihat kamu duluan, mereka bakal serang\nkamu duluan di pertarungan!{VAR:BE01}\nKalau begitu, bisa-bisa kamu kaget dan\nenggak bisa ngapa-ngapain di awal.{VAR:0114:000C}"
+    },
+    {
+      "index": 530,
+      "label": "msg_Ev_m02_2042_talk_02",
+      "flags": 0,
+      "text": "Jadi coba mengendap diam-diam... lalu DUAR,\nserang duluan! Kamu bakal unggul jauh!{VAR:0114:000C}"
+    },
+    {
+      "index": 531,
+      "label": "msg_Ev_m02_2042_talk_03",
+      "flags": 0,
+      "text": "Nih Potion buat jaga-jaga! Sebagai gantinya,\naku mau lihat kamu tampil maksimal!{VAR:0114:000C}"
+    },
+    {
+      "index": 532,
+      "label": "msg_Ev_m02_2042_talk_05",
+      "flags": 4,
+      "text": "Wah, lihat tuh—nampak enggak Trainer di\nbawah sana yang lagi membelakangi kita?{VAR:0114:000C}"
+    },
+    {
+      "index": 533,
+      "label": "msg_Ev_m02_2042_talk_06",
+      "flags": 0,
+      "text": "Ini kesempatanmu! Endap-endap dari belakang\ndan lancarkan serangan pertama!{VAR:0114:000C}"
+    },
+    {
+      "index": 534,
+      "label": "msg_Ev_m02_2042_talk_04",
+      "flags": 0,
+      "text": "Ingat: Endap-endap, serang duluan!\nSikat mereka!{VAR:0114:000C}"
+    },
+    {
+      "index": 535,
+      "label": "msg_Ev_m02_2042_speech_05",
+      "flags": 0,
+      "text": "Mau tips? {ICON:Text_icon1}{VAR:0114:000C}"
+    },
+    {
+      "index": 536,
+      "label": "msg_Ev_m02_2042_speech_06",
+      "flags": 0,
+      "text": "Hei, ke sini sebentar!{VAR:0114:000C}"
+    },
+    {
+      "index": 537,
+      "label": "msg_586ff55f3afd156b8cd72bed41a116b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0219}"
+    },
+    {
+      "index": 538,
+      "label": "msg_Ev_m02_2043_talk_01",
+      "flags": 0,
+      "text": "Menang bertarung Pokémon di Battle Zone\nbakal memberimu medali hadiah.{VAR:0114:000B}"
+    },
+    {
+      "index": 539,
+      "label": "msg_Ev_m02_2043_talk_02",
+      "flags": 0,
+      "text": "Uang hadiahmu tiap malam dihitung dari\nberapa banyak medali yang kamu kumpulkan.{VAR:0114:000B}"
+    },
+    {
+      "index": 540,
+      "label": "msg_Ev_m02_2043_talk_03",
+      "flags": 0,
+      "text": "Hati-hati saja—kalau kalah bertarung,\nmedali yang kamu punya bisa direbut.{VAR:0114:000B}"
+    },
+    {
+      "index": 541,
+      "label": "msg_Ev_m02_2043_talk_04",
+      "flags": 4,
+      "text": "Sebaiknya kamu hindari cari masalah sama\nTrainer yang rank-nya lebih tinggi.{VAR:0114:000B}"
+    },
+    {
+      "index": 542,
+      "label": "msg_Ev_m02_2043_talk_05",
+      "flags": 4,
+      "text": "Saranku, incar Trainer yang seimbang biar\nkamu bisa panen medali hadiah.{VAR:0114:000B}"
+    },
+    {
+      "index": 543,
+      "label": "msg_Ev_m02_2043_speech_06",
+      "flags": 0,
+      "text": "Waspada di sekitar\nBattle Zone. {ICON:Text_icon1}{VAR:0114:000B}"
+    },
+    {
+      "index": 544,
+      "label": "msg_Ev_m02_2043_talk_07",
+      "flags": 4,
+      "text": "Saranku, kasih Pokémon-mu Sitrus Berry\nuntuk dipegang.{VAR:0114:000B}"
+    },
+    {
+      "index": 545,
+      "label": "msg_Ev_m02_2043_talk_08",
+      "flags": 0,
+      "text": "Mau nyuekin aku dan saran bergunaku nih,\nceritanya?{VAR:0114:000B}"
+    },
+    {
+      "index": 546,
+      "label": "msg_ec3f60733c909e74cf759fcab9b77fd7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0222}"
+    },
+    {
+      "index": 547,
+      "label": "msg_Ev_m02_2049_talk_01_f",
+      "flags": 4,
+      "text": "Kamu enggak apa-apa? Untung ada aku di sini!{VAR:BE01}\nDengar—hati-hati di Battle Zone! Kalau kalah,\nmedali hadiahmu bakal berkurang lho!{VAR:0114:0006}"
+    },
+    {
+      "index": 548,
+      "label": "msg_Ev_m02_2049_talk_01_m",
+      "flags": 4,
+      "text": "Kamu baik-baik saja? Untung aku lagi dekat!{VAR:BE01}\nIngat—waspada di Battle Zone! Kalau kalah,\nkamu harus menyerahkan medali hadiahmu!{VAR:0114:0005}"
+    },
+    {
+      "index": 549,
+      "label": "msg_97883e3d172bcf2e83e3e5c3218d9553",
+      "flags": 0,
+      "text": "{VAR:BDFF:0225}"
+    },
+    {
+      "index": 550,
+      "label": "msg_Ev_m02_2050_talk_01_f",
+      "flags": 0,
+      "text": "Langsung menang aja nih. Keren!{VAR:0114:0006}"
+    },
+    {
+      "index": 551,
+      "label": "msg_Ev_m02_2050_talk_01_m",
+      "flags": 0,
+      "text": "Kemenangan pertamamu udah tercatat!{VAR:0114:0005}"
+    },
+    {
+      "index": 552,
+      "label": "msg_Ev_m02_2050_talk_02_f",
+      "flags": 0,
+      "text": "Lanjutkan! Sapu bersih semua Trainer ini!{VAR:0114:0006}"
+    },
+    {
+      "index": 553,
+      "label": "msg_Ev_m02_2050_talk_02_m",
+      "flags": 0,
+      "text": "Pertahankan semangatnya dan kalahkan lebih\nbanyak Trainer lagi!{VAR:0114:0005}"
+    },
+    {
+      "index": 554,
+      "label": "msg_3a96577be252276d755563e4a8c6548a",
+      "flags": 0,
+      "text": "{VAR:BDFF:022A}"
+    },
+    {
+      "index": 555,
+      "label": "msg_Ev_m02_2060_talk_01_f",
+      "flags": 0,
+      "text": "Mantap! Kamu hebat banget!{VAR:0114:0006}"
+    },
+    {
+      "index": 556,
+      "label": "msg_Ev_m02_2060_talk_01_m",
+      "flags": 0,
+      "text": "Sepertinya kamu berjalan lancar!{VAR:0114:0005}"
+    },
+    {
+      "index": 557,
+      "label": "msg_Ev_m02_2060_talk_02_f",
+      "flags": 4,
+      "text": "Satu kemenangan lagi bakal cukup buat tembus\n1.000 poin.{VAR:0114:0006}"
+    },
+    {
+      "index": 558,
+      "label": "msg_Ev_m02_2060_talk_02_m",
+      "flags": 4,
+      "text": "Sekali menang lagi harusnya cukup buat\nnyentuh 1.000 poin.{VAR:0114:0005}"
+    },
+    {
+      "index": 559,
+      "label": "msg_eb6d3421048a6972b934847e6810ec81",
+      "flags": 0,
+      "text": "{VAR:BDFF:022F}"
+    },
+    {
+      "index": 560,
+      "label": "msg_Ev_m02_2070_talk_01",
+      "flags": 0,
+      "text": "Kamu telah mengumpulkan 1.000 Ticket Points."
+    },
+    {
+      "index": 561,
+      "label": "msg_Ev_m02_2070_talk_02",
+      "flags": 0,
+      "text": "Challenger’s Ticket ini memberimu hak untuk\nmengikuti promotion match."
+    },
+    {
+      "index": 562,
+      "label": "msg_Ev_m02_2070_talk_03",
+      "flags": 0,
+      "text": "Saat ini kamu tidak bisa mengumpulkan Ticket\nPoints lagi. Silakan lanjut ke promotion match."
+    },
+    {
+      "index": 563,
+      "label": "msg_Ev_m02_2070_talk_04_f",
+      "flags": 0,
+      "text": "YES! Mantap jiwa! Kamu keren banget! Begitu\njuga {VAR:0102:0002}!{VAR:0114:0006}"
+    },
+    {
+      "index": 564,
+      "label": "msg_Ev_m02_2070_talk_04_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}YES! Kamu dan {VAR:0102:0002} benar-benar\nluar biasa!{VAR:0114:0005}"
+    },
+    {
+      "index": 565,
+      "label": "msg_Ev_m02_2070_talk_05_f",
+      "flags": 0,
+      "text": "Sekarang kamu udah punya Challenger’s Ticket!\nTemui aku di Pokémon Center, ya!{VAR:0114:0006}"
+    },
+    {
+      "index": 566,
+      "label": "msg_Ev_m02_2070_talk_05_m",
+      "flags": 0,
+      "text": "Sekarang kamu sudah dapat Challenger’s Ticket!\nTemui aku di Pokémon Center!{VAR:0114:0005}"
+    },
+    {
+      "index": 567,
+      "label": "msg_069a4894b702a0bf547827936f158819",
+      "flags": 0,
+      "text": "{VAR:BDFF:0237}"
+    },
+    {
+      "index": 568,
+      "label": "msg_Ev_m02_2080_talk_01_f",
+      "flags": 0,
+      "text": "Yo! Udah cek Challenger’s Ticket-mu belum?\nBisa dilihat di aplikasi Z-A Royale, lho.{VAR:0114:0006}"
+    },
+    {
+      "index": 569,
+      "label": "msg_Ev_m02_2080_talk_01_m",
+      "flags": 0,
+      "text": "Hei! Sudah cek Challenger’s Ticket milikmu?\nKamu bisa melihatnya di aplikasi Z-A Royale.{VAR:0114:0005}"
+    },
+    {
+      "index": 570,
+      "label": "msg_Ev_m02_2080_talk_02_f",
+      "flags": 0,
+      "text": "Sekarang kamu bisa tantang Trainer se-rank\ndalam promotion match kalau dia punya tiket.{VAR:0114:0006}"
+    },
+    {
+      "index": 571,
+      "label": "msg_Ev_m02_2080_talk_02_m",
+      "flags": 0,
+      "text": "Sekarang kamu bisa melawan Trainer se-rank\ndalam promotion match jika dia punya tiket.{VAR:0114:0005}"
+    },
+    {
+      "index": 572,
+      "label": "msg_Ev_m02_2080_talk_03_f",
+      "flags": 4,
+      "text": "Hebat juga kamu bisa nyampe sejauh ini\nsecepat itu!{VAR:0114:0006}"
+    },
+    {
+      "index": 573,
+      "label": "msg_Ev_m02_2080_talk_03_m",
+      "flags": 4,
+      "text": "Kagum deh lihat betapa lancarnya kamu\nnangani semua ini!{VAR:0114:0005}"
+    },
+    {
+      "index": 574,
+      "label": "msg_Ev_m02_2080_talk_04_f",
+      "flags": 0,
+      "text": "Ayo jalanin promotion match-mu sebelum pagi\ntiba!{VAR:0114:0006}"
+    },
+    {
+      "index": 575,
+      "label": "msg_Ev_m02_2080_talk_04_m",
+      "flags": 0,
+      "text": "Ayo kita usahakan promotion match-mu selesai\nsebelum pagi tiba!{VAR:0114:0005}"
+    },
+    {
+      "index": 576,
+      "label": "msg_Ev_m02_2080_talk_05_f",
+      "flags": 0,
+      "text": "Lawanmu, Zach, harusnya lagi ada di pangkalan\ntaksi ujung jalan sana.{VAR:0114:0006}"
+    },
+    {
+      "index": 577,
+      "label": "msg_Ev_m02_2080_talk_05_m",
+      "flags": 0,
+      "text": "Lawanmu, Zach, mestinya ada di pangkalan taksi\ndi ujung jalan itu.{VAR:0114:0005}"
+    },
+    {
+      "index": 578,
+      "label": "msg_Ev_m02_2080_talk_10_f",
+      "flags": 0,
+      "text": "Pulihin dulu timmu di Pokémon Center!\nSekalian beli Potion buat jaga-jaga.{VAR:0114:0006}"
+    },
+    {
+      "index": 579,
+      "label": "msg_Ev_m02_2080_talk_10_m",
+      "flags": 0,
+      "text": "Sebaiknya pulihkan timmu di Pokémon Center\nsebelum duel penting ini! Sekalian beli{VAR:BE00}\nPotion demi keamanan.{VAR:0114:0005}"
+    },
+    {
+      "index": 580,
+      "label": "msg_Ev_m02_2080_talk_06_f",
+      "flags": 4,
+      "text": "Aku duluan ke pangkalan taksi dan nunggu\nkamu di sana, ya.{VAR:0114:0006}"
+    },
+    {
+      "index": 581,
+      "label": "msg_Ev_m02_2080_talk_06_m",
+      "flags": 4,
+      "text": "Kita ketemu di pangkalan taksi ya.{VAR:0114:0005}"
+    },
+    {
+      "index": 582,
+      "label": "msg_Ev_m02_2080_talk_07_f",
+      "flags": 0,
+      "text": "Kamu harus ke pangkalan taksi dekat Gare de\nLumiose buat promotion match-mu!{VAR:0114:0006}"
+    },
+    {
+      "index": 583,
+      "label": "msg_Ev_m02_2080_talk_07_m",
+      "flags": 0,
+      "text": "Kamu harus ke pangkalan taksi dekat Gare de\nLumiose untuk promotion match-mu!{VAR:0114:0005}"
+    },
+    {
+      "index": 584,
+      "label": "msg_Ev_m02_2080_talk_08_f",
+      "flags": 0,
+      "text": "Temui aku di pangkalan taksi!{VAR:0114:0006}"
+    },
+    {
+      "index": 585,
+      "label": "msg_Ev_m02_2080_talk_08_m",
+      "flags": 0,
+      "text": "Temui aku di pangkalan taksi!{VAR:0114:0005}"
+    },
+    {
+      "index": 586,
+      "label": "msg_1dded21cbbc0bc6d0e0df6758081d993",
+      "flags": 0,
+      "text": "{VAR:BDFF:024A}"
+    },
+    {
+      "index": 587,
+      "label": "msg_Ev_m02_2090_talk_20_f",
+      "flags": 0,
+      "text": "Zach itu sopir taksi. Setahuku, dia harusnya\nlagi nunggu penumpang di sini.{VAR:0114:0006}"
+    },
+    {
+      "index": 588,
+      "label": "msg_Ev_m02_2090_talk_20_m",
+      "flags": 0,
+      "text": "Zach itu sopir taksi. Setahuku, dia mestinya\nsedang menunggu penumpang di sini.{VAR:0114:0005}"
+    },
+    {
+      "index": 589,
+      "label": "msg_Ev_m02_2090_talk_21_f",
+      "flags": 0,
+      "text": "Tuh! Itu dia orangnya!{VAR:0114:0006}"
+    },
+    {
+      "index": 590,
+      "label": "msg_Ev_m02_2090_talk_21_m",
+      "flags": 0,
+      "text": "Tuh! Itu dia orangnya!{VAR:0114:0005}"
+    },
+    {
+      "index": 591,
+      "label": "msg_Ev_m02_2090_talk_01_f",
+      "flags": 0,
+      "text": "Zach udah ikut BANYAK promotion match.\nCatat ya: “ikut”, bukan “menang”.{VAR:0114:0006}"
+    },
+    {
+      "index": 592,
+      "label": "msg_Ev_m02_2090_talk_01_m",
+      "flags": 0,
+      "text": "Zach sudah ikut BANYAK promotion match.\nPengalamannya banyak, tapi bukan menangnya.{VAR:0114:0005}"
+    },
+    {
+      "index": 593,
+      "label": "msg_Ev_m02_2090_talk_02",
+      "flags": 4,
+      "text": "Jadi kamu yang namanya {VAR:0100:0000}, ya.{VAR:0114:002F}"
+    },
+    {
+      "index": 594,
+      "label": "msg_Ev_m02_2090_talk_22",
+      "flags": 4,
+      "text": "Satu lagi anak muda yang nyari kejayaan di\narena Z-A Royale yang liar dan riuh, ya?{VAR:0114:002F}"
+    },
+    {
+      "index": 595,
+      "label": "msg_Ev_m02_2090_talk_03",
+      "flags": 0,
+      "text": "Kedengarannya gampang, kan? Mulai dari Rank Z,\nlalu naik terus sampai Rank A?{VAR:0114:002F}"
+    },
+    {
+      "index": 596,
+      "label": "msg_Ev_m02_2090_talk_04",
+      "flags": 0,
+      "text": "Nanti kamu bakal ngerti, Nak. Ngomong memang\njauh lebih gampang daripada ngejalaninnya.{VAR:0114:002F}"
+    },
+    {
+      "index": 597,
+      "label": "msg_Ev_m02_2090_talk_05",
+      "flags": 4,
+      "text": "Kamu harus hadapi semua Pokémon Trainer lain\nyang mau jadi terkuat di Lumiose!{VAR:0114:002F}"
+    },
+    {
+      "index": 598,
+      "label": "msg_Ev_m02_2090_talk_06",
+      "flags": 0,
+      "text": "Nah, ayo kita mulai promotion match kita,\ngimana?{VAR:0114:002F}"
+    },
+    {
+      "index": 599,
+      "label": "msg_Ev_m02_2090_select_01",
+      "flags": 0,
+      "text": "Bonne chance buat kita berdua!"
+    },
+    {
+      "index": 600,
+      "label": "msg_Ev_m02_2090_select_02",
+      "flags": 4,
+      "text": "Aku butuh waktu sebentar, nih"
+    },
+    {
+      "index": 601,
+      "label": "msg_Ev_m02_2090_talk_09_f",
+      "flags": 0,
+      "text": "Kamu pasti bisa! Aku yakin! Bahkan\nPokémon-mu juga tahu kamu pasti bisa!{VAR:0114:0006}"
+    },
+    {
+      "index": 602,
+      "label": "msg_Ev_m02_2090_talk_09_m",
+      "flags": 0,
+      "text": "Kamu pasti bisa! Kamu memaksimalkan\npotensi Pokémon-mu—begitulah cara menang!{VAR:0114:0005}"
+    },
+    {
+      "index": 603,
+      "label": "msg_Ev_m02_2090_talk_10",
+      "flags": 4,
+      "text": "Jadi kamu pikir bisa menang? Mengalahkanku\nuntuk naik ke rank berikutnya?{VAR:0114:002F}"
+    },
+    {
+      "index": 604,
+      "label": "msg_Ev_m02_2090_select_03",
+      "flags": 0,
+      "text": "Ya, aku pasti menang!"
+    },
+    {
+      "index": 605,
+      "label": "msg_Ev_m02_2090_select_04",
+      "flags": 4,
+      "text": "Aku gak bakal kalah!"
+    },
+    {
+      "index": 606,
+      "label": "msg_Ev_m02_2090_select_05",
+      "flags": 0,
+      "text": "Gampang, kayak makan gâteau!"
+    },
+    {
+      "index": 607,
+      "label": "msg_Ev_m02_2090_talk_07",
+      "flags": 0,
+      "text": "Yah, aku gak akan membiarkannya mudah,\nkarena sopir taksi ini punya mimpi taksi!{VAR:BE01}\nAku bakal mencapai Rank A dan menghapus semua\nangkutan di Lumiose—kecuali taksi!{VAR:0114:002F}"
+    },
+    {
+      "index": 608,
+      "label": "msg_Ev_m02_2090_talk_08",
+      "flags": 0,
+      "text": "Gugup sebelum pertandingan promosi pertamamu,\nya? Aku ingat betul rasanya.{VAR:BE01}\nTapi pilihannya cuma menang atau kalah. Ajak\naku bicara kalau kamu sudah siap.{VAR:0114:002F}"
+    },
+    {
+      "index": 609,
+      "label": "msg_73c64fd44c1ca62aba448cd1128bf16d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0261}"
+    },
+    {
+      "index": 610,
+      "label": "msg_Ev_m02_2090_btl01",
+      "flags": 4,
+      "text": "Kalau yang terakhir ini kalah, aku bakal terus\ndi Rank Z... tapi aku percaya pada Pokémon-ku!{VAR:0114:002F}"
+    },
+    {
+      "index": 611,
+      "label": "msg_469d87f2c0b663bb4d0101984b973cca",
+      "flags": 0,
+      "text": "{VAR:BDFF:0263}"
+    },
+    {
+      "index": 612,
+      "label": "msg_Ev_m02_2099_talk_11",
+      "flags": 4,
+      "text": "A... aku menang?! Percobaan keseratus memang\nberuntung, ya!{VAR:0114:002F}"
+    },
+    {
+      "index": 613,
+      "label": "msg_4e5c8b730421ecbc7688b363c46a40dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0265}"
+    },
+    {
+      "index": 614,
+      "label": "msg_Ev_m02_2100_talk_01",
+      "flags": 4,
+      "text": "Aku kalah lagi. Berarti... sudah seratus kali\naku kalah di pertandingan promosi.{VAR:0114:002F}"
+    },
+    {
+      "index": 615,
+      "label": "msg_Ev_m02_2100_talk_22",
+      "flags": 0,
+      "text": "Makanya orang-orang memanggilku Le Z Éternel...{VAR:0114:002F}"
+    },
+    {
+      "index": 616,
+      "label": "msg_Ev_m02_2100_talk_02_f",
+      "flags": 0,
+      "text": "Yes!!!{VAR:0114:0006}"
+    },
+    {
+      "index": 617,
+      "label": "msg_Ev_m02_2100_talk_02_m",
+      "flags": 0,
+      "text": "Yes!!!{VAR:0114:0005}"
+    },
+    {
+      "index": 618,
+      "label": "msg_Ev_m02_2100_sys_03",
+      "flags": 0,
+      "text": "Kemenanganmu telah dikonfirmasi!"
+    },
+    {
+      "index": 619,
+      "label": "msg_Ev_m02_2100_sys_04",
+      "flags": 0,
+      "text": "Selamat! Sedang memproses promosimu."
+    },
+    {
+      "index": 620,
+      "label": "msg_Ev_m02_2100_sys_05",
+      "flags": 0,
+      "text": "Kamu naik ke {VAR:FF00:0006}Rank Y{VAR:FF00:0000}!"
+    },
+    {
+      "index": 621,
+      "label": "msg_Ev_m02_2100_talk_06",
+      "flags": 0,
+      "text": "Kamu memilih jurus dengan baik dan juga\nmemperhitungkan posisi Pokémon-mu... Itu tadi{VAR:BE00}\npertarungan Pokémon yang hebat!{VAR:0114:0004}"
+    },
+    {
+      "index": 622,
+      "label": "msg_Ev_m02_2100_talk_10_f",
+      "flags": 4,
+      "text": "Emma! Hai!{VAR:0114:0006}"
+    },
+    {
+      "index": 623,
+      "label": "msg_Ev_m02_2100_talk_10_m",
+      "flags": 4,
+      "text": "Emma! Hai!{VAR:0114:0005}"
+    },
+    {
+      "index": 624,
+      "label": "msg_Ev_m02_2100_talk_11",
+      "flags": 0,
+      "text": "Wajah baru, ya. Salam kenal, Trainer.{VAR:0114:0008}"
+    },
+    {
+      "index": 625,
+      "label": "msg_Ev_m02_2100_talk_12",
+      "flags": 0,
+      "text": "Namaku Emma.{VAR:0114:0008}"
+    },
+    {
+      "index": 626,
+      "label": "msg_Ev_m02_2100_talk_13",
+      "flags": 4,
+      "text": "Aku seorang detektif yang dipercaya untuk\nmenjaga kedamaian Lumiose City.{VAR:0114:0008}"
+    },
+    {
+      "index": 627,
+      "label": "msg_Ev_m02_2100_talk_14",
+      "flags": 0,
+      "text": "Boleh kenalkan aku dengan temanmu ini,\n{VAR:018B:0001}?{VAR:0114:0008}"
+    },
+    {
+      "index": 628,
+      "label": "msg_Ev_m02_2100_talk_15_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini {VAR:0100:0000}, anggota terbaru\nTeam MZ!{VAR:0114:0006}"
+    },
+    {
+      "index": 629,
+      "label": "msg_Ev_m02_2100_talk_15_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini {VAR:0100:0000}, anggota terbaru\nTeam MZ!{VAR:0114:0005}"
+    },
+    {
+      "index": 630,
+      "label": "msg_Ev_m02_2100_talk_16",
+      "flags": 4,
+      "text": "Ah, pantas saja.{VAR:BE01}\nAku cuma melihat sedikit pertandingan promosimu—\nkebetulan lewat saat menyelidiki Pokémon{VAR:BE00}\nyang mencurigakan.{VAR:BE01}\nTapi dari yang kulihat, Team MZ dapat Trainer\nbaru yang hebat.{VAR:0114:0008}"
+    },
+    {
+      "index": 631,
+      "label": "msg_Ev_m02_2100_talk_17",
+      "flags": 4,
+      "text": "Pasti AZ juga senang. Meskipun dari wajahnya\ngak bakal kelihatan, sih.{VAR:0114:0008}"
+    },
+    {
+      "index": 632,
+      "label": "msg_Ev_m02_2100_talk_18",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ngomong-ngomong, {VAR:018B:0001}, maaf aku belum\nmenemukan petunjuk soal orang yang kamu cari...{VAR:0114:0008}"
+    },
+    {
+      "index": 633,
+      "label": "msg_Ev_m02_2100_talk_19",
+      "flags": 4,
+      "text": "Aku cuma mau kasih tahu itu aja—tapi sekarang\naku harus kembali. Selamat malam!{VAR:0114:0008}"
+    },
+    {
+      "index": 634,
+      "label": "msg_Ev_m02_2100_talk_20_f",
+      "flags": 4,
+      "text": "Emma itu detektif top di Lumiose City—sekaligus\nPokémon Trainer yang super berbakat!{VAR:BE01}\nKalau dia bilang kamu hebat, berarti kamu\nmemang keren banget, {VAR:0100:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 635,
+      "label": "msg_Ev_m02_2100_talk_20_m",
+      "flags": 4,
+      "text": "Emma itu detektif top di Lumiose City—sekaligus\nPokémon Trainer yang super berbakat!{VAR:BE01}\nKalau dia bilang kamu hebat, berarti kamu\nmemang istimewa, {VAR:0100:0000}!{VAR:0114:0005}"
+    },
+    {
+      "index": 636,
+      "label": "msg_Ev_m02_2100_talk_21_f",
+      "flags": 4,
+      "text": "Pokoknya, berhubung kamu sudah promosi dan\nsemuanya beres, waktunya kita juga istirahat!{VAR:0114:0006}"
+    },
+    {
+      "index": 637,
+      "label": "msg_Ev_m02_2100_talk_21_m",
+      "flags": 4,
+      "text": "Pokoknya, berhubung kamu sudah promosi dan\nsemuanya beres, waktunya kita juga istirahat!{VAR:0114:0005}"
+    },
+    {
+      "index": 638,
+      "label": "msg_2e9d3ce1987fb836db2e223421d76a91",
+      "flags": 0,
+      "text": "{VAR:BDFF:027E}"
+    },
+    {
+      "index": 639,
+      "label": "msg_Ev_m02_2110_talk_01_f",
+      "flags": 4,
+      "text": "Ahhh. Hotelku tercinta.{VAR:0114:0006}"
+    },
+    {
+      "index": 640,
+      "label": "msg_Ev_m02_2110_talk_01_m",
+      "flags": 4,
+      "text": "Ahhh. Hotelku tercinta.{VAR:0114:0005}"
+    },
+    {
+      "index": 641,
+      "label": "msg_Ev_m02_2110_talk_02",
+      "flags": 0,
+      "text": "Kami pulang!{VAR:0114:000C}"
+    },
+    {
+      "index": 642,
+      "label": "msg_Ev_m02_2110_talk_30",
+      "flags": 0,
+      "text": "{VAR:018B:0001}, kalau mau pulang ke hotel,\nsetidaknya kasih kabar dong?{VAR:0114:000B}"
+    },
+    {
+      "index": 643,
+      "label": "msg_Ev_m02_2110_talk_31",
+      "flags": 0,
+      "text": "Kyururu."
+    },
+    {
+      "index": 644,
+      "label": "msg_Ev_m02_2110_talk_32",
+      "flags": 0,
+      "text": "Gimana rasanya bertanding pertama kali di\nZ-A Royale, {VAR:0100:0000}?{VAR:0114:000C}"
+    },
+    {
+      "index": 645,
+      "label": "msg_Ev_m02_2110_select_05",
+      "flags": 4,
+      "text": "Aku sudah Rank Y sekarang!"
+    },
+    {
+      "index": 646,
+      "label": "msg_Ev_m02_2110_select_06",
+      "flags": 0,
+      "text": "Rasanya kayak kemenangan!"
+    },
+    {
+      "index": 647,
+      "label": "msg_Ev_m02_2110_talk_33",
+      "flags": 4,
+      "text": "Astaga, keren banget! Kamu memang berbakat!{VAR:0114:000C}"
+    },
+    {
+      "index": 648,
+      "label": "msg_Ev_m02_2110_talk_34",
+      "flags": 4,
+      "text": "Aku setuju sama Lida, tapi jangan cepat puas.\nJangan lupa, lawannya itu Zach—Le Z Éternel.{VAR:0114:000B}"
+    },
+    {
+      "index": 649,
+      "label": "msg_Ev_m02_2110_talk_03_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu gak bakal bilang gitu kalau lihat\npertandingannya, Naveen!{VAR:BE01}\n{VAR:0100:0000} punya potensi besar! Aku yakin\ndia bakal langsung melesat naik rank!{VAR:0114:0006}"
+    },
+    {
+      "index": 650,
+      "label": "msg_Ev_m02_2110_talk_03_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu gak paham, Naveen—kamu gak lihat\npertandingannya!{VAR:BE01}\n{VAR:0100:0000} punya potensi besar! Aku yakin\ndia bakal langsung melesat naik rank!{VAR:0114:0005}"
+    },
+    {
+      "index": 651,
+      "label": "msg_Ev_m02_2110_talk_04",
+      "flags": 0,
+      "text": "Iya, beneran!{VAR:BE01}\nDia padahal baru banget jadi Pokémon Trainer,\ntapi langsung menang promosi. Hebat banget!{VAR:0114:000C}"
+    },
+    {
+      "index": 652,
+      "label": "msg_Ev_m02_2110_talk_26_f",
+      "flags": 0,
+      "text": "Team MZ siap melaju ke puncak!{VAR:BE01}\nOh iya, kamu tahu arti singkatan “MZ” di nama\ntim kita, {VAR:0100:0000}?{VAR:0114:000C}"
+    },
+    {
+      "index": 653,
+      "label": "msg_Ev_m02_2110_talk_26_m",
+      "flags": 0,
+      "text": "Team MZ siap melaju ke puncak!{VAR:BE01}\nOh iya, kamu tahu arti singkatan “MZ” di nama\ntim kita, {VAR:0100:0000}?{VAR:0114:000C}"
+    },
+    {
+      "index": 654,
+      "label": "msg_Ev_m02_2110_select_01",
+      "flags": 0,
+      "text": "Gak tahu..."
+    },
+    {
+      "index": 655,
+      "label": "msg_Ev_m02_2110_select_02",
+      "flags": 0,
+      "text": "Enggak, apa tuh?"
+    },
+    {
+      "index": 656,
+      "label": "msg_Ev_m02_2110_talk_07_f",
+      "flags": 0,
+      "text": "M itu dari Mega Evolution, dan Z itu dari\nHotel Z!{VAR:0114:0006}"
+    },
+    {
+      "index": 657,
+      "label": "msg_Ev_m02_2110_talk_07_m",
+      "flags": 0,
+      "text": "M itu dari Mega Evolution, dan Z itu dari\nHotel Z!{VAR:0114:0005}"
+    },
+    {
+      "index": 658,
+      "label": "msg_Ev_m02_2110_talk_13",
+      "flags": 0,
+      "text": "Bagaimana hasil {VAR:0100:0000} malam ini?{VAR:0114:000A}"
+    },
+    {
+      "index": 659,
+      "label": "msg_Ev_m02_2110_talk_14_f",
+      "flags": 0,
+      "text": "Hei, AZ! Kayaknya kita bisa melindungi masa\ndepan Lumiose kalau ada {VAR:0100:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 660,
+      "label": "msg_Ev_m02_2110_talk_14_m",
+      "flags": 0,
+      "text": "Hei, AZ! Kayaknya kita bisa melindungi masa\ndepan Lumiose kalau ada {VAR:0100:0000}.{VAR:0114:0005}"
+    },
+    {
+      "index": 661,
+      "label": "msg_Ev_m02_2110_talk_15",
+      "flags": 0,
+      "text": "Wah, {VAR:018B:0001}. Kamu seyakin itu?{VAR:0114:000C}"
+    },
+    {
+      "index": 662,
+      "label": "msg_Ev_m02_2110_talk_16_f",
+      "flags": 0,
+      "text": "Habisnya, Emma aja sampai memuji dia!{VAR:0114:0006}"
+    },
+    {
+      "index": 663,
+      "label": "msg_Ev_m02_2110_talk_16_m",
+      "flags": 0,
+      "text": "Habisnya, Emma aja sampai memuji dia!{VAR:0114:0005}"
+    },
+    {
+      "index": 664,
+      "label": "msg_Ev_m02_2110_talk_17",
+      "flags": 0,
+      "text": "Kalian bertemu Emma, ya? Dia adalah Pokémon\nTrainer yang luar biasa.{VAR:0114:000A}"
+    },
+    {
+      "index": 665,
+      "label": "msg_Ev_m02_2110_talk_18",
+      "flags": 4,
+      "text": "Andai saja dia bisa ikut membantu kita... Tapi\ndia punya tugas sendiri yang harus dijalankan.{VAR:0114:000A}"
+    },
+    {
+      "index": 666,
+      "label": "msg_Ev_m02_2110_talk_19",
+      "flags": 0,
+      "text": "Kita harus berharap persaingan ini melahirkan\npengguna Mega Evolution terkuat bagi kita.{VAR:BE01}\nDengan begitu, Pokémon dan warga kota ini\nakhirnya bisa hidup tenang.{VAR:0114:000A}"
+    },
+    {
+      "index": 667,
+      "label": "msg_Ev_m02_2110_talk_20",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Aku harap kamu juga ikut berkontribusi,\n{VAR:0100:0000}.{VAR:0114:000A}"
+    },
+    {
+      "index": 668,
+      "label": "msg_Ev_m02_2110_talk_35",
+      "flags": 0,
+      "text": "Boleh bilang sesuatu gak?{VAR:BE01}\nIkut Z-A Royale itu menguras banyak tenaga,\njadi... aku lapar!{VAR:0114:000C}"
+    },
+    {
+      "index": 669,
+      "label": "msg_Ev_m02_2110_talk_21",
+      "flags": 0,
+      "text": "Isi dapur boleh kalian pakai, seperti biasa.\nTapi aku sendiri mau beristirahat dulu.{VAR:0114:000A}"
+    },
+    {
+      "index": 670,
+      "label": "msg_Ev_m02_2110_talk_22",
+      "flags": 0,
+      "text": "Kyururu."
+    },
+    {
+      "index": 671,
+      "label": "msg_Ev_m02_2110_talk_23_f",
+      "flags": 4,
+      "text": "Oke! Serahkan urusan masak-memasak padaku.{VAR:0114:0006}"
+    },
+    {
+      "index": 672,
+      "label": "msg_Ev_m02_2110_talk_23_m",
+      "flags": 0,
+      "text": "Waktunya pamer keahlian memasakku, nih!{VAR:0114:0005}"
+    },
+    {
+      "index": 673,
+      "label": "msg_Ev_m02_2110_talk_36",
+      "flags": 0,
+      "text": "Tolong buatkan aku sesuatu yang normal, ya?{VAR:0114:000B}"
+    },
+    {
+      "index": 674,
+      "label": "msg_Ev_m02_2110_talk_24",
+      "flags": 4,
+      "text": "Aku mau makan apa aja kok, asal cepat matang.{VAR:0114:000C}"
+    },
+    {
+      "index": 675,
+      "label": "msg_Ev_m02_2110_talk_25",
+      "flags": 4,
+      "text": "Ehm. Sebaiknya kamu lebih spesifik, soalnya...\nYah, kamu tahu sendiri bakal dapat apa.{VAR:0114:000B}"
+    },
+    {
+      "index": 676,
+      "label": "msg_c56ddde525f0a42a3c7774c0ed7a8f43",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A4}"
+    },
+    {
+      "index": 677,
+      "label": "msg_Ev_m02_2120_talk_01_f",
+      "flags": 0,
+      "text": "Bon appétit!{VAR:0114:0006}"
+    },
+    {
+      "index": 678,
+      "label": "msg_Ev_m02_2120_talk_01_m",
+      "flags": 0,
+      "text": "Bon appétit!{VAR:0114:0005}"
+    },
+    {
+      "index": 679,
+      "label": "msg_Ev_m02_2120_select_01",
+      "flags": 0,
+      "text": "Ini makanan apa, sih?"
+    },
+    {
+      "index": 680,
+      "label": "msg_Ev_m02_2120_select_02",
+      "flags": 4,
+      "text": "Ini... kari, ya?"
+    },
+    {
+      "index": 681,
+      "label": "msg_Ev_m02_2120_select_03",
+      "flags": 4,
+      "text": "Ini... croissant, ya?"
+    },
+    {
+      "index": 682,
+      "label": "msg_Ev_m02_2120_talk_02_f",
+      "flags": 0,
+      "text": "Apanya yang bikin bingung?{VAR:BE01}\nIni ide brilianku: kari croissant! Kuciptakan\njadi menu andalan hotel yang diburu orang.{VAR:0114:0006}"
+    },
+    {
+      "index": 683,
+      "label": "msg_Ev_m02_2120_talk_02_m",
+      "flags": 4,
+      "text": "Masa kamu gak paham sih sama hidangan ini!{VAR:BE01}\nIni kreasi orisinalku: kari croissant! Kubuat\njadi menu andalan hotel yang diburu orang.{VAR:0114:0005}"
+    },
+    {
+      "index": 684,
+      "label": "msg_Ev_m02_2120_talk_03_f",
+      "flags": 4,
+      "text": "Ini memadukan croissant lezat khas Lumiose\ndengan kari legendaris Galar demi membuka{VAR:BE00}\npotensi penuh keduanya!{VAR:0114:0006}"
+    },
+    {
+      "index": 685,
+      "label": "msg_Ev_m02_2120_talk_03_m",
+      "flags": 4,
+      "text": "Ini memadukan croissant lezat khas Lumiose\ndengan kari legendaris Galar untuk mengeluarkan{VAR:BE00}\nkeunggulan keduanya!{VAR:0114:0005}"
+    },
+    {
+      "index": 686,
+      "label": "msg_Ev_m02_2120_talk_04",
+      "flags": 0,
+      "text": "Aromanya langsung bikin selera makanku naik!\nAku bisa makan masakanmu terus, {VAR:018B:0001}.{VAR:0114:000C}"
+    },
+    {
+      "index": 687,
+      "label": "msg_Ev_m02_2120_talk_05",
+      "flags": 4,
+      "text": "Aku menolak mentah-mentah hidangan aneh itu.{VAR:0114:000B}"
+    },
+    {
+      "index": 688,
+      "label": "msg_Ev_m02_2120_talk_06_f",
+      "flags": 0,
+      "text": "Kamu selalu bilang gitu, tapi ujung-ujungnya\nmasakanku selalu ludes kamu habiskan.{VAR:0114:0006}"
+    },
+    {
+      "index": 689,
+      "label": "msg_Ev_m02_2120_talk_06_m",
+      "flags": 0,
+      "text": "Kamu selalu bilang gitu, tapi ujung-ujungnya\nmasakanku selalu ludes kamu habiskan.{VAR:0114:0005}"
+    },
+    {
+      "index": 690,
+      "label": "msg_Ev_m02_2120_talk_07",
+      "flags": 4,
+      "text": "A-aku cuma dididik untuk tidak pernah\nmembuang-buang makanan.{VAR:0114:000B}"
+    },
+    {
+      "index": 691,
+      "label": "msg_Ev_m02_2120_talk_08",
+      "flags": 0,
+      "text": "Kamu pemilih banget, Naveen. Mungkin karena\nkamu lahir dan besar di Lumiose, ya.{VAR:0114:000C}"
+    },
+    {
+      "index": 692,
+      "label": "msg_Ev_m02_2120_talk_09",
+      "flags": 4,
+      "text": "Aku mau makan banyak hal, tapi kalau kari\ncroissant, aku kasih batas tegas.{VAR:0114:000B}"
+    },
+    {
+      "index": 693,
+      "label": "msg_Ev_m02_2120_talk_10_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Maaf ya jadi ribut begini, {VAR:0100:0000}.{VAR:BE01}\nTapi serius, aku senang kamu datang ke sini.{VAR:0114:0006}"
+    },
+    {
+      "index": 694,
+      "label": "msg_Ev_m02_2120_talk_10_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Maaf ya suasananya jadi panas, {VAR:0100:0000}.{VAR:BE01}\nTapi serius, aku senang kamu datang ke sini.{VAR:0114:0005}"
+    },
+    {
+      "index": 695,
+      "label": "msg_Ev_m02_2120_talk_11",
+      "flags": 0,
+      "text": "Iya! Aku juga setuju banget!{VAR:BE01}\nKehadiranmu bikin aku yakin semuanya bakal\nberjalan lancar buat kita.{VAR:0114:000C}"
+    },
+    {
+      "index": 696,
+      "label": "msg_Ev_m02_2120_select_04",
+      "flags": 4,
+      "text": "Aku senang bisa ada di sini!"
+    },
+    {
+      "index": 697,
+      "label": "msg_Ev_m02_2120_select_05",
+      "flags": 4,
+      "text": "Aku bakal berusaha sebaik mungkin"
+    },
+    {
+      "index": 698,
+      "label": "msg_Ev_m02_2120_talk_12_f",
+      "flags": 4,
+      "text": "Aku gak sabar melihat semua kemampuanmu!{VAR:0114:0006}"
+    },
+    {
+      "index": 699,
+      "label": "msg_Ev_m02_2120_talk_12_m",
+      "flags": 4,
+      "text": "Aku gak sabar melihat semua kemampuanmu!{VAR:0114:0005}"
+    },
+    {
+      "index": 700,
+      "label": "msg_Ev_m02_2120_talk_13_f",
+      "flags": 0,
+      "text": "Sekarang ayo makan!{VAR:0114:0006}"
+    },
+    {
+      "index": 701,
+      "label": "msg_Ev_m02_2120_talk_13_m",
+      "flags": 0,
+      "text": "Sekarang ayo makan!{VAR:0114:0005}"
+    }
+  ]
+}

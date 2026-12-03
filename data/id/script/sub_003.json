@@ -1,0 +1,169 @@
+{
+  "category": "script",
+  "stem": "sub_003",
+  "rel_dat_path": "ik_message/dat/English/script/sub_003.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ev_sub_003_talk_01",
+      "flags": 4,
+      "text": "Aduh... Pinggangku...{VAR:BE01}\nOh, maaf ya, Nak. Kamu ke sini untuk\nmembantu permintaanku?{VAR:0114:0127}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ev_sub_003_talk_02",
+      "flags": 4,
+      "text": "Cincinku hilang di Dormez Bien Cemetery\nini, dan cincin itu penting sekali bagiku.{VAR:BE01}\nAduh... Ya ampun, pinggangku sakit...{VAR:0114:0127}"
+    },
+    {
+      "index": 2,
+      "label": "msg_ev_sub_003_talk_03",
+      "flags": 4,
+      "text": "Aku sedang berziarah ke makam orang\ntercinta saat Pokémon liar mendadak muncul!{VAR:BE01}\nDuh, kagetnya bukan main! Aku terjatuh\nkarena terkejut, dan—aduh! Kacau sekali!{VAR:0114:0127}"
+    },
+    {
+      "index": 3,
+      "label": "msg_ev_sub_003_talk_04",
+      "flags": 0,
+      "text": "Pokémon liar berkeliaran di Lumiose, lalu\npemakaman jadi Wild Zone... Cincinku tak{VAR:BE00}\nakan hilang kalau bukan karena hal ini!{VAR:0114:0127}"
+    },
+    {
+      "index": 4,
+      "label": "msg_ev_sub_003_talk_05",
+      "flags": 4,
+      "text": "Pokoknya, Pokémon bernama Sableye yang\nmelompat keluar dan bikin aku kaget sekali.{VAR:BE01}\nSeingatku, spesies itu hanya lemah pada\ntipe Fairy, jadi hati-hati kalau bertemu.{VAR:0114:0127}"
+    },
+    {
+      "index": 5,
+      "label": "msg_ev_sub_003_talk_06",
+      "flags": 4,
+      "text": "Cincinku jatuh di sekitar ujung jauh\npemakaman ini. Coba cari di sana ya, Nak!{VAR:0114:0127}"
+    },
+    {
+      "index": 6,
+      "label": "msg_6ab076699569cec298d968c3e4bedc38",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_ev_sub_003_talk_07",
+      "flags": 4,
+      "text": "Itu Sableye... Dan sepertinya ia memegang\ncincin yang sedang kamu cari!"
+    },
+    {
+      "index": 8,
+      "label": "msg_ev_sub_003_talk_08",
+      "flags": 0,
+      "text": "Lawan Sableye untuk merebut cincinnya?"
+    },
+    {
+      "index": 9,
+      "label": "msg_ev_sub_003_select_01",
+      "flags": 4,
+      "text": "Ayo lawan!"
+    },
+    {
+      "index": 10,
+      "label": "msg_ev_sub_003_select_02",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 11,
+      "label": "msg_ev_sub_003_talk_09",
+      "flags": 0,
+      "text": "BLEEEIII!!!"
+    },
+    {
+      "index": 12,
+      "label": "msg_ev_sub_003_talk_10",
+      "flags": 0,
+      "text": "Sableye kabur entah ke mana dan\nmeninggalkan Cherished Ring.{VAR:0114:0127}"
+    },
+    {
+      "index": 13,
+      "label": "msg_ev_sub_003_talk_11",
+      "flags": 0,
+      "text": "Sableye tadi memegang Cherished Ring.{VAR:0114:0127}"
+    },
+    {
+      "index": 14,
+      "label": "msg_ev_sub_003_talk_21",
+      "flags": 0,
+      "text": "Kembalikan cincin itu kepada klienmu!{VAR:0114:0127}"
+    },
+    {
+      "index": 15,
+      "label": "msg_921c3361b29f694f30778bc69dafe2ec",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_ev_sub_003_talk_12",
+      "flags": 0,
+      "text": "Halo lagi, Nak. Bagaimana pencariannya,\napakah berjalan lancar?{VAR:BE01}\nSemoga saja cincin malangku tidak ditelan\nPokémon liar atau diapa-apakan...{VAR:0114:0127}"
+    },
+    {
+      "index": 17,
+      "label": "msg_ev_sub_003_talk_13",
+      "flags": 4,
+      "text": "Oh! Itu dia—itu cincinku!{VAR:0114:0127}"
+    },
+    {
+      "index": 18,
+      "label": "msg_ev_sub_003_talk_22",
+      "flags": 0,
+      "text": "Kamu memberikan Cherished Ring ke klien."
+    },
+    {
+      "index": 19,
+      "label": "msg_ev_sub_003_talk_14",
+      "flags": 0,
+      "text": "Apa? Jadi Sableye itu yang membawa-bawa\ncincinku ke mana-mana, ya?{VAR:0114:0127}"
+    },
+    {
+      "index": 20,
+      "label": "msg_ev_sub_003_talk_15",
+      "flags": 4,
+      "text": "Tak kusangka Pokémon liar punya selera\nperhiasan sebagus itu.{VAR:0114:0127}"
+    },
+    {
+      "index": 21,
+      "label": "msg_ev_sub_003_talk_16",
+      "flags": 0,
+      "text": "Tapi setelah kembali, aku tak akan pernah\nmelepaskan cincin ini lagi.{VAR:BE01}\nBagaimanapun, ini cincin pernikahan dari\nsuamiku yang luar biasa.{VAR:0114:0127}"
+    },
+    {
+      "index": 22,
+      "label": "msg_ev_sub_003_talk_17",
+      "flags": 0,
+      "text": "Terima kasih ya, Nak. Sungguh. Dan tolong\nterima ini sebagai balas jasa.{VAR:0114:0127}"
+    },
+    {
+      "index": 23,
+      "label": "msg_ev_sub_003_talk_18",
+      "flags": 0,
+      "text": "Tahu tidak, mungkin nanti aku minta cincin\nini ditaruh di makamku saat aku tiada.{VAR:0114:0127}"
+    },
+    {
+      "index": 24,
+      "label": "msg_ev_sub_003_talk_19",
+      "flags": 0,
+      "text": "Siapa tahu? Mungkin seekor Sableye akan\nmembawanya kabur lagi.{VAR:0114:0127}"
+    },
+    {
+      "index": 25,
+      "label": "msg_ev_sub_003_talk_20",
+      "flags": 4,
+      "text": "Kalau begitu, semoga Sableye itu senang.{VAR:BE01}\nSetidaknya itu hadiah untuk selera bagusnya—\nmeski ia cuma Pokémon liar!{VAR:0114:0127}"
+    },
+    {
+      "index": 26,
+      "label": "msg_ev_sub_003_talk_23",
+      "flags": 4,
+      "text": "Setelah aku tiada, aku akan merasa terhormat\njika Sableye mau menjaga cincinku.{VAR:BE01}\nCincin ini menyimpan banyak kenangan indah...{VAR:0114:0127}"
+    }
+  ]
+}

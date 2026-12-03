@@ -1,0 +1,163 @@
+{
+  "category": "script",
+  "stem": "t1_i004c",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i004c.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t1_i004c_speech_01",
+      "flags": 0,
+      "text": "Kami bangga hanya menyajikan yang terbaik.\nSelamat datang di Restaurant Le Wow."
+    },
+    {
+      "index": 1,
+      "label": "msg_t1_i004c_speech_10",
+      "flags": 0,
+      "text": "Ingin mencicipi full course mewah?\nSilakan lewat sini, ya. {ICON:Text_icon1}"
+    },
+    {
+      "index": 2,
+      "label": "msg_t1_i004c_speech_02",
+      "flags": 0,
+      "text": "Restaurant Le Wow\nmemang benar-benar... wow!"
+    },
+    {
+      "index": 3,
+      "label": "msg_t1_i004c_speech_03",
+      "flags": 0,
+      "text": "Rasanya enak banget sampai bikin melayang.\nBahagia rasanya masih hidup!"
+    },
+    {
+      "index": 4,
+      "label": "msg_t1_i004c_speech_04",
+      "flags": 4,
+      "text": "Kuharap kita bisa mencapai\nkesepakatan yang memuaskan..."
+    },
+    {
+      "index": 5,
+      "label": "msg_t1_i004c_speech_05",
+      "flags": 0,
+      "text": "Nggak bisa mikir kalau perut kosong.\nMakan mewah dulu, lah!"
+    },
+    {
+      "index": 6,
+      "label": "msg_t1_i004c_speech_06",
+      "flags": 4,
+      "text": "Apa pun bisa terjadi di dunia\npertarungan, Bu."
+    },
+    {
+      "index": 7,
+      "label": "msg_t1_i004c_speech_07",
+      "flags": 0,
+      "text": "Kakak sama Pokémon-mu JAGOAN\nbanget kalau bertarung!"
+    },
+    {
+      "index": 8,
+      "label": "msg_t1_i004c_speech_08",
+      "flags": 0,
+      "text": "...Memangnya hidup cuma dari jadi\nPokémon Trainer itu cukup?"
+    },
+    {
+      "index": 9,
+      "label": "msg_t1_i004c_speech_09",
+      "flags": 4,
+      "text": "Aku percaya padamu, Kak."
+    },
+    {
+      "index": 10,
+      "label": "msg_t1_i004c_talk_10",
+      "flags": 0,
+      "text": "Serius deh, si nyebelin di kantorku bikin kesal.\nRasanya pengin kuhajar di pertarungan Pokémon!"
+    },
+    {
+      "index": 11,
+      "label": "msg_t1_i004c_talk_11",
+      "flags": 0,
+      "text": "Mm-hm, betul banget. Kamu benar sekali."
+    },
+    {
+      "index": 12,
+      "label": "msg_t1_i004c_speech_12",
+      "flags": 0,
+      "text": "Crème brûlée ini benar-benar\nyang terbaik dari yang terbaik..."
+    },
+    {
+      "index": 13,
+      "label": "msg_t1_i004c_speech_13",
+      "flags": 0,
+      "text": "Lapisan karamel di atasnya\nbenar-benar sempurna!"
+    },
+    {
+      "index": 14,
+      "label": "msg_t1_i004c_talk_14",
+      "flags": 4,
+      "text": "Jarang-jarang ada tempat yang menarik minat\nPokémon Trainer sekaligus pencinta kuliner."
+    },
+    {
+      "index": 15,
+      "label": "msg_t1_i004c_talk_15",
+      "flags": 0,
+      "text": "Pemiliknya, Christophe, bilang restoran ini\ncaranya mengasah pertarungan dan cita rasa...{VAR:BE01}\nKalau dipikir-pikir lagi, agak nggak masuk\nakal juga, ya?"
+    },
+    {
+      "index": 16,
+      "label": "msg_t1_i004c_talk_16",
+      "flags": 4,
+      "text": "Hidangan kami hanya boleh dinikmati saat\nsudah matang sempurna."
+    },
+    {
+      "index": 17,
+      "label": "msg_t1_i004c_speech_17",
+      "flags": 0,
+      "text": "Mau tanding sebentar\nhabis makan nanti?"
+    },
+    {
+      "index": 18,
+      "label": "msg_t1_i004c_speech_18",
+      "flags": 0,
+      "text": "Tentu! Bertarung adalah cara\nterbaik untuk saling mengenal."
+    },
+    {
+      "index": 19,
+      "label": "msg_t1_i004c_speech_19",
+      "flags": 4,
+      "text": "Aku melatih Pokémon partnerku agar suka\nhidangan penutup mewah sepertiku."
+    },
+    {
+      "index": 20,
+      "label": "msg_t1_i004c_speech_21",
+      "flags": 4,
+      "text": "Hari ini aku kecapekan banget kerja,\njadi ini buat penyemangat diriku."
+    },
+    {
+      "index": 21,
+      "label": "msg_t1_i004c_speech_20",
+      "flags": 4,
+      "text": "Yang ada di pikiranku cuma kapan\nkami para pelayan kebagian makan juga."
+    },
+    {
+      "index": 22,
+      "label": "msg_t1_i004c_talk_22",
+      "flags": 4,
+      "text": "Penting untuk merasakan kualitas bagus sejak\nkecil. Ayo, habiskan makananmu!"
+    },
+    {
+      "index": 23,
+      "label": "msg_t1_i004c_talk_23",
+      "flags": 4,
+      "text": "Bukan soal makan di mana, tapi sama siapa!\nAsal makanannya enak, di mana pun aku senang."
+    },
+    {
+      "index": 24,
+      "label": "msg_t1_i004c_talk_24",
+      "flags": 4,
+      "text": "Kalau terlalu terbiasa makan di Le Wow, kita\nbisa-bisa nggak nikmat lagi makan di tempat lain..."
+    },
+    {
+      "index": 25,
+      "label": "msg_t1_i004c_talk_25",
+      "flags": 0,
+      "text": "Kalau menurutku, santapan mewah Le Wow justru\nbikin kita lebih paham soal makanan!"
+    }
+  ]
+}

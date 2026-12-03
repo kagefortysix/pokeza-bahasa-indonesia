@@ -1,0 +1,79 @@
+{
+  "category": "script",
+  "stem": "byebye",
+  "rel_dat_path": "ik_message/dat/English/script/byebye.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_byebye_talk_01",
+      "flags": 4,
+      "text": "Kereta menuju bandara menunggu di peron.\nKamu mau meninggalkan Lumiose City?"
+    },
+    {
+      "index": 1,
+      "label": "msg_byebye_select_01",
+      "flags": 4,
+      "text": "Aku tetap di Lumiose"
+    },
+    {
+      "index": 2,
+      "label": "msg_byebye_select_02",
+      "flags": 4,
+      "text": "Selamat tinggal, Lumiose!"
+    },
+    {
+      "index": 3,
+      "label": "msg_byebye_talk_02",
+      "flags": 4,
+      "text": "Kamu yakin? Jika naik kereta itu, kamu\nakan meninggalkan {VAR:018B:0001} dan yang lain..."
+    },
+    {
+      "index": 4,
+      "label": "msg_byebye_select_03",
+      "flags": 0,
+      "text": "Tidak jadi, aku tetap di sini"
+    },
+    {
+      "index": 5,
+      "label": "msg_byebye_select_04",
+      "flags": 4,
+      "text": "Aku yakin! Adieu, Lumiose!"
+    },
+    {
+      "index": 6,
+      "label": "msg_byebye_talk_03",
+      "flags": 0,
+      "text": "Urusanmu di Lumiose belum selesai.\nSebaiknya jangan pergi dulu. Kamu yakin,{VAR:BE00}\nbenaran yakin mau naik kereta itu?"
+    },
+    {
+      "index": 7,
+      "label": "msg_byebye_select_05",
+      "flags": 0,
+      "text": "Baiklah, aku tetap di sini"
+    },
+    {
+      "index": 8,
+      "label": "msg_byebye_select_06",
+      "flags": 4,
+      "text": "Sudah kubilang, “Adieu, Lumiose!”"
+    },
+    {
+      "index": 9,
+      "label": "msg_byebye_talk_04",
+      "flags": 0,
+      "text": "Kamu naik kereta yang menuju ke bandara!"
+    },
+    {
+      "index": 10,
+      "label": "msg_byebye_talk_06",
+      "flags": 0,
+      "text": "Akhirnya tiba juga—adieu, Lumiose City..."
+    },
+    {
+      "index": 11,
+      "label": "msg_byebye_talk_05",
+      "flags": 0,
+      "text": "Aneh sekali! Kamu pasti ketiduran di\nbangku ini."
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "category": "sk",
+  "stem": "sub_142",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_142.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_142_01_talk_01",
+      "flags": 0,
+      "text": "Duh. Apa ketinggalan di rumah ya...?{VAR:0114:000B}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_142_01_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ah, {VAR:0100:0000}. Boleh enggak\naku minta tolong sesuatu?{VAR:0114:000B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_142_01_talk_03",
+      "flags": 4,
+      "text": "Pikir-pikir lagi... kayaknya Ansha orang yang\nkubutuhkan.{VAR:0114:000B}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_142_01_talk_04",
+      "flags": 4,
+      "text": "Ansha, kira-kira Hoopa bisa bantu aku soal\nsesuatu enggak ya...?{VAR:0114:000B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_142_01_talk_05",
+      "flags": 4,
+      "text": "Maaf, tidak bisa!{VAR:0114:01A5}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_142_01_talk_06",
+      "flags": 4,
+      "text": "Eeer...{VAR:0114:000B}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_142_01_talk_07",
+      "flags": 0,
+      "text": "Kekuatan Hoopa tidak boleh disalahgunakan\nuntuk jadi pesuruh pribadi siapa pun.{VAR:0114:01A5}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_142_01_talk_08",
+      "flags": 0,
+      "text": "Tapi... tapi bukannya kamu kadang—?{VAR:0114:000B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_142_01_talk_09",
+      "flags": 4,
+      "text": "Aku minta Hoopa bantu bawa koperku dari\nRichissime karena bakal bikin heboh kalau aku{VAR:BE00}\nketahuan menentengnya sendiri di Lumiose.{VAR:0114:01A5}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_142_01_talk_10",
+      "flags": 4,
+      "text": "Ingat pesan Mama tersayang: jangan pernah\nmengharapkan orang lain mengerjakan tugas kita.{VAR:0114:01A5}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_142_01_talk_11",
+      "flags": 4,
+      "text": "Ada benarnya juga sih. Aku udah sering banget\nmengandalkan {VAR:0100:0000} dan yang lain.{VAR:0114:000B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_142_01_talk_12",
+      "flags": 0,
+      "text": "Tapi kadang aku harus turun tangan sendiri!{VAR:0114:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_142_01_talk_13",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Bantu bakar semangatku lewat pertarungan,\n{VAR:0100:0000}—yang habis-habisan ya!{VAR:0114:000B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_142_01_talk_14",
+      "flags": 4,
+      "text": "Aku tunggu di luar kalau kamu udah siap.{VAR:0114:000B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_142_01_talk_15",
+      "flags": 0,
+      "text": "Aku dan Hoopa ikut nonton ya. Penasaran lihat\nNaveen kalau lagi serius!{VAR:0114:01A5}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_142_01_talk_16",
+      "flags": 0,
+      "text": "Pi hya hya!"
+    },
+    {
+      "index": 16,
+      "label": "msg_3bca0528433c2d8d1a82ae2d2acd5e06",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_142_10_talk_01",
+      "flags": 0,
+      "text": "Ayo bertarung serius, {VAR:0100:0000}!{VAR:0114:000B}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_142_10_select_01",
+      "flags": 0,
+      "text": "Ayo saja!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_142_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_142_10_talk_02",
+      "flags": 0,
+      "text": "Ini bukan cuma soal menang—aku mau lihat\nsejauh mana kemampuanku kalau berusaha!{VAR:0114:000B}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_142_10_talk_03",
+      "flags": 4,
+      "text": "Saatnya menguji nyaliku... melawan salah\nsatu Trainer terkuat di Lumiose!{VAR:0114:000B}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_142_10_wait_01",
+      "flags": 4,
+      "text": "Aku sudah tak sabar melihat kehebatan\nScrafty milik Naveen!{VAR:0114:01A5}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_142_10_wait_02",
+      "flags": 0,
+      "text": "Pii hya hya!"
+    },
+    {
+      "index": 24,
+      "label": "msg_3afa22a441c558dc39408f8695506b0e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_142_10_btl_01",
+      "flags": 0,
+      "text": "Kamu selalu membantuku, Scrafty.\nKali ini, giliranku membuatmu bersinar!{VAR:0114:000B}"
+    },
+    {
+      "index": 26,
+      "label": "msg_b89c11581be8744983a8fbbc6777c7df",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_142_20_talk_01",
+      "flags": 0,
+      "text": "Tahu kekuatanmu, aku sudah menduga kamu\nyang akan menang akhirnya!{VAR:BE01}\nTetap saja, aku bangga bisa mengimbangimu\ndan memberimu pertarungan sengit.{VAR:0114:000B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_142_20_talk_02",
+      "flags": 0,
+      "text": "Kalian berdua memang sangat kuat!{VAR:0114:01A5}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_142_20_talk_03",
+      "flags": 0,
+      "text": "Tapi sekuat itu pun, kamu tampak enggan\npulang ke rumah, Naveen... Boleh kutanya kenapa?{VAR:0114:01A5}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_142_20_talk_04",
+      "flags": 4,
+      "text": "Walau aku senang bertemu adikku... aku\nbetul-betul malas diceramahi Nenek lagi.{VAR:0114:000B}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_142_20_talk_05",
+      "flags": 0,
+      "text": "Maaf, Ansha—pasti kedengarannya egois,\npadahal kamu sangat merindukan ibumu.{VAR:0114:000B}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_142_20_talk_06",
+      "flags": 4,
+      "text": "Kalau bertemu nenekmu memang seburuk\nitu... mungkin tak apa kalau tak menemuinya?{VAR:0114:01A5}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_142_20_talk_07",
+      "flags": 0,
+      "text": "Apa?{VAR:0114:000B}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_142_20_talk_08",
+      "flags": 4,
+      "text": "Maksudku... aku cuma... tak menyangka\nkamu akan bilang begitu.{VAR:0114:000B}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_142_20_talk_09",
+      "flags": 0,
+      "text": "Jangan buang waktu berhargamu untuk hal\nyang kamu benci.{VAR:BE01}\nLebih baik gunakan untuk mengasah dirimu.{VAR:0114:01A5}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_142_20_talk_10",
+      "flags": 4,
+      "text": "Kalau nenekmu menerimamu nanti, syukurlah—\ntapi kalau tidak, kamu tetap bisa bangga!{VAR:0114:01A5}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_142_20_talk_11",
+      "flags": 0,
+      "text": "Zaff."
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_142_20_talk_12",
+      "flags": 0,
+      "text": "Kamu setuju dengan Ansha ya, Scrafty?{VAR:0114:000B}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_142_20_talk_13",
+      "flags": 0,
+      "text": "Yah, aku selalu bisa memakai keahlianku\nuntuk membuat adik kecilku tersenyum.{VAR:BE01}\nNenek pun mungkin menghargainya—beliau\nsangat menyayangi adikku.{VAR:0114:000B}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_142_20_talk_14",
+      "flags": 4,
+      "text": "Aku senang membantu! Mungkin aku bisa\nbuatkan donat spesial untuk adikmu.{VAR:0114:01A5}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_142_20_talk_15",
+      "flags": 4,
+      "text": "Aku yakin lama-lama nenekmu akan luluh\nsaat melihat perhatian dan kebaikanmu!{VAR:0114:01A5}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_142_20_talk_16",
+      "flags": 0,
+      "text": "Zaff!"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_142_20_talk_17",
+      "flags": 4,
+      "text": "Aku akan percaya pada bakat desainku—dan\nsuatu hari nanti meluluhkan hati Nenek!{VAR:BE01}\nPasti lega kalau tak perlu terus merasa\nkesal padanya...{VAR:0114:000B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_142_20_talk_18",
+      "flags": 0,
+      "text": "Bertarung melawanmu memberiku rasa\npercaya diri baru, {VAR:0100:0000}!{VAR:0114:000B}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_142_20_talk_19",
+      "flags": 4,
+      "text": "Aku akan terus mengejar mimpiku, dengan\njarum jahit di tangan... demi adikku,\ndan demi semua temanku!{VAR:0114:000B}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_142_20_talk_20",
+      "flags": 0,
+      "text": "Zaff!"
+    }
+  ]
+}

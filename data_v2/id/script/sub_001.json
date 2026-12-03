@@ -1,0 +1,157 @@
+{
+  "category": "script",
+  "stem": "sub_001",
+  "rel_dat_path": "ik_message/dat/English/script/sub_001.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_004_talk_01",
+      "flags": 0,
+      "text": "Wah, halo! Kamu asisten barunya Emma, ya?{VAR:0114:0125}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_004_talk_02",
+      "flags": 4,
+      "text": "Kalau begitu, aku langsung saja ke\npermintaanku, ya!{VAR:0114:0125}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_004_talk_03",
+      "flags": 0,
+      "text": "Soalnya, aku tertarik sekali dengan\nevolusi Pokémon.{VAR:0114:0125}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_004_talk_04",
+      "flags": 0,
+      "text": "Kamu tahu cara Pokémon berevolusi, kan?{VAR:BE01}\nMereka berubah dan makin kuat lewat EXP\ndari pertarungan, makin akrab dengan{VAR:BE00}\nTrainernya... Macam-macam caranya!{VAR:0114:0125}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_004_talk_05",
+      "flags": 4,
+      "text": "Dari semua cara evolusi yang ada, aku\npaling suka yang memakai item pemicu...{VAR:0114:0125}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_004_talk_06",
+      "flags": 0,
+      "text": "Jadi aku susah payah mendapatkan item\nseperti itu—yaitu Thunder Stone!{VAR:0114:0125}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_004_talk_07",
+      "flags": 0,
+      "text": "Tapi sayangnya ada satu masalah...{VAR:0114:0125}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_004_talk_08",
+      "flags": 4,
+      "text": "Aku tidak punya satu pun Pokémon yang\nberevolusi memakai Thunder Stone!{VAR:0114:0125}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_004_talk_09",
+      "flags": 4,
+      "text": "Aku sudah riset sedikit, dan sepertinya\nPokémon bernama Pikachu yang kubutuhkan.{VAR:0114:0125}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_004_talk_10",
+      "flags": 0,
+      "text": "Jadi inilah permintaanku—berikan aku\nseekor Pikachu!{VAR:0114:0125}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_004_talk_11",
+      "flags": 0,
+      "text": "Tentu saja kamu tidak akan pulang dengan\ntangan kosong. Kutukar dengan Heracross-ku!{VAR:0114:0125}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_004_talk_12",
+      "flags": 4,
+      "text": "Kalau kamu bawakan Pikachu untukku, akan\nkuberikan Heracross-ku sebagai gantinya!{VAR:BE01}\nKudengar Pikachu ada di Wild Zone 3.{VAR:0114:0125}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_004_talk_13",
+      "flags": 4,
+      "text": "Oh! Jangan-jangan kamu sudah bawa Pikachu\nuntukku?{VAR:BE01}\nKalau kamu tidak keberatan, aku mau tukar\nHeracross-ku dengan Pikachu milikmu itu.{VAR:0114:0125}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_004_select_01",
+      "flags": 0,
+      "text": "Boleh banget!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_004_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_004_talk_14",
+      "flags": 0,
+      "text": "Jadi kamu mau dengar permintaanku, tapi\nmenolak tukar denganku?{VAR:BE01}\nApa kamu cuma mau pamer Pikachu milikmu\nsaja nih?{VAR:0114:0125}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_004_talk_15",
+      "flags": 0,
+      "text": "Luar biasa! Ayo kita tukar kalau begitu!{VAR:0114:0125}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_004_talk_16",
+      "flags": 0,
+      "text": "Selamat datang di keluarga ini, Pikachu!{VAR:0114:0125}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_004_talk_17",
+      "flags": 4,
+      "text": "Sebagai hadiah perkenalan, izinkan aku\nmemakai Thunder Stone ini, ya!{VAR:0114:0125}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_004_talk_18",
+      "flags": 0,
+      "text": "Ya ampun! Pikachu berevolusi jadi Raichu!{VAR:0114:0125}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_004_talk_19",
+      "flags": 0,
+      "text": "Coba kita lihat Raichu itu Pokémon seperti\napa, ya? Menurut Pokédex-ku...{VAR:BE01}\nia menyimpan listrik di tubuhnya, lalu jadi\nagresif sampai menyerang Trainernya...{VAR:0114:0125}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_004_talk_23",
+      "flags": 0,
+      "text": "A-aduh... Yah, aku tahu bukan cuma Thunder\nStone batu yang bikin Pokémon berevolusi.{VAR:BE01}\nMasih banyak batu lain yang bisa dicari!{VAR:0114:0125}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_004_talk_20",
+      "flags": 4,
+      "text": "Pokoknya, terima kasih banyak bantuannya.{VAR:0114:0125}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_004_talk_21",
+      "flags": 0,
+      "text": "Sampaikan salamku untuk Emma, ya?{VAR:0114:0125}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_004_talk_22",
+      "flags": 0,
+      "text": "Heraaa!"
+    }
+  ]
+}

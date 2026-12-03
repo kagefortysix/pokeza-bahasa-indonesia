@@ -1,0 +1,103 @@
+{
+  "category": "script",
+  "stem": "t1_i005",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i005.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "t1_i005_bg_01",
+      "flags": 4,
+      "text": "Foto Mimi, partnernya Emma."
+    },
+    {
+      "index": 1,
+      "label": "t1_i005_bg_02",
+      "flags": 0,
+      "text": "Sepertinya ini berkas semua kasus yang\nsedang ditangani Emma."
+    },
+    {
+      "index": 2,
+      "label": "t1_i005_bg_03",
+      "flags": 0,
+      "text": "Wastafelnya cukup bersih. Pasti jarang\ndipakai."
+    },
+    {
+      "index": 3,
+      "label": "t1_i005_bg_04",
+      "flags": 4,
+      "text": "Foto Mimi bersama seorang pria berjas.\nMereka tampak sedang bersenang-senang."
+    },
+    {
+      "index": 4,
+      "label": "t1_i005_bg_05",
+      "flags": 4,
+      "text": "Foto Mimi bersama seorang pria berkacamata\nkhas. Mereka tampak bahagia."
+    },
+    {
+      "index": 5,
+      "label": "t1_i005_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu mau terus menang di Z-A Royale,\nperhatikan posisimu di arena pertarungan.{VAR:0114:0008}"
+    },
+    {
+      "index": 6,
+      "label": "t1_i005_talk_02",
+      "flags": 4,
+      "text": "Aku dapat laporan soal Rogue Mega-Evolved\nPokémon, tapi aku yakin Team MZ menanganinya!{VAR:0114:0008}"
+    },
+    {
+      "index": 7,
+      "label": "t1_i005_talk_03",
+      "flags": 0,
+      "text": "Ayo tanya-tanya sekitar siapa tahu ada yang\npunya info soal keberadaan Gwynn.{VAR:0114:0008}"
+    },
+    {
+      "index": 8,
+      "label": "t1_i005_talk_10",
+      "flags": 4,
+      "text": "Syukurlah kita berhasil menemukan Gwynn.\nSatu kasus lagi selesai!{VAR:0114:0008}"
+    },
+    {
+      "index": 9,
+      "label": "t1_i005_talk_04",
+      "flags": 0,
+      "text": "Orang bernama L itu... Dia selalu muncul\nbersama Zygarde. Tapi kenapa ya?{VAR:0114:0008}"
+    },
+    {
+      "index": 10,
+      "label": "t1_i005_talk_05",
+      "flags": 4,
+      "text": "Kulihat kamu naik peringkat di Z-A Royale\ndengan cukup mulus, ya.{VAR:0114:0008}"
+    },
+    {
+      "index": 11,
+      "label": "t1_i005_talk_06",
+      "flags": 4,
+      "text": "Kamu pakai Mega Evolution? Itu berguna saat\nmenghadapi Rogue Mega-Evolved Pokémon.{VAR:BE01}\nLagipula, Trainer perlu membuat Pokémonnya\nMega Evolve agar pengguna Mega Evolution{VAR:BE00}\nterkuat bisa muncul, seperti harapan AZ.{VAR:0114:0008}"
+    },
+    {
+      "index": 12,
+      "label": "t1_i005_talk_07",
+      "flags": 4,
+      "text": "Aku sudah mengejar banyak petunjuk, tapi tetap\nnggak tahu apa sebenarnya tujuan L.{VAR:BE00}\nJujur, ini bikin aku meragukan diriku sendiri.{VAR:0114:0008}"
+    },
+    {
+      "index": 13,
+      "label": "t1_i005_talk_08",
+      "flags": 0,
+      "text": "Apa pun yang terjadi dengan Prism Tower, aku\nakan menjaga kedamaian Lumiose. Itu janjiku{VAR:BE00}\npada Pak Looker.{VAR:0114:0008}"
+    },
+    {
+      "index": 14,
+      "label": "t1_i005_talk_09",
+      "flags": 0,
+      "text": "Masih banyak orang dan Pokémon yang butuh\nbantuan di Lumiose ini!{VAR:0114:0008}"
+    },
+    {
+      "index": 15,
+      "label": "msg_397fa36b23fd21cc7a4d9d9f0a5d01fd",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

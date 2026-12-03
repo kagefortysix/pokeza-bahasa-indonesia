@@ -1,0 +1,55 @@
+{
+  "category": "common",
+  "stem": "gameover",
+  "rel_dat_path": "ik_message/dat/English/common/gameover.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_all_dead_01",
+      "flags": 0,
+      "text": "Kamu buru-buru ke Pokémon Center sambil\nmelindungi Pokémon-mu yang kelelahan..."
+    },
+    {
+      "index": 1,
+      "label": "msg_all_dead_02",
+      "flags": 0,
+      "text": "Kamu buru-buru pulang ke rumah sambil\nmelindungi Pokémon-mu yang kelelahan..."
+    },
+    {
+      "index": 2,
+      "label": "msg_all_dead_03",
+      "flags": 0,
+      "text": "Kamu berlari ke Pokémon Center untuk\nmemulihkan diri dan menyusun ulang strategi..."
+    },
+    {
+      "index": 3,
+      "label": "msg_all_dead_04",
+      "flags": 0,
+      "text": "Kamu berlari pulang ke rumah untuk\nmemulihkan diri dan menyusun ulang strategi..."
+    },
+    {
+      "index": 4,
+      "label": "msg_all_dead_05",
+      "flags": 0,
+      "text": "Kamu berhasil merangkak keluar dari air!"
+    },
+    {
+      "index": 5,
+      "label": "msg_all_dead_06",
+      "flags": 0,
+      "text": "Kamu buru-buru ke tempat aman sambil\nmelindungi Pokémon-mu yang kelelahan..."
+    },
+    {
+      "index": 6,
+      "label": "BTL_STRID_STD_LoseEnd",
+      "flags": 4,
+      "text": "Semuanya menjadi gelap!"
+    },
+    {
+      "index": 7,
+      "label": "BTL_STRID_STD_LoseEnd_01",
+      "flags": 0,
+      "text": "... ... ...{VAR:BE01}\nSemuanya menjadi gelap!"
+    }
+  ]
+}

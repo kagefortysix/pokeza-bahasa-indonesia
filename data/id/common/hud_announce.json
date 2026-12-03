@@ -1,0 +1,139 @@
+{
+  "category": "common",
+  "stem": "hud_announce",
+  "rel_dat_path": "ik_message/dat/English/common/hud_announce.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_announce_01_01",
+      "flags": 0,
+      "text": "Kamu tidak bisa pergi lebih jauh lagi."
+    },
+    {
+      "index": 1,
+      "label": "hud_announce_02_01",
+      "flags": 0,
+      "text": "TBD"
+    },
+    {
+      "index": 2,
+      "label": "hud_announce_03_01",
+      "flags": 0,
+      "text": "Box kamu sudah penuh!"
+    },
+    {
+      "index": 3,
+      "label": "hud_announce_03_02",
+      "flags": 0,
+      "text": "Box kamu hampir penuh!"
+    },
+    {
+      "index": 4,
+      "label": "hud_announce_05_01",
+      "flags": 0,
+      "text": "Fajar mulai mendekat..."
+    },
+    {
+      "index": 5,
+      "label": "hud_announce_05_02",
+      "flags": 4,
+      "text": "Hari hampir pagi!"
+    },
+    {
+      "index": 6,
+      "label": "hud_announce_05_03",
+      "flags": 4,
+      "text": "Hari baru telah tiba!"
+    },
+    {
+      "index": 7,
+      "label": "hud_announce_05_04",
+      "flags": 0,
+      "text": "Malam mulai menyelimuti kota!"
+    },
+    {
+      "index": 8,
+      "label": "hud_announce_05_06",
+      "flags": 0,
+      "text": "Kamu berhasil kabur dengan aman!"
+    },
+    {
+      "index": 9,
+      "label": "hud_announce_05_07",
+      "flags": 0,
+      "text": "Matahari mulai condong..."
+    },
+    {
+      "index": 10,
+      "label": "hud_announce_05_08",
+      "flags": 0,
+      "text": "Matahari sebentar lagi terbenam!"
+    },
+    {
+      "index": 11,
+      "label": "msg_e63fe6c27830f33b255bc1837b0b2fce",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 12,
+      "label": "msg_d00dcc32e50e2400ccf53a3fa9543d11",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 13,
+      "label": "msg_62f92ea096d251b3bad27c7b003e1a1d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 14,
+      "label": "hud_announce_06_01",
+      "flags": 0,
+      "text": "Tas kamu penuh! Kamu tidak bisa mengambil apa pun lagi!"
+    },
+    {
+      "index": 15,
+      "label": "msg_abd0af0de64fc4113795b6fb458eef80",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "hud_announce_08_01",
+      "flags": 0,
+      "text": "Kamu tidak punya Poké Ball!"
+    },
+    {
+      "index": 17,
+      "label": "hud_announce_09_01",
+      "flags": 0,
+      "text": "Jangan sekarang! Fokus pada lawan di depan kamu!"
+    },
+    {
+      "index": 18,
+      "label": "hud_announce_09_02",
+      "flags": 0,
+      "text": "Ini bukan tempat untuk melempar Poké Ball sembarangan!"
+    },
+    {
+      "index": 19,
+      "label": "hud_announce_10_01",
+      "flags": 0,
+      "text": "Kamu dan Pokémon kamu lengah!"
+    },
+    {
+      "index": 20,
+      "label": "hud_announce_spot_01",
+      "flags": 0,
+      "text": "Titik perjalanan terdaftar!"
+    },
+    {
+      "index": 21,
+      "label": "hud_announce_spot_02",
+      "flags": 0,
+      "text": "{VAR:0105:0000}"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "category": "script",
+  "stem": "fld_item",
+  "rel_dat_path": "ik_message/dat/English/script/fld_item.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ui_item_get_item",
+      "flags": 0,
+      "text": "{VAR:0109:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_item_get_item_00",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 2,
+      "label": "msg_item_get_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapatkan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 3,
+      "label": "msg_item_get_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapatkan\n{VAR:0200:0002} {VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 4,
+      "label": "msg_item_get_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapatkan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 5,
+      "label": "msg_item_get_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapatkan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 6,
+      "label": "msg_item_get_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapatkan\n{VAR:0109:0001} {VAR:FF00:0008}{VAR:0107:0002}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 7,
+      "label": "msg_item_get_field_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menemukan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 8,
+      "label": "msg_item_get_field_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menemukan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 9,
+      "label": "msg_item_get_field_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menemukan\n{VAR:0200:0002} {VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 10,
+      "label": "msg_item_get_field_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menemukan\n{VAR:0109:0001} {VAR:FF00:0008}{VAR:0107:0002}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 11,
+      "label": "msg_item_get_fail_nowait",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sayang sekali! Tasmu tidak muat lagi\nuntuk {VAR:FF00:0008}{VAR:010A:0000}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 12,
+      "label": "msg_item_get_fail_field",
+      "flags": 0,
+      "text": "Kamu mendapatkan {VAR:FF00:0008}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nTapi... sayang sekali! Tasmu sudah penuh!"
+    },
+    {
+      "index": 13,
+      "label": "msg_item_get_pocket_nowait",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu memasukkan {VAR:010A:0001}\nke saku {VAR:FF00:0008}{VAR:0112:0002}{VAR:FF00:0000} di Tasmu."
+    },
+    {
+      "index": 14,
+      "label": "msg_item_pass_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menyerahkan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 15,
+      "label": "msg_item_pass_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menyerahkan\n{VAR:0200:0002} {VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 16,
+      "label": "msg_item_pass_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menyerahkan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 17,
+      "label": "msg_item_pass_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menyerahkan\n{VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 18,
+      "label": "msg_fc48960c66765f662a1d4949b8e346aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_fc7afa7b3b33b4e450a4e6219e052c95",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_ee12cf987eea3d625bbb715a3f671abf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_item_get_ribbon_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu memakaikan {VAR:0127:0001}\npada Pokémon-mu!"
+    },
+    {
+      "index": 22,
+      "label": "msg_item_get_mega_01",
+      "flags": 0,
+      "text": "Kamu mendapatkan {VAR:FF00:0008}{VAR:010A:0001}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 23,
+      "label": "msg_item_amaimitu_01",
+      "flags": 0,
+      "text": "Sepertinya tidak ada Pokémon di sekitar sini..."
+    },
+    {
+      "index": 24,
+      "label": "msg_593bb7508c0dca30290844dc4f0dcca1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_fld_rotompower_01",
+      "flags": 0,
+      "text": "Pokémon akan menetas dari Egg lebih cepat sekarang!"
+    },
+    {
+      "index": 26,
+      "label": "msg_fld_rotompower_02",
+      "flags": 0,
+      "text": "Kamu bakal dapat harga spesial di Poké Mart sekarang!"
+    },
+    {
+      "index": 27,
+      "label": "msg_fld_rotompower_03",
+      "flags": 0,
+      "text": "Kamu bakal dapat hadiah uang ekstra dari pertarungan sekarang!"
+    },
+    {
+      "index": 28,
+      "label": "msg_fld_rotompower_04",
+      "flags": 0,
+      "text": "Pokémon-mu bakal mendapat Exp. Points ekstra sekarang!"
+    },
+    {
+      "index": 29,
+      "label": "msg_fld_rotompower_05",
+      "flags": 0,
+      "text": "Pokémon-mu akan jadi lebih cepat akrab\nsekarang!"
+    },
+    {
+      "index": 30,
+      "label": "msg_fld_rotompower_06",
+      "flags": 0,
+      "text": "Peluang bertemu Pokémon liar\nmeningkat!"
+    },
+    {
+      "index": 31,
+      "label": "msg_fld_rotompower_07",
+      "flags": 0,
+      "text": "Peluang bertemu Pokémon liar\nmenurun!"
+    },
+    {
+      "index": 32,
+      "label": "msg_item_get_07",
+      "flags": 0,
+      "text": "Kamu mendapatkan TM{VAR:0202:0002} {VAR:0107:0003}!"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "category": "script",
+  "stem": "sub_034",
+  "rel_dat_path": "ik_message/dat/English/script/sub_034.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_12fdcd9937aa016ef2dafebb5d7f60da",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_034_001_talk_01",
+      "flags": 0,
+      "text": "Hei, Nak! Kamu sudah memanfaatkan jebakan\ndengan baik di pertarungan Pokémon belum?{VAR:0114:0143}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_034_001_talk_02",
+      "flags": 4,
+      "text": "Oh. Jebakan itu Move yang menyebar rintangan\ndi arena—seperti api, batu, dan semacamnya.{VAR:0114:0143}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_034_001_talk_03",
+      "flags": 0,
+      "text": "Jebakan bisa menghalangi jalanmu di arena,\natau melukai saat tersentuh olehmu.{VAR:0114:0143}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_034_001_talk_05",
+      "flags": 0,
+      "text": "Mau merasakan sendiri betapa ngerinya\njebakan itu? Dengan senang hati kutunjukkan!{VAR:0114:0143}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_034_001_talk_06",
+      "flags": 0,
+      "text": "Ajak aku ngobrol lagi kalau kamu sudah siap\nbelajar soal jebakan lewat pertarungan seru!{VAR:0114:0143}"
+    },
+    {
+      "index": 6,
+      "label": "msg_74f760808ebde16dd478825ed7bb2c88",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_034_010_talk_01",
+      "flags": 0,
+      "text": "Move jebakan itu keahlianku, lho.\nMau coba melawanku bertarung?{VAR:0114:0143}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_034_010_select_01",
+      "flags": 4,
+      "text": "Ayo, kuladeni!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_034_010_select_02",
+      "flags": 4,
+      "text": "Sebentar, aku siap-siap dulu"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_034_010_talk_02",
+      "flags": 0,
+      "text": "Persiapan, ya? Jujur aja sih, kayaknya nggak\nbanyak yang bisa disiapkan buat jebakan...{VAR:0114:0143}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_034_010_talk_03",
+      "flags": 0,
+      "text": "Asal tahu saja—semua Move Pokémon milikku\nadalah Move jebakan!{VAR:0114:0143}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_034_010_talk_04",
+      "flags": 0,
+      "text": "Memangnya kamu sanggup menghindari\nsemuanya satu per satu?{VAR:0114:0143}"
+    },
+    {
+      "index": 13,
+      "label": "msg_0e7b724567e9e53c73a84da384698f56",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_034_020_talk_01",
+      "flags": 0,
+      "text": "Jujur nih—aku nggak nyangka kamu bisa\nmengalahkanku meski sudah kukepung jebakan.{VAR:0114:0143}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_034_020_talk_02",
+      "flags": 4,
+      "text": "Susah banget kan bergerak sambil menghindari\nrintangan di mana-mana?{VAR:0114:0143}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_034_020_talk_03",
+      "flags": 0,
+      "text": "Lain kali coba pakai Move jebakan sendiri,\nya. Bertarung pakai otak, bukan cuma otot!{VAR:0114:0143}"
+    },
+    {
+      "index": 17,
+      "label": "msg_06cb6b2fe5e9c68b92d24929e444fdd9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_034_255_talk_01",
+      "flags": 0,
+      "text": "Lain kali coba pakai Move jebakan sendiri.\nBertarung pakai otak, seperti kataku selalu!{VAR:0114:0143}"
+    }
+  ]
+}

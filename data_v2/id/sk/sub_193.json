@@ -1,0 +1,271 @@
+{
+  "category": "sk",
+  "stem": "sub_193",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_193.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_193_001_talk_01",
+      "flags": 0,
+      "text": "Ri-ri! Me-me!"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_193_001_talk_02",
+      "flags": 0,
+      "text": "“Ri-ri! Me-me!”{VAR:0114:01E8}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_193_001_talk_03",
+      "flags": 0,
+      "text": "Mister Mister Rime Rime!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_193_001_talk_04",
+      "flags": 0,
+      "text": "“Mister Mister Rime Rime!”{VAR:0114:01E8}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_193_001_talk_05",
+      "flags": 0,
+      "text": "Rime-o, rime-o!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_193_001_talk_06",
+      "flags": 0,
+      "text": "“Rime-o, rime-o!”{VAR:0114:01E8}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_193_001_select_01",
+      "flags": 0,
+      "text": "Perlu kupanggilkan dokter?"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_193_001_select_02",
+      "flags": 0,
+      "text": "Kalian berdua lagi ngapain?"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_193_001_select_03",
+      "flags": 0,
+      "text": "Lagi menari sama Pokémon-mu?"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_193_001_talk_07",
+      "flags": 0,
+      "text": "“Perlu kupanggilkan dokter?”{VAR:0114:01E8}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_193_001_talk_08",
+      "flags": 0,
+      "text": "“Kalian berdua lagi ngapain?”{VAR:0114:01E8}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_193_001_talk_09",
+      "flags": 0,
+      "text": "“Lagi menari sama Pokémon-mu?”{VAR:0114:01E8}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_193_001_talk_10",
+      "flags": 4,
+      "text": "Oh, maaf. Aku dan partner-ku lagi latihan\npertunjukan kami.{VAR:0114:01E8}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_193_001_talk_11",
+      "flags": 0,
+      "text": "Ri ri me?"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_193_001_talk_12",
+      "flags": 4,
+      "text": "Aku Mike, sang master peniru! Walau...\nsebenarnya aku cuma bisa meniru Mr. Rime.{VAR:0114:01E8}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_193_001_talk_13",
+      "flags": 0,
+      "text": "Mungkin kamu bisa bantu kami latihan aksi baru!{VAR:BE01}\nKita bertarung di mana kami akan {VAR:FF00:0006}Mimic{VAR:FF00:0000}\njurusmu!{VAR:0114:01E8}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_193_001_talk_14",
+      "flags": 0,
+      "text": "Ri-ri! Me-me!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_193_001_talk_15",
+      "flags": 0,
+      "text": "“Ri-ri! Me-me!”{VAR:0114:01E8}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_193_001_talk_16",
+      "flags": 0,
+      "text": "Kasih tahu kalau kamu sudah siap tanding\ntiru-meniru!{VAR:0114:01E8}"
+    },
+    {
+      "index": 19,
+      "label": "msg_901a09f9d94032e0004be01ea3346838",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_193_010_talk_01",
+      "flags": 4,
+      "text": "Sudah siap ditiru?{VAR:0114:01E8}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_193_010_select_01",
+      "flags": 4,
+      "text": "Sudah siap!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_193_010_select_02",
+      "flags": 0,
+      "text": "Belum!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_193_010_talk_02",
+      "flags": 0,
+      "text": "“Sudah siap!”{VAR:0114:01E8}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_193_010_talk_03",
+      "flags": 0,
+      "text": "Maaf. Kebiasaan refleks.{VAR:BE01}\nBersiaplah untuk tanding tiru-meniru! Partner\nandalanku, Mr. Rime, bikin kamu melihat ganda!{VAR:0114:01E8}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_193_010_talk_04",
+      "flags": 0,
+      "text": "“Belum!”{VAR:0114:01E8}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_193_010_talk_05",
+      "flags": 0,
+      "text": "Maaf. Kebiasaan refleks.{VAR:BE01}\nAyolah, lawan kami! Partner andalanku, Mr. Rime,\npeniru jurus terbaik yang ada!{VAR:0114:01E8}"
+    },
+    {
+      "index": 27,
+      "label": "msg_12804c38b330cc2d6ff539143c2150f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_193_020_talk_01",
+      "flags": 4,
+      "text": "Tiruan kami tak bisa mengimbangi!{VAR:0114:01E8}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_193_020_talk_02",
+      "flags": 4,
+      "text": "Maksudku, kamu pakai Mimic seperti pro,\nMr. Rime. Aku saja yang timing-nya meleset.{VAR:0114:01E8}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_193_020_talk_03",
+      "flags": 0,
+      "text": "Tetap saja—gimana menurutmu tanding tiru tadi?\nSeru nggak?{VAR:0114:01E8}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_193_020_select_01",
+      "flags": 0,
+      "text": "Ya, aku sampai ngakak!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_193_020_select_02",
+      "flags": 4,
+      "text": "Lumayan seru sih..."
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_193_020_select_03",
+      "flags": 0,
+      "text": "Ri-ri! Me-me!"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_193_020_talk_04",
+      "flags": 0,
+      "text": "“Ya, aku sampai ngakak!”{VAR:BE01}\nWah, senang banget dengarnya. Makasih!{VAR:0114:01E8}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_193_020_talk_05",
+      "flags": 0,
+      "text": "“Lumayan seru sih...”{VAR:BE01}\nBoleh juga. Makasih! Kami akan terus latihan!{VAR:0114:01E8}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_193_020_talk_06",
+      "flags": 0,
+      "text": "“Ri-ri... Me-me”?{VAR:BE01}\nAduh. Kayaknya kamu lebih jago meniru dariku.{VAR:0114:01E8}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_193_020_talk_07",
+      "flags": 4,
+      "text": "Ngomong-ngomong, ini TM buat kenang-kenangan\nnamaku. Sebarkan ya!{VAR:0114:01E8}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_193_020_talk_08",
+      "flags": 0,
+      "text": "Seperti yang kamu lihat tadi, jurus {VAR:FF00:0006}Mimic {VAR:FF00:0000}\nmembuatmu meniru jurus terakhir lawan.{VAR:0114:01E8}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_193_020_talk_09",
+      "flags": 0,
+      "text": "Jadi peniru itu berat... atau setidaknya\nseberat siapa pun yang sedang kami tiru!{VAR:0114:01E8}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_193_020_talk_10",
+      "flags": 0,
+      "text": "Ri-ri! Me-me!"
+    },
+    {
+      "index": 41,
+      "label": "msg_4d33fcaa5b12abaef1a349cf9579ca36",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_193_255_talk_01",
+      "flags": 0,
+      "text": "Jadi peniru itu berat... atau setidaknya\nseberat siapa pun yang sedang kami tiru!{VAR:0114:01E8}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_193_255_talk_02",
+      "flags": 0,
+      "text": "Ri-ri! Me-me!"
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "category": "sk",
+  "stem": "sub_185",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_185.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_185_01_talk_01",
+      "flags": 0,
+      "text": "Ini... adalah Café Triste.{VAR:0114:01DE}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_185_01_talk_02",
+      "flags": 4,
+      "text": "Sesuai namanya, kami menjaga suasana\nyang... tenang dan sendu di sini.{VAR:0114:01DE}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_185_01_talk_03",
+      "flags": 4,
+      "text": "Dulu, bertahun-tahun lalu, kafe kami\nmendadak jadi jauh lebih populer.{VAR:BE01}\nKafe ini membeludak oleh pelanggan. Akhirnya,\nkami nggak sanggup melayani semuanya.{VAR:0114:01DE}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_185_01_talk_04",
+      "flags": 4,
+      "text": "Saking sibuknya aku sampai mau jambak rambut.\nKeramaian segitu? Aku bilang “non, merci!”{VAR:0114:01DE}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_185_01_talk_05",
+      "flags": 4,
+      "text": "Tapi kalau nggak ada pelanggan sama sekali,\nkami bisa bangkrut. Harus seimbang memang.{VAR:0114:01DE}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_185_01_talk_06",
+      "flags": 0,
+      "text": "Kamu paham maksudku, kan?{VAR:0114:01DE}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_185_01_select_01",
+      "flags": 0,
+      "text": "Ada maksud tertentu, ya?"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_185_01_select_02",
+      "flags": 4,
+      "text": "Aku bukan pembaca pikiran..."
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_185_01_talk_07",
+      "flags": 0,
+      "text": "Untuk menarik cukup pelanggan agar bertahan—\ntapi tidak sampai kewalahan—kami butuh{VAR:BE00}\nmenu yang menggiurkan secukupnya saja!{VAR:0114:01DE}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_185_01_talk_08",
+      "flags": 0,
+      "text": "Menurutmu hidangan apa yang cocok\nuntuk menu kami?{VAR:0114:01DE}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_185_01_select_03",
+      "flags": 0,
+      "text": "Lumiose Galette?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_185_01_select_04",
+      "flags": 0,
+      "text": "Croissant?"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_185_01_select_05",
+      "flags": 0,
+      "text": "Nasi kari?"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_185_01_talk_09",
+      "flags": 4,
+      "text": "Oh, Lumiose Galette mah ada di mana-mana!\nNon, merci!{VAR:0114:01DE}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_185_01_talk_10",
+      "flags": 0,
+      "text": "Kami bakal selamanya di bawah bayang-bayang\ntoko croissant Nouveau Café! Non, merci!{VAR:0114:01DE}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_185_01_talk_11",
+      "flags": 4,
+      "text": "Lalu dengar orang ngeluh rasanya kalah dari\nkari lezat Hotel Z? Non, merci!{VAR:0114:01DE}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_185_01_talk_12",
+      "flags": 0,
+      "text": "Mungkin sushi jawabannya!{VAR:0114:01DE}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_185_01_talk_13",
+      "flags": 4,
+      "text": "Rasanya ringan, nggak terlalu mengenyangkan...\ntapi tabrakan parah sama kopi! Pas untuk{VAR:BE00}\nmenarik segelintir penikmat sejati saja!{VAR:0114:01DE}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_185_01_talk_14",
+      "flags": 0,
+      "text": "Solusi yang cukup brilian, kalau boleh\nkubilang sendiri!{VAR:0114:01DE}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_185_01_talk_15",
+      "flags": 0,
+      "text": "Tapi aku bahkan belum pernah\ncoba bikin sushi...{VAR:0114:01DE}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_185_01_talk_16",
+      "flags": 4,
+      "text": "Dan riset ke Sushi High Roller bakal bikin\nbujet makanku jebol. Non, merci!{VAR:BE01}\nKali ini kamu paham maksudku, kan?{VAR:0114:01DE}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_185_01_talk_17",
+      "flags": 0,
+      "text": "Yah, sepertinya belum juga...{VAR:BE01}\nAku mau minta tolong perlihatkan Tatsugiri!\nAku mau lihat ketiga wujud ikannya itu!{VAR:0114:01DE}"
+    },
+    {
+      "index": 22,
+      "label": "msg_d0bd804bec30664c6c9f25058b933f33",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_185_10_talk_01",
+      "flags": 0,
+      "text": "Sudah bawa Tatsugiri untuk kutengok? Kalau\nsudah, yang wujud mana?{VAR:0114:01DE}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_185_10_select_01",
+      "flags": 0,
+      "text": "Bentuk Melengkung"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_185_10_select_02",
+      "flags": 0,
+      "text": "Bentuk Terkulai"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_185_10_select_03",
+      "flags": 0,
+      "text": "Bentuk Memanjang"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_185_10_select_04",
+      "flags": 0,
+      "text": "Belum ada sekarang"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_185_10_talk_02",
+      "flags": 4,
+      "text": "Excusez-moi! Itu bukan wujud yang kamu bilang!\nKamu kira aku nggak bisa bedakan? Non, merci!{VAR:0114:01DE}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_185_10_talk_03",
+      "flags": 0,
+      "text": "Kamu bukan tipe orang yang mengingkari janji,\nkan? Non, merci!{VAR:0114:01DE}"
+    },
+    {
+      "index": 30,
+      "label": "msg_97b4d13828d565928b4b933e63a83117",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_185_11_talk_01",
+      "flags": 0,
+      "text": "Jadi ini Tatsugiri Curly Form!{VAR:BE01}\nKayaknya susah bikin makanan melengkung begitu,\ntapi contoh ini sangat membantu.{VAR:0114:01DE}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_185_11_talk_02",
+      "flags": 0,
+      "text": "Ini sangat membantu. Aku nggak sabar lihat\nsemua wujud Tatsugiri.{VAR:0114:01DE}"
+    },
+    {
+      "index": 33,
+      "label": "msg_93522971f72e56865f82c9df256300eb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_185_12_talk_01",
+      "flags": 0,
+      "text": "Jadi ini Tatsugiri Droopy Form!{VAR:BE01}\nLucu juga sushi bisa melemas begitu tapi\ntetap menggugah selera!{VAR:0114:01DE}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_185_12_talk_02",
+      "flags": 0,
+      "text": "Ini sangat membantu. Aku nggak sabar lihat\nsemua wujud Tatsugiri.{VAR:0114:01DE}"
+    },
+    {
+      "index": 36,
+      "label": "msg_b0eef925d13c19032df92e86922ff69e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_185_13_talk_01",
+      "flags": 0,
+      "text": "Jadi ini Tatsugiri Stretchy Form!{VAR:BE01}\nKayaknya aku bisa akalin bentuk begini, asal\nada bahan yang pas buat ditaruh di atas nasi...{VAR:0114:01DE}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_185_13_talk_02",
+      "flags": 0,
+      "text": "Ini sangat membantu. Aku nggak sabar lihat\nsemua wujud Tatsugiri.{VAR:0114:01DE}"
+    },
+    {
+      "index": 39,
+      "label": "msg_21ec305673d482290727fc8edbd19c10",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_185_14_talk_01",
+      "flags": 4,
+      "text": "Terima kasih sudah memperlihatkan ketiga wujud\nTatsugiri padaku.{VAR:0114:01DE}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_185_14_talk_02",
+      "flags": 4,
+      "text": "Kurasa sekarang aku bisa coba bikin sushi yang\ncukup oke. Tunggu sebentar ya...{VAR:0114:01DE}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_185_14_talk_03",
+      "flags": 0,
+      "text": "Gimana? Menurutmu bagaimana?{VAR:BE01}\nJelas bukan buatan pro sih, tapi tampilannya\ncukup oke buat bikin orang penasaran.{VAR:0114:01DE}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_185_14_talk_04",
+      "flags": 0,
+      "text": "Artinya ini bakal jadi menu yang lakunya\nsedang-sedang saja, pas banget!{VAR:0114:01DE}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_185_14_talk_05",
+      "flags": 0,
+      "text": "Tunggu dulu—ini seriusan?!{VAR:0114:01DF}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_185_14_talk_06",
+      "flags": 0,
+      "text": "SUSHI... pakai KOPI?{VAR:0114:01DF}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_185_14_talk_07",
+      "flags": 0,
+      "text": "Lumiose memang surganya kuliner. Orang-orang\nbakal coba makan segala macam hal!{VAR:0114:01DF}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_185_14_talk_08",
+      "flags": 4,
+      "text": "Memang bukan aku yang makan sih, tapi dunia\nharus lihat ini!{VAR:0114:01DF}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_185_14_talk_09",
+      "flags": 0,
+      "text": "Hai, Brenda’s Besties! Aku balik lagi dengan\ntemuan kuliner asli Lumiose 100%!{VAR:0114:01DF}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_185_14_talk_10",
+      "flags": 0,
+      "text": "Kombo sushi-kopi ini BIKIN MELONGO dan\nmembuka DUNIA BARU!{VAR:BE01}\nCafé Triste naik level banget, buruan mampir!\nDadah!{VAR:0114:01DF}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_185_14_talk_11",
+      "flags": 0,
+      "text": "Ups, kelepasan lagi—livestream dadakan.\nHabisnya aku nggak bisa berhenti ubah dunia!{VAR:0114:01DF}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_185_14_talk_12",
+      "flags": 0,
+      "text": "Ini dia—tempat kombo sushi-kopi itu!"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_185_14_talk_13",
+      "flags": 0,
+      "text": "Hei, pesan kombo sushi-kopinya satu!"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_185_14_talk_15",
+      "flags": 4,
+      "text": "Satu kombo sushi-kopi— Duh, panjang banget...\nMungkin enaknya disebut Supi? Kopushi?"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_185_14_talk_14",
+      "flags": 0,
+      "text": "Pelanggannya kebanyakan! NON, MERCIII!!!{VAR:0114:01DE}"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "category": "script",
+  "stem": "sub_012",
+  "rel_dat_path": "ik_message/dat/English/script/sub_012.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_b97a78730b1b5c1f605a7ad9e90ed842",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_012_001_talk_03",
+      "flags": 0,
+      "text": "Hai! Aku seorang peracik parfum. Tugasku\nmeramu wewangian untuk dijadikan parfum.{VAR:0114:0131}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_012_001_talk_04",
+      "flags": 0,
+      "text": "Belakangan aku ingin membuat wewangian dari\ndedaunan Pokémon bernama Skiddo.{VAR:0114:0131}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_012_001_talk_07",
+      "flags": 0,
+      "text": "Tapi aku sendiri tidak punya Skiddo. Maukah\nkamu membawakanku seekor?{VAR:0114:0131}"
+    },
+    {
+      "index": 4,
+      "label": "msg_74dfc65a04850afa4581612cefe2d0a0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_012_002_talk_13",
+      "flags": 0,
+      "text": "Kabari aku ya kalau kamu sudah memasukkan\nSkiddo ke dalam party-mu!{VAR:0114:0131}"
+    },
+    {
+      "index": 6,
+      "label": "msg_ee5f7b0afe45d49db9ee60d587779659",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_012_010_talk_01",
+      "flags": 4,
+      "text": "Oh! Boleh aku ambil sedikit daun dari Skiddo-mu?{VAR:0114:0131}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_012_010_talk_04",
+      "flags": 4,
+      "text": "Aku ambil sejumput daun saja dari punggungmu,\nya?{VAR:0114:0131}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_012_010_talk_05",
+      "flags": 0,
+      "text": "Sip! Akan langsung kuracik jadi wewangian baru\nsekarang juga.{VAR:0114:0131}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_012_010_talk_06",
+      "flags": 0,
+      "text": "Parfum daun Skiddo buatanku sudah jadi!{VAR:0114:0131}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_012_010_talk_09",
+      "flags": 4,
+      "text": "Syukurlah aroma segar khas Skiddo berhasil\nterjaga dengan baik.{VAR:BE01}\nWangi dedaunan hijaunya begitu menyegarkan,\ntapi juga menenangkan di saat bersamaan!{VAR:0114:0131}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_012_010_talk_10",
+      "flags": 0,
+      "text": "Tau nggak, aromanya bahkan membangkitkan\nkenangan nostalgia.{VAR:0114:0131}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_012_010_talk_11",
+      "flags": 4,
+      "text": "Dulu waktu kecil, aku sering naik Skiddo\nkeliling kota...{VAR:0114:0131}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_012_010_talk_12",
+      "flags": 4,
+      "text": "Rasanya seperti aku berhasil mengemas aroma\nkota Lumiose di masa lalu ke dalam botol!{VAR:0114:0131}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_012_010_talk_14",
+      "flags": 4,
+      "text": "Kalau kita minta bantuan spesies Pokémon lain,\npasti kita bisa menciptakan berbagai parfum{VAR:BE00}\ndengan pesonanya masing-masing!{VAR:0114:0131}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_012_010_talk_15",
+      "flags": 0,
+      "text": "Mungkin lain kali aku akan minta bantuanmu lagi\nuntuk itu.{VAR:0114:0131}"
+    },
+    {
+      "index": 17,
+      "label": "msg_b3fc2411a3e398e1cd0e88df8a443a2e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_012_255_talk_01",
+      "flags": 0,
+      "text": "Aroma Pokémon meninggalkan kesan mendalam\ndalam ingatan kita, lho.{VAR:0114:0131}"
+    }
+  ]
+}

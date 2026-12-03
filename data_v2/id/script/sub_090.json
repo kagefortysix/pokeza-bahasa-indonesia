@@ -1,0 +1,145 @@
+{
+  "category": "script",
+  "stem": "sub_090",
+  "rel_dat_path": "ik_message/dat/English/script/sub_090.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_515cae39c976a706d2edd0671be7334f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_090_001_talk_01",
+      "flags": 0,
+      "text": "Lihat deh Floette milikku!{VAR:0114:0174}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_090_001_talk_02",
+      "flags": 4,
+      "text": "Kuevolusikan Flabébé tiap warna bunga, jadi kini\naku punya palet Floette yang lengkap dan kece!{VAR:0114:0174}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_090_001_talk_03",
+      "flags": 0,
+      "text": "Flo-la-la."
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_090_001_talk_04",
+      "flags": 4,
+      "text": "Sekarang aku ingin melihat kelima Floette\nmilikku bertarung bersama-sama.{VAR:0114:0174}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_090_001_talk_05",
+      "flags": 4,
+      "text": "Aku yakin itu bakal memberiku lebih banyak lagi\nide warna rambut buat kamu coba!{VAR:0114:0174}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_090_001_talk_06",
+      "flags": 0,
+      "text": "Di sinilah aku butuh bantuanmu.{VAR:BE01}\nMaukah kamu menolongku dan menghadapi\nkelima Floette milikku sekaligus?{VAR:0114:0174}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_090_001_talk_07",
+      "flags": 0,
+      "text": "Ajak aku bicara lagi kalau kamu sudah siap\nmenghadapi seluruh tim Floette milikku.{VAR:0114:0174}"
+    },
+    {
+      "index": 8,
+      "label": "msg_7cb83ed9bef5e97152f30dadb6161eb6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_090_010_talk_01",
+      "flags": 4,
+      "text": "Sudah siap melawan kelima Floette milikku\nyang penuh warna itu sekaligus?{VAR:0114:0174}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_090_010_select_01",
+      "flags": 0,
+      "text": "Ayo, siapa takut!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_090_010_select_02",
+      "flags": 4,
+      "text": "Sebentar, aku siap-siap dulu"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_090_010_talk_02",
+      "flags": 4,
+      "text": "Oh, aku paham kok. Kamu memang harus bersiap\nmatang untuk melawan semuanya sekaligus!{VAR:0114:0174}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_090_010_talk_03",
+      "flags": 0,
+      "text": "Ayo maju, Floette! Mari bertarung dengan penuh\nwarna!{VAR:0114:0174}"
+    },
+    {
+      "index": 14,
+      "label": "msg_89e447ec0b07f17059a439377ea5c89d",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_090_020_talk_01",
+      "flags": 0,
+      "text": "Tak terlukiskan dengan kata-kata...{VAR:0114:0174}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_090_020_talk_02",
+      "flags": 4,
+      "text": "Rasanya seperti kelima warna bunga itu berpadu\nmenciptakan warna yang benar-benar baru...{VAR:BE01}\nAku harus mewujudkan warna-warna itu!{VAR:0114:0174}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_090_020_talk_03",
+      "flags": 0,
+      "text": "Misalnya rangkaian warna pastel! Aku bisa\nbuatnya dengan mencampur warna lain dan putih!{VAR:0114:0174}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_090_020_sys_01",
+      "flags": 0,
+      "text": "Sembilan warna rambut pastel kini tersedia di\nsalon rambut."
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_090_020_talk_04",
+      "flags": 0,
+      "text": "Sekarang warga Lumiose bisa menikmati berbagai\nwarna rambut, semuanya berkat kamu!{VAR:0114:0174}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_090_020_talk_05",
+      "flags": 4,
+      "text": "Tentu saja, kalau kamu ingin mengubah gaya\nrambutmu juga, datang saja ke salon rambut!{VAR:0114:0174}"
+    },
+    {
+      "index": 21,
+      "label": "msg_a6130e8724317308043db974869ebed0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_090_255_talk_01",
+      "flags": 4,
+      "text": "Kudengar ada Floette yang sangat langka di\nLumiose ini. Yang bunganya berwarna hitam.{VAR:0114:0174}"
+    }
+  ]
+}

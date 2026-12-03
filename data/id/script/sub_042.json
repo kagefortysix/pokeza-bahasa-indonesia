@@ -1,0 +1,121 @@
+{
+  "category": "script",
+  "stem": "sub_042",
+  "rel_dat_path": "ik_message/dat/English/script/sub_042.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_d9b28e805b9bc067b3887f9025097f64",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_042_001_talk_01",
+      "flags": 0,
+      "text": "“Leftovers” itu nama item yang lucu sekali,\nya kan?{VAR:0114:014B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_042_001_talk_02",
+      "flags": 0,
+      "text": "Leftovers, Leftovers, hatiku terpikat! ♪{VAR:0114:014B}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_042_001_talk_03",
+      "flags": 0,
+      "text": "Leftovers, Leftovers, semua Pokémon suka kan?{VAR:0114:014B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_042_001_talk_04",
+      "flags": 4,
+      "text": "Ehem. Seperti yang kamu lihat, aku serius\nmenjalani pekerjaanku sebagai pramusaji.{VAR:BE01}\nAku berusaha mengurangi limbah makanan dengan\nmenunjukkan betapa bergunanya Leftovers!{VAR:0114:014B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_042_001_talk_05",
+      "flags": 0,
+      "text": "Mumpung kamu telanjur menyapaku, ayo ikut\nmendukung misiku ini!{VAR:BE01}\nMau bertarung? Pokémon-ku tentu saja akan\nmemegang... ya, Leftovers!{VAR:0114:014B}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_042_001_talk_06",
+      "flags": 0,
+      "text": "Temui aku kalau kamu sudah siap!{VAR:0114:014B}"
+    },
+    {
+      "index": 7,
+      "label": "msg_9c337614d8e218ec2c1a936fed62826a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_042_010_talk_01",
+      "flags": 0,
+      "text": "Mau melawan Pokémon-ku beserta Leftovers\nandalan mereka?{VAR:0114:014B}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_042_010_select_01",
+      "flags": 4,
+      "text": "Aku terima!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_042_010_select_02",
+      "flags": 4,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_042_010_talk_02",
+      "flags": 4,
+      "text": "Oke... tapi kamu takkan tahu kehebatan\nLeftovers kalau belum lihat aksinya.{VAR:0114:014B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_042_010_talk_03",
+      "flags": 0,
+      "text": "Jangan tersinggung kalau Pokémon-ku kedapatan\nmengunyah di tengah pertarungan.{VAR:BE01}\nAnggap saja itu bagian dari pesona mereka!{VAR:0114:014B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_a1f40c4b763543f1f2a742fe56571a52",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_042_020_talk_01",
+      "flags": 4,
+      "text": "Leftovers pun tak bisa menyelamatkan kalau\nsudah kalah telak begini!{VAR:0114:014B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_042_020_talk_02",
+      "flags": 0,
+      "text": "Nih, ambil Leftovers ini untukmu! Ini masih,\neee, segar... kalau itu kata yang tepat.{VAR:0114:014B}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_042_020_talk_03",
+      "flags": 4,
+      "text": "Kalau Pokémon memegang Leftovers, HP mereka\nakan pulih berkala selama bertarung.{VAR:BE01}\nPlus, gemas lihat mereka mengunyah sambil\nmenghidangkan serangan!{VAR:0114:014B}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_042_020_talk_04",
+      "flags": 4,
+      "text": "Oh! Aku baru sadar...{VAR:0114:014B}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_042_020_talk_05",
+      "flags": 0,
+      "text": "Leftovers tak pernah habis, kan? Berarti\nPokémon bisa memakannya selamanya dong?{VAR:BE01}\nKalau begitu, itu pantas masuk tujuh\nkeajaiban dunia Pokémon!{VAR:BE01}\n...Walau aku tak tahu enam lainnya sih.{VAR:0114:014B}"
+    }
+  ]
+}

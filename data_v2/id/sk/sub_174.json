@@ -1,0 +1,415 @@
+{
+  "category": "sk",
+  "stem": "sub_174",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_174.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_174_001_talk_01",
+      "flags": 0,
+      "text": "Hei, bisa tolong lihat Corvisquire ini?{VAR:0114:01CD}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_174_001_talk_02",
+      "flags": 0,
+      "text": "Lihat syal sutra lusuh yang dibawanya?\nKayaknya syal itu berharga buat Corvisquire...{VAR:0114:01CD}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_174_001_talk_03",
+      "flags": 0,
+      "text": "Dugaanku sih Corvisquire datang ke sini\nbuat nyari pemilik syal itu.{VAR:0114:01CD}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_174_001_talk_04",
+      "flags": 0,
+      "text": "Tapi satu-satunya petunjuk yang aku punya\ncuma nama di syal ini: {VAR:FF00:0006}Destin{VAR:FF00:0000}.{VAR:0114:01CD}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_174_001_talk_05",
+      "flags": 4,
+      "text": "Ah-KAAK!!!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_174_001_talk_06",
+      "flags": 0,
+      "text": "Lihat kan? Dia bereaksi pas aku nyebut nama\n“Destin”! Pasti ada artinya.{VAR:BE01}\nAndai aku bisa cari tahu lebih soal syal ini...{VAR:0114:01CD}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_174_001_talk_15",
+      "flags": 0,
+      "text": "Kamu kenal seseorang yang paham\nsoal pakaian dan semacamnya?{VAR:0114:01CD}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_174_001_select_01",
+      "flags": 4,
+      "text": "Aku bisa tanya Naveen"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_174_001_select_02",
+      "flags": 4,
+      "text": "Aku bisa tanya Lida"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_174_001_talk_07",
+      "flags": 0,
+      "text": "Hei, ada apa?{VAR:BE01}\nSyal...?{VAR:BE01}\nMaaf, kayaknya aku nggak bisa banyak bantu.\nMending tanya Naveen soal gituan!{VAR:0114:000C}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_174_001_talk_08",
+      "flags": 0,
+      "text": "Halo?{VAR:BE01}\nKamu mau tanya soal syal?{VAR:0114:000B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_174_001_talk_09",
+      "flags": 4,
+      "text": "Aku memang cukup paham soal berbagai bahan\ndan teknik jahit, tapi aku nggak bisa langsung{VAR:BE00}\ntahu pemilik syal cuma dari melihatnya saja.{VAR:0114:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_174_001_talk_10",
+      "flags": 4,
+      "text": "Aku tahu! Coba deh tanya ke Asami?{VAR:0114:000B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_174_001_talk_11",
+      "flags": 0,
+      "text": "Walau orangnya agak ribet dihadapi, Asami\ndi Boutique Couture itu desainer profesional.{VAR:BE00}\nDia mungkin mengenali sesuatu dari syal ini.{VAR:0114:000B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_174_001_talk_12",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Jangan menyerah, {VAR:0100:0000}. Aku yakin\nkamu pasti bisa nemuin pemiliknya.{VAR:0114:000B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_174_001_talk_13",
+      "flags": 0,
+      "text": "Tampangmu kayak orang yang baru nemu\npetunjuk penting.{VAR:BE01}\nTolong ya—bantu cari pemilik syal ini\ndemi Corvisquire!{VAR:0114:01CD}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_174_001_talk_14",
+      "flags": 0,
+      "text": "Tolong bantu cari pemilik syal itu\ndemi Corvisquire!{VAR:0114:01CD}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_174_001_wait_01",
+      "flags": 0,
+      "text": "Kaak!"
+    },
+    {
+      "index": 18,
+      "label": "msg_842db6e6c58b6bffd255638ce410a5c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_174_010_talk_01",
+      "flags": 0,
+      "text": "Desainer mode Asami siap melayani.\nAda yang kamu perlukan?{VAR:0114:003A}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_174_010_talk_02",
+      "flags": 4,
+      "text": "Pasti kamu ke sini buat tanding Mega Evolution\nyang stylish lagi, kan?{VAR:0114:003A}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_174_010_select_01",
+      "flags": 0,
+      "text": "Bukan, bukan—tolong lihat syal ini"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_174_010_select_02",
+      "flags": 0,
+      "text": "Tolong lihat syal ini sebentar"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_174_010_select_03",
+      "flags": 0,
+      "text": "Lihat aja syalnya, Bu!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_174_010_talk_03",
+      "flags": 4,
+      "text": "Oh, kamu mau aku menilai syal ini karena\npercaya sama keahlianku sebagai desainer.{VAR:0114:003A}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_174_010_talk_04",
+      "flags": 0,
+      "text": "Hmm, syal ini...{VAR:0114:003A}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_174_010_talk_05",
+      "flags": 4,
+      "text": "Agak dekil sih.{VAR:BE01}\nTapi aku kenal bahan dan desainnya. Syal ini\ndibagikan ke murid baru di sebuah{VAR:BE00}\nsekolah di kota Wyndon, region Galar.{VAR:BE01}\nKalau nggak salah, ini desain tiga tahun lalu.{VAR:0114:003A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_174_010_talk_06",
+      "flags": 0,
+      "text": "Tapi kenapa kamu bawa barang ini?{VAR:0114:003A}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_174_010_select_04",
+      "flags": 0,
+      "text": "Corvisquire ini yang membawanya ke sini"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_174_010_select_05",
+      "flags": 0,
+      "text": "Kami lagi nyari pemiliknya"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_174_010_talk_07",
+      "flags": 0,
+      "text": "Mencari pemilik syal yang hilang cuma\nberbekal nama sulaman...{VAR:BE01}\nPetualangan yang stylish banget! Aku suka!{VAR:0114:003A}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_174_010_talk_08",
+      "flags": 0,
+      "text": "Sudah coba tanya ke Académie Étoile?{VAR:BE01}\nKalau pemiliknya sekarang tinggal di Lumiose,\nbisa jadi dia datang buat sekolah di sana.{VAR:0114:003A}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_174_010_wait_01",
+      "flags": 4,
+      "text": "Kalau pemilik syal itu sekarang di Lumiose,\nmungkin dia bersekolah di Académie Étoile.{VAR:0114:003A}"
+    },
+    {
+      "index": 33,
+      "label": "msg_9da171622b5a538c40104e1c2c7dd7b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_174_020_talk_01",
+      "flags": 4,
+      "text": "Ah-KAAK!!!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_174_020_talk_02",
+      "flags": 0,
+      "text": "Apa-apaan sih?! Ada apa sama Corvisquire ini?!{VAR:0114:01CC}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_174_020_talk_03",
+      "flags": 0,
+      "text": "Tunggu... Apa kamu... ROOKIDEE?!{VAR:0114:01CC}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_174_020_talk_04",
+      "flags": 0,
+      "text": "Kaak!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_174_020_talk_05",
+      "flags": 0,
+      "text": "Nggak mungkin! Tapi kan kita ketemu di Galar!\nKamu nyebrang laut jauh-jauh buat nyari aku?!{VAR:0114:01CC}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_174_020_talk_06",
+      "flags": 0,
+      "text": "Kaak!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_174_020_talk_07",
+      "flags": 0,
+      "text": "Padahal waktu itu kamu terluka... dan masih\nkecil banget...{VAR:0114:01CC}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_174_020_talk_08",
+      "flags": 0,
+      "text": "Tapi kamu tetap datang nyari aku di Lumiose\nsetelah aku pindah?{VAR:0114:01CC}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_174_020_talk_09",
+      "flags": 0,
+      "text": "Kamu yang TERBAIK, Corvisquire!{VAR:0114:01CC}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_174_020_talk_10",
+      "flags": 0,
+      "text": "Kaaak!"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_174_020_talk_11",
+      "flags": 0,
+      "text": "Hei, Trainer! Kamu yang bantu Corvisquire\nnemuin aku di sini, ya? Makasih banyak banget!{VAR:0114:01CC}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_174_020_talk_12",
+      "flags": 0,
+      "text": "Menurutmu Corvisquire mau nggak jadi\npartner-ku dan bertarung bareng aku?{VAR:0114:01CC}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_174_020_select_01",
+      "flags": 0,
+      "text": "Kenapa nggak?"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_174_020_select_02",
+      "flags": 4,
+      "text": "Aku yakin dia pasti mau banget"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_174_020_talk_13",
+      "flags": 0,
+      "text": "Hei, boleh minta tolong satu hal lagi nggak,\nmumpung kamu masih di sini?{VAR:BE01}\nAku mau tanding bareng Corvisquire!{VAR:0114:01CC}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_174_020_talk_14",
+      "flags": 0,
+      "text": "Bilang aja kalau kamu udah siap! Nggak sabar!{VAR:0114:01CC}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_174_020_talk_15",
+      "flags": 0,
+      "text": "Kaak!"
+    },
+    {
+      "index": 51,
+      "label": "msg_d0c3bc0b10b7271ee075e1799523ee64",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_174_030_talk_01",
+      "flags": 0,
+      "text": "Kamu mau tanding lawan aku dan Corvisquire?{VAR:0114:01CC}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_174_030_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_174_030_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_174_030_talk_02",
+      "flags": 0,
+      "text": "Aduh, cepetan dong! Aku nggak sabar pengen\nlihat sekuat apa Corvisquire sekarang!{VAR:0114:01CC}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_174_030_talk_03",
+      "flags": 4,
+      "text": "Oke, partner! Ayo uji kekuatanmu setelah\nnyebrang lautan... lawan Trainer ini!{VAR:0114:01CC}"
+    },
+    {
+      "index": 57,
+      "label": "msg_c8aa3fc5008b7a4251055e003f3aa52e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_174_031_talk_01",
+      "flags": 0,
+      "text": "Corvisquire, walau kita kalah, kamu tetap\nTERBAIK! Beneran!{VAR:BE01}\nMulai sekarang aku juga bakal kerja keras\nbiar jadi Trainer terbaik buat kamu!{VAR:0114:01CC}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_174_031_talk_02",
+      "flags": 0,
+      "text": "Gila! Corvisquire, kamu beneran kuat banget!{VAR:BE01}\nMulai sekarang aku juga bakal kerja keras\nbiar jadi Trainer terbaik buat kamu!{VAR:0114:01CC}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_174_031_talk_03",
+      "flags": 0,
+      "text": "Kaak!"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_174_031_talk_04",
+      "flags": 4,
+      "text": "Dan buat kamu, Trainer! Aku nggak akan pernah\nngelupain hari ini—ini hari terbaik di hidupku!{VAR:0114:01CC}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_174_031_talk_05",
+      "flags": 0,
+      "text": "Makasih BANYAK banget ya!{VAR:0114:01CC}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_174_031_talk_06",
+      "flags": 0,
+      "text": "Corvisquire... Kita nggak bakal pisah lagi!{VAR:0114:01CC}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_174_031_talk_07",
+      "flags": 0,
+      "text": "Kaak!"
+    },
+    {
+      "index": 65,
+      "label": "msg_65a0d5ea0267b31ef06f405b783db224",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_174_255_talk_01",
+      "flags": 0,
+      "text": "Corvisquire... Kita nggak bakal pisah lagi!{VAR:0114:01CC}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_174_255_talk_02",
+      "flags": 0,
+      "text": "Kaak!"
+    }
+  ]
+}

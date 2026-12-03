@@ -1,0 +1,181 @@
+{
+  "category": "sk",
+  "stem": "sub_151",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_151.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_151_01_talk_01",
+      "flags": 0,
+      "text": "Lihatlah spesimen langka ini! Seviper\nsebagus milikku jarang ada di Lumiose City!{VAR:0114:01BD}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_151_01_talk_02",
+      "flags": 4,
+      "text": "Arrrrrrb.{VAR:0114:01BE}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_151_01_talk_03",
+      "flags": 0,
+      "text": "Seviper-ku ini namanya Sevy. Cakep, kan?{VAR:0114:01BD}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_151_01_select_01",
+      "flags": 0,
+      "text": "Itu kan Arbok"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_151_01_select_02",
+      "flags": 0,
+      "text": "Kamu kira itu Seviper?"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_151_01_talk_04",
+      "flags": 4,
+      "text": "Arbok?{VAR:BE01}\nKamu bilang Pokémon di sebelahku ini Arbok?\nNgaco! Jelas-jelas ini Seviper!{VAR:0114:01BD}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_151_01_talk_05",
+      "flags": 0,
+      "text": "Kenapa nadamu ragu gitu, Nak?{VAR:BE01}\nJelas-jelas Pokémon di sebelahku ini\nSeviper! Nggak pakai tapi-tapian!{VAR:0114:01BD}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_151_01_talk_06",
+      "flags": 0,
+      "text": "Tapi... aku ini orangnya masuk akal.\nAku mau kok ngaku kalau memang salah.{VAR:BE01}\nJadi kalau kamu kekeuh ini bukan Seviper,\ncoba tunjukkan Seviper yang “asli” ke aku!{VAR:0114:01BD}"
+    },
+    {
+      "index": 8,
+      "label": "msg_f6b5ee481251269eeb67627f13767901",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_151_10_talk_01",
+      "flags": 0,
+      "text": "Bawa Seviper “asli” ke sini kalau mau aku\nmengakui kamu benar dan aku salah!{VAR:0114:01BD}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_151_10_talk_02",
+      "flags": 0,
+      "text": "Sudah bawa Seviper “asli” yang kamu\nbilang itu? Ayo, sini aku lihat.{VAR:0114:01BD}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_151_10_talk_03",
+      "flags": 0,
+      "text": "Lho, apa ini?{VAR:0114:01BD}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_151_10_talk_04",
+      "flags": 0,
+      "text": "Dua-duanya Seviper, kan?{VAR:BE01}\nMemang kalau dipelototi siluetnya agak beda\ndikit sih, tapi itu nggak seberapa.{VAR:0114:01BD}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_151_10_select_01",
+      "flags": 0,
+      "text": "Cuma yang ini yang Seviper"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_151_10_select_02",
+      "flags": 0,
+      "text": "Sevy itu 100 persen Arbok"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_151_10_talk_05",
+      "flags": 0,
+      "text": "Jadi maksudmu Pokémon itu yang benar-benar\nSeviper? Berarti...{VAR:BE01}\nSevy di sini itu Seviper bentuk regional?{VAR:0114:01BD}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_151_10_select_03",
+      "flags": 4,
+      "text": "Bukan kok, beneran"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_151_10_select_04",
+      "flags": 4,
+      "text": "Dia itu Arbok"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_151_10_talk_06",
+      "flags": 4,
+      "text": "Dia... Arbok?{VAR:0114:01BD}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_151_10_talk_07",
+      "flags": 4,
+      "text": "Dan aku, si kakek linglung ini, malah\nngasih nama Sevy ke seekor Arbok...?{VAR:0114:01BD}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_151_10_talk_08",
+      "flags": 4,
+      "text": "Arrrrrrb.{VAR:0114:01BE}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_151_10_talk_09",
+      "flags": 0,
+      "text": "Rasanya aneh juga kalau tiba-tiba aku\nganti panggilannya jadi Arby...{VAR:0114:01BD}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_151_10_talk_10",
+      "flags": 4,
+      "text": "Arb.{VAR:0114:01BE}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_151_10_talk_11",
+      "flags": 0,
+      "text": "Kamu nggak keberatan dipanggil Sevy, Sob?\nYa sudah, pakai itu aja! Simpel lebih bagus!{VAR:0114:01BD}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_151_10_talk_12",
+      "flags": 4,
+      "text": "Arrrrrrb!{VAR:0114:01BE}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_151_10_talk_13",
+      "flags": 0,
+      "text": "Astaga, kayaknya aku harus belajar soal\nArbok biar bisa merawat Sevy dengan benar.{VAR:0114:01BD}"
+    },
+    {
+      "index": 26,
+      "label": "msg_26a85b925a872caf44984559e5989d2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_151_255_talk_01",
+      "flags": 0,
+      "text": "Duh, ngasih nama panggilan Sevy ke Arbok...{VAR:BE01}\nKurang tahu soal Pokémon ternyata bisa\nbikin malu sendiri ya!{VAR:0114:01BD}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_151_255_talk_02",
+      "flags": 4,
+      "text": "Arrrrrrb!{VAR:0114:01BE}"
+    }
+  ]
+}

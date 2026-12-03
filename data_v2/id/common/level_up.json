@@ -1,0 +1,121 @@
+{
+  "category": "common",
+  "stem": "level_up",
+  "rel_dat_path": "ik_message/dat/English/common/level_up.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ui_lvup_00_01",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_lvup_00_02",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 2,
+      "label": "msg_ui_lvup_01_01",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 3,
+      "label": "msg_ui_lvup_01_02",
+      "flags": 0,
+      "text": "+{VAR:0202:0000}"
+    },
+    {
+      "index": 4,
+      "label": "msg_ui_lvup_01_03",
+      "flags": 0,
+      "text": "HP"
+    },
+    {
+      "index": 5,
+      "label": "msg_ui_lvup_01_04",
+      "flags": 4,
+      "text": "Attack"
+    },
+    {
+      "index": 6,
+      "label": "msg_ui_lvup_01_05",
+      "flags": 0,
+      "text": "Defense"
+    },
+    {
+      "index": 7,
+      "label": "msg_ui_lvup_01_06",
+      "flags": 0,
+      "text": "Sp. Atk"
+    },
+    {
+      "index": 8,
+      "label": "msg_ui_lvup_01_07",
+      "flags": 0,
+      "text": "Sp. Def"
+    },
+    {
+      "index": 9,
+      "label": "msg_ui_lvup_01_08",
+      "flags": 0,
+      "text": "Speed"
+    },
+    {
+      "index": 10,
+      "label": "msg_ui_lvup_02_00",
+      "flags": 0,
+      "text": "+{VAR:0206:0001,002C}"
+    },
+    {
+      "index": 11,
+      "label": "msg_ui_lvup_02_01",
+      "flags": 0,
+      "text": "Pokémon kamu mendapat poin EXP!{VAR:BE01}"
+    },
+    {
+      "index": 12,
+      "label": "msg_ui_lvup_02_02",
+      "flags": 0,
+      "text": "{VAR:BE05:0005}{VAR:0102:0000} naik ke Lv. {VAR:0202:0001}!{VAR:BE05:0001}"
+    },
+    {
+      "index": 13,
+      "label": "msg_ui_lvup_02_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0000} mempelajari\n{VAR:0107:0001}!{VAR:BE05:0004}{VAR:BE05:0001}{VAR:BE01}"
+    },
+    {
+      "index": 14,
+      "label": "msg_ui_lvup_02_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} ingin mempelajari\njurus {VAR:0107:0001}.{VAR:BE01}\nLupakan jurus lain untuk diganti\ndengan {VAR:0107:0001}?"
+    },
+    {
+      "index": 15,
+      "label": "msg_ui_lvup_02_05",
+      "flags": 4,
+      "text": "Satu...{VAR:BE02:000A}dua...{VAR:BE02:000A}dan...{VAR:BE02:0014}ta-da!{VAR:BE05:0003}{VAR:BE05:0005}{VAR:BE01}\n{VAR:0102:0000} melupakan {VAR:0107:0001}...\n{VAR:BE05:0006}dan mempelajari {VAR:0107:0002}!{VAR:BE05:0004}{VAR:BE01}"
+    },
+    {
+      "index": 16,
+      "label": "msg_ui_lvup_02_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} batal mempelajari\n{VAR:0107:0001}.{VAR:BE01}"
+    },
+    {
+      "index": 17,
+      "label": "msg_ui_lvup_03_01",
+      "flags": 0,
+      "text": "Lupakan jurus"
+    },
+    {
+      "index": 18,
+      "label": "msg_ui_lvup_03_02",
+      "flags": 0,
+      "text": "Pertahankan jurus saat ini"
+    }
+  ]
+}

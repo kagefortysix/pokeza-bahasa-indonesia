@@ -1,0 +1,253 @@
+{
+  "category": "script",
+  "stem": "sub_026",
+  "rel_dat_path": "ik_message/dat/English/script/sub_026.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_c5dfbd9161450d44674dc3b32c6b8ad9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_026_001_talk_01",
+      "flags": 0,
+      "text": "Lihat yang kecil-kecil ini? Mereka Trubbish,\nsi Pokémon Kantong Sampah.{VAR:0114:013E}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_026_001_talk_02",
+      "flags": 0,
+      "text": "Mereka jadi suka sisa makanan kafe kami,\njadi terus datang kembali...{VAR:0114:013E}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_026_001_talk_04",
+      "flags": 0,
+      "text": "Truuub!"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_026_001_talk_05",
+      "flags": 4,
+      "text": "Aku senang mereka suka makanan kami, kok.{VAR:BE01}\nTapi bau yang dikeluarkan Trubbish kurang\ndisukai. Pelanggan kami mulai berkurang...{VAR:0114:013E}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_026_001_talk_06",
+      "flags": 4,
+      "text": "Oh! Aku punya ide.{VAR:0114:013E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_026_001_talk_07",
+      "flags": 4,
+      "text": "Kalau mereka mengincar makanan kami, mungkin\nkita bisa manfaatkan itu!{VAR:0114:013E}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_026_001_talk_08",
+      "flags": 4,
+      "text": "Aku sudah buat sekantong Tasty Trash dari\nsisa makanan. Bisa bantu pakai ini untuk{VAR:BE00}\nmemancing para Trubbish ke tempat sampah?{VAR:0114:013E}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_026_001_talk_09",
+      "flags": 4,
+      "text": "Kami bakal sangat terbantu kalau kamu bisa\nmemancing Trubbish pergi secepatnya!{VAR:0114:013E}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_026_001_talk_10",
+      "flags": 4,
+      "text": "Oh—sepertinya Battle Zone sedang aktif\nsekarang...{VAR:BE01}\nKalau begitu, kita tunda urusan Trubbish ini\nsampai besok saja!{VAR:0114:013E}"
+    },
+    {
+      "index": 10,
+      "label": "msg_48e8a950b52dea834994318fd1fa086e",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_026_005_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu senggang sekarang, mau bantu\npancing Trubbish ke tempat sampah dekat sini?{VAR:0114:013E}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_026_005_select_01",
+      "flags": 0,
+      "text": "Boleh banget!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_026_005_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_026_005_talk_02",
+      "flags": 4,
+      "text": "Sebenarnya aku mau melakukannya sendiri,\ntapi aku masih harus jaga shift...{VAR:0114:013E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_026_005_talk_03",
+      "flags": 0,
+      "text": "Makasih! Itu sangat membantu!{VAR:0114:013E}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_026_005_talk_04",
+      "flags": 0,
+      "text": "Para Trubbish harusnya mengikutimu selama\nkamu membawa ini.{VAR:0114:013E}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_026_005_talk_05",
+      "flags": 0,
+      "text": "Pastikan kamu jalan pelan-pelan supaya para\nTrubbish tidak ketinggalan!{VAR:0114:013E}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_026_005_talk_06",
+      "flags": 0,
+      "text": "Tempat sampahnya ada di ujung gang ini.\nSemoga berhasil!{VAR:0114:013E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_63b8c821ffc7bc2edf0757643b4e4590",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_026_002_talk_01",
+      "flags": 0,
+      "text": "Tolong taruh Tasty Trash itu di ujung gang\nsebelah sana!{VAR:0114:013E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_4ccf1c020761bc31126f95d808cb9d8d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_026_003_talk_01",
+      "flags": 0,
+      "text": "Kamu harus memancing para Trubbish ke tempat\nsampah di ujung gang!"
+    },
+    {
+      "index": 23,
+      "label": "msg_3c29e0ce7eb46e0e6896dee7f5e44a7f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_026_010_talk_01",
+      "flags": 0,
+      "text": "Mau taruh Tasty Trash di sini?"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_026_010_select_01",
+      "flags": 0,
+      "text": "Taruh"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_026_010_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_026_010_talk_02",
+      "flags": 0,
+      "text": "Truuuuuub!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_026_010_talk_03",
+      "flags": 0,
+      "text": "Para Trubbish melahap habis Tasty Trash..."
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_026_010_talk_04",
+      "flags": 0,
+      "text": "Makasih banyak sudah membuang sampah kami!{VAR:0114:013E}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_026_010_talk_05",
+      "flags": 0,
+      "text": "Bau dari para Trubbish tak bakal sampai ke\nkafe kalau mereka tetap di sini.{VAR:0114:013E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_026_010_talk_07",
+      "flags": 0,
+      "text": "Tapi, lihat deh mereka makan dengan lahapnya.{VAR:0114:013E}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_026_010_talk_08",
+      "flags": 4,
+      "text": "Jadi bikin kepikiran, ya?{VAR:BE01}\nHidup berdampingan dengan Pokémon bukan cuma\nsoal berbagi tempat yang sama...{VAR:0114:013E}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_026_010_talk_09",
+      "flags": 4,
+      "text": "Maksudku, Trubbish suka makanan kami seperti\nmanusia, tapi tak mungkin kan mereka makan di{VAR:BE00}\nkafe tepat di sebelah pelanggan lain.{VAR:0114:013E}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_026_010_talk_10",
+      "flags": 0,
+      "text": "Mungkin hidup berdampingan dengan Pokémon\nkadang berarti tahu jarak yang tepat.{VAR:0114:013E}"
+    },
+    {
+      "index": 35,
+      "label": "msg_3d48c0ee0cca20243dba14fcb0fa2f8b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_026_010_speech_01",
+      "flags": 0,
+      "text": "Wah, kamu punya banyak\npenggemar! Lucunya!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_026_010_speech_02",
+      "flags": 4,
+      "text": "Oh? Kok ada bau yang\nagak aneh, ya..."
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_026_010_speech_03",
+      "flags": 0,
+      "text": "Lagi meniru Falinks, ya?\nKayaknya berat, semangat!"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_026_010_speech_04",
+      "flags": 0,
+      "text": "Trubbish, ya? Bukannya mereka\npembantu kecil pemakan sampah?"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_026_010_speech_05",
+      "flags": 4,
+      "text": "Jalan-jalan bareng rombongan\nTrubbish, ya? Keren!"
+    }
+  ]
+}

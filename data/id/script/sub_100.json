@@ -1,0 +1,307 @@
+{
+  "category": "script",
+  "stem": "sub_100",
+  "rel_dat_path": "ik_message/dat/English/script/sub_100.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_0a5d16a2742c201d242e9f652f7ff67a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_100_001_talk_01",
+      "flags": 0,
+      "text": "Barusan... kamu mengirimkan pesan langsung\nke otakku, bukan?{VAR:0114:017C}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_100_001_select_01",
+      "flags": 0,
+      "text": "Hah? Bukan, bukan aku"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_100_001_select_02",
+      "flags": 0,
+      "text": "Kamu ngomongin apa sih?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_100_001_talk_03",
+      "flags": 0,
+      "text": "Tak perlu berpura-pura, kawan. Jelas sekali\nkamu adalah salah satu dari kami.{VAR:0114:017C}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_100_001_talk_04",
+      "flags": 0,
+      "text": "Kami semua Trainer yang hidup dalam berkah\nkebersamaan dengan Starmie.{VAR:0114:017C}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_100_001_talk_05",
+      "flags": 0,
+      "text": "Kumohon... ikutlah pertemuan kami berikutnya.{VAR:BE01}\nKita akan mengundang para Starmie di antara\nbintang untuk turun memberkati kita.{VAR:0114:017C}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_100_001_talk_06",
+      "flags": 0,
+      "text": "Karena seperti kita tahu, Starmie tak lain\nadalah bintang-bintang itu sendiri.{VAR:0114:017C}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_100_001_talk_07",
+      "flags": 0,
+      "text": "Kembalilah kemari saat malam... Dan pastikan\nkamu ditemani Starmie milikmu sendiri.{VAR:0114:017C}"
+    },
+    {
+      "index": 9,
+      "label": "msg_467e9dd8ac008cf809c2071ef5ee9ed7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_100_002_talk_01",
+      "flags": 0,
+      "text": "Kembalilah kemari saat malam, dengan ditemani\nStarmie milikmu sendiri.{VAR:0114:017C}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_100_002_talk_02",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_100_002_talk_03",
+      "flags": 0,
+      "text": "Bintang-bintang pasti menuntunmu kepada kami."
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_100_002_talk_04",
+      "flags": 4,
+      "text": "Aku bisa merasakan energi alam semesta..."
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_100_002_talk_05",
+      "flags": 0,
+      "text": "Ya... Aku merasakan panggilan mereka..."
+    },
+    {
+      "index": 15,
+      "label": "msg_a2e40ab4e48cbc6dec1e7c634941f2ff",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_100_010_talk_01",
+      "flags": 4,
+      "text": "Kulihat kamu membawa Starmie. Luar biasa.{VAR:0114:017C}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_100_010_talk_03",
+      "flags": 0,
+      "text": "Mari kita mulai.{VAR:0114:017C}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_100_010_talk_04",
+      "flags": 4,
+      "text": "Sudah waktunya memanggil turun para Starmie\nyang bersemayam di langit.{VAR:0114:017C}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_100_010_talk_05",
+      "flags": 0,
+      "text": "Ini hanya bisa tercapai saat hati kita menyatu\ndengan hati Starmie kita.{VAR:0114:017C}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_100_010_talk_06",
+      "flags": 0,
+      "text": "Staaar!!!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_100_010_talk_07",
+      "flags": 0,
+      "text": "Kumohon, ikuti seruan kami.{VAR:0114:017C}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_100_010_select_03",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_100_010_select_04",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_100_010_select_09",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_100_010_select_10",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_100_010_select_11",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_100_010_talk_08",
+      "flags": 0,
+      "text": "STAAAR!!!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_100_010_talk_09",
+      "flags": 0,
+      "text": "Lebih keras, semuanya. Sekali lagi!{VAR:0114:017C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_100_010_select_05",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_100_010_select_06",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_100_010_select_12",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_100_010_select_13",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_100_010_select_14",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_100_010_talk_10",
+      "flags": 0,
+      "text": "STAAAR!!!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_100_010_talk_11",
+      "flags": 0,
+      "text": "Satukan hati kita semua! Lakukan ini demi\nStarmie yang masih berdiam di antara bintang!{VAR:0114:017C}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_100_010_select_07",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_100_010_select_08",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_100_010_select_15",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_100_010_select_16",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_100_010_select_17",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_100_010_talk_12",
+      "flags": 0,
+      "text": "STAAAR!!!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_100_010_talk_13",
+      "flags": 4,
+      "text": "Eh, lihat! Lihat! Ada bintang jatuh!{VAR:0114:0023}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_100_010_talk_14",
+      "flags": 0,
+      "text": "Kayaknya jatuhnya ke arah Bleu Plaza.{VAR:0114:0020}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_100_010_talk_15",
+      "flags": 0,
+      "text": "Mari bersukacita atas pencapaian kita di\nmalam penuh bintang ini!{VAR:BE01}\nStarmie baru telah sudi menyapa planet kita!{VAR:0114:017C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_100_010_talk_16",
+      "flags": 0,
+      "text": "Terima kasih sudah bergabung malam ini.\nTerimalah ini beserta rasa syukurku.{VAR:0114:017C}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_100_010_talk_17",
+      "flags": 0,
+      "text": "Kita akan berjumpa lagi setahun mendatang.{VAR:0114:017C}"
+    },
+    {
+      "index": 47,
+      "label": "msg_ab4a8601aa1b83278dd3ca541ca1f7e1",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_100_255_sys_02",
+      "flags": 0,
+      "text": "Staaar!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_100_255_sys_01",
+      "flags": 4,
+      "text": "Sepertinya ada sesuatu di tanah tempat\nbintang jatuh itu mendarat..."
+    }
+  ]
+}

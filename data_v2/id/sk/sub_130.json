@@ -1,0 +1,571 @@
+{
+  "category": "sk",
+  "stem": "sub_130",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_130.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_130_001_talk_01",
+      "flags": 0,
+      "text": "Kamu pernah ngerasa ada yang mandangin terus?{VAR:0114:01AC}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_130_001_select_01",
+      "flags": 0,
+      "text": "Iya, serem banget"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_130_001_select_02",
+      "flags": 0,
+      "text": "Kamu tuh yang mandangin aku"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_130_001_talk_02",
+      "flags": 0,
+      "text": "Iya. Aku butuh bantuanmu. Kamu mau bantu, kan?{VAR:0114:01AC}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_130_001_talk_03",
+      "flags": 4,
+      "text": "Aku punya tetangga baru. Dia baru pindah ke\nsini dari wilayah Paldea.{VAR:0114:01AC}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_130_001_talk_04",
+      "flags": 0,
+      "text": "Dia membawa Pokémon-nya ke sini.{VAR:0114:01AC}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_130_001_talk_05",
+      "flags": 4,
+      "text": "Dan Pokémon itu terus MELOTOTIN Scizor-ku\nyang malang!{VAR:0114:01AC}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_130_001_talk_06",
+      "flags": 0,
+      "text": "Scizor-ku ini bukan yang paling pemberani.\nSejak mereka pindah, tiap hari rasanya mencekam!{VAR:0114:01AC}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_130_001_talk_07",
+      "flags": 0,
+      "text": "Tolong! Bisa cari tahu kenapa Tinkatuff milik\ntetanggaku terus melototin Scizor-ku?!{VAR:0114:01AC}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_130_001_wait_01",
+      "flags": 0,
+      "text": "Sci..."
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_130_001_wait_02",
+      "flags": 4,
+      "text": "Kayaknya kamu bisa nemuin tetangga baruku itu\ndi atas atap gedung.{VAR:0114:01AC}"
+    },
+    {
+      "index": 11,
+      "label": "msg_ba7e4fe2a9140720e5a963142b94e68e",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_130_010_talk_01",
+      "flags": 4,
+      "text": "Um... Ya? Ada yang bisa kubantu?{VAR:0114:01AD}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_130_010_select_01",
+      "flags": 0,
+      "text": "Begini, soal Tinkatuff milikmu..."
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_130_010_select_02",
+      "flags": 0,
+      "text": "Soal Scizor milik tetanggamu..."
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_130_010_talk_02",
+      "flags": 4,
+      "text": "Oh! Ini soal Scizor yang tinggal di sebelah?{VAR:0114:01AD}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_130_010_talk_03",
+      "flags": 4,
+      "text": "Aku tahu, aku tahu. Aku sering memergoki\nTinkatuff milikku memandanginya terus.{VAR:0114:01AD}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_130_010_talk_04",
+      "flags": 4,
+      "text": "Kurasa Tinkatuff cuma agak takut dan tegang.\nTampang Scizor memang kelihatan sangar sih.{VAR:0114:01AD}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_130_010_talk_05",
+      "flags": 0,
+      "text": "Tapi kurasa dipelototi terus-menerus juga\nbikin gentar dengan caranya sendiri, ya kan?{VAR:0114:01AD}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_130_010_talk_06",
+      "flags": 4,
+      "text": "Maaf ya kamu sampai ikut terseret. Bisa tolong\nberi tahu tetanggaku kami tak berniat buruk?{VAR:0114:01AD}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_130_010_wait_01",
+      "flags": 0,
+      "text": "Tink..."
+    },
+    {
+      "index": 21,
+      "label": "msg_88fda96f1f53b40f3573056c2542eedd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_130_020_talk_01",
+      "flags": 0,
+      "text": "Jadi? Kenapa Tinkatuff itu terus memelototi\nScizor milikku?{VAR:0114:01AC}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_130_020_select_01",
+      "flags": 0,
+      "text": "Scizor kelihatan menyeramkan"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_130_020_select_02",
+      "flags": 4,
+      "text": "Ia takut sama Scizor milikmu"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_130_020_talk_02",
+      "flags": 0,
+      "text": "Apa?! Jadi ia memelototi Pokémon-ku yang\nketakutan karena mengira Scizor itu seram?{VAR:0114:01AC}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_130_020_talk_03",
+      "flags": 0,
+      "text": "Apa?! Jadi Tinkatuff itu takut sama Scizor-ku—\ndan Scizor juga takut sama Tinkatuff?{VAR:0114:01AC}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_130_020_talk_04",
+      "flags": 4,
+      "text": "Maksudku... Scizor kan tak bisa ganti muka.\nMemang sudah begitu tampangnya dari sananya.{VAR:0114:01AC}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_130_020_talk_05",
+      "flags": 4,
+      "text": "Walaupun ia MEMANG takut, apa dia tak sadar\nbetapa seramnya dipelototi terus begitu?!{VAR:0114:01AC}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_130_020_talk_06",
+      "flags": 0,
+      "text": "Apa yang terjadi dengan hidupku yang damai?!{VAR:BE01}\nSemuanya baik-baik saja sampai Pokémon aneh\nitu pindah ke sebelah rumah!{VAR:0114:01AC}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_130_020_talk_07",
+      "flags": 0,
+      "text": "Kalau dipikir-pikir, katanya Tinkatuff suka\nmenyerang Pokémon lain demi mencuri logamnya!{VAR:BE01}\nJangan-jangan... ia mengincar Pokémon-ku\nkarena Scizor bertipe Steel?!{VAR:0114:01AC}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_130_020_talk_08",
+      "flags": 0,
+      "text": "Zorrr?!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_130_020_talk_09",
+      "flags": 0,
+      "text": "Tenang, Scizor! Akan kulindungi kamu meski\nharus mempertaruhkan nyawa!{VAR:0114:01AC}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_130_020_talk_10",
+      "flags": 0,
+      "text": "Scizor malangku takkan bisa tenang begini!\nApa kita bisa percaya Pokémon wanita itu?!{VAR:0114:01AC}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_130_020_talk_11",
+      "flags": 0,
+      "text": "Dengar—aku yakin dia juga sibuk mengurus\nmacam-macam karena baru pindah, tapi tolong...{VAR:BE00}\nbisa buat dia mengerti perasaan kami juga?!{VAR:0114:01AC}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_130_020_wait_01",
+      "flags": 0,
+      "text": "Sci..."
+    },
+    {
+      "index": 36,
+      "label": "msg_640df3a24971c893755d08257090db97",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_130_030_talk_01",
+      "flags": 0,
+      "text": "Kamu datang lagi dari rumah tetanggaku itu?{VAR:0114:01AD}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_130_030_select_01",
+      "flags": 0,
+      "text": "Pokémon-nya takut sama milikmu"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_130_030_select_02",
+      "flags": 0,
+      "text": "Tinkatuff-mu menakut-nakuti mereka"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_130_030_talk_02",
+      "flags": 0,
+      "text": "Pokémon-NYA yang takut? Begitu katanya padamu?{VAR:0114:01AD}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_130_030_talk_03",
+      "flags": 0,
+      "text": "Pokémon-ku menakuti mereka? Padahal ia manis\nsekali! Mereka belum kenal Tinkatuff saja!{VAR:0114:01AD}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_130_030_talk_04",
+      "flags": 0,
+      "text": "Tinkatuff manisku takkan pernah menyerang\nPokémon lain cuma demi mencari logam.{VAR:0114:01AD}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_130_030_talk_05",
+      "flags": 0,
+      "text": "Yah, hampir tidak pernah sih.{VAR:0114:01AD}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_130_030_talk_06",
+      "flags": 0,
+      "text": "Tuff!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_130_030_talk_07",
+      "flags": 0,
+      "text": "Kami yang baru pindah ke sini. KAMI yang\nmerasa gelisah. Lalu MEREKA bilang{VAR:BE00}\nkami menakutkan?!{VAR:0114:01AD}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_130_030_talk_08",
+      "flags": 0,
+      "text": "Kalau begitu aku mau bukti Scizor tetanggaku\ntidak memelototi Tinkatuff untuk mengintimidasi!{VAR:0114:01AD}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_130_030_talk_09",
+      "flags": 0,
+      "text": "Tink..."
+    },
+    {
+      "index": 48,
+      "label": "msg_50c001db27eb1ccf3a3044ee085c49a0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_130_040_talk_01",
+      "flags": 0,
+      "text": "Jadi? Apa katanya sekarang?{VAR:0114:01AC}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_130_040_select_01",
+      "flags": 0,
+      "text": "Dia kurang percaya sama Scizor-mu"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_130_040_select_02",
+      "flags": 0,
+      "text": "Katanya Tinkatuff bisa dipercaya"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_130_040_talk_02",
+      "flags": 0,
+      "text": "Siapa yang meragukan Scizor-ku yang pemalu?!\nTak ada sisi mengancam sedikit pun padanya!{VAR:0114:01AC}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_130_040_talk_03",
+      "flags": 0,
+      "text": "BILANGNYA begitu, tapi omongan itu murah.\nAman-aman saja sampai Scizor kurang zat besi!{VAR:0114:01AC}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_130_040_talk_04",
+      "flags": 0,
+      "text": "Aku ngerti pindah ke wilayah baru itu seram,\ntapi... kami kan juga tinggal di sini!{VAR:0114:01AC}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_130_040_talk_05",
+      "flags": 0,
+      "text": "Yah, tak ada pilihan lain selain membuktikan\nbahwa Scizor-ku polos dan tidak menakutkan!{VAR:0114:01AC}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_130_040_select_03",
+      "flags": 0,
+      "text": "Bagaimana caranya?"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_130_040_select_04",
+      "flags": 0,
+      "text": "Memangnya kamu yakin bisa?"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_130_040_talk_06",
+      "flags": 0,
+      "text": "Kita tinggal membuat Scizor dan Tinkatuff\nsaling berkenalan secara langsung!{VAR:0114:01AC}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_130_040_talk_07",
+      "flags": 0,
+      "text": "Walau aku bakal jauh lebih tenang kalau kamu\njuga ada di sana...{VAR:0114:01AC}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_130_040_talk_08",
+      "flags": 0,
+      "text": "Coba tanya tetanggaku apa dia mau. Kalau iya,\nkita bisa bawa Pokémon masing-masing bertemu!{VAR:0114:01AC}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_130_040_talk_09",
+      "flags": 0,
+      "text": "Zorrr..."
+    },
+    {
+      "index": 62,
+      "label": "msg_794498a8c71e7fd6bc1a02931d3cc0b5",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_130_050_talk_01",
+      "flags": 0,
+      "text": "Dia mau Tinkatuff dan Scizor saling mengenal\nsatu sama lain?{VAR:0114:01AD}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_130_050_talk_02",
+      "flags": 4,
+      "text": "Baiklah!{VAR:0114:01AD}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_130_050_talk_03",
+      "flags": 0,
+      "text": "Aku dan Tinkatuff juga merasa tertekan karena\nmasalah ini terus berlarut.{VAR:0114:01AD}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_130_050_talk_04",
+      "flags": 0,
+      "text": "Ayo bertemu dan buktikan sekali untuk selamanya\nbahwa Pokémon-ku tak mengancam Scizor itu!{VAR:0114:01AD}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_130_050_talk_05",
+      "flags": 0,
+      "text": "Kita pasti bisa—iya kan, Tinkatuff?{VAR:0114:01AD}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_130_050_talk_06",
+      "flags": 0,
+      "text": "Tink!"
+    },
+    {
+      "index": 69,
+      "label": "msg_75fb730e38e6918198bf558a26ee13db",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_130_060_talk_01",
+      "flags": 4,
+      "text": "Oke. Mumpung semuanya sudah di sini, ayo\nkenalkan Pokémon kita satu sama lain.{VAR:0114:01AC}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_130_060_talk_02",
+      "flags": 4,
+      "text": "Kalau situasi mulai gawat, kita langsung tarik\nkeduanya ke dalam Poké Ball masing-masing.{VAR:0114:01AD}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_130_060_talk_03",
+      "flags": 0,
+      "text": "Ke sini, Scizor!{VAR:0114:01AC}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_130_060_talk_04",
+      "flags": 4,
+      "text": "Sebelah sini, Tinkatuff!{VAR:0114:01AD}"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_130_060_talk_05",
+      "flags": 0,
+      "text": "Tinkatuff-mu kelihatannya agak... malu-malu.{VAR:0114:01AC}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_130_060_talk_06",
+      "flags": 0,
+      "text": "Scizor... memang kelihatan agak ketakutan.{VAR:0114:01AD}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_sub_130_060_talk_07",
+      "flags": 0,
+      "text": "Tink! ♪"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_130_060_talk_08",
+      "flags": 0,
+      "text": "Zorrr..."
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_sub_130_060_talk_09",
+      "flags": 0,
+      "text": "Tinkatuff tak menunjukkan tanda mau menyerang.{VAR:0114:01AC}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_sub_130_060_talk_10",
+      "flags": 4,
+      "text": "Dan Scizor cuma tampangnya agak seram, tapi\naslinya tak menakutkan sama sekali.{VAR:BE01}\nKurasa mereka berdua cuma salah sangka,\nya kan?{VAR:0114:01AD}"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_sub_130_060_talk_11",
+      "flags": 0,
+      "text": "Zor!"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_sub_130_060_talk_12",
+      "flags": 0,
+      "text": "Tuff!"
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_sub_130_060_talk_13",
+      "flags": 4,
+      "text": "Pokémon kita sudah terlihat lebih akrab!{VAR:0114:01AC}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_sub_130_060_talk_14",
+      "flags": 0,
+      "text": "Iya. Semoga kita juga bisa berteman baik!{VAR:BE01}\nAku masih beradaptasi di Lumiose. Senang rasanya\nbila ada orang yang bisa dimintai tolong.{VAR:0114:01AD}"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_sub_130_060_talk_15",
+      "flags": 4,
+      "text": "Baik sekali Trainer ini sudah repot-repot\nmembantu orang asing seperti kami.{VAR:0114:01AD}"
+    },
+    {
+      "index": 85,
+      "label": "msg_Ev_sub_130_060_talk_16",
+      "flags": 4,
+      "text": "Oh! Tinkatuff, jangan! Jangan mencabut logam\ndari pipa cerobong asap itu!{VAR:0114:01AD}"
+    },
+    {
+      "index": 86,
+      "label": "msg_Ev_sub_130_060_talk_17",
+      "flags": 0,
+      "text": "I-ini bakal baik-baik saja... kan?{VAR:0114:01AC}"
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_sub_130_060_talk_18",
+      "flags": 0,
+      "text": "Sci..."
+    },
+    {
+      "index": 88,
+      "label": "msg_Ev_sub_130_060_talk_19",
+      "flags": 0,
+      "text": "Tuff!"
+    },
+    {
+      "index": 89,
+      "label": "msg_87ba799108365002165e1078f33f2601",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_sub_130_255_talk_01",
+      "flags": 4,
+      "text": "Aku jadi lebih sering ngobrol sama Herrera, dan\nPokémon kami berdua akrab sekali.{VAR:BE01}\nSejauh ini sih.{VAR:0114:01AC}"
+    },
+    {
+      "index": 91,
+      "label": "msg_Ev_sub_130_255_talk_02",
+      "flags": 0,
+      "text": "Sciii..."
+    },
+    {
+      "index": 92,
+      "label": "msg_Ev_sub_130_255_talk_03",
+      "flags": 4,
+      "text": "Acier banyak mengajariku soal kehidupan di\nLumiose! Dia benar-benar sangat membantu.{VAR:BE01}\nTinkatuff kecilku pun hampir tak bisa lepas\ndari teman barunya, Scizor!{VAR:0114:01AD}"
+    },
+    {
+      "index": 93,
+      "label": "msg_Ev_sub_130_255_talk_04",
+      "flags": 0,
+      "text": "Tinka!"
+    }
+  ]
+}

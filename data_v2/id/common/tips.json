@@ -1,0 +1,1777 @@
+{
+  "category": "common",
+  "stem": "tips",
+  "rel_dat_path": "ik_message/dat/English/common/tips.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_6e1ea98181882674b2a5bdb87417dd3f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_tips_option_01",
+      "flags": 0,
+      "text": "Tutup"
+    },
+    {
+      "index": 2,
+      "label": "msg_5e8fc85f3c0347b014cbbd3d74c16e24",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_96737f5466c9264331addc86e301f809",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_7d13eda1c7d8cf54927b58de62bc9aba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_ui_tips_0000_list",
+      "flags": 0,
+      "text": "Tips Wisata"
+    },
+    {
+      "index": 6,
+      "label": "msg_ui_tips_0000_page_1",
+      "flags": 0,
+      "text": "Tips Wisata"
+    },
+    {
+      "index": 7,
+      "label": "msg_ui_tips_0000_text_1",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Tips Wisata{VAR:FF00:0000} seperti ini berisi info berguna yang akan\nmembantumu saat menjelajahi Lumiose City.\n\nKamu akan menemukan makin banyak tips seiring\nberjalannya petualanganmu. Jika kamu menekan {ICON:L} di\nmenu utama lalu memilih opsi Tips Wisata, kamu bisa\nmembuka kembali semua tips yang sudah terbuka."
+    },
+    {
+      "index": 8,
+      "label": "msg_1722211d11ed4019e58dbe0f1c9cb724",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_ui_tips_0010_list",
+      "flags": 0,
+      "text": "Menyimpan Game"
+    },
+    {
+      "index": 10,
+      "label": "msg_ui_tips_0010_page_1",
+      "flags": 0,
+      "text": "Menyimpan Game"
+    },
+    {
+      "index": 11,
+      "label": "msg_ui_tips_0010_text_1",
+      "flags": 0,
+      "text": "Fitur {VAR:FF00:0006}simpan otomatis {VAR:FF00:0000}akan menyimpan progresmu\nsecara otomatis saat kamu bermain. Kamu juga bisa\nmenyimpan game secara manual dengan menekan {ICON:R}\ndi menu utama.\n\nJika kamu menutup game, petualanganmu akan\ndilanjutkan dari titik terakhir saat tersimpan."
+    },
+    {
+      "index": 12,
+      "label": "msg_7450789a2e11aa15eebe9b9a1841de3e",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_ui_tips_0011_list",
+      "flags": 0,
+      "text": "Evolusi Pokémon"
+    },
+    {
+      "index": 14,
+      "label": "msg_ui_tips_0011_page_1",
+      "flags": 0,
+      "text": "Evolusi Pokémon"
+    },
+    {
+      "index": 15,
+      "label": "msg_ui_tips_0011_text_1",
+      "flags": 0,
+      "text": "Saat Pokémon sudah siap berevolusi, kamu akan melihat\nikon panah di gambarnya dalam party milikmu.\n\nPilih Pokémon dengan ikon tersebut lalu pilih opsi\n{VAR:FF00:0006}Berevolusi {VAR:FF00:0000}untuk memicu Evolusinya!"
+    },
+    {
+      "index": 16,
+      "label": "msg_bf2fe2ec42bdc34af4735b492478e501",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_ui_tips_0020_list",
+      "flags": 0,
+      "text": "Peta dan Misi"
+    },
+    {
+      "index": 18,
+      "label": "msg_ui_tips_0020_page_1",
+      "flags": 0,
+      "text": "Peta dan Misi"
+    },
+    {
+      "index": 19,
+      "label": "msg_ui_tips_0020_text_1",
+      "flags": 0,
+      "text": "Aplikasi peta menampilkan nama area dan info\nberbagai fasilitas di sekitar Lumiose. Aplikasi ini\njuga punya {VAR:FF00:0006}fitur panduan {VAR:FF00:0000}praktis untuk membantumu\nmenemukan tujuan berikutnya.\n\nBuka peta kapan saja saat menjelajahi kota\ndengan menekan {ICON:Plus}."
+    },
+    {
+      "index": 20,
+      "label": "msg_ui_tips_0020_page_2",
+      "flags": 0,
+      "text": "Peta dan Misi"
+    },
+    {
+      "index": 21,
+      "label": "msg_ui_tips_0020_text_2",
+      "flags": 0,
+      "text": "Dari peta, tekan {ICON:Sp_1} untuk membuka daftar misi,\nlalu tekan {ICON:L} dan {ICON:R} untuk berpindah tab dan\nmengecek detail {VAR:FF00:0006}misi{VAR:FF00:0000} yang sedang kamu miliki.\n\nJika ada beberapa misi yang berjalan, kamu juga\nbisa mengganti misi mana yang ingin dipandu."
+    },
+    {
+      "index": 22,
+      "label": "msg_756e37ab06386353ecbe9fc1e0a7ac88",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_ui_tips_0021_list",
+      "flags": 0,
+      "text": "Lokasi Tujuan"
+    },
+    {
+      "index": 24,
+      "label": "msg_ui_tips_0021_page_1",
+      "flags": 0,
+      "text": "Lokasi Tujuan"
+    },
+    {
+      "index": 25,
+      "label": "msg_ui_tips_0021_text_1",
+      "flags": 0,
+      "text": "Lokasi penting akan langsung tercatat di peta\nbegitu kamu mengunjunginya. Setelah tercatat, kamu\nbisa {VAR:FF00:0006}kembali ke sana dalam sekejap{VAR:FF00:0000}.\n\nKamu bisa memilih ikon titik tujuan langsung di\npeta atau menekan {ICON:Sp_2} untuk membuka daftar\nlengkap lokasi tujuan."
+    },
+    {
+      "index": 26,
+      "label": "msg_eae971a4dda9bd221c0c9449feeedd33",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_ui_tips_0022_list",
+      "flags": 0,
+      "text": "Misi Utama"
+    },
+    {
+      "index": 28,
+      "label": "msg_ui_tips_0022_page_1",
+      "flags": 0,
+      "text": "Misi Utama"
+    },
+    {
+      "index": 29,
+      "label": "msg_ui_tips_0022_text_1",
+      "flags": 0,
+      "text": "Tujuan yang harus kamu capai bersama Team MZ\ndisebut {VAR:FF00:0006}misi utama{VAR:FF00:0000}.\n\nKalau kamu tersesat atau bingung harus melakukan\napa selanjutnya, cek panduan di daftar misimu\nuntuk membantumu menemukan jalan!"
+    },
+    {
+      "index": 30,
+      "label": "msg_ac7ec79a39145c0841bcfa2bc5b7677a",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_ui_tips_0023_list",
+      "flags": 0,
+      "text": "Misi Sampingan"
+    },
+    {
+      "index": 32,
+      "label": "msg_ui_tips_0023_page_1",
+      "flags": 0,
+      "text": "Misi Sampingan"
+    },
+    {
+      "index": 33,
+      "label": "msg_ui_tips_0023_text_1",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Misi sampingan{VAR:FF00:0000} adalah permintaan kecil yang kamu\nambil untuk membantu warga Lumiose City.\n\nKamu bisa mendapat hadiah karena membantu warga,\njadi setiap kali melihat ikon biru putih di peta atau\ndi atas kepala seseorang, pastikan kamu cek ya!"
+    },
+    {
+      "index": 34,
+      "label": "msg_b9a550a407761af65a5194711bd98893",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_ui_tips_0024_list",
+      "flags": 0,
+      "text": "Riset Mable"
+    },
+    {
+      "index": 36,
+      "label": "msg_ui_tips_0024_page_1",
+      "flags": 0,
+      "text": "Riset Mable"
+    },
+    {
+      "index": 37,
+      "label": "msg_ui_tips_0024_text_1",
+      "flags": 0,
+      "text": "Kamu akan menerima permintaan dari Mable untuk\nmembantu risetnya.\n\nSaat kamu menyelesaikan tugasnya, {VAR:FF00:0006}level risetmu {VAR:FF00:0000}akan\nnaik dan kamu juga mendapat {VAR:FF00:0006}hadiah berharga{VAR:FF00:0000}, seperti\nTM. Jadi, pantau terus tugas baru yang ditambahkan!"
+    },
+    {
+      "index": 38,
+      "label": "msg_e27964038365379eabaf42d08975f2dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_ui_tips_0025_list",
+      "flags": 0,
+      "text": "Beberapa Misi Utama"
+    },
+    {
+      "index": 40,
+      "label": "msg_ui_tips_0025_page_1",
+      "flags": 0,
+      "text": "Beberapa Misi Utama"
+    },
+    {
+      "index": 41,
+      "label": "msg_ui_tips_0025_text_1",
+      "flags": 4,
+      "text": "Terkadang, beberapa misi utama bisa tersedia\nsecara bersamaan.\n\nKamu bebas mengerjakannya dalam urutan mana\npun yang kamu mau. Pilih misi dari daftar misi, lalu\n{VAR:FF00:0006}aktifkan panduan{VAR:FF00:0000} jika butuh petunjuk arah ke tujuan."
+    },
+    {
+      "index": 42,
+      "label": "msg_e59574700acbbec929fc031c56ac337f",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_ui_tips_0030_list",
+      "flags": 0,
+      "text": "Box Milikmu"
+    },
+    {
+      "index": 44,
+      "label": "msg_ui_tips_0030_page_1",
+      "flags": 0,
+      "text": "Box Milikmu"
+    },
+    {
+      "index": 45,
+      "label": "msg_ui_tips_0030_text_1",
+      "flags": 0,
+      "text": "Pokémon bisa dikirim ke Box untuk disimpan dengan\naman. Kamu bisa {VAR:FF00:0006}mengakses Pokémon di dalam Box{VAR:FF00:0000}\nkapan saja—selama kamu tidak sedang bertarung!\n\nSaat kamu menyembuhkan party Pokémon di Pokémon\nCenter, kondisi Pokémon di Box juga ikut pulih."
+    },
+    {
+      "index": 46,
+      "label": "msg_be2de16a7ef935da787ebe7a77516fdc",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_ui_tips_0031_list",
+      "flags": 0,
+      "text": "Menilai Stat Pokémon"
+    },
+    {
+      "index": 48,
+      "label": "msg_ui_tips_0031_page_1",
+      "flags": 0,
+      "text": "Menilai Stat Pokémon"
+    },
+    {
+      "index": 49,
+      "label": "msg_ui_tips_0031_text_1",
+      "flags": 0,
+      "text": "Fitur Judge memberimu penilaian nyata atas stat\ntiap Pokémon agar kamu bisa {VAR:FF00:0006}mengukur potensi{VAR:FF00:0000}\n{VAR:FF00:0006}terpendamnya{VAR:FF00:0000}.\n\nDi bagian Stats pada ringkasan Pokémon, tekan\n{ICON:Stick_R_Push} untuk beralih antara angka dan penilaian\ndari fitur Judge untuk setiap stat."
+    },
+    {
+      "index": 50,
+      "label": "msg_61a86317d8cb39db32f9693417f7aa32",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_ui_tips_0040_list",
+      "flags": 0,
+      "text": "Pokédex"
+    },
+    {
+      "index": 52,
+      "label": "msg_ui_tips_0040_page_1",
+      "flags": 0,
+      "text": "Pokédex"
+    },
+    {
+      "index": 53,
+      "label": "msg_ui_tips_0040_text_1",
+      "flags": 0,
+      "text": "Dengan aplikasi ini di ponselmu, kamu bisa\nmenyusun {VAR:FF00:0006}catatan Pokémon {VAR:FF00:0000}yang kamu temui\ndi Lumiose City.\n\nData akan tercatat setiap kali kamu memperoleh\nPokémon—baik lewat menangkapnya, Evolusi,\natau menerimanya dari Trainer lain."
+    },
+    {
+      "index": 54,
+      "label": "msg_3e61e00e5732ae92b61c050d4627a0e9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_ui_tips_0050_list",
+      "flags": 0,
+      "text": "Aplikasi Z-A Royale"
+    },
+    {
+      "index": 56,
+      "label": "msg_ui_tips_0050_page_1",
+      "flags": 0,
+      "text": "Aplikasi Z-A Royale"
+    },
+    {
+      "index": 57,
+      "label": "msg_ui_tips_0050_text_1",
+      "flags": 0,
+      "text": "Aplikasi ini khusus untuk Trainer peserta Z-A Royale.\nKamu bisa mengecek info penting soal posisimu,\ntermasuk rank dan jumlah poinmu saat ini.\n\nSetiap kali lawan untuk {VAR:FF00:0006}laga promosi{VAR:FF00:0000} berikutnya\nsudah ditentukan, aplikasi ini juga akan\nmenampilkan siapa yang akan kamu hadapi."
+    },
+    {
+      "index": 58,
+      "label": "msg_d68e6b3a4b019da7ddd35309ee01e227",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_ui_tips_0051_list",
+      "flags": 0,
+      "text": "Infinite Z-A Royale"
+    },
+    {
+      "index": 60,
+      "label": "msg_ui_tips_0051_page_1",
+      "flags": 0,
+      "text": "Infinite Z-A Royale"
+    },
+    {
+      "index": 61,
+      "label": "msg_ui_tips_0051_text_1",
+      "flags": 4,
+      "text": "Dapatkan Challenger’s Ticket dan tunjukkan ke\nresepsionis Quasartico Inc. untuk bertarung di\n{VAR:FF00:0006}laga hadiah{VAR:FF00:0000}. Kalau kamu menang, hadiah menarik\nbisa kamu bawa pulang!\n\nSetelah setiap laga hadiah, Ticket Point milikmu\nakan direset kembali menjadi nol."
+    },
+    {
+      "index": 62,
+      "label": "msg_17f6db66098e1b2d14d3c5d478cfd217",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_7d84920a89485bb9455cc0d6d126ac29",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_08aabad8cad9b53d5264c6d9e4be800d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0040}"
+    },
+    {
+      "index": 65,
+      "label": "msg_b51f26647e9cd85e7e51de744f328c14",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_f3e698f88ff5b6ae938c2f132de7cbaa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_ui_tips_0070_list",
+      "flags": 0,
+      "text": "Mengubah Pakaian dan Penampilan"
+    },
+    {
+      "index": 68,
+      "label": "msg_ui_tips_0070_page_1",
+      "flags": 0,
+      "text": "Mengubah Pakaian dan Penampilan"
+    },
+    {
+      "index": 69,
+      "label": "msg_ui_tips_0070_text_1",
+      "flags": 0,
+      "text": "Kamu bisa mengganti {VAR:FF00:0006}pakaian {VAR:FF00:0000}dan {VAR:FF00:0006}penampilan{VAR:FF00:0000} dengan\nmenekan {ICON:Minus} saat berada di menu utama.\n\nJika kamu membeli baju dan aksesori baru di butik,\nkamu bisa memadukan gayamu dengan makin banyak\ncara. Selamat mencari gaya khasmu sendiri!"
+    },
+    {
+      "index": 70,
+      "label": "msg_18ef8df60c018542f6ff7947d5081313",
+      "flags": 0,
+      "text": "{VAR:BDFF:0046}"
+    },
+    {
+      "index": 71,
+      "label": "msg_ui_tips_0071_list",
+      "flags": 0,
+      "text": "Mengatur Setelan Pakaian"
+    },
+    {
+      "index": 72,
+      "label": "msg_ui_tips_0071_page_1",
+      "flags": 0,
+      "text": "Mengatur Setelan Pakaian"
+    },
+    {
+      "index": 73,
+      "label": "msg_ui_tips_0071_text_1",
+      "flags": 0,
+      "text": "Item pakaian berlabel “set” terdiri dari\nbeberapa bagian yang bisa kamu\n{VAR:FF00:0006}padukan sebagai satu setelan{VAR:FF00:0000}.\n\nMisalnya, kalau punya set jaket dan kemeja\nyang sama dengan desain berbeda, kamu bisa\nmemadupadankan jaket dan kemejanya untuk\ntampilan baru. Pilih warna dan motif\nfavoritmu, lalu pamerkan gaya kerenmu!"
+    },
+    {
+      "index": 74,
+      "label": "msg_65ebaa601921630a636201c50f9db5cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "msg_ui_tips_0080_list",
+      "flags": 0,
+      "text": "Mengganti Move"
+    },
+    {
+      "index": 76,
+      "label": "msg_ui_tips_0080_page_1",
+      "flags": 0,
+      "text": "Mengganti Move"
+    },
+    {
+      "index": 77,
+      "label": "msg_ui_tips_0080_text_1",
+      "flags": 0,
+      "text": "Saat memilih Pokémon dari menu utama,\nkamu juga bisa {VAR:FF00:0006}mengganti move{VAR:FF00:0000} yang ingin\ndibawa olehnya.\n\nKalau Pokémon milikmu mempelajari move\nbaru, coba pasang sebagai salah satu move\naktifnya supaya kamu bisa lihat efeknya."
+    },
+    {
+      "index": 78,
+      "label": "msg_4af5a641c116d00f82231b9ef4d67170",
+      "flags": 0,
+      "text": "{VAR:BDFF:004E}"
+    },
+    {
+      "index": 79,
+      "label": "msg_ui_tips_0081_list",
+      "flags": 0,
+      "text": "Technical Machine (TM)"
+    },
+    {
+      "index": 80,
+      "label": "msg_ui_tips_0081_page_1",
+      "flags": 0,
+      "text": "Technical Machine (TM)"
+    },
+    {
+      "index": 81,
+      "label": "msg_ui_tips_0081_text_1",
+      "flags": 0,
+      "text": "Dengan TM, kamu bisa\n{VAR:FF00:0006}mengajarkan move ke Pokémon milikmu{VAR:FF00:0000}.\nBisa dipakai berkali-kali sesuka hati!\n\nTiap spesies Pokémon bisa mempelajari\npilihan move yang berbeda-beda."
+    },
+    {
+      "index": 82,
+      "label": "msg_7ac6d19a470b6f100f80c8d369a26976",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_ui_tips_0090_list",
+      "flags": 0,
+      "text": "Mengambil Foto"
+    },
+    {
+      "index": 84,
+      "label": "msg_ui_tips_0090_page_1",
+      "flags": 0,
+      "text": "Mengambil Foto"
+    },
+    {
+      "index": 85,
+      "label": "msg_ui_tips_0090_text_1",
+      "flags": 0,
+      "text": "Kamu bisa pakai kamera di Rotom Phone\nuntuk memotret pemandangan di sekitar\nLumiose City atau mengabadikan momen\nyang ingin kamu kenang.\n\nFoto yang kamu ambil akan tersimpan di\n{VAR:FF00:0006}Album{VAR:FF00:0000} konsolmu."
+    },
+    {
+      "index": 86,
+      "label": "msg_acdc5933700422c9f5827e1163468d7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0056}"
+    },
+    {
+      "index": 87,
+      "label": "msg_a57dad1e204e1808b7550a5195e5d7b0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0057}"
+    },
+    {
+      "index": 88,
+      "label": "msg_5dc05b6bd3d21df6ab11045c6338f2ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_ui_tips_1000_list",
+      "flags": 0,
+      "text": "Dasar Pertarungan Pokémon"
+    },
+    {
+      "index": 90,
+      "label": "msg_ui_tips_1000_page_1",
+      "flags": 0,
+      "text": "Dasar Pertarungan Pokémon"
+    },
+    {
+      "index": 91,
+      "label": "msg_ui_tips_1000_text_1",
+      "flags": 0,
+      "text": "Tahan {ICON:ZL} untuk mengunci target Pokémon\nlawan, lalu gunakan {ICON:Decide} atau tombol lain\nuntuk {VAR:FF00:0006}menyuruh Pokémon memakai move{VAR:FF00:0000}.\n\nKalau HP semua Pokémon milik Trainer lawan\nsudah habis menjadi nol, kamu menang!"
+    },
+    {
+      "index": 92,
+      "label": "msg_f5a5437a091afc93f7c07bdbd5343a84",
+      "flags": 0,
+      "text": "{VAR:BDFF:005C}"
+    },
+    {
+      "index": 93,
+      "label": "msg_ui_tips_1009_list",
+      "flags": 0,
+      "text": "Persiapan Mega Evolution"
+    },
+    {
+      "index": 94,
+      "label": "msg_ui_tips_1009_page_1",
+      "flags": 0,
+      "text": "Persiapan Mega Evolution"
+    },
+    {
+      "index": 95,
+      "label": "msg_ui_tips_1009_text_1",
+      "flags": 0,
+      "text": "Agar Pokémon siap Mega Evolve, kamu harus\nmemberinya {VAR:FF00:0006}Mega Stone{VAR:FF00:0000} untuk dipegang.\n\nPilih Pokémon dari menu utama, lalu pilih\n“Berikan Item Dipegang” atau “Tukar Item\nDipegang” untuk memberinya Mega Stone."
+    },
+    {
+      "index": 96,
+      "label": "msg_ui_tips_1009_page_2",
+      "flags": 0,
+      "text": "Persiapan Mega Evolution"
+    },
+    {
+      "index": 97,
+      "label": "msg_ui_tips_1009_text_2",
+      "flags": 0,
+      "text": "Pokémon membutuhkan Mega Stone khusus yang\nsesuai dengan spesiesnya.\n\nMisalnya, Absol tidak akan bisa Mega Evolve\nkecuali kamu memberinya {VAR:FF00:0006}batu Absolite{VAR:FF00:0000}\nuntuk dipegang."
+    },
+    {
+      "index": 98,
+      "label": "msg_20621213404294b8df68e3d1a01f7e84",
+      "flags": 0,
+      "text": "{VAR:BDFF:0062}"
+    },
+    {
+      "index": 99,
+      "label": "msg_ui_tips_1010_list",
+      "flags": 0,
+      "text": "Memicu Mega Evolution"
+    },
+    {
+      "index": 100,
+      "label": "msg_ui_tips_1010_page_1",
+      "flags": 0,
+      "text": "Memicu Mega Evolution"
+    },
+    {
+      "index": 101,
+      "label": "msg_ui_tips_1010_text_1",
+      "flags": 0,
+      "text": "Saat Mega Ring terisi penuh oleh Mega Power,\nberi sinyal ke Pokémon milikmu untuk\n{VAR:FF00:0006}Mega Evolve{VAR:FF00:0000} dengan menekan {ICON:Stick_R_Push}!\n\nMega Power yang terkumpul akan langsung\nberkurang begitu Mega Evolution aktif.\nSaat energinya habis, Pokémon akan kembali\nke wujud semula, tapi bisa Mega Evolve\nlagi kalau kamu mengumpulkan energi lagi!"
+    },
+    {
+      "index": 102,
+      "label": "msg_04a75198e1f22dd708b489ac25389b0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0066}"
+    },
+    {
+      "index": 103,
+      "label": "msg_ui_tips_1011_list",
+      "flags": 0,
+      "text": "Plus Move"
+    },
+    {
+      "index": 104,
+      "label": "msg_ui_tips_1011_page_1",
+      "flags": 0,
+      "text": "Plus Move"
+    },
+    {
+      "index": 105,
+      "label": "msg_ui_tips_1011_text_1",
+      "flags": 4,
+      "text": "Gunakan move sebagai Plus Move untuk\nmemperkuat serangannya memakai sedikit\nenergi Mega Ring. Hanya move dengan\n{VAR:FF00:0006}tanda Plus Move{VAR:FF00:0000} yang bisa memakainya!\n\nSaat bertarung, tekan {ICON:Plus} sebelum memilih\nmove untuk memakainya sebagai Plus Move.\nSaat sedang Mega Evolve, semua move akan\notomatis dipakai sebagai Plus Move."
+    },
+    {
+      "index": 106,
+      "label": "msg_8665eaa96b10548b634db1ac87c4a3d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:006A}"
+    },
+    {
+      "index": 107,
+      "label": "msg_ab38698425d851033373c00f75387316",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "msg_8164336d60ca69971f7cde0f8953f8ce",
+      "flags": 0,
+      "text": "{VAR:BDFF:006C}"
+    },
+    {
+      "index": 109,
+      "label": "msg_ui_tips_1020_list",
+      "flags": 0,
+      "text": "Kecocokan Tipe Pokémon"
+    },
+    {
+      "index": 110,
+      "label": "msg_ui_tips_1020_page_1",
+      "flags": 0,
+      "text": "Kecocokan Tipe Pokémon"
+    },
+    {
+      "index": 111,
+      "label": "msg_ui_tips_1020_text_1",
+      "flags": 4,
+      "text": "Setiap Pokémon punya setidaknya satu {VAR:FF00:0006}tipe{VAR:FF00:0000}.\nTotalnya ada delapan belas tipe.\n\nChikorita bertipe Grass. Tepig bertipe\nFire. Totodile bertipe Water."
+    },
+    {
+      "index": 112,
+      "label": "msg_ui_tips_1020_page_2",
+      "flags": 0,
+      "text": "Kecocokan Tipe Pokémon"
+    },
+    {
+      "index": 113,
+      "label": "msg_ui_tips_1020_text_2",
+      "flags": 0,
+      "text": "Saat Pokémon terkena serangan, perhitungan\ndamage-nya memperhitungkan {VAR:FF00:0006}tipe Pokémon{VAR:FF00:0000}\ndan {VAR:FF00:0006}tipe move{VAR:FF00:0000} tersebut.\n\nSerangan yang “sangat efektif” memberi\ndamage lebih besar, sedangkan yang\n“kurang efektif” memberi damage lebih kecil."
+    },
+    {
+      "index": 114,
+      "label": "msg_ui_tips_1020_page_3",
+      "flags": 0,
+      "text": "Kecocokan Tipe Pokémon"
+    },
+    {
+      "index": 115,
+      "label": "msg_6f29514030b01d189a767ac6d1e37c46",
+      "flags": 0,
+      "text": "{VAR:BDFF:0073}"
+    },
+    {
+      "index": 116,
+      "label": "msg_ui_tips_1021_list",
+      "flags": 0,
+      "text": "Tabel Kecocokan Tipe"
+    },
+    {
+      "index": 117,
+      "label": "msg_ui_tips_1021_page_1",
+      "flags": 0,
+      "text": "Tabel Kecocokan Tipe"
+    },
+    {
+      "index": 118,
+      "label": "msg_ui_tips_1021_text_1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 119,
+      "label": "msg_ui_tips_1021_page_2",
+      "flags": 0,
+      "text": "Tabel Kecocokan Tipe"
+    },
+    {
+      "index": 120,
+      "label": "msg_ui_tips_1021_text_2",
+      "flags": 0,
+      "text": "Kolom di kiri menunjukkan tipe move\npenyerang, sedangkan baris di atas\nmenunjukkan tipe Pokémon bertahan.\nHasil tiap kecocokan ditandai dengan\nempat simbol berikut.\n\n　◎: Sangat efektif\n　〇: Tidak lemah maupun kebal\n　△: Kurang efektif\n　 ×: Tidak berpengaruh"
+    },
+    {
+      "index": 121,
+      "label": "msg_4f7f2ca4eccf46da9201ad74e1f37b3f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0079}"
+    },
+    {
+      "index": 122,
+      "label": "msg_ui_tips_1030_list",
+      "flags": 0,
+      "text": "Rogue Mega Evolution"
+    },
+    {
+      "index": 123,
+      "label": "msg_ui_tips_1030_page_1",
+      "flags": 0,
+      "text": "Rogue Mega Evolution"
+    },
+    {
+      "index": 124,
+      "label": "msg_ui_tips_1030_text_1",
+      "flags": 0,
+      "text": "Saat Pokémon mengalami\n{VAR:FF00:0006}Rogue Mega Evolution{VAR:FF00:0000}, kekuatannya menjadi\nsangat besar dan sulit diberi damage.\n\nKamu mungkin tak akan sanggup melawannya\ntanpa Pokémon milikmu yang Mega Evolve."
+    },
+    {
+      "index": 125,
+      "label": "msg_ui_tips_1030_page_2",
+      "flags": 0,
+      "text": "Rogue Mega Evolution"
+    },
+    {
+      "index": 126,
+      "label": "msg_ui_tips_1030_text_2",
+      "flags": 0,
+      "text": "Saat kamu menyerang Pokémon Rogue Mega\nEvolution, {VAR:FF00:0006}orb Mega Power{VAR:FF00:0000} akan bermunculan.\nKumpulkan orb itu untuk mengisi Mega Ring.\n\nBegitu Mega Ring terisi penuh, tekan {ICON:Stick_R_Push}\nuntuk Mega Evolve Pokémon-mu dan balas\nserangannya!"
+    },
+    {
+      "index": 127,
+      "label": "msg_e2d76bd9dbe53fa9ebd7462a9f2432dc",
+      "flags": 0,
+      "text": "{VAR:BDFF:007F}"
+    },
+    {
+      "index": 128,
+      "label": "msg_ui_tips_1040_list",
+      "flags": 0,
+      "text": "Wujud Zygarde"
+    },
+    {
+      "index": 129,
+      "label": "msg_ui_tips_1040_page_1",
+      "flags": 0,
+      "text": "Wujud Zygarde"
+    },
+    {
+      "index": 130,
+      "label": "msg_ui_tips_1040_text_1",
+      "flags": 0,
+      "text": "Zygarde punya tiga wujud berbeda:\n10% Forme, 50% Forme, dan Complete Forme.\n\nKamu bisa memakai {VAR:FF00:0006}Zygarde Cube{VAR:FF00:0000} untuk\nmengganti wujud Zygarde secara bebas\nantara 10% Forme dan 50% Forme."
+    },
+    {
+      "index": 131,
+      "label": "msg_ui_tips_1040_page_2",
+      "flags": 0,
+      "text": "Wujud Zygarde"
+    },
+    {
+      "index": 132,
+      "label": "msg_ui_tips_1040_text_2",
+      "flags": 4,
+      "text": "Kalau {VAR:FF00:0006}HP-nya turun hingga{VAR:FF00:0000} {VAR:FF00:0006}setengah atau kurang{VAR:FF00:0000}\nsaat bertarung, Zygarde akan berubah\nmenjadi Complete Forme.\n\nDi wujud ini, seluruh Zygarde Core dan\nZygarde Cell berkumpul, membuat stat\nZygarde meningkat drastis."
+    },
+    {
+      "index": 133,
+      "label": "msg_ui_tips_1040_page_3",
+      "flags": 0,
+      "text": "Wujud Zygarde"
+    },
+    {
+      "index": 134,
+      "label": "msg_ui_tips_1040_text_3",
+      "flags": 0,
+      "text": "Zygarde hanya bisa Mega Evolve saat berada\ndi wujud Complete Forme.\n\nSaat menjadi Mega Zygarde, move\n{VAR:FF00:0006}Core Enforcer{VAR:FF00:0000} miliknya berubah menjadi\n{VAR:FF00:0006}Nihil Light{VAR:FF00:0000}."
+    },
+    {
+      "index": 135,
+      "label": "msg_05927382bcdb4de1da41ce1a3ea8b7ab",
+      "flags": 0,
+      "text": "{VAR:BDFF:0087}"
+    },
+    {
+      "index": 136,
+      "label": "msg_ui_tips_2000_list",
+      "flags": 0,
+      "text": "Melempar Poké Ball"
+    },
+    {
+      "index": 137,
+      "label": "msg_ui_tips_2000_page_1",
+      "flags": 0,
+      "text": "Melempar Poké Ball"
+    },
+    {
+      "index": 138,
+      "label": "msg_ui_tips_2000_text_1",
+      "flags": 4,
+      "text": "Kalau mau menangkap Pokémon liar, kamu\nharus melempar {VAR:FF00:0006}Poké Ball{VAR:FF00:0000}!\n\nPertama, gunakan {ICON:ZL} untuk mengunci target\nPokémon.\n\nLalu, tekan dan tahan {ICON:ZR} untuk membidik\ndengan Poké Ball."
+    },
+    {
+      "index": 139,
+      "label": "msg_ui_tips_2000_page_2",
+      "flags": 0,
+      "text": "Melempar Poké Ball"
+    },
+    {
+      "index": 140,
+      "label": "msg_ui_tips_2000_text_2",
+      "flags": 0,
+      "text": "Saat siap melempar, {VAR:FF00:0006}lepaskan{VAR:FF00:0000} {ICON:ZR} agar Poké\nBall meluncur! Kalau mengenai Pokémon liar,\nkamu berpeluang berhasil menangkapnya.\n\nKalau Poké Ball sudah siap tapi ingin\nmembatalkan lemparan, tekan {ICON:Cancel}."
+    },
+    {
+      "index": 141,
+      "label": "msg_d41d8cd98f00b204e9800998ecf8427e",
+      "flags": 0,
+      "text": "{VAR:BDFF:008D}"
+    },
+    {
+      "index": 142,
+      "label": "msg_ui_tips_2005_list",
+      "flags": 0,
+      "text": "Tips Menangkap Pokémon"
+    },
+    {
+      "index": 143,
+      "label": "msg_ui_tips_2005_page_1",
+      "flags": 0,
+      "text": "Tips Menangkap Pokémon"
+    },
+    {
+      "index": 144,
+      "label": "msg_ui_tips_2005_text_1",
+      "flags": 0,
+      "text": "Makin rendah HP targetmu, makin besar\npeluangmu untuk menangkapnya.\n\nBahkan kalau kamu mengalahkannya dalam\npertarungan, akan muncul {VAR:FF00:0006}kesempatan tangkap{VAR:FF00:0000}\nsingkat saat Pokémon itu jadi jauh lebih\nmudah ditangkap. Bertindaklah cepat!"
+    },
+    {
+      "index": 145,
+      "label": "msg_ui_tips_2005_page_2",
+      "flags": 0,
+      "text": "Tips Menangkap Pokémon"
+    },
+    {
+      "index": 146,
+      "label": "msg_ui_tips_2005_text_2",
+      "flags": 4,
+      "text": "Kalau kamu terus menghujani Pokémon yang\nsama dengan Poké Ball, ia bisa marah.\n\nSaat marah, {VAR:FF00:0006}ia tidak bisa ditangkap{VAR:FF00:0000}—Poké\nBall hanya akan memantul. Kamu harus\nmenunggu sampai tenang sebelum mencoba\nlagi."
+    },
+    {
+      "index": 147,
+      "label": "msg_6accb40a7152ce9a3de6d04c7a6768c5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0093}"
+    },
+    {
+      "index": 148,
+      "label": "msg_ui_tips_2010_list",
+      "flags": 0,
+      "text": "Melawan Pokémon Liar"
+    },
+    {
+      "index": 149,
+      "label": "msg_ui_tips_2010_page_1",
+      "flags": 0,
+      "text": "Melawan Pokémon Liar"
+    },
+    {
+      "index": 150,
+      "label": "msg_ui_tips_2010_text_1",
+      "flags": 4,
+      "text": "Kalau {VAR:FF00:0006}Pokémon liar{VAR:FF00:0000} menyerangmu, tekan {ICON:Button_Left}\natau {ICON:Button_Right} untuk memilih Pokémon dari timmu,\nlalu tekan {ICON:Button_Up} untuk mengirimkannya\nbertarung!"
+    },
+    {
+      "index": 151,
+      "label": "msg_ui_tips_2010_page_2",
+      "flags": 0,
+      "text": "Melawan Pokémon Liar"
+    },
+    {
+      "index": 152,
+      "label": "msg_ui_tips_2010_text_2",
+      "flags": 0,
+      "text": "Untuk memanggil Pokémon kembali ke Poké\nBall-nya, tekan {ICON:Button_Down}.\n\nTapi hati-hati—kalau tidak ada Pokémon di\nluar, Pokémon liar akan\n{VAR:FF00:0006}menyerangmu langsung{VAR:FF00:0000}. Kalau terlalu banyak\nterkena serangan, kamu bisa pingsan!"
+    },
+    {
+      "index": 153,
+      "label": "msg_b0690a4f22b6f1510ea6547f1434c8a3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0099}"
+    },
+    {
+      "index": 154,
+      "label": "msg_ui_tips_2020_list",
+      "flags": 0,
+      "text": "Mengunci Target Pokémon Liar"
+    },
+    {
+      "index": 155,
+      "label": "msg_ui_tips_2020_page_1",
+      "flags": 0,
+      "text": "Mengunci Target Pokémon Liar"
+    },
+    {
+      "index": 156,
+      "label": "msg_ui_tips_2020_text_1",
+      "flags": 0,
+      "text": "Saat memakai {ICON:ZL} untuk mengunci target\nPokémon liar, kamu bisa melihat nama,\nlevel, serta seberapa mudah ia ditangkap.\n\nMakin banyak simbol {VAR:FF00:0006}Λ {VAR:FF00:0000}di samping Pokémon,\nmakin besar peluangmu menangkapnya."
+    },
+    {
+      "index": 157,
+      "label": "msg_8a3766434fff5071a25984deb8f85235",
+      "flags": 0,
+      "text": "{VAR:BDFF:009D}"
+    },
+    {
+      "index": 158,
+      "label": "msg_ui_tips_2030_list",
+      "flags": 0,
+      "text": "Berlari Cepat"
+    },
+    {
+      "index": 159,
+      "label": "msg_ui_tips_2030_page_1",
+      "flags": 0,
+      "text": "Berlari Cepat"
+    },
+    {
+      "index": 160,
+      "label": "msg_ui_tips_2030_text_1",
+      "flags": 0,
+      "text": "Tekan {ICON:Cancel} untuk berlari cepat.\n\nTidak perlu menahan tombolnya—kamu akan\nterus berlari cepat selama kamu tetap\nbergerak."
+    },
+    {
+      "index": 161,
+      "label": "msg_5e5c4123aba7bf0fd32057b0094f8b70",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A1}"
+    },
+    {
+      "index": 162,
+      "label": "msg_ui_tips_2031_list",
+      "flags": 0,
+      "text": "Berguling"
+    },
+    {
+      "index": 163,
+      "label": "msg_ui_tips_2031_page_1",
+      "flags": 0,
+      "text": "Berguling"
+    },
+    {
+      "index": 164,
+      "label": "msg_ui_tips_2031_text_1",
+      "flags": 0,
+      "text": "Tekan {ICON:Sp_2} untuk melompat dan berguling.\n\nCara ini membantumu menghindari serangan\nPokémon agresif agar tidak terkena damage."
+    },
+    {
+      "index": 165,
+      "label": "msg_41b78133e7e9ea962cd5368d9ccba3b0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A5}"
+    },
+    {
+      "index": 166,
+      "label": "msg_ui_tips_2032_list",
+      "flags": 0,
+      "text": "Berjongkok"
+    },
+    {
+      "index": 167,
+      "label": "msg_ui_tips_2032_page_1",
+      "flags": 0,
+      "text": "Berjongkok"
+    },
+    {
+      "index": 168,
+      "label": "msg_ui_tips_2032_text_1",
+      "flags": 0,
+      "text": "Tekan {ICON:Stick_L_Push} untuk berjongkok.\n\nKamu bisa bersembunyi dengan berjongkok di\nbalik benda agar lebih sulit terlihat.\n\nBerjongkok di area {VAR:FF00:0006}rumput tinggi{VAR:FF00:0000} akan\nmembuatmu makin sulit dideteksi."
+    },
+    {
+      "index": 169,
+      "label": "msg_8ee33f7b68b90036307a393324adbc7f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A9}"
+    },
+    {
+      "index": 170,
+      "label": "msg_ui_tips_2040_list",
+      "flags": 0,
+      "text": "Roto-Glide"
+    },
+    {
+      "index": 171,
+      "label": "msg_ui_tips_2040_page_1",
+      "flags": 0,
+      "text": "Roto-Glide"
+    },
+    {
+      "index": 172,
+      "label": "msg_ui_tips_2040_text_1",
+      "flags": 0,
+      "text": "Saat jatuh dari tempat tinggi, kamu bisa\nmenekan {ICON:Decide} untuk memakai Roto-Glide.\n\nRoto-Glide menggunakan dorongan singkat\ndari mode mendarat aman Rotom Phone agar\nkamu melayang sesaat dan bisa\n{VAR:FF00:0006}bergerak di udara{VAR:FF00:0000}."
+    },
+    {
+      "index": 173,
+      "label": "msg_dfb22ff9fa33c80ad0ff1db262e5704d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AD}"
+    },
+    {
+      "index": 174,
+      "label": "msg_ui_tips_2100_list",
+      "flags": 0,
+      "text": "Wild Zone"
+    },
+    {
+      "index": 175,
+      "label": "msg_ui_tips_2100_page_1",
+      "flags": 0,
+      "text": "Wild Zone"
+    },
+    {
+      "index": 176,
+      "label": "msg_ui_tips_2100_text_1",
+      "flags": 0,
+      "text": "Wild Zone adalah area bersekat di Lumiose\nCity tempat Pokémon liar hidup dalam\nkondisi mirip habitat aslinya. Di dalamnya\nkamu bisa diserang Pokémon agresif, tapi\npeluangmu untuk {VAR:FF00:0006}menangkap Pokémon{VAR:FF00:0000} juga\nsangat banyak!\n\nTemukan Wild Zone dengan menekan {ICON:Plus}\nuntuk membuka peta."
+    },
+    {
+      "index": 177,
+      "label": "msg_56183f1ab81f28b297ef0b948a96a000",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B1}"
+    },
+    {
+      "index": 178,
+      "label": "msg_ui_tips_2200_list",
+      "flags": 0,
+      "text": "Battle Zone"
+    },
+    {
+      "index": 179,
+      "label": "msg_ui_tips_2200_page_1",
+      "flags": 0,
+      "text": "Battle Zone"
+    },
+    {
+      "index": 180,
+      "label": "msg_ui_tips_2200_text_1",
+      "flags": 4,
+      "text": "Di dalam Battle Zone, kamu akan bertemu\nbanyak Trainer peserta Z-A Royale.\n\nBegitu melihatmu, mereka akan langsung\nmenantangmu bertarung. Kalahkan mereka\nuntuk mendapatkan {VAR:FF00:0006}Ticket Points{VAR:FF00:0000}!"
+    },
+    {
+      "index": 181,
+      "label": "msg_e7fe7ac1a3e6a36ada9e49bdf291338d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B5}"
+    },
+    {
+      "index": 182,
+      "label": "msg_ui_tips_2210_list",
+      "flags": 0,
+      "text": "Mengendap dan Menyerang Duluan"
+    },
+    {
+      "index": 183,
+      "label": "msg_ui_tips_2210_page_1",
+      "flags": 0,
+      "text": "Mengendap dan Menyerang Duluan"
+    },
+    {
+      "index": 184,
+      "label": "msg_ui_tips_2210_text_1",
+      "flags": 4,
+      "text": "Saat mendekati Trainer di Battle Zone,\nmereka mulai menyadari kehadiranmu. Tekan\n{ICON:Stick_L_Push} untuk berjongkok dan bersembunyi di\nbalik benda atau bangunan agar tak terlihat.\n\nKalau ketahuan dan ditantang bertarung,\nkamu bisa kaget hingga {VAR:FF00:0006}tidak bisa{VAR:FF00:0000}\n{VAR:FF00:0006}bergerak{VAR:FF00:0000} untuk sesaat."
+    },
+    {
+      "index": 185,
+      "label": "msg_ui_tips_2210_page_2",
+      "flags": 0,
+      "text": "Mengendap dan Menyerang Duluan"
+    },
+    {
+      "index": 186,
+      "label": "msg_ui_tips_2210_text_2",
+      "flags": 4,
+      "text": "Kalau berhasil mengendap dan menyerang\nPokémon Trainer dengan move sebelum ia\nsadar, kamu akan unggul berkat\n{VAR:FF00:0006}serangan pertama{VAR:FF00:0000} tersebut.\n\nSerangan pertama ini juga memberi damage\nlebih besar dari biasanya."
+    },
+    {
+      "index": 187,
+      "label": "msg_bec9a94c463901583ab2cee7fa34b7fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BB}"
+    },
+    {
+      "index": 188,
+      "label": "msg_ui_tips_2220_list",
+      "flags": 0,
+      "text": "Prize Medal"
+    },
+    {
+      "index": 189,
+      "label": "msg_ui_tips_2220_page_1",
+      "flags": 0,
+      "text": "Prize Medal"
+    },
+    {
+      "index": 190,
+      "label": "msg_ui_tips_2220_text_1",
+      "flags": 0,
+      "text": "Mengalahkan Trainer di Battle Zone akan\nmemberimu {VAR:FF00:0006}Prize Medal{VAR:FF00:0000}.\n\nTapi hati-hati—aturan Battle Zone berlaku\ndua arah! Kalau kalah bertarung, kamu harus\nmerelakan separuh Prize Medal milikmu."
+    },
+    {
+      "index": 191,
+      "label": "msg_ui_tips_2220_page_2",
+      "flags": 0,
+      "text": "Prize Medal"
+    },
+    {
+      "index": 192,
+      "label": "msg_ui_tips_2220_text_2",
+      "flags": 0,
+      "text": "Kamu juga bisa memungut Prize Medal yang\ntergeletak di sekitar Battle Zone.\n\nSaat fajar tiba, kamu akan menerima\n{VAR:FF00:0006}uang hadiah{VAR:FF00:0000} sesuai jumlah medali yang\nberhasil kamu kumpulkan."
+    },
+    {
+      "index": 193,
+      "label": "msg_ce4bb38b2bcaf67bb1c2deae50a43ecf",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C1}"
+    },
+    {
+      "index": 194,
+      "label": "msg_ui_tips_2230_list",
+      "flags": 0,
+      "text": "Bonus Card"
+    },
+    {
+      "index": 195,
+      "label": "msg_ui_tips_2230_page_1",
+      "flags": 0,
+      "text": "Bonus Card"
+    },
+    {
+      "index": 196,
+      "label": "msg_ui_tips_2230_text_1",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Kartu bonus{VAR:FF00:0000} bisa ditemukan di berbagai tempat\ndi sekitar Battle Zone.\n\nKartu spesial ini memberimu poin atau medali\ntambahan jika syarat di dalamnya terpenuhi.\nKamu bisa membawa maksimal tiga kartu sekaligus."
+    },
+    {
+      "index": 197,
+      "label": "msg_f37a27018e22a8cc3bf6d7879ac8e43d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C5}"
+    },
+    {
+      "index": 198,
+      "label": "msg_ui_tips_2300_list",
+      "flags": 0,
+      "text": "Menghabiskan Waktu di Bangku"
+    },
+    {
+      "index": 199,
+      "label": "msg_ui_tips_2300_page_1",
+      "flags": 0,
+      "text": "Menghabiskan Waktu di Bangku"
+    },
+    {
+      "index": 200,
+      "label": "msg_ui_tips_2300_text_1",
+      "flags": 0,
+      "text": "Butuh istirahat? Kamu bisa {VAR:FF00:0006}menghabiskan waktu{VAR:FF00:0000}\ndi bangku-bangku yang tersebar di penjuru kota.\n\nTinggal duduk saja, dan waktu akan berlalu\ndalam sekejap—dari malam ke siang atau sebaliknya."
+    },
+    {
+      "index": 201,
+      "label": "msg_c20dc34ed2847baecc5309f60c32d946",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C9}"
+    },
+    {
+      "index": 202,
+      "label": "msg_ui_tips_3000_list",
+      "flags": 0,
+      "text": "Aturan Link Battle"
+    },
+    {
+      "index": 203,
+      "label": "msg_ui_tips_3000_page_1",
+      "flags": 0,
+      "text": "Aturan Link Battle"
+    },
+    {
+      "index": 204,
+      "label": "msg_ui_tips_3000_text_1",
+      "flags": 0,
+      "text": "Gabung bersama hingga tiga Trainer lain dalam\npertarungan bebas yang seru! Trainer yang paling banyak\nmengalahkan Pokémon lawan sebelum waktu habis menang!\n\n{VAR:FF00:0006}Kamu bisa mengganti Pokémon hingga tiga kali{VAR:FF00:0000}.\nPikirkan baik-baik siapa yang dikirim dan kapan."
+    },
+    {
+      "index": 205,
+      "label": "msg_ui_tips_3000_page_2",
+      "flags": 0,
+      "text": "Aturan Link Battle"
+    },
+    {
+      "index": 206,
+      "label": "msg_ui_tips_3000_text_2",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Begitu salah satu Pokémon-mu pingsan{VAR:FF00:0000}, kamu akan\ndikembalikan ke titik awal.\n\nSaat itu terjadi, Pokémon-mu akan pulih sepenuhnya\ndan batas jumlah pergantian Pokémon akan direset\nmenjadi tiga kali."
+    },
+    {
+      "index": 207,
+      "label": "msg_ui_tips_3000_page_3",
+      "flags": 0,
+      "text": "Aturan Link Battle"
+    },
+    {
+      "index": 208,
+      "label": "msg_ui_tips_3000_text_3",
+      "flags": 0,
+      "text": "Saat kamu mengambil item bercahaya, efeknya akan\nlangsung berlaku ke {VAR:FF00:0006}seluruh party Pokémon-mu{VAR:FF00:0000}.\n\nItem ini punya beragam efek berguna tergantung\nwarnanya. Misalnya, memulihkan HP Pokémon-mu atau\nmemberi peningkatan stat sementara."
+    },
+    {
+      "index": 209,
+      "label": "msg_c605b8e87d970a2f0c30a4d755122bcc",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D1}"
+    },
+    {
+      "index": 210,
+      "label": "msg_ui_tips_3100_list",
+      "flags": 0,
+      "text": "Pertarungan Peringkat"
+    },
+    {
+      "index": 211,
+      "label": "msg_ui_tips_3100_page_1",
+      "flags": 0,
+      "text": "Pertarungan Peringkat"
+    },
+    {
+      "index": 212,
+      "label": "msg_ui_tips_3100_text_1",
+      "flags": 4,
+      "text": "Di Ranked Battles, kamu bisa terhubung ke internet\nuntuk menantang Trainer dari seluruh dunia.\n\nIkuti banyak pertarungan demi meraih poin dan\ncapailah rank tertinggi dalam periode tertentu."
+    },
+    {
+      "index": 213,
+      "label": "msg_ui_tips_3100_page_2",
+      "flags": 0,
+      "text": "Pertarungan Peringkat"
+    },
+    {
+      "index": 214,
+      "label": "msg_ui_tips_3100_text_2",
+      "flags": 0,
+      "text": "Ranked Battles berlangsung dalam periode bernama\nseason. Di awal setiap season baru, {VAR:FF00:0006}rank{VAR:FF00:0000}\n{VAR:FF00:0006}dan poin yang terkumpul akan direset{VAR:FF00:0000}.\n\nKamu bisa meraih berbagai hadiah berdasarkan rank\nyang berhasil kamu capai di akhir season."
+    },
+    {
+      "index": 215,
+      "label": "msg_ui_tips_3100_page_3",
+      "flags": 0,
+      "text": "Pertarungan Peringkat"
+    },
+    {
+      "index": 216,
+      "label": "msg_ui_tips_3100_text_3",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Spesies Pokémon yang berbeda{VAR:FF00:0000} akan diperbolehkan\nmengikuti Ranked Battles di tiap season.\n\nBegitu aturan season baru tersedia, kamu bisa\nmelihatnya dengan memilih Link Play dari menu utama,\nlalu memeriksa berita."
+    },
+    {
+      "index": 217,
+      "label": "msg_ee14dd2e4e303b52c6e2e923be942431",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D9}"
+    },
+    {
+      "index": 218,
+      "label": "msg_ui_tips_3200_list",
+      "flags": 0,
+      "text": "Memilih Gelar"
+    },
+    {
+      "index": 219,
+      "label": "msg_ui_tips_3200_page_1",
+      "flags": 0,
+      "text": "Memilih Gelar"
+    },
+    {
+      "index": 220,
+      "label": "msg_ui_tips_3200_text_1",
+      "flags": 0,
+      "text": "Kamu bisa memasang gelar yang akan ditampilkan\nbersama namamu kepada pemain lain.\n\nGelar baru akan terbuka saat kamu memenuhi syaratnya.\nKalau ada yang cocok, pasanglah untuk menunjukkan\nsiapa yang sedang dihadapi lawanmu!"
+    },
+    {
+      "index": 221,
+      "label": "msg_5aff52b9067d783e656c901d57372d6e",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DD}"
+    },
+    {
+      "index": 222,
+      "label": "msg_ui_tips_4000_list",
+      "flags": 0,
+      "text": "Misi Hyperspace"
+    },
+    {
+      "index": 223,
+      "label": "msg_ui_tips_4000_page_1",
+      "flags": 0,
+      "text": "Misi Hyperspace"
+    },
+    {
+      "index": 224,
+      "label": "msg_ui_tips_4000_text_1",
+      "flags": 0,
+      "text": "Selesaikan misi ini untuk mengungkap misteri dimensi\naneh yang sepertinya bocor ke Lumiose City!\n\nKamu bisa mengambil misi ini bersamaan dengan misi\nutama dan misi sampingan, jadi ubah misi mana yang\nmemakai {VAR:FF00:0006}pemandu{VAR:FF00:0000} sesuai kebutuhan dan taklukkan\nsebanyak mungkin!"
+    },
+    {
+      "index": 225,
+      "label": "msg_29676a7616e1bfed78bb941cb35d070a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E1}"
+    },
+    {
+      "index": 226,
+      "label": "msg_ui_tips_4010_list",
+      "flags": 0,
+      "text": "Membuat Donat"
+    },
+    {
+      "index": 227,
+      "label": "msg_ui_tips_4010_page_1",
+      "flags": 0,
+      "text": "Membuat Donat"
+    },
+    {
+      "index": 228,
+      "label": "msg_ui_tips_4010_text_1",
+      "flags": 4,
+      "text": "Jika kamu memberi Ansha tiga Berry, dia bisa\nmembuatkan donat untukmu.\n\nJenis donat yang kamu dapat bergantung pada {VAR:FF00:0006}efek{VAR:FF00:0000}\ndan {VAR:FF00:0006}rasa{VAR:FF00:0000} Berry yang digunakan sebagai bahan."
+    },
+    {
+      "index": 229,
+      "label": "msg_d8ecc7ea4e8f7f5963f5edf165f727a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E5}"
+    },
+    {
+      "index": 230,
+      "label": "msg_ui_tips_4020_list",
+      "flags": 0,
+      "text": "Efek Donat"
+    },
+    {
+      "index": 231,
+      "label": "msg_ui_tips_4020_page_1",
+      "flags": 0,
+      "text": "Efek Donat"
+    },
+    {
+      "index": 232,
+      "label": "msg_ui_tips_4020_text_1",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Level Boost{VAR:FF00:0000} dari donat akan menaikkan level semua\nPokémon di party-mu sesuai angka yang tertera.\n\nBonus ini sangat membantu saat bertarung melawan\nlawan berlevel tinggi di Hyperspace Lumiose."
+    },
+    {
+      "index": 233,
+      "label": "msg_ui_tips_4020_page_2",
+      "flags": 0,
+      "text": "Efek Donat"
+    },
+    {
+      "index": 234,
+      "label": "msg_ui_tips_4020_text_2",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Energi Donat{VAR:FF00:0000} yang diterima Hoopa dari sebuah donat\nmenentukan berapa lama kamu bisa berada di hyperspace.\n\nPerhatikan hal ini jika kamu ingin santai\nmenjelajahi Hyperspace Lumiose."
+    },
+    {
+      "index": 235,
+      "label": "msg_ui_tips_4020_page_3",
+      "flags": 0,
+      "text": "Efek Donat"
+    },
+    {
+      "index": 236,
+      "label": "msg_ui_tips_4020_text_3",
+      "flags": 4,
+      "text": "Jika beruntung, donat juga bisa memberi efek spesial\nbernama {VAR:FF00:0006}Flavor Power{VAR:FF00:0000}.\n\nEfek ini menawarkan beragam manfaat, mulai dari\nmembantu Pokémon dalam pertarungan hingga memudahkanmu\nmenangkap Pokémon incaran. Sesuaikan pilihan donat\ndengan tujuanmu saat itu!"
+    },
+    {
+      "index": 237,
+      "label": "msg_5a0f93ddb07111430cb428bdb662dcb0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00ED}"
+    },
+    {
+      "index": 238,
+      "label": "msg_ui_tips_4030_list",
+      "flags": 0,
+      "text": "Peringkat Donat"
+    },
+    {
+      "index": 239,
+      "label": "msg_ui_tips_4030_page_1",
+      "flags": 0,
+      "text": "Peringkat Donat"
+    },
+    {
+      "index": 240,
+      "label": "msg_ui_tips_4030_text_1",
+      "flags": 0,
+      "text": "Perhatikan {VAR:FF00:0006}peringkat{VAR:FF00:0000} tiap kantong hyperspace yang\nditandai oleh {VAR:FF00:0006}jumlah bintang{VAR:FF00:0000} (maksimal {VAR:FF00:0006}5★{VAR:FF00:0000})\nsaat menuju Hyperspace Lumiose.\n\nJika memilih donat berperingkat lebih rendah,\nLevel Boost dan Energi Donat bisa jadi kurang tinggi,\ndan usahamu menangkap Pokémon lebih rentan gagal."
+    },
+    {
+      "index": 241,
+      "label": "msg_ui_tips_4030_page_2",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 242,
+      "label": "msg_ui_tips_4030_text_2",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 243,
+      "label": "msg_3b97ac76992c2d66cb1894599f94a20b",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F3}"
+    },
+    {
+      "index": 244,
+      "label": "msg_ui_tips_4040_list",
+      "flags": 0,
+      "text": "Hyperspace Berry"
+    },
+    {
+      "index": 245,
+      "label": "msg_ui_tips_4040_page_1",
+      "flags": 0,
+      "text": "Hyperspace Berry"
+    },
+    {
+      "index": 246,
+      "label": "msg_ui_tips_4040_text_1",
+      "flags": 0,
+      "text": "Ada Berry unik yang hanya ditemukan di hyperspace,\nseperti Hyper Pecha Berry atau Hyper Oran Berry.\n\nHyperspace Berry ini punya efek lebih kuat dan rasa\nlebih mantap daripada Berry biasa, sehingga mampu\nmenghasilkan {VAR:FF00:0006}donat berperingkat lebih tinggi{VAR:FF00:0000}."
+    },
+    {
+      "index": 247,
+      "label": "msg_21c60ef43d04f9ba5abfca7460e0cc35",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F7}"
+    },
+    {
+      "index": 248,
+      "label": "msg_ui_tips_4100_list",
+      "flags": 0,
+      "text": "Distorsi Hyperspace"
+    },
+    {
+      "index": 249,
+      "label": "msg_ui_tips_4100_page_1",
+      "flags": 0,
+      "text": "Distorsi Hyperspace"
+    },
+    {
+      "index": 250,
+      "label": "msg_ui_tips_4100_text_1",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Distorsi hyperspace{VAR:FF00:0000} telah muncul di seluruh kota\nsebagai pintu masuk ke Hyperspace Lumiose. Lokasinya\nbisa dilacak lewat ikon praktis di petamu.\n\nDistorsi lama akan menutup dan distorsi baru muncul\nsetiap matahari terbit dan terbenam."
+    },
+    {
+      "index": 251,
+      "label": "msg_ui_tips_4100_page_2",
+      "flags": 0,
+      "text": "Distorsi Hyperspace"
+    },
+    {
+      "index": 252,
+      "label": "msg_ui_tips_4100_text_2",
+      "flags": 0,
+      "text": "Saat aplikasi peta terbuka, tekan {ICON:Minus} untuk\nmenyembunyikan ikon lain dan {VAR:FF00:0006}hanya tampilkan distorsi{VAR:FF00:0000}.\n\nMenghilangkan info yang tak terkait akan memudahkanmu\nfokus pada survei hyperspace!"
+    },
+    {
+      "index": 253,
+      "label": "msg_8acef29113a45168adabc7ac9cd5c294",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FD}"
+    },
+    {
+      "index": 254,
+      "label": "msg_ui_tips_4110_list",
+      "flags": 4,
+      "text": "Masuk Hyperspace Lumiose"
+    },
+    {
+      "index": 255,
+      "label": "msg_ui_tips_4110_page_1",
+      "flags": 4,
+      "text": "Masuk Hyperspace Lumiose"
+    },
+    {
+      "index": 256,
+      "label": "msg_ui_tips_4110_text_1",
+      "flags": 0,
+      "text": "Saat kamu memberi Hoopa donat untuk dimakan, ia akan\nmembuka portal agar kamu bisa masuk ke hyperspace.\n\nCek {VAR:FF00:0006}deskripsi tiap distorsi hyperspace{VAR:FF00:0000} dan pilih\n{VAR:FF00:0006}donat yang paling cocok{VAR:FF00:0000} untuk distorsi tersebut,\nlalu berangkatlah menyurvei Hyperspace Lumiose!"
+    },
+    {
+      "index": 257,
+      "label": "msg_ui_tips_4110_page_2",
+      "flags": 4,
+      "text": "Masuk Hyperspace Lumiose"
+    },
+    {
+      "index": 258,
+      "label": "msg_ui_tips_4110_text_2",
+      "flags": 4,
+      "text": "Seiring waktu di dalam kantong hyperspace, {VAR:FF00:0006}Energi Donat{VAR:FF00:0000}\nHoopa akan terkuras perlahan. Begitu habis, kamu harus\nmenghentikan survei dan kembali ke Lumiose biasa.\n\nKamu juga harus keluar dari hyperspace jika pingsan\natau kalah dalam pertarungan."
+    },
+    {
+      "index": 259,
+      "label": "msg_129fb23c5e8baa4ef710a8cf26086ec4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0103}"
+    },
+    {
+      "index": 260,
+      "label": "msg_ui_tips_4120_list",
+      "flags": 0,
+      "text": "Tugas Survei di Hyperspace"
+    },
+    {
+      "index": 261,
+      "label": "msg_ui_tips_4120_page_1",
+      "flags": 0,
+      "text": "Tugas Survei di Hyperspace"
+    },
+    {
+      "index": 262,
+      "label": "msg_ui_tips_4120_text_1",
+      "flags": 0,
+      "text": "Saat memasuki kantong hyperspace, kamu akan diberi\n{VAR:FF00:0006}tiga tugas survei{VAR:FF00:0000} untuk diselesaikan. Cek apa yang\nharus jadi fokusmu sebelum berangkat.\n\nDengan menuntaskan tugas dan meraih poin, kamu turut\nmembantu kelancaran kerja Corbeau dan timnya."
+    },
+    {
+      "index": 263,
+      "label": "msg_e7584fd01a2e83b8f7ed737041cbc5bd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0107}"
+    },
+    {
+      "index": 264,
+      "label": "msg_ui_tips_4130_list",
+      "flags": 0,
+      "text": "Pokémon Rogue di Hyperspace"
+    },
+    {
+      "index": 265,
+      "label": "msg_ui_tips_4130_page_1",
+      "flags": 0,
+      "text": "Pokémon Rogue di Hyperspace"
+    },
+    {
+      "index": 266,
+      "label": "msg_ui_tips_4130_text_1",
+      "flags": 0,
+      "text": "Saat melawan Pokémon Rogue Mega Evolution di\nHyperspace Lumiose, selalu perhatikan sisa\n{VAR:FF00:0006}Energi Donat{VAR:FF00:0000} milik Hoopa.\n\nMengambil {VAR:FF00:0006}bola energi hitam {VAR:FF00:0000}selama pertarungan\nakan menjeda pengurasan Energi Donat Hoopa, sehingga\nmemberimu lebih banyak waktu untuk menang."
+    },
+    {
+      "index": 267,
+      "label": "msg_b31043ac671e434196be1a4c46f403f0",
+      "flags": 0,
+      "text": "{VAR:BDFF:010B}"
+    },
+    {
+      "index": 268,
+      "label": "msg_ui_tips_4140_list",
+      "flags": 0,
+      "text": "Hyperspace Pokédex"
+    },
+    {
+      "index": 269,
+      "label": "msg_ui_tips_4140_page_1",
+      "flags": 0,
+      "text": "Hyperspace Pokédex"
+    },
+    {
+      "index": 270,
+      "label": "msg_ui_tips_4140_text_1",
+      "flags": 0,
+      "text": "Pokédex ini mencatat {VAR:FF00:0006}Pokémon yang ada di hyperspace{VAR:FF00:0000}.\nAda banyak spesies unik di sana yang biasanya tidak\nditemukan di Lumiose City!\n\nTekan {ICON:Sp_1} di menu Pokédex untuk berganti antara\nLumiose Pokédex dan Hyperspace Pokédex."
+    },
+    {
+      "index": 271,
+      "label": "msg_d0e5b06346d77bb5b066c36a7c99ba9b",
+      "flags": 0,
+      "text": "{VAR:BDFF:010F}"
+    },
+    {
+      "index": 272,
+      "label": "msg_ui_tips_4150_list",
+      "flags": 0,
+      "text": "Special Scan"
+    },
+    {
+      "index": 273,
+      "label": "msg_ui_tips_4150_page_1",
+      "flags": 0,
+      "text": "Special Scan"
+    },
+    {
+      "index": 274,
+      "label": "msg_ui_tips_4150_text_1",
+      "flags": 4,
+      "text": "Kalau kamu mengumpulkan cukup poin dari misi\nsurvei, kamu bisa melakukan pemindaian khusus\n{VAR:FF00:0006}distorsi hyperspace peringkat bintang lima (5★){VAR:FF00:0000}.\n\nDistorsi dari pemindaian khusus akan tetap\nterbuka sampai kamu masuk. Tapi kalau kamu\nmemindai lagi, distorsi sebelumnya akan hilang."
+    },
+    {
+      "index": 275,
+      "label": "msg_624aef8497252df5abdb93af2e89de3e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0113}"
+    },
+    {
+      "index": 276,
+      "label": "msg_ui_tips_4160_list",
+      "flags": 0,
+      "text": "Tanding Ulang Rogue di Hyperspace"
+    },
+    {
+      "index": 277,
+      "label": "msg_ui_tips_4160_page_1",
+      "flags": 0,
+      "text": "Tanding Ulang Rogue di Hyperspace"
+    },
+    {
+      "index": 278,
+      "label": "msg_ui_tips_4160_text_1",
+      "flags": 0,
+      "text": "Distorsi hyperspace baru tertentu di petamu\nbisa memberimu kesempatan melawan lagi Rogue\nMega-Evolved Pokémon yang pernah kamu kalahkan.\n\nRogue Pokémon ini punya level hyperspace yang\nluar biasa tinggi, tapi mengalahkannya akan\nmemberimu {VAR:FF00:0006}banyak{VAR:FF00:0000} {VAR:FF00:0006}poin survei{VAR:FF00:0000} dan\n{VAR:FF00:0006}Hyperspace Berry yang langka dan berharga{VAR:FF00:0000}."
+    },
+    {
+      "index": 279,
+      "label": "msg_7e41d965a606fa22342222036bdd28dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0117}"
+    },
+    {
+      "index": 280,
+      "label": "msg_ui_tips_4200_list",
+      "flags": 0,
+      "text": "Reversi Primal"
+    },
+    {
+      "index": 281,
+      "label": "msg_ui_tips_4200_page_1",
+      "flags": 0,
+      "text": "Reversi Primal"
+    },
+    {
+      "index": 282,
+      "label": "msg_ui_tips_4200_text_1",
+      "flags": 4,
+      "text": "Jika kamu memberi Groudon Red Orb untuk\ndipegang, ia bisa melakukan Primal Reversion di\npertarungan ke wujud purbanya: {VAR:FF00:0006}Primal Groudon{VAR:FF00:0000}."
+    },
+    {
+      "index": 283,
+      "label": "msg_6665c4273ea622043138482eada8f60e",
+      "flags": 0,
+      "text": "{VAR:BDFF:011B}"
+    },
+    {
+      "index": 284,
+      "label": "msg_ui_tips_4201_list",
+      "flags": 0,
+      "text": "Reversi Primal"
+    },
+    {
+      "index": 285,
+      "label": "msg_ui_tips_4201_page_1",
+      "flags": 0,
+      "text": "Reversi Primal"
+    },
+    {
+      "index": 286,
+      "label": "msg_ui_tips_4201_text_1",
+      "flags": 4,
+      "text": "Jika kamu memberi Kyogre Blue Orb untuk\ndipegang, ia bisa melakukan Primal Reversion di\npertarungan ke wujud purbanya: {VAR:FF00:0006}Primal Kyogre{VAR:FF00:0000}."
+    },
+    {
+      "index": 287,
+      "label": "msg_9822e0914ab796a80f70773c435e9bde",
+      "flags": 0,
+      "text": "{VAR:BDFF:011F}"
+    },
+    {
+      "index": 288,
+      "label": "msg_ui_tips_4202_list",
+      "flags": 0,
+      "text": "Reversi Primal"
+    },
+    {
+      "index": 289,
+      "label": "msg_ui_tips_4202_page_1",
+      "flags": 0,
+      "text": "Reversi Primal"
+    },
+    {
+      "index": 290,
+      "label": "msg_ui_tips_4202_text_1",
+      "flags": 4,
+      "text": "Jika kamu memberi Groudon Red Orb untuk\ndipegang, ia bisa melakukan Primal Reversion di\npertarungan ke wujud purbanya: {VAR:FF00:0006}Primal Groudon{VAR:FF00:0000}.\n\nJika kamu memberi Kyogre Blue Orb untuk\ndipegang, ia bisa melakukan Primal Reversion di\npertarungan ke wujud purbanya: {VAR:FF00:0006}Primal Kyogre{VAR:FF00:0000}."
+    },
+    {
+      "index": 291,
+      "label": "msg_8e17c33ede6284a3b7f5ea88805eed14",
+      "flags": 0,
+      "text": "{VAR:BDFF:0123}"
+    },
+    {
+      "index": 292,
+      "label": "msg_ui_tips_4210_list",
+      "flags": 0,
+      "text": "Z Mega Evolution"
+    },
+    {
+      "index": 293,
+      "label": "msg_ui_tips_4210_page_1",
+      "flags": 0,
+      "text": "Z Mega Evolution"
+    },
+    {
+      "index": 294,
+      "label": "msg_ui_tips_4210_text_1",
+      "flags": 0,
+      "text": "Beberapa Mega-Evolved Pokémon punya {VAR:FF00:0006}huruf Z di{VAR:FF00:0000}\n{VAR:FF00:0006}akhir namanya{VAR:FF00:0000}, seperti Mega Absol Z dan\nMega Lucario Z.\n\nPokémon ini melancarkan jurus lebih cepat, tapi\nMega Power-nya juga cepat habis. Karena itu,\nmereka kurang cocok untuk pertarungan panjang."
+    }
+  ]
+}

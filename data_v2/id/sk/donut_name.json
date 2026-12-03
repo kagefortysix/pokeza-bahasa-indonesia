@@ -1,0 +1,1849 @@
+{
+  "category": "sk",
+  "stem": "donut_name",
+  "rel_dat_path": "ik_message/dat/English/sk/donut_name.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_d41d8cd98f00b204e9800998ecf8427e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "donut_kurabo_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Cheri"
+    },
+    {
+      "index": 2,
+      "label": "donut_kurabo_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Cheri"
+    },
+    {
+      "index": 3,
+      "label": "donut_kurabo_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Cheri"
+    },
+    {
+      "index": 4,
+      "label": "donut_kurabo_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Cheri"
+    },
+    {
+      "index": 5,
+      "label": "donut_kurabo_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Cheri"
+    },
+    {
+      "index": 6,
+      "label": "donut_kurabo_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Cheri"
+    },
+    {
+      "index": 7,
+      "label": "donut_kago_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Chesto"
+    },
+    {
+      "index": 8,
+      "label": "donut_kago_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Chesto"
+    },
+    {
+      "index": 9,
+      "label": "donut_kago_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Chesto"
+    },
+    {
+      "index": 10,
+      "label": "donut_kago_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Chesto"
+    },
+    {
+      "index": 11,
+      "label": "donut_kago_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Chesto"
+    },
+    {
+      "index": 12,
+      "label": "donut_kago_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Chesto"
+    },
+    {
+      "index": 13,
+      "label": "donut_momon_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Pecha"
+    },
+    {
+      "index": 14,
+      "label": "donut_momon_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Pecha"
+    },
+    {
+      "index": 15,
+      "label": "donut_momon_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Pecha"
+    },
+    {
+      "index": 16,
+      "label": "donut_momon_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Pecha"
+    },
+    {
+      "index": 17,
+      "label": "donut_momon_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Pecha"
+    },
+    {
+      "index": 18,
+      "label": "donut_momon_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Pecha"
+    },
+    {
+      "index": 19,
+      "label": "donut_chigo_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Rawst"
+    },
+    {
+      "index": 20,
+      "label": "donut_chigo_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Rawst"
+    },
+    {
+      "index": 21,
+      "label": "donut_chigo_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Rawst"
+    },
+    {
+      "index": 22,
+      "label": "donut_chigo_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Rawst"
+    },
+    {
+      "index": 23,
+      "label": "donut_chigo_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Rawst"
+    },
+    {
+      "index": 24,
+      "label": "donut_chigo_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Rawst"
+    },
+    {
+      "index": 25,
+      "label": "donut_nanashi_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Aspear"
+    },
+    {
+      "index": 26,
+      "label": "donut_nanashi_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Aspear"
+    },
+    {
+      "index": 27,
+      "label": "donut_nanashi_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Aspear"
+    },
+    {
+      "index": 28,
+      "label": "donut_nanashi_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Aspear"
+    },
+    {
+      "index": 29,
+      "label": "donut_nanashi_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Aspear"
+    },
+    {
+      "index": 30,
+      "label": "donut_nanashi_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Aspear"
+    },
+    {
+      "index": 31,
+      "label": "donut_oren_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Oran"
+    },
+    {
+      "index": 32,
+      "label": "donut_oren_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Oran"
+    },
+    {
+      "index": 33,
+      "label": "donut_oren_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Oran"
+    },
+    {
+      "index": 34,
+      "label": "donut_oren_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Oran"
+    },
+    {
+      "index": 35,
+      "label": "donut_oren_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Oran"
+    },
+    {
+      "index": 36,
+      "label": "donut_oren_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Oran"
+    },
+    {
+      "index": 37,
+      "label": "donut_ki_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Persim"
+    },
+    {
+      "index": 38,
+      "label": "donut_ki_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Persim"
+    },
+    {
+      "index": 39,
+      "label": "donut_ki_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Persim"
+    },
+    {
+      "index": 40,
+      "label": "donut_ki_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Persim"
+    },
+    {
+      "index": 41,
+      "label": "donut_ki_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Persim"
+    },
+    {
+      "index": 42,
+      "label": "donut_ki_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Persim"
+    },
+    {
+      "index": 43,
+      "label": "donut_ramu_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Lum"
+    },
+    {
+      "index": 44,
+      "label": "donut_ramu_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Lum"
+    },
+    {
+      "index": 45,
+      "label": "donut_ramu_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Lum"
+    },
+    {
+      "index": 46,
+      "label": "donut_ramu_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Lum"
+    },
+    {
+      "index": 47,
+      "label": "donut_ramu_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Lum"
+    },
+    {
+      "index": 48,
+      "label": "donut_ramu_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Lum"
+    },
+    {
+      "index": 49,
+      "label": "donut_obon_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Sitrus"
+    },
+    {
+      "index": 50,
+      "label": "donut_obon_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Sitrus"
+    },
+    {
+      "index": 51,
+      "label": "donut_obon_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Sitrus"
+    },
+    {
+      "index": 52,
+      "label": "donut_obon_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Sitrus"
+    },
+    {
+      "index": 53,
+      "label": "donut_obon_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Sitrus"
+    },
+    {
+      "index": 54,
+      "label": "donut_obon_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Sitrus"
+    },
+    {
+      "index": 55,
+      "label": "donut_zaroku_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Pomeg"
+    },
+    {
+      "index": 56,
+      "label": "donut_zaroku_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Pomeg"
+    },
+    {
+      "index": 57,
+      "label": "donut_zaroku_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Pomeg"
+    },
+    {
+      "index": 58,
+      "label": "donut_zaroku_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Pomeg"
+    },
+    {
+      "index": 59,
+      "label": "donut_zaroku_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Pomeg"
+    },
+    {
+      "index": 60,
+      "label": "donut_zaroku_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Pomeg"
+    },
+    {
+      "index": 61,
+      "label": "donut_nekobu_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Kelpsy"
+    },
+    {
+      "index": 62,
+      "label": "donut_nekobu_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Kelpsy"
+    },
+    {
+      "index": 63,
+      "label": "donut_nekobu_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Kelpsy"
+    },
+    {
+      "index": 64,
+      "label": "donut_nekobu_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Kelpsy"
+    },
+    {
+      "index": 65,
+      "label": "donut_nekobu_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Kelpsy"
+    },
+    {
+      "index": 66,
+      "label": "donut_nekobu_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Kelpsy"
+    },
+    {
+      "index": 67,
+      "label": "donut_taporu_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Qualot"
+    },
+    {
+      "index": 68,
+      "label": "donut_taporu_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Qualot"
+    },
+    {
+      "index": 69,
+      "label": "donut_taporu_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Qualot"
+    },
+    {
+      "index": 70,
+      "label": "donut_taporu_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Qualot"
+    },
+    {
+      "index": 71,
+      "label": "donut_taporu_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Qualot"
+    },
+    {
+      "index": 72,
+      "label": "donut_taporu_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Qualot"
+    },
+    {
+      "index": 73,
+      "label": "donut_rome_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Hondew"
+    },
+    {
+      "index": 74,
+      "label": "donut_rome_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Hondew"
+    },
+    {
+      "index": 75,
+      "label": "donut_rome_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Hondew"
+    },
+    {
+      "index": 76,
+      "label": "donut_rome_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Hondew"
+    },
+    {
+      "index": 77,
+      "label": "donut_rome_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Hondew"
+    },
+    {
+      "index": 78,
+      "label": "donut_rome_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Hondew"
+    },
+    {
+      "index": 79,
+      "label": "donut_ubu_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Grepa"
+    },
+    {
+      "index": 80,
+      "label": "donut_ubu_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Grepa"
+    },
+    {
+      "index": 81,
+      "label": "donut_ubu_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Grepa"
+    },
+    {
+      "index": 82,
+      "label": "donut_ubu_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Grepa"
+    },
+    {
+      "index": 83,
+      "label": "donut_ubu_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Grepa"
+    },
+    {
+      "index": 84,
+      "label": "donut_ubu_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Grepa"
+    },
+    {
+      "index": 85,
+      "label": "donut_matoma_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Tamato"
+    },
+    {
+      "index": 86,
+      "label": "donut_matoma_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Tamato"
+    },
+    {
+      "index": 87,
+      "label": "donut_matoma_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Tamato"
+    },
+    {
+      "index": 88,
+      "label": "donut_matoma_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Tamato"
+    },
+    {
+      "index": 89,
+      "label": "donut_matoma_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Tamato"
+    },
+    {
+      "index": 90,
+      "label": "donut_matoma_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Tamato"
+    },
+    {
+      "index": 91,
+      "label": "donut_okka_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Occa"
+    },
+    {
+      "index": 92,
+      "label": "donut_okka_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Occa"
+    },
+    {
+      "index": 93,
+      "label": "donut_okka_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Occa"
+    },
+    {
+      "index": 94,
+      "label": "donut_okka_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Occa"
+    },
+    {
+      "index": 95,
+      "label": "donut_okka_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Occa"
+    },
+    {
+      "index": 96,
+      "label": "donut_okka_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Occa"
+    },
+    {
+      "index": 97,
+      "label": "donut_itoke_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Passho"
+    },
+    {
+      "index": 98,
+      "label": "donut_itoke_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Passho"
+    },
+    {
+      "index": 99,
+      "label": "donut_itoke_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Passho"
+    },
+    {
+      "index": 100,
+      "label": "donut_itoke_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Passho"
+    },
+    {
+      "index": 101,
+      "label": "donut_itoke_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Passho"
+    },
+    {
+      "index": 102,
+      "label": "donut_itoke_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Passho"
+    },
+    {
+      "index": 103,
+      "label": "donut_sokuno_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Wacan"
+    },
+    {
+      "index": 104,
+      "label": "donut_sokuno_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Wacan"
+    },
+    {
+      "index": 105,
+      "label": "donut_sokuno_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Wacan"
+    },
+    {
+      "index": 106,
+      "label": "donut_sokuno_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Wacan"
+    },
+    {
+      "index": 107,
+      "label": "donut_sokuno_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Wacan"
+    },
+    {
+      "index": 108,
+      "label": "donut_sokuno_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Wacan"
+    },
+    {
+      "index": 109,
+      "label": "donut_rindo_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Rindo"
+    },
+    {
+      "index": 110,
+      "label": "donut_rindo_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Rindo"
+    },
+    {
+      "index": 111,
+      "label": "donut_rindo_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Rindo"
+    },
+    {
+      "index": 112,
+      "label": "donut_rindo_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Rindo"
+    },
+    {
+      "index": 113,
+      "label": "donut_rindo_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Rindo"
+    },
+    {
+      "index": 114,
+      "label": "donut_rindo_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Rindo"
+    },
+    {
+      "index": 115,
+      "label": "donut_yatye_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Yache"
+    },
+    {
+      "index": 116,
+      "label": "donut_yatye_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Yache"
+    },
+    {
+      "index": 117,
+      "label": "donut_yatye_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Yache"
+    },
+    {
+      "index": 118,
+      "label": "donut_yatye_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Yache"
+    },
+    {
+      "index": 119,
+      "label": "donut_yatye_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Yache"
+    },
+    {
+      "index": 120,
+      "label": "donut_yatye_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Yache"
+    },
+    {
+      "index": 121,
+      "label": "donut_yopu_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Chople"
+    },
+    {
+      "index": 122,
+      "label": "donut_yopu_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Chople"
+    },
+    {
+      "index": 123,
+      "label": "donut_yopu_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Chople"
+    },
+    {
+      "index": 124,
+      "label": "donut_yopu_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Chople"
+    },
+    {
+      "index": 125,
+      "label": "donut_yopu_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Krim Chople"
+    },
+    {
+      "index": 126,
+      "label": "donut_yopu_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Pelangi Chople"
+    },
+    {
+      "index": 127,
+      "label": "donut_pia_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Meringue Kebia"
+    },
+    {
+      "index": 128,
+      "label": "donut_pia_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Kari Kebia"
+    },
+    {
+      "index": 129,
+      "label": "donut_pia_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Selai Kebia"
+    },
+    {
+      "index": 130,
+      "label": "donut_pia_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001}{VAR:0133:0000} Donat Cokelat Kebia"
+    },
+    {
+      "index": 131,
+      "label": "donut_pia_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Kebia{VAR:0133:0000}"
+    },
+    {
+      "index": 132,
+      "label": "donut_pia_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Kebia{VAR:0133:0000}"
+    },
+    {
+      "index": 133,
+      "label": "donut_syuka_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Shuca{VAR:0133:0000}"
+    },
+    {
+      "index": 134,
+      "label": "donut_syuka_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Shuca{VAR:0133:0000}"
+    },
+    {
+      "index": 135,
+      "label": "donut_syuka_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Shuca{VAR:0133:0000}"
+    },
+    {
+      "index": 136,
+      "label": "donut_syuka_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Shuca{VAR:0133:0000}"
+    },
+    {
+      "index": 137,
+      "label": "donut_syuka_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Shuca{VAR:0133:0000}"
+    },
+    {
+      "index": 138,
+      "label": "donut_syuka_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Shuca{VAR:0133:0000}"
+    },
+    {
+      "index": 139,
+      "label": "donut_bakou_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Coba{VAR:0133:0000}"
+    },
+    {
+      "index": 140,
+      "label": "donut_bakou_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Coba{VAR:0133:0000}"
+    },
+    {
+      "index": 141,
+      "label": "donut_bakou_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Coba{VAR:0133:0000}"
+    },
+    {
+      "index": 142,
+      "label": "donut_bakou_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Coba{VAR:0133:0000}"
+    },
+    {
+      "index": 143,
+      "label": "donut_bakou_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Coba{VAR:0133:0000}"
+    },
+    {
+      "index": 144,
+      "label": "donut_bakou_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Coba{VAR:0133:0000}"
+    },
+    {
+      "index": 145,
+      "label": "donut_utan_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Payapa{VAR:0133:0000}"
+    },
+    {
+      "index": 146,
+      "label": "donut_utan_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Payapa{VAR:0133:0000}"
+    },
+    {
+      "index": 147,
+      "label": "donut_utan_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Payapa{VAR:0133:0000}"
+    },
+    {
+      "index": 148,
+      "label": "donut_utan_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Payapa{VAR:0133:0000}"
+    },
+    {
+      "index": 149,
+      "label": "donut_utan_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Payapa{VAR:0133:0000}"
+    },
+    {
+      "index": 150,
+      "label": "donut_utan_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Payapa{VAR:0133:0000}"
+    },
+    {
+      "index": 151,
+      "label": "donut_tanga_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Tanga{VAR:0133:0000}"
+    },
+    {
+      "index": 152,
+      "label": "donut_tanga_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Tanga{VAR:0133:0000}"
+    },
+    {
+      "index": 153,
+      "label": "donut_tanga_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Tanga{VAR:0133:0000}"
+    },
+    {
+      "index": 154,
+      "label": "donut_tanga_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Tanga{VAR:0133:0000}"
+    },
+    {
+      "index": 155,
+      "label": "donut_tanga_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Tanga{VAR:0133:0000}"
+    },
+    {
+      "index": 156,
+      "label": "donut_tanga_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Tanga{VAR:0133:0000}"
+    },
+    {
+      "index": 157,
+      "label": "donut_yorogi_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Charti{VAR:0133:0000}"
+    },
+    {
+      "index": 158,
+      "label": "donut_yorogi_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Charti{VAR:0133:0000}"
+    },
+    {
+      "index": 159,
+      "label": "donut_yorogi_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Charti{VAR:0133:0000}"
+    },
+    {
+      "index": 160,
+      "label": "donut_yorogi_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Charti{VAR:0133:0000}"
+    },
+    {
+      "index": 161,
+      "label": "donut_yorogi_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Charti{VAR:0133:0000}"
+    },
+    {
+      "index": 162,
+      "label": "donut_yorogi_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Charti{VAR:0133:0000}"
+    },
+    {
+      "index": 163,
+      "label": "donut_kashibu_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Kasib{VAR:0133:0000}"
+    },
+    {
+      "index": 164,
+      "label": "donut_kashibu_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Kasib{VAR:0133:0000}"
+    },
+    {
+      "index": 165,
+      "label": "donut_kashibu_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Kasib{VAR:0133:0000}"
+    },
+    {
+      "index": 166,
+      "label": "donut_kashibu_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Kasib{VAR:0133:0000}"
+    },
+    {
+      "index": 167,
+      "label": "donut_kashibu_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Kasib{VAR:0133:0000}"
+    },
+    {
+      "index": 168,
+      "label": "donut_kashibu_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Kasib{VAR:0133:0000}"
+    },
+    {
+      "index": 169,
+      "label": "donut_haban_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Haban{VAR:0133:0000}"
+    },
+    {
+      "index": 170,
+      "label": "donut_haban_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Haban{VAR:0133:0000}"
+    },
+    {
+      "index": 171,
+      "label": "donut_haban_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Haban{VAR:0133:0000}"
+    },
+    {
+      "index": 172,
+      "label": "donut_haban_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Haban{VAR:0133:0000}"
+    },
+    {
+      "index": 173,
+      "label": "donut_haban_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Haban{VAR:0133:0000}"
+    },
+    {
+      "index": 174,
+      "label": "donut_haban_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Haban{VAR:0133:0000}"
+    },
+    {
+      "index": 175,
+      "label": "donut_namo_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Colbur{VAR:0133:0000}"
+    },
+    {
+      "index": 176,
+      "label": "donut_namo_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Colbur{VAR:0133:0000}"
+    },
+    {
+      "index": 177,
+      "label": "donut_namo_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Colbur{VAR:0133:0000}"
+    },
+    {
+      "index": 178,
+      "label": "donut_namo_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Colbur{VAR:0133:0000}"
+    },
+    {
+      "index": 179,
+      "label": "donut_namo_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Colbur{VAR:0133:0000}"
+    },
+    {
+      "index": 180,
+      "label": "donut_namo_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Colbur{VAR:0133:0000}"
+    },
+    {
+      "index": 181,
+      "label": "donut_ririba_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Babiri{VAR:0133:0000}"
+    },
+    {
+      "index": 182,
+      "label": "donut_ririba_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Babiri{VAR:0133:0000}"
+    },
+    {
+      "index": 183,
+      "label": "donut_ririba_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Babiri{VAR:0133:0000}"
+    },
+    {
+      "index": 184,
+      "label": "donut_ririba_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Babiri{VAR:0133:0000}"
+    },
+    {
+      "index": 185,
+      "label": "donut_ririba_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Babiri{VAR:0133:0000}"
+    },
+    {
+      "index": 186,
+      "label": "donut_ririba_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Babiri{VAR:0133:0000}"
+    },
+    {
+      "index": 187,
+      "label": "donut_hozu_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Chilan{VAR:0133:0000}"
+    },
+    {
+      "index": 188,
+      "label": "donut_hozu_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Chilan{VAR:0133:0000}"
+    },
+    {
+      "index": 189,
+      "label": "donut_hozu_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Chilan{VAR:0133:0000}"
+    },
+    {
+      "index": 190,
+      "label": "donut_hozu_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Chilan{VAR:0133:0000}"
+    },
+    {
+      "index": 191,
+      "label": "donut_hozu_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Chilan{VAR:0133:0000}"
+    },
+    {
+      "index": 192,
+      "label": "donut_hozu_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Chilan{VAR:0133:0000}"
+    },
+    {
+      "index": 193,
+      "label": "donut_rozeru_sweet",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Meringue Roseli{VAR:0133:0000}"
+    },
+    {
+      "index": 194,
+      "label": "donut_rozeru_spicy",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Kari Roseli{VAR:0133:0000}"
+    },
+    {
+      "index": 195,
+      "label": "donut_rozeru_sour",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Selai Roseli{VAR:0133:0000}"
+    },
+    {
+      "index": 196,
+      "label": "donut_rozeru_bitter",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Cokelat Roseli{VAR:0133:0000}"
+    },
+    {
+      "index": 197,
+      "label": "donut_rozeru_fresh",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Krim Roseli{VAR:0133:0000}"
+    },
+    {
+      "index": 198,
+      "label": "donut_rozeru_mix",
+      "flags": 0,
+      "text": "{VAR:01D9:0001} Donat Pelangi Roseli{VAR:0133:0000}"
+    },
+    {
+      "index": 199,
+      "label": "donut_uni491",
+      "flags": 0,
+      "text": "Cruller Bad Dreams"
+    },
+    {
+      "index": 200,
+      "label": "donut_uni383",
+      "flags": 4,
+      "text": "Donat Klasik Omega"
+    },
+    {
+      "index": 201,
+      "label": "donut_uni382",
+      "flags": 4,
+      "text": "Donat Klasik Alpha"
+    },
+    {
+      "index": 202,
+      "label": "donut_uni384",
+      "flags": 0,
+      "text": "Donat Klasik Delta"
+    },
+    {
+      "index": 203,
+      "label": "donut_uni807",
+      "flags": 0,
+      "text": "Donat Glasir Plasma"
+    },
+    {
+      "index": 204,
+      "label": "msg_f6ccbcb8c3656bc0b2102692efd3b9e5",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CC}"
+    },
+    {
+      "index": 205,
+      "label": "flavor_adj_plain",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 206,
+      "label": "flavor_adj_sweet_01",
+      "flags": 0,
+      "text": " Megah"
+    },
+    {
+      "index": 207,
+      "label": "flavor_adj_sweet_02",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 208,
+      "label": "flavor_adj_sweet_03",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 209,
+      "label": "flavor_adj_sweet_04",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 210,
+      "label": "flavor_adj_sweet_05",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 211,
+      "label": "flavor_adj_sweet_06",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 212,
+      "label": "flavor_adj_sweet_07",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 213,
+      "label": "flavor_adj_sweet_08",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 214,
+      "label": "flavor_adj_sweet_09",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 215,
+      "label": "flavor_adj_sweet_10",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 216,
+      "label": "flavor_adj_sweet_11",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 217,
+      "label": "flavor_adj_sweet_12",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 218,
+      "label": "flavor_adj_sweet_13",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 219,
+      "label": "flavor_adj_sweet_14",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 220,
+      "label": "flavor_adj_sweet_15",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 221,
+      "label": "flavor_adj_sweet_16",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 222,
+      "label": "flavor_adj_sweet_17",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 223,
+      "label": "flavor_adj_sweet_18",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 224,
+      "label": "flavor_adj_sweet_19",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 225,
+      "label": "flavor_adj_sweet_20",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 226,
+      "label": "flavor_adj_sweet_21",
+      "flags": 0,
+      "text": " Berkilau"
+    },
+    {
+      "index": 227,
+      "label": "flavor_adj_spicy_01",
+      "flags": 0,
+      "text": " Perkasa"
+    },
+    {
+      "index": 228,
+      "label": "flavor_adj_spicy_02",
+      "flags": 0,
+      "text": " Cerdas"
+    },
+    {
+      "index": 229,
+      "label": "flavor_adj_spicy_03",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 230,
+      "label": "flavor_adj_spicy_04",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 231,
+      "label": "flavor_adj_spicy_05",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 232,
+      "label": "flavor_adj_spicy_06",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 233,
+      "label": "flavor_adj_spicy_07",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 234,
+      "label": "flavor_adj_spicy_08",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 235,
+      "label": "flavor_adj_spicy_09",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 236,
+      "label": "flavor_adj_spicy_10",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 237,
+      "label": "flavor_adj_spicy_11",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 238,
+      "label": "flavor_adj_spicy_12",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 239,
+      "label": "flavor_adj_spicy_13",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 240,
+      "label": "flavor_adj_spicy_14",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 241,
+      "label": "flavor_adj_spicy_15",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 242,
+      "label": "flavor_adj_spicy_16",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 243,
+      "label": "flavor_adj_spicy_17",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 244,
+      "label": "flavor_adj_spicy_18",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 245,
+      "label": "flavor_adj_spicy_19",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 246,
+      "label": "flavor_adj_spicy_20",
+      "flags": 0,
+      "text": " Move-tastis"
+    },
+    {
+      "index": 247,
+      "label": "flavor_adj_spicy_21",
+      "flags": 0,
+      "text": " Kilat"
+    },
+    {
+      "index": 248,
+      "label": "flavor_adj_sour_01",
+      "flags": 0,
+      "text": " Mewah"
+    },
+    {
+      "index": 249,
+      "label": "flavor_adj_sour_02",
+      "flags": 0,
+      "text": " Melimpah"
+    },
+    {
+      "index": 250,
+      "label": "flavor_adj_sour_03",
+      "flags": 0,
+      "text": " Manisan"
+    },
+    {
+      "index": 251,
+      "label": "flavor_adj_sour_04",
+      "flags": 0,
+      "text": " Berharga"
+    },
+    {
+      "index": 252,
+      "label": "flavor_adj_sour_05",
+      "flags": 0,
+      "text": " Balistik"
+    },
+    {
+      "index": 253,
+      "label": "flavor_adj_sour_06",
+      "flags": 0,
+      "text": " Istimewa"
+    },
+    {
+      "index": 254,
+      "label": "flavor_adj_sour_07",
+      "flags": 0,
+      "text": " Keemasan"
+    },
+    {
+      "index": 255,
+      "label": "flavor_adj_sour_08",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 256,
+      "label": "flavor_adj_sour_09",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 257,
+      "label": "flavor_adj_sour_10",
+      "flags": 0,
+      "text": " Berenergi"
+    },
+    {
+      "index": 258,
+      "label": "flavor_adj_sour_11",
+      "flags": 0,
+      "text": " Tahan Lama"
+    },
+    {
+      "index": 259,
+      "label": "flavor_adj_bitter_01",
+      "flags": 0,
+      "text": " Tangguh"
+    },
+    {
+      "index": 260,
+      "label": "flavor_adj_bitter_02",
+      "flags": 0,
+      "text": " Pemberani"
+    },
+    {
+      "index": 261,
+      "label": "flavor_adj_bitter_03",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 262,
+      "label": "flavor_adj_bitter_04",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 263,
+      "label": "flavor_adj_bitter_05",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 264,
+      "label": "flavor_adj_bitter_06",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 265,
+      "label": "flavor_adj_bitter_07",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 266,
+      "label": "flavor_adj_bitter_08",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 267,
+      "label": "flavor_adj_bitter_09",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 268,
+      "label": "flavor_adj_bitter_10",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 269,
+      "label": "flavor_adj_bitter_11",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 270,
+      "label": "flavor_adj_bitter_12",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 271,
+      "label": "flavor_adj_bitter_13",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 272,
+      "label": "flavor_adj_bitter_14",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 273,
+      "label": "flavor_adj_bitter_15",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 274,
+      "label": "flavor_adj_bitter_16",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 275,
+      "label": "flavor_adj_bitter_17",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 276,
+      "label": "flavor_adj_bitter_18",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 277,
+      "label": "flavor_adj_bitter_19",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 278,
+      "label": "flavor_adj_bitter_20",
+      "flags": 0,
+      "text": " Pelindung"
+    },
+    {
+      "index": 279,
+      "label": "flavor_adj_fresh_01",
+      "flags": 0,
+      "text": " Jumbo"
+    },
+    {
+      "index": 280,
+      "label": "flavor_adj_fresh_02",
+      "flags": 0,
+      "text": " Mungil"
+    },
+    {
+      "index": 281,
+      "label": "flavor_adj_fresh_03",
+      "flags": 0,
+      "text": " Menggoda"
+    },
+    {
+      "index": 282,
+      "label": "flavor_adj_fresh_04",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 283,
+      "label": "flavor_adj_fresh_05",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 284,
+      "label": "flavor_adj_fresh_06",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 285,
+      "label": "flavor_adj_fresh_07",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 286,
+      "label": "flavor_adj_fresh_08",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 287,
+      "label": "flavor_adj_fresh_09",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 288,
+      "label": "flavor_adj_fresh_10",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 289,
+      "label": "flavor_adj_fresh_11",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 290,
+      "label": "flavor_adj_fresh_12",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 291,
+      "label": "flavor_adj_fresh_13",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 292,
+      "label": "flavor_adj_fresh_14",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 293,
+      "label": "flavor_adj_fresh_15",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 294,
+      "label": "flavor_adj_fresh_16",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 295,
+      "label": "flavor_adj_fresh_17",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 296,
+      "label": "flavor_adj_fresh_18",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 297,
+      "label": "flavor_adj_fresh_19",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 298,
+      "label": "flavor_adj_fresh_20",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 299,
+      "label": "flavor_adj_fresh_21",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 300,
+      "label": "flavor_adj_fresh_22",
+      "flags": 0,
+      "text": " Tak Terelakkan"
+    },
+    {
+      "index": 301,
+      "label": "flavor_adj_sp_01",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 302,
+      "label": "flavor_adj_sp_02",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 303,
+      "label": "flavor_adj_sp_03",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 304,
+      "label": "flavor_adj_sp_04",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 305,
+      "label": "flavor_adj_sp_05",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 306,
+      "label": "donut_rank0",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

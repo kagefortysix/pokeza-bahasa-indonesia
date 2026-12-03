@@ -1,0 +1,181 @@
+{
+  "category": "script",
+  "stem": "sub_072",
+  "rel_dat_path": "ik_message/dat/English/script/sub_072.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_53cec88f449eac11bbe5f6d4772d3ea4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_072_001_talk_01",
+      "flags": 4,
+      "text": "Alola!{VAR:0114:016A}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_072_001_talk_02",
+      "flags": 4,
+      "text": "Aku dari CHARGE—Komite Penggerak Minat\ndan Popularitas Alolan Raichu!{VAR:BE01}\nTujuan kami adalah meningkatkan pamor—\ndan juga populasi—Alolan Raichu.{VAR:0114:016A}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_072_001_talk_03",
+      "flags": 0,
+      "text": "...Yah, aku bilang “kami” sih, tapi untuk\nsekarang cuma aku anggotanya.{VAR:0114:016A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_072_001_talk_04",
+      "flags": 4,
+      "text": "Ngomong-ngomong, kamu tahu soal bentuk\nregional nggak?{VAR:BE01}\nMungkin tahu, mungkin belum? Sini kujelasin.{VAR:0114:016A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_072_001_talk_05",
+      "flags": 0,
+      "text": "Kamu tahu kan kalau penampilan beberapa\nPokémon dipengaruhi wilayah tempat tinggalnya?{VAR:0114:016A}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_072_001_talk_06",
+      "flags": 0,
+      "text": "Nah, di Alola, Pikachu yang kita kenal dan\nsayang pun berevolusi jadi bentuk Raichu lain!{VAR:0114:016A}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_072_001_talk_07",
+      "flags": 0,
+      "text": "Daripada cuma kujelasin bedanya, gimana\nkalau kamu bandingin langsung sendiri?{VAR:0114:016A}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_072_001_talk_08",
+      "flags": 4,
+      "text": "Dan aku tahu banget caranya!{VAR:BE01}\nAyo tanding Pokémon antara Raichu kamu\ndan Alolan Raichu milikku!{VAR:0114:016A}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_072_001_talk_09",
+      "flags": 4,
+      "text": "Kalau sudah siap ngadu Raichu kamu lawan\nAlolan Raichu-ku, kabari aku lagi ya.{VAR:0114:016A}"
+    },
+    {
+      "index": 10,
+      "label": "msg_592735be8807a10445e04865c145dfd7",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_072_010_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu punya Raichu, aku pengin banget\nlawan pakai Alolan Raichu-ku. Bawa Raichu{VAR:BE00}\nsaja di partymu ya—aku juga begitu.{VAR:0114:016A}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_072_010_talk_02",
+      "flags": 0,
+      "text": "Wah, itu Alolan Raichu! Keren banget! Tapi\nuntuk tanding ini, kamu perlu Raichu biasa.{VAR:0114:016A}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_072_010_talk_03",
+      "flags": 4,
+      "text": "Nah, kamu bawa Raichu! Gimana, mau tanding\nlawan Alolan Raichu-ku sekarang?{VAR:0114:016A}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_072_010_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_072_010_select_02",
+      "flags": 0,
+      "text": "Lain kali aja"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_072_010_talk_04",
+      "flags": 4,
+      "text": "Yah, semoga kamu berubah pikiran ya! Ini\npenting banget buat—eh, buat misi CHARGE!{VAR:0114:016A}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_072_010_talk_05",
+      "flags": 0,
+      "text": "Kedua Raichu punya daya tarik sendiri, tapi\nBentuk Alola punya tipe berbeda—artinya{VAR:BE00}\nkelebihan dan kelemahannya beda. Hati-hati!{VAR:0114:016A}"
+    },
+    {
+      "index": 18,
+      "label": "msg_4f0810b0e89e2d48f54f70d864b9f0b3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_072_020_talk_01",
+      "flags": 0,
+      "text": "Kemenangan yang spektakuler! Tapi jangan\nkira urusan kita sudah selesai di sini.{VAR:BE01}\nKomite Penggerak Minat dan Popularitas\nAlolan Raichu masih punya satu tawaran lagi...{VAR:0114:016A}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_072_020_talk_02",
+      "flags": 0,
+      "text": "Ayo tukaran: Raichu milikmu dengan\nAlolan Raichu milikku! Gimana?{VAR:0114:016A}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_072_020_select_01",
+      "flags": 0,
+      "text": "Ayo tukar"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_072_020_select_02",
+      "flags": 0,
+      "text": "Tidak, makasih"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_072_020_talk_03",
+      "flags": 0,
+      "text": "Sayang sekali. Yah, CHARGE bakal selalu\nnunggu di sini kalau kamu berubah pikiran!{VAR:0114:016A}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_072_020_talk_04",
+      "flags": 0,
+      "text": "Lewat tukar Raichu inilah kami menyebarkan\npesona bentuk regional Alola!{VAR:0114:016A}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_072_020_talk_05",
+      "flags": 4,
+      "text": "Aku ngerti banget kok! Tukar Pokémon\nemang sering bikin bimbang, ya kan?{VAR:0114:016A}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_072_020_talk_06",
+      "flags": 0,
+      "text": "Bentuk Alola memang manis banget sih, tapi\nRaichu biasa juga imut-imut kok!{VAR:0114:016A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_072_020_talk_07",
+      "flags": 0,
+      "text": "Rararaaai!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_072_020_talk_08",
+      "flags": 0,
+      "text": "Kalau gitu, aku berangkat bertualang lagi!{VAR:BE01}\nAku mau ke Alola, berteman dengan banyak\nAlolan Raichu, dan nyebarin keimutan mereka{VAR:BE00}\nke seluruh dunia... Itulah semangat CHARGE!{VAR:0114:016A}"
+    }
+  ]
+}

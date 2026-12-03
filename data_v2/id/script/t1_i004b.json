@@ -1,0 +1,169 @@
+{
+  "category": "script",
+  "stem": "t1_i004b",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i004b.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t1_i004b_speech_01",
+      "flags": 0,
+      "text": "Selamat datang dan terima kasih!\nIni Restaurant Le Yeah, yeah?"
+    },
+    {
+      "index": 1,
+      "label": "msg_t1_i004b_speech_06",
+      "flags": 0,
+      "text": "Mau mencoba hidangan\nfull course kami? {ICON:Text_icon1}"
+    },
+    {
+      "index": 2,
+      "label": "msg_t1_i004b_speech_02",
+      "flags": 4,
+      "text": "Pesan sepuasnya aja,\nKak. Aku yang traktir!"
+    },
+    {
+      "index": 3,
+      "label": "msg_t1_i004b_speech_03",
+      "flags": 0,
+      "text": "Yang paling ingin kupesan sih\npertarungan Pokémon menu hari ini!"
+    },
+    {
+      "index": 4,
+      "label": "msg_t1_i004b_speech_04",
+      "flags": 4,
+      "text": "Iya sih, Sayang, tapi nanti orang-orang\nmalah nggak selera makan..."
+    },
+    {
+      "index": 5,
+      "label": "msg_t1_i004b_speech_05",
+      "flags": 4,
+      "text": "Aku mau makan bareng\nPokémon-ku!"
+    },
+    {
+      "index": 6,
+      "label": "msg_t1_i004b_talk_06",
+      "flags": 0,
+      "text": "Dulu mereka punya sambutan khusus di sini.\nKayaknya kurang lebih begini.{VAR:BE01}\n\"Menu keju hari ini menyajikan keju keras\nterbaik yang diperam hingga 180 tahun!{VAR:BE01}\n\"Ada juga keju biru—begitu digigit,\nbaunya menyengat sampai bulu hidung terbakar.{VAR:BE01}\n\"Terakhir, ada keju washed-rind yang dibuat\nmemakai racun Toxic dari Arbok betina.\""
+    },
+    {
+      "index": 7,
+      "label": "msg_t1_i004b_talk_07",
+      "flags": 0,
+      "text": "Hidangan penutupnya masih sama seperti dulu...{VAR:BE01}\nSorbet dari Spelon dan Rawst Berry segar dengan\nrempah asam berbalut saus whipped mousse."
+    },
+    {
+      "index": 8,
+      "label": "msg_t1_i004b_talk_08",
+      "flags": 4,
+      "text": "Kualitasnya memang sudah kuduga, tapi aku tak\nmenyangka porsinya juga sebanyak ini."
+    },
+    {
+      "index": 9,
+      "label": "msg_t1_i004b_talk_09",
+      "flags": 0,
+      "text": "Yah, kalau nggak habis, sisanya kita bungkus\npulang buat Pokémon kesayangan kita."
+    },
+    {
+      "index": 10,
+      "label": "msg_t1_i004b_speech_10",
+      "flags": 0,
+      "text": "Papa... Kita sekarang orang kaya, ya?"
+    },
+    {
+      "index": 11,
+      "label": "msg_t1_i004b_talk_11",
+      "flags": 0,
+      "text": "Jadi aku boleh pesan apa saja nih?{VAR:BE01}\nKalau begitu, aku pesan braciola ekor Slowpoke\nsegar dari Azure Bay.{VAR:BE01}\nDisajikan bersama crudités Payapa Berry lapis\nminyak Oran murni, yang konon rasanya{VAR:BE00}\nbagaikan sensasi kuliner dari Gastly{VAR:BE00}\nyang melototi Hex Maniac, lho."
+    },
+    {
+      "index": 12,
+      "label": "msg_t1_i004b_talk_12",
+      "flags": 0,
+      "text": "Ayah royal banget hari ini. Jangan-jangan dia\nmenang besar di Z-A Royale, ya?"
+    },
+    {
+      "index": 13,
+      "label": "msg_t1_i004b_speech_13",
+      "flags": 0,
+      "text": "Nggak usah sungkan, semuanya!\nPesan apa pun yang kalian mau!"
+    },
+    {
+      "index": 14,
+      "label": "msg_t1_i004b_speech_14",
+      "flags": 4,
+      "text": "Pertarungan Pokémon yang seru bikin\nmakanan terasa makin lezat juga."
+    },
+    {
+      "index": 15,
+      "label": "msg_t1_i004b_speech_15",
+      "flags": 0,
+      "text": "Pokémon yang bertarung habis-habisan—\nitu baru bumbu paling mantap!"
+    },
+    {
+      "index": 16,
+      "label": "msg_t1_i004b_talk_16",
+      "flags": 0,
+      "text": "Hari ini kita bukan nenek dan cucu, bukan—\nkita dua orang dewasa yang lagi makan enak!"
+    },
+    {
+      "index": 17,
+      "label": "msg_t1_i004b_talk_17",
+      "flags": 4,
+      "text": "Oh, jangan khawatir soal Nenek kesepian, Nak.\nNenek juga cukup menikmati waktu sendiri, kok!"
+    },
+    {
+      "index": 18,
+      "label": "msg_t1_i004b_talk_18",
+      "flags": 4,
+      "text": "Kalau aku sembunyi di sini, mungkin pelanggan\nbakal berhenti memanggilku..."
+    },
+    {
+      "index": 19,
+      "label": "msg_t1_i004b_speech_19",
+      "flags": 0,
+      "text": "Kamu suka makan pelan-pelan sambil\nmenikmati tiap suapan, ya?"
+    },
+    {
+      "index": 20,
+      "label": "msg_t1_i004b_speech_20",
+      "flags": 4,
+      "text": "Makan pelan-pelan itu kuncinya biar\nperut terasa kenyang dengan nyaman."
+    },
+    {
+      "index": 21,
+      "label": "msg_t1_i004b_speech_21",
+      "flags": 0,
+      "text": "Swirlix-ku jelas jauh lebih imut!"
+    },
+    {
+      "index": 22,
+      "label": "msg_t1_i004b_speech_22",
+      "flags": 0,
+      "text": "Tapi Aromatisse-ku jauh lebih\nmenawan, aku jamin itu!"
+    },
+    {
+      "index": 23,
+      "label": "msg_t1_i004b_speech_23",
+      "flags": 0,
+      "text": "Menu daging di sini selalu\nistimewa seperti biasa."
+    },
+    {
+      "index": 24,
+      "label": "msg_t1_i004b_speech_24",
+      "flags": 0,
+      "text": "Chef Albern kembali melampaui\nstandarnya sendiri."
+    },
+    {
+      "index": 25,
+      "label": "msg_t1_i004b_speech_25",
+      "flags": 4,
+      "text": "Agak boros sih makan kali ini,\ntapi hari ini aku memang pantas!"
+    },
+    {
+      "index": 26,
+      "label": "msg_t1_i004b_speech_26",
+      "flags": 4,
+      "text": "Tugas kami sebagai pelayan adalah bikin\npelanggan betah untuk datang lagi."
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "category": "script",
+  "stem": "sub_116",
+  "rel_dat_path": "ik_message/dat/English/script/sub_116.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_2925589f6dde043efbdd422bbe1ec173",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_116_001_talk_01",
+      "flags": 4,
+      "text": "Ah, bayi-bayi Bergmite kesayanganku... Kalian\nkukumpulkan di sini demi mewujudkan impianku!{VAR:0114:018B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_116_001_talk_02",
+      "flags": 0,
+      "text": "Kamu tanya apa impianku?{VAR:0114:018B}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_116_001_talk_03",
+      "flags": 0,
+      "text": "Bergmite sur un Avalugg!{VAR:0114:018B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_116_001_talk_04",
+      "flags": 0,
+      "text": "Ya, benar—aku ingin melihat semua Bergmite\nmilikku duduk di punggung Avalugg raksasa!{VAR:0114:018B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_116_001_talk_08",
+      "flags": 0,
+      "text": "Brrrg!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_116_001_talk_09",
+      "flags": 0,
+      "text": "Kamu terlihat seperti Trainer yang andal, jadi\naku punya permintaan yang sangat, SANGAT serius.{VAR:0114:018B}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_116_001_talk_10",
+      "flags": 4,
+      "text": "Aku mau pinjam Avalugg yang cukup besar untuk\nmemuat keempat Bergmite-ku di punggungnya.{VAR:BE01}\nKurasa yang ukurannya masuk kategori XL\nsudah cukup besar.{VAR:0114:018B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_76d9ce6d5f5af83d58e808bb301b4ae8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_116_010_talk_01",
+      "flags": 0,
+      "text": "Apa kamu punya Avalugg XL yang bisa dinaiki\nkeempat Bergmite-ku?{VAR:0114:018B}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_116_010_talk_04",
+      "flags": 0,
+      "text": "Sekadar pengingat, aku cari Avalugg yang cukup\nbesar buat menggendong keempat Bergmite-ku.{VAR:BE00}\nTepatnya, Avalugg berukuran XL!{VAR:0114:018B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_116_010_talk_05",
+      "flags": 0,
+      "text": "Yang itu masih kurang besar...{VAR:BE01}\nKurasa selain Avalugg XL, tidak akan muat\nuntuk keempat Bergmite milikku.{VAR:0114:018B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_116_010_talk_14",
+      "flags": 4,
+      "text": "Maaf banget, tapi bukan Hisuian Avalugg\nyang aku cari.{VAR:0114:018B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_116_010_talk_06",
+      "flags": 0,
+      "text": "Waaah...{VAR:0114:018B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_116_010_talk_07",
+      "flags": 4,
+      "text": "Besar banget!{VAR:0114:018B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_116_010_talk_08",
+      "flags": 0,
+      "text": "Alpha ini GEDE BANGET!{VAR:0114:018B}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_116_010_talk_09",
+      "flags": 4,
+      "text": "Ini pasti muat buat semua Bergmite-ku! Kalian\nsudah siap, anak-anakku?{VAR:0114:018B}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_116_010_talk_10",
+      "flags": 0,
+      "text": "Brrrg!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_116_010_talk_11",
+      "flags": 4,
+      "text": "Wah, lihat deh—keempatnya muat di punggung\nAvalugg!{VAR:0114:018B}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_116_010_talk_12",
+      "flags": 0,
+      "text": "Persis seperti yang ingin kulihat! Mimpiku\njadi kenyataan!{VAR:0114:018B}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_116_010_talk_13",
+      "flags": 4,
+      "text": "Eh, tunggu, biar kuambil foto dulu! Aku harus\nunggah ini ke semua medsosku!{VAR:0114:018B}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_116_010_talk_15",
+      "flags": 0,
+      "text": "Tunggu, ada apa ini...? Nggak mungkin!{VAR:0114:018B}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_116_010_talk_16",
+      "flags": 0,
+      "text": "Gila! Fotoku langsung viral!{VAR:0114:018B}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_116_010_talk_17",
+      "flags": 4,
+      "text": "Nggak nyangka ternyata banyak banget orang yang\ningin lihat pemandangan impianku ini!{VAR:0114:018B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_116_010_talk_18",
+      "flags": 4,
+      "text": "Aku senang banyak orang jadi tahu betapa\nkerennya Bergmite dan Avalugg!{VAR:BE01}\nDan ini semua berkat kamu. Aku takkan bisa\nmewujudkannya tanpa Avalugg XL milikmu.{VAR:0114:018B}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_116_010_talk_19",
+      "flags": 4,
+      "text": "Aku senang banyak orang jadi tahu betapa\nkerennya Bergmite dan Avalugg!{VAR:BE01}\nDan ini semua berkat kamu. Aku takkan bisa\nmewujudkannya tanpa alpha Avalugg milikmu.{VAR:0114:018B}"
+    },
+    {
+      "index": 26,
+      "label": "msg_66e5561e5d848edcce25c573a10314c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_116_255_talk_01",
+      "flags": 4,
+      "text": "Aku senang sekali banyak orang jadi suka sama\nPokémon tipe Ice favoritku!{VAR:0114:018B}"
+    }
+  ]
+}

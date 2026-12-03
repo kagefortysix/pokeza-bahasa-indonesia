@@ -1,0 +1,1927 @@
+{
+  "category": "common",
+  "stem": "ribbon",
+  "rel_dat_path": "ik_message/dat/English/common/ribbon.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "mes_ribbon_name_000",
+      "flags": 0,
+      "text": "Ribbon Juara Kalos"
+    },
+    {
+      "index": 1,
+      "label": "mes_ribbon_name_001",
+      "flags": 0,
+      "text": "Ribbon Juara"
+    },
+    {
+      "index": 2,
+      "label": "mes_ribbon_name_002",
+      "flags": 0,
+      "text": "Ribbon Juara Sinnoh"
+    },
+    {
+      "index": 3,
+      "label": "mes_ribbon_name_003",
+      "flags": 0,
+      "text": "Ribbon Sahabat Sejati"
+    },
+    {
+      "index": 4,
+      "label": "mes_ribbon_name_004",
+      "flags": 0,
+      "text": "Ribbon Latihan"
+    },
+    {
+      "index": 5,
+      "label": "mes_ribbon_name_005",
+      "flags": 0,
+      "text": "Ribbon Petarung Terampil"
+    },
+    {
+      "index": 6,
+      "label": "mes_ribbon_name_006",
+      "flags": 4,
+      "text": "Ribbon Petarung Ahli"
+    },
+    {
+      "index": 7,
+      "label": "mes_ribbon_name_007",
+      "flags": 4,
+      "text": "Ribbon Kerja Keras"
+    },
+    {
+      "index": 8,
+      "label": "mes_ribbon_name_008",
+      "flags": 4,
+      "text": "Ribbon Waspada"
+    },
+    {
+      "index": 9,
+      "label": "mes_ribbon_name_009",
+      "flags": 0,
+      "text": "Ribbon Terkejut"
+    },
+    {
+      "index": 10,
+      "label": "mes_ribbon_name_010",
+      "flags": 0,
+      "text": "Ribbon Murung"
+    },
+    {
+      "index": 11,
+      "label": "mes_ribbon_name_011",
+      "flags": 0,
+      "text": "Ribbon Ceroboh"
+    },
+    {
+      "index": 12,
+      "label": "mes_ribbon_name_012",
+      "flags": 0,
+      "text": "Ribbon Santai"
+    },
+    {
+      "index": 13,
+      "label": "mes_ribbon_name_013",
+      "flags": 0,
+      "text": "Ribbon Mengantuk"
+    },
+    {
+      "index": 14,
+      "label": "mes_ribbon_name_014",
+      "flags": 0,
+      "text": "Ribbon Senyum"
+    },
+    {
+      "index": 15,
+      "label": "mes_ribbon_name_015",
+      "flags": 0,
+      "text": "Ribbon Mewah"
+    },
+    {
+      "index": 16,
+      "label": "mes_ribbon_name_016",
+      "flags": 0,
+      "text": "Ribbon Kerajaan"
+    },
+    {
+      "index": 17,
+      "label": "mes_ribbon_name_017",
+      "flags": 0,
+      "text": "Ribbon Kerajaan Mewah"
+    },
+    {
+      "index": 18,
+      "label": "mes_ribbon_name_018",
+      "flags": 4,
+      "text": "Ribbon Seniman"
+    },
+    {
+      "index": 19,
+      "label": "mes_ribbon_name_019",
+      "flags": 0,
+      "text": "Ribbon Jejak Kaki"
+    },
+    {
+      "index": 20,
+      "label": "mes_ribbon_name_020",
+      "flags": 0,
+      "text": "Ribbon Rekor"
+    },
+    {
+      "index": 21,
+      "label": "mes_ribbon_name_021",
+      "flags": 0,
+      "text": "Ribbon Legenda"
+    },
+    {
+      "index": 22,
+      "label": "mes_ribbon_name_022",
+      "flags": 0,
+      "text": "Ribbon Negeri"
+    },
+    {
+      "index": 23,
+      "label": "mes_ribbon_name_023",
+      "flags": 0,
+      "text": "Ribbon Nasional"
+    },
+    {
+      "index": 24,
+      "label": "mes_ribbon_name_024",
+      "flags": 4,
+      "text": "Ribbon Bumi"
+    },
+    {
+      "index": 25,
+      "label": "mes_ribbon_name_025",
+      "flags": 0,
+      "text": "Ribbon Dunia"
+    },
+    {
+      "index": 26,
+      "label": "mes_ribbon_name_026",
+      "flags": 0,
+      "text": "Ribbon Klasik"
+    },
+    {
+      "index": 27,
+      "label": "mes_ribbon_name_027",
+      "flags": 0,
+      "text": "Ribbon Premier"
+    },
+    {
+      "index": 28,
+      "label": "mes_ribbon_name_028",
+      "flags": 4,
+      "text": "Ribbon Event"
+    },
+    {
+      "index": 29,
+      "label": "mes_ribbon_name_029",
+      "flags": 0,
+      "text": "Ribbon Ulang Tahun"
+    },
+    {
+      "index": 30,
+      "label": "mes_ribbon_name_030",
+      "flags": 0,
+      "text": "Ribbon Spesial"
+    },
+    {
+      "index": 31,
+      "label": "mes_ribbon_name_031",
+      "flags": 0,
+      "text": "Ribbon Suvenir"
+    },
+    {
+      "index": 32,
+      "label": "mes_ribbon_name_032",
+      "flags": 0,
+      "text": "Ribbon Harapan"
+    },
+    {
+      "index": 33,
+      "label": "mes_ribbon_name_033",
+      "flags": 0,
+      "text": "Ribbon Juara Pertarungan"
+    },
+    {
+      "index": 34,
+      "label": "mes_ribbon_name_034",
+      "flags": 0,
+      "text": "Ribbon Juara Regional"
+    },
+    {
+      "index": 35,
+      "label": "mes_ribbon_name_035",
+      "flags": 0,
+      "text": "Ribbon Juara Nasional"
+    },
+    {
+      "index": 36,
+      "label": "mes_ribbon_name_036",
+      "flags": 0,
+      "text": "Ribbon Juara Dunia"
+    },
+    {
+      "index": 37,
+      "label": "mes_ribbon_name_037",
+      "flags": 0,
+      "text": "Ribbon Kenangan Kontes"
+    },
+    {
+      "index": 38,
+      "label": "mes_ribbon_name_038",
+      "flags": 0,
+      "text": "Ribbon Kenangan Pertarungan"
+    },
+    {
+      "index": 39,
+      "label": "mes_ribbon_name_039",
+      "flags": 0,
+      "text": "Ribbon Juara Hoenn"
+    },
+    {
+      "index": 40,
+      "label": "mes_ribbon_name_040",
+      "flags": 0,
+      "text": "Ribbon Bintang Kontes"
+    },
+    {
+      "index": 41,
+      "label": "mes_ribbon_name_041",
+      "flags": 0,
+      "text": "Ribbon Master Keren"
+    },
+    {
+      "index": 42,
+      "label": "mes_ribbon_name_042",
+      "flags": 0,
+      "text": "Ribbon Master Cantik"
+    },
+    {
+      "index": 43,
+      "label": "mes_ribbon_name_043",
+      "flags": 0,
+      "text": "Ribbon Master Imut"
+    },
+    {
+      "index": 44,
+      "label": "mes_ribbon_name_044",
+      "flags": 0,
+      "text": "Ribbon Master Cerdas"
+    },
+    {
+      "index": 45,
+      "label": "mes_ribbon_name_045",
+      "flags": 0,
+      "text": "Ribbon Master Tangguh"
+    },
+    {
+      "index": 46,
+      "label": "mes_ribbon_name_046",
+      "flags": 4,
+      "text": "Ribbon Juara Alola"
+    },
+    {
+      "index": 47,
+      "label": "mes_ribbon_name_047",
+      "flags": 0,
+      "text": "Ribbon Master Battle Royal"
+    },
+    {
+      "index": 48,
+      "label": "mes_ribbon_name_048",
+      "flags": 0,
+      "text": "Ribbon Hebat Battle Tree"
+    },
+    {
+      "index": 49,
+      "label": "mes_ribbon_name_049",
+      "flags": 0,
+      "text": "Ribbon Master Battle Tree"
+    },
+    {
+      "index": 50,
+      "label": "mes_ribbon_name_050",
+      "flags": 0,
+      "text": "Ribbon Juara Galar"
+    },
+    {
+      "index": 51,
+      "label": "mes_ribbon_name_051",
+      "flags": 0,
+      "text": "Ribbon Master Tower"
+    },
+    {
+      "index": 52,
+      "label": "mes_ribbon_name_052",
+      "flags": 0,
+      "text": "Ribbon Rank Master"
+    },
+    {
+      "index": 53,
+      "label": "mes_ribbon_name_053",
+      "flags": 0,
+      "text": "Mark Makan Siang"
+    },
+    {
+      "index": 54,
+      "label": "mes_ribbon_name_054",
+      "flags": 0,
+      "text": "Mark Jam Tidur"
+    },
+    {
+      "index": 55,
+      "label": "mes_ribbon_name_055",
+      "flags": 0,
+      "text": "Mark Senja"
+    },
+    {
+      "index": 56,
+      "label": "mes_ribbon_name_056",
+      "flags": 0,
+      "text": "Mark Fajar"
+    },
+    {
+      "index": 57,
+      "label": "mes_ribbon_name_057",
+      "flags": 0,
+      "text": "Mark Berawan"
+    },
+    {
+      "index": 58,
+      "label": "mes_ribbon_name_058",
+      "flags": 0,
+      "text": "Mark Hujan"
+    },
+    {
+      "index": 59,
+      "label": "mes_ribbon_name_059",
+      "flags": 0,
+      "text": "Mark Badai"
+    },
+    {
+      "index": 60,
+      "label": "mes_ribbon_name_060",
+      "flags": 0,
+      "text": "Mark Bersalju"
+    },
+    {
+      "index": 61,
+      "label": "mes_ribbon_name_061",
+      "flags": 0,
+      "text": "Mark Badai Salju"
+    },
+    {
+      "index": 62,
+      "label": "mes_ribbon_name_062",
+      "flags": 0,
+      "text": "Mark Kering"
+    },
+    {
+      "index": 63,
+      "label": "mes_ribbon_name_063",
+      "flags": 0,
+      "text": "Mark Badai Pasir"
+    },
+    {
+      "index": 64,
+      "label": "mes_ribbon_name_064",
+      "flags": 0,
+      "text": "Mark Berkabut"
+    },
+    {
+      "index": 65,
+      "label": "mes_ribbon_name_065",
+      "flags": 0,
+      "text": "Mark Takdir"
+    },
+    {
+      "index": 66,
+      "label": "mes_ribbon_name_066",
+      "flags": 0,
+      "text": "Mark Memancing"
+    },
+    {
+      "index": 67,
+      "label": "mes_ribbon_name_067",
+      "flags": 0,
+      "text": "Mark Kari"
+    },
+    {
+      "index": 68,
+      "label": "mes_ribbon_name_068",
+      "flags": 4,
+      "text": "Mark Tak Biasa"
+    },
+    {
+      "index": 69,
+      "label": "mes_ribbon_name_069",
+      "flags": 0,
+      "text": "Mark Langka"
+    },
+    {
+      "index": 70,
+      "label": "mes_ribbon_name_070",
+      "flags": 0,
+      "text": "Mark Gaduh"
+    },
+    {
+      "index": 71,
+      "label": "mes_ribbon_name_071",
+      "flags": 4,
+      "text": "Mark Linglung"
+    },
+    {
+      "index": 72,
+      "label": "mes_ribbon_name_072",
+      "flags": 0,
+      "text": "Mark Gugup"
+    },
+    {
+      "index": 73,
+      "label": "mes_ribbon_name_073",
+      "flags": 4,
+      "text": "Mark Bersemangat"
+    },
+    {
+      "index": 74,
+      "label": "mes_ribbon_name_074",
+      "flags": 0,
+      "text": "Mark Karismatik"
+    },
+    {
+      "index": 75,
+      "label": "mes_ribbon_name_075",
+      "flags": 0,
+      "text": "Mark Tenang"
+    },
+    {
+      "index": 76,
+      "label": "mes_ribbon_name_076",
+      "flags": 4,
+      "text": "Mark Intens"
+    },
+    {
+      "index": 77,
+      "label": "mes_ribbon_name_077",
+      "flags": 0,
+      "text": "Mark Melamun"
+    },
+    {
+      "index": 78,
+      "label": "mes_ribbon_name_078",
+      "flags": 0,
+      "text": "Mark Ceria"
+    },
+    {
+      "index": 79,
+      "label": "mes_ribbon_name_079",
+      "flags": 4,
+      "text": "Mark Pemarah"
+    },
+    {
+      "index": 80,
+      "label": "mes_ribbon_name_080",
+      "flags": 0,
+      "text": "Mark Tersenyum"
+    },
+    {
+      "index": 81,
+      "label": "mes_ribbon_name_081",
+      "flags": 0,
+      "text": "Mark Berkaca-kaca"
+    },
+    {
+      "index": 82,
+      "label": "mes_ribbon_name_082",
+      "flags": 4,
+      "text": "Mark Ceria"
+    },
+    {
+      "index": 83,
+      "label": "mes_ribbon_name_083",
+      "flags": 0,
+      "text": "Mark Kesal"
+    },
+    {
+      "index": 84,
+      "label": "mes_ribbon_name_084",
+      "flags": 4,
+      "text": "Mark Intelektual"
+    },
+    {
+      "index": 85,
+      "label": "mes_ribbon_name_085",
+      "flags": 0,
+      "text": "Mark Ganas"
+    },
+    {
+      "index": 86,
+      "label": "mes_ribbon_name_086",
+      "flags": 0,
+      "text": "Mark Licik"
+    },
+    {
+      "index": 87,
+      "label": "mes_ribbon_name_087",
+      "flags": 0,
+      "text": "Mark Cemberut"
+    },
+    {
+      "index": 88,
+      "label": "mes_ribbon_name_088",
+      "flags": 0,
+      "text": "Mark Ramah"
+    },
+    {
+      "index": 89,
+      "label": "mes_ribbon_name_089",
+      "flags": 0,
+      "text": "Mark Gugup"
+    },
+    {
+      "index": 90,
+      "label": "mes_ribbon_name_090",
+      "flags": 0,
+      "text": "Mark Bersemangat"
+    },
+    {
+      "index": 91,
+      "label": "mes_ribbon_name_091",
+      "flags": 0,
+      "text": "Mark Tanpa Tenaga"
+    },
+    {
+      "index": 92,
+      "label": "mes_ribbon_name_092",
+      "flags": 0,
+      "text": "Mark Angkuh"
+    },
+    {
+      "index": 93,
+      "label": "mes_ribbon_name_093",
+      "flags": 4,
+      "text": "Mark Ragu-ragu"
+    },
+    {
+      "index": 94,
+      "label": "mes_ribbon_name_094",
+      "flags": 0,
+      "text": "Mark Rendah Hati"
+    },
+    {
+      "index": 95,
+      "label": "mes_ribbon_name_095",
+      "flags": 0,
+      "text": "Mark Ketus"
+    },
+    {
+      "index": 96,
+      "label": "mes_ribbon_name_096",
+      "flags": 0,
+      "text": "Mark Penuh Energi"
+    },
+    {
+      "index": 97,
+      "label": "mes_ribbon_name_097",
+      "flags": 0,
+      "text": "Mark Murung"
+    },
+    {
+      "index": 98,
+      "label": "mes_ribbon_name_098",
+      "flags": 0,
+      "text": "Ribbon Hisui"
+    },
+    {
+      "index": 99,
+      "label": "mes_ribbon_name_099",
+      "flags": 0,
+      "text": "Ribbon Bintang Berkelip"
+    },
+    {
+      "index": 100,
+      "label": "mes_ribbon_name_100",
+      "flags": 0,
+      "text": "Ribbon Juara Paldea"
+    },
+    {
+      "index": 101,
+      "label": "mes_ribbon_name_101",
+      "flags": 0,
+      "text": "Mark Jumbo"
+    },
+    {
+      "index": 102,
+      "label": "mes_ribbon_name_102",
+      "flags": 0,
+      "text": "Mark Mini"
+    },
+    {
+      "index": 103,
+      "label": "mes_ribbon_name_103",
+      "flags": 4,
+      "text": "Mark Pencari Item"
+    },
+    {
+      "index": 104,
+      "label": "mes_ribbon_name_104",
+      "flags": 0,
+      "text": "Mark Rekan"
+    },
+    {
+      "index": 105,
+      "label": "mes_ribbon_name_105",
+      "flags": 0,
+      "text": "Mark Pencinta Kuliner"
+    },
+    {
+      "index": 106,
+      "label": "mes_ribbon_name_106",
+      "flags": 4,
+      "text": "Ribbon Sekali Seumur Hidup"
+    },
+    {
+      "index": 107,
+      "label": "mes_ribbon_name_107",
+      "flags": 4,
+      "text": "Mark Alpha"
+    },
+    {
+      "index": 108,
+      "label": "mes_ribbon_name_108",
+      "flags": 0,
+      "text": "Mark Terkuat"
+    },
+    {
+      "index": 109,
+      "label": "mes_ribbon_name_109",
+      "flags": 0,
+      "text": "Mark Titan"
+    },
+    {
+      "index": 110,
+      "label": "mes_ribbon_name_110",
+      "flags": 0,
+      "text": "Placeholder"
+    },
+    {
+      "index": 111,
+      "label": "mes_ribbon_info_000",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena mengalahkan\nJuara Kalos dan masuk Hall of Fame Kalos."
+    },
+    {
+      "index": 112,
+      "label": "mes_ribbon_info_001",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menaklukkan\nPokémon League dan masuk Hall of Fame\ndi suatu tempat dulu sekali."
+    },
+    {
+      "index": 113,
+      "label": "mes_ribbon_info_002",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena mengalahkan\nJuara Sinnoh dan masuk Hall of Fame Sinnoh."
+    },
+    {
+      "index": 114,
+      "label": "mes_ribbon_info_003",
+      "flags": 4,
+      "text": "Ribbon yang bisa diberikan pada Pokémon yang\npunya ikatan erat dan bermakna denganmu."
+    },
+    {
+      "index": 115,
+      "label": "mes_ribbon_info_004",
+      "flags": 4,
+      "text": "Ribbon yang bisa diberikan pada Pokémon yang\ntelah melewati ujian dan latihan berat."
+    },
+    {
+      "index": 116,
+      "label": "mes_ribbon_info_005",
+      "flags": 4,
+      "text": "Ribbon yang bisa diberikan pada Pokémon yang\nberhasil menang dalam pertarungan sulit."
+    },
+    {
+      "index": 117,
+      "label": "mes_ribbon_info_006",
+      "flags": 4,
+      "text": "Ribbon yang bisa diberikan pada Pokémon\npemberani yang mengasah teknik bertarungnya\nbagai sebuah seni."
+    },
+    {
+      "index": 118,
+      "label": "mes_ribbon_info_007",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menjadi\npekerja yang luar biasa keras."
+    },
+    {
+      "index": 119,
+      "label": "mes_ribbon_info_008",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang kejadian menyegarkan\nyang membangkitkan energi kehidupan."
+    },
+    {
+      "index": 120,
+      "label": "mes_ribbon_info_009",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang kejadian mendebarkan\nyang membuat hidup jadi lebih seru."
+    },
+    {
+      "index": 121,
+      "label": "mes_ribbon_info_010",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang rasa sedih yang\nmemberi warna tersendiri dalam hidup."
+    },
+    {
+      "index": 122,
+      "label": "mes_ribbon_info_011",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang kesalahan ceroboh\nyang turut mengarahkan pilihan hidup."
+    },
+    {
+      "index": 123,
+      "label": "mes_ribbon_info_012",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang kejadian segar yang\nmembuat hidup terasa lebih berkilau."
+    },
+    {
+      "index": 124,
+      "label": "mes_ribbon_info_013",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang tidur nyenyak yang\nmembuat hidup terasa menenangkan."
+    },
+    {
+      "index": 125,
+      "label": "mes_ribbon_info_014",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang bahwa senyuman\nmemperkaya kualitas hidup."
+    },
+    {
+      "index": 126,
+      "label": "mes_ribbon_info_015",
+      "flags": 4,
+      "text": "Ribbon yang luar biasa mewah dan megah."
+    },
+    {
+      "index": 127,
+      "label": "mes_ribbon_info_016",
+      "flags": 4,
+      "text": "Ribbon yang sangat agung dengan aura\nkebangsawanan."
+    },
+    {
+      "index": 128,
+      "label": "mes_ribbon_info_017",
+      "flags": 4,
+      "text": "Ribbon mewah nan agung yang merupakan\npuncak kemegahan."
+    },
+    {
+      "index": 129,
+      "label": "mes_ribbon_info_018",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena terpilih jadi\nmodel sketsa super di region Hoenn."
+    },
+    {
+      "index": 130,
+      "label": "mes_ribbon_info_019",
+      "flags": 4,
+      "text": "Ribbon yang diberikan kepada Pokémon\ndengan jejak kaki berkualitas tinggi."
+    },
+    {
+      "index": 131,
+      "label": "mes_ribbon_info_020",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena mencetak\nrekor yang luar biasa."
+    },
+    {
+      "index": 132,
+      "label": "mes_ribbon_info_021",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena mencetak\nrekor legendaris."
+    },
+    {
+      "index": 133,
+      "label": "mes_ribbon_info_022",
+      "flags": 4,
+      "text": "Ribbon yang diberikan kepada Juara\nPokémon League."
+    },
+    {
+      "index": 134,
+      "label": "mes_ribbon_info_023",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena berhasil\nmenaklukkan semua tantangan sulit."
+    },
+    {
+      "index": 135,
+      "label": "mes_ribbon_info_024",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena memenangkan\nseratus pertarungan berturut-turut."
+    },
+    {
+      "index": 136,
+      "label": "mes_ribbon_info_025",
+      "flags": 4,
+      "text": "Ribbon yang diberikan kepada Juara\nPokémon League."
+    },
+    {
+      "index": 137,
+      "label": "mes_ribbon_info_026",
+      "flags": 4,
+      "text": "Ribbon yang menyatakan cinta pada Pokémon."
+    },
+    {
+      "index": 138,
+      "label": "mes_ribbon_info_027",
+      "flags": 4,
+      "text": "Ribbon yang diberikan untuk\nhari libur spesial."
+    },
+    {
+      "index": 139,
+      "label": "mes_ribbon_info_028",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena mengikuti\nevent Pokémon spesial."
+    },
+    {
+      "index": 140,
+      "label": "mes_ribbon_info_029",
+      "flags": 4,
+      "text": "Ribbon untuk merayakan hari ulang tahun."
+    },
+    {
+      "index": 141,
+      "label": "mes_ribbon_info_030",
+      "flags": 4,
+      "text": "Ribbon spesial untuk hari yang spesial."
+    },
+    {
+      "index": 142,
+      "label": "mes_ribbon_info_031",
+      "flags": 4,
+      "text": "Ribbon untuk mengenang memori spesial."
+    },
+    {
+      "index": 143,
+      "label": "mes_ribbon_info_032",
+      "flags": 4,
+      "text": "Ribbon yang konon bisa mengabulkan\nharapanmu."
+    },
+    {
+      "index": 144,
+      "label": "mes_ribbon_info_033",
+      "flags": 4,
+      "text": "Ribbon yang diberikan kepada Juara\nBattle Competition."
+    },
+    {
+      "index": 145,
+      "label": "mes_ribbon_info_034",
+      "flags": 4,
+      "text": "Ribbon yang diberikan kepada Juara Regional\ndi Pokémon World Championships."
+    },
+    {
+      "index": 146,
+      "label": "mes_ribbon_info_035",
+      "flags": 4,
+      "text": "Ribbon yang diberikan kepada Juara Nasional\ndi Pokémon World Championships."
+    },
+    {
+      "index": 147,
+      "label": "mes_ribbon_info_036",
+      "flags": 4,
+      "text": "Ribbon yang diberikan kepada Juara Dunia\ndi Pokémon World Championships."
+    },
+    {
+      "index": 148,
+      "label": "mes_ribbon_info_037",
+      "flags": 4,
+      "text": "Ribbon kenang-kenangan yang mewakili semua\nRibbon kontes yang dulu pernah kamu\nkumpulkan di suatu tempat."
+    },
+    {
+      "index": 149,
+      "label": "mes_ribbon_info_038",
+      "flags": 4,
+      "text": "Ribbon kenang-kenangan yang mewakili semua\nRibbon pertarungan yang dulu pernah kamu\nkumpulkan di suatu tempat."
+    },
+    {
+      "index": 150,
+      "label": "mes_ribbon_info_039",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena mengalahkan\nJuara Hoenn dan masuk Hall of Fame Hoenn."
+    },
+    {
+      "index": 151,
+      "label": "mes_ribbon_info_040",
+      "flags": 4,
+      "text": "Ribbon yang diberikan pada Pokémon yang\ntampil luar biasa di semua jenis kontes."
+    },
+    {
+      "index": 152,
+      "label": "mes_ribbon_info_041",
+      "flags": 4,
+      "text": "Ribbon yang diberikan pada Pokémon yang\nsempurna menampilkan Keren di Kontes Pokémon."
+    },
+    {
+      "index": 153,
+      "label": "mes_ribbon_info_042",
+      "flags": 4,
+      "text": "Ribbon yang diberikan pada Pokémon yang\nsempurna menampilkan Cantik di Kontes Pokémon."
+    },
+    {
+      "index": 154,
+      "label": "mes_ribbon_info_043",
+      "flags": 4,
+      "text": "Ribbon yang diberikan pada Pokémon yang\nsempurna menampilkan Imut di Kontes Pokémon."
+    },
+    {
+      "index": 155,
+      "label": "mes_ribbon_info_044",
+      "flags": 4,
+      "text": "Ribbon yang diberikan pada Pokémon yang\nsempurna menampilkan Cerdas di Kontes Pokémon."
+    },
+    {
+      "index": 156,
+      "label": "mes_ribbon_info_045",
+      "flags": 4,
+      "text": "Ribbon yang diberikan pada Pokémon yang\nsempurna menampilkan Tangguh di Kontes Pokémon."
+    },
+    {
+      "index": 157,
+      "label": "mes_ribbon_info_046",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menjadi Juara\nAlola dan masuk Hall of Fame Alola."
+    },
+    {
+      "index": 158,
+      "label": "mes_ribbon_info_047",
+      "flags": 4,
+      "text": "Ribbon yang bisa diberikan pada Pokémon yang\nberhasil menang di Battle Royal."
+    },
+    {
+      "index": 159,
+      "label": "mes_ribbon_info_048",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menang melawan\nLegenda Pertarungan di Battle Tree."
+    },
+    {
+      "index": 160,
+      "label": "mes_ribbon_info_049",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menang melawan\nLegenda Pertarungan di Super Battle\nBattle Tree."
+    },
+    {
+      "index": 161,
+      "label": "mes_ribbon_info_050",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menjadi Juara\nGalar dan masuk Hall of Fame Galar."
+    },
+    {
+      "index": 162,
+      "label": "mes_ribbon_info_051",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menang melawan\nseorang juara di Battle Tower."
+    },
+    {
+      "index": 163,
+      "label": "mes_ribbon_info_052",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menang melawan\nTrainer di Tier Master Ball dalam\nRanked Battle."
+    },
+    {
+      "index": 164,
+      "label": "mes_ribbon_info_053",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang sedikit lapar."
+    },
+    {
+      "index": 165,
+      "label": "mes_ribbon_info_054",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang mengantuk."
+    },
+    {
+      "index": 166,
+      "label": "mes_ribbon_info_055",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang suka tidur."
+    },
+    {
+      "index": 167,
+      "label": "mes_ribbon_info_056",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang bangun pagi."
+    },
+    {
+      "index": 168,
+      "label": "mes_ribbon_info_057",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang suka menatap awan."
+    },
+    {
+      "index": 169,
+      "label": "mes_ribbon_info_058",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang basah kuyup."
+    },
+    {
+      "index": 170,
+      "label": "mes_ribbon_info_059",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang tersambar petir."
+    },
+    {
+      "index": 171,
+      "label": "mes_ribbon_info_060",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang bermain salju."
+    },
+    {
+      "index": 172,
+      "label": "mes_ribbon_info_061",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang menggigil."
+    },
+    {
+      "index": 173,
+      "label": "mes_ribbon_info_062",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang kehausan."
+    },
+    {
+      "index": 174,
+      "label": "mes_ribbon_info_063",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang diterpa pasir."
+    },
+    {
+      "index": 175,
+      "label": "mes_ribbon_info_064",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon penjelajah kabut."
+    },
+    {
+      "index": 176,
+      "label": "mes_ribbon_info_065",
+      "flags": 4,
+      "text": "Tanda bagi Pokémon terpilih."
+    },
+    {
+      "index": 177,
+      "label": "mes_ribbon_info_066",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon tangkapan terbaik hari ini."
+    },
+    {
+      "index": 178,
+      "label": "mes_ribbon_info_067",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon pencinta kari sejati."
+    },
+    {
+      "index": 179,
+      "label": "mes_ribbon_info_068",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang ramah bergaul."
+    },
+    {
+      "index": 180,
+      "label": "mes_ribbon_info_069",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang penyendiri."
+    },
+    {
+      "index": 181,
+      "label": "mes_ribbon_info_070",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang urakan."
+    },
+    {
+      "index": 182,
+      "label": "mes_ribbon_info_071",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang suka bengong."
+    },
+    {
+      "index": 183,
+      "label": "mes_ribbon_info_072",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang gampang cemas."
+    },
+    {
+      "index": 184,
+      "label": "mes_ribbon_info_073",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang girang bukan main."
+    },
+    {
+      "index": 185,
+      "label": "mes_ribbon_info_074",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang bersinar cemerlang."
+    },
+    {
+      "index": 186,
+      "label": "mes_ribbon_info_075",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang tenang dan damai."
+    },
+    {
+      "index": 187,
+      "label": "mes_ribbon_info_076",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang penuh semangat juang."
+    },
+    {
+      "index": 188,
+      "label": "mes_ribbon_info_077",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang suka melamun."
+    },
+    {
+      "index": 189,
+      "label": "mes_ribbon_info_078",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang penuh sukacita."
+    },
+    {
+      "index": 190,
+      "label": "mes_ribbon_info_079",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang murka."
+    },
+    {
+      "index": 191,
+      "label": "mes_ribbon_info_080",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang tersenyum berseri."
+    },
+    {
+      "index": 192,
+      "label": "mes_ribbon_info_081",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang matanya berkaca-kaca."
+    },
+    {
+      "index": 193,
+      "label": "mes_ribbon_info_082",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang selalu ceria."
+    },
+    {
+      "index": 194,
+      "label": "mes_ribbon_info_083",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang suka menggerutu."
+    },
+    {
+      "index": 195,
+      "label": "mes_ribbon_info_084",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang berjiwa cendekia."
+    },
+    {
+      "index": 196,
+      "label": "mes_ribbon_info_085",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang mengamuk hebat."
+    },
+    {
+      "index": 197,
+      "label": "mes_ribbon_info_086",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang jeli membaca peluang."
+    },
+    {
+      "index": 198,
+      "label": "mes_ribbon_info_087",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang tegas dan serius."
+    },
+    {
+      "index": 199,
+      "label": "mes_ribbon_info_088",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang berhati lembut."
+    },
+    {
+      "index": 200,
+      "label": "mes_ribbon_info_089",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang gampang panik."
+    },
+    {
+      "index": 201,
+      "label": "mes_ribbon_info_090",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang bertekad kuat."
+    },
+    {
+      "index": 202,
+      "label": "mes_ribbon_info_091",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang acuh tak acuh."
+    },
+    {
+      "index": 203,
+      "label": "mes_ribbon_info_092",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang angkuh."
+    },
+    {
+      "index": 204,
+      "label": "mes_ribbon_info_093",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang sering ragu-ragu."
+    },
+    {
+      "index": 205,
+      "label": "mes_ribbon_info_094",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang rendah hati."
+    },
+    {
+      "index": 206,
+      "label": "mes_ribbon_info_095",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang pongah."
+    },
+    {
+      "index": 207,
+      "label": "mes_ribbon_info_096",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang lincah dan aktif."
+    },
+    {
+      "index": 208,
+      "label": "mes_ribbon_info_097",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang kelelahan."
+    },
+    {
+      "index": 209,
+      "label": "mes_ribbon_info_098",
+      "flags": 4,
+      "text": "Ribbon yang diberikan untuk Pokémon yang\nberpose foto di Hisui pada masa lampau."
+    },
+    {
+      "index": 210,
+      "label": "mes_ribbon_info_099",
+      "flags": 4,
+      "text": "Ribbon untuk Pokémon yang menampilkan\nkilau gemilang sempurna di Super Contest Show."
+    },
+    {
+      "index": 211,
+      "label": "mes_ribbon_info_100",
+      "flags": 4,
+      "text": "Ribbon yang diberikan karena menjadi Juara\nPaldea dan masuk Hall of Fame Paldea."
+    },
+    {
+      "index": 212,
+      "label": "mes_ribbon_info_101",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon dengan ukuran terbesar."
+    },
+    {
+      "index": 213,
+      "label": "mes_ribbon_info_102",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon dengan ukuran terkecil."
+    },
+    {
+      "index": 214,
+      "label": "mes_ribbon_info_103",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang suka memungut barang."
+    },
+    {
+      "index": 215,
+      "label": "mes_ribbon_info_104",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang bersahabat."
+    },
+    {
+      "index": 216,
+      "label": "mes_ribbon_info_105",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon pencinta kuliner."
+    },
+    {
+      "index": 217,
+      "label": "mes_ribbon_info_106",
+      "flags": 4,
+      "text": "Ribbon langka yang sangat jarang ada pada\nPokémon hasil Surprise Trade."
+    },
+    {
+      "index": 218,
+      "label": "mes_ribbon_info_107",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang dulunya Alpha."
+    },
+    {
+      "index": 219,
+      "label": "mes_ribbon_info_108",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang tertangkap di\nTera Raid Battle bintang tujuh."
+    },
+    {
+      "index": 220,
+      "label": "mes_ribbon_info_109",
+      "flags": 4,
+      "text": "Tanda untuk Pokémon yang dulunya Titan."
+    },
+    {
+      "index": 221,
+      "label": "mes_ribbon_info_110",
+      "flags": 0,
+      "text": "Placeholder"
+    },
+    {
+      "index": 222,
+      "label": "msg_c2e639a9f9898f7396b457ea4906e15b",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DE}"
+    },
+    {
+      "index": 223,
+      "label": "msg_df8e3787140b1a6526699a5fe6a4fe9c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DF}"
+    },
+    {
+      "index": 224,
+      "label": "msg_0d97cb0f98571493cd44bae804bcaafc",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E0}"
+    },
+    {
+      "index": 225,
+      "label": "msg_0f648d4e11eaf60073ce260cd2426669",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E1}"
+    },
+    {
+      "index": 226,
+      "label": "msg_9230e7533fc82358be2380265d9b4c2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E2}"
+    },
+    {
+      "index": 227,
+      "label": "msg_d7fb44a5b496061ae070164ba217d70a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E3}"
+    },
+    {
+      "index": 228,
+      "label": "msg_d1b645e059d5788d0fc4f2af06417346",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E4}"
+    },
+    {
+      "index": 229,
+      "label": "msg_81096c846cef9cdc22030f119b33d7c0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E5}"
+    },
+    {
+      "index": 230,
+      "label": "msg_ad0cca8ca88299196eada46674c5e915",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E6}"
+    },
+    {
+      "index": 231,
+      "label": "msg_a21b6a010bf5433784efe42a09fbc477",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E7}"
+    },
+    {
+      "index": 232,
+      "label": "msg_01ff7e0f4d67589990d032fec879df65",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E8}"
+    },
+    {
+      "index": 233,
+      "label": "msg_9e9b6c180d93b3162e465a9d023b1a6d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E9}"
+    },
+    {
+      "index": 234,
+      "label": "msg_71e34f993fecccb50b018a610df54f30",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EA}"
+    },
+    {
+      "index": 235,
+      "label": "msg_3be9a37c473bc7df23a89f1c48948163",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EB}"
+    },
+    {
+      "index": 236,
+      "label": "msg_1a09cae97fd2b116e1bd53558183e7e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EC}"
+    },
+    {
+      "index": 237,
+      "label": "msg_3b86e4e1c35172f5922d2bfe1494ed39",
+      "flags": 0,
+      "text": "{VAR:BDFF:00ED}"
+    },
+    {
+      "index": 238,
+      "label": "msg_fcb68f7d1e37b7c4ad9f1c9fa4cab68a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EE}"
+    },
+    {
+      "index": 239,
+      "label": "msg_3291aedf00bc72668b0ca17b7ae00db2",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EF}"
+    },
+    {
+      "index": 240,
+      "label": "msg_caeecd2f58bc665a4d7aa29ce53291a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F0}"
+    },
+    {
+      "index": 241,
+      "label": "msg_218bf34d57a1162ee8ca309af9d827bb",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F1}"
+    },
+    {
+      "index": 242,
+      "label": "msg_8728888f7701289d9a4aad0a2c23de04",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F2}"
+    },
+    {
+      "index": 243,
+      "label": "msg_bad1425698a10eca4a0e7f23b4cba78d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F3}"
+    },
+    {
+      "index": 244,
+      "label": "msg_8ae3cc96250405246784086091044c0a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F4}"
+    },
+    {
+      "index": 245,
+      "label": "msg_1bcf53e861e1bedf0cf695fea44b11b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F5}"
+    },
+    {
+      "index": 246,
+      "label": "msg_cee35bfcd1d9ea305aa01588410034f6",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F6}"
+    },
+    {
+      "index": 247,
+      "label": "msg_7765c520b76fa2d9d87ada1666a01892",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F7}"
+    },
+    {
+      "index": 248,
+      "label": "msg_7765d97df6af2ba889a0a712c768c21c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F8}"
+    },
+    {
+      "index": 249,
+      "label": "msg_5464022689cbcbe88df7f98e399e6722",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F9}"
+    },
+    {
+      "index": 250,
+      "label": "msg_6520c1822033f4ba348c86c8df683933",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FA}"
+    },
+    {
+      "index": 251,
+      "label": "msg_fd72e7610b09753ab2ea20a587d4d05e",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FB}"
+    },
+    {
+      "index": 252,
+      "label": "msg_d14d4b00cbf7c7a6d58424b804c88499",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FC}"
+    },
+    {
+      "index": 253,
+      "label": "msg_9e904b076badaf1e67303fea83ba0f8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FD}"
+    },
+    {
+      "index": 254,
+      "label": "msg_86f065b139f2ff730c9f78e645efa302",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FE}"
+    },
+    {
+      "index": 255,
+      "label": "msg_d5f9df3183a87b43530d1011802fe094",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FF}"
+    },
+    {
+      "index": 256,
+      "label": "msg_f59d7c203438614efadad4b4184451cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0100}"
+    },
+    {
+      "index": 257,
+      "label": "msg_6c83fec6ae0021ba52e98c6c50cfd86b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0101}"
+    },
+    {
+      "index": 258,
+      "label": "msg_4ae1821ab431e38cca4ba492adc28f63",
+      "flags": 0,
+      "text": "{VAR:BDFF:0102}"
+    },
+    {
+      "index": 259,
+      "label": "msg_87616b0348dbacff4fcdb08e223dec23",
+      "flags": 0,
+      "text": "{VAR:BDFF:0103}"
+    },
+    {
+      "index": 260,
+      "label": "msg_fe1dfef347188bc883edf7886b3d867e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0104}"
+    },
+    {
+      "index": 261,
+      "label": "msg_c3842537e3ae59efeb95590b920179a8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0105}"
+    },
+    {
+      "index": 262,
+      "label": "msg_21251d218d666552a7009aca2fda75e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0106}"
+    },
+    {
+      "index": 263,
+      "label": "msg_cb4af32281d629ea7c3e580f43e92ce1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0107}"
+    },
+    {
+      "index": 264,
+      "label": "msg_2fc5fed403d47074966be94de0ac04b0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0108}"
+    },
+    {
+      "index": 265,
+      "label": "msg_62759d13f3a7a73b87c0a461bf28791e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0109}"
+    },
+    {
+      "index": 266,
+      "label": "msg_a8ad7877fd77a161aa850a90da5b8bcb",
+      "flags": 0,
+      "text": "{VAR:BDFF:010A}"
+    },
+    {
+      "index": 267,
+      "label": "msg_c38b8630854711ae201609ad172651dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:010B}"
+    },
+    {
+      "index": 268,
+      "label": "msg_7c0d87b77ef11c93ed358b8d846d2279",
+      "flags": 0,
+      "text": "{VAR:BDFF:010C}"
+    },
+    {
+      "index": 269,
+      "label": "msg_581816f1220fd8c398548a99da8df12a",
+      "flags": 0,
+      "text": "{VAR:BDFF:010D}"
+    },
+    {
+      "index": 270,
+      "label": "msg_44808b944a4be9dd94275480d806b77c",
+      "flags": 0,
+      "text": "{VAR:BDFF:010E}"
+    },
+    {
+      "index": 271,
+      "label": "msg_8c199a9e261fd0ac37cc312797751fe9",
+      "flags": 0,
+      "text": "{VAR:BDFF:010F}"
+    },
+    {
+      "index": 272,
+      "label": "msg_e34390a2fd45655394be4ba43c70024b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0110}"
+    },
+    {
+      "index": 273,
+      "label": "msg_5c149641c3b66685bc21763627d5db1f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0111}"
+    },
+    {
+      "index": 274,
+      "label": "msg_96423fd615c265e7f62f48f6b1e70017",
+      "flags": 0,
+      "text": "{VAR:BDFF:0112}"
+    },
+    {
+      "index": 275,
+      "label": "msg_a650065a843df65a672c32d67644c105",
+      "flags": 0,
+      "text": "{VAR:BDFF:0113}"
+    },
+    {
+      "index": 276,
+      "label": "msg_ad259387283c952ab1395701e1edd266",
+      "flags": 0,
+      "text": "{VAR:BDFF:0114}"
+    },
+    {
+      "index": 277,
+      "label": "msg_e4b2da05adcdf079694fe7998bf38613",
+      "flags": 0,
+      "text": "{VAR:BDFF:0115}"
+    },
+    {
+      "index": 278,
+      "label": "msg_99fed4d8d4f5389ce0404e5d3a825cc0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0116}"
+    },
+    {
+      "index": 279,
+      "label": "msg_5a4e975167638750d889921021e02008",
+      "flags": 0,
+      "text": "{VAR:BDFF:0117}"
+    },
+    {
+      "index": 280,
+      "label": "msg_5b9af331920e6f6513209ee0717e5807",
+      "flags": 0,
+      "text": "{VAR:BDFF:0118}"
+    },
+    {
+      "index": 281,
+      "label": "msg_ca98e462c88f212ad3631ec0e4f93705",
+      "flags": 0,
+      "text": "{VAR:BDFF:0119}"
+    },
+    {
+      "index": 282,
+      "label": "msg_72c6ed4878c29e74cb85e61caef8320f",
+      "flags": 0,
+      "text": "{VAR:BDFF:011A}"
+    },
+    {
+      "index": 283,
+      "label": "msg_8e466ecaecd0513aa395b771f5bea201",
+      "flags": 0,
+      "text": "{VAR:BDFF:011B}"
+    },
+    {
+      "index": 284,
+      "label": "msg_9cd83c046fc370d9fea264503dab8a2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:011C}"
+    },
+    {
+      "index": 285,
+      "label": "msg_a8ca357d6c3e8eb167bfc8b56f008c76",
+      "flags": 0,
+      "text": "{VAR:BDFF:011D}"
+    },
+    {
+      "index": 286,
+      "label": "msg_eb3bc1fc52640e9b31bb65de68cef1d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:011E}"
+    },
+    {
+      "index": 287,
+      "label": "msg_da6fbf8ff3ab9bebd4ef8a5a8476a134",
+      "flags": 0,
+      "text": "{VAR:BDFF:011F}"
+    },
+    {
+      "index": 288,
+      "label": "msg_c3d6f4fd346a18450a8470575bc8cdc4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0120}"
+    },
+    {
+      "index": 289,
+      "label": "msg_30737e8378f942949484757aa6557f60",
+      "flags": 0,
+      "text": "{VAR:BDFF:0121}"
+    },
+    {
+      "index": 290,
+      "label": "msg_4906dd34b770a74cdbeb0137556fb3bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0122}"
+    },
+    {
+      "index": 291,
+      "label": "msg_53a7b9c7d3e79f1a94fa19ed6b47fe6d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0123}"
+    },
+    {
+      "index": 292,
+      "label": "msg_2700c7b6003ac3705b58ab5abdd4c9da",
+      "flags": 0,
+      "text": "{VAR:BDFF:0124}"
+    },
+    {
+      "index": 293,
+      "label": "msg_4b81628ba5e445a2984709f8dd5ada94",
+      "flags": 0,
+      "text": "{VAR:BDFF:0125}"
+    },
+    {
+      "index": 294,
+      "label": "msg_d22264b711f3bf7f271ab7c32d02d747",
+      "flags": 0,
+      "text": "{VAR:BDFF:0126}"
+    },
+    {
+      "index": 295,
+      "label": "msg_664e2d73ed0bc0fcab5640350ede985d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0127}"
+    },
+    {
+      "index": 296,
+      "label": "msg_3b6506914fdfc0dcb63825a52b52d0bf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0128}"
+    },
+    {
+      "index": 297,
+      "label": "msg_69f5f47e6ae107eb40231ec309336df0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0129}"
+    },
+    {
+      "index": 298,
+      "label": "msg_af55eb9686f05d264bc7e488d61d82c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:012A}"
+    },
+    {
+      "index": 299,
+      "label": "msg_75a981a09f9b0e738d1223cc158ce395",
+      "flags": 0,
+      "text": "{VAR:BDFF:012B}"
+    },
+    {
+      "index": 300,
+      "label": "msg_5d5c6f961a6b70feb4b9a8b3b360906f",
+      "flags": 0,
+      "text": "{VAR:BDFF:012C}"
+    },
+    {
+      "index": 301,
+      "label": "msg_ca250433258b4f87ec908225500a01e7",
+      "flags": 0,
+      "text": "{VAR:BDFF:012D}"
+    },
+    {
+      "index": 302,
+      "label": "msg_106006509e0aa80a1aa96856f58b85c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:012E}"
+    },
+    {
+      "index": 303,
+      "label": "msg_275c9d54d1c980d0dd8877dae200eebe",
+      "flags": 0,
+      "text": "{VAR:BDFF:012F}"
+    },
+    {
+      "index": 304,
+      "label": "msg_77e937eb40fabeb1da66e3138ba9135e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0130}"
+    },
+    {
+      "index": 305,
+      "label": "msg_c555eec56286d6d77b359f01e2932b0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0131}"
+    },
+    {
+      "index": 306,
+      "label": "msg_20fb7be31bf287050b79cd568af80779",
+      "flags": 0,
+      "text": "{VAR:BDFF:0132}"
+    },
+    {
+      "index": 307,
+      "label": "msg_d08bcd137a29c0b8426cc154ef3a5838",
+      "flags": 0,
+      "text": "{VAR:BDFF:0133}"
+    },
+    {
+      "index": 308,
+      "label": "msg_e4181b158ffd78d6736b006a230f54c4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0134}"
+    },
+    {
+      "index": 309,
+      "label": "msg_e23414b87771abbddfdb322b194cd947",
+      "flags": 0,
+      "text": "{VAR:BDFF:0135}"
+    },
+    {
+      "index": 310,
+      "label": "msg_fa7d33a277ab0069cbd806c9cfaaafeb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0136}"
+    },
+    {
+      "index": 311,
+      "label": "msg_d027a4ab8c3f53c9a3f3f71713c84d71",
+      "flags": 0,
+      "text": "{VAR:BDFF:0137}"
+    },
+    {
+      "index": 312,
+      "label": "msg_a917e5b73aa6e58e8aa3dc5059773d8a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0138}"
+    },
+    {
+      "index": 313,
+      "label": "msg_1d5307bf0f886c06cb7ae67e0730b7b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0139}"
+    },
+    {
+      "index": 314,
+      "label": "msg_e668ce0c9e47931133eaca8d7e1d6202",
+      "flags": 0,
+      "text": "{VAR:BDFF:013A}"
+    },
+    {
+      "index": 315,
+      "label": "msg_923e86ea1227938c42ee9ec902880868",
+      "flags": 0,
+      "text": "{VAR:BDFF:013B}"
+    },
+    {
+      "index": 316,
+      "label": "msg_4961c85c70516afcdc56ca4c436a93e6",
+      "flags": 0,
+      "text": "{VAR:BDFF:013C}"
+    },
+    {
+      "index": 317,
+      "label": "msg_032f1f079d59668518aea8f4c87a59cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:013D}"
+    },
+    {
+      "index": 318,
+      "label": "msg_27af47c6e73cbe9332ca2468a195e5c9",
+      "flags": 0,
+      "text": "{VAR:BDFF:013E}"
+    },
+    {
+      "index": 319,
+      "label": "msg_68714df7589367ba47dc50a877558e5e",
+      "flags": 0,
+      "text": "{VAR:BDFF:013F}"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "category": "sk",
+  "stem": "sub_152",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_152.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_152_01_talk_01",
+      "flags": 0,
+      "text": "Halo, Trainer yang baik. Aku Trice.\nAku kerja di layanan pos Lumiose di sini.{VAR:0114:01BF}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_152_01_talk_02",
+      "flags": 0,
+      "text": "Pokémon ini, Mime Jr., bertugas membantu\nkami mengambil surat dari para pelanggan.{VAR:0114:01BF}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_152_01_talk_03",
+      "flags": 0,
+      "text": "Miii."
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_152_01_talk_04",
+      "flags": 0,
+      "text": "Tapi ada satu hal yang agak mengganjal.\nIni pertama kalinya Mime Jr. tugas sendiri.{VAR:0114:01BF}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_152_01_talk_05",
+      "flags": 4,
+      "text": "Tadinya mau kuikuti diam-diam buat mengawasi,\ntapi pasti langsung ketahuan dalam sekejap.{VAR:0114:01BF}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_152_01_talk_06",
+      "flags": 0,
+      "text": "Makanya aku mau minta bantuanmu.\nTolong awasi tugas besar perdana Mime Jr. ya!{VAR:0114:01BF}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_152_01_talk_07",
+      "flags": 4,
+      "text": "Kalau kamu sudah siap dan bersedia membantu,\nkasih tahu aku ya.{VAR:0114:01BF}"
+    },
+    {
+      "index": 7,
+      "label": "msg_74b0ad042d8ea806ac05219a5349860e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_152_10_talk_01",
+      "flags": 4,
+      "text": "Sudah siap bantu mengawasi Mime Jr.\nkeliling sendirian untuk pertama kalinya?{VAR:0114:01BF}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_152_10_select_01",
+      "flags": 4,
+      "text": "Aku sudah siap"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_152_10_select_02",
+      "flags": 0,
+      "text": "Nanti saja, ya"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_152_10_talk_02",
+      "flags": 4,
+      "text": "Aku tahu ini merepotkan. Tapi aku cuma mau\npastikan Mime Jr. aman, jadi tolong bantu ya!{VAR:0114:01BF}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_152_10_talk_03",
+      "flags": 0,
+      "text": "Terima kasih banyak!{VAR:0114:01BF}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_152_10_talk_04",
+      "flags": 4,
+      "text": "Aku kasih arahan terakhir ke Mime Jr. dulu.\nKamu ikuti saja dari belakang dan awasi dia.{VAR:0114:01BF}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_152_10_talk_05",
+      "flags": 0,
+      "text": "Mime Jr.? Ingat kan apa yang harus dilakukan?\nAmbil surat dari kotak pos kuning kayak gini.{VAR:0114:01BF}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_152_10_talk_06",
+      "flags": 0,
+      "text": "Nah, berangkatlah ke Jaune Sector 6!\nAmbil semua surat yang mau disortir!{VAR:0114:01BF}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_152_10_talk_07",
+      "flags": 0,
+      "text": "Miii!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_152_10_talk_08",
+      "flags": 0,
+      "text": "Tolong ikuti Mime Jr. dari jarak yang wajar.\nJangan sampai kehilangan jejaknya!{VAR:0114:01BF}"
+    },
+    {
+      "index": 18,
+      "label": "msg_00e4b32df1eec5fcb22b4594660cb253",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_152_lost_talk_01",
+      "flags": 0,
+      "text": "Kamu kehilangan jejak Mime Jr.! Sebaiknya\nkembali ke pemberi tugas..."
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_152_lost_talk_03",
+      "flags": 0,
+      "text": "Jangan sekarang! Kamu kan harus terus\nmengawasi Mime Jr.!"
+    },
+    {
+      "index": 21,
+      "label": "msg_386014166941686a3f2ccd70fcbf4f73",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_152_20_talk_01",
+      "flags": 0,
+      "text": "Me?"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_152_20_talk_02",
+      "flags": 0,
+      "text": "Lawan Pokémon liar untuk membuka jalan\nbagi Mime Jr.!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_152_20_talk_03",
+      "flags": 0,
+      "text": "Tolong ikuti Mime Jr. dari jarak yang aman.\nJangan sampai kita ketahuan!{VAR:0114:01BF}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_152_20_talk_04",
+      "flags": 0,
+      "text": "Kamu terlalu dekat sampai ketahuan oleh\nMime Jr.!{VAR:0114:01BF}"
+    },
+    {
+      "index": 26,
+      "label": "msg_b6be7e21de218240ae5affca8bba810e",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_152_21_talk_01",
+      "flags": 0,
+      "text": "Miii!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_152_21_talk_02",
+      "flags": 0,
+      "text": "Ikuti Mime Jr. tanpa kehilangan jejaknya!"
+    },
+    {
+      "index": 29,
+      "label": "msg_e1552aeb35d71a735d17ac8be027acc4",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_152_lost_talk_02",
+      "flags": 0,
+      "text": "Kamu kehilangan jejak Mime Jr.! Sebaiknya\nkembali ke pemberi tugas..."
+    },
+    {
+      "index": 31,
+      "label": "msg_9a65f1a5b03334533042cbc419579dce",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_152_30_talk_01",
+      "flags": 0,
+      "text": "Me miii me."
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_152_30_talk_02",
+      "flags": 0,
+      "text": "Mime Jr. berhasil mengumpulkan semua surat!\nSaatnya melapor ke pemberi tugas."
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_152_30_talk_03",
+      "flags": 0,
+      "text": "Terima kasih banyak sudah menjaga\nMime Jr.{VAR:0114:01BF}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_152_30_talk_04",
+      "flags": 4,
+      "text": "Dan kamu, murid kesayanganku—kerja bagus\ndi tugas solo pertamamu, hebat sekali!{VAR:0114:01BF}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_152_30_talk_05",
+      "flags": 0,
+      "text": "Me!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_152_30_talk_06",
+      "flags": 0,
+      "text": "Ini hadiah kecil sebagai tanda terima kasih.\nPetugas pos ini sangat menghargainya!{VAR:0114:01BF}"
+    },
+    {
+      "index": 38,
+      "label": "msg_df0fbb27cb7e533f41843df9ef4dae35",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_152_255_talk_01",
+      "flags": 0,
+      "text": "Mime Jr. jago sekali meniru pekerjaanku!{VAR:0114:01BF}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_152_255_talk_02",
+      "flags": 0,
+      "text": "Meee!"
+    }
+  ]
+}

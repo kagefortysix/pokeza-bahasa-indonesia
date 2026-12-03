@@ -1,0 +1,283 @@
+{
+  "category": "sk",
+  "stem": "sub_128",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_128.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_128_001_talk_10",
+      "flags": 0,
+      "text": "Meooong!{VAR:0114:01AA}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_128_001_talk_01",
+      "flags": 0,
+      "text": "Meooong?{VAR:0114:01AA}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_128_001_talk_02",
+      "flags": 4,
+      "text": "Oh, manusia!{VAR:0114:01AA}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_128_001_talk_08",
+      "flags": 4,
+      "text": "Seperti yang kamu lihat, aku cewek yang\nmeong-cintai banget Pokémon Kucing Cakar!{VAR:0114:01AA}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_128_001_talk_03",
+      "flags": 4,
+      "text": "Kalau kamu bisa kalahkan meong dalam\npertarungan, salah satu dari tiga Meowth ini...{VAR:0114:01AA}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_128_001_talk_04",
+      "flags": 0,
+      "text": "Yah, kamu harus bertarung dulu biar tahu!{VAR:0114:01AA}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_128_001_talk_05",
+      "flags": 0,
+      "text": "Jadi, gimana? Mau tarung Pokémon sama meong?{VAR:0114:01AA}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_128_001_select_01",
+      "flags": 0,
+      "text": "Ngeong!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_128_001_select_02",
+      "flags": 0,
+      "text": "Meong-tentu!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_128_001_talk_09",
+      "flags": 0,
+      "text": "Meowr! Ajak bicara meong kalau sudah siap\nbertarung!{VAR:0114:01AA}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_128_001_talk_06",
+      "flags": 0,
+      "text": "Ajak bicara meong lagi kalau sudah siap\ntarung Pokémon!{VAR:0114:01AA}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_128_001_talk_07",
+      "flags": 0,
+      "text": "Meong."
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_128_001_wait_01",
+      "flags": 0,
+      "text": "Mrauw!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_128_001_wait_02",
+      "flags": 0,
+      "text": "Meooong..."
+    },
+    {
+      "index": 14,
+      "label": "msg_8265c3a71186fad916bf91867fecc436",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_128_010_talk_01",
+      "flags": 4,
+      "text": "Boleh meong minta tarung Pokémon?{VAR:0114:01AA}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_128_010_select_01",
+      "flags": 0,
+      "text": "Prrr..."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_128_010_select_02",
+      "flags": 0,
+      "text": "Hiiiss!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_128_010_talk_02",
+      "flags": 0,
+      "text": "Meowr... Kenapa enggak?{VAR:0114:01AA}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_128_010_talk_03",
+      "flags": 0,
+      "text": "Kenapa Pokémon Kucing Cakar itu meong-purna?\nCakaran mereka hebat banget di pertarungan!{VAR:0114:01AA}"
+    },
+    {
+      "index": 20,
+      "label": "msg_b69d3f37cf1b73e7beb81ed897b0df72",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_128_011_talk_01",
+      "flags": 0,
+      "text": "Wow... Gak nyangka semua Meowth-ku kalah!\nMeong sampai kehabisan kata-kata.{VAR:0114:01AA}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_128_011_talk_02",
+      "flags": 0,
+      "text": "Sekarang waktunya pilih Meowth favoritmu\ndari ketiga ekor ini!{VAR:0114:01AA}"
+    },
+    {
+      "index": 23,
+      "label": "msg_7ab3dc558576fe5e63f1d16feb1fc8d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_128_020_talk_04",
+      "flags": 0,
+      "text": "Meowth mana yang jadi meong-favoritmu?{VAR:0114:01AA}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_128_020_talk_01",
+      "flags": 0,
+      "text": "Kamu pilih Meowth ini? Sudah yakin beneran, meong?{VAR:0114:01AA}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_128_020_select_01",
+      "flags": 0,
+      "text": "Ngeong!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_128_020_select_02",
+      "flags": 0,
+      "text": "Nyaaa..."
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_128_020_talk_02",
+      "flags": 4,
+      "text": "Pilihan yang meong-mantap! Kamu memang jago\nmenilai Meowth yang bagus.{VAR:0114:01AA}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_128_020_talk_03",
+      "flags": 4,
+      "text": "Oke, saatnya hadiah buat kamu...{VAR:BE01}\nSesi main privat bareng Meowth\nfavoritmu!{VAR:0114:01AA}"
+    },
+    {
+      "index": 30,
+      "label": "msg_f8075f05470de321509404ac15845461",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sys_cats_main_talk_01",
+      "flags": 0,
+      "text": "Ayo, nikmati waktu main bareng yang meong-asik!{VAR:0114:01AA}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sys_cats_main_select_01",
+      "flags": 0,
+      "text": "Meong!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sys_cats_main_select_02",
+      "flags": 4,
+      "text": "Aww, gemesnya!"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sys_cats_main_select_03",
+      "flags": 0,
+      "text": "Siapa Meowth yang pintar?"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sys_cats_main_select_04",
+      "flags": 4,
+      "text": "Ada yang lapar nih?"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sys_cats_main_select_05",
+      "flags": 0,
+      "text": "Waktunya tidur siang"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sys_cats_main_select_06",
+      "flags": 0,
+      "text": "Kelihatan garang!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sys_cats_main_select_07",
+      "flags": 0,
+      "text": "Sampai jumpa dulu"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sys_cats_main_talk_02",
+      "flags": 4,
+      "text": "Baiklah, kalian berdua. Waktu mainnya cukup\ndulu untuk sekarang, meong!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sys_cats_main_wait_01",
+      "flags": 0,
+      "text": "Meong."
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sys_cats_main_wait_02",
+      "flags": 0,
+      "text": "Mrauw!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sys_cats_main_wait_03",
+      "flags": 0,
+      "text": "Meooong..."
+    },
+    {
+      "index": 43,
+      "label": "msg_597990fba8d979da695f181796fb2d7e",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sys_cats_main_wait_05",
+      "flags": 0,
+      "text": "Kamu dan Meowth sama-sama kelihatan\nmeong-bahagia banget!{VAR:0114:01AA}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sys_cats_main_wait_06",
+      "flags": 0,
+      "text": "Meowth yang lain juga mau main bareng kamu,\njadi balik lagi ya buat main meong-seru lagi!{VAR:0114:01AA}"
+    }
+  ]
+}

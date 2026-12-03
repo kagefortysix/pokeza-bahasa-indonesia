@@ -1,0 +1,187 @@
+{
+  "category": "sk",
+  "stem": "sub_159",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_159.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_159_01_talk_01",
+      "flags": 0,
+      "text": "Waktunya kuis dadakan!{VAR:BE01}\nAda berapa total Pokémon Center yang ada di\nLumiose City?{VAR:0114:01C6}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_159_01_select_01",
+      "flags": 0,
+      "text": "Enam"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_159_01_select_02",
+      "flags": 0,
+      "text": "Tujuh"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_159_01_select_03",
+      "flags": 4,
+      "text": "Delapan"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_159_01_select_04",
+      "flags": 0,
+      "text": "Sembilan"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_159_01_select_05",
+      "flags": 0,
+      "text": "Sepuluh"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_159_01_talk_02",
+      "flags": 4,
+      "text": "Yah, sayang sekali... Jawaban yang benar\nadalah sembilan!{VAR:0114:01C6}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_159_01_talk_03",
+      "flags": 0,
+      "text": "Betul banget! Ada sembilan!{VAR:0114:01C6}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_159_01_talk_04",
+      "flags": 4,
+      "text": "Dari sembilan itu, Hibernal Pokémon Center\nini penjualan Poké Ball-nya paling sepi...{VAR:0114:01C6}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_159_01_talk_05",
+      "flags": 4,
+      "text": "Kurasa masalah itu bisa beres kalau ada\nPokémon tertentu yang bantu di sini.{VAR:BE01}\nAku udah punya nama pas buat rencanaku:{VAR:0114:01C6}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_159_01_talk_06",
+      "flags": 0,
+      "text": "Penjualan Spora-ktakuler bareng Si Jamur!{VAR:0114:01C6}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_159_01_talk_07",
+      "flags": 4,
+      "text": "Biar kujelaskan ya.{VAR:0114:01C6}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_159_01_talk_08",
+      "flags": 0,
+      "text": "Meja kasir kami kelihatan sepi, ya kan?\nMasih luas buat di-jamur-in biar rame!{VAR:0114:01C6}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_159_01_talk_09",
+      "flags": 0,
+      "text": "Nah, kalau ada {VAR:FF00:0006}Foongus{VAR:FF00:0000} duduk di sini, bakal\nmirip banget sama Poké Ball. Pasti bisa narik{VAR:BE00}\norang datang dan pengin beli Poké Ball!{VAR:0114:01C6}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_159_01_talk_10",
+      "flags": 0,
+      "text": "Kumohon! Bawakan aku Foongus!{VAR:0114:01C6}"
+    },
+    {
+      "index": 15,
+      "label": "msg_715424b18a0d54dbbc2916adabbbea13",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_159_10_talk_10",
+      "flags": 0,
+      "text": "Kamu udah bawa Foongus-nya buatku?{VAR:0114:01C6}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_159_10_select_01",
+      "flags": 4,
+      "text": "Ada Foongus di antara kita!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_159_10_select_02",
+      "flags": 0,
+      "text": "Maaf, belum punya nih"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_159_10_talk_01",
+      "flags": 0,
+      "text": "Kumohon! Aku butuh banget Foongus!{VAR:0114:01C6}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_159_10_talk_02",
+      "flags": 0,
+      "text": "Makasih banyak ya!{VAR:0114:01C6}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_159_10_talk_03",
+      "flags": 4,
+      "text": "Alpha Foongus? Gedenya bikin melongo-us!{VAR:0114:01C6}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_159_10_talk_04",
+      "flags": 4,
+      "text": "Shiny Foongus? Kejutan yang spora-ktakuler!{VAR:0114:01C6}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_159_10_talk_05",
+      "flags": 4,
+      "text": "Mirip banget sama Poké Ball! Ohhh, aku bisa\nberdiri di sini mengaguminya seharian!{VAR:0114:01C6}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_159_10_talk_06",
+      "flags": 4,
+      "text": "Pasti semua pengunjung bakal pengin beli\nPoké Ball sekarang!{VAR:0114:01C6}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_159_10_talk_07",
+      "flags": 0,
+      "text": "Ayo kita tarik lebih banyak pembeli ke\nPokémon Center kita bareng-bareng, Foongus!{VAR:0114:01C6}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_159_10_talk_08",
+      "flags": 0,
+      "text": "Fwoon..."
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_159_10_talk_09",
+      "flags": 4,
+      "text": "Makasih banyak ya udah bawain teman jamur\nyang seru banget buat nemenin aku di sini!{VAR:0114:01C6}"
+    },
+    {
+      "index": 28,
+      "label": "msg_f288deb5fdc7213f522c8f5e1db8f789",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_159_255_talk_01",
+      "flags": 0,
+      "text": "Fwooo..."
+    }
+  ]
+}

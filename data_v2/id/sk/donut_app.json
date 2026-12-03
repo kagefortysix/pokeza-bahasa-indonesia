@@ -1,0 +1,691 @@
+{
+  "category": "sk",
+  "stem": "donut_app",
+  "rel_dat_path": "ik_message/dat/English/sk/donut_app.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "donut_app_01_01",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 1,
+      "label": "donut_app_01_02",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 2,
+      "label": "donut_app_01_03",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 3,
+      "label": "donut_app_01_04",
+      "flags": 0,
+      "text": "+{VAR:0201:0000}"
+    },
+    {
+      "index": 4,
+      "label": "donut_app_01_05",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 5,
+      "label": "donut_app_01_06",
+      "flags": 0,
+      "text": "Berry tersebut tidak ditemukan."
+    },
+    {
+      "index": 6,
+      "label": "donut_app_02_01",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 7,
+      "label": "donut_app_02_02",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 8,
+      "label": "donut_app_02_03",
+      "flags": 0,
+      "text": "999"
+    },
+    {
+      "index": 9,
+      "label": "donut_app_03_01",
+      "flags": 0,
+      "text": "Peningkatan Level"
+    },
+    {
+      "index": 10,
+      "label": "donut_app_03_02",
+      "flags": 0,
+      "text": "Lv."
+    },
+    {
+      "index": 11,
+      "label": "donut_app_03_03",
+      "flags": 0,
+      "text": "+{VAR:0202:0000}"
+    },
+    {
+      "index": 12,
+      "label": "donut_app_03_11",
+      "flags": 0,
+      "text": "Energi Donat"
+    },
+    {
+      "index": 13,
+      "label": "donut_app_03_12",
+      "flags": 0,
+      "text": " Kal."
+    },
+    {
+      "index": 14,
+      "label": "donut_app_03_13",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C}"
+    },
+    {
+      "index": 15,
+      "label": "donut_app_03_21",
+      "flags": 0,
+      "text": "Skor Rasa"
+    },
+    {
+      "index": 16,
+      "label": "donut_app_03_22",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C}"
+    },
+    {
+      "index": 17,
+      "label": "donut_app_03_31",
+      "flags": 0,
+      "text": "Manis"
+    },
+    {
+      "index": 18,
+      "label": "donut_app_03_32",
+      "flags": 0,
+      "text": "Pedas"
+    },
+    {
+      "index": 19,
+      "label": "donut_app_03_33",
+      "flags": 0,
+      "text": "Asam"
+    },
+    {
+      "index": 20,
+      "label": "donut_app_03_34",
+      "flags": 0,
+      "text": "Pahit"
+    },
+    {
+      "index": 21,
+      "label": "donut_app_03_35",
+      "flags": 0,
+      "text": "Segar"
+    },
+    {
+      "index": 22,
+      "label": "donut_app_03_36",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 23,
+      "label": "donut_app_03_37",
+      "flags": 0,
+      "text": "+{VAR:0202:0000}"
+    },
+    {
+      "index": 24,
+      "label": "donut_app_03_41",
+      "flags": 0,
+      "text": "Nama Rasa"
+    },
+    {
+      "index": 25,
+      "label": "donut_app_03_42",
+      "flags": 0,
+      "text": "Teks rasa dummy di sini."
+    },
+    {
+      "index": 26,
+      "label": "donut_app_03_43",
+      "flags": 0,
+      "text": "Penjelasan kekuatan rasa dummy."
+    },
+    {
+      "index": 27,
+      "label": "donut_app_03_51",
+      "flags": 0,
+      "text": "Nama Flavor Power"
+    },
+    {
+      "index": 28,
+      "label": "donut_app_03_51_n",
+      "flags": 0,
+      "text": "??????"
+    },
+    {
+      "index": 29,
+      "label": "donut_app_03_52",
+      "flags": 0,
+      "text": "Lv. {VAR:0200:0000}"
+    },
+    {
+      "index": 30,
+      "label": "donut_app_03_61",
+      "flags": 0,
+      "text": "Tanggal Dibuat:"
+    },
+    {
+      "index": 31,
+      "label": "donut_app_03_62",
+      "flags": 0,
+      "text": "{VAR:0201:0001}/{VAR:0201:0002}/{VAR:0203:0000,0000}"
+    },
+    {
+      "index": 32,
+      "label": "donut_app_03_63",
+      "flags": 0,
+      "text": "{VAR:0201:0000}:{VAR:0201:0001}:{VAR:0201:0002}"
+    },
+    {
+      "index": 33,
+      "label": "donut_app_04_01",
+      "flags": 0,
+      "text": "Urutan: Tanggal Dibuat"
+    },
+    {
+      "index": 34,
+      "label": "donut_app_04_02",
+      "flags": 0,
+      "text": "Urutan: Skor Rasa"
+    },
+    {
+      "index": 35,
+      "label": "donut_app_04_03",
+      "flags": 0,
+      "text": "Urutan: Peningkatan Level"
+    },
+    {
+      "index": 36,
+      "label": "donut_app_04_04",
+      "flags": 0,
+      "text": "Urutan: Energi Donat"
+    },
+    {
+      "index": 37,
+      "label": "donut_app_04_05",
+      "flags": 0,
+      "text": "Urutan: Variasi"
+    },
+    {
+      "index": 38,
+      "label": "donut_app_04_06",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 39,
+      "label": "donut_app_05_01",
+      "flags": 0,
+      "text": "Mau kasih donat ini ke Hoopa dan masuk ke\nHyperspace Lumiose?"
+    },
+    {
+      "index": 40,
+      "label": "donut_app_05_02",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 41,
+      "label": "donut_app_05_03",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 42,
+      "label": "donut_app_05_04",
+      "flags": 0,
+      "text": "Mau kasih donat ini ke Gulpin?"
+    },
+    {
+      "index": 43,
+      "label": "donut_app_05_05",
+      "flags": 0,
+      "text": "Mau berhenti memilih beberapa donat?"
+    },
+    {
+      "index": 44,
+      "label": "donut_app_05_06",
+      "flags": 0,
+      "text": "Itu donat spesial. Kamu yakin?"
+    },
+    {
+      "index": 45,
+      "label": "donut_app_05_07",
+      "flags": 0,
+      "text": "Pilihanmu menyertakan donat spesial.\nKamu yakin?"
+    },
+    {
+      "index": 46,
+      "label": "donut_app_05_13",
+      "flags": 0,
+      "text": "Pilihanmu menyertakan donat spesial.\nKamu yakin?"
+    },
+    {
+      "index": 47,
+      "label": "donut_app_05_08",
+      "flags": 0,
+      "text": "Bagaimana kita mau mulai kalau kamu bahkan\ntidak memilih Bad Dreams Cruller buatanku?"
+    },
+    {
+      "index": 48,
+      "label": "donut_app_05_09",
+      "flags": 4,
+      "text": "Kalau tidak punya donat yang tepat, kita tak\nbisa ke bagian Hyperspace Lumiose yang pas."
+    },
+    {
+      "index": 49,
+      "label": "donut_app_05_11",
+      "flags": 0,
+      "text": "Hanya Alpha Old-Fashioned Donut yang bisa\nmembawa kita ke bagian Hyperspace Lumiose itu!"
+    },
+    {
+      "index": 50,
+      "label": "donut_app_05_12",
+      "flags": 0,
+      "text": "Hanya Delta Old-Fashioned Donut yang bisa\nmembawa kita ke bagian Hyperspace Lumiose itu!"
+    },
+    {
+      "index": 51,
+      "label": "donut_app_05_10",
+      "flags": 4,
+      "text": "Kurasa kita butuh Plasma-Glazed Donut untuk\nmasuk ke Hyperspace Lumiose lewat sini..."
+    },
+    {
+      "index": 52,
+      "label": "donut_app_07_01",
+      "flags": 0,
+      "text": "Pilih"
+    },
+    {
+      "index": 53,
+      "label": "donut_app_07_02",
+      "flags": 0,
+      "text": "Hapus"
+    },
+    {
+      "index": 54,
+      "label": "donut_app_07_03",
+      "flags": 0,
+      "text": "Buat Donat"
+    },
+    {
+      "index": 55,
+      "label": "donut_app_07_04",
+      "flags": 0,
+      "text": "Lewati"
+    },
+    {
+      "index": 56,
+      "label": "donut_app_08_01",
+      "flags": 4,
+      "text": "Semua Berry"
+    },
+    {
+      "index": 57,
+      "label": "donut_app_08_02",
+      "flags": 0,
+      "text": "Berry Biasa"
+    },
+    {
+      "index": 58,
+      "label": "donut_app_08_03",
+      "flags": 0,
+      "text": "Hyperspace Berry"
+    },
+    {
+      "index": 59,
+      "label": "donut_app_09_01",
+      "flags": 0,
+      "text": "(Putar pesan Ansha di sini.)"
+    },
+    {
+      "index": 60,
+      "label": "donut_app_10_01",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 61,
+      "label": "donut_app_10_02",
+      "flags": 4,
+      "text": "Ajukan Pertanyaan"
+    },
+    {
+      "index": 62,
+      "label": "donut_app_10_03",
+      "flags": 0,
+      "text": "Lanjut Persiapan"
+    },
+    {
+      "index": 63,
+      "label": "donut_app_10_04",
+      "flags": 0,
+      "text": "Konfirmasi"
+    },
+    {
+      "index": 64,
+      "label": "donut_app_10_05",
+      "flags": 0,
+      "text": "Reset Pilihan"
+    },
+    {
+      "index": 65,
+      "label": "donut_app_10_06",
+      "flags": 0,
+      "text": "Pilih Banyak"
+    },
+    {
+      "index": 66,
+      "label": "donut_app_10_07",
+      "flags": 0,
+      "text": "Berikutnya"
+    },
+    {
+      "index": 67,
+      "label": "donut_app_11_01",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 68,
+      "label": "donut_app_11_02",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 69,
+      "label": "donut_app_11_03",
+      "flags": 0,
+      "text": "100"
+    },
+    {
+      "index": 70,
+      "label": "donut_app_11_04",
+      "flags": 0,
+      "text": "Donat Dipilih"
+    },
+    {
+      "index": 71,
+      "label": "donut_app_11_05",
+      "flags": 0,
+      "text": "Total"
+    },
+    {
+      "index": 72,
+      "label": "donut_app_11_06",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 73,
+      "label": "donut_app_12_01",
+      "flags": 0,
+      "text": "Donat"
+    },
+    {
+      "index": 74,
+      "label": "donut_app_13_00",
+      "flags": 0,
+      "text": "Donat ini tidak punya Flavor Power apa pun."
+    },
+    {
+      "index": 75,
+      "label": "donut_app_13_01",
+      "flags": 0,
+      "text": "パワー１：「フレーバーパワー名」\n「フレーバーパワー説明文」"
+    },
+    {
+      "index": 76,
+      "label": "donut_app_13_02",
+      "flags": 0,
+      "text": "パワー２：「フレーバーパワー名」\n「フレーバーパワー説明文」"
+    },
+    {
+      "index": 77,
+      "label": "donut_app_13_03",
+      "flags": 0,
+      "text": "パワー３：「フレーバーパワー名」\n「フレーバーパワー説明文」"
+    },
+    {
+      "index": 78,
+      "label": "donut_app_13_10",
+      "flags": 0,
+      "text": "フレーバーパワー詳細説明文\nフレーバーパワー詳細説明文\nフレーバーパワー詳細説明文"
+    },
+    {
+      "index": 79,
+      "label": "donut_app_14_01",
+      "flags": 0,
+      "text": "WAKTU SURVEI"
+    },
+    {
+      "index": 80,
+      "label": "donut_app_14_02",
+      "flags": 0,
+      "text": "{VAR:0201:0000}:{VAR:0201:0001}"
+    },
+    {
+      "index": 81,
+      "label": "donut_app_15_01",
+      "flags": 4,
+      "text": "Oh, kamu lagi tidak ingin membuat donat?"
+    },
+    {
+      "index": 82,
+      "label": "donut_app_15_02",
+      "flags": 0,
+      "text": "Ayo lanjut!"
+    },
+    {
+      "index": 83,
+      "label": "donut_app_15_03",
+      "flags": 4,
+      "text": "Cukup dulu sekarang"
+    },
+    {
+      "index": 84,
+      "label": "donut_app_15_11",
+      "flags": 4,
+      "text": "Pesanan diterima! Biar langsung kubuatkan ya."
+    },
+    {
+      "index": 85,
+      "label": "donut_app_15_12",
+      "flags": 4,
+      "text": "Sepertinya aku tak bisa membuat donat yang\nkamu mau dengan kombinasi bahan ini..."
+    },
+    {
+      "index": 86,
+      "label": "donut_app_15_13",
+      "flags": 4,
+      "text": "Aku senang membuatkanmu donat lagi, tapi\ntempatmu sudah penuh, kan?"
+    },
+    {
+      "index": 87,
+      "label": "donut_app_15_21",
+      "flags": 0,
+      "text": "Donat itu jadi dengan cantik! Kamu mau\nmembuat satu lagi?"
+    },
+    {
+      "index": 88,
+      "label": "donut_app_15_25",
+      "flags": 4,
+      "text": "Punya banyak stok donat pasti akan sangat\nmembantu survei hyperspace kamu!"
+    },
+    {
+      "index": 89,
+      "label": "donut_app_15_22",
+      "flags": 0,
+      "text": "Buat donat lain"
+    },
+    {
+      "index": 90,
+      "label": "donut_app_15_23",
+      "flags": 0,
+      "text": "Buat lagi yang sama"
+    },
+    {
+      "index": 91,
+      "label": "donut_app_15_24",
+      "flags": 0,
+      "text": "Lain kali saja..."
+    },
+    {
+      "index": 92,
+      "label": "donut_app_15_31",
+      "flags": 0,
+      "text": "Pilih tiga Berry untuk kugunakan. Kamu bebas\nmemilih tiga mana pun yang kamu suka."
+    },
+    {
+      "index": 93,
+      "label": "donut_app_talk_01",
+      "flags": 0,
+      "text": "Selamat datang di Donat Ansha!"
+    },
+    {
+      "index": 94,
+      "label": "donut_app_select_01",
+      "flags": 4,
+      "text": "Aku mau buat donat"
+    },
+    {
+      "index": 95,
+      "label": "donut_app_select_02",
+      "flags": 4,
+      "text": "Aku mau coba resep cruller itu"
+    },
+    {
+      "index": 96,
+      "label": "donut_app_select_03",
+      "flags": 4,
+      "text": "Aku mau coba resep “Alpha” itu"
+    },
+    {
+      "index": 97,
+      "label": "donut_app_select_04",
+      "flags": 4,
+      "text": "Aku mau coba resep “Omega” itu"
+    },
+    {
+      "index": 98,
+      "label": "donut_app_select_05",
+      "flags": 4,
+      "text": "Aku mau coba resep “Delta” itu"
+    },
+    {
+      "index": 99,
+      "label": "donut_app_select_06",
+      "flags": 4,
+      "text": "Aku mau coba resep “Plasma” itu"
+    },
+    {
+      "index": 100,
+      "label": "donut_app_select_07",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 101,
+      "label": "donut_app_talk_02",
+      "flags": 4,
+      "text": "Kalau kamu mau donat, aku butuh minimal\ntiga Berry!"
+    },
+    {
+      "index": 102,
+      "label": "donut_app_make_01",
+      "flags": 4,
+      "text": "Aku coba pakai Nice Butter yang kamu bawa\npulang ya, {VAR:0100:0000}!"
+    },
+    {
+      "index": 103,
+      "label": "donut_app_make_01_01",
+      "flags": 0,
+      "text": "Sekarang kamu bisa buat donat pakai empat Berry!"
+    },
+    {
+      "index": 104,
+      "label": "donut_app_make_02",
+      "flags": 4,
+      "text": "Aku coba pakai Great Butter yang kamu bawa\npulang ya, {VAR:0100:0000}!"
+    },
+    {
+      "index": 105,
+      "label": "donut_app_make_02_01",
+      "flags": 0,
+      "text": "Sekarang kamu bisa buat donat pakai lima Berry!"
+    },
+    {
+      "index": 106,
+      "label": "donut_app_make_03",
+      "flags": 4,
+      "text": "Aku coba pakai Amazing Butter yang kamu bawa\npulang ya, {VAR:0100:0000}!"
+    },
+    {
+      "index": 107,
+      "label": "donut_app_make_03_01",
+      "flags": 0,
+      "text": "Sekarang kamu bisa buat donat pakai enam Berry!"
+    },
+    {
+      "index": 108,
+      "label": "donut_app_make_04",
+      "flags": 4,
+      "text": "Aku coba pakai Supreme Butter yang kamu bawa\npulang ya, {VAR:0100:0000}!"
+    },
+    {
+      "index": 109,
+      "label": "donut_app_make_04_01",
+      "flags": 0,
+      "text": "Sekarang kamu bisa buat donat pakai tujuh Berry!"
+    },
+    {
+      "index": 110,
+      "label": "donut_app_make_05",
+      "flags": 4,
+      "text": "Aku coba pakai Hyperspace Butter yang kamu\nbawa pulang ya, {VAR:0100:0000}!"
+    },
+    {
+      "index": 111,
+      "label": "donut_app_make_05_01",
+      "flags": 0,
+      "text": "Sekarang kamu bisa buat donat pakai delapan Berry!"
+    },
+    {
+      "index": 112,
+      "label": "donut_app_make_06",
+      "flags": 0,
+      "text": "Temukan distorsi di petamu dan masuklah\nuntuk menyurvei Hyperspace Lumiose!"
+    },
+    {
+      "index": 113,
+      "label": "donut_app_05_14",
+      "flags": 0,
+      "text": "Kamu tidak punya donat untuk dikasih ke Hoopa!"
+    }
+  ]
+}

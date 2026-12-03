@@ -1,0 +1,253 @@
+{
+  "category": "script",
+  "stem": "sub_112",
+  "rel_dat_path": "ik_message/dat/English/script/sub_112.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_996b1efc4d777fe37cb93d5853a517e2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_112_001_talk_01",
+      "flags": 0,
+      "text": "Kasihan, Fennekin liar ini kelihatannya\nkurang sehat sama sekali...{VAR:0114:0188}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_112_001_talk_02",
+      "flags": 0,
+      "text": "Feh..."
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_112_001_talk_03",
+      "flags": 4,
+      "text": "Makanan yang kukasih saja enggak mau diendus.{VAR:BE01}\nPas kubawa ke Pokémon Center juga, mereka belum\nyakin sakitnya kenapa...{VAR:0114:0188}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_112_001_talk_05",
+      "flags": 4,
+      "text": "Oh iya! Aku ingat dulu pernah ada ahli herbal\nyang buka toko di sekitar Lumiose sini...{VAR:BE01}\nToko lamanya sih sudah tutup, tapi siapa tahu\ndia punya sesuatu yang bisa membantu!{VAR:0114:0188}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_112_001_talk_07",
+      "flags": 4,
+      "text": "Biar aku yang jaga si kecil ini dulu. Tolong\ncoba cari ahli herbal tua itu, ya?{VAR:0114:0188}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_112_001_talk_09",
+      "flags": 4,
+      "text": "Sepertinya dia pelanggan tetap di Café Classe.{VAR:0114:0188}"
+    },
+    {
+      "index": 7,
+      "label": "msg_2153e0b49e7864516e1dc712df2b427d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_112_002_talk_01",
+      "flags": 0,
+      "text": "Coba pergi ke Café Classe. Sepertinya ahli\nherbal tua itu pelanggan tetap di sana.{VAR:0114:0188}"
+    },
+    {
+      "index": 9,
+      "label": "msg_84bae115d6720a1c5c42875b919ca3f6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_112_010_talk_01",
+      "flags": 0,
+      "text": "Ya, halo? Ada keperluan apa?{VAR:0114:001E}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_112_010_select_01",
+      "flags": 4,
+      "text": "Apa Anda ahli herbal itu?"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_112_010_select_02",
+      "flags": 0,
+      "text": "Ada Pokémon yang sedang sakit..."
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_112_010_talk_02",
+      "flags": 4,
+      "text": "Oh, begitu... Fennekin yang sedang lemas,\nya?{VAR:0114:001E}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_112_010_talk_03",
+      "flags": 0,
+      "text": "Fennekin memang suka makan ranting sebagai\ncamilan yang bikin bugar dan tenang.{VAR:0114:001E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_112_010_talk_04",
+      "flags": 4,
+      "text": "Kurasa Revitalizing Twig khususnya bisa bikin\nFennekin-mu langsung segar lagi.{VAR:0114:001E}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_112_010_talk_05",
+      "flags": 0,
+      "text": "Tapi tempat aku biasa mencarinya sekarang\nsudah jadi bagian dari Wild Zone 5...{VAR:0114:001E}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_112_010_talk_06",
+      "flags": 0,
+      "text": "Revitalizing Twig itu ciri khasnya wangi manis.{VAR:BE01}\nMeski enggak gampang nyarinya sambil nahan\nserangan Pokémon liar...{VAR:0114:001E}"
+    },
+    {
+      "index": 18,
+      "label": "msg_e75727d82210a7fb6b279a8496babc44",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_112_011_talk_01",
+      "flags": 0,
+      "text": "Kamu mungkin masih bisa nemu Revitalizing Twig\ndi Wild Zone 5, Bleu District.{VAR:BE01}\nKamu bakal langsung tahu dari baunya yang manis.{VAR:0114:001E}"
+    },
+    {
+      "index": 20,
+      "label": "msg_6cbcba1ddd9adeb81374e7612ab24abe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_112_020_sys_01",
+      "flags": 0,
+      "text": "Ranting ini tampak lisut...\nKayaknya enggak bakal bikin siapa pun segar."
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_112_021_sys_01",
+      "flags": 0,
+      "text": "Ranting ini bekas digigiti sesuatu...\nEnggak ada yang bakal segar gara-gara ini."
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_112_022_sys_01",
+      "flags": 0,
+      "text": "Ranting ini cukup patah dan rusak...\nKayaknya enggak bakal menyegarkan siapa pun."
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_112_023_sys_01",
+      "flags": 0,
+      "text": "Ranting ini kering dan rapuh banget...\nKayaknya bukan jenis yang bikin segar."
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_112_024_sys_01",
+      "flags": 0,
+      "text": "Ranting ini wangi manis dan segar...\nKamu menemukan Revitalizing Twig yang pas!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_112_024_sys_02",
+      "flags": 0,
+      "text": "Waktunya balik ke Fennekin yang sakit itu!"
+    },
+    {
+      "index": 27,
+      "label": "msg_2953f8c2d6b5e16e30f9ca3f7edae322",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_112_030_talk_01",
+      "flags": 4,
+      "text": "Revitalizing Twig...?{VAR:BE01}\nEnggak nyangka ada benda seperti itu! Ahli herbal\nitu hebat sekali—kamu juga hebat bisa nemu!{VAR:0114:0188}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_112_030_talk_02",
+      "flags": 0,
+      "text": "Ayo langsung kita kasih ke Fennekin.{VAR:0114:0188}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_112_030_sys_01",
+      "flags": 0,
+      "text": "Kamu memberikan Revitalizing Twig ke\nFennekin liar itu!{VAR:0114:0188}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_112_030_talk_03",
+      "flags": 0,
+      "text": "Fen! Fen!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_112_030_talk_04",
+      "flags": 0,
+      "text": "Senangnya! Sekarang dia kelihatan semangat\nbanget!{VAR:0114:0188}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_112_030_talk_05",
+      "flags": 0,
+      "text": "Kiiin!"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_112_030_talk_06",
+      "flags": 0,
+      "text": "Wah, sepertinya Fennekin ini suka sama kamu!\nGimana kalau dia ikut sama kamu saja?{VAR:0114:0188}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_112_030_talk_08",
+      "flags": 0,
+      "text": "Fenniiik!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_112_030_sys_02",
+      "flags": 0,
+      "text": "Kamu mendapatkan Fennekin!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_112_030_talk_09",
+      "flags": 0,
+      "text": "Tolong jaga Fennekin itu baik-baik, ya?{VAR:0114:0188}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_112_030_talk_10",
+      "flags": 4,
+      "text": "Kalau mau bawa Fennekin bersamamu, kosongkan\ndulu tempat di Box-mu!"
+    },
+    {
+      "index": 39,
+      "label": "msg_7f98594ca2f690f6501165a98549c354",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_112_255_talk_01",
+      "flags": 4,
+      "text": "Aku yakin Fennekin tahu betapa keras usahamu\nbuat bikin dia sembuh lagi, Nak.{VAR:0114:0188}"
+    }
+  ]
+}

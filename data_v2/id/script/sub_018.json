@@ -1,0 +1,181 @@
+{
+  "category": "script",
+  "stem": "sub_018",
+  "rel_dat_path": "ik_message/dat/English/script/sub_018.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_5bc53071c1beb83cf5464a306105c5db",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_018_001_talk_01",
+      "flags": 0,
+      "text": "Bingo! Tercium bau warga lokal Lumiose...{VAR:0114:0136}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_018_001_talk_02",
+      "flags": 4,
+      "text": "Maksudku, eh, bonjour!{VAR:BE01}\nMaaf mengganggu, Sob, tapi kamu kebetulan\npunya Slowpoke, nggak?{VAR:0114:0136}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_018_001_talk_03",
+      "flags": 0,
+      "text": "Slowpoke di kampung halamanku di Galar punya\nkepala dan ekor kuning, kayak si tampan ini.{VAR:0114:0136}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_018_001_talk_04",
+      "flags": 0,
+      "text": "Tapi kudengar di daerah lain wujudnya beda!{VAR:0114:0136}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_018_001_talk_05",
+      "flags": 4,
+      "text": "Dan untungnya lagi, kudengar Slowpoke liar\nmulai bermunculan di Lumiose akhir-akhir ini!{VAR:0114:0136}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_018_001_talk_06",
+      "flags": 4,
+      "text": "Aku di sini cuma liburan sebentar, jadi aku\npengen banget dapat Slowpoke lokal mumpung bisa!{VAR:0114:0136}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_018_001_talk_07",
+      "flags": 4,
+      "text": "Kalau kamu bawa satu, mau tukar dengan\nGalarian Slowpoke milikku?{VAR:0114:0136}"
+    },
+    {
+      "index": 8,
+      "label": "msg_5f313cfe10e3e3f580516c9c337e5113",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_018_002_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu punya Slowpoke yang bisa ditangkap\ndi Lumiose sini, tolong tukar denganku ya!{VAR:0114:0136}"
+    },
+    {
+      "index": 10,
+      "label": "msg_33333cf668a4c02af08ecbdb60589d7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_018_010_talk_01",
+      "flags": 0,
+      "text": "Mau tukar Slowpoke lokal milikmu dengan\nGalarian Slowpoke milikku?{VAR:0114:0136}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_018_010_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_018_010_select_02",
+      "flags": 4,
+      "text": "Jangan dulu deh"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_018_010_talk_13",
+      "flags": 0,
+      "text": "Mantap! Langsung kita mulai, deh.{VAR:0114:0136}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_018_010_talk_02",
+      "flags": 0,
+      "text": "Galarian Slowpoke lumayan langka di sini,\nlho. Sekadar info aja.{VAR:0114:0136}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_018_010_talk_14",
+      "flags": 4,
+      "text": "Aku mencari Slowpoke yang nggak ada di Galar.\nJangan bikin aku kecewa, ya!{VAR:0114:0136}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_018_010_talk_03",
+      "flags": 0,
+      "text": "Wah! Slowpoke ini BAUNYA aja beda sama\nSlowpoke dari kampung halamanku!{VAR:0114:0136}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_018_010_talk_04",
+      "flags": 4,
+      "text": "Dan—astaga—lihat ukurannya! Emang wajar\nSlowpoke bisa segede ini?!{VAR:0114:0136}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_018_010_talk_05",
+      "flags": 4,
+      "text": "Kukira cuma tampilannya yang beda, tapi badan\nbongsornya ini benar-benar di luar dugaan!{VAR:0114:0136}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_018_010_talk_06",
+      "flags": 0,
+      "text": "Poooke?"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_018_010_talk_07",
+      "flags": 4,
+      "text": "Oh, tapi wajah Slowpoke-nya tetap sama.\nAda hal yang nggak pernah berubah, ya?{VAR:0114:0136}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_018_010_talk_08",
+      "flags": 0,
+      "text": "Makasih sudah menukar Slowpoke spesial ini.\nAku langsung jatuh hati banget!{VAR:0114:0136}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_018_010_talk_09",
+      "flags": 4,
+      "text": "Katanya dia bakal makin beda dari versi\nGalar kalau berevolusi jadi Slowbro...{VAR:0114:0136}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_018_010_talk_10",
+      "flags": 0,
+      "text": "Soalnya Galarian Slowbro itu tipe Poison, jadi—{VAR:0114:0136}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_018_010_talk_11",
+      "flags": 4,
+      "text": "Ups! Mending kubiarkan kamu cari tahu sendiri\naja deh. Biar nggak kena spoiler!{VAR:0114:0136}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_018_010_talk_12",
+      "flags": 0,
+      "text": "Jaga Galarian Slowpoke milikku baik-baik, ya!{VAR:0114:0136}"
+    },
+    {
+      "index": 27,
+      "label": "msg_4427699dd0b977ce761f02e49edd4e58",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_018_255_talk_01",
+      "flags": 0,
+      "text": "Makasih buat Slowpoke kerennya. Jaga Galarian\nSlowpoke milikku baik-baik, ya!{VAR:0114:0136}"
+    }
+  ]
+}

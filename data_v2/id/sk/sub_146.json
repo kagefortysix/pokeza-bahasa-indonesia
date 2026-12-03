@@ -1,0 +1,121 @@
+{
+  "category": "sk",
+  "stem": "sub_146",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_146.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_146_01_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}. Hari ini aku berdiri\ndi hadapanmu dengan permohonan mendesak.{VAR:0114:000E}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_146_01_talk_02",
+      "flags": 4,
+      "text": "Maaf, ini soal pribadi. Aku harus dapat\nPokémon tertentu untuk ultah putriku.{VAR:0114:000E}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_146_01_talk_03",
+      "flags": 0,
+      "text": "Dia pokoknya mau {VAR:FF00:0006}Mimikyu{VAR:FF00:0000}.{VAR:0114:000E}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_146_01_talk_04",
+      "flags": 4,
+      "text": "Sudah kucoba jelaskan Mimikyu nokturnal—\ndan mungkin kurang pas untuk dirawat{VAR:BE00}\nanak kecil.{VAR:0114:000E}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_146_01_talk_05",
+      "flags": 0,
+      "text": "Katanya, kalau aku tidak mendapatkannya,\ndia bakal minta ikat rambut berhargaku balik.{VAR:0114:000E}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_146_01_talk_06",
+      "flags": 0,
+      "text": "Ya, ikat rambut ini hadiah dari putriku.{VAR:BE01}\nDia membuatnya sendiri dari wol Mareep,\njadi karya seni yang menggemaskan.{VAR:0114:000E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_146_01_talk_07",
+      "flags": 4,
+      "text": "Orang-orang mengenaliku lewat benda ini.\nSudah jadi jati diriku. Tak boleh diambil!{VAR:0114:000E}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_146_01_talk_08",
+      "flags": 4,
+      "text": "Sayangnya, Mimikyu tidak ada di region\nKalos.{VAR:BE01}\nTapi mungkin di Hyperspace Lumiose...\nkamu bisa menemukannya di sana.{VAR:0114:000E}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_146_01_talk_09",
+      "flags": 4,
+      "text": "Kalau ketemu Mimikyu, tolong tangkapkan\nya, biar bisa kuberikan ke putriku.{VAR:0114:000E}"
+    },
+    {
+      "index": 9,
+      "label": "msg_4cfa6d925185bf2e8e0ca50c71aff817",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_146_10_talk_01",
+      "flags": 0,
+      "text": "Apa kamu punya Mimikyu untuk putriku?{VAR:0114:000E}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_146_10_select_01",
+      "flags": 4,
+      "text": "Aku punya satu"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_146_10_select_02",
+      "flags": 0,
+      "text": "Belum sih..."
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_146_10_talk_02",
+      "flags": 4,
+      "text": "Aku tahu seharusnya tak merepotkanmu soal\nkeluarga, tapi tolong! Aku butuh Mimikyu.{VAR:0114:000E}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_146_10_talk_03",
+      "flags": 0,
+      "text": "Aku berterima kasih seumur hidup untuk ini.{VAR:0114:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_146_10_talk_04",
+      "flags": 0,
+      "text": "Mimikyu bertipe Fairy, jadi kuat\nmelawan tipe Dragon.{VAR:0114:000E}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_146_10_talk_05",
+      "flags": 0,
+      "text": "Mungkin nanti putriku jadi Trainer hebat\ndan menantangku serta Drampa-ku...{VAR:0114:000E}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_146_10_talk_06",
+      "flags": 0,
+      "text": "Itu bakal jadi ujian sejati bagi\n“dedik-ayah-si”-ku!{VAR:0114:000E}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_146_10_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Terima kasih, {VAR:0100:0000}, atas semua\nbantuanmu, baik yang besar maupun kecil!{VAR:0114:000E}"
+    }
+  ]
+}

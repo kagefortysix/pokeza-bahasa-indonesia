@@ -1,0 +1,1525 @@
+{
+  "category": "sk",
+  "stem": "main_d_05",
+  "rel_dat_path": "ik_message/dat/English/sk/main_d_05.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_d05_0000_sys_01",
+      "flags": 0,
+      "text": "Keesokan harinya..."
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_d05_0000_sys_02",
+      "flags": 0,
+      "text": "Alarmmu berbunyi..."
+    },
+    {
+      "index": 2,
+      "label": "msg_a94fda4f9a530f38096d38bc3787384d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_d05_0010_talk_01",
+      "flags": 4,
+      "text": "Semalam aku mimpi seram banget. Mungkin\nkarena stres mikirin mood buruk Jacinthe...{VAR:0114:000C}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_d05_0010_talk_02",
+      "flags": 0,
+      "text": "Tolong deh, jangan ceritain mimpi serammu.\nCuma bikin bingung dan merinding saja.{VAR:0114:000B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_d05_0010_talk_03",
+      "flags": 4,
+      "text": "Iya, aku ngerti. Tapi kepikiran terus soalnya.\nSeram banget... dan aneh sekali.{VAR:BE01}\nBelum pernah aku mimpi seperti itu sebelumnya.\nSuara mengerikan yang nyuruh aku “menjauh”...{VAR:0114:000C}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_d05_0010_talk_20",
+      "flags": 0,
+      "text": "Pagi, Team MZ!{VAR:0114:0008}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_d05_0010_talk_21",
+      "flags": 0,
+      "text": "Toko donat yang keren! Banyak yang berubah\nsejak terakhir kali aku ke sini.{VAR:0114:0008}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_d05_0010_talk_22",
+      "flags": 4,
+      "text": "Ah! Apakah kamu Nona Emma? Pemimpin muda\ndari Looker Bureau itu?{VAR:0114:01A5}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_d05_0010_talk_23",
+      "flags": 0,
+      "text": "Benar. Dan kalian pasti Ansha dan Hoopa, ya?{VAR:0114:0008}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_d05_0010_talk_24",
+      "flags": 0,
+      "text": "Pii hyaaa."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_d05_0010_talk_25",
+      "flags": 4,
+      "text": "Kudengar survei hyperspace Team MZ lancar\nberkat kue buatan dan kekuatan kalian.{VAR:0114:0008}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_d05_0010_talk_26",
+      "flags": 4,
+      "text": "Terima kasih banyak sudah mau membantu!{VAR:0114:0008}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_d05_0010_talk_27",
+      "flags": 0,
+      "text": "A-aduh. Emm... mau mencicipi donat?{VAR:0114:01A5}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_d05_0010_talk_28",
+      "flags": 0,
+      "text": "Mrauw!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_d05_0010_talk_29",
+      "flags": 4,
+      "text": "Sepertinya itu cara Mimi bilang “enak”!{VAR:0114:0008}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_d05_0010_talk_30",
+      "flags": 0,
+      "text": "Kok ada Gulpin di sini? Ceritanya gimana?{VAR:0114:0008}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_d05_0010_talk_31",
+      "flags": 0,
+      "text": "Sepertinya dia datang dari Hyperspace Lumiose.\nKelihatannya betah di sini.{VAR:0114:000C}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_d05_0010_talk_32",
+      "flags": 4,
+      "text": "Oh, begitu. Belakangan memang banyak Pokémon\nyang datang dari Hyperspace Lumiose...{VAR:BE00}\nJadwalku jadi penuh dibuatnya, sudah pasti.{VAR:0114:0008}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_d05_0010_talk_33",
+      "flags": 0,
+      "text": "Tapi Pokémon tetaplah Pokémon, dari mana pun\nasalnya, kan?{VAR:BE01}\nAZ pasti senang melihat kalian membuat Gulpin\nmerasa betah di sini.{VAR:0114:0008}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_d05_0010_talk_34",
+      "flags": 0,
+      "text": "Tuan AZ itu orangnya seperti apa, Nona Emma?\nAku tak tahu banyak—selain umurnya yang panjang.{VAR:0114:01A5}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_d05_0010_talk_35",
+      "flags": 0,
+      "text": "Pertanyaan bagus. Dia tak mudah dijelaskan.{VAR:BE01}\nKurasa luka dan sesal selama tiga ribu tahun\nmembuatnya bertekad cegah orang lain menderita.{VAR:0114:0008}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_d05_0010_talk_36",
+      "flags": 0,
+      "text": "Dia sering di Hotel Z sini menatap Prism Tower,\nmengkhawatirkan menara itu dan seluruh kota.{VAR:0114:0008}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_d05_0010_talk_37",
+      "flags": 0,
+      "text": "Apakah Tuan AZ membangun hotel ini sendiri?{VAR:0114:01A5}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_d05_0010_talk_38",
+      "flags": 0,
+      "text": "Bukan begitu.{VAR:BE01}\nDia diberi tanah oleh petinggi sebagai tanda\nterima kasih karena menciptakan penjaga Kalos.{VAR:0114:0008}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_d05_0010_talk_39",
+      "flags": 0,
+      "text": "Saat dia pergi berkelana mencari Floette,\nkatanya dia minta beberapa orang untuk{VAR:BE00}\nmerawat sebidang tanah ini untuknya.{VAR:0114:0008}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_d05_0010_talk_40_f",
+      "flags": 4,
+      "text": "Lalu mereka membuka penginapan di sini untuk\nbantu menutup biaya perawatan tanahnya.{VAR:BE01}\nBegitu cerita AZ padaku.{VAR:0114:0006}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_d05_0010_talk_40_m",
+      "flags": 4,
+      "text": "Lalu mereka membuka penginapan di sini untuk\nbantu menutup biaya perawatan tanahnya.{VAR:BE01}\nBegitu cerita AZ padaku.{VAR:0114:0005}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_d05_0010_talk_41",
+      "flags": 0,
+      "text": "Tapi saat kami bertemu AZ, dia sudah tak bisa\nfokus mengurus hotel ini...{VAR:0114:000B}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_d05_0010_talk_42",
+      "flags": 0,
+      "text": "Soalnya dia harus mencari anak-anak muda yang\nbisa bantu hentikan masalah di menara itu.{VAR:0114:000C}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_d05_0010_talk_43",
+      "flags": 4,
+      "text": "Oh, dan begitulah Team MZ terbentuk? Aku paham.{VAR:0114:01A5}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_d05_0010_talk_44",
+      "flags": 4,
+      "text": "AZ pandai menilai orang. Dia menyatukan kalian\nsemua, dan kalian menyelamatkan Lumiose!{VAR:0114:0008}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_d05_0010_talk_45",
+      "flags": 4,
+      "text": "Aku senang jadi bagian Team MZ dan donatku\nbisa ikut menjaga keamanan kota ini!{VAR:0114:01A5}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_d05_0010_talk_46",
+      "flags": 0,
+      "text": "Senang mendengarnya, Ansha!{VAR:BE01}\nNgomong-ngomong, aku bawa sesuatu yang mungkin\nbisa berguna untuk donatmu.{VAR:0114:0008}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_d05_0010_talk_47",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini, {VAR:0100:0000}—terima\nHyperspace Berry ini!{VAR:0114:0008}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_d05_0010_talk_48",
+      "flags": 4,
+      "text": "Aku memungut cukup banyak saat menangani\nPokémon dari Hyperspace Lumiose.{VAR:0114:0008}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_d05_0010_talk_49",
+      "flags": 0,
+      "text": "Pasti kamu bisa bikin donat enak pakai ini\ndi dapur, kan, Ansha?{VAR:0114:0008}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_d05_0010_talk_50",
+      "flags": 4,
+      "text": "Sepertinya bisa!{VAR:0114:01A5}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_d05_0010_talk_51",
+      "flags": 0,
+      "text": "Teruskan kerja bagus kalian, Team MZ! Bilang ke\naku dan Mimi kalau butuh bantuan ya.{VAR:0114:0008}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_d05_0010_talk_10",
+      "flags": 4,
+      "text": "Aku siap mendukung survei kalian kapan saja.\nJangan sungkan—pesan saja donatnya!{VAR:0114:01A5}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_d05_0010_talk_11_f",
+      "flags": 0,
+      "text": "Kamu memang terbaik, Ansha.{VAR:0114:0006}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_d05_0010_talk_11_m",
+      "flags": 0,
+      "text": "Makasih, Ansha.{VAR:0114:0005}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_d05_0010_talk_12",
+      "flags": 4,
+      "text": "Senang lihat semua bersemangat, tapi ada yang\nmasih merasa gelisah juga?{VAR:BE01}\nAku belum bisa tenang sejak dengar teori\nCorbeau soal Hyperspace{VAR:BE00}\nLumiose mencerminkan pikiran bawah sadar...{VAR:0114:000B}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_d05_0010_talk_13_f",
+      "flags": 4,
+      "text": "Duh, pakai disebut segala namanya...{VAR:0114:0006}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_d05_0010_talk_13_m",
+      "flags": 4,
+      "text": "Duh, pakai disebut segala namanya...{VAR:0114:0005}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_d05_0010_talk_14",
+      "flags": 0,
+      "text": "Hah? Maksudnya apa?{VAR:0114:000B}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_d05_0010_talk_15",
+      "flags": 0,
+      "text": "Pagi!{VAR:0114:0013}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_d05_0010_talk_16",
+      "flags": 0,
+      "text": "Tuh kan, muncul juga.{VAR:0114:000C}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_d05_0010_talk_17",
+      "flags": 4,
+      "text": "Langsung ke intinya saja. Datang ke markas!{VAR:0114:0013}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_d05_0010_talk_18_f",
+      "flags": 0,
+      "text": "Waktunya kumpul lagi di kantor Corbeau.{VAR:0114:0006}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_d05_0010_talk_18_m",
+      "flags": 0,
+      "text": "Waktunya kumpul lagi di kantor Corbeau.{VAR:0114:0005}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_d05_0010_talk_19",
+      "flags": 4,
+      "text": "Kayaknya Korrina lagi latihan di luar.\nBiar kukabari dia.{VAR:0114:000B}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_d05_0010_wait_01",
+      "flags": 4,
+      "text": "Kayaknya aku kurang berguna lawan Rogue Pokémon\ndi Hyperspace Lumiose, tapi kalau ada{VAR:BE00}\nyang bisa kubantu, bilang saja ya!{VAR:0114:000C}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_d05_0010_wait_02",
+      "flags": 4,
+      "text": "Pasti kamu juga malas kan harus jalan ke\nkantor Rust Syndicate lagi.{VAR:0114:000B}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_d05_0010_wait_03",
+      "flags": 4,
+      "text": "Aku senang sekali bisa membuatkanmu donat\nlezat memakai Hyperspace Berry!{VAR:0114:01A5}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_d05_0010_wait_04",
+      "flags": 0,
+      "text": "Pii hya."
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_d05_0010_wait_05",
+      "flags": 0,
+      "text": "Kyururu. ♪"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_d05_0010_sys_01",
+      "flags": 0,
+      "text": "Cepatlah menuju tempat tujuanmu!"
+    },
+    {
+      "index": 58,
+      "label": "msg_85b9cb11506553db64a1452496a75f55",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_d05_0100_talk_01",
+      "flags": 0,
+      "text": "Suruh Corbeau keluar!{VAR:0114:000F}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_d05_0100_talk_02",
+      "flags": 0,
+      "text": "Tuan Corbeau sedang ada urusan lain.\nMohon kesabarannya.{VAR:0114:0014}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_d05_0100_talk_03",
+      "flags": 0,
+      "text": "Kalau gitu KAMU bilang ke dia jangan seret\nsi otak otot ini ke urusannya!{VAR:0114:000F}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_d05_0100_talk_04",
+      "flags": 0,
+      "text": "Tuan Corbeau dan Tuan Ivor sudah ada kesepakatan.{VAR:0114:0014}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_d05_0100_talk_05",
+      "flags": 0,
+      "text": "Iya, dan “kesepakatan” mereka bikin G-Volt\nikut terseret dalam masalah mereka!{VAR:0114:000F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_d05_0100_talk_06",
+      "flags": 0,
+      "text": "Sekarang dia malah mau kabur dan sembunyi\ndi dunia khayalannya atau entah di mana!{VAR:0114:000F}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_d05_0100_talk_07",
+      "flags": 0,
+      "text": "Yah, kami kan tidak menyuruh Gwynn melakukan\nsemuanya sendirian!{VAR:BE01}\nCorbeau meyakinkanku bahwa masalah hyperspace\nini harus ditangani serius. Jadi, kukerahkan{VAR:BE00}\nseluruh Fist of Justice untuk membantu.{VAR:0114:0011}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_d05_0100_talk_08",
+      "flags": 0,
+      "text": "Philippe, lobi itu tempat menyambut tamu.\nHarusnya kamu jaga suasana tetap tenang.{VAR:0114:0013}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_d05_0100_talk_09",
+      "flags": 0,
+      "text": "Mohon maaf sebesar-besarnya, Bos.{VAR:0114:0014}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_d05_0100_talk_10",
+      "flags": 0,
+      "text": "Hei! Dengerin!{VAR:0114:000F}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_d05_0100_talk_11",
+      "flags": 0,
+      "text": "Jangan libatin G-Volt di rencana konyolmu!{VAR:0114:000F}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_d05_0100_talk_12",
+      "flags": 0,
+      "text": "Apa pun yang sudah diputuskan Ivor dan Gwynn,\nbicarakan saja langsung dengan mereka.{VAR:0114:0013}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_d05_0100_talk_21",
+      "flags": 0,
+      "text": "Jangan datang-datang teriak ke kami.{VAR:0114:0013}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_d05_0100_talk_13",
+      "flags": 0,
+      "text": "Bos, izinkan saya berpendapat?{VAR:BE01}\nPertarungan Pokémon mungkin cara tercepat untuk\nmenyelesaikan ini agar tamu kita segera pergi.{VAR:0114:0014}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_d05_0100_talk_14",
+      "flags": 0,
+      "text": "Boleh juga.{VAR:0114:0013}"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_d05_0100_talk_15",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sini, {VAR:0100:0000}—kamu dan aku\nmelawan Ivor dan Canari.{VAR:0114:0013}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_d05_0100_talk_16",
+      "flags": 0,
+      "text": "Jangan bercanda deh!{VAR:0114:000F}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_d05_0100_talk_17",
+      "flags": 0,
+      "text": "{VAR:0100:0000} harusnya di tim-KU!{VAR:0114:000F}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_d05_0100_talk_18",
+      "flags": 4,
+      "text": "Selama aku bisa bertarung, aku senang-senang\nsaja berpasangan dengan siapa pun!{VAR:0114:0011}"
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_d05_0100_talk_19",
+      "flags": 4,
+      "text": "Ugh... Ini parah banget. PARAH BANGET!{VAR:0114:000F}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_d05_0100_talk_20",
+      "flags": 0,
+      "text": "Oke! Ayo cepat selesaikan!{VAR:0114:000F}"
+    },
+    {
+      "index": 80,
+      "label": "msg_052f16f26f0453b4fc11e3d2e33f2db1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0050}"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_d05_0100_btl_01",
+      "flags": 0,
+      "text": "Kami beneran nggak main-main lagi! Eelektross,\nayo naikkan voltasenya dengan Mega Evolution!{VAR:0114:000F}"
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_d05_0100_btl_03",
+      "flags": 0,
+      "text": "Kekuatan adalah kuasa!\nKekuatan adalah keadilan!{VAR:0114:0011}"
+    },
+    {
+      "index": 83,
+      "label": "msg_d41d8cd98f00b204e9800998ecf8427e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0053}"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_d05_0100_btl_ka_01",
+      "flags": 4,
+      "text": "Aku udah penuh energi nih—saatnya isi dayamu\ndengan Mega Evolution, Eelektross! Ayo!{VAR:0114:000F}"
+    },
+    {
+      "index": 85,
+      "label": "msg_Ev_d05_0100_btl_shi_01",
+      "flags": 0,
+      "text": "Saatnya Mega Evolve, Falinks! Keadilan PASTI\nakan menang!{VAR:0114:0011}"
+    },
+    {
+      "index": 86,
+      "label": "msg_d2b2d599a696fc96f1f569f11b094fc1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0056}"
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_d05_0110_talk_01",
+      "flags": 4,
+      "text": "Tamat sudah... Maaf, G-Volt...{VAR:0114:000F}"
+    },
+    {
+      "index": 88,
+      "label": "msg_Ev_d05_0110_talk_02",
+      "flags": 0,
+      "text": "Puas? Kalau masih ada masalah, silakan\nselesaikan sendiri di antara kalian.{VAR:0114:0013}"
+    },
+    {
+      "index": 89,
+      "label": "msg_Ev_d05_0110_talk_03",
+      "flags": 0,
+      "text": "Canari... Izinkan aku menjelaskan baik-baik.{VAR:0114:0011}"
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_d05_0110_talk_04",
+      "flags": 0,
+      "text": "Cerita Corbeau soal ancaman hyperspace\nmenginspirasiku buka kelas latihan baru{VAR:BE00}\ndari Fist of Justice.{VAR:0114:0011}"
+    },
+    {
+      "index": 91,
+      "label": "msg_Ev_d05_0110_talk_05",
+      "flags": 0,
+      "text": "Warga harus siap siaga!{VAR:BE01}\nKita tak tahu Pokémon apa lagi yang mungkin\nmuncul dari Hyperspace Lumiose nanti.{VAR:0114:0011}"
+    },
+    {
+      "index": 92,
+      "label": "msg_Ev_d05_0110_talk_06",
+      "flags": 4,
+      "text": "Karena itu, aku ingin melatih warga kota\nini agar cukup kuat hadapi bencana apa pun.{VAR:0114:0011}"
+    },
+    {
+      "index": 93,
+      "label": "msg_Ev_d05_0110_talk_07",
+      "flags": 0,
+      "text": "Siapa lagi selain Gwynn yang bisa\nkuandalkan? Dia sangat bisa dipercaya!{VAR:0114:0011}"
+    },
+    {
+      "index": 94,
+      "label": "msg_Ev_d05_0110_talk_08",
+      "flags": 0,
+      "text": "Jangan dibalik gitu dong, seolah-olah\nAKU yang jahat cuma gara-gara ngeluh!{VAR:0114:000F}"
+    },
+    {
+      "index": 95,
+      "label": "msg_Ev_d05_0110_talk_09",
+      "flags": 0,
+      "text": "Yaudah, terserah. Aku bakal bantu biar\nG-Volt nggak nanggung semuanya sendiri!{VAR:BE01}\nAku juga bakal bawa roti buatan Kakek.{VAR:0114:000F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_Ev_d05_0110_talk_10",
+      "flags": 0,
+      "text": "Setuju sekali!{VAR:0114:0011}"
+    },
+    {
+      "index": 97,
+      "label": "msg_Ev_d05_0110_talk_11",
+      "flags": 0,
+      "text": "Hore. Berkat kerja sama tim yang baru,\nkalian akur lagi.{VAR:BE01}\nSekarang sana pergi.{VAR:0114:0013}"
+    },
+    {
+      "index": 98,
+      "label": "msg_Ev_d05_0110_talk_12",
+      "flags": 0,
+      "text": "Pasti nggak bakal gini jadinya kalau\ndari awal kamu bilang mau selamatin kota.{VAR:0114:0192}"
+    },
+    {
+      "index": 99,
+      "label": "msg_Ev_d05_0110_talk_13",
+      "flags": 0,
+      "text": "Bah—lupakan saja.{VAR:0114:0013}"
+    },
+    {
+      "index": 100,
+      "label": "msg_Ev_d05_0110_talk_14",
+      "flags": 4,
+      "text": "Aku di sini bukan untuk jadi pahlawan.{VAR:0114:0013}"
+    },
+    {
+      "index": 101,
+      "label": "msg_Ev_d05_0110_talk_15",
+      "flags": 0,
+      "text": "Langsung ke intinya saja! Ini laporan\nterbaru soal Hyperspace Lumiose.{VAR:0114:0013}"
+    },
+    {
+      "index": 102,
+      "label": "msg_Ev_d05_0110_talk_22",
+      "flags": 0,
+      "text": "Kami sudah teliti data pertarunganmu\nlawan Rogue Mega Meowstic, tapi belum ada{VAR:BE00}\npetunjuk soal distorsi besar di atas menara.{VAR:0114:0013}"
+    },
+    {
+      "index": 103,
+      "label": "msg_Ev_d05_0110_talk_23",
+      "flags": 0,
+      "text": "Tetap saja, kita harus lindungi kota ini.\nJadi nggak bisa cuma duduk diam. Artinya...{VAR:0114:0013}"
+    },
+    {
+      "index": 104,
+      "label": "msg_Ev_d05_0110_talk_16_f",
+      "flags": 0,
+      "text": "Biar kutebak—waktunya kita melakukan\nsurvei putaran berikutnya?{VAR:0114:0006}"
+    },
+    {
+      "index": 105,
+      "label": "msg_Ev_d05_0110_talk_16_m",
+      "flags": 0,
+      "text": "Biar kutebak—waktunya kita melakukan\nsurvei putaran berikutnya?{VAR:0114:0005}"
+    },
+    {
+      "index": 106,
+      "label": "msg_Ev_d05_0110_talk_17",
+      "flags": 4,
+      "text": "Baguslah kamu cepat tanggap, Nak, tapi\njangan terlalu percaya diri dulu!{VAR:0114:0013}"
+    },
+    {
+      "index": 107,
+      "label": "msg_Ev_d05_0110_talk_18",
+      "flags": 0,
+      "text": "Di Hyperspace Lumiose, kamu bakal terus\nbertemu Pokémon yang makin kuat!{VAR:0114:0013}"
+    },
+    {
+      "index": 108,
+      "label": "msg_Ev_d05_0110_talk_19",
+      "flags": 4,
+      "text": "Tenang aja. Kita kan trio terkuat Lumiose!{VAR:0114:0192}"
+    },
+    {
+      "index": 109,
+      "label": "msg_Ev_d05_0110_talk_21",
+      "flags": 0,
+      "text": "Ini pasti bisa membantu risetmu,\n{VAR:0100:0000}.{VAR:0114:000E}"
+    },
+    {
+      "index": 110,
+      "label": "msg_Ev_d05_0110_talk_20",
+      "flags": 0,
+      "text": "Berangkatlah dan lindungi kota kita!{VAR:0114:0013}"
+    },
+    {
+      "index": 111,
+      "label": "msg_Ev_d05_0110_wait_01",
+      "flags": 0,
+      "text": "Sadar nggak sih, aku sering manggil kalian\nke sini, tapi ujungnya bahas hal yang sama.{VAR:0114:0013}"
+    },
+    {
+      "index": 112,
+      "label": "msg_Ev_d05_0110_wait_02",
+      "flags": 4,
+      "text": "Hal penting memang pantas diulang. Kalau\nkamu pikir sudah tahu segalanya, itu salah.{VAR:0114:0014}"
+    },
+    {
+      "index": 113,
+      "label": "msg_Ev_d05_0110_wait_03",
+      "flags": 0,
+      "text": "Menurutmu, sifatku dan Philippe itu mirip\nnggak? Kalau menurutku sih mirip.{VAR:0114:000E}"
+    },
+    {
+      "index": 114,
+      "label": "msg_ad4aab0ec9f3d0194d9095b1d68f0830",
+      "flags": 0,
+      "text": "{VAR:BDFF:0072}"
+    },
+    {
+      "index": 115,
+      "label": "msg_Ev_d05_1000_talk_01",
+      "flags": 0,
+      "text": "Kerja bagus di sana.{VAR:0114:0014}"
+    },
+    {
+      "index": 116,
+      "label": "msg_Ev_d05_1000_talk_02",
+      "flags": 0,
+      "text": "Poin yang kamu kumpulkan sudah cukup untuk\nmemajukan riset kami.{VAR:0114:0014}"
+    },
+    {
+      "index": 117,
+      "label": "msg_Ev_d05_1000_talk_03",
+      "flags": 4,
+      "text": "Lokasi distorsi hyperspace baru sudah\nkutandai di petamu.{VAR:0114:0014}"
+    },
+    {
+      "index": 118,
+      "label": "msg_Ev_d05_1000_talk_04",
+      "flags": 0,
+      "text": "Semoga berhasil.{VAR:0114:0014}"
+    },
+    {
+      "index": 119,
+      "label": "msg_Ev_d05_1000_wait_01",
+      "flags": 0,
+      "text": "Kami mengandalkan kalian!{VAR:0114:0013}"
+    },
+    {
+      "index": 120,
+      "label": "msg_Ev_d05_1000_wait_02",
+      "flags": 0,
+      "text": "Kami yakin kalian pasti bisa.{VAR:0114:0014}"
+    },
+    {
+      "index": 121,
+      "label": "msg_Ev_d05_1000_wait_03",
+      "flags": 0,
+      "text": "Tugas kalian sangat penting. Teruskan ya.{VAR:0114:000E}"
+    },
+    {
+      "index": 122,
+      "label": "msg_892a103f69bcfc9401c05d50e5df2a1d",
+      "flags": 0,
+      "text": "{VAR:BDFF:007A}"
+    },
+    {
+      "index": 123,
+      "label": "msg_Ev_d05_1100_sys_01",
+      "flags": 4,
+      "text": "Lonjakan Mega Power yang dahsyat terdeteksi\ndi dalam Hyperspace Lumiose!{VAR:BE01}\nPokémon di dalamnya pasti mau Rogue Mega Evolve!\nMau masuk dan menenangkannya?"
+    },
+    {
+      "index": 124,
+      "label": "msg_Ev_d05_1100_select_01",
+      "flags": 4,
+      "text": "Aku masuk sekarang!"
+    },
+    {
+      "index": 125,
+      "label": "msg_Ev_d05_1100_select_02",
+      "flags": 4,
+      "text": "Aku perlu bersiap dulu"
+    },
+    {
+      "index": 126,
+      "label": "msg_Ev_d05_1100_talk_02",
+      "flags": 0,
+      "text": "Bukannya kita butuh donat buat masuk ke\nHyperspace Lumiose?{VAR:0114:0192}"
+    },
+    {
+      "index": 127,
+      "label": "msg_Ev_d05_1100_talk_03",
+      "flags": 4,
+      "text": "Eh—tunggu sebentar, {VAR:0100:0000}!{VAR:BE01}\nKita harus tangkap Rogue Pokémon di sana, jadi\npastikan Box kamu masih ada ruang kosong ya!{VAR:0114:0192}"
+    },
+    {
+      "index": 128,
+      "label": "msg_Ev_d05_1100_talk_04",
+      "flags": 0,
+      "text": "Ayo selamatkan Pokémon ini dari Rogue\nMega Evolution!{VAR:0114:0192}"
+    },
+    {
+      "index": 129,
+      "label": "msg_89c435fefc5856a97d0a3969ae66788a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0081}"
+    },
+    {
+      "index": 130,
+      "label": "msg_Ev_d05_1110_talk_01",
+      "flags": 0,
+      "text": "Wah! Itu Pokémon Legendaris Heatran!\nWaspada ya—kekuatan apinya luar biasa!{VAR:0114:0192}"
+    },
+    {
+      "index": 131,
+      "label": "msg_Ev_d05_1110_talk_02_f",
+      "flags": 0,
+      "text": "Iya. Panasnya sampai bisa melelehkan\nsebagian tubuh bajanya sendiri...{VAR:0114:0006}"
+    },
+    {
+      "index": 132,
+      "label": "msg_Ev_d05_1110_talk_02_m",
+      "flags": 0,
+      "text": "Iya. Panasnya sampai bisa melelehkan\nsebagian tubuh bajanya sendiri...{VAR:0114:0005}"
+    },
+    {
+      "index": 133,
+      "label": "msg_Ev_d05_1110_talk_03",
+      "flags": 0,
+      "text": "Betul. Artinya kita harus siap menghindar\ndari serangan api yang super panas!{VAR:0114:0192}"
+    },
+    {
+      "index": 134,
+      "label": "msg_Ev_d05_1110_wait_01_f",
+      "flags": 4,
+      "text": "Seingatku Heatran itu Pokémon tipe Fire\ndan Steel. Kamu siap menghadapinya?{VAR:0114:0006}"
+    },
+    {
+      "index": 135,
+      "label": "msg_Ev_d05_1110_wait_01_m",
+      "flags": 4,
+      "text": "Seingatku Heatran itu Pokémon tipe Fire\ndan Steel. Kamu siap menghadapinya?{VAR:0114:0005}"
+    },
+    {
+      "index": 136,
+      "label": "msg_5596af9cd70fad886fd1063bda8321c1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0088}"
+    },
+    {
+      "index": 137,
+      "label": "msg_Ev_d05_1200_talk_01",
+      "flags": 0,
+      "text": "Makin dekat ke Heatran, aku makin takut\nkita ikut meleleh juga...{VAR:0114:0192}"
+    },
+    {
+      "index": 138,
+      "label": "msg_Ev_d05_1200_talk_02",
+      "flags": 0,
+      "text": "Tapi hei—menemukan Pokémon Legendaris di\nHyperspace Lumiose itu pertanda bagus!{VAR:BE01}\nArtinya impian Ansha punya harapan!{VAR:0114:0192}"
+    },
+    {
+      "index": 139,
+      "label": "msg_Ev_d05_1200_sys_03",
+      "flags": 0,
+      "text": "Konsentrasi Mega Power di sekitarmu\nmeningkat pesat!{VAR:BE01}\nPeringatan: Rogue Mega Evolution akan terjadi!"
+    },
+    {
+      "index": 140,
+      "label": "msg_Ev_d05_1200_select_01",
+      "flags": 4,
+      "text": "Aku siap mengatasinya!"
+    },
+    {
+      "index": 141,
+      "label": "msg_Ev_d05_1200_select_02",
+      "flags": 4,
+      "text": "Aku perlu bersiap dulu"
+    },
+    {
+      "index": 142,
+      "label": "msg_Ev_d05_1200_wait_01",
+      "flags": 0,
+      "text": "Bagus juga rehat sebentar. Tapi pengalaman\nkita selama ini sudah cukup membekali kita!{VAR:0114:0192}"
+    },
+    {
+      "index": 143,
+      "label": "msg_Ev_d05_1200_wait_02_f",
+      "flags": 0,
+      "text": "Pokémon seperti Heatran punya tenaga BESAR\ndi tiap serangannya. Kita harus siap.{VAR:0114:0006}"
+    },
+    {
+      "index": 144,
+      "label": "msg_Ev_d05_1200_wait_02_m",
+      "flags": 0,
+      "text": "Pokémon seperti Heatran punya tenaga BESAR\ndi tiap serangannya. Kita harus siap.{VAR:0114:0005}"
+    },
+    {
+      "index": 145,
+      "label": "msg_50cd0ff31060cb718d360748e1e3f468",
+      "flags": 0,
+      "text": "{VAR:BDFF:0091}"
+    },
+    {
+      "index": 146,
+      "label": "msg_Ev_d05_1210_talk_01",
+      "flags": 0,
+      "text": "Kamu harus menangkap Heatran yang sudah\nkamu tenangkan itu!"
+    },
+    {
+      "index": 147,
+      "label": "msg_Ev_d05_1210_talk_02",
+      "flags": 0,
+      "text": "Api Mega Heatran benar-benar punya\nkekuatan tingkat legendaris!{VAR:0114:0192}"
+    },
+    {
+      "index": 148,
+      "label": "msg_Ev_d05_1210_talk_03",
+      "flags": 0,
+      "text": "Halo-halo, trio terkuat Lumiose. Kalian\nsudah membuktikan nyali kalian lagi.{VAR:0114:0013}"
+    },
+    {
+      "index": 149,
+      "label": "msg_Ev_d05_1210_talk_04",
+      "flags": 4,
+      "text": "Aku harus lembur lagi malam ini—data\nRogue Mega Heatran ini nggak bakal kelar\nsendiri!{VAR:BE01}\nKalian bertiga istirahat saja sana.{VAR:0114:0013}"
+    },
+    {
+      "index": 150,
+      "label": "msg_Ev_d05_1210_talk_05",
+      "flags": 0,
+      "text": "Ada yang ngerasa nggak sih kalau dia\nsebenarnya cuma pengen dipuji kerja kerasnya?{VAR:0114:0192}"
+    },
+    {
+      "index": 151,
+      "label": "msg_Ev_d05_1210_talk_07",
+      "flags": 4,
+      "text": "Harus kuakui, aku lebih semangat sama\nPoké Ball raksasa daripada urusan sainsnya.{VAR:0114:0192}"
+    },
+    {
+      "index": 152,
+      "label": "msg_Ev_d05_1210_talk_08_f",
+      "flags": 0,
+      "text": "Sama, Korrina. Aku nggak sabar dapat\nmentega lagi!{VAR:0114:0006}"
+    },
+    {
+      "index": 153,
+      "label": "msg_Ev_d05_1210_talk_08_m",
+      "flags": 0,
+      "text": "Sama, Korrina. Aku nggak sabar dapat\nmentega lagi!{VAR:0114:0005}"
+    },
+    {
+      "index": 154,
+      "label": "msg_Ev_d05_1210_talk_09_f",
+      "flags": 0,
+      "text": "Kamu tahu harus apa, {VAR:0100:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 155,
+      "label": "msg_Ev_d05_1210_talk_09_m",
+      "flags": 0,
+      "text": "Kamu tahu harus apa, {VAR:0100:0000}!{VAR:0114:0005}"
+    },
+    {
+      "index": 156,
+      "label": "msg_Ev_d05_1210_wait_04",
+      "flags": 0,
+      "text": "Ayo—hantam pakai Move!{VAR:0114:0192}"
+    },
+    {
+      "index": 157,
+      "label": "msg_974b4e4f5b851d9428cf496ce039ef4f",
+      "flags": 0,
+      "text": "{VAR:BDFF:009D}"
+    },
+    {
+      "index": 158,
+      "label": "msg_Ev_d05_1250_talk_03",
+      "flags": 0,
+      "text": "Poké Ball itu berisi banyak sekali Berry!"
+    },
+    {
+      "index": 159,
+      "label": "msg_Ev_d05_1250_talk_04",
+      "flags": 4,
+      "text": "Di dalamnya juga ada sesuatu yang\nsepertinya mentega!"
+    },
+    {
+      "index": 160,
+      "label": "msg_Ev_d05_1250_talk_05",
+      "flags": 0,
+      "text": "Kamu mendapat sebungkus\n{VAR:FF00:0008}Hyperspace Butter{VAR:FF00:0000}!"
+    },
+    {
+      "index": 161,
+      "label": "msg_Ev_d05_1250_talk_01_f",
+      "flags": 0,
+      "text": "Mentega ini terlalu luar biasa untuk ukuran\ndunia kita.{VAR:BE01}\nPasti asalnya dari sini... Jadi pas banget\nkalau disebut Hyperspace Butter!{VAR:0114:0006}"
+    },
+    {
+      "index": 162,
+      "label": "msg_Ev_d05_1250_talk_01_m",
+      "flags": 0,
+      "text": "Mentega ini terlalu luar biasa untuk ukuran\ndunia kita.{VAR:BE01}\nPasti asalnya dari sini... Jadi pas banget\nkalau disebut Hyperspace Butter!{VAR:0114:0005}"
+    },
+    {
+      "index": 163,
+      "label": "msg_Ev_d05_1250_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ayo, {VAR:0100:0000} dan\n{VAR:018B:0001}! Ayo kita lapor kembali!{VAR:0114:0192}"
+    },
+    {
+      "index": 164,
+      "label": "msg_409516939abb1a711b4ce12abe51fcff",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A4}"
+    },
+    {
+      "index": 165,
+      "label": "msg_Ev_d05_1300_talk_26",
+      "flags": 0,
+      "text": "Hei, Ansha! Kami bawa mentega yang enak\nbanget sampai bikin geleng-geleng!{VAR:0114:0192}"
+    },
+    {
+      "index": 166,
+      "label": "msg_Ev_d05_1300_talk_27_f",
+      "flags": 0,
+      "text": "Tunjukkan barangnya, {VAR:0100:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 167,
+      "label": "msg_Ev_d05_1300_talk_27_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ayo, {VAR:0100:0000}—tunjukkan\npadanya!{VAR:0114:0005}"
+    },
+    {
+      "index": 168,
+      "label": "msg_Ev_d05_1300_talk_29",
+      "flags": 0,
+      "text": "Kamu menunjukkan Hyperspace Butter\nkepada Ansha!"
+    },
+    {
+      "index": 169,
+      "label": "msg_Ev_d05_1300_talk_30",
+      "flags": 0,
+      "text": "Astaga! Sekali lihat saja aku sudah tahu.{VAR:BE01}\nMentega ini benar-benar luar biasa.\nBerkah dari hyperspace sungguh menakjubkan!{VAR:0114:01A5}"
+    },
+    {
+      "index": 170,
+      "label": "msg_Ev_d05_1300_talk_32",
+      "flags": 0,
+      "text": "Donat yang kubuat nanti pasti sepadan\ndengan setiap tetes kerja keras kalian.{VAR:0114:01A5}"
+    },
+    {
+      "index": 171,
+      "label": "msg_Ev_d05_1300_talk_34",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Apa malam ini waktunya,\n{VAR:018B:0001}? Boleh kita siapkan makan\nmalam yang sudah kita bahas itu?{VAR:0114:01A5}"
+    },
+    {
+      "index": 172,
+      "label": "msg_Ev_d05_1300_talk_33_f",
+      "flags": 0,
+      "text": "Iya! Aku mulai siapkan sekarang.{VAR:0114:0006}"
+    },
+    {
+      "index": 173,
+      "label": "msg_Ev_d05_1300_talk_33_m",
+      "flags": 0,
+      "text": "Sip! Aku langsung mulai siapkan.{VAR:0114:0005}"
+    },
+    {
+      "index": 174,
+      "label": "msg_Ev_d05_1300_talk_01_f",
+      "flags": 4,
+      "text": "Hidangan spesial hari ini dibuat khusus\nuntukmu, Naveen!{VAR:0114:0006}"
+    },
+    {
+      "index": 175,
+      "label": "msg_Ev_d05_1300_talk_01_m",
+      "flags": 4,
+      "text": "Hidangan spesial hari ini dibuat khusus\nuntukmu, Naveen!{VAR:0114:0005}"
+    },
+    {
+      "index": 176,
+      "label": "msg_Ev_d05_1300_talk_02_f",
+      "flags": 0,
+      "text": "Lihatlah kari croissant donat spesial\nkami—puncak impianku dan Ansha!{VAR:0114:0006}"
+    },
+    {
+      "index": 177,
+      "label": "msg_Ev_d05_1300_talk_02_m",
+      "flags": 0,
+      "text": "Lihatlah kari croissant donat spesial\nkami—puncak impianku dan Ansha!{VAR:0114:0005}"
+    },
+    {
+      "index": 178,
+      "label": "msg_Ev_d05_1300_talk_03",
+      "flags": 0,
+      "text": "...Begini, aku mengakui kalau donat\nbuatan Ansha itu sebuah karya seni.{VAR:0114:000B}"
+    },
+    {
+      "index": 179,
+      "label": "msg_Ev_d05_1300_talk_04",
+      "flags": 0,
+      "text": "Tapi menggabungkan dua makanan enak tak\nselalu jadi mahakarya. Kalian pasti tahu.{VAR:0114:000B}"
+    },
+    {
+      "index": 180,
+      "label": "msg_Ev_d05_1300_talk_05",
+      "flags": 4,
+      "text": "Lihat saja bentuknya! Ini kekacauan kuliner!{VAR:0114:000B}"
+    },
+    {
+      "index": 181,
+      "label": "msg_Ev_d05_1300_talk_06",
+      "flags": 0,
+      "text": "Jangan khawatir!{VAR:0114:01A5}"
+    },
+    {
+      "index": 182,
+      "label": "msg_Ev_d05_1300_talk_07",
+      "flags": 4,
+      "text": "Aku buat donat ini khusus untuk melengkapi\nkari croissant spesial buatan {VAR:018B:0001}.{VAR:0114:01A5}"
+    },
+    {
+      "index": 183,
+      "label": "msg_Ev_d05_1300_talk_08",
+      "flags": 0,
+      "text": "Koki Ansha, kamu beraksi lagi!{VAR:0114:000C}"
+    },
+    {
+      "index": 184,
+      "label": "msg_Ev_d05_1300_talk_09",
+      "flags": 4,
+      "text": "Makan bisa memulihkan energi kita yang\nhabis saat melawan Rogue Pokémon!{VAR:0114:0192}"
+    },
+    {
+      "index": 185,
+      "label": "msg_Ev_d05_1300_talk_10",
+      "flags": 0,
+      "text": "Aku kan tidak ikut bertarung di sana.{VAR:0114:000B}"
+    },
+    {
+      "index": 186,
+      "label": "msg_Ev_d05_1300_talk_11_f",
+      "flags": 0,
+      "text": "Ayolah, Naveen, cicipi dulu!{VAR:BE01}\nKamu bisa mulai dari menggigit donatnya,\nlalu lanjut makan karinya.{VAR:0114:0006}"
+    },
+    {
+      "index": 187,
+      "label": "msg_Ev_d05_1300_talk_11_m",
+      "flags": 0,
+      "text": "Ayolah, Naveen, cicipi dulu!{VAR:BE01}\nKamu bisa mulai dari menggigit donatnya,\nlalu lanjut makan karinya.{VAR:0114:0005}"
+    },
+    {
+      "index": 188,
+      "label": "msg_Ev_d05_1300_talk_12",
+      "flags": 0,
+      "text": "Baiklah. Tidak pantas rasanya kalau\njerih payah Ansha disia-siakan.{VAR:0114:000B}"
+    },
+    {
+      "index": 189,
+      "label": "msg_Ev_d05_1300_talk_13",
+      "flags": 4,
+      "text": "Ansha... ini nikmat sekali! Bakatmu\nmembuat donat sungguh luar biasa.{VAR:0114:000B}"
+    },
+    {
+      "index": 190,
+      "label": "msg_Ev_d05_1300_talk_14",
+      "flags": 0,
+      "text": "Wah, terima kasih! Aku sudah terbiasa\nmembuat donat kari kok.{VAR:0114:01A5}"
+    },
+    {
+      "index": 191,
+      "label": "msg_Ev_d05_1300_talk_15",
+      "flags": 0,
+      "text": "Sekarang coba donatnya bareng karinya...{VAR:0114:000B}"
+    },
+    {
+      "index": 192,
+      "label": "msg_Ev_d05_1300_talk_16",
+      "flags": 0,
+      "text": "Apa INI?!{VAR:0114:000B}"
+    },
+    {
+      "index": 193,
+      "label": "msg_Ev_d05_1300_talk_17",
+      "flags": 0,
+      "text": "Aku kehabisan kata-kata...{VAR:BE01}\nIni lezat, bahkan lebih dari itu—rasanya\nbagaikan satu alam semesta cita rasa!{VAR:0114:000B}"
+    },
+    {
+      "index": 194,
+      "label": "msg_Ev_d05_1300_talk_18",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Meski aku agak segan memuji\nmasakan {VAR:018B:0001}... aku harus\nmengakuinya.{VAR:0114:000B}"
+    },
+    {
+      "index": 195,
+      "label": "msg_Ev_d05_1300_talk_19",
+      "flags": 0,
+      "text": "Apa Diantha pernah mencicipi donat\nbuatanmu, Ansha?{VAR:0114:0192}"
+    },
+    {
+      "index": 196,
+      "label": "msg_Ev_d05_1300_talk_20",
+      "flags": 0,
+      "text": "Mamaku tersayang? Cuma pas percobaan\npertamaku dulu. Pasti kurang enak.{VAR:0114:01A5}"
+    },
+    {
+      "index": 197,
+      "label": "msg_Ev_d05_1300_talk_21",
+      "flags": 4,
+      "text": "Nggak mungkin ah, tapi aku jamin beliau\nbakal senang banget kalau coba yang ini!{VAR:0114:000C}"
+    },
+    {
+      "index": 198,
+      "label": "msg_Ev_d05_1300_talk_22",
+      "flags": 0,
+      "text": "Mungkin saja...{VAR:0114:01A5}"
+    },
+    {
+      "index": 199,
+      "label": "msg_Ev_d05_1300_talk_23_f",
+      "flags": 0,
+      "text": "Ayo, Ansha, habiskan makannya lalu kita\nke dapur lagi!{VAR:BE01}\nKita harus sempurnakan resep donat kari\nbiar mamamu bisa mencobanya!{VAR:0114:0006}"
+    },
+    {
+      "index": 200,
+      "label": "msg_Ev_d05_1300_talk_23_m",
+      "flags": 0,
+      "text": "Ayo, Ansha, habiskan makannya lalu kita\nke dapur lagi!{VAR:BE01}\nKita harus sempurnakan resep donat kari\nbiar mamamu bisa mencobanya!{VAR:0114:0005}"
+    },
+    {
+      "index": 201,
+      "label": "msg_Ev_d05_1300_talk_25",
+      "flags": 4,
+      "text": "Jam segini? Sana tidur!{VAR:0114:000B}"
+    },
+    {
+      "index": 202,
+      "label": "msg_f542857c7ace173f62b19f31ced6f1ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CA}"
+    },
+    {
+      "index": 203,
+      "label": "msg_Ev_d05_1310_talk_01",
+      "flags": 0,
+      "text": "MEGA—!{VAR:0114:0004}"
+    },
+    {
+      "index": 204,
+      "label": "msg_Ev_d05_1310_talk_02",
+      "flags": 0,
+      "text": "Teriakan itu berasal dari kamar Lida?"
+    },
+    {
+      "index": 205,
+      "label": "msg_217930d02841d3a7a88cf5f76e2648fd",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CD}"
+    },
+    {
+      "index": 206,
+      "label": "msg_Ev_d05_1400_talk_01",
+      "flags": 0,
+      "text": "Itu tadi Lida, kan?{VAR:0114:0192}"
+    },
+    {
+      "index": 207,
+      "label": "msg_Ev_d05_1400_talk_02",
+      "flags": 4,
+      "text": "Kayaknya iya.{VAR:0114:000B}"
+    },
+    {
+      "index": 208,
+      "label": "msg_Ev_d05_1400_talk_03_f",
+      "flags": 0,
+      "text": "Kenapa dia teriak-teriak tengah malam?{VAR:0114:0006}"
+    },
+    {
+      "index": 209,
+      "label": "msg_Ev_d05_1400_talk_03_m",
+      "flags": 0,
+      "text": "Dia ngapain sih? Ini kan tengah malam...{VAR:0114:0005}"
+    },
+    {
+      "index": 210,
+      "label": "msg_Ev_d05_1400_talk_04",
+      "flags": 0,
+      "text": "Sebaiknya kita cek keadaannya.{VAR:0114:0192}"
+    },
+    {
+      "index": 211,
+      "label": "msg_Ev_d05_1400_talk_05",
+      "flags": 0,
+      "text": "Lida, kami masuk ya!{VAR:0114:0192}"
+    },
+    {
+      "index": 212,
+      "label": "msg_Ev_d05_1400_talk_06",
+      "flags": 0,
+      "text": "Kita harus cek keadaan Lida!{VAR:0114:0192}"
+    },
+    {
+      "index": 213,
+      "label": "msg_Ev_d05_1400_wait_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Bisa tolong buka pintunya,\n{VAR:0100:0000}?{VAR:0114:0192}"
+    },
+    {
+      "index": 214,
+      "label": "msg_Ev_d05_1400_wait_02_f",
+      "flags": 0,
+      "text": "Dia pasti lagi mengigau.{VAR:0114:0006}"
+    },
+    {
+      "index": 215,
+      "label": "msg_Ev_d05_1400_wait_02_m",
+      "flags": 0,
+      "text": "Dia tadi teriak keras banget...\nSemoga nggak terjadi apa-apa.{VAR:0114:0005}"
+    },
+    {
+      "index": 216,
+      "label": "msg_Ev_d05_1400_wait_03",
+      "flags": 4,
+      "text": "Memang kita dengar dia teriak, tapi apa\nnggak apa-apa langsung masuk kamarnya?{VAR:0114:000B}"
+    },
+    {
+      "index": 217,
+      "label": "msg_5673ea5c8317333d54934365b1c0a4c4",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D9}"
+    },
+    {
+      "index": 218,
+      "label": "msg_Ev_d05_1500_talk_01",
+      "flags": 0,
+      "text": "Saw you! Saw you!{VAR:0114:000C}"
+    },
+    {
+      "index": 219,
+      "label": "msg_Ev_d05_1500_talk_02_f",
+      "flags": 0,
+      "text": "Lihat siapa? Dia ngomong apa sih?{VAR:0114:0006}"
+    },
+    {
+      "index": 220,
+      "label": "msg_Ev_d05_1500_talk_02_m",
+      "flags": 0,
+      "text": "Lihat siapa? Dia ngomong apa sih?{VAR:0114:0005}"
+    },
+    {
+      "index": 221,
+      "label": "msg_Ev_d05_1500_talk_03",
+      "flags": 0,
+      "text": "Cepat, kita harus cek keadaannya!{VAR:0114:0192}"
+    },
+    {
+      "index": 222,
+      "label": "msg_9bb0ee40d0d03e523e5cf639383dce6a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DE}"
+    },
+    {
+      "index": 223,
+      "label": "msg_Ev_d05_1510_talk_01",
+      "flags": 0,
+      "text": "Saw you! Saw you! Jangan... Mega Evolve...{VAR:0114:000C}"
+    },
+    {
+      "index": 224,
+      "label": "msg_Ev_d05_1510_talk_02_f",
+      "flags": 4,
+      "text": "Apa dia... lagi menari sambil tidur?{VAR:0114:0006}"
+    },
+    {
+      "index": 225,
+      "label": "msg_Ev_d05_1510_talk_02_m",
+      "flags": 4,
+      "text": "Apa dia... lagi menari sambil tidur?{VAR:0114:0005}"
+    },
+    {
+      "index": 226,
+      "label": "msg_Ev_d05_1510_talk_03",
+      "flags": 0,
+      "text": "Sebaiknya kita bangunin dia.{VAR:0114:0192}"
+    },
+    {
+      "index": 227,
+      "label": "msg_Ev_d05_1510_talk_04",
+      "flags": 0,
+      "text": "Mega bangun!{VAR:0114:0192}"
+    },
+    {
+      "index": 228,
+      "label": "msg_Ev_d05_1510_talk_05",
+      "flags": 0,
+      "text": "Ha—?!{VAR:BE01}\nKalian semua ngapain di sini?!{VAR:0114:000C}"
+    },
+    {
+      "index": 229,
+      "label": "msg_Ev_d05_1510_talk_06",
+      "flags": 0,
+      "text": "Kami dengar kamu teriak.{VAR:0114:000B}"
+    },
+    {
+      "index": 230,
+      "label": "msg_Ev_d05_1510_talk_07",
+      "flags": 0,
+      "text": "Apa? Aku ngapain?{VAR:0114:000C}"
+    },
+    {
+      "index": 231,
+      "label": "msg_Ev_d05_1510_talk_19",
+      "flags": 4,
+      "text": "Aku pasti lagi mimpi...{VAR:0114:000C}"
+    },
+    {
+      "index": 232,
+      "label": "msg_Ev_d05_1510_select_01",
+      "flags": 0,
+      "text": "Mimpi seperti apa?"
+    },
+    {
+      "index": 233,
+      "label": "msg_Ev_d05_1510_select_02",
+      "flags": 0,
+      "text": "Kamu menari sambil tidur..."
+    },
+    {
+      "index": 234,
+      "label": "msg_Ev_d05_1510_talk_08",
+      "flags": 4,
+      "text": "Kayaknya aku mimpi lagi ikut audisi\nmenari.{VAR:0114:000C}"
+    },
+    {
+      "index": 235,
+      "label": "msg_Ev_d05_1510_talk_09",
+      "flags": 0,
+      "text": "Iya... tapi aneh deh. Aku jadi mungil,\nkayak masih anak kecil seumuran Ansha gitu.{VAR:BE01}\nAku coba pamerin gerakan sama Starmie,\ntapi semuanya serba salah.{VAR:BE01}\nLalu Starmie Mega Evolve, dan jurinya\nbilang Mega Evolution dilarang!{VAR:0114:000C}"
+    },
+    {
+      "index": 236,
+      "label": "msg_Ev_d05_1510_talk_10",
+      "flags": 0,
+      "text": "Jadi aku panik nyoba bikin Starmie batalin\nMega Evolution-nya...{VAR:0114:000C}"
+    },
+    {
+      "index": 237,
+      "label": "msg_Ev_d05_1510_talk_11",
+      "flags": 0,
+      "text": "Ngomong-ngomong soal itu, aku jadi mikir...{VAR:BE01}\nKalau Pokémon Mega Evolve di luar\npertarungan, gimana cara balikinnya ya?{VAR:0114:000B}"
+    },
+    {
+      "index": 238,
+      "label": "msg_Ev_d05_1510_talk_12",
+      "flags": 4,
+      "text": "Aku nggak tahu sih, tapi yang bikin\npenasaran: kok Starmie ikut menari sama kamu?{VAR:0114:0192}"
+    },
+    {
+      "index": 239,
+      "label": "msg_Ev_d05_1510_talk_13",
+      "flags": 0,
+      "text": "Jujur aja, aku nggak tahu! Mungkin kami\nsudah sehati banget kali ya?{VAR:BE01}\nKami sudah bareng sejak aku masih kecil di\nHoenn soalnya.{VAR:0114:000C}"
+    },
+    {
+      "index": 240,
+      "label": "msg_Ev_d05_1510_talk_14_f",
+      "flags": 0,
+      "text": "Mimpi memang suka aneh-aneh ya...{VAR:BE01}\nOh iya, kamu mimpi ketemu seseorang ya?\nTadi kamu terus bilang “saw you”, “saw you”...{VAR:0114:0006}"
+    },
+    {
+      "index": 241,
+      "label": "msg_Ev_d05_1510_talk_14_m",
+      "flags": 0,
+      "text": "Mimpi memang suka aneh-aneh ya...{VAR:BE01}\nOh iya, kamu mimpi ketemu seseorang ya?\nTadi kamu terus bilang “saw you”, “saw you”...{VAR:0114:0005}"
+    },
+    {
+      "index": 242,
+      "label": "msg_Ev_d05_1510_talk_15",
+      "flags": 4,
+      "text": "Oh! Ya ampun... Aku sempat lupa banget,\ntapi waktu masih kecil—pas Starmie masih jadi{VAR:BE00}\nStaryu—aku nggak pernah bisa ucapin namanya.{VAR:BE01}\nJadinya selalu kedengaran kayak “Saw-yu.”\nKayaknya aku balik ke masa kecil gitu ya?{VAR:0114:000C}"
+    },
+    {
+      "index": 243,
+      "label": "msg_Ev_d05_1510_talk_16_f",
+      "flags": 4,
+      "text": "Ahhh, masuk akal sih. Sedikit.{VAR:BE01}\nKeren juga kamu penari berdedikasi sampai\nbisa nari sambil tidur. Tapi usahakan jangan{VAR:BE00}\nterlalu berisik ya, oke?{VAR:0114:0006}"
+    },
+    {
+      "index": 244,
+      "label": "msg_Ev_d05_1510_talk_16_m",
+      "flags": 4,
+      "text": "Ahhh, masuk akal sih. Sedikit.{VAR:BE01}\nKeren juga kamu penari berdedikasi sampai\nbisa nari sambil tidur. Tapi usahakan jangan{VAR:BE00}\nterlalu berisik ya, oke?{VAR:0114:0005}"
+    },
+    {
+      "index": 245,
+      "label": "msg_Ev_d05_1510_talk_17",
+      "flags": 0,
+      "text": "Maaf bikin kaget! Dan makasih sudah\nngecek keadaanku.{VAR:0114:000C}"
+    },
+    {
+      "index": 246,
+      "label": "msg_Ev_d05_1510_talk_18",
+      "flags": 4,
+      "text": "Nggak masalah. Ayo kita coba tidur lagi.{VAR:0114:000B}"
+    },
+    {
+      "index": 247,
+      "label": "msg_8c613622bfb55d792349e7e350571aba",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F7}"
+    },
+    {
+      "index": 248,
+      "label": "msg_Ev_d05_1520_talk_01",
+      "flags": 0,
+      "text": "j a n g a n . . .   m e n d e k a t . . .{VAR:0114:0004}"
+    },
+    {
+      "index": 249,
+      "label": "msg_Ev_d05_1520_talk_02",
+      "flags": 0,
+      "text": "b e . . . b e r h e n t i . . .{VAR:0114:0004}"
+    },
+    {
+      "index": 250,
+      "label": "msg_Ev_d05_1520_talk_03",
+      "flags": 0,
+      "text": "s a k i t . . .{VAR:0114:0004}"
+    },
+    {
+      "index": 251,
+      "label": "msg_Ev_d05_1520_talk_04",
+      "flags": 4,
+      "text": "i n i . . .   s a k i t   b a n g e t . . .{VAR:0114:0004}"
+    },
+    {
+      "index": 252,
+      "label": "msg_Ev_d05_1520_talk_05",
+      "flags": 0,
+      "text": "t . . . t o . . . t o . . . l o n g . . .{VAR:0114:0004}"
+    }
+  ]
+}

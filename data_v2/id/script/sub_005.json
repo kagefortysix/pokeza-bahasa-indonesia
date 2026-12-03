@@ -1,0 +1,139 @@
+{
+  "category": "script",
+  "stem": "sub_005",
+  "rel_dat_path": "ik_message/dat/English/script/sub_005.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_542dfa2ea1564842f9f280c1024dc05a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_005_001_talk_01",
+      "flags": 0,
+      "text": "Coba beri tahu—tipe Pokémon apa yang paling\nberhasil memikat hatimu?{VAR:0114:0129}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_005_001_talk_02",
+      "flags": 0,
+      "text": "Bagiku sih jelas tipe Fairy—tak diragukan lagi!{VAR:0114:0129}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_005_001_talk_03",
+      "flags": 0,
+      "text": "Lihat furisode yang kupakai ini? Ini dirancang\noleh Trainer terkenal spesialis tipe Fairy.{VAR:0114:0129}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_005_001_talk_04",
+      "flags": 0,
+      "text": "Ternyata kami punya selera yang sama soal\nPokémon DAN fesyen!{VAR:0114:0129}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_005_001_talk_05",
+      "flags": 4,
+      "text": "Ngomong-ngomong, aku punya ide... Ayo bertarung\ndengan masing-masing memakai Pokémon favorit!{VAR:0114:0129}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_005_001_talk_06",
+      "flags": 4,
+      "text": "Kalau kamu mau menguji Pokémon atau tipe\nfavoritmu melawanku, temui aku lagi ya!{VAR:0114:0129}"
+    },
+    {
+      "index": 7,
+      "label": "msg_f2b0f5ccdbf02bfd062f7f518108126d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_005_010_talk_01",
+      "flags": 4,
+      "text": "Aku penggemar berat tipe Fairy! Mau coba\nmelawan tim tipe Fairy-ku yang menawan ini?{VAR:0114:0129}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_005_010_select_01",
+      "flags": 0,
+      "text": "Tentu, ayo kita bertarung!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_005_010_select_02",
+      "flags": 0,
+      "text": "Tunggu, aku bersiap dulu..."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_005_010_talk_02",
+      "flags": 0,
+      "text": "Coba deh buat tim dengan satu tipe favoritmu!\nAtau tim yang beragam juga oke kok!{VAR:0114:0129}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_005_010_talk_03",
+      "flags": 0,
+      "text": "Kalau begitu, ayo kita mulai!{VAR:0114:0129}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_005_010_talk_04",
+      "flags": 0,
+      "text": "Move dari tipe tertentu sama sekali tak mempan\npada Pokémon tipe Fairy kesayanganku.{VAR:BE01}\nKira-kira kamu tahu tipe apa itu?{VAR:0114:0129}"
+    },
+    {
+      "index": 14,
+      "label": "msg_b751343a5b6f3ea64148ac659958e2aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_005_020_talk_01",
+      "flags": 4,
+      "text": "Ahhh... Bukan hasil yang kuharapkan.{VAR:0114:0129}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_005_020_talk_02",
+      "flags": 0,
+      "text": "Tapi tetap saja, tipe Fairy hebat banget, kan?{VAR:BE01}\nSoalnya, Move tipe Dragon sama sekali\ntak mempan pada mereka!{VAR:0114:0129}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_005_020_talk_03",
+      "flags": 0,
+      "text": "Walau aku sadar betul kalau tipe Fairy\njuga punya kelemahan sih...{VAR:0114:0129}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_005_020_talk_04",
+      "flags": 4,
+      "text": "Dan kalau fokus ke satu tipe saja,\nseluruh timmu jadi punya kelemahan yang sama.{VAR:0114:0129}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_005_020_talk_05",
+      "flags": 0,
+      "text": "Tapi tak masalah! Aku akan terus bertarung\ndengan tim tipe Fairy-ku. Aku kan fans beratnya!{VAR:0114:0129}"
+    },
+    {
+      "index": 20,
+      "label": "msg_451dc18f7459117fa7c8d2244382d3ef",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_005_255_talk_01",
+      "flags": 4,
+      "text": "Aku tetap setia pada tipe Fairy meski timku\njadi gampang di-counter.{VAR:BE01}\nItulah artinya mencintai suatu tipe Pokémon\ndengan sepenuh hati!{VAR:0114:0129}"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "category": "script",
+  "stem": "sub_099",
+  "rel_dat_path": "ik_message/dat/English/script/sub_099.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_fe97ab5eda4f138e1bc1a39ee259f124",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_099_001_sys_02",
+      "flags": 0,
+      "text": "Kamu merasakan sesuatu di dekat sini..."
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_099_001_talk_01",
+      "flags": 0,
+      "text": "Fwah..."
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_099_001_talk_02",
+      "flags": 0,
+      "text": "Fwooo..."
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_099_001_sys_01",
+      "flags": 4,
+      "text": "Sepertinya Froslass liar itu mau menuntunmu\nke suatu tempat... Coba ikuti dia."
+    },
+    {
+      "index": 5,
+      "label": "msg_6580ad6a8cd9be624bff924a74c187d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_099_010_talk_01",
+      "flags": 0,
+      "text": "Fwooo..."
+    },
+    {
+      "index": 7,
+      "label": "msg_f145995fb3bd4e660edf2bb91ab18ede",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_099_020_talk_01",
+      "flags": 0,
+      "text": "Fwooo..."
+    },
+    {
+      "index": 9,
+      "label": "msg_4e213b585dd0c1ecd8a9a1cfa1db87a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_099_030_talk_01",
+      "flags": 0,
+      "text": "Fwah..."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_099_030_talk_02",
+      "flags": 0,
+      "text": "Fwooo..."
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_099_030_sys_01",
+      "flags": 0,
+      "text": "Kamu menemukan Dawn Stone di tanah tempat\nFroslass tadi berada!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_099_030_sys_02",
+      "flags": 0,
+      "text": "Kamu tak merasakan Froslass lagi. Dia sudah\nmenghilang tanpa jejak..."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "category": "script",
+  "stem": "sub_020",
+  "rel_dat_path": "ik_message/dat/English/script/sub_020.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_7a20736e4cd8761380118a6194603f42",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_020_001_talk_01",
+      "flags": 0,
+      "text": "Lumiose City penuh sekali dengan Pokémon!\nIndah sekali, ya kan?{VAR:0114:0139}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_020_001_talk_02",
+      "flags": 4,
+      "text": "Setelah dengar orang sini hidup harmonis bareng\nPokémon, aku langsung mampir melihat sendiri.{VAR:BE00}\nDan aku senang banget bisa ke sini!{VAR:0114:0139}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_020_001_talk_03",
+      "flags": 0,
+      "text": "Tapi kalau soal akrab dengan Pokémon, aku\njuga tidak kalah dari kota ini, lho!{VAR:0114:0139}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_020_001_talk_04",
+      "flags": 0,
+      "text": "Lihat dua si imut ini? Mereka masih Cleffa\ndan Buneary saat aku baru jadi Trainer-nya.{VAR:0114:0139}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_020_001_talk_05",
+      "flags": 0,
+      "text": "Kami terus bertualang bersama sejak saat itu—\nhingga akhirnya mereka bisa berevolusi jadi{VAR:BE00}\nClefairy dan Lopunny!{VAR:0114:0139}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_020_001_talk_06",
+      "flags": 0,
+      "text": "Soalnya, Pokémon ini takkan berevolusi kalau\nbelum benar-benar akrab sama Trainer-nya!{VAR:0114:0139}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_020_001_talk_07",
+      "flags": 4,
+      "text": "Ah! Aku punya ide: Gimana kalau kita\nbertarung saja?{VAR:BE01}\nDengan begitu, aku bisa tunjukkan seberapa\nakrabnya aku dan Pokémon kesayanganku!{VAR:0114:0139}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_020_001_talk_08",
+      "flags": 0,
+      "text": "Kasih tahu aku kalau kamu lagi mau\nbertarung, oke?{VAR:0114:0139}"
+    },
+    {
+      "index": 9,
+      "label": "msg_1655de511c2b473541127ff571353209",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_020_010_talk_01",
+      "flags": 0,
+      "text": "Jadi, mau bertarung? Clefairy dan Lopunny\nsemangat mau pamer kedekatan kami, nih!{VAR:0114:0139}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_020_010_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_020_010_select_02",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_020_010_talk_02",
+      "flags": 4,
+      "text": "Yah, kurang seru ah!{VAR:0114:0139}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_020_010_talk_03",
+      "flags": 0,
+      "text": "Sip! Kita bertarung dengan santai dan akrab, ya!{VAR:0114:0139}"
+    },
+    {
+      "index": 15,
+      "label": "msg_eafa90f588a9f5fe47b390c05a91bce0",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_020_020_talk_01",
+      "flags": 0,
+      "text": "Aduh, ternyata kami kalah!{VAR:0114:0139}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_020_020_talk_02",
+      "flags": 0,
+      "text": "Kamu dan Pokémon-mu kompak banget seperti\ntim yang sempurna!{VAR:0114:0139}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_020_020_talk_03",
+      "flags": 0,
+      "text": "Kayaknya kamu sama akrabnya dengan Pokémon-mu\nseperti aku dengan milikku!{VAR:0114:0139}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_020_020_talk_04",
+      "flags": 4,
+      "text": "Oh, ngomong-ngomong soal Pokémon-ku...{VAR:0114:0139}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_020_020_talk_05",
+      "flags": 0,
+      "text": "dua si imutku pasti lagi sedih banget\nhabis kalah dari kamu.{VAR:0114:0139}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_020_020_talk_06",
+      "flags": 0,
+      "text": "Tapi bersantai sejenak di kafe ini pasti\nbisa bikin mereka ceria lagi sebentar lagi!{VAR:0114:0139}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_020_020_talk_07",
+      "flags": 0,
+      "text": "Kamu tahu itu hal yang bagus, kan?{VAR:0114:0139}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_020_020_talk_08",
+      "flags": 0,
+      "text": "Nongkrong di kafe bareng Pokémon bisa\nmempererat ikatan dan membuat kalian akrab!{VAR:0114:0139}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_020_020_talk_09",
+      "flags": 0,
+      "text": "Jangan lupa coba juga bareng Pokémon\nkesayanganmu sendiri, ya!{VAR:0114:0139}"
+    },
+    {
+      "index": 25,
+      "label": "msg_9f6a9ddc1ed095de7e5ccd446737c63e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_020_255_talk_01",
+      "flags": 0,
+      "text": "Tak ada yang lebih jago santai di kafe selain\naku dan si imutku. Kami sahabat sejati!{VAR:0114:0139}"
+    }
+  ]
+}

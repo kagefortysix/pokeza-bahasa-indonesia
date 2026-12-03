@@ -1,0 +1,19 @@
+{
+  "category": "script",
+  "stem": "stopper",
+  "rel_dat_path": "ik_message/dat/English/script/stopper.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "stopper_general_01",
+      "flags": 0,
+      "text": "Jangan sekarang—kamu bisa lewat sini nanti!"
+    },
+    {
+      "index": 1,
+      "label": "stopper_holovator_01",
+      "flags": 0,
+      "text": "Holovator ini belum bisa dipakai sekarang!"
+    }
+  ]
+}

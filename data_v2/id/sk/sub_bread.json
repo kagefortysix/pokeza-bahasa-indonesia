@@ -1,0 +1,79 @@
+{
+  "category": "sk",
+  "stem": "sub_bread",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_bread.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_bread_talk_01",
+      "flags": 0,
+      "text": "Nah, itu dia kamu, Nak! Buru-buru ke sini\nbuat beli Canari Bread, ya?{VAR:0114:0010}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_bread_talk_02",
+      "flags": 0,
+      "text": "Bukan cuma mirip wajah cucuku—ini roti\npaling top sedunia. Grisham aja suka!{VAR:BE01}\nLezat, imut... Sungguh lezimut!{VAR:0114:0010}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_bread_talk_03",
+      "flags": 0,
+      "text": "Tapi ada syaratnya—cuma boleh beli satu\nper hari ya!{VAR:0114:0010}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_bread_talk_04",
+      "flags": 0,
+      "text": "Ayo beli Canari Bread yang super mantap!\nLezat, imut... Sungguh lezimut!{VAR:0114:0010}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_bread_talk_05",
+      "flags": 0,
+      "text": "Saking lezimutnya, hampir sayang dimakan!\nCuma {SYM:E300}1,300 per buah. Mau?{VAR:0114:0010}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_bread_select_01",
+      "flags": 4,
+      "text": "Beli satu!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_bread_select_02",
+      "flags": 4,
+      "text": "Enggak dulu"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_bread_talk_06",
+      "flags": 4,
+      "text": "Terima kasih sudah belanja!{VAR:0114:0010}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_bread_talk_07",
+      "flags": 0,
+      "text": "Uangmu belum cukup, Nak!{VAR:0114:0010}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_bread_talk_08",
+      "flags": 0,
+      "text": "Kosongkan dulu ruang di Tas sebelum\nmenjejalkan roti ke sana, Nak.{VAR:0114:0010}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_bread_talk_09",
+      "flags": 0,
+      "text": "Apa?! Padahal ini lezimut banget, lho!{VAR:0114:0010}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_bread_talk_10",
+      "flags": 0,
+      "text": "Maaf, Nak. Cuma boleh satu Canari Bread\nper orang tiap hari. Balik lagi besok ya!{VAR:0114:0010}"
+    }
+  ]
+}

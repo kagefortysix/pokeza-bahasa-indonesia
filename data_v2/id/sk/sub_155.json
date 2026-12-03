@@ -1,0 +1,439 @@
+{
+  "category": "sk",
+  "stem": "sub_155",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_155.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_155_01_talk_01",
+      "flags": 0,
+      "text": "Hei, Trainer! Boleh minta tolong sebentar?{VAR:0114:01C2}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_155_01_talk_02",
+      "flags": 0,
+      "text": "Arctibax milikku sendirian di rumah, jadi\naku mau pulang sebentar mengeceknya...{VAR:BE01}\nSayangnya, kios ini gak bisa ditinggal.{VAR:0114:01C2}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_155_01_talk_03",
+      "flags": 0,
+      "text": "Bisa gantikan aku jaga di sini sebentar?{VAR:BE01}\nKalau kerjamu bagus, nanti ada bonus\nmenarik buatmu!{VAR:0114:01C2}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_155_01_talk_04",
+      "flags": 0,
+      "text": "Kabari aku kalau kamu sudah siap menjaga\nkiosnya, ya!{VAR:0114:01C2}"
+    },
+    {
+      "index": 4,
+      "label": "msg_c3c301843694819cbe05f0f833d86cf0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_155_10_talk_01",
+      "flags": 0,
+      "text": "Sudah siap gantikan aku jaga kios?{VAR:0114:01C2}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_155_10_select_01",
+      "flags": 0,
+      "text": "Tentu!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_155_10_select_02",
+      "flags": 4,
+      "text": "Belum bisa sekarang"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_155_10_talk_02",
+      "flags": 4,
+      "text": "Aku khawatir banget sama rumahku.{VAR:BE01}\nNinggalin Arctibax sendirian... Jangan-jangan\nsemuanya sudah membeku sekarang!{VAR:0114:01C2}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_155_10_talk_03",
+      "flags": 4,
+      "text": "Sip! Ini daftar harganya—jangan lupa\ndihafalkan, ya!{VAR:BE01}\nFresh Water {SYM:E300}200, Soda Pop {SYM:E300}300,\nLemonade {SYM:E300}400, dan Moomoo Milk {SYM:E300}600.{VAR:BE01}\nTenang saja, aku cepat balik kok!{VAR:0114:01C2}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_155_10_talk_10",
+      "flags": 0,
+      "text": "Hai! Aku mau tiga botol Fresh Water dan\nsatu botol Moomoo Milk, ya."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_155_10_select_10",
+      "flags": 0,
+      "text": "Totalnya {SYM:E300}800"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_155_10_select_11",
+      "flags": 0,
+      "text": "Totalnya {SYM:E300}1.000"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_155_10_select_12",
+      "flags": 0,
+      "text": "Totalnya {SYM:E300}1.200"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_155_10_select_13",
+      "flags": 0,
+      "text": "Totalnya {SYM:E300}1.400"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_155_10_talk_11",
+      "flags": 0,
+      "text": "Terima kasih!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_155_10_talk_12",
+      "flags": 0,
+      "text": "Asyik! Murah banget!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_155_10_talk_13",
+      "flags": 0,
+      "text": "Hmm... Kayaknya harganya sudah naik, ya."
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_155_10_talk_20",
+      "flags": 0,
+      "text": "Pilih apa ya... Kayaknya Fresh Water bakal\nsegar nih sekarang.{VAR:0114:0020}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_155_10_talk_21",
+      "flags": 0,
+      "text": "Aku mau Moomoo Milk! Eh, nggak jadi deh...\nLemonade aja, ya!{VAR:0114:0023}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_155_10_talk_22",
+      "flags": 4,
+      "text": "Kalau gitu, aku pesan Soda Pop aja deh.\nSemuanya jadi berapa?{VAR:0114:0020}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_155_10_select_20",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}700"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_155_10_select_21",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}900"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_155_10_select_22",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}1,100"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_155_10_select_23",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}1,300"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_155_10_talk_23",
+      "flags": 0,
+      "text": "Mantap! Kayaknya kamu udah jago banget nih,\nkasir baru. Sampai nanti!{VAR:0114:0020}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_155_10_talk_24",
+      "flags": 4,
+      "text": "Ya ampun... Kasir baru ini pasti bolos pas\npelajaran matematika...{VAR:0114:0023}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_155_10_speech_25",
+      "flags": 4,
+      "text": "Kayaknya hitung-hitungan\nbukan keahliannya..."
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_155_10_speech_26",
+      "flags": 0,
+      "text": "Ada apa sih sama\nkasir baru ini?"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_155_10_talk_30",
+      "flags": 4,
+      "text": "Um... Aku mau sebotol, anu... apa ya namanya?\nYang bersoda itu loh.{VAR:BE01}\nOh, sama sebotol... itu tuh, yang kuning rasa\nsitrus!{VAR:BE01}\nTerus sebotol minuman klasik yang biasa aja...\nYang, uh, warna putih.{VAR:BE01}\nEh, bentar, yang bersoda jadi tiga botol aja\ndeh! Yang lainnya masing-masing satu botol."
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_155_10_select_30",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}1,500"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_155_10_select_31",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}1,600"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_155_10_select_32",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}1,800"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_155_10_select_33",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}1,900"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_155_10_talk_31",
+      "flags": 0,
+      "text": "Yap, {SYM:E300}1,900 pas banget. Makasih banyak ya!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_155_10_talk_32",
+      "flags": 0,
+      "text": "Hmm... Beda sama harga yang kuingat, tapi oke.\nMakasih banyak ya!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_155_10_talk_40",
+      "flags": 0,
+      "text": "Grum!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_155_10_talk_41",
+      "flags": 0,
+      "text": "Grumpig mengeluarkan {SYM:E300}1,000!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_155_10_talk_42",
+      "flags": 0,
+      "text": "Grum! Grum!"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_155_10_talk_43",
+      "flags": 0,
+      "text": "Grumpig berseru dua kali! Mungkin dia mau pakai\nsemua uangnya untuk beli dua barang?"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_155_10_select_40",
+      "flags": 0,
+      "text": "Ini Fresh Water dan Soda Pop-nya!"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_155_10_select_41",
+      "flags": 0,
+      "text": "Ini Soda Pop dan Lemonade-nya!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_155_10_select_42",
+      "flags": 0,
+      "text": "Ini Lemonade dan Moomoo Milk-nya!"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_155_10_select_43",
+      "flags": 0,
+      "text": "Ini Fresh Water dan Lemonade-nya!"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_155_10_select_44",
+      "flags": 0,
+      "text": "Ini Fresh Water dan Moomoo Milk-nya!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_155_10_talk_44",
+      "flags": 0,
+      "text": "Grum! ♪"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_155_10_talk_45",
+      "flags": 0,
+      "text": "Grumpig terlihat senang!"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_155_10_talk_46",
+      "flags": 0,
+      "text": "GRUMMM!"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_155_10_talk_47",
+      "flags": 0,
+      "text": "Grumpig melancarkan Psychic ke arahmu!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_155_10_talk_50",
+      "flags": 0,
+      "text": "Yo! Bentar lagi ada pesta kejutan, jadi kami\nharus borong banyak minuman.{VAR:BE01}\nAku butuh 65 Fresh Water, 23 Soda Pop,\n28 Lemonade, dan 31 Moomoo Milk!{VAR:BE01}\nTolong cepat ya!"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_155_10_select_50",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}45,700"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_155_10_select_51",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}46,900"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_155_10_select_52",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}47,900"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_155_10_select_53",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}48,700"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_155_10_select_54",
+      "flags": 0,
+      "text": "Totalnya jadi {SYM:E300}49,700"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_155_10_talk_51",
+      "flags": 0,
+      "text": "Wah, jago matematika banget nih kayaknya!\nAku bakal balik lagi, jadi jaga terus hitunganmu!"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_155_10_talk_52",
+      "flags": 4,
+      "text": "Padahal aku siap bayar penuh, loh! Aku bakal\nbalik, jadi asah lagi kemampuan berhitungmu!"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_155_10_talk_60",
+      "flags": 4,
+      "text": "Aku balik! Makasih udah jagain kios selagi\naku pergi.{VAR:0114:01C2}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_155_10_talk_61",
+      "flags": 0,
+      "text": "Yuk kita hitung uang kasnya!{VAR:0114:01C2}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_155_10_talk_62",
+      "flags": 0,
+      "text": "Kayaknya kamu nggak cocok jualan deh. Menurutku,\nkamu itu Rank Z...{VAR:0114:01C2}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_155_10_talk_63",
+      "flags": 0,
+      "text": "Hmm... Harusnya aku latih kamu dulu sebelum\nkasih tanggung jawab sebesar ini...{VAR:0114:01C2}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_155_10_talk_64",
+      "flags": 0,
+      "text": "Jaga kios itu nggak main-main, kan?{VAR:0114:01C2}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_155_10_talk_65",
+      "flags": 0,
+      "text": "Kerjamu lumayan lah, ya. Nggak buruk, nggak\nwah banget juga, tapi oke kok.{VAR:0114:01C2}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_155_10_talk_66",
+      "flags": 0,
+      "text": "Kayaknya aku nitip kios ke orang yang tepat!{VAR:0114:01C2}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_155_10_talk_67",
+      "flags": 0,
+      "text": "Waaah! Keren banget jaganya! Kayaknya aku\nbakal punya saingan jualan nih!{VAR:0114:01C2}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_155_10_talk_68",
+      "flags": 0,
+      "text": "Kamu menerima bonus sebesar {SYM:E300}{VAR:0204:0002,0000}!"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_155_10_talk_69",
+      "flags": 4,
+      "text": "Arctibax hampir bikin rumahku jadi kulkas.\nUntung aku pulang buat ngecek.{VAR:0114:01C2}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_155_10_talk_70",
+      "flags": 0,
+      "text": "Makasih udah jagain kios! Lain kali mampir\nsebagai pembeli, ya!{VAR:0114:01C2}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_155_10_talk_71",
+      "flags": 0,
+      "text": "Mau cek dulu harga barang-barangnya\nsebentar?"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_155_10_select_55",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_155_10_select_56",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_155_10_talk_72",
+      "flags": 0,
+      "text": "Fresh Water: {SYM:E300}200        Lemonade: {SYM:E300}400\nSoda Pop: {SYM:E300}300             Moomoo Milk: {SYM:E300}600"
+    }
+  ]
+}

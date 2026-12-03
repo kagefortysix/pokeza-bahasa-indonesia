@@ -1,0 +1,139 @@
+{
+  "category": "script",
+  "stem": "sub_067",
+  "rel_dat_path": "ik_message/dat/English/script/sub_067.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_067_001_talk_01",
+      "flags": 0,
+      "text": "Wah, bukannya itu bocah dari Team MZ?{VAR:0114:001D}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_067_001_talk_02",
+      "flags": 0,
+      "text": "Namamu lumayan terkenal di Rust Syndicate.\nKudengar kamu cukup kuat, ya.{VAR:0114:001D}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_067_001_talk_03",
+      "flags": 0,
+      "text": "Ayo bertarung denganku! Nggak harus sekarang\nkok—aku bisa tunggu sampai kamu siap.{VAR:0114:001D}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_067_001_talk_04",
+      "flags": 0,
+      "text": "Temui aku lagi kalau kamu sudah pengin\nbertarung, kroco MZ.{VAR:0114:001D}"
+    },
+    {
+      "index": 4,
+      "label": "msg_d758ac76aa481908924d10f786733d09",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_067_010_talk_01",
+      "flags": 0,
+      "text": "Kelihatannya kamu sudah siap. Kita mulai?{VAR:0114:001D}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_067_010_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_067_010_select_02",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_067_010_talk_02",
+      "flags": 0,
+      "text": "Kalau begitu siap-siap! Tekadku sekeras baja,\ndengar itu!{VAR:0114:001D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_067_010_talk_03",
+      "flags": 0,
+      "text": "Kamu ngerjain aku, bocah? Kalau belum siap\nbertarung, nggak usah ajak ngobrol dari awal!{VAR:0114:001D}"
+    },
+    {
+      "index": 10,
+      "label": "msg_cb243404c8761345e316449c10c25aaf",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_067_020_talk_01",
+      "flags": 0,
+      "text": "Kamu asyik juga ternyata. Kebanyakan orang\nnggak bakal mau repot-repot meladeniku.{VAR:0114:001D}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_067_020_talk_02",
+      "flags": 0,
+      "text": "Karena aku kalah, kayaknya aku berutang info\nmenarik. Sini kuberi tahu rahasia kecil.{VAR:0114:001D}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_067_020_talk_03",
+      "flags": 0,
+      "text": "Baja itu nggak bisa diracuni!{VAR:0114:001D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_067_020_talk_04",
+      "flags": 0,
+      "text": "Soalnya, itu juga berlaku buat manusia. Katanya,\ndulu waktu masih muda, Philippe sendiri pun{VAR:BE00}\nterpukau sama pria yang lebih muda—Corbeau.{VAR:0114:001D}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_067_020_talk_05",
+      "flags": 0,
+      "text": "Soalnya Corbeau itu karismatik, menawan,\nbenar-benar bikin terbuai.{VAR:BE01}\nItu keren sih! Tapi bisa jadi bumerang juga.{VAR:0114:001D}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_067_020_talk_06",
+      "flags": 0,
+      "text": "Jadi Philippe lihat Skarmory sebagai pengingat.\nBiar kepalanya tetap dingin dan dia nggak{VAR:BE00}\nasal ikut Corbeau membabi buta.{VAR:0114:001D}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_067_020_talk_07",
+      "flags": 0,
+      "text": "Ini bukan info rahasia penting sih, tapi aku\nsuka aja ngebahasnya.{VAR:BE01}\nKarena wakil bos kami pikirannya sekuat dan\nsetenang itu, anggota biasa kayak kami jadi{VAR:BE00}\nbisa tidur nyenyak.{VAR:0114:001D}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_067_020_talk_08",
+      "flags": 0,
+      "text": "Nih, ambil ini. Makasih buat pertarungannya,\ndan udah mau dengerin aku ngoceh.{VAR:0114:001D}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_067_020_talk_09",
+      "flags": 4,
+      "text": "Kalau kamu udah dibimbing sama Corbeau,\nberarti kita ini keluarga, kroco MZ!{VAR:0114:001D}"
+    },
+    {
+      "index": 20,
+      "label": "msg_e04643d89e8df13908ddcc3d64b7177d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_067_255_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu udah dibimbing sama Corbeau,\nberarti kita ini keluarga, kroco MZ!{VAR:0114:001D}"
+    }
+  ]
+}

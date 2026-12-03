@@ -1,0 +1,913 @@
+{
+  "category": "common",
+  "stem": "btl_app",
+  "rel_dat_path": "ik_message/dat/English/common/btl_app.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ui_btl_pokename",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_btl_playername",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 2,
+      "label": "msg_cb1eff65e0aad7ac86f2fe4859699875",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_77265c40f24dd47436c26501e161c7e6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_d735256cadf32bc1081072ec23b95125",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_d40e4d4399ea66817774d3e9c03d5985",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_19b4faa4a2d7a1d579df21641cd03563",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_959621f941da2c8e715ffcaea58c42b4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_ui_btl_lv_01",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 9,
+      "label": "msg_ui_btl_lv_02",
+      "flags": 0,
+      "text": "Lv. ???"
+    },
+    {
+      "index": 10,
+      "label": "msg_ui_btl_lv_11",
+      "flags": 0,
+      "text": "Lv."
+    },
+    {
+      "index": 11,
+      "label": "msg_ui_btl_lv_12",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 12,
+      "label": "msg_ui_btl_hp_01",
+      "flags": 0,
+      "text": "{VAR:0203:0000,0000}/{VAR:0203:0001,0000}"
+    },
+    {
+      "index": 13,
+      "label": "msg_4ec2c6e49a51d909992330189dd75dc6",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_d9761edbc3ad08b5db650e763e7e3ce4",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_ui_btl_pokewaza",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 16,
+      "label": "msg_ui_btl_poke_01",
+      "flags": 0,
+      "text": "Tarik Kembali"
+    },
+    {
+      "index": 17,
+      "label": "msg_8dd324f34464ec8cf6659afe987697cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_a6eba9b1bb61e5963bdbcaecb9ec724f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_a3d46092f75c48788894126b2398f281",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_ui_btl_kouka_00",
+      "flags": 0,
+      "text": "Sangat efektif"
+    },
+    {
+      "index": 21,
+      "label": "msg_ui_btl_kouka_01",
+      "flags": 4,
+      "text": "Efektif"
+    },
+    {
+      "index": 22,
+      "label": "msg_ui_btl_kouka_02",
+      "flags": 0,
+      "text": "Kurang efektif"
+    },
+    {
+      "index": 23,
+      "label": "msg_ui_btl_kouka_03",
+      "flags": 0,
+      "text": "Tidak berpengaruh"
+    },
+    {
+      "index": 24,
+      "label": "msg_29b8a6502c80a534adda30b5dd73a659",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_f78f575003c2b0854f88d58b920d85bf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_6e4a2ed40a779d59ae5bd42c491b3258",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_882a196a00313eae224f81042b82e583",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_760688f4a80a85547d9a99df3af95a2b",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_a8d90c4423156589b89849b5d045a890",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_d634381ee3b3fab3ca494012bcb3ffaa",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_604995b5cbeca8b808b421a1a2e13e3e",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_e2462eaf9f0e17d1809dc04ef85b5c0f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_35cf1f8b52e10aec5247dc4d06d5c200",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_c36eae4277ad1c672ab8bab994d651d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_cdc2d22a9c6e5289708d9f9448936ff8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "msg_b51a46aed58fe1633bcdd34f48eef1e7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_635496a4b96b228431f0c428aa0a9e82",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_dc1a3927be608971a27c5a8da48ba114",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_53ad9c3bfb94d5437ca5964ed10ca59d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_910f962aa4ad1c0a4c71d9e6a8082a5e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_a0d357bc7b477ba6b0ff4b4b687c6698",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_6061d4f3bf4db916fd48d360a4bf485c",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_8c349109756af92ef9af381fec38e019",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_dde7c369a1bab867038a202523ff6e52",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_6556515633cf7d9ef6e28c734e7538b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_9c3b60e757912b3fa4cc143d95a70bf7",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_f453499a62083a39fe415a84645a9ff7",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_a1890420ba6b179b986911709381c318",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_0839f8b6a26fe1000a46278ea044ced8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_d7665c460ffc8dbac7448281df7b1bb6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_f4f66baecc9ff2ed8499ed12d94e4870",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_ef301e823a0a25b5e30fa9fb3d24e52e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_398d937fe5d0fc80f14cbf1e1288de9e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0035}"
+    },
+    {
+      "index": 54,
+      "label": "msg_e105a9a43d8437a7e7036ebe2964ac25",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_04e36f11afb58767dde1a8c44501e623",
+      "flags": 0,
+      "text": "{VAR:BDFF:0037}"
+    },
+    {
+      "index": 56,
+      "label": "msg_675f3c5e8efacbd7638749f8d2671e5b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0038}"
+    },
+    {
+      "index": 57,
+      "label": "msg_758411800b67506a5fe5dbf095b4ed42",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_ui_btl_lvup_00",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 59,
+      "label": "msg_ui_btl_lvup_01",
+      "flags": 0,
+      "text": "+{VAR:0202:0000}"
+    },
+    {
+      "index": 60,
+      "label": "msg_ui_btl_lvup_02",
+      "flags": 0,
+      "text": "HP"
+    },
+    {
+      "index": 61,
+      "label": "msg_ui_btl_lvup_03",
+      "flags": 4,
+      "text": "Attack"
+    },
+    {
+      "index": 62,
+      "label": "msg_ui_btl_lvup_04",
+      "flags": 0,
+      "text": "Defense"
+    },
+    {
+      "index": 63,
+      "label": "msg_ui_btl_lvup_05",
+      "flags": 0,
+      "text": "Sp. Atk"
+    },
+    {
+      "index": 64,
+      "label": "msg_ui_btl_lvup_06",
+      "flags": 0,
+      "text": "Sp. Def"
+    },
+    {
+      "index": 65,
+      "label": "msg_ui_btl_lvup_07",
+      "flags": 0,
+      "text": "Speed"
+    },
+    {
+      "index": 66,
+      "label": "msg_648defd6d9fe4271a27745080389746d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_aab2963c6db0cbe26ee86af7fc22adb3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_ed7c71b0778a52e78ddcd86bbb35665a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0044}"
+    },
+    {
+      "index": 69,
+      "label": "msg_d7485ca75384e0185b1c121113c22a4d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_00d42ee267929253714aafd1e73d0ec4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0046}"
+    },
+    {
+      "index": 71,
+      "label": "msg_e71e53c70d3b2b0b273bffe041ce66e1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0047}"
+    },
+    {
+      "index": 72,
+      "label": "msg_ui_btl_yesno_06",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 73,
+      "label": "msg_ui_btl_yesno_07",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 74,
+      "label": "msg_ui_btl_hokaku_01",
+      "flags": 0,
+      "text": "Tangkap"
+    },
+    {
+      "index": 75,
+      "label": "msg_ui_btl_hokaku_02",
+      "flags": 0,
+      "text": "Jangan Tangkap"
+    },
+    {
+      "index": 76,
+      "label": "msg_da64ca01dc14c6a6a58ffdaf8ecea73f",
+      "flags": 0,
+      "text": "{VAR:BDFF:004C}"
+    },
+    {
+      "index": 77,
+      "label": "msg_f30776593294a45145342b82209fd87a",
+      "flags": 0,
+      "text": "{VAR:BDFF:004D}"
+    },
+    {
+      "index": 78,
+      "label": "msg_51a0b8d91373cc7cba6c1777484beabf",
+      "flags": 0,
+      "text": "{VAR:BDFF:004E}"
+    },
+    {
+      "index": 79,
+      "label": "msg_53bb61a5b40202fe6151af4561407ea4",
+      "flags": 0,
+      "text": "{VAR:BDFF:004F}"
+    },
+    {
+      "index": 80,
+      "label": "msg_9b3fe3228766acb7cf77ab0f10b06778",
+      "flags": 0,
+      "text": "{VAR:BDFF:0050}"
+    },
+    {
+      "index": 81,
+      "label": "msg_e8816ad71a7ce2d944b883fcd7d4bed9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0051}"
+    },
+    {
+      "index": 82,
+      "label": "msg_7fa62eac238c2cc995272b8cdf4db79c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_23be1af6dcfed0c437996be08deafec5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0053}"
+    },
+    {
+      "index": 84,
+      "label": "msg_cce572e7d22977616433fa2b48901d07",
+      "flags": 0,
+      "text": "{VAR:BDFF:0054}"
+    },
+    {
+      "index": 85,
+      "label": "msg_c5e9ff3eb822f1165601bea81d1b7503",
+      "flags": 0,
+      "text": "{VAR:BDFF:0055}"
+    },
+    {
+      "index": 86,
+      "label": "msg_55d354edac63181be5d389e96b41a704",
+      "flags": 0,
+      "text": "{VAR:BDFF:0056}"
+    },
+    {
+      "index": 87,
+      "label": "msg_ui_btl_ball_name",
+      "flags": 0,
+      "text": "{VAR:0109:0000}"
+    },
+    {
+      "index": 88,
+      "label": "msg_ui_btl_ball_count",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 89,
+      "label": "msg_ui_btl_ball_cancel",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 90,
+      "label": "msg_ui_btl_pokeselect01",
+      "flags": 0,
+      "text": "Keluar**"
+    },
+    {
+      "index": 91,
+      "label": "msg_76481eaafe818880bf44f787341c17f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:005B}"
+    },
+    {
+      "index": 92,
+      "label": "msg_a1e64ce0887fe191263950c9aa7d82e5",
+      "flags": 0,
+      "text": "{VAR:BDFF:005C}"
+    },
+    {
+      "index": 93,
+      "label": "msg_b299cd86077ba005280c722b6e6c1c33",
+      "flags": 0,
+      "text": "{VAR:BDFF:005D}"
+    },
+    {
+      "index": 94,
+      "label": "msg_bd48da9f606519842588954e7594166b",
+      "flags": 0,
+      "text": "{VAR:BDFF:005E}"
+    },
+    {
+      "index": 95,
+      "label": "msg_91638a878fbfd467adb4f943faf1826f",
+      "flags": 0,
+      "text": "{VAR:BDFF:005F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_ec0454fcf72972d9a9e983fc2a713d42",
+      "flags": 0,
+      "text": "{VAR:BDFF:0060}"
+    },
+    {
+      "index": 97,
+      "label": "msg_74441a2166464e0e93404b0cd63ceaa7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0061}"
+    },
+    {
+      "index": 98,
+      "label": "msg_e9b829266c4ed4ba9a2aa28fefd3f47c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0062}"
+    },
+    {
+      "index": 99,
+      "label": "msg_03fe79c8d76bed92b70481570684a62c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0063}"
+    },
+    {
+      "index": 100,
+      "label": "msg_42440f11b043e4ab2bec98435cfe6f11",
+      "flags": 0,
+      "text": "{VAR:BDFF:0064}"
+    },
+    {
+      "index": 101,
+      "label": "msg_a9e1f1a3f0e674ba9e19d79770460f5d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0065}"
+    },
+    {
+      "index": 102,
+      "label": "msg_aab00080d0cdf06fff6d4b5cd8faaa08",
+      "flags": 0,
+      "text": "{VAR:BDFF:0066}"
+    },
+    {
+      "index": 103,
+      "label": "msg_a20c0bf05ae46a45d7f41899cf3ac015",
+      "flags": 0,
+      "text": "{VAR:BDFF:0067}"
+    },
+    {
+      "index": 104,
+      "label": "msg_3ceec0b71ec5a261948c495310916671",
+      "flags": 0,
+      "text": "{VAR:BDFF:0068}"
+    },
+    {
+      "index": 105,
+      "label": "msg_b9fbe038b3908c63381b74ca30203713",
+      "flags": 0,
+      "text": "{VAR:BDFF:0069}"
+    },
+    {
+      "index": 106,
+      "label": "msg_19169d2d0bd8c5ef856d8e02afa0c9de",
+      "flags": 0,
+      "text": "{VAR:BDFF:006A}"
+    },
+    {
+      "index": 107,
+      "label": "msg_a8a396f3b77a17c626ff5deac520def4",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "msg_455158048b7817cf00b7b8c7ff069687",
+      "flags": 0,
+      "text": "{VAR:BDFF:006C}"
+    },
+    {
+      "index": 109,
+      "label": "msg_ba4f5f2364ebf67ed2362947ce5fc994",
+      "flags": 0,
+      "text": "{VAR:BDFF:006D}"
+    },
+    {
+      "index": 110,
+      "label": "msg_888ad9e2a9935213801c81fe7a2ea63c",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "msg_45f37ef4fc56ac66976b60d8ce2241c2",
+      "flags": 0,
+      "text": "{VAR:BDFF:006F}"
+    },
+    {
+      "index": 112,
+      "label": "msg_f7c7e7ba023f1ebf45986e138ebe3089",
+      "flags": 0,
+      "text": "{VAR:BDFF:0070}"
+    },
+    {
+      "index": 113,
+      "label": "msg_cc82fc29322300f7b6532ce515168d4b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0071}"
+    },
+    {
+      "index": 114,
+      "label": "msg_884a641a5bcaf197d86a5619d9ab01cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0072}"
+    },
+    {
+      "index": 115,
+      "label": "msg_20671610b77da07121a8f08dbf9cc8ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:0073}"
+    },
+    {
+      "index": 116,
+      "label": "msg_5bb6fcb8bdc4c8f7d3bf4a318583853b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0074}"
+    },
+    {
+      "index": 117,
+      "label": "msg_e90fd7bf65dcab0b7befc1e4e65db7db",
+      "flags": 0,
+      "text": "{VAR:BDFF:0075}"
+    },
+    {
+      "index": 118,
+      "label": "msg_454b91cf9370fa35ed1f57e1a44a8da9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0076}"
+    },
+    {
+      "index": 119,
+      "label": "msg_0c9c72626c90dee4fe8e7507c1bf44d4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0077}"
+    },
+    {
+      "index": 120,
+      "label": "msg_fd85f3f0b8bed6c91e1a892e79da9006",
+      "flags": 0,
+      "text": "{VAR:BDFF:0078}"
+    },
+    {
+      "index": 121,
+      "label": "msg_b435c911a5dcdfd6fb051e3cd1c55a24",
+      "flags": 0,
+      "text": "{VAR:BDFF:0079}"
+    },
+    {
+      "index": 122,
+      "label": "msg_009547b1dcf3c10c92e9ae070cd377b0",
+      "flags": 0,
+      "text": "{VAR:BDFF:007A}"
+    },
+    {
+      "index": 123,
+      "label": "msg_1977ba3ca4847fd0c9717e8253f9c234",
+      "flags": 0,
+      "text": "{VAR:BDFF:007B}"
+    },
+    {
+      "index": 124,
+      "label": "msg_f272fe376e51974b26670a7ea9bb373a",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "msg_1f29e96ea3a599298caed82d31cb82c0",
+      "flags": 0,
+      "text": "{VAR:BDFF:007D}"
+    },
+    {
+      "index": 126,
+      "label": "msg_d2f97c688453abb4569bb0c42b3d7b70",
+      "flags": 0,
+      "text": "{VAR:BDFF:007E}"
+    },
+    {
+      "index": 127,
+      "label": "msg_2bb5631f8c8d0599099a41716c8638bb",
+      "flags": 0,
+      "text": "{VAR:BDFF:007F}"
+    },
+    {
+      "index": 128,
+      "label": "msg_9df0e85fcf39b640be460c19c3321777",
+      "flags": 0,
+      "text": "{VAR:BDFF:0080}"
+    },
+    {
+      "index": 129,
+      "label": "msg_30fd5f8ef3790a372a8403a3b5c481fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0081}"
+    },
+    {
+      "index": 130,
+      "label": "msg_3f207d0dc50b858b85913bebeed56428",
+      "flags": 0,
+      "text": "{VAR:BDFF:0082}"
+    },
+    {
+      "index": 131,
+      "label": "msg_060f315f49c29c293d0894318177f527",
+      "flags": 0,
+      "text": "{VAR:BDFF:0083}"
+    },
+    {
+      "index": 132,
+      "label": "msg_6c1ad54aa5929e5c1d6719c790cef165",
+      "flags": 0,
+      "text": "{VAR:BDFF:0084}"
+    },
+    {
+      "index": 133,
+      "label": "msg_92d5ad6a3e7cd15d4ae2328841ce7128",
+      "flags": 0,
+      "text": "{VAR:BDFF:0085}"
+    },
+    {
+      "index": 134,
+      "label": "msg_216fb837e9b67cada95a10d3fa71a758",
+      "flags": 0,
+      "text": "{VAR:BDFF:0086}"
+    },
+    {
+      "index": 135,
+      "label": "msg_2779caee2cb32a9f3da1f850f4055594",
+      "flags": 0,
+      "text": "{VAR:BDFF:0087}"
+    },
+    {
+      "index": 136,
+      "label": "msg_d66adca9fd742431d7c3ee8ec98d145a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0088}"
+    },
+    {
+      "index": 137,
+      "label": "msg_8353b3aee0308b3e37f05942af1087d4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0089}"
+    },
+    {
+      "index": 138,
+      "label": "msg_db9307bcac5479b68dc611cb03deca81",
+      "flags": 0,
+      "text": "{VAR:BDFF:008A}"
+    },
+    {
+      "index": 139,
+      "label": "msg_508741e1255dd2d3415d89861069f111",
+      "flags": 0,
+      "text": "{VAR:BDFF:008B}"
+    },
+    {
+      "index": 140,
+      "label": "msg_7297554a3afeaf22c3c6157e7878a979",
+      "flags": 0,
+      "text": "{VAR:BDFF:008C}"
+    },
+    {
+      "index": 141,
+      "label": "msg_ui_btl_pokename_unknown",
+      "flags": 0,
+      "text": "???"
+    },
+    {
+      "index": 142,
+      "label": "msg_ui_btl_20",
+      "flags": 0,
+      "text": "Pilih Pokémon!"
+    },
+    {
+      "index": 143,
+      "label": "msg_ui_btl_50",
+      "flags": 0,
+      "text": "Apakah kamu ingin menyerah?"
+    },
+    {
+      "index": 144,
+      "label": "msg_ui_btl_55",
+      "flags": 0,
+      "text": "Kamu ingin merelakan setengah medali hadiahmu\ndan menyerah dari pertandingan?"
+    },
+    {
+      "index": 145,
+      "label": "msg_ui_btl_56",
+      "flags": 0,
+      "text": "Lanjut"
+    },
+    {
+      "index": 146,
+      "label": "msg_ui_btl_57",
+      "flags": 0,
+      "text": "Menyerah"
+    },
+    {
+      "index": 147,
+      "label": "msg_ui_btl_60",
+      "flags": 0,
+      "text": "{VAR:0102:0001} tidak bisa memakai\n{VAR:0107:0000} saat terprovokasi!"
+    },
+    {
+      "index": 148,
+      "label": "msg_ui_btl_61",
+      "flags": 0,
+      "text": "{VAR:0102:0001} tidak bisa memakai\n{VAR:0107:0000} saat pemulihan diblokir!"
+    },
+    {
+      "index": 149,
+      "label": "msg_ui_btl_62",
+      "flags": 0,
+      "text": "{VAR:0102:0001} tidak bisa memakai\n{VAR:0107:0000} saat membeku!"
+    },
+    {
+      "index": 150,
+      "label": "msg_ui_btl_63",
+      "flags": 0,
+      "text": "{VAR:0102:0001} tidak bisa memakai\n{VAR:0107:0000} saat mengantuk!"
+    }
+  ]
+}

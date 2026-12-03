@@ -1,0 +1,97 @@
+{
+  "category": "script",
+  "stem": "fossil",
+  "rel_dat_path": "ik_message/dat/English/script/fossil.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_fossil_speech_01",
+      "flags": 4,
+      "text": "Aku bisa memulihkan fosilmu. {ICON:Text_icon1}{VAR:0114:0141}"
+    },
+    {
+      "index": 1,
+      "label": "msg_fossil_01",
+      "flags": 4,
+      "text": "Aku sedang meneliti fosil Pokémon di sini.{VAR:BE01}\nKalau kamu punya fosil, aku bisa memulihkannya\nkembali menjadi Pokémon hidup!{VAR:0114:0141}"
+    },
+    {
+      "index": 2,
+      "label": "msg_fossil_02",
+      "flags": 4,
+      "text": "Kalau kamu menemukan fosil atau amber, langsung\nbawa saja ke sini!{VAR:0114:0141}"
+    },
+    {
+      "index": 3,
+      "label": "msg_fossil_03",
+      "flags": 0,
+      "text": "Kamu bawa fosil Pokémon, kan? Mau aku pulihkan\nsekarang?{VAR:0114:0141}"
+    },
+    {
+      "index": 4,
+      "label": "msg_fossil_select_01",
+      "flags": 0,
+      "text": "Jaw Fossil"
+    },
+    {
+      "index": 5,
+      "label": "msg_fossil_select_02",
+      "flags": 0,
+      "text": "Sail Fossil"
+    },
+    {
+      "index": 6,
+      "label": "msg_fossil_select_03",
+      "flags": 4,
+      "text": "Old Amber"
+    },
+    {
+      "index": 7,
+      "label": "msg_fossil_select_04",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 8,
+      "label": "msg_fossil_04",
+      "flags": 4,
+      "text": "Oke, sip!{VAR:BE01}\nAkan kubangkitkan {VAR:0109:0000} itu kembali\nmenjadi Pokémon untukmu!{VAR:0114:0141}"
+    },
+    {
+      "index": 9,
+      "label": "msg_fossil_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Berhasil! {VAR:0109:0000} milikmu\ntelah dipulihkan menjadi {VAR:0101:0001}!{VAR:0114:0141}"
+    },
+    {
+      "index": 10,
+      "label": "msg_fossil_06",
+      "flags": 0,
+      "text": "Sekarang fosil itu jadi Pokémon hidup lagi.\nRawat baik-baik, ya!{VAR:0114:0141}"
+    },
+    {
+      "index": 11,
+      "label": "msg_fossil_07",
+      "flags": 0,
+      "text": "Sekarang fosil itu jadi Pokémon hidup\nlagi...{VAR:BE01}\nDan ukurannya BESAR sekali! Tak kusangka sama\nsekali. Ini bakal tercatat dalam sejarah!{VAR:BE01}\nIni pasti Alpha Pokémon. Sebaiknya kamu\nmerawatnya baik-baik!{VAR:0114:0141}"
+    },
+    {
+      "index": 12,
+      "label": "msg_fossil_10",
+      "flags": 0,
+      "text": "Kamu menerima {VAR:0101:0002}!"
+    },
+    {
+      "index": 13,
+      "label": "msg_fossil_08",
+      "flags": 0,
+      "text": "Masih bawa fosil lagi? Mau ada yang kupulihkan\nsekalian?{VAR:0114:0141}"
+    },
+    {
+      "index": 14,
+      "label": "msg_fossil_09",
+      "flags": 4,
+      "text": "Ups! Sepertinya ruangmu untuk menampung Pokémon\nsudah penuh. Sebaiknya kamu kosongkan dulu{VAR:BE00}\nsebagian ruang di Box milikmu.{VAR:0114:0141}"
+    }
+  ]
+}

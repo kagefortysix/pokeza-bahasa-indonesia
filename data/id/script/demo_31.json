@@ -1,0 +1,85 @@
+{
+  "category": "script",
+  "stem": "demo_31",
+  "rel_dat_path": "ik_message/dat/English/script/demo_31.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_demo_31_01",
+      "flags": 0,
+      "text": "          Sepertinya ini ruang kendali menaranya."
+    },
+    {
+      "index": 1,
+      "label": "msg_demo_31_02",
+      "flags": 0,
+      "text": "         Ini pasti ruang kendali menaranya."
+    },
+    {
+      "index": 2,
+      "label": "msg_demo_31_03",
+      "flags": 0,
+      "text": "            Kursi ini benar-benar mirip singgasana!"
+    },
+    {
+      "index": 3,
+      "label": "msg_demo_31_04",
+      "flags": 0,
+      "text": "           Kursi ini sudah seperti singgasana saja!"
+    },
+    {
+      "index": 4,
+      "label": "msg_demo_31_05",
+      "flags": 0,
+      "text": "                  Oke... Kita seharusnya sudah siap!"
+    },
+    {
+      "index": 5,
+      "label": "msg_demo_31_06",
+      "flags": 0,
+      "text": "                      Sip, beres. Siap beraksi!"
+    },
+    {
+      "index": 6,
+      "label": "msg_demo_31_07",
+      "flags": 0,
+      "text": "        Hei, {VAR:0100:0000}. Pastikan kamu menonton!"
+    },
+    {
+      "index": 7,
+      "label": "msg_demo_31_08",
+      "flags": 0,
+      "text": "        Hei, {VAR:0100:0000}. Pastikan kamu menonton!"
+    },
+    {
+      "index": 8,
+      "label": "msg_demo_31_09",
+      "flags": 0,
+      "text": "        Ha, jadi teringat—kamu masih harus jadi\n       bintang iklan Hotel Z begitu ini selesai!"
+    },
+    {
+      "index": 9,
+      "label": "msg_demo_31_10",
+      "flags": 0,
+      "text": "        Ha, jadi teringat—kamu masih harus jadi\n       bintang iklan Hotel Z begitu ini selesai!"
+    },
+    {
+      "index": 10,
+      "label": "msg_demo_31_11",
+      "flags": 0,
+      "text": "                 Oke, Floette! Semoga berhasil!"
+    },
+    {
+      "index": 11,
+      "label": "msg_demo_31_12",
+      "flags": 0,
+      "text": "                   Oke, Floette! Ayo kita lakukan!"
+    },
+    {
+      "index": 12,
+      "label": "msg_demo_31_13",
+      "flags": 0,
+      "text": "          Ini Vinnie melapor—cahaya dari menara\n            tampaknya mulai meredup. Ganti."
+    }
+  ]
+}

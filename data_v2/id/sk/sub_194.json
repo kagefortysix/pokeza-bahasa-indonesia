@@ -1,0 +1,283 @@
+{
+  "category": "sk",
+  "stem": "sub_194",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_194.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_194_001_talk_01",
+      "flags": 0,
+      "text": "Kamu di sana.{VAR:BE01}\nApakah kamu ingin mempelajari jurus rahasia\nterkuat yang penuh misteri?{VAR:0114:01E9}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_194_001_select_01",
+      "flags": 0,
+      "text": "Maaf, kamu siapa ya?{VAR:0114:01E9}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_194_001_select_02",
+      "flags": 0,
+      "text": "Lanjut, aku mendengarkan{VAR:0114:01E9}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_194_001_talk_02",
+      "flags": 0,
+      "text": "Ya, kurasa kamu tampak cukup cocok...\nBaiklah.{VAR:0114:01E9}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_194_001_talk_03",
+      "flags": 0,
+      "text": "Charizard, Blaziken, Emboar, dan Delphox...{VAR:BE01}\nBlastoise, Swampert, Feraligatr, dan Greninja...{VAR:BE01}\nVenusaur, Sceptile, Meganium, dan Chesnaught...\nApa persamaan mereka semua?{VAR:0114:01E9}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_194_001_talk_06",
+      "flags": 4,
+      "text": "Hanya mereka yang bisa mempelajari jurus\nterkuat yang bersedia kuajarkan padamu!{VAR:0114:01E9}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_194_001_talk_04",
+      "flags": 0,
+      "text": "Tapi untuk mendapatkannya, kamu harus\nmengalahkan tiga Pokémon hanya dengan satu{VAR:BE00}\nPokémon milikmu—yang akan kutentukan.{VAR:0114:01E9}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_194_001_talk_07",
+      "flags": 0,
+      "text": "Itulah ujian yang menantimu. Apakah kamu\npunya kemampuan untuk menyelesaikannya?{VAR:0114:01E9}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_194_001_talk_05",
+      "flags": 4,
+      "text": "Kalau kamu mau mencoba, beri tahu saja aku.{VAR:0114:01E9}"
+    },
+    {
+      "index": 9,
+      "label": "msg_53bc155c0e074eeff9754e78bca3ede0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_194_010_talk_01",
+      "flags": 0,
+      "text": "Jadi, kamu penasaran dengan jurus terkuatku.{VAR:0114:01E9}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_194_010_talk_02",
+      "flags": 4,
+      "text": "Kalau begitu, ada tiga ujian yang menantimu.{VAR:0114:01E9}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_194_010_talk_03",
+      "flags": 4,
+      "text": "Di tiap ujian, kamu harus bertarung dan\nmengalahkanku hanya dengan satu Pokémon...{VAR:0114:01E9}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_194_010_talk_04",
+      "flags": 0,
+      "text": "Ada Ujian Grass, di mana kamu memakai Meganium\nuntuk mengalahkan tiga Pokémon tipe Fire.{VAR:0114:01E9}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_194_010_talk_05",
+      "flags": 0,
+      "text": "Ujian Fire akan mempertemukan Emboar milikmu\nmelawan tiga Pokémon tipe Water.{VAR:0114:01E9}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_194_010_talk_06",
+      "flags": 4,
+      "text": "Dan Ujian Water menuntutmu dan Feraligatr-mu\nmengalahkan tiga Pokémon tipe Grass.{VAR:0114:01E9}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_194_010_talk_07",
+      "flags": 0,
+      "text": "Kamu harus lulus tiap ujian untuk berhak\nmempelajari salah satu jurus terkuatku.{VAR:0114:01E9}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_194_010_talk_08",
+      "flags": 0,
+      "text": "Kita bisa mulai kapan pun kamu siap.{VAR:0114:01E9}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_194_010_talk_10",
+      "flags": 0,
+      "text": "Apakah kamu mau mencoba sebuah ujian?{VAR:0114:01E9}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_194_0010_select_11",
+      "flags": 0,
+      "text": "Ujian Grass!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_194_0010_select_12",
+      "flags": 0,
+      "text": "Ujian Fire!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_194_0010_select_13",
+      "flags": 0,
+      "text": "Ujian Water!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_194_0020_select_14",
+      "flags": 0,
+      "text": "Aturannya gimana tadi?"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_194_0020_select_15",
+      "flags": 4,
+      "text": "Nanti dulu deh"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_194_010_talk_11",
+      "flags": 0,
+      "text": "Untuk tiap dari ketiga ujian, kamu harus\nmengalahkan tiga Pokémon-ku hanya dengan satu{VAR:BE00}\nPokémon yang kutentukan.{VAR:0114:01E9}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_194_010_talk_12",
+      "flags": 0,
+      "text": "Cepatlah dan lihat apakah kamu bisa lolos\nketiga ujian. Menunggu itu membosankan.{VAR:0114:01E9}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_194_010_talk_13",
+      "flags": 0,
+      "text": "Kamu hanya butuh satu Meganium dan tak lebih\nuntuk mencoba Ujian Grass.{VAR:0114:01E9}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_194_010_talk_14",
+      "flags": 0,
+      "text": "Kamu hanya butuh satu Emboar dan tak lebih\nuntuk mencoba Ujian Fire.{VAR:0114:01E9}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_194_010_talk_15",
+      "flags": 0,
+      "text": "Kamu hanya butuh satu Feraligatr dan tak lebih\nuntuk mencoba Ujian Water.{VAR:0114:01E9}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_194_010_talk_16",
+      "flags": 4,
+      "text": "Bagus. Biarlah Ujian Grass dimulai!{VAR:0114:01E9}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_194_010_talk_17",
+      "flags": 4,
+      "text": "Bagus. Biarlah Ujian Fire dimulai!{VAR:0114:01E9}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_194_010_talk_18",
+      "flags": 4,
+      "text": "Bagus. Biarlah Ujian Water dimulai!{VAR:0114:01E9}"
+    },
+    {
+      "index": 32,
+      "label": "msg_f8af877e4ecf5be8fa89df06bf636de3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_194_011_talk_01",
+      "flags": 0,
+      "text": "Luar biasa!{VAR:0114:01E9}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_194_011_talk_02",
+      "flags": 4,
+      "text": "Atas keberhasilanmu di Ujian Grass, serta\nlangkah untuk menguasai semua jurus{VAR:BE00}\npamungkasku, kuberikan TM ini untukmu!{VAR:0114:01E9}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_194_011_talk_03",
+      "flags": 4,
+      "text": "Atas keberhasilanmu di Ujian Fire, serta\nlangkah untuk menguasai semua jurus{VAR:BE00}\npamungkasku, kuberikan TM ini untukmu!{VAR:0114:01E9}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_194_011_talk_04",
+      "flags": 4,
+      "text": "Atas keberhasilanmu di Ujian Water, serta\nlangkah untuk menguasai semua jurus{VAR:BE00}\npamungkasku, kuberikan TM ini untukmu!{VAR:0114:01E9}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_194_011_talk_05",
+      "flags": 4,
+      "text": "Aku terkesan. Teruslah berusaha sampai\nketiga ujian berhasil kamu selesaikan!{VAR:0114:01E9}"
+    },
+    {
+      "index": 38,
+      "label": "msg_c7145f0acfdfeea66c50248f73ac922b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_194_011_talk_10",
+      "flags": 4,
+      "text": "Akhirnya! Kamu berhasil melakukannya!{VAR:0114:01E9}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_194_011_talk_11",
+      "flags": 0,
+      "text": "Selamat yang setulusnya. Kamu telah\nmenaklukkan ketiga ujianku.{VAR:0114:01E9}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_194_011_talk_12",
+      "flags": 0,
+      "text": "Jurus pamungkas ini berkekuatan dahsyat,\ntapi efeknya membuat penggunanya lengah.{VAR:0114:01E9}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_194_011_talk_13",
+      "flags": 4,
+      "text": "Dibutuhkan Trainer dengan taktik jeli\nuntuk bisa memakainya dengan tepat.{VAR:0114:01E9}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_194_011_talk_14",
+      "flags": 4,
+      "text": "Aku yakin kamu akan berlatih keras untuk\nmenjadi Trainer seperti itu.{VAR:0114:01E9}"
+    },
+    {
+      "index": 44,
+      "label": "msg_99f895eb3734f3a8a06cb4d48fbcb6e1",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_194_255_talk_01",
+      "flags": 0,
+      "text": "Jurus pamungkas yang kuajarkan punya daya\nserang dahsyat, tapi efeknya membuat{VAR:BE00}\npenggunanya terbuka dari serangan.{VAR:BE01}\nTerus asah penilaian dan naluri taktikmu\nagar bisa memaksimalkan jurus-jurus ini.{VAR:0114:01E9}"
+    }
+  ]
+}

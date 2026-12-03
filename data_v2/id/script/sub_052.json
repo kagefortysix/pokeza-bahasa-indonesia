@@ -1,0 +1,91 @@
+{
+  "category": "script",
+  "stem": "sub_052",
+  "rel_dat_path": "ik_message/dat/English/script/sub_052.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_7a20736e4cd8761380118a6194603f42",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_052_000_talk_01",
+      "flags": 0,
+      "text": "Dayanya kurang...?"
+    },
+    {
+      "index": 2,
+      "label": "msg_e28377573ac88c101bba57a1d72ed327",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_052_001_talk_01",
+      "flags": 0,
+      "text": "Hmm... Holovator ini nggak mau nyala.{VAR:0114:0154}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_052_001_talk_02",
+      "flags": 0,
+      "text": "Mungkin dayanya kurang cukup...{VAR:0114:0154}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_052_001_talk_03",
+      "flags": 4,
+      "text": "Kayaknya kalau disetrum jurus yang menyengat,\npasti langsung nyala. Andai punya Pokémon{VAR:BE00}\npenyetrum keren kayak Eelektross milik Canari...{VAR:0114:0154}"
+    },
+    {
+      "index": 6,
+      "label": "msg_57893f6687b17ca5612da07ec2eed5c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_052_010_talk_01",
+      "flags": 0,
+      "text": "Holovator ini kekurangan daya ELECTRIC! Nggak\nbisa asal diserang pakai jurus Pokémon biasa!{VAR:0114:0154}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_052_010_talk_02",
+      "flags": 0,
+      "text": "Wah! Holovator-nya nyala!{VAR:0114:0154}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_052_010_talk_03",
+      "flags": 4,
+      "text": "Pasti gara-gara kamu serang pakai jurus\npenyetrum keren tadi!{VAR:0114:0154}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_052_010_talk_04",
+      "flags": 4,
+      "text": "Aku sempat bingung gimana cara ngisi dayanya.\nBerarti tugasku di sini selesai deh!{VAR:0114:0154}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_052_010_talk_05",
+      "flags": 0,
+      "text": "Nah, silakan! Kalau mau pakai Holovator-nya,\npakai saja sepuasmu!{VAR:0114:0154}"
+    },
+    {
+      "index": 12,
+      "label": "msg_bb98d98c817584b10e4b49d29f46e5eb",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_052_255_talk_01",
+      "flags": 4,
+      "text": "Berkat Pokémon-mu, Holovator ini bisa jalan lagi.\nSilakan pakai kapan saja!{VAR:0114:0154}"
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "category": "script",
+  "stem": "pokemoncenter",
+  "rel_dat_path": "ik_message/dat/English/script/pokemoncenter.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_pokecen_01",
+      "flags": 0,
+      "text": "Bonjour, selamat datang di Pokémon Center!\nAda yang bisa kami bantu?"
+    },
+    {
+      "index": 1,
+      "label": "msg_pokecen_02",
+      "flags": 0,
+      "text": "Bonjour, selamat datang di Pokémon Center!\nAda yang bisa kami bantu?"
+    },
+    {
+      "index": 2,
+      "label": "msg_pokecen_03",
+      "flags": 0,
+      "text": "Bonsoir, selamat datang di Pokémon Center!\nAda yang bisa kami bantu?"
+    },
+    {
+      "index": 3,
+      "label": "msg_pokecen_04",
+      "flags": 0,
+      "text": "Ada yang bisa kami bantu hari ini?"
+    },
+    {
+      "index": 4,
+      "label": "msg_pokecen_clear_01",
+      "flags": 0,
+      "text": "Bonjour! Ada yang bisa kami bantu?"
+    },
+    {
+      "index": 5,
+      "label": "msg_pokecen_clear_02",
+      "flags": 0,
+      "text": "Bonjour! Ada yang bisa kami bantu?"
+    },
+    {
+      "index": 6,
+      "label": "msg_pokecen_clear_03",
+      "flags": 0,
+      "text": "Bonsoir! Ada yang bisa kami bantu?"
+    },
+    {
+      "index": 7,
+      "label": "msg_pokecen_again_01",
+      "flags": 4,
+      "text": "Ada lagi yang bisa kubantu?"
+    },
+    {
+      "index": 8,
+      "label": "msg_select_pokecen_01",
+      "flags": 4,
+      "text": "Aku mau menyembuhkan Pokémon-ku"
+    },
+    {
+      "index": 9,
+      "label": "msg_select_pokecen_06",
+      "flags": 4,
+      "text": "Aku mau belanja"
+    },
+    {
+      "index": 10,
+      "label": "msg_select_pokecen_02",
+      "flags": 4,
+      "text": "Aku mau beli"
+    },
+    {
+      "index": 11,
+      "label": "msg_select_pokecen_03",
+      "flags": 4,
+      "text": "Aku mau jual"
+    },
+    {
+      "index": 12,
+      "label": "msg_select_pokecen_04",
+      "flags": 0,
+      "text": "Boleh daftar ulang tahunku?"
+    },
+    {
+      "index": 13,
+      "label": "msg_select_pokecen_05",
+      "flags": 4,
+      "text": "Sudah cukup"
+    },
+    {
+      "index": 14,
+      "label": "msg_pokecen_kaifuku_01",
+      "flags": 4,
+      "text": "Baik—kami pinjam Pokémon-mu sebentar, ya!"
+    },
+    {
+      "index": 15,
+      "label": "msg_pokecen_kaifuku_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0000}-mu sudah sembuh\nsepenuhnya sekarang!"
+    },
+    {
+      "index": 16,
+      "label": "msg_pokecen_kaifuku_02_s",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0000} dan timmu yang lain\nsudah sembuh sepenuhnya sekarang!"
+    },
+    {
+      "index": 17,
+      "label": "msg_shopshopping_01",
+      "flags": 0,
+      "text": "Kamu bisa beli atau jual item yang berguna\nuntuk Trainer Pokémon. Mau yang mana?"
+    },
+    {
+      "index": 18,
+      "label": "msg_304f072794794496463752c05cc7393d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_d9047917e6cda563b83478133ad50450",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_5ff359921c2491192631cb54e38ad8b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_4f929d682005ed10f961dffffd919c73",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_78c8a5e7583c090439c1eb242e5d7d32",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_91b711c35a2736563d4b4906ceb96bdc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_cc7e1e074e42c59adfde3568434cf4ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_ec8c1cf89a2fa078ac679ec3e448fdaa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_0dc8b5bb303144f3d07d92ed2a4ea115",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_c44f83b0b1574cdef4cae5dbdc0bf942",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_5c27377fa92c12d3cb3bf23d14e4d079",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_7237f7dc538c03010bcdc675d727b7ec",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_select_shop_sell_01",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 31,
+      "label": "msg_select_shop_sell_02",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 32,
+      "label": "msg_15100de682b53b3e5c29a644b34e2cfb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_5ba938f4c49c95637cd72d1e263aac80",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_57188a82b848188f27b92b99dea6c291",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_pokecen_set_birthday_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Oh, {VAR:0100:0000}! Tadinya aku\nmau tanya...{VAR:BE01}\nMau daftarkan tanggal ulang tahunmu di sini?"
+    },
+    {
+      "index": 36,
+      "label": "msg_pokecen_set_birthday_02",
+      "flags": 0,
+      "text": "Pastikan kamu memasukkannya dengan benar, ya.\nTanggal ulang tahun tidak bisa diubah lagi nanti."
+    },
+    {
+      "index": 37,
+      "label": "msg_pokecen_set_birthday_03",
+      "flags": 0,
+      "text": "Jadi ulang tahunmu {VAR:0201:0001}/{VAR:0201:0002}, kan? Ingat ya,\nangka yang pertama itu bulannya!"
+    },
+    {
+      "index": 38,
+      "label": "msg_select_pokecen_set_birthday_01",
+      "flags": 0,
+      "text": "Betul sekali!"
+    },
+    {
+      "index": 39,
+      "label": "msg_select_pokecen_set_birthday_02",
+      "flags": 0,
+      "text": "Aku mau ubah"
+    },
+    {
+      "index": 40,
+      "label": "msg_select_pokecen_set_birthday_03",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 41,
+      "label": "msg_pokecen_set_birthday_04",
+      "flags": 0,
+      "text": "Terima kasih sudah mendaftarkan ulang tahunmu\ndi Pokémon Center!"
+    },
+    {
+      "index": 42,
+      "label": "msg_pokecen_set_birthday_05_01",
+      "flags": 0,
+      "text": "Jangan lupa mampir di hari spesialmu, ya!\nKami tunggu kedatanganmu pada {VAR:0201:0001}/{VAR:0201:0002}!"
+    },
+    {
+      "index": 43,
+      "label": "msg_pokecen_set_birthday_05_02",
+      "flags": 4,
+      "text": "Oh, kalau ulang tahun spesialmu tidak ada di\nkalender tahun ini, datang saja tanggal 2/28!"
+    },
+    {
+      "index": 44,
+      "label": "msg_pokecen_set_birthday_06",
+      "flags": 0,
+      "text": "Kamu bisa daftar ulang tahun kapan saja, kok.\nBilang saja kalau kamu berubah pikiran!"
+    },
+    {
+      "index": 45,
+      "label": "msg_pokecen_cancel_01",
+      "flags": 0,
+      "text": "Datang lagi kapan pun kamu butuh bantuan, ya!"
+    },
+    {
+      "index": 46,
+      "label": "msg_pokecen_set_birthday_07",
+      "flags": 0,
+      "text": "Sebentar... Kamu bilang {VAR:0201:0001}/{VAR:0201:0002}, kan? Itu...? Hm?!{VAR:BE01}\nItu hari ini! Oke, tunggu sebentar ya,\nkusiapkan dulu semuanya!"
+    },
+    {
+      "index": 47,
+      "label": "msg_pokecen_set_birthday_08",
+      "flags": 0,
+      "text": "Sebentar... Kamu bilang {VAR:0201:0001}/{VAR:0201:0002}, kan? Itu...? Hm?!{VAR:BE01}\nHari ini 2/28! Berarti kita rayakan ulang tahunmu\nhari ini, ya?{VAR:BE01}\nOke, tunggu sebentar ya, kusiapkan semuanya!"
+    },
+    {
+      "index": 48,
+      "label": "msg_9ac80dfaa5d4c502b499c5a3a9b2ad0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_pokecen_birthday_01",
+      "flags": 0,
+      "text": "Joyeux anniversaire! Selamat ulang tahun,\n{VAR:0100:0000}!"
+    },
+    {
+      "index": 50,
+      "label": "msg_pokecen_birthday_01_02",
+      "flags": 4,
+      "text": "Oh, hari ini agak spesial, ya?{VAR:BE01}\nMemang lebih cepat sehari, tapi joyeux\nanniversaire! Selamat ulang tahun untuk besok!"
+    },
+    {
+      "index": 51,
+      "label": "msg_pokecen_birthday_03",
+      "flags": 4,
+      "text": "Semoga tahun ini jadi tahun yang luar biasa\nuntukmu—setiap harinya!"
+    },
+    {
+      "index": 52,
+      "label": "msg_gameover_pokecen_01",
+      "flags": 0,
+      "text": "Pertama, ayo pulihkan Pokémon-mu sampai bugar lagi."
+    },
+    {
+      "index": 53,
+      "label": "msg_common_gameover_pc_02_01",
+      "flags": 0,
+      "text": "Jangan lupa kunjungi Pokémon Center setiap kali\nHP Pokémon-mu mulai menipis.{VAR:BE00}\nAtau paling tidak, stok Potion yang banyak!{VAR:BE01}\nSemangat di luar sana, Trainer!"
+    },
+    {
+      "index": 54,
+      "label": "msg_gameover_pokecen_02",
+      "flags": 0,
+      "text": "Pokémon-mu sudah sembuh sepenuhnya sekarang!"
+    },
+    {
+      "index": 55,
+      "label": "msg_gameover_gameover_01",
+      "flags": 4,
+      "text": "Bahaya kalau kena terlalu banyak serangan dari\nPokémon liar!{VAR:BE01}\nPastikan kamu mundur ke tempat aman dan\nistirahat untuk pulih kalau diserang."
+    },
+    {
+      "index": 56,
+      "label": "msg_gameover_gameover_02",
+      "flags": 0,
+      "text": "Kamu tidak punya Pokémon lagi yang bisa bertarung..."
+    },
+    {
+      "index": 57,
+      "label": "msg_gameover_gameover_03",
+      "flags": 0,
+      "text": "Pastikan kamu cek timmu dan jurus yang bisa\nmereka pakai supaya menang lain kali!"
+    },
+    {
+      "index": 58,
+      "label": "msg_select_pokecen_069_01",
+      "flags": 4,
+      "text": "Aku mau bertarung denganmu"
+    },
+    {
+      "index": 59,
+      "label": "msg_pokecen_05",
+      "flags": 0,
+      "text": "Pokémon-mu sudah sangat sehat kok!"
+    },
+    {
+      "index": 60,
+      "label": "msg_pokecen_06",
+      "flags": 0,
+      "text": "Semua Pokémon-mu sudah sangat sehat kok!"
+    }
+  ]
+}

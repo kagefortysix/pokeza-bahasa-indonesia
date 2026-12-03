@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "yukari_infinity",
+  "rel_dat_path": "ik_message/dat/English/script/yukari_infinity.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_yukari_infinit_talk_01",
+      "flags": 0,
+      "text": "Selamat datang di Le Super-Tournoi de Jacinthe\nInfinite, pertarungan tanpa henti melawanku!{VAR:0114:0015}"
+    },
+    {
+      "index": 1,
+      "label": "msg_yukari_infinit_talk_02",
+      "flags": 0,
+      "text": "Walau aku yakin tak perlu dijelaskan lagi,\nsuasana hatiku sedang ingin berbincang,{VAR:BE00}\njadi izinkan aku memanjakanmu dengan detailnya.{VAR:BE01}\nDi turnamen ini, kamu mendapat kehormatan\nmelawanku—hanya aku—tanpa henti dengan satu{VAR:BE00}\ntujuan saja: meraih kemenangan sebanyak mungkin!{VAR:0114:0015}"
+    },
+    {
+      "index": 2,
+      "label": "msg_yukari_infinit_talk_03",
+      "flags": 4,
+      "text": "Sebagai bentuk kebaikan hatiku, akan kucatat\njuga rekor kemenangan beruntun terpanjangmu!{VAR:0114:0015}"
+    },
+    {
+      "index": 3,
+      "label": "msg_yukari_infinit_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Saat ini, rekormu {VAR:0205:0002,002C} kemenangan,\n{VAR:0100:0000} sayang.{VAR:0114:0015}"
+    },
+    {
+      "index": 4,
+      "label": "msg_yukari_infinit_talk_05",
+      "flags": 0,
+      "text": "Maukah kamu ikut serta dalam Le Super-Tournoi de\nJacinthe Infinite?{VAR:0114:0015}"
+    },
+    {
+      "index": 5,
+      "label": "msg_yukari_infinit_select_01",
+      "flags": 4,
+      "text": "Aku mau coba!"
+    },
+    {
+      "index": 6,
+      "label": "msg_yukari_infinit_select_07",
+      "flags": 0,
+      "text": "Bisa ulangi penjelasannya?"
+    },
+    {
+      "index": 7,
+      "label": "msg_yukari_infinit_select_02",
+      "flags": 4,
+      "text": "Kayaknya aku lewat dulu"
+    },
+    {
+      "index": 8,
+      "label": "msg_yukari_infinit_talk_06",
+      "flags": 0,
+      "text": "Jawaban yang sungguh menyenangkan!{VAR:0114:0015}"
+    },
+    {
+      "index": 9,
+      "label": "msg_yukari_infinit_talk_07",
+      "flags": 0,
+      "text": "Très bien! Tanpa buang waktu lagi, mari kita\nlanjut ke pertarungan ke-{VAR:0205:0002,002C}, ya?{VAR:0114:0015}"
+    },
+    {
+      "index": 10,
+      "label": "msg_yukari_infinit_talk_08",
+      "flags": 0,
+      "text": "Silakan temui aku lagi kapan pun kamu siap\nuntuk berpartisipasi!{VAR:0114:0015}"
+    },
+    {
+      "index": 11,
+      "label": "msg_yukari_infinit_talk_09",
+      "flags": 0,
+      "text": "Memukau seperti biasa! Nah, bagaimana kalau\nkita mulai pertarungan berikutnya?{VAR:0114:0015}"
+    },
+    {
+      "index": 12,
+      "label": "msg_yukari_infinit_select_03",
+      "flags": 0,
+      "text": "Ayo mulai!"
+    },
+    {
+      "index": 13,
+      "label": "msg_yukari_infinit_select_04",
+      "flags": 0,
+      "text": "Enggak, makasih"
+    },
+    {
+      "index": 14,
+      "label": "msg_yukari_infinit_talk_09_2",
+      "flags": 4,
+      "text": "Apa kamu benar-benar puas hanya dengan\n{VAR:0205:0002,002C} pertarungan saja?{VAR:0114:0015}"
+    },
+    {
+      "index": 15,
+      "label": "msg_yukari_infinit_select_05",
+      "flags": 0,
+      "text": "Ayo lanjut terus!"
+    },
+    {
+      "index": 16,
+      "label": "msg_yukari_infinit_select_06",
+      "flags": 4,
+      "text": "Kurasa sudah cukup"
+    },
+    {
+      "index": 17,
+      "label": "msg_yukari_infinit_talk_10",
+      "flags": 0,
+      "text": "Quel dommage... Tak disangka keseruan tanpa\nbatas kita ternyata ada batasnya juga...{VAR:0114:0015}"
+    },
+    {
+      "index": 18,
+      "label": "msg_yukari_infinit_talk_11",
+      "flags": 0,
+      "text": "Kali ini, kamu berhasil meraih\n{VAR:0205:0002,002C} kemenangan beruntun!{VAR:0114:0015}"
+    },
+    {
+      "index": 19,
+      "label": "msg_yukari_infinit_talk_12",
+      "flags": 0,
+      "text": "Datanglah lagi secepatnya! Aku hampir tak sabar\nmenantikan tête-à-tête sengit kita berikutnya!{VAR:0114:0015}"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "category": "script",
+  "stem": "sub_096",
+  "rel_dat_path": "ik_message/dat/English/script/sub_096.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_be16f1103f525c2321309165851ff819",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_096_001_talk_01",
+      "flags": 4,
+      "text": "Aku bingung harus bagaimana... Meditite-ku\ntak bisa fokus lama sama sekali.{VAR:0114:0179}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_096_001_talk_03",
+      "flags": 4,
+      "text": "Sepertinya aku tak punya pilihan selain minta\nbantuan dari sang master yoga legendaris!{VAR:0114:0179}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_096_001_talk_05",
+      "flags": 4,
+      "text": "Kudengar dari teman yogiku, sang master yoga\nberlatih di “satu lingkaran di antara lima,”{VAR:BE00}\ntempat “{VAR:FF00:0006}jam menunjuk pukul 12:00{VAR:FF00:0000}.”{VAR:0114:0179}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_096_001_talk_06",
+      "flags": 4,
+      "text": "Saat tiba di lingkaran itu, katanya sang master\nada di “{VAR:FF00:0006}tempat paling dekat dengan surga{VAR:FF00:0000}.”{VAR:0114:0179}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_096_001_talk_08",
+      "flags": 0,
+      "text": "Tolong! Bisa bantu aku mencari sang master\nyoga legendaris? Demi Meditite!{VAR:0114:0179}"
+    },
+    {
+      "index": 6,
+      "label": "msg_edf8a80e4825823f672ba4aa130c17e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_096_002_talk_01",
+      "flags": 4,
+      "text": "Kabarnya sang master yoga legendaris ada di\n“tempat paling dekat dengan surga” di “satu{VAR:BE00}\nlingkaran di antara lima” yang “menunjuk 12:00.”{VAR:0114:0179}"
+    },
+    {
+      "index": 8,
+      "label": "msg_3d8b26169cb44de60839bcb1bd13c700",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_096_010_talk_01",
+      "flags": 4,
+      "text": "Baiklah, Medicham! Cukup sekian latihan kita\nhari ini."
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_096_010_talk_02",
+      "flags": 4,
+      "text": "Oh? Ada perlu sesuatu?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_096_010_talk_03",
+      "flags": 0,
+      "text": "...Benar. Akulah orang yang disebut-sebut\nsebagai master yoga legendaris.{VAR:0114:019D}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_096_010_talk_04",
+      "flags": 0,
+      "text": "Jadi, ada urusan apa datang menemuiku hari ini?{VAR:0114:019D}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_096_010_talk_06",
+      "flags": 4,
+      "text": "Em, halo. Aku mau bicara soal Meditite-ku...\nIa benar-benar susah tetap fokus!{VAR:0114:0179}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_096_010_talk_07",
+      "flags": 4,
+      "text": "Aku selalu memberinya makan yang banyak, jadi\ntak mungkin dia terganggu rasa lapar!{VAR:0114:0179}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_096_010_talk_10",
+      "flags": 0,
+      "text": "Nah, justru di situlah masalahnya.{VAR:0114:019D}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_096_010_talk_11",
+      "flags": 0,
+      "text": "Meditite milikmu seharusnya hanya makan satu\nBerry setiap hari.{VAR:0114:019D}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_096_010_talk_12",
+      "flags": 4,
+      "text": "Makan lebih dari yang dibutuhkan bisa memberi\nbeban berlebih pada tubuh Meditite, tahu.{VAR:0114:019D}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_096_010_talk_13",
+      "flags": 0,
+      "text": "Apa...? Tapi aku kan cuma—{VAR:0114:0179}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_096_010_talk_14",
+      "flags": 0,
+      "text": "Jangan khawatir. Aku akan mengajarimu semua\nyang perlu kamu tahu, mulai dari dasarnya.{VAR:0114:019D}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_096_010_talk_16",
+      "flags": 0,
+      "text": "Benarkah? Terima kasih banyak! Pantas orang\nmenyebutmu sang master yoga legendaris!{VAR:0114:0179}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_096_010_talk_17",
+      "flags": 0,
+      "text": "Medi!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_096_010_talk_18",
+      "flags": 4,
+      "text": "Dan terima kasih sudah membantuku menemukan\norang yang kucari!{VAR:0114:0179}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_096_010_talk_19",
+      "flags": 4,
+      "text": "Aku takkan kuat cuma makan satu Berry sehari,\ntapi aku akan menjaga kesehatanku baik-baik{VAR:BE00}\nagar bisa merawat Meditite dengan baik!{VAR:0114:0179}"
+    },
+    {
+      "index": 24,
+      "label": "msg_1c5060c72f5341a74108f27a05547899",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_096_255_talk_01",
+      "flags": 0,
+      "text": "Meditite dan aku sering bermeditasi bersama,\ntapi cuma aku yang selalu ketiduran...{VAR:0114:0179}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_096_255_talk_02",
+      "flags": 0,
+      "text": "Fokus datang dari latihan yang tekun.{VAR:0114:019D}"
+    }
+  ]
+}

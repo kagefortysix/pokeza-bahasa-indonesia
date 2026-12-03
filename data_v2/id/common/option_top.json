@@ -1,0 +1,43 @@
+{
+  "category": "common",
+  "stem": "option_top",
+  "rel_dat_path": "ik_message/dat/English/common/option_top.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_b59b6f997cdca69ab73bbfc962c5406c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_option_top_tips_title_00",
+      "flags": 0,
+      "text": "Tips Wisata"
+    },
+    {
+      "index": 2,
+      "label": "msg_ui_option_top_operation_title_00",
+      "flags": 0,
+      "text": "Kontrol Game"
+    },
+    {
+      "index": 3,
+      "label": "msg_ui_option_top_setting_title_00",
+      "flags": 0,
+      "text": "Pengaturan"
+    },
+    {
+      "index": 4,
+      "label": "msg_297cef40346d486a64a23fddc9b3f8ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_ui_option_top_option_01",
+      "flags": 0,
+      "text": "Tutup"
+    }
+  ]
+}

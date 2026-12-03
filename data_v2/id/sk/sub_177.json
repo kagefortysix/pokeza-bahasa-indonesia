@@ -1,0 +1,445 @@
+{
+  "category": "sk",
+  "stem": "sub_177",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_177.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_177_001_talk_01",
+      "flags": 0,
+      "text": "Hei, anak Team MZ!{VAR:0114:001D}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_177_001_talk_02",
+      "flags": 4,
+      "text": "Aku harus bantuin orang. Jadi kamu harus\nbantuin AKU. Ngerti?{VAR:0114:001D}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_177_000_select_01",
+      "flags": 0,
+      "text": "Siap, ngerti!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_177_000_select_02",
+      "flags": 0,
+      "text": "Ngerti..."
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_177_001_talk_03",
+      "flags": 0,
+      "text": "Bagus.{VAR:0114:001D}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_177_001_talk_04",
+      "flags": 0,
+      "text": "Jadi gini—aku dengar suara jeritan dari\npintu masuk saluran air itu.{VAR:0114:001D}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_177_001_talk_05",
+      "flags": 4,
+      "text": "Aku harus ngecek ada apa, tapi katanya ada\nPokémon tipe Ghost seram di dalam sana...{VAR:0114:001D}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_177_001_talk_06",
+      "flags": 4,
+      "text": "Aku tahu bos cukup mengandalkanmu, jadi kamu\npasti nggak keberatan bantuin aku sebentar.{VAR:0114:001D}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_177_001_talk_08",
+      "flags": 0,
+      "text": "Bukan karena ada yang takut di sini, jelas!\nSiapa yang takut? Siapa bilang aku takut?{VAR:0114:001D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_177_001_talk_09",
+      "flags": 0,
+      "text": "Kamu kan tangguh dan suka nolong kota ini?\nNah, ini kesempatanmu! Masuk sana!{VAR:0114:001D}"
+    },
+    {
+      "index": 10,
+      "label": "msg_2c4faa324ae0ada0a33e76886082c323",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_177_010_talk_11",
+      "flags": 0,
+      "text": "Waktunya sisir saluran air! Kamu duluan.{VAR:0114:001D}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_177_010_talk_12",
+      "flags": 0,
+      "text": "Jangan lihatin aku gitu! Aku nggak takut!\nWajar kan kalau jagoan ditaruh di depan!{VAR:0114:001D}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_177_010_talk_01",
+      "flags": 0,
+      "text": "Hah. Kayaknya normal aja sih, buat saluran air.{VAR:0114:001D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_177_010_talk_02",
+      "flags": 0,
+      "text": "Tunggu, apaan tuh?{VAR:0114:001D}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_177_010_talk_03",
+      "flags": 0,
+      "text": "GYAAAH!!!{VAR:0114:001D}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_177_010_talk_04",
+      "flags": 0,
+      "text": "Pokémon-Pokémon ini kayaknya lagi tidur..."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_177_010_talk_08",
+      "flags": 4,
+      "text": "Ohhh tidak. Aku pernah dengar makhluk ini\ndi cerita hantu... Mereka Cofagrigus!{VAR:0114:001D}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_177_010_talk_09",
+      "flags": 4,
+      "text": "Katanya mereka suka menjebak orang\ndi dalam tubuhnya...{VAR:0114:001D}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_177_010_talk_10",
+      "flags": 0,
+      "text": "K-kamu harus serang mereka! Kita harus usir\nmereka dan cari siapa yang teriak tadi!{VAR:0114:001D}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_177_010_wait_01",
+      "flags": 0,
+      "text": "Ayo gerak! Kita harus memeriksa\ngorong-gorong ini!{VAR:0114:001D}"
+    },
+    {
+      "index": 21,
+      "label": "msg_8d6061af91efed83bee7e76cda1743e4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_177_011_talk_01",
+      "flags": 0,
+      "text": "Guh wuh wuh wuhn..."
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_177_011_talk_03",
+      "flags": 4,
+      "text": "Sepertinya tidak ada siapa-siapa yang terjebak\ndi dalam Cofagrigus ini."
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_177_011_talk_02",
+      "flags": 0,
+      "text": "Cofagrigus itu melayang pergi..."
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_177_011_talk_04",
+      "flags": 0,
+      "text": "tapi kamu bisa merasakan masih ada yang lain\nberkeliaran di sekitar gorong-gorong."
+    },
+    {
+      "index": 26,
+      "label": "msg_e570f75cbf2cc98b6ab375ce6bbfde29",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_177_012_talk_01",
+      "flags": 0,
+      "text": "Guh wuhhh wuh..."
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_177_012_talk_03",
+      "flags": 4,
+      "text": "Sepertinya tidak ada siapa-siapa yang terjebak\ndi dalam Cofagrigus ini."
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_177_012_talk_02",
+      "flags": 0,
+      "text": "Cofagrigus itu melayang pergi..."
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_177_012_talk_04",
+      "flags": 0,
+      "text": "tapi kamu bisa merasakan masih ada yang lain\nberkeliaran di sekitar gorong-gorong."
+    },
+    {
+      "index": 31,
+      "label": "msg_43f634c1750e5bc95bd523c8ebb512ad",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_177_013_talk_01",
+      "flags": 0,
+      "text": "Guh guwah..."
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_177_013_talk_04",
+      "flags": 4,
+      "text": "Sepertinya tidak ada siapa-siapa yang terjebak\ndi dalam Cofagrigus ini."
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_177_013_talk_02",
+      "flags": 0,
+      "text": "Cofagrigus itu melayang pergi..."
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_177_013_talk_03",
+      "flags": 4,
+      "text": "Sepertinya dia menjatuhkan sesuatu saat pergi."
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_177_013_talk_05",
+      "flags": 0,
+      "text": "Kamu bisa merasakan masih ada Cofagrigus lain\nyang berkeliaran di sekitar gorong-gorong."
+    },
+    {
+      "index": 37,
+      "label": "msg_1941a2d60c7b6c1b948f15831e45f951",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_177_014_talk_01",
+      "flags": 0,
+      "text": "Guh guwah..."
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_177_014_talk_04",
+      "flags": 4,
+      "text": "Sepertinya tidak ada siapa-siapa yang terjebak\ndi dalam Cofagrigus ini."
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_177_014_talk_02",
+      "flags": 0,
+      "text": "Cofagrigus itu melayang pergi..."
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_177_014_talk_03",
+      "flags": 4,
+      "text": "Sepertinya dia menjatuhkan sesuatu saat pergi."
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_177_014_talk_05",
+      "flags": 0,
+      "text": "Kamu bisa merasakan masih ada Cofagrigus lain\nyang berkeliaran di sekitar gorong-gorong."
+    },
+    {
+      "index": 43,
+      "label": "msg_ae2966abb478da7614d6ba79596f6140",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_177_015_talk_01",
+      "flags": 0,
+      "text": "Gu. Gu. Guh. GUH."
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_177_015_talk_02",
+      "flags": 0,
+      "text": "Cofagrigus itu tampak tidak senang karena\ndibangunkan..."
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_177_015_talk_03",
+      "flags": 0,
+      "text": "Guh. Wuh. Wuh! WUH!!!"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_177_015_talk_04",
+      "flags": 4,
+      "text": "Dia marah! Awas, dia menyerang!"
+    },
+    {
+      "index": 48,
+      "label": "msg_4cc3a6a4ece943d339c95fb54d333aba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_177_015_talk_05",
+      "flags": 0,
+      "text": "Guhhh..."
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_177_015_talk_08",
+      "flags": 4,
+      "text": "Sepertinya tidak ada siapa-siapa yang terjebak\ndi dalam Cofagrigus ini."
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_177_015_talk_06",
+      "flags": 0,
+      "text": "Cofagrigus itu melayang pergi..."
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_177_015_talk_07",
+      "flags": 4,
+      "text": "Sepertinya dia menjatuhkan sesuatu saat pergi."
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_177_015_talk_09",
+      "flags": 0,
+      "text": "Kamu bisa merasakan masih ada Cofagrigus lain\nyang berkeliaran di sekitar gorong-gorong."
+    },
+    {
+      "index": 54,
+      "label": "msg_b6733e920adf8adda8eac99ddf3780d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_177_020_talk_01",
+      "flags": 4,
+      "text": "Silau banget di luar sini!{VAR:0114:01D6}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_177_020_select_01",
+      "flags": 4,
+      "text": "Kamu baik-baik saja?"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_177_020_select_02",
+      "flags": 0,
+      "text": "Apa yang terjadi?"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_177_020_talk_02",
+      "flags": 4,
+      "text": "Oh, eh... jujur saja, aku kelewat semangat\npas ketemu Cofagrigus di bawah sini.{VAR:BE00}\nJarang banget lihat mereka di Lumiose!{VAR:0114:01D6}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_177_020_talk_03",
+      "flags": 4,
+      "text": "Aku kelepasan sorak kegirangan, dan kayaknya\nsuaraku bikin Cofagrigus itu kesal.{VAR:0114:01D6}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_177_020_talk_04",
+      "flags": 0,
+      "text": "Jadinya dia marah dan menelanku bulat-bulat.{VAR:0114:01D6}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_177_020_talk_05",
+      "flags": 0,
+      "text": "Masalahnya, di dalam situ nyaman banget sampai\naku ketiduran. Kayaknya hampir tidur pulas.{VAR:0114:01D6}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_177_020_talk_06",
+      "flags": 0,
+      "text": "Jadi, agak malu sih, tapi makasih sudah\nmenyelamatkanku!{VAR:0114:01D6}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_177_020_wait_01",
+      "flags": 0,
+      "text": "Orang yang teriak tadi mungkin terkurung di\ndalam salah satu Cofagrigus itu...{VAR:BE01}\nKamu harus bereskan semuanya!{VAR:0114:001D}"
+    },
+    {
+      "index": 64,
+      "label": "msg_3e03315d86f668b3efec2ff208b5f3d6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0040}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_177_030_talk_01",
+      "flags": 0,
+      "text": "Hei, kerja bagus!{VAR:0114:001D}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_177_030_talk_02",
+      "flags": 0,
+      "text": "Akhirnya ketemu juga yang teriak tadi.\nSyukurlah kamu nggak apa-apa, Bung.{VAR:0114:001D}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_177_030_talk_03",
+      "flags": 0,
+      "text": "Hebat nih, bantu menjaga kedamaian Lumiose\nlagi. Prestasi baru buatmu!{VAR:0114:001D}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_177_030_talk_04",
+      "flags": 0,
+      "text": "Tentu saja, kamu nggak bakal punya kesempatan\nkalau bukan aku yang panggil. Makasih ya.{VAR:0114:001D}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_177_030_select_01",
+      "flags": 4,
+      "text": "Eh, di belakangmu..."
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_177_030_select_02",
+      "flags": 0,
+      "text": "Awas ketelan"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_177_030_talk_05",
+      "flags": 0,
+      "text": "Hah?{VAR:0114:001D}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_177_030_talk_06",
+      "flags": 0,
+      "text": "GYAAAH!!!{VAR:0114:001D}"
+    }
+  ]
+}

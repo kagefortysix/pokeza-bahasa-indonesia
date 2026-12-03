@@ -1,0 +1,25 @@
+{
+  "category": "common",
+  "stem": "emote",
+  "rel_dat_path": "ik_message/dat/English/common/emote.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "emote_01_01",
+      "flags": 0,
+      "text": "{VAR:012E:0000}"
+    },
+    {
+      "index": 1,
+      "label": "emote_02_01",
+      "flags": 0,
+      "text": "Berhenti"
+    },
+    {
+      "index": 2,
+      "label": "emote_02_02",
+      "flags": 0,
+      "text": "Kembali"
+    }
+  ]
+}

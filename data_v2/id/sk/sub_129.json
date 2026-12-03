@@ -1,0 +1,175 @@
+{
+  "category": "sk",
+  "stem": "sub_129",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_129.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_129_001_talk_01",
+      "flags": 4,
+      "text": "Aku bertekad membuat galette baru yang hebat,\nyang melampaui kehebatan Lumiose Galette!{VAR:0114:01AB}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_129_001_talk_02",
+      "flags": 0,
+      "text": "Namun ada masalah dengan rencanaku yang hebat\nini...{VAR:0114:01AB}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_129_001_talk_03",
+      "flags": 4,
+      "text": "Aku belum punya Pokémon yang gagah nan elegan\nuntuk menyajikan galette hebatku ke pelanggan.{VAR:0114:01AB}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_129_001_talk_04",
+      "flags": 0,
+      "text": "Padahal nama kafe kami adalah Café Gallant!{VAR:0114:01AB}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_129_001_talk_05",
+      "flags": 0,
+      "text": "Mungkin ingin terlihat gagah itu ketinggalan\nzaman, tapi itu ada di nama kafe kami...{VAR:BE01}\nAku ingin menghormati sejarah dan harapan\nyang terkandung dalam nama itu.{VAR:0114:01AB}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_129_001_talk_06",
+      "flags": 0,
+      "text": "Maaf—sepertinya aku melantur...{VAR:BE01}\nIntinya aku butuh Pokémon gagah dan berkelas\nyang bisa membantu mengantar galette{VAR:BE00}\nhebatku ke pelanggan dengan penuh gaya!{VAR:0114:01AB}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_129_001_talk_07",
+      "flags": 0,
+      "text": "Tolong bantu aku dapatkan Pokémon paling\ngagah itu, Indeedee yang keren tanpa usaha!{VAR:0114:01AB}"
+    },
+    {
+      "index": 7,
+      "label": "msg_d3f455c8a863b0768bdff79606a76fb5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_129_002_talk_01",
+      "flags": 0,
+      "text": "Apa kamu punya Indeedee yang bisa diberikan\npadaku?{VAR:0114:01AB}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_129_002_select_01",
+      "flags": 4,
+      "text": "Aku punya!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_129_002_select_02",
+      "flags": 0,
+      "text": "Belum sih..."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_129_002_talk_02",
+      "flags": 0,
+      "text": "Sungguh?! Oh, punya Indeedee di sini nilainya\nsetara banyak pekerja manusia!{VAR:0114:01AB}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_129_002_talk_03",
+      "flags": 4,
+      "text": "Oh, kumohon! Aku harus punya Indeedee! Aku\nyakin cuma Pokémon itu yang cocok!{VAR:0114:01AB}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_129_002_speech_01",
+      "flags": 4,
+      "text": "Andai saja aku punya Indeedee yang gagah..."
+    },
+    {
+      "index": 14,
+      "label": "msg_c0a456c71a81322ddbc9ef7b4d845560",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_129_010_talk_01",
+      "flags": 0,
+      "text": "Ya! Kegagahannya terpancar kuat dari Indeedee!\nIni dia yang kucari!{VAR:0114:01AB}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_129_010_talk_10",
+      "flags": 0,
+      "text": "Ya! Kegagahannya! Semua Indeedee amat gagah.\nGadis yang gagah, bisa dibilang begitu!{VAR:0114:01AB}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_129_010_talk_02",
+      "flags": 0,
+      "text": "Kini saatnya menyiapkan Lumiose Galette hebat\nyang melampaui Lumiose Galette biasa!{VAR:0114:01AB}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_129_010_talk_03",
+      "flags": 4,
+      "text": "Akan kunamai... Giga Lumiose Galette! Benar,\nkita langsung melompati Mega!{VAR:BE01}\nPemikiran brilian dan tindakan tegas inilah\nyang dibutuhkan untuk benar-benar gagah!{VAR:0114:01AB}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_129_010_talk_04",
+      "flags": 4,
+      "text": "Indeedee! Tolong sajikan Giga Lumiose Galette\nini untuk pelanggan kita.{VAR:0114:01AB}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_129_010_talk_05",
+      "flags": 4,
+      "text": "Oh. Hmm. Ukurannya terlalu besar sampai tak\nada ruang menyajikan kopi atau lainnya...{VAR:0114:01AB}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_129_010_talk_06",
+      "flags": 0,
+      "text": "Mungkin kegagahan memang ada batasnya.{VAR:0114:01AB}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_129_010_talk_07",
+      "flags": 0,
+      "text": "Tapi setidaknya aku tetap bisa melihat layanan\ngagah Indeedee—itu patut dirayakan!{VAR:0114:01AB}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_129_010_talk_08",
+      "flags": 4,
+      "text": "Indee."
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_129_010_talk_09",
+      "flags": 4,
+      "text": "Indeedee! Bersama-sama kita akan membawa\nkejayaan lebih besar bagi Café Gallant!{VAR:0114:01AB}"
+    },
+    {
+      "index": 25,
+      "label": "msg_dac0b7fe3879ad1c51258ddd8248b2c2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_129_255_talk_01",
+      "flags": 0,
+      "text": "Karena Giga Lumiose Galette ternyata kebesaran,\naku mempertimbangkan Mega Lumiose Galette...{VAR:0114:01AB}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_129_255_talk_02",
+      "flags": 4,
+      "text": "Indee."
+    }
+  ]
+}

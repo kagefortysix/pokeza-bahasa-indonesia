@@ -1,0 +1,271 @@
+{
+  "category": "sk",
+  "stem": "sub_160",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_160.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_160_01_talk_01",
+      "flags": 4,
+      "text": "Cup, cup, Toxie, jangan nangis...{VAR:0114:01C7}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_160_01_talk_02",
+      "flags": 0,
+      "text": "Uweee!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_160_01_select_01",
+      "flags": 0,
+      "text": "Ada masalah apa nih?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_160_01_select_02",
+      "flags": 0,
+      "text": "Kenapa Pokémon-mu nangis?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_160_01_talk_03",
+      "flags": 4,
+      "text": "Oh! Jadi aku kasih Toxie—Toxel-ku—satu\nLumiose Galette. Pas aku lengah sebentar,{VAR:BE00}\ngalette-nya lenyap...{VAR:0114:01C7}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_160_01_talk_04",
+      "flags": 4,
+      "text": "Aku kenal banget sama Pokémon-ku—Toxie itu\nsuka makan pelan-pelan. Mustahil seluruh{VAR:BE00}\ngalette-nya langsung habis secepat itu.{VAR:0114:01C7}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_160_01_talk_05",
+      "flags": 0,
+      "text": "Kamu mau bantu cariin Lumiose Galette\npunya Toxie yang hilang nggak?{VAR:0114:01C7}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_160_01_talk_06",
+      "flags": 0,
+      "text": "Uweee!"
+    },
+    {
+      "index": 8,
+      "label": "msg_7bde61d99b03c74cda5fd789ea4d6de8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_160_10_talk_01",
+      "flags": 4,
+      "text": "Kamu bersedia bantu cariin Lumiose Galette\npunya Toxie yang hilang?{VAR:0114:01C7}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_160_10_select_01",
+      "flags": 0,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_160_10_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_160_10_talk_02",
+      "flags": 4,
+      "text": "Aku bakal berterima kasih banget kalau kamu\nmau cari! Lihat tuh Toxie-ku yang sedih...{VAR:0114:01C7}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_160_10_talk_03",
+      "flags": 0,
+      "text": "Makasih banyak ya! Sayangnya aku nggak punya\npetunjuk sama sekali...{VAR:0114:01C7}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_160_10_talk_04",
+      "flags": 0,
+      "text": "Kikiki..."
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_160_10_talk_05",
+      "flags": 0,
+      "text": "Toh!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_160_10_talk_06",
+      "flags": 0,
+      "text": "Toxie! Pokémon itu yang nyuri Lumiose\nGalette milikmu?!{VAR:0114:01C7}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_160_10_talk_07",
+      "flags": 0,
+      "text": "Trainer yang baik, tolong kejar Pokémon itu!\nNickit itu harus ditangkap!{VAR:0114:01C7}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_160_10_talk_08",
+      "flags": 0,
+      "text": "Uweee!"
+    },
+    {
+      "index": 19,
+      "label": "msg_3cc84ed9db21d420189af39ba65cba9b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_160_lost_talk_01",
+      "flags": 0,
+      "text": "Kamu kehilangan jejak Nickit! Lebih baik\nkembali ke pemberi misi..."
+    },
+    {
+      "index": 21,
+      "label": "msg_d143952c19557505c43047c2b07e9d85",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_160_20_talk_01",
+      "flags": 0,
+      "text": "Dekati Nickit dan tantang dia bertarung\nsupaya kamu bisa menangkapnya!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_160_20_talk_02",
+      "flags": 0,
+      "text": "Kamu harus ikuti Nickit melewati arkade\npertokoan dan menangkapnya!"
+    },
+    {
+      "index": 24,
+      "label": "msg_4d6654780ebd100319d4336b9e735560",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_160_30_talk_01",
+      "flags": 0,
+      "text": "Nickit sudah tersudut! Sekarang, tantang\ndia bertarung supaya kamu bisa menangkapnya!"
+    },
+    {
+      "index": 26,
+      "label": "msg_f79baf734582364e5175a4a836991937",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_160_40_talk_01",
+      "flags": 0,
+      "text": "Tangkap Nickit itu sebelum dia keluyuran\nnyuri lebih banyak Lumiose Galette!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_160_40_talk_02",
+      "flags": 0,
+      "text": "Kikiki. ♪"
+    },
+    {
+      "index": 29,
+      "label": "msg_5e9aa3953c3361121a9d608dd5e34a6e",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_160_41_talk_01",
+      "flags": 0,
+      "text": "Tangkap Nickit itu sebelum dia keluyuran\nnyuri lebih banyak Lumiose Galette!"
+    },
+    {
+      "index": 31,
+      "label": "msg_4d0719c5bfca888b9632eb72f0e54bd5",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_160_42_talk_01",
+      "flags": 0,
+      "text": "Kamu berhasil nangkap Nickit si pencuri itu!{VAR:0114:01C7}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_160_42_talk_02",
+      "flags": 0,
+      "text": "Nickit nakal! Jangan jadi pencuri dong!{VAR:0114:01C7}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_160_42_talk_03",
+      "flags": 0,
+      "text": "Nik..."
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_160_42_talk_04",
+      "flags": 4,
+      "text": "Kalau kamu cuma pengin camilan, pasti aku\nkasih kok asal kamu datang dan minta baik-baik!{VAR:0114:01C7}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_160_42_talk_05",
+      "flags": 0,
+      "text": "Nih, Lumiose Galette yang baru. Kali ini\nkalian berdua makan bareng-bareng ya.{VAR:0114:01C7}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_160_42_talk_06",
+      "flags": 0,
+      "text": "Kikiki. ♪"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_160_42_talk_07",
+      "flags": 0,
+      "text": "Toh! ♪"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_160_42_talk_08",
+      "flags": 4,
+      "text": "Aku paham Pokémon liar kadang terpaksa mencuri\nmakanan dari orang demi bertahan hidup...{VAR:BE01}\nTapi ini Lumiose. Kita bisa cari cara hidup\nberdampingan yang lebih ramah dengan Pokémon!{VAR:0114:01C7}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_160_42_talk_09",
+      "flags": 4,
+      "text": "Syukurlah berakhir baik. Sepertinya Toxie\nsekarang punya teman baru, berkat kamu.{VAR:BE01}\nTerima kasih banyak atas bantuanmu!{VAR:0114:01C7}"
+    },
+    {
+      "index": 41,
+      "label": "msg_89c5efa5539d8200ba49f81a098cfc8f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_160_255_talk_01",
+      "flags": 0,
+      "text": "Pokémon liar yang bertahan hidup di jalanan\nkota ini tangguh juga, ya?{VAR:0114:01C7}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_160_255_talk_02",
+      "flags": 0,
+      "text": "Toh! ♪"
+    }
+  ]
+}

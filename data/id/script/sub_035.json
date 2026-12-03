@@ -1,0 +1,109 @@
+{
+  "category": "script",
+  "stem": "sub_035",
+  "rel_dat_path": "ik_message/dat/English/script/sub_035.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_3cbf45e2ff6920bab7051f677887382f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_035_001_talk_01",
+      "flags": 0,
+      "text": "Hei, Kawan. Pokémon burung itu bermacam-macam\nbentuk dan ukurannya—kita semua tahu itu, kan?{VAR:0114:0144}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_035_001_talk_02",
+      "flags": 0,
+      "text": "Tapi Pidgey, Pidgeotto, dan Pidgeot selalu\npunya tempat spesial di hatiku!{VAR:0114:0144}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_035_001_talk_03",
+      "flags": 4,
+      "text": "Aku bahkan gabung ke perusahaan kurir tempatku\nbekerja karena logonya Pokémon burung!{VAR:BE01}\nWalau itu Talonflame sih, bukan Pidgeot atau\nsemacamnya...{VAR:0114:0144}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_035_001_talk_04",
+      "flags": 0,
+      "text": "Pidgeot dan lini evolusinya bisa memakai Move\nFly, lho. Move itu keren banget!{VAR:0114:0144}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_035_001_talk_06",
+      "flags": 0,
+      "text": "Mau mencicipi dahsyatnya Move Fly dari\nPokémon burung milikku?!{VAR:0114:0144}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_035_001_talk_07",
+      "flags": 0,
+      "text": "Bilang saja kalau kamu sudah siap menghadapi\ntimku yang terbang tinggi ini!{VAR:0114:0144}"
+    },
+    {
+      "index": 7,
+      "label": "msg_245f9040fe97e505486c8102f122e3ef",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_035_010_talk_01",
+      "flags": 4,
+      "text": "Aku yakin kamu bakal jatuh hati sama Pidgeot\ndkk. begitu melawan mereka! Ayo bertarung?{VAR:0114:0144}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_035_010_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_035_010_select_02",
+      "flags": 0,
+      "text": "Nggak dulu, makasih!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_035_010_talk_02",
+      "flags": 4,
+      "text": "Yah, kok gitu? Ayolah, beri kesempatan buat\nPokémon burungku memikat hatimu!{VAR:0114:0144}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_035_010_talk_03",
+      "flags": 4,
+      "text": "Sip laaah! Pertama, maju Pidgey! Terbanglah\ntinggi ke langit, sahabat berbuluku!{VAR:0114:0144}"
+    },
+    {
+      "index": 13,
+      "label": "msg_e497424c0728eca3ac4cc23888cbafc4",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_035_020_talk_01",
+      "flags": 0,
+      "text": "Hmph. Memang kalah sih, tapi Pokémon burungku\ntampil memukau, kan? Kamu pasti terpukau deh!{VAR:0114:0144}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_035_020_talk_02",
+      "flags": 0,
+      "text": "Seisi Lumiose juga pasti terpukau begitu aku\nsebarkan betapa kerennya Pidgeot.{VAR:0114:0144}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_035_020_talk_08",
+      "flags": 0,
+      "text": "Suatu hari nanti, bakal kubujuk kantorku\nganti logo dari Talonflame jadi Pidgeot!\nLihat saja nanti!{VAR:0114:0144}"
+    }
+  ]
+}

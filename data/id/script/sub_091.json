@@ -1,0 +1,211 @@
+{
+  "category": "script",
+  "stem": "sub_091",
+  "rel_dat_path": "ik_message/dat/English/script/sub_091.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_2db803071eb49a88db5753ea3afad495",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_0a811f66443c88092a73fa234c520cda",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "msg_564a64f2fdad67c6c9b2cd0fe1266ada",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_091_001_talk_01",
+      "flags": 0,
+      "text": "Siapa yang menggali lubang besar ini tepat di\ntengah taman kami?!{VAR:0114:001D}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_091_001_talk_02",
+      "flags": 0,
+      "text": "Hei, aku kenal kamu... Anggota Team MZ, kan!{VAR:BE01}\nDengar ya, Tuan Corbeau paling benci kalau\ntamannya diacak-acak!{VAR:0114:001D}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_091_001_talk_03",
+      "flags": 0,
+      "text": "Jadi kalau tak mau kena getahnya, lebih baik\nkamu cari tahu siapa pelakunya!{VAR:0114:001D}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_091_001_talk_05",
+      "flags": 0,
+      "text": "Pelakunya pasti menggali di tempat lain juga.\nIkuti jejak lubangnya untuk menemukannya!{VAR:0114:001D}"
+    },
+    {
+      "index": 7,
+      "label": "msg_9558e9000dbdf362ec713297287d60fa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_091_002_talk_01",
+      "flags": 0,
+      "text": "Pelakunya pasti menggali di tempat lain juga.\nIkuti jejak lubangnya untuk menemukannya!{VAR:0114:001D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_7287878df7f772886fef4567622e1aa9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_091_010_sys_01",
+      "flags": 0,
+      "text": "Siapa pun—atau apa pun—yang menggali lubang\nini sepertinya sembunyi di dalam... Periksa?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_091_010_select_01",
+      "flags": 4,
+      "text": "Aku akan periksa"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_091_010_select_02",
+      "flags": 4,
+      "text": "Biarkan saja"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_091_010_talk_01",
+      "flags": 0,
+      "text": "Ba-dril!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_091_010_talk_02",
+      "flags": 0,
+      "text": "Lubang ini tampaknya terhubung di bawah tanah.\nIkuti saja untuk menemukan pelaku sebenarnya!"
+    },
+    {
+      "index": 15,
+      "label": "msg_90641dbfdbc186045325fa76527f4726",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_091_020_talk_01",
+      "flags": 0,
+      "text": "Ba-drilll."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_091_020_talk_02",
+      "flags": 0,
+      "text": "Hei, kroco Team MZ! Awas saja kalau belum\nketemu siapa yang bikin lubang-lubang itu...{VAR:0114:001D}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_091_020_select_01",
+      "flags": 4,
+      "text": "Pelakunya Pokémon ini"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_091_020_select_02",
+      "flags": 4,
+      "text": "Pelakunya Drilbur ini"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_091_020_talk_03",
+      "flags": 4,
+      "text": "Oh, Pokémon ya?{VAR:BE01}\nTetap saja dia harus tanggung jawab atas ulahnya\ndi taman kami! Kubawa dia ke kantor!{VAR:0114:001D}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_091_020_talk_04",
+      "flags": 4,
+      "text": "Kamu juga ikut, kroco Team MZ!{VAR:0114:001D}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_091_020_talk_05",
+      "flags": 0,
+      "text": "Ba-drilll."
+    },
+    {
+      "index": 23,
+      "label": "msg_458e0815cf99cfc1b40e3e7a754e0c8a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_091_030_talk_03",
+      "flags": 0,
+      "text": "Tak peduli Pokémon atau manusia, kalau bikin\nmasalah harus tanggung jawab membereskannya!{VAR:BE01}\nAyo kerja! Pastikan taman ini kembali rapi\nseperti baru!{VAR:0114:001D}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_091_030_talk_04",
+      "flags": 0,
+      "text": "Ba-dril!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_091_030_talk_05",
+      "flags": 0,
+      "text": "Wah, lumayan juga! Malah terlihat lebih bagus\ndari sebelumnya.{VAR:0114:001D}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_091_030_talk_07",
+      "flags": 0,
+      "text": "Ba-dril!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_091_030_talk_08",
+      "flags": 0,
+      "text": "Semangatmu boleh juga, kuakui itu. Kamu kuizinkan\ngabung ke Rust Syndicate sebagai salah satu{VAR:BE00}\nanak buahku! Biar tak bikin onar lagi!{VAR:0114:001D}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_091_030_talk_09",
+      "flags": 0,
+      "text": "Tapi pertama, kami harus mengajarimu jurus\ntipe Steel atau Poison. Masa anggota{VAR:BE00}\nRust Syndicate tak punya jurus andalan kami!{VAR:0114:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_091_030_talk_10",
+      "flags": 0,
+      "text": "Ayo carikan kamu TM berisi Poison Jab. Ini bukan\ntawar-menawar—kamu wajib pelajari jurus itu!{VAR:0114:001D}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_091_030_talk_14",
+      "flags": 0,
+      "text": "Ba-dril!"
+    },
+    {
+      "index": 32,
+      "label": "msg_49693f66e95f82f4f411ec02e9859b89",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_091_255_talk_01",
+      "flags": 0,
+      "text": "Eh, aku baru tahu kalau Drilbur berevolusi, dia\ndapat tipe Steel! Rasanya kayak memang sudah{VAR:BE00}\ntakdirnya gabung ke Rust Syndicate!{VAR:0114:001D}"
+    }
+  ]
+}

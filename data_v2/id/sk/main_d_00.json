@@ -1,0 +1,1513 @@
+{
+  "category": "sk",
+  "stem": "main_d_00",
+  "rel_dat_path": "ik_message/dat/English/sk/main_d_00.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_d00_0000_talk_01",
+      "flags": 0,
+      "text": "Ada misi sampingan baru menunggumu di\natap Hotel Z!"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_d00_0000_talk_02",
+      "flags": 0,
+      "text": "Pergilah ke atap Hotel Z!"
+    },
+    {
+      "index": 2,
+      "label": "msg_970aaf6944b66c761b20e7937d9fecbe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_d00_0100_talk_01",
+      "flags": 0,
+      "text": "Apakah kamu {VAR:0100:0000}?{VAR:0114:0004}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_d00_0100_select_01",
+      "flags": 4,
+      "text": "Ya, benar"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_d00_0100_select_02",
+      "flags": 0,
+      "text": "KAMU siapa?"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_d00_0100_select_03",
+      "flags": 0,
+      "text": "Kenapa kamu di atap?"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_d00_0100_talk_02",
+      "flags": 0,
+      "text": "Bagus sekali!{VAR:0114:0004}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_d00_0100_talk_03",
+      "flags": 0,
+      "text": "Tenang, tenang! Semua ada waktunya.{VAR:0114:0004}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_d00_0100_talk_04",
+      "flags": 4,
+      "text": "Suasana misterius bikin adegannya jadi\nmenarik, ya kan?{VAR:0114:0004}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_d00_0100_talk_05",
+      "flags": 0,
+      "text": "Maaf ya agak ketinggian, izinkan aku\nmemperkenalkan diri.{VAR:0114:0004}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_d00_0100_talk_06",
+      "flags": 0,
+      "text": "Namaku Ansha.{VAR:0114:01A5}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_d00_0100_talk_07",
+      "flags": 4,
+      "text": "Dan ini Hoopa, si Pokémon Usil.{VAR:0114:01A5}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_d00_0100_talk_08",
+      "flags": 0,
+      "text": "Pii hya hya!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_d00_0100_talk_09",
+      "flags": 4,
+      "text": "Aku datang ke atap hotelmu ini membawa\nsebuah permintaan khusus.{VAR:0114:01A5}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_d00_0100_talk_10",
+      "flags": 4,
+      "text": "Permintaan yang pas untuk Team MZ yang\nterkenal di Lumiose! Kalau kamu mau dengar...{VAR:0114:01A5}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_d00_0100_select_04",
+      "flags": 4,
+      "text": "Tentu saja mau!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_d00_0100_select_05",
+      "flags": 0,
+      "text": "Coba ceritakan"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_d00_0100_talk_11",
+      "flags": 0,
+      "text": "Ramah sekali! Terima kasih!{VAR:0114:01A5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_d00_0100_talk_12",
+      "flags": 0,
+      "text": "Kalau begitu, tanpa basa-basi lagi...{VAR:0114:01A5}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_d00_0100_talk_13",
+      "flags": 0,
+      "text": "Bantu aku membuat donat lezat yang bisa\nmengisi Hoopa dengan kekuatan besar!{VAR:0114:01A5}"
+    },
+    {
+      "index": 21,
+      "label": "msg_978667549d8faa7279ac66de1d3d5138",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_d00_0110_talk_01",
+      "flags": 4,
+      "text": "Donat? Permintaan yang imut banget sih.{VAR:0114:000C}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_d00_0110_talk_02",
+      "flags": 4,
+      "text": "Setuju, tapi agak aneh. Kenapa di Hotel Z?\nKenapa gak bikin di rumah saja?{VAR:0114:000B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_d00_0110_talk_03_f",
+      "flags": 0,
+      "text": "Alasannya tidak penting. Dia minta bantuan\nkita, jadi ayo kita bantu!{VAR:0114:0006}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_d00_0110_talk_03_m",
+      "flags": 0,
+      "text": "Apa pun alasannya, aku takkan menolak anak\nyang butuh bantuan!{VAR:0114:0005}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_d00_0110_talk_04",
+      "flags": 4,
+      "text": "Oke. Jadi kita harus siapkan tempat\ndan cari bahan-bahannya, ya?{VAR:0114:000C}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_d00_0110_talk_05_f",
+      "flags": 0,
+      "text": "Tepat sekali!{VAR:0114:0006}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_d00_0110_talk_05_m",
+      "flags": 0,
+      "text": "Benar!{VAR:0114:0005}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_d00_0110_talk_06",
+      "flags": 0,
+      "text": "Donat harus digoreng dalam minyak minimal\n350 derajat Fahrenheit. Dia harus diawasi.{VAR:0114:000B}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_d00_0110_talk_07",
+      "flags": 4,
+      "text": "Oh, benar juga! Pasti itu sebabnya dia\nminta bantuan ke Team MZ!{VAR:0114:000C}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_d00_0110_talk_08",
+      "flags": 0,
+      "text": "Memangnya masuk akal begitu? Aku masih heran\nkenapa dia tidak minta tolong orang tuanya...{VAR:0114:000B}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_d00_0110_talk_09",
+      "flags": 4,
+      "text": "Ansha? Ada yang sedang kamu pikirkan?{VAR:0114:000C}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_d00_0110_talk_10",
+      "flags": 4,
+      "text": "Hotel ini terasa beda dari yang biasa\nkutinggali. Suasananya... lebih tenang.{VAR:0114:01A5}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_d00_0110_talk_11_f",
+      "flags": 0,
+      "text": "Suasana tenang kan pas buat bikin donat,\nbiar lebih fokus!{VAR:0114:0006}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_d00_0110_talk_11_m",
+      "flags": 0,
+      "text": "Justru suasana tenang bagus buat bikin\ndonat, kan? Bebas gangguan!{VAR:0114:0005}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_d00_0110_talk_23_f",
+      "flags": 4,
+      "text": "Kalau butuh tempat, dapur sama meja\nresepsionisnya bebas dipakai, kok!{VAR:0114:0006}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_d00_0110_talk_23_m",
+      "flags": 4,
+      "text": "Kalau butuh ruang kerja, dapur dan meja\nresepsionis bebas dipakai!{VAR:0114:0005}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_d00_0110_talk_12",
+      "flags": 0,
+      "text": "Tempat ini tampak terawat sekali. Itu\nmenunjukkan siapa saja yang menempatinya.{VAR:0114:01A5}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_d00_0110_talk_13_f",
+      "flags": 0,
+      "text": "Hehe. Bisa aja kamu.{VAR:0114:0006}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_d00_0110_talk_13_m",
+      "flags": 0,
+      "text": "Iya, kan?{VAR:0114:0005}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_d00_0110_talk_24_f",
+      "flags": 4,
+      "text": "Eh, tunggu!{VAR:0114:0006}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_d00_0110_talk_24_m",
+      "flags": 4,
+      "text": "Oh, gawat!{VAR:0114:0005}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_d00_0110_talk_16_f",
+      "flags": 4,
+      "text": "Aku baru ingat mentega kita sudah kuhabiskan.{VAR:0114:0006}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_d00_0110_talk_16_m",
+      "flags": 4,
+      "text": "Kayaknya kamu butuh mentega ya, tapi sisa\npunya kita sudah kupakai kemarin. Maaf, Ansha.{VAR:0114:0005}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_d00_0110_talk_14",
+      "flags": 4,
+      "text": "Wah, sayang sekali. Mentega itu kunci utama\nresep ini...{VAR:0114:01A5}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_d00_0110_select_01",
+      "flags": 0,
+      "text": "Tenang saja!"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_d00_0110_select_02",
+      "flags": 0,
+      "text": "Akan kita cari!"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_d00_0110_talk_17_f",
+      "flags": 0,
+      "text": "Tunggu sebentar ya, Ansha.{VAR:BE01}\nAku tahu tempat yang jual mentega super enak.\nBiar kucoba beli ke sana!{VAR:0114:0006}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_d00_0110_talk_17_m",
+      "flags": 0,
+      "text": "Tunggu sebentar ya, Ansha.{VAR:BE01}\nAku tahu tempat dengan mentega paling enak.\nAku ke sana dulu buat cari!{VAR:0114:0005}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_d00_0110_talk_18_f",
+      "flags": 4,
+      "text": "Aku ke kios roti di {VAR:FF00:0006}Magenta Sector 6{VAR:FF00:0000} dulu.\nTemui aku di sana ya, {VAR:0100:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_d00_0110_talk_18_m",
+      "flags": 0,
+      "text": "Temui aku di kios roti {VAR:FF00:0006}Magenta Sector 6{VAR:FF00:0000},\noke, {VAR:0100:0000}?{VAR:0114:0005}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_d00_0110_talk_19",
+      "flags": 0,
+      "text": "Hati-hati di jalan!{VAR:0114:01A5}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_d00_0110_talk_20",
+      "flags": 4,
+      "text": "Sementara itu, akan kusiapkan semua bahan\nlain untuk membuat donat itu.{VAR:0114:01A5}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_d00_0110_talk_21",
+      "flags": 4,
+      "text": "Aku ikut bantu. Aneh sih permintaannya,\ntapi kita kan sudah janji mau menolong.{VAR:0114:000B}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_d00_0110_talk_22",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Semoga dapat menteganya,\n{VAR:0100:0000}!{VAR:0114:000C}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_d00_0110_wait_01",
+      "flags": 0,
+      "text": "Cepat ambilkan mentega dari kios roti di\nMagenta Sector 6!{VAR:0114:000C}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_d00_0110_wait_02",
+      "flags": 0,
+      "text": "Bikin donat itu berbahaya, lho. Minyaknya\npanas sekali.{VAR:0114:000B}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_d00_0110_wait_03",
+      "flags": 0,
+      "text": "Kamu takkan menemukan donat yang lebih lezat\ndari buatanku!{VAR:0114:01A5}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_d00_0110_wait_04",
+      "flags": 0,
+      "text": "Pii hya hya."
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_d00_0110_wait_05",
+      "flags": 0,
+      "text": "Kyururu."
+    },
+    {
+      "index": 61,
+      "label": "msg_25023fbd89b56caeb660c073fa82e997",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_d00_1000_talk_01_f",
+      "flags": 0,
+      "text": "Pembuat roti di sini pasti bisa kasih kita\nmentega!{VAR:0114:0006}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_d00_1000_talk_01_m",
+      "flags": 0,
+      "text": "Kita bisa dapat mentega terbaik se-Lumiose\ndari pembuat roti di sini!{VAR:0114:0005}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_d00_1000_talk_12",
+      "flags": 4,
+      "text": "Oh, halo, {VAR:018B:0001}. Cari Lumiosian Butter?\nPas sekali. Masih ada satu bungkus—buat kamu."
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_d00_1000_talk_13_f",
+      "flags": 4,
+      "text": "Dulu aku pernah bantu pembuat roti di sini.\nJadi sekarang dia kadang mau{VAR:BE00}\nberbagi bahan masakan denganku.{VAR:0114:0006}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_d00_1000_talk_13_m",
+      "flags": 4,
+      "text": "Dulu aku pernah bantu pembuat roti di sini\npas lagi sibuk. Makanya sekarang dia suka{VAR:BE00}\nkasih aku bahan-bahan juga.{VAR:0114:0005}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_d00_1000_talk_02",
+      "flags": 0,
+      "text": "Ternyata Team MZ tahu juga satu-satunya toko\nLumiosian Butter. Kalian banyak akal, ya.{VAR:0114:0004}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_d00_1000_talk_03_f",
+      "flags": 0,
+      "text": "Grisham?{VAR:0114:0006}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_d00_1000_talk_03_m",
+      "flags": 0,
+      "text": "Grisham?{VAR:0114:0005}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_d00_1000_talk_04_f",
+      "flags": 4,
+      "text": "Dan... Tarragon?{VAR:0114:0006}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_d00_1000_talk_04_m",
+      "flags": 4,
+      "text": "Dan... Tarragon?{VAR:0114:0005}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_d00_1000_talk_05_f",
+      "flags": 0,
+      "text": "Sejak kapan kalian berdua akrab?{VAR:0114:0006}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_d00_1000_talk_05_m",
+      "flags": 0,
+      "text": "Tak kusangka kalian berdua bisa akrab begini.{VAR:0114:0005}"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_d00_1000_talk_06",
+      "flags": 0,
+      "text": "Begini, Nak, aku kepikiran bikin barang\nbaru biar para Canatics makin senang!{VAR:0114:0010}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_d00_1000_talk_07",
+      "flags": 4,
+      "text": "Ide brilian buat cucuku tersayang: Canari\nBread! Penggemarnya pasti suka banget!{VAR:0114:0010}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_d00_1000_talk_08",
+      "flags": 4,
+      "text": "Terus si Grisham ini mau ngajarin rahasia\nbikin roti ke aku sebagai muridnya!{VAR:0114:0010}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_d00_1000_talk_09",
+      "flags": 4,
+      "text": "Aku tak pernah setuju menerima murid,\ntapi semangat pemula tak boleh dipadamkan.{VAR:0114:0017}"
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_d00_1000_talk_10",
+      "flags": 4,
+      "text": "Sayangnya, kita jadi punya satu masalah\nyang harus diselesaikan, bukan?{VAR:0114:0017}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_d00_1000_talk_11_f",
+      "flags": 0,
+      "text": "Yap. Lumiosian Butter ini cuma cukup buat\nsatu tim saja.{VAR:BE01}\nSaatnya pertarungan dua lawan dua!\nYang menang bawa pulang menteganya!{VAR:0114:0006}"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_d00_1000_talk_11_m",
+      "flags": 0,
+      "text": "Benar. Lumiosian Butter ini tak bisa dibagi\nuntuk kita semua.{VAR:BE01}\nAyo pertarungan dua lawan dua!\nPemenangnya berhak bawa pulang mentega!{VAR:0114:0005}"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_d00_1000_talk_15",
+      "flags": 0,
+      "text": "Pembuat roti di Magenta Sector 6 tutup\nsaat ada Battle Zone aktif di sana."
+    },
+    {
+      "index": 82,
+      "label": "msg_bd5b505bd075ce1dea96440cb9a433da",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_d00_1000_btl_gu_01",
+      "flags": 0,
+      "text": "Siapa pun yang menghalangi akan kubakar!\nAyo menyala dengan Mega Evolution, Charizard!"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_d00_1000_btl_ta_01",
+      "flags": 0,
+      "text": "Tahu kenapa Excadrill bisa Mega Evolve?\nKami terikat oleh tekad kuat buat menang!"
+    },
+    {
+      "index": 85,
+      "label": "msg_eea87cf5ab0a1c68abe38ae24dfee0d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0055}"
+    },
+    {
+      "index": 86,
+      "label": "msg_Ev_d00_1010_talk_01",
+      "flags": 0,
+      "text": "Selamat tinggal, Canari Bread... Kau pernah\njadi mimpi indahku dan para Canatics...{VAR:0114:0010}"
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_d00_1010_talk_02",
+      "flags": 4,
+      "text": "Wajar saja kerja sama kita kurang kompak.\nTarragon bahkan tidak minum kopi.{VAR:0114:0017}"
+    },
+    {
+      "index": 88,
+      "label": "msg_Ev_d00_1010_talk_16_f",
+      "flags": 0,
+      "text": "Maaf, tapi janji tetaplah janji.{VAR:0114:0006}"
+    },
+    {
+      "index": 89,
+      "label": "msg_Ev_d00_1010_talk_16_m",
+      "flags": 0,
+      "text": "Maaf ya, tapi kesepakatan tetap berjalan.{VAR:0114:0005}"
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_d00_1010_talk_03_f",
+      "flags": 0,
+      "text": "Waktunya mentega terbaik di Kalos! Aku\nambil Lumiosian Butter-nya, ya!{VAR:0114:0006}"
+    },
+    {
+      "index": 91,
+      "label": "msg_Ev_d00_1010_talk_03_m",
+      "flags": 0,
+      "text": "Saatnya mentega terbaik se-Kalos! Tolong\nLumiosian Butter-nya, ya!{VAR:0114:0005}"
+    },
+    {
+      "index": 92,
+      "label": "msg_Ev_d00_1010_talk_04_f",
+      "flags": 0,
+      "text": "Ini pasti memenuhi standar Ansha\nsekalipun!{VAR:0114:0006}"
+    },
+    {
+      "index": 93,
+      "label": "msg_Ev_d00_1010_talk_04_m",
+      "flags": 0,
+      "text": "Kualitas ini pasti lolos standar Ansha!{VAR:0114:0005}"
+    },
+    {
+      "index": 94,
+      "label": "msg_Ev_d00_1010_talk_05_f",
+      "flags": 0,
+      "text": "Tarragon, ini ada sedikit mentega buatmu!{VAR:0114:0006}"
+    },
+    {
+      "index": 95,
+      "label": "msg_Ev_d00_1010_talk_05_m",
+      "flags": 0,
+      "text": "Tarragon, bagi sedikit menteganya, ya!{VAR:0114:0005}"
+    },
+    {
+      "index": 96,
+      "label": "msg_Ev_d00_1010_talk_06_f",
+      "flags": 0,
+      "text": "Jangan lupa bikin Canari Bread-nya.\nNaveen pasti bakal senang banget!{VAR:0114:0006}"
+    },
+    {
+      "index": 97,
+      "label": "msg_Ev_d00_1010_talk_06_m",
+      "flags": 0,
+      "text": "Canari Bread-nya harus jadi, ya.\nNaveen pasti gembira sekali!{VAR:0114:0005}"
+    },
+    {
+      "index": 98,
+      "label": "msg_Ev_d00_1010_talk_07",
+      "flags": 0,
+      "text": "Siap, Nak!{VAR:BE01}\nKubuat mahakarya yang mengalahkan croissant\nbuatan Grisham! Murid ini bakal{VAR:BE00}\nmengungguli gurunya!{VAR:0114:0010}"
+    },
+    {
+      "index": 99,
+      "label": "msg_Ev_d00_1010_talk_08",
+      "flags": 4,
+      "text": "Aku belum setuju menjadikanmu muridku.{VAR:BE01}\nTapi kalau harus mengajarimu, aku menuntut\nroti terbaik dari tanganmu.{VAR:0114:0017}"
+    },
+    {
+      "index": 100,
+      "label": "msg_Ev_d00_1010_talk_09",
+      "flags": 4,
+      "text": "Melihat lintasan perancahmu saja, aku tahu\nsemangat berkaryamu membara begitu dahsyat.{VAR:0114:0017}"
+    },
+    {
+      "index": 101,
+      "label": "msg_Ev_d00_1010_talk_10",
+      "flags": 0,
+      "text": "Jadi aku akan mengajarimu dengan api yang\nsama membaranya. Bersiaplah.{VAR:0114:0017}"
+    },
+    {
+      "index": 102,
+      "label": "msg_Ev_d00_1010_talk_11",
+      "flags": 0,
+      "text": "Mantap! Tunggu saja—muridmu ini bakal\nmenjawab tantangan itu!{VAR:0114:0010}"
+    },
+    {
+      "index": 103,
+      "label": "msg_Ev_d00_1010_talk_12_f",
+      "flags": 4,
+      "text": "Tak kusangka mereka berdua bisa akur begitu.{VAR:0114:0006}"
+    },
+    {
+      "index": 104,
+      "label": "msg_Ev_d00_1010_talk_12_m",
+      "flags": 0,
+      "text": "Mereka pasangan yang seru, ya.{VAR:0114:0005}"
+    },
+    {
+      "index": 105,
+      "label": "msg_Ev_d00_1010_talk_13_f",
+      "flags": 4,
+      "text": "Baiklah. Aku harus mengurus sesuatu di\nQuasartico dulu.{VAR:BE01}\nTolong bawakan Lumiosian Butter ini ke Ansha,\nya? Makasih, {VAR:0100:0000}.{VAR:0114:0006}"
+    },
+    {
+      "index": 106,
+      "label": "msg_Ev_d00_1010_talk_13_m",
+      "flags": 4,
+      "text": "Oke, tugas memanggil. Aku harus urus sesuatu\ndi Quasartico.{VAR:BE01}\nBisa tolong antar Lumiosian Butter ini ke\nAnsha? Makasih, {VAR:0100:0000}.{VAR:0114:0005}"
+    },
+    {
+      "index": 107,
+      "label": "msg_Ev_d00_1010_sys_14",
+      "flags": 0,
+      "text": "Kamu mendapatkan Lumiosian Butter dari {VAR:018B:0001}!"
+    },
+    {
+      "index": 108,
+      "label": "msg_Ev_d00_1010_talk_15_f",
+      "flags": 4,
+      "text": "Aku bakal nyusul kalian begitu urusan\nkerjaku beres!{VAR:0114:0006}"
+    },
+    {
+      "index": 109,
+      "label": "msg_Ev_d00_1010_talk_15_m",
+      "flags": 4,
+      "text": "Aku langsung nyusul kalian begitu kerjaanku\nselesai!{VAR:0114:0005}"
+    },
+    {
+      "index": 110,
+      "label": "msg_38ba58ddd21a248dd57149f815394271",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "msg_Ev_d00_1100_talk_20",
+      "flags": 0,
+      "text": "Wah, hasilnya menakjubkan sekali!{VAR:0114:01A5}"
+    },
+    {
+      "index": 112,
+      "label": "msg_Ev_d00_1100_talk_21",
+      "flags": 4,
+      "text": "Oh, selamat datang kembali, {VAR:0100:0000}!{VAR:0114:000C}"
+    },
+    {
+      "index": 113,
+      "label": "msg_Ev_d00_1100_talk_01",
+      "flags": 0,
+      "text": "Selamat datang—di Toko Donat Ansha!{VAR:0114:01A5}"
+    },
+    {
+      "index": 114,
+      "label": "msg_Ev_d00_1100_select_01",
+      "flags": 0,
+      "text": "Wah, tokonya keren!"
+    },
+    {
+      "index": 115,
+      "label": "msg_Ev_d00_1100_select_02",
+      "flags": 4,
+      "text": "Semua ini buat satu donat?"
+    },
+    {
+      "index": 116,
+      "label": "msg_Ev_d00_1100_talk_02",
+      "flags": 4,
+      "text": "Untuk membuat donat yang sempurna, suasananya\njuga harus pas.{VAR:0114:01A5}"
+    },
+    {
+      "index": 117,
+      "label": "msg_Ev_d00_1100_talk_03",
+      "flags": 0,
+      "text": "Alasanmu masuk akal sih. Tapi ini berlebihan\nkalau cuma buat masak sekali saja.{VAR:0114:000B}"
+    },
+    {
+      "index": 118,
+      "label": "msg_Ev_d00_1100_talk_04",
+      "flags": 0,
+      "text": "Baru kepikiran sekarang, Naveen? Tadi kamu\nkelihatannya semangat banget bantu bikin ini!{VAR:0114:000C}"
+    },
+    {
+      "index": 119,
+      "label": "msg_Ev_d00_1100_talk_05",
+      "flags": 0,
+      "text": "Kita kan sudah janji mau bantu, itu saja.{VAR:0114:000B}"
+    },
+    {
+      "index": 120,
+      "label": "msg_Ev_d00_1100_talk_06",
+      "flags": 0,
+      "text": "Apakah kamu berhasil mendapatkan menteganya,\n{VAR:0100:0000}?{VAR:0114:01A5}"
+    },
+    {
+      "index": 121,
+      "label": "msg_Ev_d00_1100_select_03",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 122,
+      "label": "msg_Ev_d00_1100_select_04",
+      "flags": 0,
+      "text": "Ini dia!"
+    },
+    {
+      "index": 123,
+      "label": "msg_Ev_d00_1100_sys_07",
+      "flags": 0,
+      "text": "Kamu menunjukkan Lumiosian Butter ke Ansha!"
+    },
+    {
+      "index": 124,
+      "label": "msg_Ev_d00_1100_talk_09",
+      "flags": 0,
+      "text": "Wah—Lumiosian Butter! Katanya ini salah\nsatu mentega terbaik di seluruh Kalos.{VAR:BE01}\nKalau ada mentega yang lebih bagus lagi,\naku penasaran ingin lihat!{VAR:0114:01A5}"
+    },
+    {
+      "index": 125,
+      "label": "msg_Ev_d00_1100_talk_10",
+      "flags": 0,
+      "text": "Sudah beres, kan? Sekarang Ansha bisa\nbikin donat yang dia mau itu.{VAR:0114:000C}"
+    },
+    {
+      "index": 126,
+      "label": "msg_Ev_d00_1100_talk_13",
+      "flags": 0,
+      "text": "Duh, kasihan sekali—donat di tempatku ini\ndibuat sesuai pesanan. Kamu tidak tahu?{VAR:0114:01A5}"
+    },
+    {
+      "index": 127,
+      "label": "msg_Ev_d00_1100_talk_14",
+      "flags": 0,
+      "text": "Artinya, permintaanku masih butuh sedikit\nbantuan lagi darimu, {VAR:0100:0000}.{VAR:0114:01A5}"
+    },
+    {
+      "index": 128,
+      "label": "msg_Ev_d00_1100_talk_15",
+      "flags": 4,
+      "text": "Aku ingin kamu memilih donat yang akan\nkita buat!{VAR:0114:01A5}"
+    },
+    {
+      "index": 129,
+      "label": "msg_Ev_d00_1100_wait_01",
+      "flags": 0,
+      "text": "Ayo! Pesan donat ke Ansha!{VAR:0114:000C}"
+    },
+    {
+      "index": 130,
+      "label": "msg_Ev_d00_1100_wait_02",
+      "flags": 4,
+      "text": "Aku juga agak penasaran, donat seperti\napa yang bakal dia buat.{VAR:0114:000B}"
+    },
+    {
+      "index": 131,
+      "label": "msg_84fa499d4bf4fbf59a33b4b965c8774f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0083}"
+    },
+    {
+      "index": 132,
+      "label": "msg_Ev_d00_1200_talk_01",
+      "flags": 0,
+      "text": "Selamat datang, pelanggan tersayang,\ndi Toko Donat Ansha!{VAR:0114:01A5}"
+    },
+    {
+      "index": 133,
+      "label": "msg_Ev_d00_1200_talk_02",
+      "flags": 4,
+      "text": "Kalau kamu pilih tiga Berry, kami akan\nmengolahnya jadi donat yang lezat.{VAR:0114:01A5}"
+    },
+    {
+      "index": 134,
+      "label": "msg_Ev_d00_1200_talk_03",
+      "flags": 0,
+      "text": "Nih, aku punya beberapa Berry!{VAR:0114:000C}"
+    },
+    {
+      "index": 135,
+      "label": "msg_Ev_d00_1200_talk_15",
+      "flags": 4,
+      "text": "Bagus sekali. Berry-nya sudah siap semua.{VAR:0114:01A5}"
+    },
+    {
+      "index": 136,
+      "label": "msg_Ev_d00_1200_talk_16",
+      "flags": 0,
+      "text": "Nah, silakan pesan!{VAR:0114:01A5}"
+    },
+    {
+      "index": 137,
+      "label": "msg_Ev_d00_1200_talk_04",
+      "flags": 4,
+      "text": "Satu donat lezat, siap disantap!{VAR:0114:01A5}"
+    },
+    {
+      "index": 138,
+      "label": "msg_Ev_d00_1200_talk_17",
+      "flags": 4,
+      "text": "Ansha mendapatkan donat!"
+    },
+    {
+      "index": 139,
+      "label": "msg_Ev_d00_1200_talk_05",
+      "flags": 0,
+      "text": "Pii hya!"
+    },
+    {
+      "index": 140,
+      "label": "msg_Ev_d00_1200_talk_06",
+      "flags": 0,
+      "text": "Sekarang, ayo berangkat ke tujuan kita,\nHoopa!{VAR:0114:01A5}"
+    },
+    {
+      "index": 141,
+      "label": "msg_Ev_d00_1200_talk_07",
+      "flags": 0,
+      "text": "Nggak dimakan di sini?{VAR:0114:000C}"
+    },
+    {
+      "index": 142,
+      "label": "msg_Ev_d00_1200_talk_08",
+      "flags": 4,
+      "text": "Kalau kamu ingat, tujuanku membuat\ndonat ini agar kekuatan Hoopa meluap!{VAR:0114:01A5}"
+    },
+    {
+      "index": 143,
+      "label": "msg_Ev_d00_1200_talk_09",
+      "flags": 4,
+      "text": "Aku perlu memakai luapan kekuatan Hoopa\ndi suatu tempat tertentu.{VAR:0114:01A5}"
+    },
+    {
+      "index": 144,
+      "label": "msg_Ev_d00_1200_talk_10",
+      "flags": 0,
+      "text": "Tempat itu terletak\ndi {VAR:FF00:0006}tepi Saison Canal{VAR:FF00:0000}!{VAR:0114:01A5}"
+    },
+    {
+      "index": 145,
+      "label": "msg_Ev_d00_1200_talk_18",
+      "flags": 4,
+      "text": "Lokasinya dekat dengan Justice Dojo.{VAR:0114:01A5}"
+    },
+    {
+      "index": 146,
+      "label": "msg_Ev_d00_1200_talk_11",
+      "flags": 4,
+      "text": "Aku sudah tidak paham apa yang mau\ndilakukan Ansha. Kamu paham?{VAR:0114:000B}"
+    },
+    {
+      "index": 147,
+      "label": "msg_Ev_d00_1200_talk_12",
+      "flags": 4,
+      "text": "Ansha, boleh kasih tahu rencana kamu\nsebenarnya apa?{VAR:0114:000C}"
+    },
+    {
+      "index": 148,
+      "label": "msg_Ev_d00_1200_talk_13",
+      "flags": 0,
+      "text": "Tentu saja! Setidaknya aku berutang\npenjelasan pada kalian.{VAR:0114:01A5}"
+    },
+    {
+      "index": 149,
+      "label": "msg_Ev_d00_1200_talk_14",
+      "flags": 4,
+      "text": "Kalian boleh ikut dan lihat sendiri. Ayo\nkita bertemu di tepi Saison Canal!{VAR:0114:01A5}"
+    },
+    {
+      "index": 150,
+      "label": "msg_Ev_d00_1200_wait_01",
+      "flags": 0,
+      "text": "Ayo! Kita buruan ke tepi Saison Canal,\n{VAR:0100:0000}!{VAR:0114:000C}"
+    },
+    {
+      "index": 151,
+      "label": "msg_Ev_d00_1200_wait_02",
+      "flags": 4,
+      "text": "Toko donat ini bakal buka seterusnya,\natau gimana?{VAR:0114:000B}"
+    },
+    {
+      "index": 152,
+      "label": "msg_Ev_d00_1200_wait_03",
+      "flags": 0,
+      "text": "Kyururu."
+    },
+    {
+      "index": 153,
+      "label": "msg_def2ac04dc0b06151e66a1fe3060807a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0099}"
+    },
+    {
+      "index": 154,
+      "label": "msg_Ev_d00_2000_talk_01",
+      "flags": 4,
+      "text": "Sepertinya semua sudah berkumpul\nkecuali {VAR:018B:0001}.{VAR:0114:01A5}"
+    },
+    {
+      "index": 155,
+      "label": "msg_Ev_d00_2000_talk_23_f",
+      "flags": 0,
+      "text": "Tunggu! Kalian minta bantuan Team MZ,\njangan tinggalin ketuanya dong!{VAR:0114:0006}"
+    },
+    {
+      "index": 156,
+      "label": "msg_Ev_d00_2000_talk_23_m",
+      "flags": 0,
+      "text": "Tunggu! Kalian minta bantuan Team MZ,\njangan tinggalin ketuanya dong!{VAR:0114:0005}"
+    },
+    {
+      "index": 157,
+      "label": "msg_Ev_d00_2000_talk_02",
+      "flags": 0,
+      "text": "Baiklah! Karena {VAR:018B:0001} sudah tiba,\nayo kita mulai.{VAR:0114:01A5}"
+    },
+    {
+      "index": 158,
+      "label": "msg_Ev_d00_2000_talk_03",
+      "flags": 0,
+      "text": "Sebentar, Ansha.{VAR:BE01}\nAku siap bantu apa pun yang terjadi, tapi\nkamu belum jelasin mau ngapain!{VAR:0114:000C}"
+    },
+    {
+      "index": 159,
+      "label": "msg_Ev_d00_2000_talk_04",
+      "flags": 4,
+      "text": "Oh, iya. Maaf ya—aku terlalu fokus bikin\ndonat sampai lupa menjelaskan alasannya.{VAR:0114:01A5}"
+    },
+    {
+      "index": 160,
+      "label": "msg_Ev_d00_2000_talk_05",
+      "flags": 0,
+      "text": "Tujuanku adalah ini:{VAR:0114:01A5}"
+    },
+    {
+      "index": 161,
+      "label": "msg_Ev_d00_2000_talk_06",
+      "flags": 0,
+      "text": "Menangkap Legendary Pokémon yang hebat\nuntuk mamaku tersayang!{VAR:0114:01A5}"
+    },
+    {
+      "index": 162,
+      "label": "msg_Ev_d00_2000_talk_07",
+      "flags": 4,
+      "text": "Aku agak khawatir nih.{VAR:0114:000B}"
+    },
+    {
+      "index": 163,
+      "label": "msg_Ev_d00_2000_talk_08",
+      "flags": 0,
+      "text": "Dengerin dulu penjelasannya.{VAR:0114:000C}"
+    },
+    {
+      "index": 164,
+      "label": "msg_Ev_d00_2000_talk_09",
+      "flags": 0,
+      "text": "Memang susah membayangkan kalau belum\nlihat langsung dengan mata kepala sendiri.{VAR:0114:01A5}"
+    },
+    {
+      "index": 165,
+      "label": "msg_Ev_d00_2000_talk_10",
+      "flags": 0,
+      "text": "Coba lihat ke sana.{VAR:0114:01A5}"
+    },
+    {
+      "index": 166,
+      "label": "msg_Ev_d00_2000_talk_11",
+      "flags": 0,
+      "text": "Apa ITU?! Ih, kok meliuk-liuk gitu!{VAR:0114:000C}"
+    },
+    {
+      "index": 167,
+      "label": "msg_Ev_d00_2000_talk_12",
+      "flags": 4,
+      "text": "Mataku yang salah lihat, atau di baliknya\nada... tempat lain?{VAR:0114:000B}"
+    },
+    {
+      "index": 168,
+      "label": "msg_Ev_d00_2000_talk_13",
+      "flags": 0,
+      "text": "Makan donatnya, Hoopa, lalu tunjukkan\nkemampuanmu!{VAR:0114:01A5}"
+    },
+    {
+      "index": 169,
+      "label": "msg_Ev_d00_2000_talk_14",
+      "flags": 0,
+      "text": "Pii hya hya!"
+    },
+    {
+      "index": 170,
+      "label": "msg_Ev_d00_2000_talk_30",
+      "flags": 4,
+      "text": "Bagus sekali! Terbuka sesuai rencana!{VAR:0114:01A5}"
+    },
+    {
+      "index": 171,
+      "label": "msg_Ev_d00_2000_talk_27",
+      "flags": 0,
+      "text": "Kok benda meliuk-liuk itu membesar jadi\nkayak... lubang donat gitu sih?!{VAR:0114:000C}"
+    },
+    {
+      "index": 172,
+      "label": "msg_Ev_d00_2000_talk_31",
+      "flags": 4,
+      "text": "Aku sangat berterima kasih atas bantuan\nkalian, Team MZ.{VAR:0114:01A5}"
+    },
+    {
+      "index": 173,
+      "label": "msg_Ev_d00_2000_talk_15",
+      "flags": 4,
+      "text": "Seperti yang kalian lihat, donatku\nmembuat kekuatan misterius Hoopa meluap!{VAR:BE01}\nDengan kekuatan itu, Hoopa bisa memakai\njurus untuk menembus {VAR:FF00:0006}distorsi{VAR:FF00:0000} ini!{VAR:0114:01A5}"
+    },
+    {
+      "index": 174,
+      "label": "msg_Ev_d00_2000_talk_16",
+      "flags": 4,
+      "text": "Kalau begitu, aku berangkat menangkap\nLegendary Pokémon itu. Sebentar saja kok!{VAR:0114:01A5}"
+    },
+    {
+      "index": 175,
+      "label": "msg_Ev_d00_2000_talk_24",
+      "flags": 0,
+      "text": "Apa? Kamu mau MASUK ke situ?!{VAR:0114:000C}"
+    },
+    {
+      "index": 176,
+      "label": "msg_Ev_d00_2000_talk_25",
+      "flags": 0,
+      "text": "Siapa SIH anak ini sebenarnya?!{VAR:0114:000B}"
+    },
+    {
+      "index": 177,
+      "label": "msg_Ev_d00_2000_talk_17",
+      "flags": 4,
+      "text": "Firasatku bilang, keadaan di Lumiose\nbakal jadi aneh lagi nih!{VAR:0114:000C}"
+    },
+    {
+      "index": 178,
+      "label": "msg_Ev_d00_2000_talk_18",
+      "flags": 4,
+      "text": "Aku punya BANYAK kekhawatiran!{VAR:0114:000B}"
+    },
+    {
+      "index": 179,
+      "label": "msg_Ev_d00_2000_talk_19",
+      "flags": 0,
+      "text": "Apa pun yang terjadi, kita nggak bisa\nbiarin Ansha sendirian di dalam sana!{VAR:0114:000C}"
+    },
+    {
+      "index": 180,
+      "label": "msg_Ev_d00_2000_talk_20",
+      "flags": 0,
+      "text": "B-benar! Ayo kita susul dia!{VAR:0114:000B}"
+    },
+    {
+      "index": 181,
+      "label": "msg_Ev_d00_2000_select_01",
+      "flags": 4,
+      "text": "Saatnya beraksi!"
+    },
+    {
+      "index": 182,
+      "label": "msg_Ev_d00_2000_select_02",
+      "flags": 0,
+      "text": "Kita bakal baik-baik aja?"
+    },
+    {
+      "index": 183,
+      "label": "msg_Ev_d00_2000_talk_21",
+      "flags": 4,
+      "text": "Nggak tahu juga, tapi kita nggak punya\npilihan lain!{VAR:0114:000C}"
+    },
+    {
+      "index": 184,
+      "label": "msg_Ev_d00_2000_talk_22",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Iya! Aku jauh lebih tenang selama ada\nkamu bersama kami, {VAR:0100:0000}!{VAR:0114:000C}"
+    },
+    {
+      "index": 185,
+      "label": "msg_2484eecc7e2ffb82558ac6538db726b3",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B9}"
+    },
+    {
+      "index": 186,
+      "label": "msg_Ev_d00_2020_talk_01",
+      "flags": 0,
+      "text": "Tempat apa INI?!{VAR:0114:000C}"
+    },
+    {
+      "index": 187,
+      "label": "msg_Ev_d00_2020_talk_02",
+      "flags": 0,
+      "text": "Gedung-gedung ini persis seperti yang ada\ndi Lumiose... tapi langitnya aneh banget!{VAR:0114:000B}"
+    },
+    {
+      "index": 188,
+      "label": "msg_Ev_d00_2020_talk_03",
+      "flags": 0,
+      "text": "Di mana pun ini, kita harus temuin Ansha!{VAR:BE01}\nEntah apa yang terjadi, kita nggak boleh\nbiarin anak kecil sendirian di sini!{VAR:0114:000C}"
+    },
+    {
+      "index": 189,
+      "label": "msg_Ev_d00_2020_talk_04",
+      "flags": 0,
+      "text": "Apa kita berpencar saja mencarinya?\nBagaimana menurutmu, {VAR:0100:0000}?{VAR:0114:000B}"
+    },
+    {
+      "index": 190,
+      "label": "msg_Ev_d00_2020_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}\nBerpencar? Di tempat asing kayak gini?{VAR:BE01}\nMungkin {VAR:0100:0000} nggak masalah,\ntapi ogah ah kalau aku disuruh cari sendiri!{VAR:0114:000C}"
+    },
+    {
+      "index": 191,
+      "label": "msg_Ev_d00_2020_talk_11_f",
+      "flags": 4,
+      "text": "Tenang aja! Aku juga di sini, kok!{VAR:0114:0006}"
+    },
+    {
+      "index": 192,
+      "label": "msg_Ev_d00_2020_talk_11_m",
+      "flags": 4,
+      "text": "Tenang aja! Aku juga di sini, kok!{VAR:0114:0005}"
+    },
+    {
+      "index": 193,
+      "label": "msg_Ev_d00_2020_talk_22",
+      "flags": 4,
+      "text": "Oke, sepakat. Kita bagi timnya gimana?{VAR:0114:000B}"
+    },
+    {
+      "index": 194,
+      "label": "msg_Ev_d00_2020_select_01",
+      "flags": 4,
+      "text": "Aku bareng Lida"
+    },
+    {
+      "index": 195,
+      "label": "msg_Ev_d00_2020_select_02",
+      "flags": 0,
+      "text": "{VAR:018B:0001} bareng Naveen"
+    },
+    {
+      "index": 196,
+      "label": "msg_Ev_d00_2020_talk_06",
+      "flags": 0,
+      "text": "Pilihan terbaik. Jadi kedua tim cukup\nseimbang dari segi kemampuan.{VAR:0114:000B}"
+    },
+    {
+      "index": 197,
+      "label": "msg_Ev_d00_2020_talk_07",
+      "flags": 0,
+      "text": "Kalau begitu, aku dan {VAR:018B:0001} akan\ncek ke arah sana.{VAR:0114:000B}"
+    },
+    {
+      "index": 198,
+      "label": "msg_Ev_d00_2020_talk_08",
+      "flags": 0,
+      "text": "Hati-hati ya, Naveen!{VAR:0114:000C}"
+    },
+    {
+      "index": 199,
+      "label": "msg_Ev_d00_2020_talk_09",
+      "flags": 0,
+      "text": "Aman nggak di sana, {VAR:018B:0001}?{VAR:0114:000C}"
+    },
+    {
+      "index": 200,
+      "label": "msg_Ev_d00_2020_talk_20_f",
+      "flags": 0,
+      "text": "Iya, aman. Ayo cepat cari Ansha!{VAR:0114:0006}"
+    },
+    {
+      "index": 201,
+      "label": "msg_Ev_d00_2020_talk_20_m",
+      "flags": 0,
+      "text": "Iya, aman. Ayo cepat cari Ansha!{VAR:0114:0005}"
+    },
+    {
+      "index": 202,
+      "label": "msg_Ev_d00_2020_talk_10",
+      "flags": 0,
+      "text": "Yah, untungnya ponsel kita masih nyala di\nsini. Kalau ada apa-apa, langsung kabari!{VAR:0114:000C}"
+    },
+    {
+      "index": 203,
+      "label": "msg_Ev_d00_2020_talk_21",
+      "flags": 0,
+      "text": "Ayo cari jejak keberadaan Ansha!{VAR:0114:000C}"
+    },
+    {
+      "index": 204,
+      "label": "msg_Ev_d00_2020_talk_12",
+      "flags": 4,
+      "text": "Menurutmu, ada orang atau Pokémon nggak\ndi sini?{VAR:0114:000C}"
+    },
+    {
+      "index": 205,
+      "label": "msg_Ev_d00_2020_talk_13",
+      "flags": 0,
+      "text": "Tempat ini mirip banget sama Lumiose,\nkan?{VAR:0114:000C}"
+    },
+    {
+      "index": 206,
+      "label": "msg_Ev_d00_2020_talk_14",
+      "flags": 4,
+      "text": "Bahkan jalur perancahnya pun ada di sini...{VAR:0114:000C}"
+    },
+    {
+      "index": 207,
+      "label": "msg_Ev_d00_2020_talk_15",
+      "flags": 0,
+      "text": "Rasanya agak janggal sih, tapi itu jelas\nHolovator, kan?{VAR:0114:000C}"
+    },
+    {
+      "index": 208,
+      "label": "msg_Ev_d00_2020_talk_16",
+      "flags": 4,
+      "text": "Lihat Pokémon Center kosong melompong\ngini rasanya agak seram ya...{VAR:0114:000C}"
+    },
+    {
+      "index": 209,
+      "label": "msg_fc5e70c0b32395c59b9f839811e69f1d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D1}"
+    },
+    {
+      "index": 210,
+      "label": "msg_Ev_d00_2100_talk_05",
+      "flags": 0,
+      "text": "{VAR:0100:0000}! Lihat itu!{VAR:0114:000C}"
+    },
+    {
+      "index": 211,
+      "label": "msg_Ev_d00_2100_talk_01",
+      "flags": 0,
+      "text": "Halo? Kami baru lihat Mankey di sini.\nKalian ketemu Pokémon juga di sana?{VAR:0114:000B}"
+    },
+    {
+      "index": 212,
+      "label": "msg_Ev_d00_2100_select_01",
+      "flags": 4,
+      "text": "Di sini ada juga"
+    },
+    {
+      "index": 213,
+      "label": "msg_Ev_d00_2100_select_02",
+      "flags": 0,
+      "text": "Yap, sama nih"
+    },
+    {
+      "index": 214,
+      "label": "msg_Ev_d00_2100_talk_02",
+      "flags": 0,
+      "text": "Jadi meski tempat ini MIRIP Lumiose,\nPokémon-nya beda dari yang ada di sana...{VAR:0114:000C}"
+    },
+    {
+      "index": 215,
+      "label": "msg_Ev_d00_2100_talk_07",
+      "flags": 0,
+      "text": "Ki ki key!"
+    },
+    {
+      "index": 216,
+      "label": "msg_Ev_d00_2100_talk_03",
+      "flags": 4,
+      "text": "Semoga Ansha nggak diserang Pokémon liar\ndi sini...{VAR:0114:000B}"
+    },
+    {
+      "index": 217,
+      "label": "msg_Ev_d00_2100_talk_04",
+      "flags": 0,
+      "text": "Kayaknya bakal jadi pertarungan nih.{VAR:BE01}\nKami bakal berjuang di sini! Semangat,\nkalian berdua!{VAR:0114:000C}"
+    },
+    {
+      "index": 218,
+      "label": "msg_Ev_d00_2100_talk_06",
+      "flags": 0,
+      "text": "Ki KEY!"
+    },
+    {
+      "index": 219,
+      "label": "msg_1ca9eaf51e4209d44ab74568a510f754",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DB}"
+    },
+    {
+      "index": 220,
+      "label": "msg_Ev_d00_2110_talk_08_f",
+      "flags": 0,
+      "text": "Haaai!!!{VAR:0114:0006}"
+    },
+    {
+      "index": 221,
+      "label": "msg_Ev_d00_2110_talk_08_m",
+      "flags": 0,
+      "text": "Hei, semuanya!{VAR:0114:0005}"
+    },
+    {
+      "index": 222,
+      "label": "msg_Ev_d00_2110_talk_01",
+      "flags": 0,
+      "text": "{VAR:018B:0001}! Naveen! Kalian baik-baik aja?{VAR:0114:000C}"
+    },
+    {
+      "index": 223,
+      "label": "msg_Ev_d00_2110_talk_02",
+      "flags": 0,
+      "text": "Mankey-Mankey tadi... kuat banget, ya?{VAR:0114:000B}"
+    },
+    {
+      "index": 224,
+      "label": "msg_Ev_d00_2110_select_01",
+      "flags": 0,
+      "text": "Lumayan kuat sih"
+    },
+    {
+      "index": 225,
+      "label": "msg_Ev_d00_2110_select_02",
+      "flags": 4,
+      "text": "Aneh banget rasanya"
+    },
+    {
+      "index": 226,
+      "label": "msg_Ev_d00_2110_talk_03",
+      "flags": 0,
+      "text": "Iya, mereka benar-benar bikin kewalahan!{VAR:0114:000C}"
+    },
+    {
+      "index": 227,
+      "label": "msg_Ev_d00_2110_talk_07_f",
+      "flags": 0,
+      "text": "Menurutmu ada semacam kekuatan di sini\nyang bikin Pokémon jadi lebih kuat?{VAR:0114:0006}"
+    },
+    {
+      "index": 228,
+      "label": "msg_Ev_d00_2110_talk_07_m",
+      "flags": 0,
+      "text": "Menurutmu ada semacam kekuatan di sini\nyang bikin Pokémon jadi lebih kuat?{VAR:0114:0005}"
+    },
+    {
+      "index": 229,
+      "label": "msg_Ev_d00_2110_talk_04",
+      "flags": 4,
+      "text": "Aku makin khawatir nih.\nKita harus segera menemukan Ansha!{VAR:0114:000B}"
+    },
+    {
+      "index": 230,
+      "label": "msg_Ev_d00_2110_talk_05",
+      "flags": 0,
+      "text": "Eh, lihat! Di sebelah sana!{VAR:0114:000C}"
+    },
+    {
+      "index": 231,
+      "label": "msg_Ev_d00_2110_talk_06",
+      "flags": 0,
+      "text": "Itu dia! Ayo kejar!{VAR:0114:000C}"
+    },
+    {
+      "index": 232,
+      "label": "msg_Ev_d00_2110_wait_01",
+      "flags": 0,
+      "text": "Cepat, ayo susul dia!{VAR:0114:000C}"
+    },
+    {
+      "index": 233,
+      "label": "msg_Ev_d00_2110_wait_02",
+      "flags": 4,
+      "text": "Kalau masih ada Mankey seperti tadi di sekitar\nsini, Ansha dalam bahaya!{VAR:0114:000B}"
+    },
+    {
+      "index": 234,
+      "label": "msg_Ev_d00_2110_wait_03_f",
+      "flags": 0,
+      "text": "Ayo kita bicara sama Ansha dan cari tahu\napa sih yang sebenarnya dia lakukan!{VAR:0114:0006}"
+    },
+    {
+      "index": 235,
+      "label": "msg_Ev_d00_2110_wait_03_m",
+      "flags": 0,
+      "text": "Kita harus bicara sama Ansha dan cari tahu\napa yang sebenarnya lagi dia lakukan!{VAR:0114:0005}"
+    },
+    {
+      "index": 236,
+      "label": "msg_fcb7f5d4cdb69fb0ef8f70b7fb36d382",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EC}"
+    },
+    {
+      "index": 237,
+      "label": "msg_Ev_d00_2200_talk_01",
+      "flags": 0,
+      "text": "Wah, bertemu lagi, Team MZ.{VAR:0114:01A5}"
+    },
+    {
+      "index": 238,
+      "label": "msg_Ev_d00_2200_talk_02",
+      "flags": 4,
+      "text": "Sayangnya, Legendary Pokémon yang kucari\nsepertinya berada di tempat lain...{VAR:0114:01A5}"
+    },
+    {
+      "index": 239,
+      "label": "msg_Ev_d00_2200_talk_03",
+      "flags": 4,
+      "text": "Yah, maaf ya, Ansha...{VAR:0114:000C}"
+    },
+    {
+      "index": 240,
+      "label": "msg_Ev_d00_2200_talk_04",
+      "flags": 0,
+      "text": "Eh, tunggu dulu! Tempat ini berbahaya—\nkita harus keluar dari sini!{VAR:0114:000C}"
+    },
+    {
+      "index": 241,
+      "label": "msg_Ev_d00_2200_talk_05",
+      "flags": 0,
+      "text": "Memang harus ya? Aku biasa saja kok.{VAR:0114:01A5}"
+    },
+    {
+      "index": 242,
+      "label": "msg_Ev_d00_2200_talk_06",
+      "flags": 0,
+      "text": "Tapi kalau Pokémon yang kucari tidak ada\ndi sini, sepertinya percuma berlama-lama.{VAR:0114:01A5}"
+    },
+    {
+      "index": 243,
+      "label": "msg_Ev_d00_2200_talk_07",
+      "flags": 0,
+      "text": "Bagaimana kalau kutemani kalian kembali?{VAR:0114:01A5}"
+    },
+    {
+      "index": 244,
+      "label": "msg_929639bddf290e1c81f89fddacb8f92c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F4}"
+    },
+    {
+      "index": 245,
+      "label": "msg_Ev_d00_2300_talk_01",
+      "flags": 0,
+      "text": "Leganya bisa lihat Lumiose yang biasa lagi!{VAR:0114:000C}"
+    },
+    {
+      "index": 246,
+      "label": "msg_Ev_d00_2300_talk_02",
+      "flags": 0,
+      "text": "Hei, {VAR:0100:0000}...{VAR:BE01}\nKurasa kita harus memberi tahu Vinnie\nsoal kejadian ini.{VAR:0114:000B}"
+    },
+    {
+      "index": 247,
+      "label": "msg_Ev_d00_2300_select_01",
+      "flags": 0,
+      "text": "Iya, ide bagus"
+    },
+    {
+      "index": 248,
+      "label": "msg_Ev_d00_2300_select_02",
+      "flags": 4,
+      "text": "Kalau begitu, kuserahkan padamu!"
+    },
+    {
+      "index": 249,
+      "label": "msg_Ev_d00_2300_talk_04",
+      "flags": 0,
+      "text": "Ada apa, Ansha?{VAR:0114:000C}"
+    },
+    {
+      "index": 250,
+      "label": "msg_Ev_d00_2300_talk_05",
+      "flags": 0,
+      "text": "Lihat! Di atas sana!{VAR:0114:01A5}"
+    }
+  ]
+}

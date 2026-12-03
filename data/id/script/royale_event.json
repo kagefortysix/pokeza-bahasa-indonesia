@@ -1,0 +1,163 @@
+{
+  "category": "script",
+  "stem": "royale_event",
+  "rel_dat_path": "ik_message/dat/English/script/royale_event.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_zs_item_01_speech_01",
+      "flags": 0,
+      "text": "Ada hadiah buat\nsang pemenang! {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_zs_item_01_01",
+      "flags": 0,
+      "text": "Ada kiriman untuk Pokémon Trainer pemenang:\n{VAR:010A:0002}!"
+    },
+    {
+      "index": 2,
+      "label": "msg_zs_item_02_speech_01",
+      "flags": 4,
+      "text": "Ada hadiah\nkemenangan! {ICON:Text_icon1}"
+    },
+    {
+      "index": 3,
+      "label": "msg_zs_item_02_01",
+      "flags": 0,
+      "text": "Kiriman untuk Pokémon Trainer pemenang:\n{VAR:010A:0002}!"
+    },
+    {
+      "index": 4,
+      "label": "msg_zs_heal_01_speech_01",
+      "flags": 0,
+      "text": "Mau kusembuhkan\nPokémon-mu? {ICON:Text_icon1}"
+    },
+    {
+      "index": 5,
+      "label": "msg_zs_heal_01_01",
+      "flags": 4,
+      "text": "Biar kusembuhkan Pokémon-mu! Jelas di situlah\nbakat sejatiku berada..."
+    },
+    {
+      "index": 6,
+      "label": "msg_zs_heal_02_speech_01",
+      "flags": 0,
+      "text": "Mau secangkir\nkopi? {ICON:Text_icon1}"
+    },
+    {
+      "index": 7,
+      "label": "msg_zs_heal_02_01",
+      "flags": 4,
+      "text": "Biar kusegarkan Pokémon-mu yang lelah dengan\nsecangkir minuman terbaik kami."
+    },
+    {
+      "index": 8,
+      "label": "msg_zs_heal_03_speech_01",
+      "flags": 0,
+      "text": "Bagaimana kalau\nngopi? {ICON:Text_icon1}"
+    },
+    {
+      "index": 9,
+      "label": "msg_zs_heal_03_01",
+      "flags": 0,
+      "text": "Ini racikan kopi khusus untuk Pokémon-mu.\nDijamin langsung segar lagi!"
+    },
+    {
+      "index": 10,
+      "label": "msg_zs_heal_04_speech_01",
+      "flags": 0,
+      "text": "Mau kopi terbaik\nNouveau Café? {ICON:Text_icon1}"
+    },
+    {
+      "index": 11,
+      "label": "msg_zs_heal_04_01",
+      "flags": 4,
+      "text": "Seteguk Fire Blast Roast andalan Nouveau Café\nbakal bikin Pokémon-mu semangat lagi!"
+    },
+    {
+      "index": 12,
+      "label": "msg_zs_heal_05_speech_01",
+      "flags": 0,
+      "text": "Mau menu spesial\nNouveau Café? {ICON:Text_icon1}"
+    },
+    {
+      "index": 13,
+      "label": "msg_zs_heal_05_01",
+      "flags": 0,
+      "text": "Ini kartu as Nouveau Café—secangkir Burn Up\nRoast. Ini juga bisa menyembuhkan Pokémon-mu."
+    },
+    {
+      "index": 14,
+      "label": "msg_zs_card_01_speech_01",
+      "flags": 0,
+      "text": "Ambil saja satu\nkartu bonusku... {ICON:Text_icon1}"
+    },
+    {
+      "index": 15,
+      "label": "msg_zs_card_01_01",
+      "flags": 4,
+      "text": "Aku beri kehormatan buatmu menerima salah satu\nkartu berharga yang kudapat malam ini!"
+    },
+    {
+      "index": 16,
+      "label": "msg_zs_medal_01_speech_01",
+      "flags": 0,
+      "text": "Nih, ambil saja\nmedali hadiahku. {ICON:Text_icon1}"
+    },
+    {
+      "index": 17,
+      "label": "msg_zs_medal_01_01",
+      "flags": 0,
+      "text": "Nih. Kamu boleh ambil medali hadiah yang\nsudah kukumpulkan."
+    },
+    {
+      "index": 18,
+      "label": "msg_zs_medal_02_speech_01",
+      "flags": 0,
+      "text": "Mau beberapa\nmedali hadiah? {ICON:Text_icon1}"
+    },
+    {
+      "index": 19,
+      "label": "msg_zs_medal_02_02",
+      "flags": 0,
+      "text": "Karena kamu menang, ambil saja medali hadiahku.\nAku bisa mengumpulkannya lagi nanti."
+    },
+    {
+      "index": 20,
+      "label": "msg_zs_medal_03_speech_01",
+      "flags": 0,
+      "text": "Kamu harus ambil\nmedali hadiahku! {ICON:Text_icon1}"
+    },
+    {
+      "index": 21,
+      "label": "msg_zs_medal_03_01",
+      "flags": 0,
+      "text": "Untuk sang pemenang: medali hadiahku! Terimalah,\nmedali ini penuh cinta dari Nona Jacinthe!"
+    },
+    {
+      "index": 22,
+      "label": "msg_zs_medal_04_speech_01",
+      "flags": 0,
+      "text": "Apa kamu mau\nmedali hadiahku? {ICON:Text_icon1}"
+    },
+    {
+      "index": 23,
+      "label": "msg_zs_medal_04_01",
+      "flags": 0,
+      "text": "Kami di Society of Battle Connoisseurs sedang\nberlomba melihat siapa yang paling banyak{VAR:BE00}\nraih medali hadiah semalam. Punyaku buatmu saja."
+    },
+    {
+      "index": 24,
+      "label": "msg_zs_medal_get",
+      "flags": 0,
+      "text": "Kamu mendapatkan beberapa medali hadiah!"
+    },
+    {
+      "index": 25,
+      "label": "msg_zs_item_get",
+      "flags": 0,
+      "text": "Kamu mendapatkan {VAR:FF00:0008}{VAR:010A:0002}{VAR:FF00:0000}!"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "category": "script",
+  "stem": "sub_066",
+  "rel_dat_path": "ik_message/dat/English/script/sub_066.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_1c3bd2857b5f00f1a96f7b4da1c1f962",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_066_001_talk_01",
+      "flags": 0,
+      "text": "Pokémon tipe Ghost lemah terhadap Move tipe\nDark... dan Move tipe Ghost. Kamu tahu artinya{VAR:BE00}\napa?{VAR:0114:0165}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_066_001_select_01",
+      "flags": 0,
+      "text": "Tahu dong"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_066_001_select_02",
+      "flags": 0,
+      "text": "Tidak tahu"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_066_001_talk_02",
+      "flags": 4,
+      "text": "Dalam duel sesama tipe Ghost, kecepatan sangat\nmenentukan siapa pemenangnya...{VAR:0114:0165}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_066_001_talk_03",
+      "flags": 0,
+      "text": "Jadi, bagaimana kalau kita bertarung untuk\nmenentukan siapa pengguna tipe Ghost terbaik?{VAR:0114:0165}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_066_001_talk_04",
+      "flags": 4,
+      "text": "Begitu kamu dan Pokémon tipe Ghost milikmu\nsudah siap, beri tahu aku ya.{VAR:0114:0165}"
+    },
+    {
+      "index": 7,
+      "label": "msg_9a29e4d3b592d80b9cba125173ea882a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_066_010_talk_01",
+      "flags": 0,
+      "text": "Pastikan kamu cuma bawa Pokémon tipe Ghost\nuntuk pertarungan kita.{VAR:0114:0165}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_066_010_talk_02",
+      "flags": 0,
+      "text": "Siap melihat siapa pengguna tipe Ghost\nyang lebih hebat?{VAR:0114:0165}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_066_010_select_01",
+      "flags": 0,
+      "text": "Ayo, siapa takut!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_066_010_select_02",
+      "flags": 0,
+      "text": "Nanti saja, ya"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_066_010_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Hah? Kamu sudah bawa tim Pokémon tipe Ghost\nsesuai permintaanku, tapi nggak mau bertarung?{VAR:0114:0165}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_066_010_talk_04",
+      "flags": 4,
+      "text": "Biarpun kamu lebih cepat dari kami, aku punya\nrencana cadangan untuk membalikkan keadaan!{VAR:0114:0165}"
+    },
+    {
+      "index": 14,
+      "label": "msg_a401feaf54e102329baceb50edb87608",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_066_020_talk_01",
+      "flags": 4,
+      "text": "Aku tetap kalah...{VAR:0114:0165}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_066_020_talk_02",
+      "flags": 4,
+      "text": "Bahkan rencana cadanganku memberi Pokémon-ku\nSpell Tag buat perkuat Move tipe Ghost gagal.{VAR:0114:0165}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_066_020_talk_03",
+      "flags": 4,
+      "text": "Aku tahu kamu pernah bantu Ivor dan Gwynn\nberbaikan, jadi kehebatanmu bertarung harusnya{VAR:BE00}\nnggak bikin kaget—{VAR:0114:0165}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_066_020_talk_04",
+      "flags": 0,
+      "text": "Hah?!{VAR:0114:0165}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_066_020_talk_05",
+      "flags": 0,
+      "text": "Kamu... ngerasa udara jadi dingin nggak?{VAR:0114:0165}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_066_020_select_01",
+      "flags": 0,
+      "text": "Apa?"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_066_020_select_02",
+      "flags": 0,
+      "text": "Nggak"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_066_020_talk_06",
+      "flags": 0,
+      "text": "Kamu nggak merasakannya? Aura suram ini...{VAR:BE01}\nJangan-jangan Chandelure milik Gwynn marah soal\nucapanku tadi dan mau mengisap jiwaku...{VAR:0114:0165}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_066_020_talk_07",
+      "flags": 0,
+      "text": "Jangan, kumohon, jangan hukum aku! Aku nggak\nserius! Kutarik ucapanku! Jangan ambil jiwaku!{VAR:0114:0165}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_066_020_talk_08",
+      "flags": 0,
+      "text": "Fuh! Aura suramnya sudah hilang.{VAR:0114:0165}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_066_020_talk_09",
+      "flags": 4,
+      "text": "Kayaknya bahas soal Ivor itu terlarang, bahkan\nsaat Gwynn nggak ada di sini...{VAR:0114:0165}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_066_020_talk_10",
+      "flags": 0,
+      "text": "Ini, ambil Spell Tag ini. Berikan ke Pokémon\nuntuk memperkuat Move tipe Ghost miliknya.{VAR:0114:0165}"
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "category": "common",
+  "stem": "hud",
+  "rel_dat_path": "ik_message/dat/English/common/hud.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_01_01",
+      "flags": 0,
+      "text": "Nama Misi Dummy"
+    },
+    {
+      "index": 1,
+      "label": "hud_01_02",
+      "flags": 0,
+      "text": "Deskripsi Misi Dummy"
+    },
+    {
+      "index": 2,
+      "label": "hud_01_03",
+      "flags": 0,
+      "text": "Tujuan dummy"
+    },
+    {
+      "index": 3,
+      "label": "hud_01_04",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 4,
+      "label": "hud_01_05",
+      "flags": 0,
+      "text": "{VAR:0101:0000}"
+    },
+    {
+      "index": 5,
+      "label": "hud_01_06",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}/{VAR:0204:0001,002C}"
+    },
+    {
+      "index": 6,
+      "label": "hud_02_01",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 7,
+      "label": "hud_03_03",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 8,
+      "label": "hud_03_04",
+      "flags": 4,
+      "text": "Aktifkan Panduan"
+    },
+    {
+      "index": 9,
+      "label": "hud_03_05",
+      "flags": 0,
+      "text": "Panduan Aktif"
+    },
+    {
+      "index": 10,
+      "label": "hud_03_06",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 11,
+      "label": "hud_03_07",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 12,
+      "label": "hud_03_08",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 13,
+      "label": "hud_03_09",
+      "flags": 0,
+      "text": "Uang Hadiah"
+    },
+    {
+      "index": 14,
+      "label": "msg_1bb2d252af060f74faddedaff02e56f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "hud_03_11",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 16,
+      "label": "hud_04_01",
+      "flags": 0,
+      "text": "{VAR:0101:0000}"
+    },
+    {
+      "index": 17,
+      "label": "hud_04_02",
+      "flags": 0,
+      "text": "No. {VAR:0202:0000}"
+    },
+    {
+      "index": 18,
+      "label": "hud_04_03",
+      "flags": 0,
+      "text": "TERDAFTAR!"
+    },
+    {
+      "index": 19,
+      "label": "hud_04_04",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 20,
+      "label": "hud_06_01",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 21,
+      "label": "hud_06_02",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 22,
+      "label": "hud_06_03",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 23,
+      "label": "hud_06_04",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 24,
+      "label": "hud_07_01",
+      "flags": 0,
+      "text": "Data baru ini membantu banget!\nJangan lupa klaim hadiah kamu."
+    },
+    {
+      "index": 25,
+      "label": "hud_07_02",
+      "flags": 4,
+      "text": "Aku punya riset baru yang bisa\nkamu kerjakan. Cek daftarnya ya!"
+    },
+    {
+      "index": 26,
+      "label": "hud_08_01",
+      "flags": 0,
+      "text": "Hyperrogue Ange Floette"
+    },
+    {
+      "index": 27,
+      "label": "hud_09_01",
+      "flags": 0,
+      "text": "{VAR:0105:0000}"
+    },
+    {
+      "index": 28,
+      "label": "hud_10_01",
+      "flags": 0,
+      "text": "Mode Foto"
+    },
+    {
+      "index": 29,
+      "label": "hud_10_02",
+      "flags": 0,
+      "text": "Berdiri"
+    },
+    {
+      "index": 30,
+      "label": "hud_10_03",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 31,
+      "label": "hud_bossFORM_359",
+      "flags": 0,
+      "text": "Rogue Mega Absol (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 32,
+      "label": "hud_bossFORM_080",
+      "flags": 0,
+      "text": "Rogue Mega Slowbro (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 33,
+      "label": "hud_bossFORM_323",
+      "flags": 0,
+      "text": "Rogue Mega Camerupt (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 34,
+      "label": "hud_bossFORM_071",
+      "flags": 0,
+      "text": "Rogue Mega Victreebel (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 35,
+      "label": "hud_bossFORM_015",
+      "flags": 0,
+      "text": "Rogue Mega Beedrill (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 36,
+      "label": "hud_bossFORM_701",
+      "flags": 0,
+      "text": "Rogue Mega Hawlucha (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 37,
+      "label": "hud_bossFORM_354",
+      "flags": 0,
+      "text": "Rogue Mega Banette (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 38,
+      "label": "hud_bossFORM_181",
+      "flags": 0,
+      "text": "Rogue Mega Ampharos (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 39,
+      "label": "hud_bossFORM_689",
+      "flags": 0,
+      "text": "Rogue Mega Barbaracle (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 40,
+      "label": "hud_bossFORM_303",
+      "flags": 0,
+      "text": "Rogue Mega Mawile (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 41,
+      "label": "hud_bossFORM_478",
+      "flags": 0,
+      "text": "Rogue Mega Froslass (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 42,
+      "label": "hud_bossFORM_334",
+      "flags": 0,
+      "text": "Rogue Mega Altaria (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 43,
+      "label": "hud_bossFORM_003",
+      "flags": 0,
+      "text": "Rogue Mega Venusaur (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 44,
+      "label": "hud_bossFORM_149",
+      "flags": 0,
+      "text": "Rogue Mega Dragonite (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 45,
+      "label": "hud_bossFORM_248",
+      "flags": 0,
+      "text": "Rogue Mega Tyranitar (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 46,
+      "label": "hud_bossFORM_121",
+      "flags": 0,
+      "text": "Rogue Mega Starmie (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 47,
+      "label": "hud_ziFORM_718_002",
+      "flags": 0,
+      "text": "Zygarde (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 48,
+      "label": "hud_ziFORM_718_003",
+      "flags": 0,
+      "text": "Zygarde (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 49,
+      "label": "hud_ziFORM_718_004",
+      "flags": 0,
+      "text": "Zygarde (Lv. {VAR:0202:0000})"
+    },
+    {
+      "index": 50,
+      "label": "msg_2c299a5c17450cca0302ae8e3022c123",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 51,
+      "label": "msg_7bea5793e0d016e20e6a336711be0b8d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 52,
+      "label": "msg_2ce6846c9fb2f300f2ae4db20a510cad",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 53,
+      "label": "msg_0b7d36ef2b52308c852aae1b38eb6052",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 54,
+      "label": "msg_83d72dd134f84214665d29503bf75783",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 55,
+      "label": "msg_c40c9d4537bc57501b7117c02bc86aaf",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 56,
+      "label": "msg_09d3a1a90d5d6a2f49f42d9a02b5b95a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 57,
+      "label": "msg_b29098d386d8e3488ea548e0011af072",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 58,
+      "label": "msg_ca50fc967048d9032db3e6783ef328f2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 59,
+      "label": "msg_857aa88fbd07a7fcdd2100c9799e0dfe",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 60,
+      "label": "msg_45a82fc7a943e5edb9d8e70608a049ad",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 61,
+      "label": "msg_10b390e4f9057205cb9c7c6e0c089244",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 62,
+      "label": "msg_0fb205ac9e6a478bb2a50dcc8a4319ac",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 63,
+      "label": "msg_536bffb2e446ee3db0fc5c8e2709e95d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 64,
+      "label": "msg_db611c8fde6ae8fdcd656118023dfba8",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

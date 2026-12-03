@@ -1,0 +1,43 @@
+{
+  "category": "script",
+  "stem": "t1_i006_1",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i006_1.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "t1_i006_1_talk_01",
+      "flags": 0,
+      "text": "Penjabat direktur kami ada di lantai tiga."
+    },
+    {
+      "index": 1,
+      "label": "t1_i006_1_talk_02",
+      "flags": 4,
+      "text": "Penjabat direktur kami saat ini sedang mencari\nasisten peneliti, lho."
+    },
+    {
+      "index": 2,
+      "label": "t1_i006_1_talk_03",
+      "flags": 0,
+      "text": "Kamu bisa membawa maksimal enam Pokémon\ndalam tim sekaligus.{VAR:BE01}\nKalau kamu menangkap lagi saat sudah punya\nenam, Pokémon itu akan dikirim ke Box."
+    },
+    {
+      "index": 3,
+      "label": "t1_i006_1_talk_04",
+      "flags": 0,
+      "text": "Kamu bisa mengambil Pokémon yang dikirim ke\nBox lewat menu utama."
+    },
+    {
+      "index": 4,
+      "label": "t1_i006_1_talk_05",
+      "flags": 0,
+      "text": "Kukira aku bakal pulang ke Lumiose yang lama,\ntapi sekarang seluruh kotanya tampak berbeda!{VAR:BE00}\nBahkan profesor juga mengundurkan diri!"
+    },
+    {
+      "index": 5,
+      "label": "t1_i006_1_talk_06",
+      "flags": 0,
+      "text": "Selamat datang di Pokémon Research Lab!"
+    }
+  ]
+}

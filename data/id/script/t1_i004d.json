@@ -1,0 +1,175 @@
+{
+  "category": "script",
+  "stem": "t1_i004d",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i004d.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t1_i004d_speech_01",
+      "flags": 0,
+      "text": "Selamat datang, selamat datang—\nsilakan masuk! {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_t1_i004d_talk_28",
+      "flags": 4,
+      "text": "Di Sushi High Roller, hidangan kami langsung\nmeluncur nikmat di lidah!"
+    },
+    {
+      "index": 2,
+      "label": "msg_t1_i004d_speech_02",
+      "flags": 4,
+      "text": "Aku tahu sushi cepat basi,\ntapi nggak usah dilahap secepat itu juga."
+    },
+    {
+      "index": 3,
+      "label": "msg_t1_i004d_speech_03",
+      "flags": 4,
+      "text": "Aku makan kecepetan sampai\nhampir keselek!"
+    },
+    {
+      "index": 4,
+      "label": "msg_t1_i004d_talk_04",
+      "flags": 0,
+      "text": "Kamu tahu nggak kalau ikan untuk sushi di sini\nditangkap dari region yang jauh sekali?"
+    },
+    {
+      "index": 5,
+      "label": "msg_t1_i004d_talk_05",
+      "flags": 0,
+      "text": "Wah! Wawasanmu luas sekali soal\nbeginian!{VAR:BE01}\n*gumam* Padahal ikannya dari Azure Bay..."
+    },
+    {
+      "index": 6,
+      "label": "msg_t1_i004d_speech_06",
+      "flags": 0,
+      "text": "Orang-orang di sini lapar makanan\nDAN lapar pertarungan!"
+    },
+    {
+      "index": 7,
+      "label": "msg_t1_i004d_speech_07",
+      "flags": 4,
+      "text": "Aku sih kurang paham, tapi tempat\nini emang sengaja dibikin modis, ya?"
+    },
+    {
+      "index": 8,
+      "label": "msg_t1_i004d_speech_08",
+      "flags": 4,
+      "text": "Kalau mau makan pakai tangan,\nlihat cara kokinya memegang sushi!"
+    },
+    {
+      "index": 9,
+      "label": "msg_t1_i004d_speech_09",
+      "flags": 4,
+      "text": "Aku suka karena sushi juga bisa\ndinikmati dalam suasana santai!"
+    },
+    {
+      "index": 10,
+      "label": "msg_t1_i004d_speech_10",
+      "flags": 0,
+      "text": "Gimana ya awalnya orang bisa\nkepikiran bikin sushi?"
+    },
+    {
+      "index": 11,
+      "label": "msg_t1_i004d_speech_11",
+      "flags": 4,
+      "text": "Rasanya agak beda sama sushi di\nrestoran yang ada di Alola itu..."
+    },
+    {
+      "index": 12,
+      "label": "msg_t1_i004d_speech_12",
+      "flags": 4,
+      "text": "Kulatih kepekaan lidah cucuku supaya\nsuatu hari dia bisa melampauiku..."
+    },
+    {
+      "index": 13,
+      "label": "msg_t1_i004d_speech_13",
+      "flags": 0,
+      "text": "Kalau sudah besar, aku mau jadi\nTrainer sekaligus koki sushi juga!"
+    },
+    {
+      "index": 14,
+      "label": "msg_t1_i004d_speech_14",
+      "flags": 0,
+      "text": "Silakan nikmati hidangan Anda\ndengan santai."
+    },
+    {
+      "index": 15,
+      "label": "msg_t1_i004d_talk_15",
+      "flags": 4,
+      "text": "Aku agak ragu apakah rasa makanan di sini\nsepadan dengan harganya."
+    },
+    {
+      "index": 16,
+      "label": "msg_t1_i004d_talk_16",
+      "flags": 0,
+      "text": "Sushi gulung... Perpaduan rasa yang sungguh\nmemikat..."
+    },
+    {
+      "index": 17,
+      "label": "msg_t1_i004d_talk_17",
+      "flags": 4,
+      "text": "Semangat mencoba bahan baru itu penting juga\ndalam pertarungan, iya kan?"
+    },
+    {
+      "index": 18,
+      "label": "msg_t1_i004d_talk_18",
+      "flags": 0,
+      "text": "Betul! Orang harus menikmati pertarungan meski\nlawan menyajikan kejutan tak terduga."
+    },
+    {
+      "index": 19,
+      "label": "msg_t1_i004d_speech_19",
+      "flags": 0,
+      "text": "Jadi mau pesan apa nih?"
+    },
+    {
+      "index": 20,
+      "label": "msg_t1_i004d_speech_20",
+      "flags": 4,
+      "text": "Bukan salahku—salah sushinya!\nTahu-tahu masuk ke mulutku sendiri!"
+    },
+    {
+      "index": 21,
+      "label": "msg_t1_i004d_speech_21",
+      "flags": 0,
+      "text": "Kalau sudah makan sushi,\nsusah banget tahu kapan harus berhenti!"
+    },
+    {
+      "index": 22,
+      "label": "msg_t1_i004d_speech_22",
+      "flags": 0,
+      "text": "Jangan makan kebanyakan,\nnanti kamu ngantuk lho!"
+    },
+    {
+      "index": 23,
+      "label": "msg_t1_i004d_speech_23",
+      "flags": 0,
+      "text": "Hidungku rasanya KEBAKAR!\nKenapa ini pedas banget?!"
+    },
+    {
+      "index": 24,
+      "label": "msg_t1_i004d_speech_24",
+      "flags": 0,
+      "text": "Itu pasti wasabinya, Nak. Kudengar di\nPaldea mereka memakainya sebagai saus."
+    },
+    {
+      "index": 25,
+      "label": "msg_t1_i004d_talk_25",
+      "flags": 0,
+      "text": "Dengan banyaknya Pokémon di kota ini, ini\npeluang emas untuk berbisnis."
+    },
+    {
+      "index": 26,
+      "label": "msg_t1_i004d_talk_26",
+      "flags": 0,
+      "text": "Negosiasi kontraknya berjalan lancar, jadi\nkami ke sini untuk merayakannya!"
+    },
+    {
+      "index": 27,
+      "label": "msg_t1_i004d_speech_27",
+      "flags": 0,
+      "text": "Kami juga akan membuka cabang Sushi High\nRoller di luar negeri!"
+    }
+  ]
+}

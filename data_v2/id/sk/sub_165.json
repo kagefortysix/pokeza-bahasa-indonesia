@@ -1,0 +1,271 @@
+{
+  "category": "sk",
+  "stem": "sub_165",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_165.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_165_01_talk_01",
+      "flags": 0,
+      "text": "Apa yang kita lakukan di tempat seperti\nini?{VAR:0114:0017}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_165_01_talk_02",
+      "flags": 0,
+      "text": "Ini Hyperspace Lumiose itu, kan?{VAR:0114:0018}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_165_01_talk_03",
+      "flags": 4,
+      "text": "Kuduga keberadaan kita di sini merupakan\ncerminan alam bawah sadar seseorang.{VAR:0114:0008}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_165_01_talk_04",
+      "flags": 0,
+      "text": "Kebetulan sekali—ada beberapa hal yang\ningin kutanyakan, Team Flare Nouveau!{VAR:BE01}\nBagaimana kalau bertarung? Kalau menang,\nkalian jawab semua pertanyaanku.{VAR:0114:0008}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_165_01_talk_07",
+      "flags": 0,
+      "text": "Bantu aku di sini, {VAR:0100:0000}!{VAR:0114:0008}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_165_01_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_165_01_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu..."
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_165_01_talk_05",
+      "flags": 0,
+      "text": "Kamu mau memantau situasi dulu sebelum\nbertarung? Langkah yang cerdas.{VAR:0114:0008}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_165_01_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kalau {VAR:0100:0000} dan aku bergabung,\nkita pasti menang!{VAR:0114:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_e74cb1235faa1e23baaabade6c9eaf39",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_165_10_talk_01",
+      "flags": 4,
+      "text": "Kuakui rasa kesalku karena tak dipilih\nZygarde masih tersisa di lubuk hati.{VAR:BE01}\nAku senang bisa melawanmu lagi agar bisa\nmenghapus sisa penyesalan itu.{VAR:0114:0017}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_165_10_talk_02",
+      "flags": 4,
+      "text": "Aku takkan menolak pertarungan. Tapi ingat,\nkalau kalah, kamu kubuat kerja untukku.{VAR:0114:0018}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_165_10_select_01",
+      "flags": 0,
+      "text": "Yah, aku bakal menang"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_165_10_select_02",
+      "flags": 0,
+      "text": "Tunggu, jangan sekarang"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_165_10_talk_03",
+      "flags": 0,
+      "text": "Apiku bukan untuk meredup. Apiku harus\nmenyala terang!{VAR:0114:0017}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_165_10_talk_04",
+      "flags": 0,
+      "text": "Charizard! Semburkan api hitammu!{VAR:0114:0017}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_165_10_talk_05",
+      "flags": 0,
+      "text": "Lalu buat apa kita di sini?{VAR:0114:0018}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_165_10_talk_06",
+      "flags": 0,
+      "text": "Bersiaplah hangus tak bersisa!{VAR:0114:0018}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_165_10_talk_07",
+      "flags": 4,
+      "text": "Aku ingin tahu lebih banyak tentang Team\nFlare dulu—saat Dr. Xerosic masih ada.{VAR:0114:0008}"
+    },
+    {
+      "index": 19,
+      "label": "msg_36a73de6b72fab1d01009b29c402b133",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_165_10_btl_01",
+      "flags": 0,
+      "text": "Kita akan menyala terang hingga menyilaukan.\nAyo kobarkan Mega Evolution, Charizard!{VAR:0114:0017}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_165_10_btl_02",
+      "flags": 0,
+      "text": "Nouveau itu soal membangun hidup baru bagi kita!\nAyo Mega Evolve menjadi sesuatu yang baru!{VAR:0114:0018}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_165_10_btl_03",
+      "flags": 0,
+      "text": "Aku dan Pokémon-ku tidak sendirian—semangat\npara mentorku selalu menyertai kami!{VAR:0114:0008}"
+    },
+    {
+      "index": 23,
+      "label": "msg_49d1f9a76fea850febebd9a3d825d865",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_165_11_talk_01",
+      "flags": 0,
+      "text": "Kami menang. Kuharap kalian tak keberatan\nmenjawab beberapa pertanyaan sekarang?{VAR:0114:0008}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_165_11_talk_02",
+      "flags": 0,
+      "text": "Tentu saja.{VAR:0114:0017}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_165_11_talk_03",
+      "flags": 0,
+      "text": "Katakan... Apa kalian tahu kenapa Dr.\nXerosic bekerja untuk Team Flare?{VAR:0114:0008}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_165_11_talk_04",
+      "flags": 4,
+      "text": "Setahuku dokter meneliti cara memperkuat\nmanusia—mirip dengan cara Mega Evolution{VAR:BE00}\nmemperkuat Pokémon.{VAR:BE01}\nHasil risetnya adalah Expansion Suit.{VAR:0114:0017}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_165_11_talk_05",
+      "flags": 0,
+      "text": "Awalnya kami direncanakan jadi subjek\nuji pertama. Namun rencana itu berubah.{VAR:BE00}\nEntah kenapa, tapi kamulah penggantinya.{VAR:0114:0017}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_165_11_talk_06",
+      "flags": 4,
+      "text": "Tak ada yang bisa kutambahkan. Aku jarang\nberurusan dengannya.{VAR:0114:0018}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_165_11_talk_07",
+      "flags": 0,
+      "text": "Dokter selalu baik padaku... Andai aku tahu\nlebih banyak tentang sosok aslinya.{VAR:0114:0008}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_165_11_talk_08",
+      "flags": 4,
+      "text": "Kurasa Xerosic mengutamakan riset di atas\nsegalanya... namun ia memang baik padamu.{VAR:0114:0017}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_165_11_talk_09",
+      "flags": 0,
+      "text": "Manusia itu memang penuh kontradiksi.\nJangan harap selalu masuk akal, kan?{VAR:0114:0018}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_165_11_select_01",
+      "flags": 0,
+      "text": "Kenang saja dia sesuai keinginanmu"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_165_11_select_02",
+      "flags": 4,
+      "text": "Kurasa kebaikannya bukan kebohongan"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_165_11_talk_10",
+      "flags": 0,
+      "text": "Terima kasih! Itu sangat menenangkan.{VAR:0114:0008}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_165_11_talk_11",
+      "flags": 4,
+      "text": "Dan ini sedikit hadiah terima kasihku.{VAR:BE01}\nAku lebih tenang soal pilihan Zygarde.\nTindakanmu membuktikan kamulah yang tepat.{VAR:0114:0017}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_165_11_talk_15",
+      "flags": 0,
+      "text": "Kamu mendapatkan Grisham’s Chef Top Set!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_165_11_talk_12",
+      "flags": 4,
+      "text": "Kalau kapan-kapan mau bantu di Nouveau\nCafé, pastikan pakai itu biar pas perannya.{VAR:0114:0018}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_165_11_talk_13",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tidak, tidak. {VAR:0100:0000} terlalu sibuk\nuntuk itu.{VAR:BE01}\nDia punya perannya sendiri dalam melayani\nwarga dan Pokémon di kota kita.{VAR:0114:0017}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_165_11_talk_14",
+      "flags": 4,
+      "text": "Aku takkan memaksamu datang membantu di\nkafe.{VAR:BE01}\nNamun, mampirlah kapan saja kamu mau.\nKami selalu siap memberikan dukungan.{VAR:0114:0017}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_165_11_wait_01",
+      "flags": 4,
+      "text": "Luar biasa, bukan? Di seluruh Lumiose\nCity, manusia dan Pokémon menemukan jalan{VAR:BE00}\ndan berkembang dengan cara yang beragam.{VAR:0114:0017}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_165_11_wait_02",
+      "flags": 0,
+      "text": "Hyperspace Lumiose ini... cukup suram.\nSiapa yang diam-diam mendambakan tempat ini?{VAR:0114:0018}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_165_11_wait_03",
+      "flags": 0,
+      "text": "Bekerja sebagai detektif membuatku bisa\nberinteraksi dengan kota dan warganya.{VAR:BE01}\nPekerjaan yang sangat menarik!{VAR:0114:0008}"
+    }
+  ]
+}

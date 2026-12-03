@@ -1,0 +1,673 @@
+{
+  "category": "common",
+  "stem": "another_name",
+  "rel_dat_path": "ik_message/dat/English/common/another_name.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_another_name_00",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Kalos"
+    },
+    {
+      "index": 1,
+      "label": "msg_another_name_01",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara"
+    },
+    {
+      "index": 2,
+      "label": "msg_another_name_02",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Sinnoh"
+    },
+    {
+      "index": 3,
+      "label": "msg_another_name_03",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Sahabat Sejati"
+    },
+    {
+      "index": 4,
+      "label": "msg_another_name_04",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Teruji dan Andal"
+    },
+    {
+      "index": 5,
+      "label": "msg_another_name_05",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Veteran"
+    },
+    {
+      "index": 6,
+      "label": "msg_another_name_06",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Master"
+    },
+    {
+      "index": 7,
+      "label": "msg_another_name_07",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Terlatih"
+    },
+    {
+      "index": 8,
+      "label": "msg_another_name_08",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Waspada"
+    },
+    {
+      "index": 9,
+      "label": "msg_another_name_09",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Penakut"
+    },
+    {
+      "index": 10,
+      "label": "msg_another_name_10",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Gentar"
+    },
+    {
+      "index": 11,
+      "label": "msg_another_name_11",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Tak Sempurna"
+    },
+    {
+      "index": 12,
+      "label": "msg_another_name_12",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Puas Istirahat"
+    },
+    {
+      "index": 13,
+      "label": "msg_another_name_13",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Mengantuk"
+    },
+    {
+      "index": 14,
+      "label": "msg_another_name_14",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Ceria"
+    },
+    {
+      "index": 15,
+      "label": "msg_another_name_15",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Menawan"
+    },
+    {
+      "index": 16,
+      "label": "msg_another_name_16",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Bangsawan"
+    },
+    {
+      "index": 17,
+      "label": "msg_another_name_17",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Bangsawan Menawan"
+    },
+    {
+      "index": 18,
+      "label": "msg_another_name_18",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Model Lukisan"
+    },
+    {
+      "index": 19,
+      "label": "msg_another_name_19",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Langkah Gagah"
+    },
+    {
+      "index": 20,
+      "label": "msg_another_name_20",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Pemegang Rekor"
+    },
+    {
+      "index": 21,
+      "label": "msg_another_name_21",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Legenda Hidup"
+    },
+    {
+      "index": 22,
+      "label": "msg_another_name_22",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Pemenang"
+    },
+    {
+      "index": 23,
+      "label": "msg_another_name_23",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Berjaya"
+    },
+    {
+      "index": 24,
+      "label": "msg_another_name_24",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara 100×"
+    },
+    {
+      "index": 25,
+      "label": "msg_another_name_25",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Penakluk Dunia"
+    },
+    {
+      "index": 26,
+      "label": "msg_another_name_26",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Penggemar Pokémon"
+    },
+    {
+      "index": 27,
+      "label": "msg_another_name_27",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Peraya"
+    },
+    {
+      "index": 28,
+      "label": "msg_another_name_28",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Semarak"
+    },
+    {
+      "index": 29,
+      "label": "msg_another_name_29",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Sobat Karib"
+    },
+    {
+      "index": 30,
+      "label": "msg_another_name_30",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Istimewa"
+    },
+    {
+      "index": 31,
+      "label": "msg_another_name_31",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Kesayangan"
+    },
+    {
+      "index": 32,
+      "label": "msg_another_name_32",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Pengabul Harapan"
+    },
+    {
+      "index": 33,
+      "label": "msg_another_name_33",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Pertarungan"
+    },
+    {
+      "index": 34,
+      "label": "msg_another_name_34",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Regional"
+    },
+    {
+      "index": 35,
+      "label": "msg_another_name_35",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Nasional"
+    },
+    {
+      "index": 36,
+      "label": "msg_another_name_36",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Dunia"
+    },
+    {
+      "index": 37,
+      "label": "msg_another_name_37",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Kenangan Berharga"
+    },
+    {
+      "index": 38,
+      "label": "msg_another_name_38",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Kenangan Seru"
+    },
+    {
+      "index": 39,
+      "label": "msg_another_name_39",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Hoenn"
+    },
+    {
+      "index": 40,
+      "label": "msg_another_name_40",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Bintang Bersinar"
+    },
+    {
+      "index": 41,
+      "label": "msg_another_name_41",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Mantan Bintang"
+    },
+    {
+      "index": 42,
+      "label": "msg_another_name_42",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Jelita Klasik"
+    },
+    {
+      "index": 43,
+      "label": "msg_another_name_43",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Mantan Idola"
+    },
+    {
+      "index": 44,
+      "label": "msg_another_name_44",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Jenius Bersejarah"
+    },
+    {
+      "index": 45,
+      "label": "msg_another_name_45",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Dulu Kekar"
+    },
+    {
+      "index": 46,
+      "label": "msg_another_name_46",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Alola"
+    },
+    {
+      "index": 47,
+      "label": "msg_another_name_47",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Master Royal"
+    },
+    {
+      "index": 48,
+      "label": "msg_another_name_48",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Pemenang Tree"
+    },
+    {
+      "index": 49,
+      "label": "msg_another_name_49",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Master Tree"
+    },
+    {
+      "index": 50,
+      "label": "msg_another_name_50",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Galar"
+    },
+    {
+      "index": 51,
+      "label": "msg_another_name_51",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Master Tower"
+    },
+    {
+      "index": 52,
+      "label": "msg_another_name_52",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Master Rank"
+    },
+    {
+      "index": 53,
+      "label": "msg_another_name_53",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Mudah Lapar"
+    },
+    {
+      "index": 54,
+      "label": "msg_another_name_54",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Mengantuk"
+    },
+    {
+      "index": 55,
+      "label": "msg_another_name_55",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Tukang Tidur"
+    },
+    {
+      "index": 56,
+      "label": "msg_another_name_56",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Bangun Pagi"
+    },
+    {
+      "index": 57,
+      "label": "msg_another_name_57",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Penatap Awan"
+    },
+    {
+      "index": 58,
+      "label": "msg_another_name_58",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Basah Kuyup"
+    },
+    {
+      "index": 59,
+      "label": "msg_another_name_59",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Tersambar Petir"
+    },
+    {
+      "index": 60,
+      "label": "msg_another_name_60",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Periang Salju"
+    },
+    {
+      "index": 61,
+      "label": "msg_another_name_61",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Menggigil"
+    },
+    {
+      "index": 62,
+      "label": "msg_another_name_62",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Kehausan"
+    },
+    {
+      "index": 63,
+      "label": "msg_another_name_63",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Tersapu Pasir"
+    },
+    {
+      "index": 64,
+      "label": "msg_another_name_64",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Pengembara Kabut"
+    },
+    {
+      "index": 65,
+      "label": "msg_another_name_65",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Terpilih"
+    },
+    {
+      "index": 66,
+      "label": "msg_another_name_66",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Tangkapan Terbaik"
+    },
+    {
+      "index": 67,
+      "label": "msg_another_name_67",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Penikmat Kari"
+    },
+    {
+      "index": 68,
+      "label": "msg_another_name_68",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Ramah"
+    },
+    {
+      "index": 69,
+      "label": "msg_another_name_69",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Penyendiri"
+    },
+    {
+      "index": 70,
+      "label": "msg_another_name_70",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Berisik"
+    },
+    {
+      "index": 71,
+      "label": "msg_another_name_71",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Suka Bengong"
+    },
+    {
+      "index": 72,
+      "label": "msg_another_name_72",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Mudah Cemas"
+    },
+    {
+      "index": 73,
+      "label": "msg_another_name_73",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Kegirangan"
+    },
+    {
+      "index": 74,
+      "label": "msg_another_name_74",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Bercahaya"
+    },
+    {
+      "index": 75,
+      "label": "msg_another_name_75",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Tenang Damai"
+    },
+    {
+      "index": 76,
+      "label": "msg_another_name_76",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Berapi-api"
+    },
+    {
+      "index": 77,
+      "label": "msg_another_name_77",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Pelamun"
+    },
+    {
+      "index": 78,
+      "label": "msg_another_name_78",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Periang"
+    },
+    {
+      "index": 79,
+      "label": "msg_another_name_79",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Murka"
+    },
+    {
+      "index": 80,
+      "label": "msg_another_name_80",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Berseri-seri"
+    },
+    {
+      "index": 81,
+      "label": "msg_another_name_81",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Mata Berkaca-kaca"
+    },
+    {
+      "index": 82,
+      "label": "msg_another_name_82",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Bersemangat"
+    },
+    {
+      "index": 83,
+      "label": "msg_another_name_83",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Cemberut"
+    },
+    {
+      "index": 84,
+      "label": "msg_another_name_84",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Cendekia"
+    },
+    {
+      "index": 85,
+      "label": "msg_another_name_85",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Mengamuk"
+    },
+    {
+      "index": 86,
+      "label": "msg_another_name_86",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Oportunis"
+    },
+    {
+      "index": 87,
+      "label": "msg_another_name_87",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Tegas"
+    },
+    {
+      "index": 88,
+      "label": "msg_another_name_88",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Baik Hati"
+    },
+    {
+      "index": 89,
+      "label": "msg_another_name_89",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Mudah Panik"
+    },
+    {
+      "index": 90,
+      "label": "msg_another_name_90",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Penuh Tekad"
+    },
+    {
+      "index": 91,
+      "label": "msg_another_name_91",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Acuh Tak Acuh"
+    },
+    {
+      "index": 92,
+      "label": "msg_another_name_92",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Angkuh"
+    },
+    {
+      "index": 93,
+      "label": "msg_another_name_93",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Ogah-ogahan"
+    },
+    {
+      "index": 94,
+      "label": "msg_another_name_94",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Rendah Hati"
+    },
+    {
+      "index": 95,
+      "label": "msg_another_name_95",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Angkuh"
+    },
+    {
+      "index": 96,
+      "label": "msg_another_name_96",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Lincah"
+    },
+    {
+      "index": 97,
+      "label": "msg_another_name_97",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Kelelahan"
+    },
+    {
+      "index": 98,
+      "label": "msg_another_name_98",
+      "flags": 0,
+      "text": "{VAR:0102:0000} dari Masa Lampau"
+    },
+    {
+      "index": 99,
+      "label": "msg_another_name_99",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Bintang Berkilau"
+    },
+    {
+      "index": 100,
+      "label": "msg_another_name_100",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Juara Paldea"
+    },
+    {
+      "index": 101,
+      "label": "msg_another_name_101",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Agung"
+    },
+    {
+      "index": 102,
+      "label": "msg_another_name_102",
+      "flags": 0,
+      "text": "{VAR:0102:0000} si Mungil"
+    },
+    {
+      "index": 103,
+      "label": "msg_another_name_103",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Pemburu Harta"
+    },
+    {
+      "index": 104,
+      "label": "msg_another_name_104",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Rekan Andal"
+    },
+    {
+      "index": 105,
+      "label": "msg_another_name_105",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Pencinta Kuliner"
+    },
+    {
+      "index": 106,
+      "label": "msg_another_name_106",
+      "flags": 0,
+      "text": "{VAR:0102:0000} yang Satu dari Sejuta"
+    },
+    {
+      "index": 107,
+      "label": "msg_another_name_107",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Mantan Alpha"
+    },
+    {
+      "index": 108,
+      "label": "msg_another_name_108",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Tak Tertandingi"
+    },
+    {
+      "index": 109,
+      "label": "msg_another_name_109",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sang Mantan Titan"
+    },
+    {
+      "index": 110,
+      "label": "msg_another_name_110",
+      "flags": 0,
+      "text": "{VAR:0102:0000} milik {VAR:0100:0001}"
+    }
+  ]
+}

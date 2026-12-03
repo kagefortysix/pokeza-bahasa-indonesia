@@ -1,0 +1,661 @@
+{
+  "category": "script",
+  "stem": "npc_event",
+  "rel_dat_path": "ik_message/dat/English/script/npc_event.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_A01_r04_speech_0141",
+      "flags": 0,
+      "text": "Hei, kamu tahu\ntentang Potion? {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_A01_r04_talk_0141",
+      "flags": 0,
+      "text": "Kamu tahu soal Potion?{VAR:BE01}\nAmbil saja beberapa dan gunakan pada Pokémon-mu\nsaat mereka terluka dalam pertarungan!"
+    },
+    {
+      "index": 2,
+      "label": "msg_A01_r04_talk_0141_01",
+      "flags": 4,
+      "text": "Memakai Potion adalah cara praktis memulihkan\nPokémon-mu tanpa pergi ke Pokémon Center!"
+    },
+    {
+      "index": 3,
+      "label": "msg_95792a13af0c206f46214e191a532733",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_A01_r04_speech_0146",
+      "flags": 0,
+      "text": "Mau coba\nsampelnya? {ICON:Text_icon1}"
+    },
+    {
+      "index": 5,
+      "label": "msg_A01_r04_talk_0146",
+      "flags": 0,
+      "text": "Kami membagikan satu Lumiose Galette gratis\nuntuk pelanggan baru."
+    },
+    {
+      "index": 6,
+      "label": "msg_A01_r04_talk_0146_01",
+      "flags": 4,
+      "text": "Maaf, aku hanya bisa kasih satu sampel per\npelanggan!"
+    },
+    {
+      "index": 7,
+      "label": "msg_b6609e74942d55361a1447be15567da2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "npc_A01_z03_01_speech_0061",
+      "flags": 0,
+      "text": "Poké Ball-mu\nsudah cukup? {ICON:Text_icon1}"
+    },
+    {
+      "index": 9,
+      "label": "npc_A01_z03_01_talk_0061",
+      "flags": 0,
+      "text": "Kamu perlu bawa banyak Poké Ball kalau mau\nberkeliaran di dalam Wild Zone."
+    },
+    {
+      "index": 10,
+      "label": "npc_A01_z03_01_talk_0061_01",
+      "flags": 4,
+      "text": "Gunakan {ICON:ZL} untuk membidik dengan tepat, lalu\nlempar Poké Ball-mu!"
+    },
+    {
+      "index": 11,
+      "label": "msg_1201f6398dfb67050b1f448f1a8af85b",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_A04_z02_01_speech_24",
+      "flags": 4,
+      "text": "Praktis banget tahu\nsemua titik perjalanan! {ICON:Text_icon1}"
+    },
+    {
+      "index": 13,
+      "label": "msg_A04_z02_01_talk_0024",
+      "flags": 0,
+      "text": "Biasakan mampir ke Pokémon Center baru setiap\nkali kamu melihatnya!{VAR:BE01}\nDengan begitu, tempat itu akan terdaftar sebagai\n{VAR:FF00:0006}titik perjalanan{VAR:FF00:0000} di petamu.{VAR:BE01}\nDan supaya info berguna ini tertanam di otakmu,\nini: Swift Feather sebagai pengingat!"
+    },
+    {
+      "index": 14,
+      "label": "msg_A04_z02_01_talk_0024_01",
+      "flags": 0,
+      "text": "Makin sering kamu menjelajahi Lumiose City,\nmakin mudah pula berkeliling!"
+    },
+    {
+      "index": 15,
+      "label": "msg_167232c8fd648b09fba4bfe14ff6f917",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_A04_r01_speech_07",
+      "flags": 0,
+      "text": "Wah, hadiah dari\nRiset Mable ini! {ICON:Text_icon1}"
+    },
+    {
+      "index": 17,
+      "label": "msg_A04_r01_talk_0007",
+      "flags": 4,
+      "text": "Aku dapat hadiah dari Mable karena menangkap\nsemua spesies yang ada di Wild Zone 3 ini.{VAR:BE01}\nLagi senang nih, kubagi keberuntunganku ya—\nini, ambil sebagian Poké Ball tambahanku!"
+    },
+    {
+      "index": 18,
+      "label": "msg_A04_r01_talk_0007_01",
+      "flags": 0,
+      "text": "Mengerjakan tugas riset untuk Mable dengan\ngiat itu benar-benar sepadan!"
+    },
+    {
+      "index": 19,
+      "label": "msg_a90a3afe66b0ffa905405bde5c77265f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_A04_r02_speech_08",
+      "flags": 4,
+      "text": "Holovator! {ICON:Text_icon1}"
+    },
+    {
+      "index": 21,
+      "label": "msg_A04_r02_talk_0008",
+      "flags": 4,
+      "text": "Aku kurang paham cara kerja Holovator, tapi\nteknologinya keren bisa mindahin ke atas-bawah!{VAR:BE01}\nAku sampai terpukau saking kerennya, jadi harus\nkukasih sesuatu buat berbagi perasaanku!"
+    },
+    {
+      "index": 22,
+      "label": "msg_A04_r02_talk_0008_01",
+      "flags": 0,
+      "text": "Kamu wajib coba Holovator setiap kali\nmenemukannya!"
+    },
+    {
+      "index": 23,
+      "label": "msg_fc5b6f2a0a5e1c79a7b881bfed013859",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_A04_r02_speech_09",
+      "flags": 0,
+      "text": "Uang memang tak tumbuh\ndi pohon, tapi... {ICON:Text_icon1}"
+    },
+    {
+      "index": 25,
+      "label": "msg_A04_r02_talk_0009",
+      "flags": 0,
+      "text": "Kamu harus jeli memperhatikan benda berkilau\ndi tanah sekitar Lumiose City.{VAR:BE01}\nKalau kamu pungut dan jual, kamu bisa cepat\nkaya dalam sekejap!{VAR:BE01}\nNih, kukasih beberapa Tiny Mushrooms yang\nkutemukan di tanah biar kamu lihat sendiri.{VAR:BE00}\nJual saja di Pokémon Center!"
+    },
+    {
+      "index": 26,
+      "label": "msg_A04_r02_talk_0009_01",
+      "flags": 0,
+      "text": "Yang paling seru, kilauannya terus muncul\nlagi! Uang tanpa batas!"
+    },
+    {
+      "index": 27,
+      "label": "msg_e2d0b5a095326221899ed588434d9461",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_A01_z02_01_speech_01",
+      "flags": 4,
+      "text": "Aku punya barang\nbagus nih! {ICON:Text_icon1}"
+    },
+    {
+      "index": 29,
+      "label": "msg_A01_z02_01_talk_0001",
+      "flags": 4,
+      "text": "Crêpe-ku sudah habis untuk hari ini, tapi aku\nmasih punya barang bagus untuk dibagi! Nih,{VAR:BE00}\ngimana kalau ini? Quick Claw khusus buat kamu!"
+    },
+    {
+      "index": 30,
+      "label": "msg_A01_z02_01_talk_0001_01",
+      "flags": 4,
+      "text": "Kalau Pokémon-mu memegang Quick Claw, terkadang\nia bisa mengeluarkan jurusnya lebih cepat!"
+    },
+    {
+      "index": 31,
+      "label": "msg_91e4081d8225a0dd53ec9be785888b14",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_A04_z02_05_speech_0019",
+      "flags": 0,
+      "text": "Waktunya belanja! {ICON:Text_icon1}"
+    },
+    {
+      "index": 33,
+      "label": "msg_A04_z02_05_talk_0019",
+      "flags": 0,
+      "text": "Pernah kepikiran menjual Pretty Feather supaya\nkamu bisa beli baju yang kece?"
+    },
+    {
+      "index": 34,
+      "label": "msg_A04_z02_05_talk_0019_01",
+      "flags": 0,
+      "text": "Ingat: kamu bisa ganti pakaian kapan saja dengan\nmembuka menu utama, lalu menekan {ICON:Minus}!"
+    },
+    {
+      "index": 35,
+      "label": "msg_65ef05226367e17ab4308c8e520e5094",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "msg_A04_z01_05_speech_0020",
+      "flags": 4,
+      "text": "Exp. Candy?! {ICON:Text_icon1}"
+    },
+    {
+      "index": 37,
+      "label": "msg_A04_z01_05_talk_0020",
+      "flags": 0,
+      "text": "Kamu tahu soal Exp. Candy?{VAR:BE01}\nKalau Pokémon makan Exp. Candy, entah gimana\nia langsung dapat Exp. Points—serius! Aku kasih{VAR:BE00}\nbeberapa deh, coba kasih ke Pokémon-mu."
+    },
+    {
+      "index": 38,
+      "label": "msg_A04_z01_05_talk_0020_01",
+      "flags": 4,
+      "text": "Exp. Candy yang kasih Exp. Points... Pasti orang\ndewasa yang kepikiran ide kayak gitu."
+    },
+    {
+      "index": 39,
+      "label": "msg_c82829c8f9060ada6a64bea4ef7820ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_R04_0045_speech_0045",
+      "flags": 0,
+      "text": "TM! {ICON:Text_icon1}"
+    },
+    {
+      "index": 41,
+      "label": "msg_R04_0045_talk_0045",
+      "flags": 0,
+      "text": "Waktu aku pengin masuk ke lubang dan menghilang,\ntapi tidak ketemu lubang buat sembunyi...{VAR:BE00}\nsaat itulah jurus Dig paling pas dipakai!"
+    },
+    {
+      "index": 42,
+      "label": "msg_R04_0045_talk_0045_01",
+      "flags": 0,
+      "text": "Dig bikin Pokémon menggali ke bawah tanah dan\nsembunyi sebentar, lalu muncul menyerang target!{VAR:BE01}\nBerada di bawah tanah itu pas banget pas kamu\npengin tidak ada yang bisa lihat kamu!"
+    },
+    {
+      "index": 43,
+      "label": "msg_5eaeaf2d25d8719a6bbe5b9daac394ef",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_A05_z01_02_speech_0016",
+      "flags": 0,
+      "text": "Tips Wisata, ya? {ICON:Text_icon1}"
+    },
+    {
+      "index": 45,
+      "label": "msg_A05_z01_02_talk_0016",
+      "flags": 0,
+      "text": "Coba baca Tourist Tips yang kamu punya, lalu\njalan-jalan keliling kota buat eksplorasi!{VAR:BE01}\nJangan lupa cukup minum air selama banyak jalan\nkaki, ya. Nih—ambil sebotol air minum!"
+    },
+    {
+      "index": 46,
+      "label": "msg_A05_z01_02_talk_0016_01",
+      "flags": 0,
+      "text": "Kamu juga bisa cek ulang Tourist Tips dari menu\nutama kapan saja. Tinggal tekan {ICON:L} di sana!"
+    },
+    {
+      "index": 47,
+      "label": "msg_3d9af513bf06b9237bdb1f7a7774214d",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_A05_z01_06_speech_0045",
+      "flags": 4,
+      "text": "Taksi dong,\nsebelah sini! {ICON:Text_icon1}"
+    },
+    {
+      "index": 49,
+      "label": "msg_A05_z01_06_talk_0045",
+      "flags": 0,
+      "text": "Taksi itu cara oke buat pergi ke tempat yang\nbelum pernah kamu kunjungi! Begitu sampai...{VAR:BE00}\nkamu punya titik perjalanan baru buat nanti!"
+    },
+    {
+      "index": 50,
+      "label": "msg_A05_z01_06_talk_0045_01",
+      "flags": 0,
+      "text": "Tapi obrolan sopirnya kadang asyik, kadang\ngaring, dan kamu mau tak mau harus dengerin..."
+    },
+    {
+      "index": 51,
+      "label": "msg_c076252340b9fd6658370aecd4ff9661",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_A05_z02_06_speech_0003",
+      "flags": 0,
+      "text": "Berry memang\nmisterius! {ICON:Text_icon1}"
+    },
+    {
+      "index": 53,
+      "label": "msg_A05_z02_06_talk_0003",
+      "flags": 0,
+      "text": "Berry memang misterius! Sekilas tidak bakal\nkelihatan, tapi mereka punya berbagai macam{VAR:BE00}\nefek. Mau coba salah satunya?"
+    },
+    {
+      "index": 54,
+      "label": "msg_A05_z02_06_talk_0003_01",
+      "flags": 0,
+      "text": "Coba cek deskripsi Berry milikmu dan manfaatkan\nefeknya sebaik mungkin!"
+    },
+    {
+      "index": 55,
+      "label": "msg_81071900c6f5ea2c1950d808a978abf2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0037}"
+    },
+    {
+      "index": 56,
+      "label": "msg_A05_z02_03_speech_0021",
+      "flags": 0,
+      "text": "Dengan TM ini... {ICON:Text_icon1}"
+    },
+    {
+      "index": 57,
+      "label": "msg_A05_z02_03_talk_0021",
+      "flags": 4,
+      "text": "Aku bisa menerawang jauh ke masa depan!{VAR:BE01}\nDan yang kulihat adalah diriku... memberimu TM!"
+    },
+    {
+      "index": 58,
+      "label": "msg_A05_z02_03_talk_0021_01",
+      "flags": 4,
+      "text": "Kalau kamu pakai jurus Future Sight, beberapa\nsaat kemudian, ledakan energi psikis akan{VAR:BE00}\nmenghantam titik tempat targetmu tadi berdiri!"
+    },
+    {
+      "index": 59,
+      "label": "msg_115f377350169f3e6841f546b5d19709",
+      "flags": 0,
+      "text": "{VAR:BDFF:003B}"
+    },
+    {
+      "index": 60,
+      "label": "msg_A05_z02_01_speech_0005",
+      "flags": 4,
+      "text": "Kamu suka banget\nfoto-foto, ya? {ICON:Text_icon1}"
+    },
+    {
+      "index": 61,
+      "label": "msg_A05_z02_01_talk_0005",
+      "flags": 4,
+      "text": "Keren kan, banyak hal bisa kamu tangkap lewat\nfoto cuma dengan menekan {ICON:Minus}?{VAR:BE01}\nLangka banget bisa bebas mainin banyak fitur!\nNgomong-ngomong soal yang langka—nih buatmu!"
+    },
+    {
+      "index": 62,
+      "label": "msg_A05_z02_01_talk_0005_01",
+      "flags": 0,
+      "text": "Ayo ambil banyak foto dengan {ICON:Minus}!{VAR:BE01}\nKamu bisa pakai filter atau musik latar berbeda\nbuat ubah suasana fotomu—selamat seru-seruan{VAR:BE00}\nbermain-main dengannya!"
+    },
+    {
+      "index": 63,
+      "label": "msg_fe3bf977e4736e0446a0eb30aa65953e",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_A01_r03_speech_0013",
+      "flags": 4,
+      "text": "Berikutnya aku mau\ncoba hidangan penuh! {ICON:Text_icon1}"
+    },
+    {
+      "index": 65,
+      "label": "msg_A01_r03_talk_0013",
+      "flags": 4,
+      "text": "Aku mau coba ikut pertarungan hidangan penuh\ndi restoran!{VAR:BE01}\nPenting kan buat nyobain berbagai pengalaman\nbaru seperti ini, iya nggak?"
+    },
+    {
+      "index": 66,
+      "label": "msg_A01_r03_talk_0013_02",
+      "flags": 4,
+      "text": "Kayaknya aku mau mulai dari... Ya! Harus ke\nRestaurant Le Nah yang berbintang satu itu!"
+    },
+    {
+      "index": 67,
+      "label": "msg_64858e45ecaa4d92c5b0964b081290c1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_A01_z01_06_speech_0180",
+      "flags": 0,
+      "text": "Colorful Screw! {ICON:Text_icon1}"
+    },
+    {
+      "index": 69,
+      "label": "msg_A01_z01_06_talk_0180",
+      "flags": 0,
+      "text": "Hidup jadi jauh lebih seru kalau penuh warna!{VAR:BE01}\nNih—aku traktir Lumiose Galette buat camilan.\nKios di sana bikin yang paling enak lho!"
+    },
+    {
+      "index": 70,
+      "label": "msg_A01_z01_06_talk_0180_01",
+      "flags": 4,
+      "text": "Kalau kamu nemu Colorful Screw, coba bawa saja\nke Racine Construction!{VAR:BE01}\nKantornya ada agak jauh menyusuri jalan ini,\ndi seberang jalan sana."
+    },
+    {
+      "index": 71,
+      "label": "msg_4e4f15ce5213efb81ab742a471a4fee8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0047}"
+    },
+    {
+      "index": 72,
+      "label": "msg_A02_z01_01_speech_0016",
+      "flags": 4,
+      "text": "Aku mau beli\nMega Stone! {ICON:Text_icon1}"
+    },
+    {
+      "index": 73,
+      "label": "msg_A02_z01_01_talk_0016",
+      "flags": 0,
+      "text": "Kamu tahu kan, Pokémon nggak bisa tarung\nkalau sudah pingsan.{VAR:BE01}\nKalau nggak bisa tarung, mereka nggak bisa\nMega Evolve! Nih, Revive biar bugar lagi!"
+    },
+    {
+      "index": 74,
+      "label": "msg_A02_z01_01_talk_0016_01",
+      "flags": 0,
+      "text": "Kamu bisa beli Mega Stone di {VAR:FF00:0006}Stone Emporium{VAR:FF00:0000}\ndi Vernal Avenue. Tapi harganya nggak murah!{VAR:BE01}\nMungkin kamu perlu cari uang tambahan dulu di\nZ-A Royale."
+    },
+    {
+      "index": 75,
+      "label": "msg_298957eb7ca1eefaf7255017f8cb49a8",
+      "flags": 0,
+      "text": "{VAR:BDFF:004B}"
+    },
+    {
+      "index": 76,
+      "label": "msg_A02_z01_05_speech_0014",
+      "flags": 0,
+      "text": "Hatimu\nmilikku! {ICON:Text_icon1}"
+    },
+    {
+      "index": 77,
+      "label": "msg_A02_z01_05_talk_0014",
+      "flags": 4,
+      "text": "Jurus yang bisa menjerat hati seseorang dan tak\nmelepaskannya lagi! Ambil TM Electroweb ini!"
+    },
+    {
+      "index": 78,
+      "label": "msg_A02_z01_05_talk_0014_01",
+      "flags": 4,
+      "text": "Electroweb melempar jaring listrik buat jerat\nlawan sekaligus memberi damage ke mereka.{VAR:BE01}\nBenar-benar memikat, persis seperti Iono pujaanku!"
+    },
+    {
+      "index": 79,
+      "label": "msg_7123ad288967bf87e5de35748dee4c8a",
+      "flags": 0,
+      "text": "{VAR:BDFF:004F}"
+    },
+    {
+      "index": 80,
+      "label": "msg_A02_z02_02_speech_0026",
+      "flags": 0,
+      "text": "Kotoran menyebalkan\nsisa Pokémon ini... {ICON:Text_icon1}"
+    },
+    {
+      "index": 81,
+      "label": "msg_A02_z02_02_talk_0026",
+      "flags": 4,
+      "text": "Kesal juga ya lihat Pokémon liar buang sampah\ndi seluruh kota. Jaga kebersihan dong, ya kan?{VAR:BE01}\nWalau setidaknya membersihkannya bisa bikin\nkamu kumpulin banyak Mega Shard sih..."
+    },
+    {
+      "index": 82,
+      "label": "msg_A02_z02_02_talk_0026_01",
+      "flags": 4,
+      "text": "Bikin pusing juga mikirin jurus apa yang cocok\nbuat bersih-bersihnya. Jurus yang sama belum{VAR:BE00}\ntentu mempan ke batu, semak duri, atau lumpur!"
+    },
+    {
+      "index": 83,
+      "label": "msg_fe3fab378f332baf0c83d911701c7a8f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0053}"
+    },
+    {
+      "index": 84,
+      "label": "msg_A02_r02_speech_0026",
+      "flags": 0,
+      "text": "Rambut kece itu kunci\nuntuk tampil modis! {ICON:Text_icon1}"
+    },
+    {
+      "index": 85,
+      "label": "msg_A02_r02_talk_0026",
+      "flags": 4,
+      "text": "Aku suka banget! Gaya rambut baru yang cantik,\nPretty Feather di mana-mana—bikin dunia glamor!"
+    },
+    {
+      "index": 86,
+      "label": "msg_A02_r02_talk_0026_01",
+      "flags": 4,
+      "text": "Aku lagi ngincer Coiffure Clips buat gaya baruku.{VAR:BE01}\nPotongan dan tata rambut mereka ajaib banget,\njadi kayaknya sebentar lagi aku mau ke sana!"
+    },
+    {
+      "index": 87,
+      "label": "msg_6c68ce8422d55ae15ddad9427d51be5a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0057}"
+    },
+    {
+      "index": 88,
+      "label": "msg_A03_z01_02_speech_0034",
+      "flags": 0,
+      "text": "Jurus\nfavoritku... {ICON:Text_icon1}"
+    },
+    {
+      "index": 89,
+      "label": "msg_A03_z01_02_talk_0034",
+      "flags": 0,
+      "text": "Ini..."
+    },
+    {
+      "index": 90,
+      "label": "msg_A03_z01_02_talk_0034_01",
+      "flags": 0,
+      "text": "Jurus Curse...{VAR:BE01}\nCara kerjanya beda untuk tipe Ghost... daripada\ntipe lain... Hanya hantu yang bisa mengutuk..."
+    },
+    {
+      "index": 91,
+      "label": "msg_4441450d3856f05d360771d5ff92b092",
+      "flags": 0,
+      "text": "{VAR:BDFF:005B}"
+    },
+    {
+      "index": 92,
+      "label": "msg_A03_z02_05_speech_0016",
+      "flags": 0,
+      "text": "Tunggu—bagian atas\npeta ini ke mana? {ICON:Text_icon1}"
+    },
+    {
+      "index": 93,
+      "label": "msg_A03_z02_05_talk_0016",
+      "flags": 4,
+      "text": "Ke arah sini? Atau... bukan, sini? Duh, nyasar!\nIni benar-benar... bikin kesal banget!"
+    },
+    {
+      "index": 94,
+      "label": "msg_A03_z02_05_talk_0016_01",
+      "flags": 0,
+      "text": "Maaf ya tadi ketus. Aku cuma lagi bingung\nbanget soalnya!{VAR:BE01}\nKamu tahu nggak kalau peta bisa diatur berputar\nmengikuti arah hadapmu? Ada di pengaturan{VAR:BE00}\npada menu utama.{VAR:BE01}\nAda yang suka putaran bikin pusing begitu sih,\ntapi aku pilih tampilan yang tetap saja deh!"
+    },
+    {
+      "index": 95,
+      "label": "msg_67b9c31337198d66d6f3c73253aac2ab",
+      "flags": 0,
+      "text": "{VAR:BDFF:005F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_R03_speech_0015",
+      "flags": 0,
+      "text": "Poké Ball\nBoutique! {ICON:Text_icon1}"
+    },
+    {
+      "index": 97,
+      "label": "msg_R03_talk_0015",
+      "flags": 0,
+      "text": "Nih—tangkap cepat!"
+    },
+    {
+      "index": 98,
+      "label": "msg_R03_talk_0015_01",
+      "flags": 4,
+      "text": "Aku beli itu di toko sebelah sana! Namanya\n{VAR:FF00:0006}Poké Ball Boutique{VAR:FF00:0000}—jual Poké Ball yang unik-unik!"
+    },
+    {
+      "index": 99,
+      "label": "msg_7190d13ca92705a401df4ab7bfac6d07",
+      "flags": 0,
+      "text": "{VAR:BDFF:0063}"
+    },
+    {
+      "index": 100,
+      "label": "msg_R02_speech_0048",
+      "flags": 4,
+      "text": "Malam ini aku pasti\npanen duit! {ICON:Text_icon1}"
+    },
+    {
+      "index": 101,
+      "label": "msg_R02_talk_0048",
+      "flags": 0,
+      "text": "Nggak ada yang lebih bikin semangat selain dapat\ncuan lumayan di Battle Zone! Atau dapat ini nih!"
+    },
+    {
+      "index": 102,
+      "label": "msg_R02_talk_0048_01",
+      "flags": 0,
+      "text": "Menang banyak semalam biar dapat cuan gede!{VAR:BE01}\nKalau nggak mau buang waktu lari balik ke\nPokémon Center, pakai Potion dengan bijak ya!"
+    },
+    {
+      "index": 103,
+      "label": "msg_bbeba15796bc434d51bab8959f6f5207",
+      "flags": 0,
+      "text": "{VAR:BDFF:0067}"
+    },
+    {
+      "index": 104,
+      "label": "msg_A04_z03_01_speech_0030",
+      "flags": 4,
+      "text": "Aku bisa pulihkan\ntim Pokémon-mu! {ICON:Text_icon1}"
+    },
+    {
+      "index": 105,
+      "label": "msg_A04_z03_01_talk_0031",
+      "flags": 4,
+      "text": "Sampai seminggu lalu aku masih jualan crêpe,\ntapi aku putuskan butuh suasana baru!{VAR:BE00}\nJadi sekarang ini Pokémon Center kecil milikku!{VAR:BE01}\nPinjam Pokémon-mu sebentar saja ya!"
+    },
+    {
+      "index": 106,
+      "label": "msg_A04_z03_01_talk_0030",
+      "flags": 4,
+      "text": "Aku Pokémon Center keliling yang ramah, siap\nbantu memulihkan timmu dengan praktis!"
+    },
+    {
+      "index": 107,
+      "label": "msg_A04_z03_01_talk_0032",
+      "flags": 0,
+      "text": "{VAR:0101:0002} milikmu sekarang sudah bugar lagi!"
+    },
+    {
+      "index": 108,
+      "label": "msg_A04_z03_01_speech_0030_01",
+      "flags": 4,
+      "text": "Aku bikin Pokémon\nsegar bugar lagi! {ICON:Text_icon1}"
+    }
+  ]
+}

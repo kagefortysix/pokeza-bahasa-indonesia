@@ -1,0 +1,199 @@
+{
+  "category": "sk",
+  "stem": "sub_200",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_200.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_200_01_talk_01",
+      "flags": 4,
+      "text": "Anu... Ada Pokémon yang belum pernah kulihat\nsebelumnya, dan aku bingung harus apa...{VAR:0114:01EF}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_200_01_talk_02",
+      "flags": 4,
+      "text": "Kelihatannya kenyal...tapi entah kenapa\nterasa kokoh...{VAR:0114:01EF}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_200_01_talk_03",
+      "flags": 4,
+      "text": "Kurasa dia keluar dari salah satu benda\ndistorsi yang sering kudengar itu...{VAR:0114:01EF}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_200_01_talk_04",
+      "flags": 4,
+      "text": "Di atas sana—itu dia Pokémon-nya!{VAR:0114:01EF}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_200_01_talk_05",
+      "flags": 0,
+      "text": "Nmeh!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_200_01_talk_06",
+      "flags": 4,
+      "text": "Kalau diusir, aku khawatir dia malah balik\nlagi dan bikin masalah...{VAR:BE01}\nMenurutmu, kamu bisa menangkapnya?{VAR:0114:01EF}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_200_01_talk_07",
+      "flags": 0,
+      "text": "Bisa tolong tangkap Pokémon yang tampak\nkenyal tapi kokoh di sana itu?{VAR:0114:01EF}"
+    },
+    {
+      "index": 7,
+      "label": "msg_e3ba45e9a6dc9449a558970a9204de03",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_200_10_talk_01",
+      "flags": 0,
+      "text": "Tolong tangkap Pokémon itu!{VAR:0114:01EF}"
+    },
+    {
+      "index": 9,
+      "label": "msg_aaf051f4f9c56f68d0e30cf78b9c44ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_200_11_talk_01",
+      "flags": 0,
+      "text": "Tunggu—jangan dibuat pingsan! Aku kan\nmintanya ditangkap, ingat?{VAR:0114:01EF}"
+    },
+    {
+      "index": 11,
+      "label": "msg_5a433b2797679802ab528e4a07c1ff45",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_200_12_talk_01",
+      "flags": 0,
+      "text": "Fyuh! Terima kasih banyak sudah berhasil\nmenangkapnya!{VAR:0114:01EF}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_200_12_talk_02",
+      "flags": 0,
+      "text": "Whoa! Pusaran itu... Jangan-jangan salah\nsatu distorsi hyperspace?{VAR:0114:01EF}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_200_12_talk_03",
+      "flags": 0,
+      "text": "Meltan yang baru kamu tangkap pasti datang\ndari sisi seberang sana...{VAR:0114:01EF}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_200_12_talk_04",
+      "flags": 0,
+      "text": "Tolong lakukan sesuatu pada distorsi itu!{VAR:0114:01EF}"
+    },
+    {
+      "index": 16,
+      "label": "msg_3bca0528433c2d8d1a82ae2d2acd5e06",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_200_20_talk_01",
+      "flags": 4,
+      "text": "Di sini!{VAR:0114:0022}"
+    },
+    {
+      "index": 18,
+      "label": "msg_a17dec0bcaf3850e85f7163351bc30f8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_200_30_talk_01",
+      "flags": 0,
+      "text": "Kamu suka Meltan?{VAR:0114:0022}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_200_30_select_01",
+      "flags": 0,
+      "text": "Ya!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_200_30_select_02",
+      "flags": 0,
+      "text": "Belum yakin"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_200_30_talk_02",
+      "flags": 0,
+      "text": "Kamu suka Melmetal?{VAR:0114:0022}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_200_30_select_03",
+      "flags": 0,
+      "text": "Ya!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_200_30_select_04",
+      "flags": 0,
+      "text": "Belum yakin"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_200_30_talk_03",
+      "flags": 4,
+      "text": "Tentu saja suka! Tapi Box milikmu sudah\npenuh semua...{VAR:0114:0022}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_200_30_talk_04",
+      "flags": 0,
+      "text": "Hehehe!{VAR:0114:0022}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_200_30_talk_05",
+      "flags": 4,
+      "text": "Kuharap kamu akan menyukai Melmetal...\nselamanya...{VAR:0114:0022}"
+    },
+    {
+      "index": 28,
+      "label": "msg_ba8241f0c8c41054743e142bc6f0d7c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_200_40_talk_01",
+      "flags": 0,
+      "text": "Selamat datang kembali!{VAR:0114:01EF}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_200_40_talk_02",
+      "flags": 0,
+      "text": "Distorsi hyperspace-nya sudah lenyap, jadi\nMeltan sepertinya tidak akan muncul lagi.{VAR:0114:01EF}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_200_40_talk_03",
+      "flags": 0,
+      "text": "Sekarang kami bisa bekerja dengan tenang.\nTerima kasih banyak!{VAR:0114:01EF}"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "category": "script",
+  "stem": "sub_088",
+  "rel_dat_path": "ik_message/dat/English/script/sub_088.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_497983c2f82d09be334812d196574289",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_088_001_talk_01",
+      "flags": 0,
+      "text": "Selamat datang. Saya sudah menunggu Anda.{VAR:0114:0016}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_088_001_talk_02",
+      "flags": 0,
+      "text": "Nona Jacinthe sedang menunggu Anda. Silakan ke\narena pertarungan Society of Battle Connoisseurs.{VAR:0114:0016}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_088_001_talk_03",
+      "flags": 0,
+      "text": "Biar saya perjelas—turunlah ke lantai bawah.{VAR:BE01}\nAnda pasti tahu, tak ada hal baik yang terjadi\njika membuat Nona Jacinthe menunggu.{VAR:0114:0016}"
+    },
+    {
+      "index": 4,
+      "label": "msg_bb19b6836f4ac8c3382fc36327ea351d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_088_010_talk_01",
+      "flags": 0,
+      "text": "{VAR:0100:0000} sayangku.{VAR:0114:0015}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_088_010_talk_02",
+      "flags": 0,
+      "text": "Aku berterima kasih setulus hati karena kamu\nmeminta Infinite Z-A Royale diadakan sebagai{VAR:BE00}\nhadiahmu setelah mencapai Rank A.{VAR:0114:0015}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_088_010_talk_03",
+      "flags": 4,
+      "text": "Saking senangnya, aku pun memutuskan untuk\nmengadakan turnamenku sendiri! Namanya...{VAR:0114:0015}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_088_010_talk_04",
+      "flags": 0,
+      "text": "Le Super-Tournoi de Jacinthe O!{VAR:0114:0015}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_088_010_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Mau coba tebak apa kepanjangan {VAR:FF00:0006}O{VAR:FF00:0000}-nya,\n{VAR:0100:0000}?{VAR:0114:0015}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_088_010_select_01",
+      "flags": 4,
+      "text": "Out-of-this-world?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_088_010_select_02",
+      "flags": 4,
+      "text": "Oasis?"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_088_010_select_03",
+      "flags": 4,
+      "text": "Only?"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_088_010_select_04",
+      "flags": 4,
+      "text": "Ordinary?"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_088_010_talk_06",
+      "flags": 4,
+      "text": "Alors, salah! Turnamenku memang sudah luar biasa,\njadi menambahkan kata itu cuma berlebihan.{VAR:0114:0015}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_088_010_talk_07",
+      "flags": 4,
+      "text": "Ah, tebakan bagus! Aku memang oasis keindahan\ndan pesona, tapi bukan itu arti yang kumaksud.{VAR:0114:0015}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_088_010_talk_08",
+      "flags": 0,
+      "text": "Benar! Mengagumkan!{VAR:0114:0015}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_088_010_talk_09",
+      "flags": 4,
+      "text": "Mana mungkin salah satu usahaku bisa disebut\nordinary alias biasa saja?!{VAR:0114:0015}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_088_010_talk_10",
+      "flags": 0,
+      "text": "Ini turnamen yang “only” antara kamu dan aku.\nMaka jadilah Le Super-Tournoi de Jacinthe O!{VAR:0114:0015}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_088_010_talk_13",
+      "flags": 0,
+      "text": "Tak peduli berapa banyak pertarungan yang kamu\nmenangkan, lawanmu berikutnya tetap aku!{VAR:0114:0015}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_088_010_talk_14",
+      "flags": 0,
+      "text": "Selain itu, kamu boleh menantangku sesering apa\npun yang kamu mau, entah kamu berhasil{VAR:BE00}\nmenjuarai seluruh turnamen atau tidak!{VAR:0114:0015}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_088_010_talk_15",
+      "flags": 0,
+      "text": "Nah, sekarang kamu mengerti, kan?{VAR:0114:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_088_010_select_05",
+      "flags": 4,
+      "text": "Oke, tentu saja"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_088_010_select_06",
+      "flags": 0,
+      "text": "Kurang paham"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_088_010_talk_16",
+      "flags": 4,
+      "text": "Oh, pakai huruf O di jawabanmu! Pintar sekali\nkamu, {VAR:0100:0000}!{VAR:0114:0015}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_088_010_talk_17",
+      "flags": 0,
+      "text": "Aduh! Meski aku tahu kamu suka mendengar suaraku,\nbukan begitu caranya membuatku terus bicara.{VAR:0114:0015}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_088_010_talk_18",
+      "flags": 0,
+      "text": "Sekarang, mari kita mulai. Aku yakin kamu akan\nsepenuhnya mengagumi pesonaku begitu merasakannya!{VAR:0114:0015}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_088_010_select_07",
+      "flags": 0,
+      "text": "Ayo mulai turnamennya!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_088_010_select_08",
+      "flags": 4,
+      "text": "Lain kali saja, ya"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_088_010_talk_19",
+      "flags": 4,
+      "text": "Sekadar saran: sebaiknya Anda bertarung melawan\nNona Jacinthe sesegera mungkin.{VAR:0114:0016}"
+    },
+    {
+      "index": 30,
+      "label": "msg_073b84e073979046d152da3a81f6b5ef",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_088_lose",
+      "flags": 4,
+      "text": "Alors, sayang sekali...{VAR:BE01}\nTapi kuharap kamu mau mencoba lagi lain waktu.{VAR:0114:0015}"
+    },
+    {
+      "index": 32,
+      "label": "msg_b26557db83883613797e17703281dd5d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_088_020_talk_01",
+      "flags": 4,
+      "text": "Selamat yang setulus-tulusnya atas kemenanganmu.{VAR:0114:0015}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_088_020_talk_02",
+      "flags": 4,
+      "text": "Izinkan saya memulihkan Pokémon Anda.{VAR:0114:0016}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_088_020_talk_03",
+      "flags": 4,
+      "text": "Aku tetap akan jadi lawanmu di pertarungan\nberikutnya. Sudah siap untuk mulai?{VAR:0114:0015}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_088_020_select_01",
+      "flags": 4,
+      "text": "Aku siap bertarung!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_088_020_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar ya"
+    },
+    {
+      "index": 38,
+      "label": "msg_5372b86271b01e11410df8ca70f8f971",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_088_030_talk_01",
+      "flags": 4,
+      "text": "Selamat yang setulus-tulusnya atas kemenanganmu.{VAR:0114:0015}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_088_030_talk_02",
+      "flags": 4,
+      "text": "Izinkan saya memulihkan Pokémon Anda.{VAR:0114:0016}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_088_030_talk_03",
+      "flags": 4,
+      "text": "Aku juga akan menjadi lawanmu di babak\nsemifinal. Sudah siap untuk memulai?{VAR:0114:0015}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_088_030_select_01",
+      "flags": 4,
+      "text": "Aku siap bertarung!"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_088_030_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar ya"
+    },
+    {
+      "index": 44,
+      "label": "msg_5108898e7ccca3fe60ad619c0d8aea92",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_088_040_talk_01",
+      "flags": 4,
+      "text": "Selamat yang setulus-tulusnya atas kemenanganmu.{VAR:0114:0015}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_088_040_talk_02",
+      "flags": 4,
+      "text": "Izinkan saya memulihkan Pokémon Anda.{VAR:0114:0016}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_088_040_talk_03",
+      "flags": 4,
+      "text": "Aku juga akan menjadi lawanmu di babak\nfinal. Sudah siap untuk memulai?{VAR:0114:0015}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_088_040_select_01",
+      "flags": 4,
+      "text": "Aku siap bertarung!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_088_040_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar ya"
+    },
+    {
+      "index": 50,
+      "label": "msg_0fecd5d6294fe4a060be2c28d2abc564",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_088_050_talk_01",
+      "flags": 0,
+      "text": "Selamat! Kamu adalah juara dari\nLe Super-Tournoi de Jacinthe O!{VAR:0114:0015}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_088_050_talk_02",
+      "flags": 0,
+      "text": "Kini, sang pemenang berhak menerima hadiah\ntermegah dari semuanya...{VAR:0114:0015}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_088_050_talk_03",
+      "flags": 0,
+      "text": "yaitu...{VAR:0114:0015}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_088_050_talk_05",
+      "flags": 0,
+      "text": "hak untuk bertarung denganku kapan saja,\nselamanya!{VAR:0114:0015}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_088_050_talk_04",
+      "flags": 0,
+      "text": "Selamat! Dari lubuk hatiku yang terdalam,\naku mengapresiasi kemenanganmu.{VAR:0114:0016}"
+    }
+  ]
+}

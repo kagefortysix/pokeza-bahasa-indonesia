@@ -1,0 +1,4273 @@
+{
+  "category": "common",
+  "stem": "questlist_sub",
+  "rel_dat_path": "ik_message/dat/English/common/questlist_sub.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_41199f643b470cbe44366026548317bb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_subquest_title_test",
+      "flags": 0,
+      "text": "[Teks uji: nama quest]"
+    },
+    {
+      "index": 2,
+      "label": "msg_subquest_title_001",
+      "flags": 4,
+      "text": "Kegunaan Evolution Stone!"
+    },
+    {
+      "index": 3,
+      "label": "msg_subquest_title_002",
+      "flags": 4,
+      "text": "Bunnelby Super Besar"
+    },
+    {
+      "index": 4,
+      "label": "msg_subquest_title_003",
+      "flags": 0,
+      "text": "Sableye di Pemakaman"
+    },
+    {
+      "index": 5,
+      "label": "msg_subquest_title_004",
+      "flags": 0,
+      "text": "Jurus Jarak Jauh Itu Keren"
+    },
+    {
+      "index": 6,
+      "label": "msg_subquest_title_005",
+      "flags": 4,
+      "text": "Penggemar Tipe Fairy"
+    },
+    {
+      "index": 7,
+      "label": "msg_subquest_title_006",
+      "flags": 4,
+      "text": "Aku Ingin Lihat Ekans!"
+    },
+    {
+      "index": 8,
+      "label": "msg_subquest_title_007",
+      "flags": 0,
+      "text": "Sang Master Kakuna"
+    },
+    {
+      "index": 9,
+      "label": "msg_subquest_title_008",
+      "flags": 0,
+      "text": "Kunjungan Kafe Slurpuff"
+    },
+    {
+      "index": 10,
+      "label": "msg_subquest_title_009",
+      "flags": 4,
+      "text": "Audino yang Peka"
+    },
+    {
+      "index": 11,
+      "label": "msg_subquest_title_010",
+      "flags": 0,
+      "text": "Strategi Racun dan Lumpuh"
+    },
+    {
+      "index": 12,
+      "label": "msg_subquest_title_011",
+      "flags": 0,
+      "text": "Pertunjukan Budew"
+    },
+    {
+      "index": 13,
+      "label": "msg_subquest_title_012",
+      "flags": 0,
+      "text": "Daun Harum Skiddo"
+    },
+    {
+      "index": 14,
+      "label": "msg_subquest_title_013",
+      "flags": 0,
+      "text": "Salju Harum Vanillite"
+    },
+    {
+      "index": 15,
+      "label": "msg_subquest_title_014",
+      "flags": 4,
+      "text": "Teman Bermain Abra"
+    },
+    {
+      "index": 16,
+      "label": "msg_subquest_title_015",
+      "flags": 4,
+      "text": "Gogoat Ukuran Ekstra Besar"
+    },
+    {
+      "index": 17,
+      "label": "msg_subquest_title_016",
+      "flags": 4,
+      "text": "Seteko Teh yang Pan-tastis"
+    },
+    {
+      "index": 18,
+      "label": "msg_subquest_title_017",
+      "flags": 0,
+      "text": "Cuma Beberapa Pertanyaan Buatmu..."
+    },
+    {
+      "index": 19,
+      "label": "msg_subquest_title_018",
+      "flags": 0,
+      "text": "Slowpoke Tukar Slowpoke"
+    },
+    {
+      "index": 20,
+      "label": "msg_subquest_title_019",
+      "flags": 0,
+      "text": "Mengejar Status"
+    },
+    {
+      "index": 21,
+      "label": "msg_subquest_title_020",
+      "flags": 0,
+      "text": "Kompetisi Akrab"
+    },
+    {
+      "index": 22,
+      "label": "msg_subquest_title_021",
+      "flags": 0,
+      "text": "Jurus Pemasang Dinding"
+    },
+    {
+      "index": 23,
+      "label": "msg_subquest_title_022",
+      "flags": 0,
+      "text": "Membara, Litleo, Membara"
+    },
+    {
+      "index": 24,
+      "label": "msg_subquest_title_023",
+      "flags": 4,
+      "text": "Masalah Besar Weedle"
+    },
+    {
+      "index": 25,
+      "label": "msg_subquest_title_024",
+      "flags": 0,
+      "text": "Magikarp Siapa yang Lebih Besar?"
+    },
+    {
+      "index": 26,
+      "label": "msg_subquest_title_025",
+      "flags": 0,
+      "text": "Siapa yang Paling Kuat, Hah?!"
+    },
+    {
+      "index": 27,
+      "label": "msg_subquest_title_026",
+      "flags": 0,
+      "text": "Tamu Bikin Repot"
+    },
+    {
+      "index": 28,
+      "label": "msg_subquest_title_027",
+      "flags": 0,
+      "text": "Delibird yang Kalang Kabut"
+    },
+    {
+      "index": 29,
+      "label": "msg_subquest_title_028",
+      "flags": 4,
+      "text": "Suasana Seram di Apartemen"
+    },
+    {
+      "index": 30,
+      "label": "msg_subquest_title_029",
+      "flags": 0,
+      "text": "Sylveon sang Penenang"
+    },
+    {
+      "index": 31,
+      "label": "msg_subquest_title_030",
+      "flags": 0,
+      "text": "Dipulihkan dari Fossil"
+    },
+    {
+      "index": 32,
+      "label": "msg_subquest_title_031",
+      "flags": 0,
+      "text": "Menjadi Penata Bulu Furfrou"
+    },
+    {
+      "index": 33,
+      "label": "msg_subquest_title_032",
+      "flags": 0,
+      "text": "Menjadi Penata Bulu Furfrou Pro"
+    },
+    {
+      "index": 34,
+      "label": "msg_subquest_title_033",
+      "flags": 0,
+      "text": "Menjadi Penata Bulu Furfrou Tak Tertandingi"
+    },
+    {
+      "index": 35,
+      "label": "msg_subquest_title_034",
+      "flags": 0,
+      "text": "Awas Ada Jebakan"
+    },
+    {
+      "index": 36,
+      "label": "msg_subquest_title_035",
+      "flags": 0,
+      "text": "Pidgeot Terbang Tinggi"
+    },
+    {
+      "index": 37,
+      "label": "msg_subquest_title_036",
+      "flags": 0,
+      "text": "Eelektrik Paling Menggemparkan"
+    },
+    {
+      "index": 38,
+      "label": "msg_subquest_title_037",
+      "flags": 0,
+      "text": "Ayo Penuh ENERGI!"
+    },
+    {
+      "index": 39,
+      "label": "msg_subquest_title_038",
+      "flags": 0,
+      "text": "Lebih Baik Detect daripada Protect"
+    },
+    {
+      "index": 40,
+      "label": "msg_subquest_title_039",
+      "flags": 4,
+      "text": "Sky Battle, Demi Kenangan Lama"
+    },
+    {
+      "index": 41,
+      "label": "msg_subquest_title_040",
+      "flags": 0,
+      "text": "Turunlah Hujan, Turun Deras"
+    },
+    {
+      "index": 42,
+      "label": "msg_subquest_title_041",
+      "flags": 0,
+      "text": "Mari Bertarung... Secara Artistik"
+    },
+    {
+      "index": 43,
+      "label": "msg_subquest_title_042",
+      "flags": 0,
+      "text": "Cara Terbaik Memakai Leftovers"
+    },
+    {
+      "index": 44,
+      "label": "msg_subquest_title_043",
+      "flags": 0,
+      "text": "Temukan Galarian Stunfisk-ku!"
+    },
+    {
+      "index": 45,
+      "label": "msg_subquest_title_044",
+      "flags": 4,
+      "text": "Tinta Harum Inkay"
+    },
+    {
+      "index": 46,
+      "label": "msg_subquest_title_045",
+      "flags": 0,
+      "text": "Memanjakan Selera Aron"
+    },
+    {
+      "index": 47,
+      "label": "msg_subquest_title_046",
+      "flags": 0,
+      "text": "Sopir Taksi Pemula yang Gugup"
+    },
+    {
+      "index": 48,
+      "label": "msg_subquest_title_047",
+      "flags": 0,
+      "text": "Serang Duluan Biar Lawan Gentar!"
+    },
+    {
+      "index": 49,
+      "label": "msg_subquest_title_048",
+      "flags": 4,
+      "text": "Ayunan Metronome Penentu Takdir"
+    },
+    {
+      "index": 50,
+      "label": "msg_subquest_title_049",
+      "flags": 0,
+      "text": "Beberapa Pokémon yang Tak Biasa"
+    },
+    {
+      "index": 51,
+      "label": "msg_subquest_title_050",
+      "flags": 0,
+      "text": "Serang dan Pulihkan"
+    },
+    {
+      "index": 52,
+      "label": "msg_subquest_title_051",
+      "flags": 4,
+      "text": "Sedang Tugas Pemeliharaan"
+    },
+    {
+      "index": 53,
+      "label": "msg_subquest_title_052",
+      "flags": 4,
+      "text": "Holovator yang Kehabisan Daya"
+    },
+    {
+      "index": 54,
+      "label": "msg_subquest_title_053",
+      "flags": 4,
+      "text": "Pertarungan di Waktu Istirahat"
+    },
+    {
+      "index": 55,
+      "label": "msg_subquest_title_054",
+      "flags": 0,
+      "text": "Holovator Favoritku"
+    },
+    {
+      "index": 56,
+      "label": "msg_subquest_title_055",
+      "flags": 4,
+      "text": "Di Bawah Holovator"
+    },
+    {
+      "index": 57,
+      "label": "msg_subquest_title_056",
+      "flags": 0,
+      "text": "Tatapan Tajam Watchog"
+    },
+    {
+      "index": 58,
+      "label": "msg_subquest_title_057",
+      "flags": 4,
+      "text": "Perebutan Wilayah yang Mengejutkan"
+    },
+    {
+      "index": 59,
+      "label": "msg_subquest_title_058",
+      "flags": 0,
+      "text": "Blokade Beldum"
+    },
+    {
+      "index": 60,
+      "label": "msg_subquest_title_059",
+      "flags": 0,
+      "text": "Terobos Saja Pakai Otot!"
+    },
+    {
+      "index": 61,
+      "label": "msg_subquest_title_060",
+      "flags": 0,
+      "text": "Pengusaha Camerupt"
+    },
+    {
+      "index": 62,
+      "label": "msg_subquest_title_061",
+      "flags": 0,
+      "text": "Menghadapi Liga Furfrou"
+    },
+    {
+      "index": 63,
+      "label": "msg_subquest_title_062",
+      "flags": 0,
+      "text": "Menyeretmu ke Pertarungan Dragon"
+    },
+    {
+      "index": 64,
+      "label": "msg_subquest_title_063",
+      "flags": 4,
+      "text": "Tantangan yang Membekukan"
+    },
+    {
+      "index": 65,
+      "label": "msg_subquest_title_064",
+      "flags": 4,
+      "text": "Heboh Membahas Tipe Bug"
+    },
+    {
+      "index": 66,
+      "label": "msg_subquest_title_065",
+      "flags": 0,
+      "text": "Siapa Bilang Tipe Normal Itu Lemah?"
+    },
+    {
+      "index": 67,
+      "label": "msg_subquest_title_066",
+      "flags": 4,
+      "text": "Pengalaman yang Menghantui"
+    },
+    {
+      "index": 68,
+      "label": "msg_subquest_title_067",
+      "flags": 0,
+      "text": "Sekokoh Tipe Steel"
+    },
+    {
+      "index": 69,
+      "label": "msg_subquest_title_068",
+      "flags": 0,
+      "text": "Ketajaman Pedang Honedge"
+    },
+    {
+      "index": 70,
+      "label": "msg_subquest_title_069",
+      "flags": 0,
+      "text": "Pokémon Penyembuh Diri yang Ajaib"
+    },
+    {
+      "index": 71,
+      "label": "msg_subquest_title_070",
+      "flags": 4,
+      "text": "Melodi Pengundang Petaka"
+    },
+    {
+      "index": 72,
+      "label": "msg_subquest_title_071",
+      "flags": 0,
+      "text": "Pikachu Terhebat di Dunia!"
+    },
+    {
+      "index": 73,
+      "label": "msg_subquest_title_072",
+      "flags": 4,
+      "text": "Alola, Raichu!"
+    },
+    {
+      "index": 74,
+      "label": "msg_subquest_title_073",
+      "flags": 0,
+      "text": "Bayi-Bayiku yang Sangat Menggemaskan"
+    },
+    {
+      "index": 75,
+      "label": "msg_subquest_title_074",
+      "flags": 4,
+      "text": "Mareep Shiny?"
+    },
+    {
+      "index": 76,
+      "label": "msg_subquest_title_075",
+      "flags": 4,
+      "text": "Terbelit Rapat"
+    },
+    {
+      "index": 77,
+      "label": "msg_subquest_title_076",
+      "flags": 4,
+      "text": "Menyelidiki Bersama Shuppet"
+    },
+    {
+      "index": 78,
+      "label": "msg_subquest_title_077",
+      "flags": 0,
+      "text": "Ayo Belajar Tentang Mega Evolution!"
+    },
+    {
+      "index": 79,
+      "label": "msg_subquest_title_078",
+      "flags": 0,
+      "text": "Carvanha, Ancaman dari Kedalaman!"
+    },
+    {
+      "index": 80,
+      "label": "msg_subquest_title_079",
+      "flags": 0,
+      "text": "Trevenant, Pohon Tua Berhantu!"
+    },
+    {
+      "index": 81,
+      "label": "msg_subquest_title_080",
+      "flags": 0,
+      "text": "Rahang Ganas Tyrantrum!"
+    },
+    {
+      "index": 82,
+      "label": "msg_subquest_title_081",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Bintang Satu"
+    },
+    {
+      "index": 83,
+      "label": "msg_subquest_title_082",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Bintang Dua"
+    },
+    {
+      "index": 84,
+      "label": "msg_subquest_title_083",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Bintang Tiga"
+    },
+    {
+      "index": 85,
+      "label": "msg_subquest_title_084",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Kelas Atas"
+    },
+    {
+      "index": 86,
+      "label": "msg_subquest_title_085",
+      "flags": 0,
+      "text": "Tunjukkan Mega Camerupt Padaku!"
+    },
+    {
+      "index": 87,
+      "label": "msg_subquest_title_086",
+      "flags": 0,
+      "text": "Tunjukkan Mega Sableye Padaku!"
+    },
+    {
+      "index": 88,
+      "label": "msg_subquest_title_087",
+      "flags": 0,
+      "text": "Tunjukkan Mega Medicham Padaku!"
+    },
+    {
+      "index": 89,
+      "label": "msg_subquest_title_088",
+      "flags": 0,
+      "text": "Le Super-Tournoi de Jacinthe O"
+    },
+    {
+      "index": 90,
+      "label": "msg_subquest_title_089",
+      "flags": 0,
+      "text": "Beragam Bunga Milik Flabébé"
+    },
+    {
+      "index": 91,
+      "label": "msg_subquest_title_090",
+      "flags": 0,
+      "text": "Floette yang Bermain dengan Bunga"
+    },
+    {
+      "index": 92,
+      "label": "msg_subquest_title_091",
+      "flags": 0,
+      "text": "Siapa yang Mengacak-acak Taman?"
+    },
+    {
+      "index": 93,
+      "label": "msg_subquest_title_092",
+      "flags": 0,
+      "text": "Pumpkaboo Ukuran Jumbo"
+    },
+    {
+      "index": 94,
+      "label": "msg_subquest_title_093",
+      "flags": 4,
+      "text": "Pertarungan Ulang Melawan Hawlucha!"
+    },
+    {
+      "index": 95,
+      "label": "msg_subquest_title_094",
+      "flags": 0,
+      "text": "Kunci Klefki yang Hilang"
+    },
+    {
+      "index": 96,
+      "label": "msg_subquest_title_095",
+      "flags": 0,
+      "text": "Binacle yang Melimpah Ruah"
+    },
+    {
+      "index": 97,
+      "label": "msg_subquest_title_096",
+      "flags": 0,
+      "text": "Bimbingan dari Master Yoga"
+    },
+    {
+      "index": 98,
+      "label": "msg_subquest_title_097",
+      "flags": 0,
+      "text": "Hentikan Whirlipede yang Mengamuk!"
+    },
+    {
+      "index": 99,
+      "label": "msg_subquest_title_098",
+      "flags": 0,
+      "text": "Bingung di Dekat Air Mancur"
+    },
+    {
+      "index": 100,
+      "label": "msg_subquest_title_099",
+      "flags": 0,
+      "text": "Urusan Froslass yang Belum Selesai"
+    },
+    {
+      "index": 101,
+      "label": "msg_subquest_title_100",
+      "flags": 0,
+      "text": "Starmie di Ketinggian"
+    },
+    {
+      "index": 102,
+      "label": "msg_subquest_title_101",
+      "flags": 4,
+      "text": "Sehelai Bulu dari Skarmory"
+    },
+    {
+      "index": 103,
+      "label": "msg_subquest_title_102",
+      "flags": 4,
+      "text": "Menjelajahi Aroma Spritzee"
+    },
+    {
+      "index": 104,
+      "label": "msg_subquest_title_103",
+      "flags": 0,
+      "text": "Pancham si Kurir"
+    },
+    {
+      "index": 105,
+      "label": "msg_subquest_title_104",
+      "flags": 0,
+      "text": "Spewpa di dalam Museum"
+    },
+    {
+      "index": 106,
+      "label": "msg_subquest_title_105",
+      "flags": 0,
+      "text": "Numel yang Membeku Keras"
+    },
+    {
+      "index": 107,
+      "label": "msg_subquest_title_106",
+      "flags": 0,
+      "text": "Tunjukkan Kekuatan Aurorus!"
+    },
+    {
+      "index": 108,
+      "label": "msg_subquest_title_107",
+      "flags": 0,
+      "text": "Tangkap Mawile Kalau Bisa"
+    },
+    {
+      "index": 109,
+      "label": "msg_subquest_title_108",
+      "flags": 0,
+      "text": "Mencari Tempat untuk Heliolisk"
+    },
+    {
+      "index": 110,
+      "label": "msg_subquest_title_109",
+      "flags": 0,
+      "text": "Ikuti Litwick!"
+    },
+    {
+      "index": 111,
+      "label": "msg_subquest_title_110",
+      "flags": 0,
+      "text": "Clauncher Menembakkan Water Gun"
+    },
+    {
+      "index": 112,
+      "label": "msg_subquest_title_111",
+      "flags": 4,
+      "text": "Chespin yang Berapi-api"
+    },
+    {
+      "index": 113,
+      "label": "msg_subquest_title_112",
+      "flags": 0,
+      "text": "Cepat Sembuh, Fennekin"
+    },
+    {
+      "index": 114,
+      "label": "msg_subquest_title_113",
+      "flags": 4,
+      "text": "Tantangan dari Froakie"
+    },
+    {
+      "index": 115,
+      "label": "msg_subquest_title_114",
+      "flags": 0,
+      "text": "Latihan Josée"
+    },
+    {
+      "index": 116,
+      "label": "msg_subquest_title_115",
+      "flags": 4,
+      "text": "Terbang Tinggi Mengejar Emolga!"
+    },
+    {
+      "index": 117,
+      "label": "msg_subquest_title_116",
+      "flags": 0,
+      "text": "Bergmite di Atas Avalugg"
+    },
+    {
+      "index": 118,
+      "label": "msg_subquest_title_117",
+      "flags": 0,
+      "text": "Selamat Tinggal, Gengar"
+    },
+    {
+      "index": 119,
+      "label": "msg_subquest_title_118",
+      "flags": 4,
+      "text": "Panggilan dari Mable"
+    },
+    {
+      "index": 120,
+      "label": "msg_subquest_title_119",
+      "flags": 0,
+      "text": "Berkilau Bak Batu Permata"
+    },
+    {
+      "index": 121,
+      "label": "msg_subquest_title_120",
+      "flags": 0,
+      "text": "Proyek M"
+    },
+    {
+      "index": 122,
+      "label": "msg_subquest_title_121",
+      "flags": 4,
+      "text": "Rencana yang Berry Cerdik"
+    },
+    {
+      "index": 123,
+      "label": "msg_subquest_title_122",
+      "flags": 0,
+      "text": "Donat Lezat dari Dunia Lain!"
+    },
+    {
+      "index": 124,
+      "label": "msg_subquest_title_123",
+      "flags": 4,
+      "text": "Pertarungan Besar-besaran"
+    },
+    {
+      "index": 125,
+      "label": "msg_subquest_title_124",
+      "flags": 0,
+      "text": "Duo Raichu yang Tak Kenal Takut"
+    },
+    {
+      "index": 126,
+      "label": "msg_subquest_title_125",
+      "flags": 4,
+      "text": "Pesan dari Lintas Dimensi"
+    },
+    {
+      "index": 127,
+      "label": "msg_subquest_title_126",
+      "flags": 4,
+      "text": "Kisah Pemakaman yang Agak Seram"
+    },
+    {
+      "index": 128,
+      "label": "msg_subquest_title_127",
+      "flags": 0,
+      "text": "Pameran Rotom!"
+    },
+    {
+      "index": 129,
+      "label": "msg_subquest_title_128",
+      "flags": 0,
+      "text": "Meowth Mana yang Paling Kamu Sukai?"
+    },
+    {
+      "index": 130,
+      "label": "msg_subquest_title_129",
+      "flags": 4,
+      "text": "Indeedee yang Gagah"
+    },
+    {
+      "index": 131,
+      "label": "msg_subquest_title_130",
+      "flags": 0,
+      "text": "Tetanggaku si Tinkatuff"
+    },
+    {
+      "index": 132,
+      "label": "msg_subquest_title_131",
+      "flags": 0,
+      "text": "Adu Pedas Scovillain"
+    },
+    {
+      "index": 133,
+      "label": "msg_subquest_title_132",
+      "flags": 4,
+      "text": "Meniru Adalah Pujian Paling Tulus"
+    },
+    {
+      "index": 134,
+      "label": "msg_subquest_title_133",
+      "flags": 0,
+      "text": "Jumlah Poligon Porygon"
+    },
+    {
+      "index": 135,
+      "label": "msg_subquest_title_134",
+      "flags": 4,
+      "text": "Gulpin Kami yang Rakus"
+    },
+    {
+      "index": 136,
+      "label": "msg_subquest_title_135",
+      "flags": 0,
+      "text": "Tutup Gorong-Gorong Rouge District?"
+    },
+    {
+      "index": 137,
+      "label": "msg_subquest_title_136",
+      "flags": 0,
+      "text": "Bantu Kami Memilih Nama!"
+    },
+    {
+      "index": 138,
+      "label": "msg_subquest_title_137",
+      "flags": 4,
+      "text": "Petualangan ala Novel"
+    },
+    {
+      "index": 139,
+      "label": "msg_subquest_title_138",
+      "flags": 4,
+      "text": "Karya Penuh Cinta"
+    },
+    {
+      "index": 140,
+      "label": "msg_subquest_title_139",
+      "flags": 4,
+      "text": "Kisah Penuh Misteri"
+    },
+    {
+      "index": 141,
+      "label": "msg_subquest_title_140",
+      "flags": 0,
+      "text": "Di Sini di Lumiose City"
+    },
+    {
+      "index": 142,
+      "label": "msg_subquest_title_141",
+      "flags": 0,
+      "text": "Keluh Kesah Lida"
+    },
+    {
+      "index": 143,
+      "label": "msg_subquest_title_142",
+      "flags": 0,
+      "text": "Tekad Baru Naveen"
+    },
+    {
+      "index": 144,
+      "label": "msg_subquest_title_143",
+      "flags": 0,
+      "text": "Mulai Pemindaian Khusus!"
+    },
+    {
+      "index": 145,
+      "label": "msg_subquest_title_144",
+      "flags": 4,
+      "text": "Duel Lucario Super Sengit!"
+    },
+    {
+      "index": 146,
+      "label": "msg_subquest_title_145",
+      "flags": 0,
+      "text": "Trainer Dragalge yang Tak Kenal Takut"
+    },
+    {
+      "index": 147,
+      "label": "msg_subquest_title_146",
+      "flags": 4,
+      "text": "Mimikyu untuk si Manis"
+    },
+    {
+      "index": 148,
+      "label": "msg_subquest_title_147",
+      "flags": 0,
+      "text": "Jadilah Penghindar Tanpa Pertahanan!"
+    },
+    {
+      "index": 149,
+      "label": "msg_subquest_title_148",
+      "flags": 4,
+      "text": "Aku Masih Ingat Rasanya..."
+    },
+    {
+      "index": 150,
+      "label": "msg_subquest_title_149",
+      "flags": 4,
+      "text": "Hilangkan Rasa Sakit dengan Octolock!"
+    },
+    {
+      "index": 151,
+      "label": "msg_subquest_title_150",
+      "flags": 0,
+      "text": "Rêve de Musharna"
+    },
+    {
+      "index": 152,
+      "label": "msg_subquest_title_151",
+      "flags": 4,
+      "text": "Seviper yang Spesial"
+    },
+    {
+      "index": 153,
+      "label": "msg_subquest_title_152",
+      "flags": 0,
+      "text": "Tugas Besar Pertama Mime Jr."
+    },
+    {
+      "index": 154,
+      "label": "msg_subquest_title_153",
+      "flags": 0,
+      "text": "Ini Baru Kopi Nacli"
+    },
+    {
+      "index": 155,
+      "label": "msg_subquest_title_154",
+      "flags": 0,
+      "text": "Ayo Golden Goooooo!"
+    },
+    {
+      "index": 156,
+      "label": "msg_subquest_title_155",
+      "flags": 0,
+      "text": "Teka-Teki Kios"
+    },
+    {
+      "index": 157,
+      "label": "msg_subquest_title_156",
+      "flags": 0,
+      "text": "Fidough Suka Jalan-Jalan!"
+    },
+    {
+      "index": 158,
+      "label": "msg_subquest_title_157",
+      "flags": 0,
+      "text": "Teror di Pasir"
+    },
+    {
+      "index": 159,
+      "label": "msg_subquest_title_158",
+      "flags": 0,
+      "text": "Dondozo yang Terpuruk"
+    },
+    {
+      "index": 160,
+      "label": "msg_subquest_title_159",
+      "flags": 0,
+      "text": "Komoditas Jamur"
+    },
+    {
+      "index": 161,
+      "label": "msg_subquest_title_160",
+      "flags": 0,
+      "text": "Siapa yang Curi Camilannya?"
+    },
+    {
+      "index": 162,
+      "label": "msg_subquest_title_161",
+      "flags": 0,
+      "text": "Bentrokan Hyperspace vs. DYN4MO!"
+    },
+    {
+      "index": 163,
+      "label": "msg_subquest_title_162",
+      "flags": 0,
+      "text": "Bentrokan Hyperspace vs. Fist of Justice!"
+    },
+    {
+      "index": 164,
+      "label": "msg_subquest_title_163",
+      "flags": 0,
+      "text": "Bentrokan Hyperspace vs. Rust Syndicate!"
+    },
+    {
+      "index": 165,
+      "label": "msg_subquest_title_164",
+      "flags": 0,
+      "text": "Bentrokan Hyperspace vs. SBC!"
+    },
+    {
+      "index": 166,
+      "label": "msg_subquest_title_165",
+      "flags": 0,
+      "text": "Bentrokan Hyperspace vs. Team Flare Nouveau!"
+    },
+    {
+      "index": 167,
+      "label": "msg_subquest_title_166",
+      "flags": 0,
+      "text": "Pertarungan Sengit Hyperspace vs. DYN4MO!"
+    },
+    {
+      "index": 168,
+      "label": "msg_subquest_title_167",
+      "flags": 0,
+      "text": "Pertarungan Sengit Hyperspace vs. Fist of Justice!"
+    },
+    {
+      "index": 169,
+      "label": "msg_subquest_title_168",
+      "flags": 0,
+      "text": "Pertarungan Sengit Hyperspace vs. Rust Syndicate!"
+    },
+    {
+      "index": 170,
+      "label": "msg_subquest_title_169",
+      "flags": 0,
+      "text": "Pertarungan Sengit Hyperspace vs. SBC!"
+    },
+    {
+      "index": 171,
+      "label": "msg_subquest_title_170",
+      "flags": 0,
+      "text": "Pertarungan Sengit Hyperspace vs. Team Flare Nouveau!"
+    },
+    {
+      "index": 172,
+      "label": "msg_subquest_title_171",
+      "flags": 0,
+      "text": "Sawk vs. Throh"
+    },
+    {
+      "index": 173,
+      "label": "msg_subquest_title_172",
+      "flags": 0,
+      "text": "Api Biru Pahit vs. Merah Membara"
+    },
+    {
+      "index": 174,
+      "label": "msg_subquest_title_173",
+      "flags": 0,
+      "text": "Teman Baru Feebas"
+    },
+    {
+      "index": 175,
+      "label": "msg_subquest_title_174",
+      "flags": 0,
+      "text": "Pencarian Corvisquire"
+    },
+    {
+      "index": 176,
+      "label": "msg_subquest_title_175",
+      "flags": 0,
+      "text": "Frigibax Mencari Teman"
+    },
+    {
+      "index": 177,
+      "label": "msg_subquest_title_176",
+      "flags": 0,
+      "text": "Penyergapan Farfetch’d!"
+    },
+    {
+      "index": 178,
+      "label": "msg_subquest_title_177",
+      "flags": 4,
+      "text": "Bangkitlah, Cofagrigus!"
+    },
+    {
+      "index": 179,
+      "label": "msg_subquest_title_178",
+      "flags": 0,
+      "text": "Aroma Apa dari Wigglytuff?"
+    },
+    {
+      "index": 180,
+      "label": "msg_subquest_title_179",
+      "flags": 4,
+      "text": "Kalah di Bawah 30 Detik?!"
+    },
+    {
+      "index": 181,
+      "label": "msg_subquest_title_180",
+      "flags": 0,
+      "text": "Pencurian di Lumiose Museum"
+    },
+    {
+      "index": 182,
+      "label": "msg_subquest_title_181",
+      "flags": 0,
+      "text": "Duel Rogue Mega"
+    },
+    {
+      "index": 183,
+      "label": "msg_subquest_title_182",
+      "flags": 4,
+      "text": "Kuncup Mawar Liar"
+    },
+    {
+      "index": 184,
+      "label": "msg_subquest_title_183",
+      "flags": 0,
+      "text": "Trainer Pemberi Tips"
+    },
+    {
+      "index": 185,
+      "label": "msg_subquest_title_184",
+      "flags": 0,
+      "text": "Squawkabilly Ribut Saling Berkicau!"
+    },
+    {
+      "index": 186,
+      "label": "msg_subquest_title_185",
+      "flags": 0,
+      "text": "Mimpi Sendu Tatsugiri"
+    },
+    {
+      "index": 187,
+      "label": "msg_subquest_title_186",
+      "flags": 4,
+      "text": "Kacang Paling Pamungkas Sepanjang Masa"
+    },
+    {
+      "index": 188,
+      "label": "msg_subquest_title_187",
+      "flags": 0,
+      "text": "Survei Cubone"
+    },
+    {
+      "index": 189,
+      "label": "msg_subquest_title_188",
+      "flags": 0,
+      "text": "Romansa avec Purrloin"
+    },
+    {
+      "index": 190,
+      "label": "msg_subquest_title_189",
+      "flags": 0,
+      "text": "Jolteon-ku yang Terburu-buru"
+    },
+    {
+      "index": 191,
+      "label": "msg_subquest_title_190",
+      "flags": 0,
+      "text": "Menerjang Menuju Kemenangan"
+    },
+    {
+      "index": 192,
+      "label": "msg_subquest_title_191",
+      "flags": 0,
+      "text": "Jurus Serangan Beruntun, Beruntun, Beruntun!"
+    },
+    {
+      "index": 193,
+      "label": "msg_subquest_title_192",
+      "flags": 0,
+      "text": "Cyclizoom"
+    },
+    {
+      "index": 194,
+      "label": "msg_subquest_title_193",
+      "flags": 0,
+      "text": "Serunya Meniru"
+    },
+    {
+      "index": 195,
+      "label": "msg_subquest_title_194",
+      "flags": 0,
+      "text": "Teknik-Teknik Pamungkas"
+    },
+    {
+      "index": 196,
+      "label": "msg_subquest_title_195",
+      "flags": 0,
+      "text": "Mungkinkah Morpeko Menjaga?"
+    },
+    {
+      "index": 197,
+      "label": "msg_subquest_title_196",
+      "flags": 0,
+      "text": "Mengumpulkan Empat Drive"
+    },
+    {
+      "index": 198,
+      "label": "msg_subquest_title_197",
+      "flags": 0,
+      "text": "Bayangan yang Mengendap"
+    },
+    {
+      "index": 199,
+      "label": "msg_subquest_title_198",
+      "flags": 0,
+      "text": "Kakak-Beradik Langit"
+    },
+    {
+      "index": 200,
+      "label": "msg_subquest_title_199",
+      "flags": 0,
+      "text": "Menyalakan Kembali Magearna"
+    },
+    {
+      "index": 201,
+      "label": "msg_subquest_title_200",
+      "flags": 0,
+      "text": "Mimpi tentang Meltan"
+    },
+    {
+      "index": 202,
+      "label": "msg_subquest_title_201",
+      "flags": 0,
+      "text": "Volcanion yang Terlepas"
+    },
+    {
+      "index": 203,
+      "label": "msg_subquest_title_202",
+      "flags": 0,
+      "text": "Sang Jin yang Terbebas"
+    },
+    {
+      "index": 204,
+      "label": "msg_subquest_title_203",
+      "flags": 0,
+      "text": "Petir yang Mengamuk"
+    },
+    {
+      "index": 205,
+      "label": "msg_63e01702a00f1cfa0c346e6bbd8a38fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CD}"
+    },
+    {
+      "index": 206,
+      "label": "msg_subquest_outline_test",
+      "flags": 0,
+      "text": "Teks Sementara: Gambaran Kasar"
+    },
+    {
+      "index": 207,
+      "label": "msg_subquest_outline_001",
+      "flags": 4,
+      "text": "Seorang Trainer ingin Pikachu untuk diberi\nThunder Stone. Dia menawarimu untuk\nmenukarnya dengan Heracross miliknya."
+    },
+    {
+      "index": 208,
+      "label": "msg_subquest_outline_002",
+      "flags": 0,
+      "text": "Pemohon bilang dia melihat Bunnelby raksasa\ndi gang di luar Wild Zone. Temui pemohon\ndi lokasi tersebut."
+    },
+    {
+      "index": 209,
+      "label": "msg_subquest_outline_003",
+      "flags": 0,
+      "text": "Pemohon menjatuhkan benda berharga di\npemakaman, yang kini berubah menjadi\nWild Zone. Tugasmu adalah mengambilnya."
+    },
+    {
+      "index": 210,
+      "label": "msg_subquest_outline_004",
+      "flags": 0,
+      "text": "Distan menganggap menyerang dari kejauhan\ndengan jurus jarak jauh adalah strategi\npaling keren. Hadapi dia dalam pertarungan\nPokémon untuk melihat apakah dia benar."
+    },
+    {
+      "index": 211,
+      "label": "msg_subquest_outline_005",
+      "flags": 0,
+      "text": "Pemohon bilang Pokémon tipe Fairy adalah\nfavoritnya. Hadapi dia dalam pertarungan\nmenggunakan Pokémon favoritmu sendiri."
+    },
+    {
+      "index": 212,
+      "label": "msg_subquest_outline_006",
+      "flags": 4,
+      "text": "Seorang gadis kecil ingin melihat Pokémon\nular, Ekans, dari dekat. Tangkap satu Ekans\ndan tunjukkan padanya."
+    },
+    {
+      "index": 213,
+      "label": "msg_subquest_outline_007",
+      "flags": 4,
+      "text": "Seorang gadis kecil berlatih keras untuk\njadi pengguna Kakuna terkuat. Biarkan dia\nmemamerkan Kakuna miliknya dalam pertarungan."
+    },
+    {
+      "index": 214,
+      "label": "msg_subquest_outline_008",
+      "flags": 0,
+      "text": "Kamu terjebak harus menemani Slurpuff yang\nrewel. Bawa dia ke Café Soleil dan bersantai\ndi sana sampai Slurpuff merasa puas."
+    },
+    {
+      "index": 215,
+      "label": "msg_subquest_outline_009",
+      "flags": 0,
+      "text": "Pemohon bilang dia khawatir dengan Audino\nmiliknya yang bertingkah aneh. Mungkin\npertarungan Pokémon bisa menenangkannya..."
+    },
+    {
+      "index": 216,
+      "label": "msg_subquest_outline_010",
+      "flags": 0,
+      "text": "Lumpuh akan memperlambat Pokémon-mu,\nsedangkan racun perlahan menguras HP-nya.\nMana yang lebih kuat? Buktikan sendiri!"
+    },
+    {
+      "index": 217,
+      "label": "msg_subquest_outline_011",
+      "flags": 4,
+      "text": "Seorang kakek mengundangmu untuk ikut\nacara yang sepertinya memamerkan Budew.\nBawalah Budew bersamamu untuk\nberpartisipasi."
+    },
+    {
+      "index": 218,
+      "label": "msg_subquest_outline_012",
+      "flags": 0,
+      "text": "Pemohon bilang dia ingin membuat parfum\ndari daun Skiddo. Seperti apa ya aroma\nparfum yang satu ini?"
+    },
+    {
+      "index": 219,
+      "label": "msg_subquest_outline_013",
+      "flags": 0,
+      "text": "Pemohon bilang kali ini dia ingin membuat\nparfum dari salju Vanillite. Seperti apa\nya aroma parfumnya kali ini?"
+    },
+    {
+      "index": 220,
+      "label": "msg_subquest_outline_014",
+      "flags": 0,
+      "text": "Pemohon minta dicarikan Abra untuk diajak\nmain kejar-kejaran. Sebagai gantinya, dia\nmenawarkan Riolu miliknya untuk ditukar."
+    },
+    {
+      "index": 221,
+      "label": "msg_subquest_outline_015",
+      "flags": 0,
+      "text": "Pemohon baru saja memulai bisnis kurir.\nKatanya, dia butuh Gogoat berukuran ekstra\nbesar supaya bisa angkut muatan lebih\nbanyak. Coba cari satu untuknya."
+    },
+    {
+      "index": 222,
+      "label": "msg_subquest_outline_016",
+      "flags": 0,
+      "text": "Pemohon bilang dia butuh Pansage, Pansear,\ndan Panpour untuk meracik teh yang\nsempurna. Temukan ketiga Pokémon itu dan\nbawa ke pemohon."
+    },
+    {
+      "index": 223,
+      "label": "msg_subquest_outline_017",
+      "flags": 0,
+      "text": "Kamu berpapasan dengan Goomy di malam hari.\nTak lama, ada yang memanggilmu—seorang\npolisi wanita. Sepertinya dia punya\nbeberapa pertanyaan untukmu..."
+    },
+    {
+      "index": 224,
+      "label": "msg_subquest_outline_018",
+      "flags": 0,
+      "text": "Katanya, penampilan Galarian Slowpoke beda\ndari Slowpoke di wilayah lain. Tukarkan\nSlowpoke milikmu dengan Galarian Slowpoke\nmilik pemohon."
+    },
+    {
+      "index": 225,
+      "label": "msg_subquest_outline_019",
+      "flags": 0,
+      "text": "Move status bisa memperkuat Pokémon-mu atau\nmenghambat lawan. Dua Trainer yang ahli\nmenggunakan kedua jenis move status itu\nmenantangmu bertarung."
+    },
+    {
+      "index": 226,
+      "label": "msg_subquest_outline_020",
+      "flags": 0,
+      "text": "Ada Pokémon yang baru berevolusi kalau\nsudah sangat akrab denganmu. Lawan Pokémon\nyang dibesarkan pemohon dengan penuh\nkasih sayang!"
+    },
+    {
+      "index": 227,
+      "label": "msg_subquest_outline_021",
+      "flags": 0,
+      "text": "Ada move yang mengurangi damage ke Pokémon\ndengan membuat pelindung di sekitarnya.\nPemohon ingin bertarung untuk pamer\nstrategi yang berpusat pada move ini."
+    },
+    {
+      "index": 228,
+      "label": "msg_subquest_outline_022",
+      "flags": 0,
+      "text": "Api Litleo sangat penting untuk kelezatan\nmasakan restoran ini. Bantu Litleo\nbersemangat memasak lewat pertarungan."
+    },
+    {
+      "index": 229,
+      "label": "msg_subquest_outline_023",
+      "flags": 4,
+      "text": "Seekor Alpha Weedle merusak taman pemohon\ndengan menggigiti semua tanamannya. Dia\nselalu kembali meski diusir, jadi coba\ntangkap saja pakai Poké Ball."
+    },
+    {
+      "index": 230,
+      "label": "msg_subquest_outline_024",
+      "flags": 0,
+      "text": "Pemohon bangga sekali dengan Magikarp\nraksasa tangkapannya. Cari Magikarp yang\nlebih besar dari ukuran XL untuk\nmenunjukkan masih ada yang lebih besar!"
+    },
+    {
+      "index": 231,
+      "label": "msg_subquest_outline_025",
+      "flags": 0,
+      "text": "Beberapa anggota Rust Syndicate sedang\nberdebat soal Pokémon siapa yang paling\nkuat. Bantu mereka cari tahu jawabannya."
+    },
+    {
+      "index": 232,
+      "label": "msg_subquest_outline_026",
+      "flags": 0,
+      "text": "Trubbish liar berkumpul di Café\nPokémon-Amie hingga kafe jadi sepi\npelanggan! Selamatkan kafe dengan\nmemindahkan Trubbish ke tempat lain."
+    },
+    {
+      "index": 233,
+      "label": "msg_subquest_outline_027",
+      "flags": 4,
+      "text": "Seekor Delibird berlarian dengan panik.\nTernyata, ada Garbodor liar yang sedang\nmengancamnya..."
+    },
+    {
+      "index": 234,
+      "label": "msg_subquest_outline_028",
+      "flags": 4,
+      "text": "Sepertinya ada gedung apartemen yang jadi\nberhantu. Pemohon mendengar suara aneh\ndari atap dan memintamu pergi\nmengeceknya."
+    },
+    {
+      "index": 235,
+      "label": "msg_subquest_outline_029",
+      "flags": 0,
+      "text": "Kekuatan menenangkan Sylveon pasti bisa\nmenghentikan pertikaian! Setidaknya itu\nmenurut pemohon. Bantu dia mendamaikan\nkeributan di sekitar sini."
+    },
+    {
+      "index": 236,
+      "label": "msg_subquest_outline_030",
+      "flags": 4,
+      "text": "Peneliti pemilik mesin pemulih fosil\nmemberimu uang untuk membeli fosil. Beli\nJaw Fossil atau Sail Fossil di\nStone Emporium."
+    },
+    {
+      "index": 237,
+      "label": "msg_subquest_outline_031",
+      "flags": 0,
+      "text": "Pemohon ingin membuka salon Pokémon khusus\nmerapikan bulu Furfrou. Bantu dia mengasah\nkeahlian dengan menunjukkan sebuah move ke\nScyther miliknya!"
+    },
+    {
+      "index": 238,
+      "label": "msg_subquest_outline_032",
+      "flags": 0,
+      "text": "Pemohon ingin menambah variasi gaya\npotongan Furfrou. Bantu dia dengan\nmenunjukkan move lain ke Scyther miliknya!"
+    },
+    {
+      "index": 239,
+      "label": "msg_subquest_outline_033",
+      "flags": 0,
+      "text": "Pemohon ingin menambah lebih banyak lagi\ngaya potongan Furfrou. Bantu dia dengan\nmenunjukkan move baru ke Scyther miliknya!"
+    },
+    {
+      "index": 240,
+      "label": "msg_subquest_outline_034",
+      "flags": 0,
+      "text": "Move yang meninggalkan efek di arena\ndisebut jebakan. Rasakan sendiri efek\nmenyebalkannya dalam pertarungan Pokémon."
+    },
+    {
+      "index": 241,
+      "label": "msg_subquest_outline_035",
+      "flags": 0,
+      "text": "Kurir Colis adalah penggemar berat Pokémon\nBurung, Pidgeot. Dia paling suka move Fly\ndan ingin berbagi semangatnya denganmu."
+    },
+    {
+      "index": 242,
+      "label": "msg_subquest_outline_036",
+      "flags": 4,
+      "text": "Terinspirasi Canari, pemohon merawat banyak\nEelektrik. Katanya, yang terkuat bakal\ndievolusikan menjadi Eelektross, tapi\napakah rencananya akan berhasil?"
+    },
+    {
+      "index": 243,
+      "label": "msg_subquest_outline_037",
+      "flags": 0,
+      "text": "Move Focus Energy membuat serangan Pokémon\nlebih mudah jadi serangan kritis. Hadapi\npemohon yang tak ragu memakai move\nmenyeramkan ini!"
+    },
+    {
+      "index": 244,
+      "label": "msg_subquest_outline_038",
+      "flags": 0,
+      "text": "Protect dan Detect sama-sama melindungi\npenggunanya dari damage, tapi ternyata\nada sedikit perbedaan di antara keduanya."
+    },
+    {
+      "index": 245,
+      "label": "msg_subquest_outline_039",
+      "flags": 4,
+      "text": "Katanya, Sky Battle sempat jadi tren di\nKalos beberapa tahun lalu. Coba bertarung\nhanya memakai Pokémon tipe Flying."
+    },
+    {
+      "index": 246,
+      "label": "msg_subquest_outline_040",
+      "flags": 0,
+      "text": "Pemohon mengklaim Pokémon-nya lebih kuat\nsaat hujan. Bertarunglah di tengah hujan\nagar kamu bisa melihat kehebatannya."
+    },
+    {
+      "index": 247,
+      "label": "msg_subquest_outline_041",
+      "flags": 0,
+      "text": "Pemohon bilang dia ingin bertarung secara\n“artistik”. Memangnya bisa ya? Hadapi dia,\nsiapa tahu kamu jadi mengerti..."
+    },
+    {
+      "index": 248,
+      "label": "msg_subquest_outline_042",
+      "flags": 0,
+      "text": "Apa jadinya kalau Pokémon memegang\nLeftovers? Bertarunglah melawan pelayan\nyang pekerja keras ini dan lihat sendiri."
+    },
+    {
+      "index": 249,
+      "label": "msg_subquest_outline_043",
+      "flags": 0,
+      "text": "Galarian Stunfisk milik pemohon hilang.\nPergi ke Wild Zone 11 dan cari Stunfisk\nyang menyamar sebagai Poké Ball."
+    },
+    {
+      "index": 250,
+      "label": "msg_subquest_outline_044",
+      "flags": 0,
+      "text": "Pemohon ingin membuat parfum dari tinta\nInkay. Kira-kira seperti apa aroma parfum\nyang terbuat dari tinta?"
+    },
+    {
+      "index": 251,
+      "label": "msg_subquest_outline_045",
+      "flags": 0,
+      "text": "Beberapa Aron liar bosan makan besi tua\nyang itu-itu saja tiap hari. Mungkin kamu\nbisa cari bumbu agar makanan mereka lebih\nmenggugah selera?"
+    },
+    {
+      "index": 252,
+      "label": "msg_subquest_outline_046",
+      "flags": 0,
+      "text": "Pemohon adalah sopir taksi pemula. Dia\nminta tolong agar kamu jadi penumpang\npertamanya supaya dia terbiasa."
+    },
+    {
+      "index": 253,
+      "label": "msg_subquest_outline_047",
+      "flags": 4,
+      "text": "Jika Pokémon gentar, dia tak akan bisa\nmengeluarkan move-nya. Flynn suka memakai\nmove yang memicu gentar, dan dia ingin\nmelawanmu bertarung."
+    },
+    {
+      "index": 254,
+      "label": "msg_subquest_outline_048",
+      "flags": 0,
+      "text": "Move Metronome membuat Pokémon memakai\nmove lain secara acak. Bisa membalikkan\nkeadaan... atau malah cuma keluar Splash.\nAyo uji keberuntunganmu!"
+    },
+    {
+      "index": 255,
+      "label": "msg_subquest_outline_049",
+      "flags": 4,
+      "text": "Seorang gadis mengaku punya Pokémon unik\ndi timnya yang tak dimiliki orang lain,\ndan ingin memamerkannya lewat pertarungan.\nPokémon seperti apa yang dia punya?"
+    },
+    {
+      "index": 256,
+      "label": "msg_subquest_outline_050",
+      "flags": 0,
+      "text": "Ada move yang melukai lawan sekaligus\nmemulihkan HP penggunanya. Lawan pemohon\nuntuk melihat langsung aksi move tersebut."
+    },
+    {
+      "index": 257,
+      "label": "msg_subquest_outline_051",
+      "flags": 0,
+      "text": "Durstin adalah petugas perawatan yang\nserius bekerja, tapi sekarang dia haus\nsekali sampai tak bisa fokus. Mungkin\nminuman bisa mengembalikan semangatnya?"
+    },
+    {
+      "index": 258,
+      "label": "msg_subquest_outline_052",
+      "flags": 0,
+      "text": "Pemohon kesulitan menyalakan Holovator\nkarena daya listriknya kurang. Mungkin\nkamu bisa memberinya sedikit setruman?"
+    },
+    {
+      "index": 259,
+      "label": "msg_subquest_outline_053",
+      "flags": 0,
+      "text": "Pekerja ini sedang istirahat, tapi katanya\ndia siap langsung kembali bekerja dan\nmenyalakan Holovator asalkan kamu mau\nbertarung Pokémon melawannya."
+    },
+    {
+      "index": 260,
+      "label": "msg_subquest_outline_054",
+      "flags": 4,
+      "text": "Entah kenapa, seorang anggota Rust\nSyndicate menjadikan satu Holovator ini\nfavoritnya. Kalahkan dia dalam pertarungan\nagar dia minggir."
+    },
+    {
+      "index": 261,
+      "label": "msg_subquest_outline_055",
+      "flags": 4,
+      "text": "Ada Pokémon bersarang di tanah bawah\nHolovator sehingga mesinnya rusak. Maaf\nsaja buat Pokémon itu, kamu harus\nmembuatnya pindah..."
+    },
+    {
+      "index": 262,
+      "label": "msg_subquest_outline_056",
+      "flags": 0,
+      "text": "Alpha Watchog ini meresahkan, menatap\nsiapa pun yang mendekat dengan mata merah\nmenyala. Kalahkan dia agar Holovator aman\nuntuk didekati."
+    },
+    {
+      "index": 263,
+      "label": "msg_subquest_outline_057",
+      "flags": 4,
+      "text": "Pokémon tipe Electric sedang bersitegang\ntepat di depan Holovator. Bagusnya sih\nmereka bertengkar di tempat lain saja."
+    },
+    {
+      "index": 264,
+      "label": "msg_subquest_outline_058",
+      "flags": 0,
+      "text": "Entah kenapa Beldum liar berkumpul di\nHolovator, membuat tak ada yang bisa\nmemakainya padahal baru saja diperbaiki..."
+    },
+    {
+      "index": 265,
+      "label": "msg_subquest_outline_059",
+      "flags": 4,
+      "text": "Sepertinya sambungan listrik Holovator\nini kurang beres. Kata pemohon, memukulnya\nkeras-keras bakal membuatnya jalan. Hantam\ndengan move fisik tipe Fighting."
+    },
+    {
+      "index": 266,
+      "label": "msg_subquest_outline_060",
+      "flags": 0,
+      "text": "Pemohon bilang dia akan memulai bisnis\nbaru dengan bantuan Camerupt miliknya.\nApa sih yang dia rencanakan?"
+    },
+    {
+      "index": 267,
+      "label": "msg_subquest_outline_061",
+      "flags": 4,
+      "text": "Ternyata ada Furfrou League di Lumiose,\nlengkap dengan para anggota Elite Four\nyang menanti penantang. Kalahkan mereka\nuntuk jadi Trainer Furfrou terkuat!"
+    },
+    {
+      "index": 268,
+      "label": "msg_subquest_outline_062",
+      "flags": 0,
+      "text": "Pemohon, seorang anggota SBC yang sangat\nmenyukai tipe Dragon, ingin bertarung\ndenganmu. Manfaatkan keunggulan tipe."
+    },
+    {
+      "index": 269,
+      "label": "msg_subquest_outline_063",
+      "flags": 4,
+      "text": "Move tipe Ice berpeluang membekukan lawan.\nWaspadai Pokémon tipe Ice milik Glace saat\nbertarung melawannya."
+    },
+    {
+      "index": 270,
+      "label": "msg_subquest_outline_064",
+      "flags": 0,
+      "text": "Constance bertarung hanya memakai tipe\nfavoritnya: tipe Bug. Kita tampil maksimal\nsaat memakai yang kita sukai, jadi hadapi\ndia dengan Pokémon favoritmu juga!"
+    },
+    {
+      "index": 271,
+      "label": "msg_subquest_outline_065",
+      "flags": 4,
+      "text": "Biasa saja, standar—itulah ciri khas tipe\nNormal. Tapi biasa bukan berarti lemah!\nLihat sendiri apa yang bisa dilakukan\nPokémon tipe Normal."
+    },
+    {
+      "index": 272,
+      "label": "msg_subquest_outline_066",
+      "flags": 0,
+      "text": "Pokémon tipe Ghost lemah terhadap move\ntipe Ghost. Pemohon ingin bertarung hanya\nmemakai tipe Ghost untuk menentukan siapa\nyang lebih jago."
+    },
+    {
+      "index": 273,
+      "label": "msg_subquest_outline_067",
+      "flags": 4,
+      "text": "Seorang anggota Rust Syndicate\nmenantangmu bertarung. Sepertinya dia\nsangat menyukai Pokémon tipe Steel."
+    },
+    {
+      "index": 274,
+      "label": "msg_subquest_outline_068",
+      "flags": 0,
+      "text": "Rahasia membuat Honedge merasa lebih baik\nadalah melawankan dia dengan Pupitar...?\nBagaimana cara kerjanya, ya?"
+    },
+    {
+      "index": 275,
+      "label": "msg_subquest_outline_069",
+      "flags": 0,
+      "text": "Staf Pokémon Center adalah ahli pemulihan\nPokémon. Bagi pemohon ini, keahlian itu\nterbawa sampai menyuruh Pokémon-nya pakai\nmove pemulih dalam pertarungan."
+    },
+    {
+      "index": 276,
+      "label": "msg_subquest_outline_070",
+      "flags": 0,
+      "text": "Apa maksud wanita itu saat menggumam\n“dalam 30 detik”? Kalau mau tahu, kamu\nharus menghadapinya dalam pertarungan."
+    },
+    {
+      "index": 277,
+      "label": "msg_subquest_outline_071",
+      "flags": 4,
+      "text": "Seorang Trainer mengaku punya Pikachu\nterkuat—dan dia ingin membuktikannya.\nLawan dia hanya dengan satu Pikachu,\ndan lihat milik siapa yang lebih hebat!"
+    },
+    {
+      "index": 278,
+      "label": "msg_subquest_outline_072",
+      "flags": 4,
+      "text": "Katanya, Alolan Raichu terlihat beda dari\nRaichu region lain. Tukarkan Raichu milikmu\ndengan Alolan Raichu milik si pemohon."
+    },
+    {
+      "index": 279,
+      "label": "msg_subquest_outline_073",
+      "flags": 4,
+      "text": "Dalam pertarungan, penampilan bisa menipu.\nLawan si pemohon dan Pokémon tangguhnya."
+    },
+    {
+      "index": 280,
+      "label": "msg_subquest_outline_074",
+      "flags": 0,
+      "text": "Si pemohon bilang dia melihat Shiny Mareep\ndi Wild Zone 1! Atau sepertinya begitu,\ntapi dia tidak yakin. Bantu dia cari tahu\nkebenarannya."
+    },
+    {
+      "index": 281,
+      "label": "msg_subquest_outline_075",
+      "flags": 4,
+      "text": "Seorang pria terjerat jaring Pokémon dan\nbergelantungan di pohon. Kok bisa begitu,\nya? Suruh Pokémon-mu memakai jurus untuk\nmenurunkannya."
+    },
+    {
+      "index": 282,
+      "label": "msg_subquest_outline_076",
+      "flags": 4,
+      "text": "Seorang polisi butuh Shuppet untuk\nmembantu penyelidikannya. Jaga kedamaian\nLumiose dengan membawakannya seekor\nShuppet."
+    },
+    {
+      "index": 283,
+      "label": "msg_subquest_outline_077",
+      "flags": 0,
+      "text": "Anak-anak di halaman sekolah ingin kamu\nmengajari mereka tentang Mega Evolution.\nKelas pun dimulai!"
+    },
+    {
+      "index": 284,
+      "label": "msg_subquest_outline_078",
+      "flags": 4,
+      "text": "Seorang sutradara sedang membuat film\nthriller. Dia butuh Carvanha untuk adegan\npenting—pinjami dia satu agar karyanya\nbisa rampung."
+    },
+    {
+      "index": 285,
+      "label": "msg_subquest_outline_079",
+      "flags": 4,
+      "text": "Seorang sutradara sedang membuat film\nhoror. Dia butuh Trevenant untuk adegan\npenting—pinjami dia satu agar karyanya\nbisa rampung."
+    },
+    {
+      "index": 286,
+      "label": "msg_subquest_outline_080",
+      "flags": 4,
+      "text": "Seorang sutradara sedang membuat film\nkaiju. Dia butuh Tyrantrum untuk adegan\npenting—pinjami dia satu agar karyanya\nbisa rampung."
+    },
+    {
+      "index": 287,
+      "label": "msg_subquest_outline_081",
+      "flags": 4,
+      "text": "Nikmati sajian lengkap pertarungan santai\ndi Restaurant Le Nah. Ingat, menyembuhkan\nPokémon saat hidangan masih disajikan\ndianggap tidak sopan."
+    },
+    {
+      "index": 288,
+      "label": "msg_subquest_outline_082",
+      "flags": 4,
+      "text": "Nikmati sajian lengkap pertarungan mantap\ndi Restaurant Le Yeah. Ingat, menyembuhkan\nPokémon saat hidangan masih disajikan\ndianggap tidak sopan."
+    },
+    {
+      "index": 289,
+      "label": "msg_subquest_outline_083",
+      "flags": 4,
+      "text": "Nikmati sajian lengkap pertarungan istimewa\ndi Restaurant Le Wow. Ingat, menyembuhkan\nPokémon saat hidangan masih disajikan\ndianggap tidak sopan."
+    },
+    {
+      "index": 290,
+      "label": "msg_subquest_outline_084",
+      "flags": 0,
+      "text": "Rasakan serunya pertarungan Pokémon\nspektakuler yang cuma ada di Sushi High\nRoller! Tapi ingat, jangan sembuhkan\nPokémon-mu di tengah pertarungan!"
+    },
+    {
+      "index": 291,
+      "label": "msg_subquest_outline_085",
+      "flags": 4,
+      "text": "Seorang desainer lensa kontak warna ingin\nmelihat Mega Camerupt untuk mencari\ninspirasi. Mega Evolve-kan Camerupt saat\nbertarung melawannya."
+    },
+    {
+      "index": 292,
+      "label": "msg_subquest_outline_086",
+      "flags": 4,
+      "text": "Seorang desainer lensa kontak warna ingin\nmelihat Mega Sableye untuk mencari\ninspirasi. Mega Evolve-kan Sableye saat\nbertarung melawannya."
+    },
+    {
+      "index": 293,
+      "label": "msg_subquest_outline_087",
+      "flags": 4,
+      "text": "Seorang desainer lensa kontak warna ingin\nmelihat Mega Medicham untuk mencari\ninspirasi. Mega Evolve-kan Medicham saat\nbertarung melawannya."
+    },
+    {
+      "index": 294,
+      "label": "msg_subquest_outline_088",
+      "flags": 0,
+      "text": "Le Super-Tournoi de Jacinthe kembali dan\nlebih meriah dari sebelumnya! Kali ini kamu\nakan melawan Jacinthe—CUMA Jacinthe!"
+    },
+    {
+      "index": 295,
+      "label": "msg_subquest_outline_089",
+      "flags": 4,
+      "text": "Seorang penata rambut ingin menambah\npalet warna rambutnya dengan melihat semua\nwarna bunga yang bisa dibawa Flabébé."
+    },
+    {
+      "index": 296,
+      "label": "msg_subquest_outline_090",
+      "flags": 4,
+      "text": "Seorang penata rambut ingin kamu melawan\nkelima Floette miliknya sekaligus agar dia\ndapat ide baru untuk warna rambut."
+    },
+    {
+      "index": 297,
+      "label": "msg_subquest_outline_091",
+      "flags": 0,
+      "text": "Kamu menemukan lubang besar di taman kantor\nRust Syndicate. Temukan pelaku sebenarnya\nkalau kamu tidak mau jadi kambing hitam."
+    },
+    {
+      "index": 298,
+      "label": "msg_subquest_outline_092",
+      "flags": 4,
+      "text": "Ternyata Pumpkaboo punya beragam jenis\nyang menentukan ukurannya. Si pemohon\nmenginginkan Pumpkaboo Jumbo Variety."
+    },
+    {
+      "index": 299,
+      "label": "msg_subquest_outline_093",
+      "flags": 0,
+      "text": "Hawlucha menatap kota, mendambakan\npertarungan sengit. Penuhi keinginannya\ndengan melawannya sekali lagi."
+    },
+    {
+      "index": 300,
+      "label": "msg_subquest_outline_094",
+      "flags": 0,
+      "text": "Klefki milik si pemohon menghilangkan kunci.\nSi pemohon sudah memberitahu ke mana saja\nmereka pergi hari itu, jadi coba lacak\nkuncinya berbekal info tersebut."
+    },
+    {
+      "index": 301,
+      "label": "msg_subquest_outline_095",
+      "flags": 0,
+      "text": "Perahu kesayangan si pemohon dikerumuni\nBinacle sampai tak bisa dipakai berlayar.\nUsir Binacle itu untuknya."
+    },
+    {
+      "index": 302,
+      "label": "msg_subquest_outline_096",
+      "flags": 0,
+      "text": "Meditite milik si pemohon katanya susah\nfokus. Temui sang master yoga legendaris\nuntuk melihat apakah dia bisa membantu."
+    },
+    {
+      "index": 303,
+      "label": "msg_subquest_outline_097",
+      "flags": 0,
+      "text": "Si pemohon memintamu menghentikan\nWhirlipede-nya yang kabur. Kejar dan lawan\nWhirlipede itu agar mau berhenti."
+    },
+    {
+      "index": 304,
+      "label": "msg_subquest_outline_098",
+      "flags": 0,
+      "text": "Si pemohon adalah pelukis yang menyiapkan\nkarya untuk lomba. Sayangnya, saat dia\nmembuat sketsa, semak berduri muncul dan\nmerusak pemandangannya."
+    },
+    {
+      "index": 305,
+      "label": "msg_subquest_outline_099",
+      "flags": 4,
+      "text": "Seekor Froslass muncul dan menatapmu lekat,\nseolah memintamu untuk mengikutinya."
+    },
+    {
+      "index": 306,
+      "label": "msg_subquest_outline_100",
+      "flags": 0,
+      "text": "Kamu diundang ke perkumpulan orang-orang\nyang mengirim pesan ke luar angkasa lewat\nStarmie. Tak enak kalau menolak, jadi\nikutlah dengan membawa Starmie-mu sendiri."
+    },
+    {
+      "index": 307,
+      "label": "msg_subquest_outline_101",
+      "flags": 0,
+      "text": "Si pemohon butuh bulu Skarmory untuk\nmembuat pisau koki. Kamu seharusnya bisa\nmenemukan bulu Skarmory di Wild Zone 17."
+    },
+    {
+      "index": 308,
+      "label": "msg_subquest_outline_102",
+      "flags": 0,
+      "text": "Aroma Spritzee berubah sesuai makanan yang\ndisantapnya. Si pemohon butuh banyak Berry\nuntuk mencari aroma baru."
+    },
+    {
+      "index": 309,
+      "label": "msg_subquest_outline_103",
+      "flags": 4,
+      "text": "Seorang Trainer yang familier bersama\npartner Pancham-nya tampak kerepotan\nmenghadapi pelanggan. Coba bantu mereka."
+    },
+    {
+      "index": 310,
+      "label": "msg_subquest_outline_104",
+      "flags": 0,
+      "text": "Temukan semua Spewpa yang bersembunyi di\nseluruh museum. Katanya ada 12 ekor."
+    },
+    {
+      "index": 311,
+      "label": "msg_subquest_outline_105",
+      "flags": 0,
+      "text": "Si pemohon memintamu menolong Numel-nya\nyang membeku keras. Serang dengan jurus\ntipe Fire yang kuat untuk mencairkannya!"
+    },
+    {
+      "index": 312,
+      "label": "msg_subquest_outline_106",
+      "flags": 0,
+      "text": "Dua anak berdebat soal fosil yang mau\ndibeli pakai uang saku. Anak perempuan\ningin Sail Fossil, tapi saudara laki-lakinya\nngotot mau membeli Jaw Fossil."
+    },
+    {
+      "index": 313,
+      "label": "msg_subquest_outline_107",
+      "flags": 4,
+      "text": "Konon ada Mawile yang tak bisa ditangkap,\ntak peduli jenis Poké Ball apa yang dipakai\natau sebanyak apa pun kamu melemparnya."
+    },
+    {
+      "index": 314,
+      "label": "msg_subquest_outline_108",
+      "flags": 0,
+      "text": "Si pemohon mencari tempat yang cocok untuk\ndia dan Heliolisk-nya. Bantu dia mencari\nlokasi ideal sesuai syarat ketatnya."
+    },
+    {
+      "index": 315,
+      "label": "msg_subquest_outline_109",
+      "flags": 0,
+      "text": "Si pemohon bilang adiknya hilang setelah\nmengikuti Litwick liar. Baru saja kamu mau\nmendengar ceritanya, ada Litwick yang\nterlihat menatapmu..."
+    },
+    {
+      "index": 316,
+      "label": "msg_subquest_outline_110",
+      "flags": 0,
+      "text": "Si pemohon ingin berbisnis membersihkan\nlumpur di sekitar Lumiose memakai Water Gun\nClauncher. Tapi Clauncher tampak tak niat."
+    },
+    {
+      "index": 317,
+      "label": "msg_subquest_outline_111",
+      "flags": 4,
+      "text": "Chespin liar mendadak mencari gara-gara\ndengan taksi. Sopirnya tak bisa jalan\nkarena Chespin menghalangi—coba bantu dia."
+    },
+    {
+      "index": 318,
+      "label": "msg_subquest_outline_112",
+      "flags": 0,
+      "text": "Kamu bertemu Fennekin liar yang tampak\nlemas dan lesu. Katanya dia tidak mau makan,\nbahkan dibawa ke Pokémon Center pun percuma.\nApa lagi yang bisa kamu lakukan?"
+    },
+    {
+      "index": 319,
+      "label": "msg_subquest_outline_113",
+      "flags": 4,
+      "text": "Seekor Froakie saat ini memegang rekor\ntercepat di lintasan perancah. Kalahkan\nwaktunya untuk membuktikan kecepatan manusia."
+    },
+    {
+      "index": 320,
+      "label": "msg_subquest_outline_114",
+      "flags": 0,
+      "text": "Josée dari Fist of Justice menantangmu\nbertarung. Sepertinya ada yang membebani\npikirannya—pertarungan habis-habisan mungkin\nbisa menjernihkan pikirannya."
+    },
+    {
+      "index": 321,
+      "label": "msg_subquest_outline_115",
+      "flags": 4,
+      "text": "Seekor Emolga liar katanya sering berulah\nmencuri barang orang. Kejar dia dengan\nRoto-Glide dan ambil kembali Berry milik\nsi pemohon."
+    },
+    {
+      "index": 322,
+      "label": "msg_subquest_outline_116",
+      "flags": 0,
+      "text": "Si pemohon ingin menaruh empat Bergmite di\npunggung Avalugg raksasa untuk berfoto. Kamu\nbutuh Avalugg berukuran ekstra besar."
+    },
+    {
+      "index": 323,
+      "label": "msg_subquest_outline_117",
+      "flags": 0,
+      "text": "Si pemohon memintamu mencari Gengar yang\nhilang. Mungkin Gwynn bisa membantumu, karena\ndia sangat paham soal Pokémon tipe Ghost."
+    },
+    {
+      "index": 324,
+      "label": "msg_subquest_outline_118",
+      "flags": 0,
+      "text": "Mable menelepon dan memintamu datang ke\nPokémon Research Lab. Ada rencana apa lagi\ndia kali ini?"
+    },
+    {
+      "index": 325,
+      "label": "msg_subquest_outline_119",
+      "flags": 4,
+      "text": "Setelah merasakan semacam energi psikis\ndari salah satu Mega Stone milikmu, Mimi\nlangsung pergi keluar. Ke mana perginya?"
+    },
+    {
+      "index": 326,
+      "label": "msg_subquest_outline_120",
+      "flags": 0,
+      "text": "Sistem di bekas Lysandre Labs aktif lagi,\nmelepaskan Pokémon berbahaya yang dulu jadi\nsubjek penelitian. Ini darurat—tangkap\nMewtwo!"
+    },
+    {
+      "index": 327,
+      "label": "msg_subquest_outline_121",
+      "flags": 0,
+      "text": "Si pemohon punya strategi bertarung dengan\nmemberi Pokémon-nya Berry untuk dipegang.\nDia tampak sangat percaya diri, tapi apakah\nkemampuannya sepadan?"
+    },
+    {
+      "index": 328,
+      "label": "msg_subquest_outline_122",
+      "flags": 4,
+      "text": "Seorang gadis bernama Ansha tiba-tiba muncul\nbersama Pokémon Hoopa dan memintamu\nmembantunya membuat donat. Apa gerangan\ndi balik permintaan aneh ini?"
+    },
+    {
+      "index": 329,
+      "label": "msg_subquest_outline_123",
+      "flags": 0,
+      "text": "Trevelle dulu gemetar ketakutan saat melihat\nalpha Pokémon, tapi kini dia kembali dan siap\nbertarung sendiri! Hadapi dia untuk melihat\nikatan erat yang dia bangun bersama timnya."
+    },
+    {
+      "index": 330,
+      "label": "msg_subquest_outline_124",
+      "flags": 0,
+      "text": "Dua mantan rekan tukar Pokémon-mu telah\nbekerja sama dan mencari kesempatan untuk\nmelawanmu! Cobalah raih kemenangan atas\ndua Raichu tangguh mereka dalam satu duel!"
+    },
+    {
+      "index": 331,
+      "label": "msg_subquest_outline_125",
+      "flags": 0,
+      "text": "Kamu dititipi sepucuk surat oleh seorang pria\nyang kamu temui di hyperspace. Katanya, surat\nitu harus diantar ke direktur Académie Étoile..."
+    },
+    {
+      "index": 332,
+      "label": "msg_subquest_outline_126",
+      "flags": 0,
+      "text": "Horace memberitahumu sebuah rumor aneh:\nSebuah batu nisan di Dormez Bien Cemetery\nberpindah-pindah setiap malam dalam kondisi\ntertentu. Pergilah periksa kebenarannya!"
+    },
+    {
+      "index": 333,
+      "label": "msg_subquest_outline_127",
+      "flags": 4,
+      "text": "Pokémon bernama Rotom bisa masuk ke dalam\nperalatan dan perangkat elektronik lalu\nberubah ke berbagai wujud. Peminta misi ini\nakan memamerkan semua wujudnya untukmu!"
+    },
+    {
+      "index": 334,
+      "label": "msg_subquest_outline_128",
+      "flags": 0,
+      "text": "Felina bilang dia akan membiarkanmu memilih\nsatu dari tiga Meowth berwujud beda sebagai\nhadiah spesial jika kamu berhasil menang\nmelawannya dalam pertarungan."
+    },
+    {
+      "index": 335,
+      "label": "msg_subquest_outline_129",
+      "flags": 0,
+      "text": "Manny di Café Gallant sedang mencari Pokémon\nnyeleneh? Tidak—maksudku, Pokémon yang gagah\nuntuk membantunya bekerja. Bantu dia\nmendapatkan Indeedee impiannya."
+    },
+    {
+      "index": 336,
+      "label": "msg_subquest_outline_130",
+      "flags": 0,
+      "text": "Peminta misi punya tetangga baru yang baru\npindah ke Lumiose dari region lain. Dia\nmerasa agak canggung berurusan dengan orang\nasing itu, jadi jadilah perantara baginya."
+    },
+    {
+      "index": 337,
+      "label": "msg_subquest_outline_131",
+      "flags": 4,
+      "text": "Salah satu staf di Restaurant Le Yeah\nmerencanakan acara spesial bertema hidangan\npedas. Bantu sukseskan acara itu dengan\njurus Spicy Extract milik Scovillain!"
+    },
+    {
+      "index": 338,
+      "label": "msg_subquest_outline_132",
+      "flags": 4,
+      "text": "Seorang Canatic sejati ingin meniru ulang\nfoto Canari yang sedang bersantai di bangku.\nBantu penggemar itu menemukan bangkunya!"
+    },
+    {
+      "index": 339,
+      "label": "msg_subquest_outline_133",
+      "flags": 4,
+      "text": "Pengembang game bernama Trian ingin bercerita\ntentang poligon. Dia ingin menjelaskan\nkonsepnya dengan cara seru, asalkan kamu mau\nbertukar Porygon dengannya."
+    },
+    {
+      "index": 340,
+      "label": "msg_subquest_outline_134",
+      "flags": 4,
+      "text": "Seekor Gulpin tiba-tiba muncul di Hotel Z,\nmungkin tertarik aroma lezat semua donat.\nCobalah memberinya makan satu donat untuk\nmemuaskan rasa laparnya!"
+    },
+    {
+      "index": 341,
+      "label": "msg_subquest_outline_135",
+      "flags": 0,
+      "text": "Tahukah kamu Pokémon apa yang tergambar\ndi tutup saluran air di Rouge District?\nBawa Pokémon yang menurutmu jawaban yang\ntepat dan tunjukkan kepada peminta misi."
+    },
+    {
+      "index": 342,
+      "label": "msg_subquest_outline_136",
+      "flags": 0,
+      "text": "Jalan biasa ini butuh nama yang akan membuat\norang selalu mengingatnya. Akhiri perdebatan\npanjang ketiga orang ini dengan memilihkan\nsatu nama kandidat untuk mereka."
+    },
+    {
+      "index": 343,
+      "label": "msg_subquest_outline_137",
+      "flags": 0,
+      "text": "Crivain sedang menulis novel petualangan,\ntapi dia kesulitan menciptakan karakter yang\nhidup. Dia ingin kamu dan Pokémon-mu\nmenjadi sumber inspirasinya."
+    },
+    {
+      "index": 344,
+      "label": "msg_subquest_outline_138",
+      "flags": 0,
+      "text": "Crivain sedang menulis novel romansa, tapi\ndia kesulitan menciptakan karakter yang\nhidup. Dia ingin kamu dan Pokémon-mu\nmenjadi sumber inspirasinya."
+    },
+    {
+      "index": 345,
+      "label": "msg_subquest_outline_139",
+      "flags": 0,
+      "text": "Crivain sedang menulis novel misteri, tapi\ndia kesulitan menciptakan karakter yang\nhidup. Dia ingin kamu dan Pokémon-mu\nmenjadi sumber inspirasinya."
+    },
+    {
+      "index": 346,
+      "label": "msg_subquest_outline_140",
+      "flags": 0,
+      "text": "{VAR:018B:0001} membagi waktunya antara\nmembantu Jett di Quasartico dan bekerja\nbersama Team MZ sampai kelelahan. Mungkin\ndia butuh bantuan dari teman sepertimu."
+    },
+    {
+      "index": 347,
+      "label": "msg_subquest_outline_141",
+      "flags": 0,
+      "text": "Lida tampak agak sedih karena dia belum\nberhasil jadi penari, sementara orang-orang\nyang dia kenal mulai meraih impian mereka.\nJadilah teman yang mau mendengarkannya."
+    },
+    {
+      "index": 348,
+      "label": "msg_subquest_outline_142",
+      "flags": 0,
+      "text": "Keluarga Naveen tidak merestui impiannya\nmenjadi desainer, dan kini dia tampak enggan\nmemperbaiki hubungannya dengan mereka.\nAdakah yang bisa kamu lakukan untuk membantu?"
+    },
+    {
+      "index": 349,
+      "label": "msg_subquest_outline_143",
+      "flags": 0,
+      "text": "Kamu mendapat telepon dari Corbeau soal\nsistem “special scan” baru ini. Terdengar\nmenarik... Pergilah ke kantor Corbeau."
+    },
+    {
+      "index": 350,
+      "label": "msg_subquest_outline_144",
+      "flags": 0,
+      "text": "Korrina menantangmu bertarung memakai aturan\ntradisional Tower of Mastery—satu Lucario\nmelawan satu Lucario. Ayo terima tantangannya!"
+    },
+    {
+      "index": 351,
+      "label": "msg_subquest_outline_145",
+      "flags": 0,
+      "text": "Kamu bertemu Marcia, yang tampaknya sedang\nmencari Trainer yang pernah dia lawan.\nKatanya Trainer ini memakai Dragalge.\nMungkinkah dia ada di suatu tempat di Lumiose?"
+    },
+    {
+      "index": 352,
+      "label": "msg_subquest_outline_146",
+      "flags": 0,
+      "text": "Vinnie sedang sedikit kerepotan. Putri\nkecilnya merengek meminta Mimikyu, padahal\nPokémon itu jarang ada di region Kalos.\nBantu dia menangkap satu Mimikyu!"
+    },
+    {
+      "index": 353,
+      "label": "msg_subquest_outline_147",
+      "flags": 0,
+      "text": "Canari membuat game super sulit: tantangan\nDefenseless Dodger! Hindari serangan Pokémon\nliar selama mungkin—tanpa menangkap atau\nmelawan balik!"
+    },
+    {
+      "index": 354,
+      "label": "msg_subquest_outline_148",
+      "flags": 0,
+      "text": "Peminta misi kembali ke Lumiose setelah lama\npergi. Dia masih ingat kopi nikmat di Lysandre\nCafé bertahun-tahun lalu, tapi adakah cara\nuntuk menikmatinya sekali lagi?"
+    },
+    {
+      "index": 355,
+      "label": "msg_subquest_outline_149",
+      "flags": 0,
+      "text": "Peminta misi bahkan tak sanggup berdiri\nakibat sakit punggungnya. Benarkah jurus\nOctolock bisa menyembuhkannya? Selamatkan\npria malang ini dari derita punggungnya!"
+    },
+    {
+      "index": 356,
+      "label": "msg_subquest_outline_150",
+      "flags": 0,
+      "text": "“Selamat datang di Rêve de Musharna! Kami\nmenawarkan layanan spesial bagi yang dihantui\nmimpi buruk. Mampirlah dan biarkan kami\nmembuatmu tidur nyenyak seketika!”"
+    },
+    {
+      "index": 357,
+      "label": "msg_subquest_outline_151",
+      "flags": 0,
+      "text": "Peminta misi bangga dengan Seviper miliknya\nyang langka di Lumiose City. Padahal Pokémon\ndi sampingnya 100 persen seekor Arbok. Bisa\ntangkap dan tunjukkan Seviper asli padanya?"
+    },
+    {
+      "index": 358,
+      "label": "msg_subquest_outline_152",
+      "flags": 4,
+      "text": "Mime Jr. yang baru direkrut akan menjalani\ntugas besar pertamanya sendirian. Awasi dia\n—jangan sampai ketahuan!—hingga dia tiba di\nkotak pos di seberang jembatan."
+    },
+    {
+      "index": 359,
+      "label": "msg_subquest_outline_153",
+      "flags": 0,
+      "text": "Aneh sekali—kopi di Café Introversion\nterasa asin! Kamu juga melihat Pokémon yang\nmencurigakan di atas atap. Apa yang\nsebenarnya terjadi di sini?"
+    },
+    {
+      "index": 360,
+      "label": "msg_subquest_outline_154",
+      "flags": 4,
+      "text": "Jika punya 999 Gimmighoul Coin, kamu bisa\nmengevolusikan Gimmighoul jadi Gholdengo.\nKumpulkan koinnya di Hyperspace Lumiose dan\ntunjukkan Gholdengo pada peminta misi!"
+    },
+    {
+      "index": 361,
+      "label": "msg_subquest_outline_155",
+      "flags": 0,
+      "text": "Peminta misi ingin kamu menjaga kiosnya di\nMagenta District selama dia pergi. Dengarkan\npesanan pelanggan baik-baik dan pastikan kamu\nmenarik harga yang tepat."
+    },
+    {
+      "index": 362,
+      "label": "msg_subquest_outline_156",
+      "flags": 0,
+      "text": "Pembuat roti, Promme, memintamu mengajak\nFidough miliknya jalan-jalan. Berjalanlah\nbersama Fidough melewati rute biasa mereka."
+    },
+    {
+      "index": 363,
+      "label": "msg_subquest_outline_157",
+      "flags": 0,
+      "text": "Pokémon yang tinggal di Wild Zone 8 bertingkah\naneh, dan kini kamu ditugaskan memeriksa\nsekitar untuk mencari tahu penyebabnya."
+    },
+    {
+      "index": 364,
+      "label": "msg_subquest_outline_158",
+      "flags": 4,
+      "text": "Sepertinya ada Pokémon besar tersangkut di\npipa saluran air. Segera selamatkan Pokémon\nitu sebelum pipanya pecah dan banjir!"
+    },
+    {
+      "index": 365,
+      "label": "msg_subquest_outline_159",
+      "flags": 0,
+      "text": "Bene, yang bekerja di Pokémon Center,\nmemintamu membawakan Foongus. Katanya\nkemiripannya dengan Poké Ball bisa membantu\nmenarik pembeli."
+    },
+    {
+      "index": 366,
+      "label": "msg_subquest_outline_160",
+      "flags": 0,
+      "text": "Peminta misi baru saja memberi camilan pada\nToxel-nya lalu lengah sejenak—tahu-tahu\ncamilannya lenyap! Ke mana perginya?\nBantu lacak camilan itu!"
+    },
+    {
+      "index": 367,
+      "label": "msg_subquest_outline_161",
+      "flags": 0,
+      "text": "Kamu bertemu Canari dan Tarragon dari DYN4MO\ndi Hyperspace Lumiose—dan entah bagaimana\nterseret ke pertarungan dua lawan dua!\nRaih kemenangan bersama Naveen!"
+    },
+    {
+      "index": 368,
+      "label": "msg_subquest_outline_162",
+      "flags": 0,
+      "text": "Kamu bertemu Ivor dan Gwynn dari Fist of\nJustice di Hyperspace Lumiose—dan kini\nterseret ke pertarungan dua lawan dua!\nRaih kemenangan bersama Korrina!"
+    },
+    {
+      "index": 369,
+      "label": "msg_subquest_outline_163",
+      "flags": 0,
+      "text": "Kamu bertemu Corbeau dan Philippe dari Rust\nSyndicate di Hyperspace Lumiose—dan kini\nterseret ke pertarungan dua lawan dua!\nRaih kemenangan bersama {VAR:018B:0001}!"
+    },
+    {
+      "index": 370,
+      "label": "msg_subquest_outline_164",
+      "flags": 0,
+      "text": "Kamu bertemu Jacinthe dan Lebanne dari SBC\ndi Hyperspace Lumiose—dan kini terseret ke\npertarungan dua lawan dua! Raih kemenangan\nbersama Lida!"
+    },
+    {
+      "index": 371,
+      "label": "msg_subquest_outline_165",
+      "flags": 0,
+      "text": "Kamu bertemu Grisham dan Griselle dari\nTeam Flare Nouveau di Hyperspace Lumiose—\ndan terseret ke pertarungan dua lawan dua!\nRaih kemenangan bersama Emma!"
+    },
+    {
+      "index": 372,
+      "label": "msg_subquest_outline_166",
+      "flags": 0,
+      "text": "Kamu bertemu lagi dengan Canari dan\nTarragon dari DYN4MO di Hyperspace\nLumiose—artinya waktunya bertarung dua\nlawan dua lagi! Menanglah bersama Gwynn!"
+    },
+    {
+      "index": 373,
+      "label": "msg_subquest_outline_167",
+      "flags": 0,
+      "text": "Kamu bertemu lagi dengan Ivor dan Gwynn\ndari Fist of Justice di Hyperspace\nLumiose—waktunya bertarung dua lawan dua\nlagi! Raih kemenangan bersama Lebanne!"
+    },
+    {
+      "index": 374,
+      "label": "msg_subquest_outline_168",
+      "flags": 0,
+      "text": "Kamu bertemu lagi dengan Corbeau dan\nPhilippe dari Rust Syndicate di Hyperspace\nLumiose—waktunya bertarung dua lawan dua\nlagi! Raih kemenangan bersama Vinnie!"
+    },
+    {
+      "index": 375,
+      "label": "msg_subquest_outline_169",
+      "flags": 0,
+      "text": "Kamu bertemu lagi dengan Jacinthe dan\nLebanne dari SBC di Hyperspace Lumiose—\nwaktunya bertarung dua lawan dua lagi!\nRaih kemenangan bersama... Jacinthe?"
+    },
+    {
+      "index": 376,
+      "label": "msg_subquest_outline_170",
+      "flags": 0,
+      "text": "Kamu bertemu lagi dengan Grisham dan\nGriselle dari Team Flare Nouveau di\nHyperspace Lumiose—waktunya bertarung dua\nlawan dua lagi! Menanglah bersama Philippe!"
+    },
+    {
+      "index": 377,
+      "label": "msg_subquest_outline_171",
+      "flags": 0,
+      "text": "Sepertinya kamu bakal jadi penentu di\nperang penggemar Sawk vs. Throh ini.\nGabung ke salah satu tim dan bersiaplah\nbergulat demi kemenangan!"
+    },
+    {
+      "index": 378,
+      "label": "msg_subquest_outline_172",
+      "flags": 0,
+      "text": "Dua rival bertemu di medan tempur takdir.\nArmarouge dan Ceruledge harus menentukan\nsiapa yang keluar sebagai pemenang!\nBisa kasih Adver pertarungan impiannya?"
+    },
+    {
+      "index": 379,
+      "label": "msg_subquest_outline_173",
+      "flags": 0,
+      "text": "Feebas termasuk Pokémon Ikan, sama seperti\nMagikarp, kan? Jadi peminta misi ini ingin\npunya Feebas sendiri juga."
+    },
+    {
+      "index": 380,
+      "label": "msg_subquest_outline_174",
+      "flags": 4,
+      "text": "Seekor Corvisquire terbang jauh menyeberangi\nlaut dari Galar hingga ke Lumiose demi\nmencari seseorang. Tapi satu-satunya\npetunjukmu cuma sebuah syal..."
+    },
+    {
+      "index": 381,
+      "label": "msg_subquest_outline_175",
+      "flags": 0,
+      "text": "Peminta misi ingin mencarikan teman untuk\nFrigibax miliknya, tapi dia malu bicara\ndengan orang. Bicaralah ke para Trainer\ndi Wild Zone 10 untuknya."
+    },
+    {
+      "index": 382,
+      "label": "msg_subquest_outline_176",
+      "flags": 0,
+      "text": "Ada rumor kalau berjalan di jalan tertentu\npada malam hari hanya membawa Farfetch’d\nyang memegang Leek, kamu bakal disergap.\nPancing pelakunya keluar dan beri pelajaran!"
+    },
+    {
+      "index": 383,
+      "label": "msg_subquest_outline_177",
+      "flags": 0,
+      "text": "Teriakan misterius bergema dari selokan di\narea Saison Canalside. Seorang anggota Rust\nSyndicate yang berani—dan jelas tidak takut—\nminta bantuan untuk menyelidikinya."
+    },
+    {
+      "index": 384,
+      "label": "msg_subquest_outline_178",
+      "flags": 0,
+      "text": "Wigglytuff milik peminta misi benci mandi.\nIa marah kalau dimandikan Bain, jadi dia\nmintamu pura-pura bertarung dengannya agar\nbisa menyiram Wigglytuff pakai Bubble Beam!"
+    },
+    {
+      "index": 385,
+      "label": "msg_subquest_outline_179",
+      "flags": 0,
+      "text": "Peminta misi sangat yakin Palossand\nmiliknya tahan banting. Coba lihat, bisakah\nkamu membuatnya mengakui kekalahan dalam\n30 detik atau kurang?"
+    },
+    {
+      "index": 386,
+      "label": "msg_subquest_outline_180",
+      "flags": 4,
+      "text": "Perampok mengincar Lumiose Museum!\nSetidaknya itu skenario latihan polisi\ndari Petugas Licier. Siap berperan jadi\npencuri dan menggondol barang pameran?"
+    },
+    {
+      "index": 387,
+      "label": "msg_subquest_outline_181",
+      "flags": 0,
+      "text": "Dua Mega Crabominable bertarung di\nHyperspace Lumiose. Dengan kata lain, ini\nRogue Mega Showdown! Hentikan pertarungan\nmereka sebelum keadaan makin kacau."
+    },
+    {
+      "index": 388,
+      "label": "msg_subquest_outline_182",
+      "flags": 0,
+      "text": "Peminta misi punya Pokémon santai bernama\nRosebud yang sering keluyuran. Kali ini,\nia tersesat ke Wild Zone 6. Bawa dia\npulang ke peminta misi."
+    },
+    {
+      "index": 389,
+      "label": "msg_subquest_outline_183",
+      "flags": 4,
+      "text": "Avise, yang memasang papan Trainer Tips di\nkota, ingin membuat tips baru yang berguna.\nBagikan ilmu dan saranmu padanya—demi\nkebaikan bersama!"
+    },
+    {
+      "index": 390,
+      "label": "msg_subquest_outline_184",
+      "flags": 4,
+      "text": "Empat Squawkabilly yang bertengkar bikin\nribut luar biasa, dan warga sekitar cuma\ningin mereka pergi! Hentikan keributan\nmereka dengan menunjukkan kekuatanmu!"
+    },
+    {
+      "index": 391,
+      "label": "msg_subquest_outline_185",
+      "flags": 0,
+      "text": "Pelayan di Café Triste bersikeras mereka\nharus jualan sushi. Dia memintamu\nmenunjukkan Tatsugiri—Pokémon mirip sushi—\nagar dia bisa belajar membuat sushi."
+    },
+    {
+      "index": 392,
+      "label": "msg_subquest_outline_186",
+      "flags": 0,
+      "text": "Barista di Café Ultimo berhasil mendapat\nbiji kopi paling sempurna sejagat raya—\nbiji kopi terbaik yang pernah ada. Tapi\nharganya sama mencengangkannya dengan rasanya."
+    },
+    {
+      "index": 393,
+      "label": "msg_subquest_outline_187",
+      "flags": 0,
+      "text": "Kamu melihat Cubone berdiri sendirian—\nternyata ia sedang membantu survei jalanan!\nMenolak sekeras apa pun tidak mempan, jadi\nkamu berusaha sebaik mungkin menjawabnya."
+    },
+    {
+      "index": 394,
+      "label": "msg_subquest_outline_188",
+      "flags": 0,
+      "text": "Peminta misi akan kencan pertama dan ingin\nmengungkapkan perasaannya pada si wanita\nberuntung... tapi dia gugup berat! Bantu dia\njaga obrolan tetap mengalir."
+    },
+    {
+      "index": 395,
+      "label": "msg_subquest_outline_189",
+      "flags": 0,
+      "text": "Jolteon milik peminta misi punya Nature\nHasty, dan ia sudah tak sabar bertarung!\nKejar dia dan berikan pertarungan yang\nsudah lama dinantikannya."
+    },
+    {
+      "index": 396,
+      "label": "msg_subquest_outline_190",
+      "flags": 0,
+      "text": "Ada Move yang membuat Pokémon mengumpulkan\nseluruh kekuatannya untuk satu serangan\nhebat. Peminta misi menggemari Move itu.\nBertarunglah dengannya dan cari tahu!"
+    },
+    {
+      "index": 397,
+      "label": "msg_subquest_outline_191",
+      "flags": 0,
+      "text": "Duar! Brak! Bumm! Move serangan beruntun\nmenghantam bertubi-tubi. Kamu harus\nmenghadapi rentetan serangan peminta misi\njika ingin meraih kemenangan gemilang."
+    },
+    {
+      "index": 398,
+      "label": "msg_subquest_outline_192",
+      "flags": 0,
+      "text": "Peminta misi dan Cyclizar miliknya suka\nMove yang membuat Pokémon bergerak lebih\ncepat. Coba lihat apakah kamu bisa\nmengimbangi duel kecepatan ini."
+    },
+    {
+      "index": 399,
+      "label": "msg_subquest_outline_193",
+      "flags": 0,
+      "text": "Mike si ahli pantomim dan rekannya,\nMr. Rime, sedang tekun berlatih aksi.\nSaksikan kebolehan meniru mereka lewat—\napalagi kalau bukan—pertarungan Pokémon!"
+    },
+    {
+      "index": 400,
+      "label": "msg_subquest_outline_194",
+      "flags": 0,
+      "text": "Kamu harus melewati tiga ujian berat hanya\ndengan Meganium, Emboar, dan Feraligatr\nsecara bergantian jika ingin mempelajari\n“Move pamungkas” dari peminta misi."
+    },
+    {
+      "index": 401,
+      "label": "msg_subquest_outline_195",
+      "flags": 0,
+      "text": "Sejak Dedenne penjaga Quasartico kalah,\nsebagian staf berpikir mencari Pokémon\npenjaga baru. Bantu uji apakah Morpeko\ncocok untuk tugas itu."
+    },
+    {
+      "index": 402,
+      "label": "msg_subquest_outline_196",
+      "flags": 0,
+      "text": "Peminta misi bersedia menukar empat Drive\nlangka dengan Mega Shard. Kumpulkan\nkeempatnya, dan dia akan memberimu\ninformasi spesial."
+    },
+    {
+      "index": 403,
+      "label": "msg_subquest_outline_197",
+      "flags": 0,
+      "text": "Peminta misi memintamu mengecek kebenaran\nrumor yang disebarkan akun bertema okultis.\nIkuti petunjuknya dan lihat apakah bocah\nhantu itu memang nyata!"
+    },
+    {
+      "index": 404,
+      "label": "msg_subquest_outline_198",
+      "flags": 0,
+      "text": "Kakak beradik yang kamu temui di\nhyperspace membawa Pokémon Legendaris\nLatios dan Latias. Terima tantangan\nbertarung dari mereka."
+    },
+    {
+      "index": 405,
+      "label": "msg_subquest_outline_199",
+      "flags": 4,
+      "text": "Sebuah Pokémon mekanis kuno ditemukan saat\nproyek pembangunan ulang kota. Kumpulkan\nbanyak Mega Shard yang diperlukan untuk\nmembantu membangunkan Magearna."
+    },
+    {
+      "index": 406,
+      "label": "msg_subquest_outline_200",
+      "flags": 4,
+      "text": "Pokémon aneh yang jarang terlihat muncul\ndi dekat pintu masuk bank. Peminta misi\nmemintamu menangkapnya agar tidak\nmengganggu para nasabah."
+    },
+    {
+      "index": 407,
+      "label": "msg_subquest_outline_201",
+      "flags": 4,
+      "text": "Seekor Pokémon Mitis tersegel rapat dalam\nPoké Ball yang tak bisa dibuka. Bantu\nMable membukanya, lalu tangkap Volcanion\ndengan Poké Ball milikmu!"
+    },
+    {
+      "index": 408,
+      "label": "msg_subquest_outline_202",
+      "flags": 0,
+      "text": "Tepat saat Taunie/Urbain memberitahumu soal\nPrison Bottle yang dia temukan, muncul\ndistorsi aneh—dan sepertinya terkait Hoopa.\nFirasatmu bilang ini bukan kebetulan..."
+    },
+    {
+      "index": 409,
+      "label": "msg_subquest_outline_203",
+      "flags": 4,
+      "text": "Emma mengabari tentang distorsi hyperspace\ndi depan Gare de Lumiose yang memancarkan\nenergi misterius. Kira-kira apa yang\nmenanti di baliknya?"
+    },
+    {
+      "index": 410,
+      "label": "msg_4d216788162d3357ef27a27f851eb583",
+      "flags": 0,
+      "text": "{VAR:BDFF:019A}"
+    },
+    {
+      "index": 411,
+      "label": "msg_subquest_purpose_test_01",
+      "flags": 0,
+      "text": "Teks sementara, tidak perlu diterjemahkan"
+    },
+    {
+      "index": 412,
+      "label": "msg_subquest_purpose_test_02",
+      "flags": 0,
+      "text": "Teks sementara, tidak perlu diterjemahkan"
+    },
+    {
+      "index": 413,
+      "label": "msg_subquest_purpose_001_10",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Pikachu{VAR:FF00:0000} dengan Heracross milik si pemohon."
+    },
+    {
+      "index": 414,
+      "label": "msg_subquest_purpose_002_10",
+      "flags": 0,
+      "text": "Pergi ke gang tempat si pemohon mengaku\nmelihat Bunnelby raksasa."
+    },
+    {
+      "index": 415,
+      "label": "msg_subquest_purpose_003_10",
+      "flags": 0,
+      "text": "Pergi ke Dormez Bien Cemetery untuk mencari\ncincin milik si pemohon."
+    },
+    {
+      "index": 416,
+      "label": "msg_subquest_purpose_003_20",
+      "flags": 0,
+      "text": "Antarkan {VAR:FF00:0005}Cherished Ring{VAR:FF00:0000} kepada si pemohon."
+    },
+    {
+      "index": 417,
+      "label": "msg_subquest_purpose_004_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 418,
+      "label": "msg_subquest_purpose_005_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 419,
+      "label": "msg_subquest_purpose_006_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Ekans{VAR:FF00:0000} ke timmu dan tunjukkan\npada si pemohon."
+    },
+    {
+      "index": 420,
+      "label": "msg_subquest_purpose_007_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 421,
+      "label": "msg_subquest_purpose_008_10",
+      "flags": 0,
+      "text": "Bawa Slurpuff milik si pemohon ke Café Soleil."
+    },
+    {
+      "index": 422,
+      "label": "msg_subquest_purpose_009_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 423,
+      "label": "msg_subquest_purpose_010_10",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 424,
+      "label": "msg_subquest_purpose_010_20",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 425,
+      "label": "msg_subquest_purpose_011_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Budew{VAR:FF00:0000} ke timmu dan ikuti\npertunjukan Budew."
+    },
+    {
+      "index": 426,
+      "label": "msg_subquest_purpose_012_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Skiddo{VAR:FF00:0000} ke timmu dan tunjukkan\npada si pemohon."
+    },
+    {
+      "index": 427,
+      "label": "msg_subquest_purpose_013_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Vanillite{VAR:FF00:0000} ke timmu dan tunjukkan\npada si pemohon."
+    },
+    {
+      "index": 428,
+      "label": "msg_subquest_purpose_014_10",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Abra{VAR:FF00:0000} dengan Riolu milik si pemohon."
+    },
+    {
+      "index": 429,
+      "label": "msg_subquest_purpose_015_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Gogoat dengan klasifikasi{VAR:FF00:0000}\n{VAR:FF00:0005}ukuran XL{VAR:FF00:0000} kepada si pemohon."
+    },
+    {
+      "index": 430,
+      "label": "msg_subquest_purpose_016_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Pansage{VAR:FF00:0000}, {VAR:FF00:0005}Pansear{VAR:FF00:0000}, dan {VAR:FF00:0005}Panpour{VAR:FF00:0000}\nke timmu lalu bantu pemberi tugas."
+    },
+    {
+      "index": 431,
+      "label": "msg_subquest_purpose_017_10",
+      "flags": 4,
+      "text": "Jawab pertanyaan petugas."
+    },
+    {
+      "index": 432,
+      "label": "msg_subquest_purpose_018_10",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Slowpoke{VAR:FF00:0000} dengan Slowpoke\nmilik pemberi tugas."
+    },
+    {
+      "index": 433,
+      "label": "msg_subquest_purpose_019_10",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 434,
+      "label": "msg_subquest_purpose_019_20",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 435,
+      "label": "msg_subquest_purpose_020_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 436,
+      "label": "msg_subquest_purpose_021_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 437,
+      "label": "msg_subquest_purpose_022_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 438,
+      "label": "msg_subquest_purpose_023_10",
+      "flags": 0,
+      "text": "Tangkap Alpha Weedle yang muncul di siang\nhari dan mengacak-acak taman."
+    },
+    {
+      "index": 439,
+      "label": "msg_subquest_purpose_024_10",
+      "flags": 0,
+      "text": "Cari Magikarp yang {VAR:FF00:0005}lebih besar dari{VAR:FF00:0000}\n{VAR:FF00:0005}klasifikasi ukuran XL{VAR:FF00:0000} lalu tunjukkan\nke pemberi tugas."
+    },
+    {
+      "index": 440,
+      "label": "msg_subquest_purpose_025_10",
+      "flags": 0,
+      "text": "Kalahkan tiap pemberi tugas di pertarungan\nPokémon hanya dengan satu Pokémon."
+    },
+    {
+      "index": 441,
+      "label": "msg_subquest_purpose_025_20",
+      "flags": 0,
+      "text": "Kalahkan tiap pemberi tugas di pertarungan\nPokémon hanya dengan satu Pokémon."
+    },
+    {
+      "index": 442,
+      "label": "msg_subquest_purpose_026_10",
+      "flags": 0,
+      "text": "Bicara dengan pemberi tugas untuk\nmendapatkan sekantong {VAR:FF00:0005}Tasty Trash{VAR:FF00:0000}."
+    },
+    {
+      "index": 443,
+      "label": "msg_subquest_purpose_026_20",
+      "flags": 0,
+      "text": "Bawa Trubbish ke tempat pembuangan\nsampah."
+    },
+    {
+      "index": 444,
+      "label": "msg_subquest_purpose_027_10",
+      "flags": 0,
+      "text": "Usir Garbodor yang sedang mengincar\nDelibird."
+    },
+    {
+      "index": 445,
+      "label": "msg_subquest_purpose_028_05",
+      "flags": 0,
+      "text": "Pergi ke atap gedung apartemen dan\nselidiki kejadian aneh di sana."
+    },
+    {
+      "index": 446,
+      "label": "msg_subquest_purpose_028_10",
+      "flags": 0,
+      "text": "Cari tahu ulah Dedenne yang mencurigakan."
+    },
+    {
+      "index": 447,
+      "label": "msg_subquest_purpose_028_20",
+      "flags": 0,
+      "text": "Kejar Dedenne yang kabur."
+    },
+    {
+      "index": 448,
+      "label": "msg_subquest_purpose_029_10",
+      "flags": 0,
+      "text": "Selesaikan kelima perkelahian yang terjadi\ndi sekitar Coulant Waterway."
+    },
+    {
+      "index": 449,
+      "label": "msg_subquest_purpose_030_10",
+      "flags": 0,
+      "text": "Beli {VAR:FF00:0005}Sail Fossil{VAR:FF00:0000} atau {VAR:FF00:0005}Jaw Fossil{VAR:FF00:0000} di Stone\nEmporium di Vernal Avenue lalu berikan\nkepada pemberi tugas."
+    },
+    {
+      "index": 450,
+      "label": "msg_subquest_purpose_031_10",
+      "flags": 0,
+      "text": "Serang boneka Substitute dengan jurus {VAR:FF00:0005}Slash{VAR:FF00:0000}."
+    },
+    {
+      "index": 451,
+      "label": "msg_subquest_purpose_032_10",
+      "flags": 0,
+      "text": "Serang boneka Substitute dengan jurus\n{VAR:FF00:0005}Razor{VAR:FF00:0000} {VAR:FF00:0005}Leaf{VAR:FF00:0000}."
+    },
+    {
+      "index": 452,
+      "label": "msg_subquest_purpose_033_10",
+      "flags": 0,
+      "text": "Serang boneka Substitute dengan jurus\n{VAR:FF00:0005}Psycho{VAR:FF00:0000} {VAR:FF00:0005}Cut{VAR:FF00:0000}."
+    },
+    {
+      "index": 453,
+      "label": "msg_subquest_purpose_034_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 454,
+      "label": "msg_subquest_purpose_035_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 455,
+      "label": "msg_subquest_purpose_036_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 456,
+      "label": "msg_subquest_purpose_037_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 457,
+      "label": "msg_subquest_purpose_038_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 458,
+      "label": "msg_subquest_purpose_039_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}Pokémon tipe Flying{VAR:FF00:0000}."
+    },
+    {
+      "index": 459,
+      "label": "msg_subquest_purpose_040_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 460,
+      "label": "msg_subquest_purpose_041_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 461,
+      "label": "msg_subquest_purpose_042_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 462,
+      "label": "msg_subquest_purpose_043_10",
+      "flags": 0,
+      "text": "Cari Galarian Stunfisk yang menyamar jadi\nPoké Ball di Wild Zone 11."
+    },
+    {
+      "index": 463,
+      "label": "msg_subquest_purpose_043_20",
+      "flags": 4,
+      "text": "Terima Galarian Stunfisk dari pemberi\ntugas."
+    },
+    {
+      "index": 464,
+      "label": "msg_subquest_purpose_044_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Inkay{VAR:FF00:0000} ke timmu lalu tunjukkan\nkepada pemberi tugas."
+    },
+    {
+      "index": 465,
+      "label": "msg_subquest_purpose_045_10",
+      "flags": 0,
+      "text": "Serang besi tua dengan jurus\n{VAR:FF00:0005}Sludge{VAR:FF00:0000} {VAR:FF00:0005}Bomb{VAR:FF00:0000}."
+    },
+    {
+      "index": 466,
+      "label": "msg_subquest_purpose_046_10",
+      "flags": 0,
+      "text": "Bicara dengan pemberi tugas dan jadilah\npenumpang pertamanya."
+    },
+    {
+      "index": 467,
+      "label": "msg_subquest_purpose_046_20",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 468,
+      "label": "msg_subquest_purpose_047_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 469,
+      "label": "msg_subquest_purpose_048_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 470,
+      "label": "msg_subquest_purpose_049_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 471,
+      "label": "msg_subquest_purpose_050_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 472,
+      "label": "msg_subquest_purpose_051_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}minuman{VAR:FF00:0000} kepada pemberi tugas."
+    },
+    {
+      "index": 473,
+      "label": "msg_subquest_purpose_052_10",
+      "flags": 0,
+      "text": "Daya Holovator sedang lemah. Serang dengan\n{VAR:FF00:0005}jurus yang ekstra menyengat{VAR:FF00:0000}."
+    },
+    {
+      "index": 474,
+      "label": "msg_subquest_purpose_053_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 475,
+      "label": "msg_subquest_purpose_054_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 476,
+      "label": "msg_subquest_purpose_055_10",
+      "flags": 0,
+      "text": "Usir Pokémon yang menggali sarang di\ndepan Holovator."
+    },
+    {
+      "index": 477,
+      "label": "msg_subquest_purpose_056_10",
+      "flags": 0,
+      "text": "Usir Alpha Watchog."
+    },
+    {
+      "index": 478,
+      "label": "msg_subquest_purpose_057_10",
+      "flags": 0,
+      "text": "Usir dua Pokémon yang sedang berebut\nwilayah di depan Holovator."
+    },
+    {
+      "index": 479,
+      "label": "msg_subquest_purpose_058_10",
+      "flags": 0,
+      "text": "Usir empat Beldum yang mengerumuni\nHolovator."
+    },
+    {
+      "index": 480,
+      "label": "msg_subquest_purpose_059_10",
+      "flags": 0,
+      "text": "Serang Holovator yang rusak dengan\n{VAR:FF00:0005}jurus fisik tipe Fighting{VAR:FF00:0000}."
+    },
+    {
+      "index": 481,
+      "label": "msg_subquest_purpose_060_10",
+      "flags": 0,
+      "text": "Temui pemberi tugas di saluran pembuangan."
+    },
+    {
+      "index": 482,
+      "label": "msg_subquest_purpose_060_20",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 483,
+      "label": "msg_subquest_purpose_061_10",
+      "flags": 0,
+      "text": "Kalahkan semua anggota Furfrou League\nElite Four di pertarungan Pokémon dengan\n{VAR:FF00:0005}hanya{VAR:FF00:0000} memakai {VAR:FF00:0005}Furfrou{VAR:FF00:0000}."
+    },
+    {
+      "index": 484,
+      "label": "msg_subquest_purpose_061_20",
+      "flags": 0,
+      "text": "Kalahkan Furfrou League Champion dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 485,
+      "label": "msg_subquest_purpose_062_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 486,
+      "label": "msg_subquest_purpose_063_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 487,
+      "label": "msg_subquest_purpose_064_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 488,
+      "label": "msg_subquest_purpose_065_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 489,
+      "label": "msg_subquest_purpose_066_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}Pokémon tipe Ghost{VAR:FF00:0000}."
+    },
+    {
+      "index": 490,
+      "label": "msg_subquest_purpose_067_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 491,
+      "label": "msg_subquest_purpose_068_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}seekor Pupitar{VAR:FF00:0000}."
+    },
+    {
+      "index": 492,
+      "label": "msg_subquest_purpose_069_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 493,
+      "label": "msg_subquest_purpose_070_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 494,
+      "label": "msg_subquest_purpose_071_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}seekor Pikachu{VAR:FF00:0000}."
+    },
+    {
+      "index": 495,
+      "label": "msg_subquest_purpose_072_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}seekor Raichu{VAR:FF00:0000}."
+    },
+    {
+      "index": 496,
+      "label": "msg_subquest_purpose_072_20",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Raichu{VAR:FF00:0000} dengan Raichu milik\npemberi tugas."
+    },
+    {
+      "index": 497,
+      "label": "msg_subquest_purpose_073_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 498,
+      "label": "msg_subquest_purpose_074_10",
+      "flags": 0,
+      "text": "Temukan Shiny Mareep di Wild Zone 1."
+    },
+    {
+      "index": 499,
+      "label": "msg_subquest_purpose_075_10",
+      "flags": 0,
+      "text": "Serang benang yang membungkus pemberi\ntugas dengan {VAR:FF00:0005}jurus berdaya tinggi{VAR:FF00:0000}."
+    },
+    {
+      "index": 500,
+      "label": "msg_subquest_purpose_076_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Shuppet{VAR:FF00:0000} kepada pemberi tugas."
+    },
+    {
+      "index": 501,
+      "label": "msg_subquest_purpose_076_20",
+      "flags": 0,
+      "text": "Ikuti pemberi tugas."
+    },
+    {
+      "index": 502,
+      "label": "msg_subquest_purpose_077_10",
+      "flags": 0,
+      "text": "Ajari anak-anak tentang Mega Evolution."
+    },
+    {
+      "index": 503,
+      "label": "msg_subquest_purpose_078_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Carvanha{VAR:FF00:0000} ke timmu lalu bantu\nsyuting film."
+    },
+    {
+      "index": 504,
+      "label": "msg_subquest_purpose_079_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Trevenant{VAR:FF00:0000} ke timmu lalu bantu\nsyuting film di malam hari."
+    },
+    {
+      "index": 505,
+      "label": "msg_subquest_purpose_080_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Tyrantrum{VAR:FF00:0000} ke timmu lalu bantu\nsyuting film."
+    },
+    {
+      "index": 506,
+      "label": "msg_subquest_purpose_081_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan di\nRestaurant Le Nah."
+    },
+    {
+      "index": 507,
+      "label": "msg_subquest_purpose_082_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan di\nRestaurant Le Yeah."
+    },
+    {
+      "index": 508,
+      "label": "msg_subquest_purpose_083_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan di\nRestaurant Le Wow."
+    },
+    {
+      "index": 509,
+      "label": "msg_subquest_purpose_084_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan\nistimewa di Sushi High Roller."
+    },
+    {
+      "index": 510,
+      "label": "msg_subquest_purpose_085_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon sambil {VAR:FF00:0005}Mega Evolve Camerupt{VAR:FF00:0000}."
+    },
+    {
+      "index": 511,
+      "label": "msg_subquest_purpose_086_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon sambil {VAR:FF00:0005}Mega Evolve Sableye{VAR:FF00:0000}."
+    },
+    {
+      "index": 512,
+      "label": "msg_subquest_purpose_087_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon sambil {VAR:FF00:0005}Mega Evolve Medicham{VAR:FF00:0000}."
+    },
+    {
+      "index": 513,
+      "label": "msg_subquest_purpose_088_10",
+      "flags": 0,
+      "text": "Pergi ke aula acara Hotel Richissime."
+    },
+    {
+      "index": 514,
+      "label": "msg_subquest_purpose_088_20",
+      "flags": 0,
+      "text": "Menangkan semua babak Le Super-Tournoi de\nJacinthe O dan jadilah juaranya."
+    },
+    {
+      "index": 515,
+      "label": "msg_subquest_purpose_089_10",
+      "flags": 0,
+      "text": "Tunjukkan {VAR:FF00:0005}kelima wujud Flabébé{VAR:FF00:0000} kepada\npemberi tugas."
+    },
+    {
+      "index": 516,
+      "label": "msg_subquest_purpose_090_10",
+      "flags": 0,
+      "text": "Lawan kelima Floette sekaligus."
+    },
+    {
+      "index": 517,
+      "label": "msg_subquest_purpose_091_10",
+      "flags": 0,
+      "text": "Ikuti jejak lubang untuk menemukan pelaku\nyang merusak taman Rust Syndicate."
+    },
+    {
+      "index": 518,
+      "label": "msg_subquest_purpose_091_20",
+      "flags": 0,
+      "text": "Kembali ke kantor Rust Syndicate dan\nbicara dengan pemberi tugas."
+    },
+    {
+      "index": 519,
+      "label": "msg_subquest_purpose_092_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Pumpkaboo{VAR:FF00:0000} {VAR:FF00:0005}Jumbo Variety{VAR:FF00:0000}\nkepada pemberi tugas."
+    },
+    {
+      "index": 520,
+      "label": "msg_subquest_purpose_093_10",
+      "flags": 0,
+      "text": "Menangkan tanding ulang melawan Hawlucha."
+    },
+    {
+      "index": 521,
+      "label": "msg_subquest_purpose_094_10",
+      "flags": 0,
+      "text": "{VAR:FF00:0005}Telusuri kembali jejak pemberi tugas{VAR:FF00:0000}\nuntuk menemukan kunci yang hilang."
+    },
+    {
+      "index": 522,
+      "label": "msg_subquest_purpose_095_10",
+      "flags": 0,
+      "text": "Usir para Binacle yang mengerumuni\nperahu."
+    },
+    {
+      "index": 523,
+      "label": "msg_subquest_purpose_096_10",
+      "flags": 4,
+      "text": "Gunakan {VAR:FF00:0005}info dari pemberi tugas{VAR:FF00:0000} untuk\nmenemukan master yoga."
+    },
+    {
+      "index": 524,
+      "label": "msg_subquest_purpose_097_10",
+      "flags": 0,
+      "text": "Hentikan Whirlipede yang lepas kendali."
+    },
+    {
+      "index": 525,
+      "label": "msg_subquest_purpose_098_10",
+      "flags": 0,
+      "text": "Hancurkan semak berduri di dekat air\nmancur dengan {VAR:FF00:0005}jurus Pokémon{VAR:FF00:0000}."
+    },
+    {
+      "index": 526,
+      "label": "msg_subquest_purpose_099_10",
+      "flags": 0,
+      "text": "Ikuti Froslass untuk melihat ke mana ia\nmembawamu."
+    },
+    {
+      "index": 527,
+      "label": "msg_subquest_purpose_099_20",
+      "flags": 0,
+      "text": "Ikuti Froslass untuk melihat ke mana ia\nmembawamu."
+    },
+    {
+      "index": 528,
+      "label": "msg_subquest_purpose_099_30",
+      "flags": 0,
+      "text": "Ikuti Froslass untuk melihat ke mana ia\nmembawamu."
+    },
+    {
+      "index": 529,
+      "label": "msg_subquest_purpose_100_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Starmie{VAR:FF00:0000} ke timmu lalu temui\npemberi tugas di malam hari."
+    },
+    {
+      "index": 530,
+      "label": "msg_subquest_purpose_101_10",
+      "flags": 0,
+      "text": "Cari {VAR:FF00:0005}bulu Skarmory{VAR:FF00:0000} di Wild Zone 17."
+    },
+    {
+      "index": 531,
+      "label": "msg_subquest_purpose_102_10",
+      "flags": 0,
+      "text": "Berikan 20 Cheri Berry, 5 Tamato Berry,\ndan 5 Occa Berry kepada pemberi tugas."
+    },
+    {
+      "index": 532,
+      "label": "msg_subquest_purpose_103_10",
+      "flags": 0,
+      "text": "Kalahkan turis yang kasar itu dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 533,
+      "label": "msg_subquest_purpose_104_10",
+      "flags": 0,
+      "text": "Temukan semua 12 Spewpa yang tersesat\ndi museum."
+    },
+    {
+      "index": 534,
+      "label": "msg_subquest_purpose_104_20",
+      "flags": 0,
+      "text": "Terima Spewpa dari pemberi tugas."
+    },
+    {
+      "index": 535,
+      "label": "msg_subquest_purpose_105_10",
+      "flags": 0,
+      "text": "Serang Numel yang membeku dengan {VAR:FF00:0005}jurus{VAR:FF00:0000}\n{VAR:FF00:0005}tipe Fire yang ekstra panas{VAR:FF00:0000}."
+    },
+    {
+      "index": 536,
+      "label": "msg_subquest_purpose_106_10",
+      "flags": 0,
+      "text": "Kalahkan saudara laki-laki pemberi tugas\nhanya dengan {VAR:FF00:0005}seekor Aurorus{VAR:FF00:0000}."
+    },
+    {
+      "index": 537,
+      "label": "msg_subquest_purpose_107_10",
+      "flags": 0,
+      "text": "Tangkap Mawile yang katanya tidak bisa\nditangkap."
+    },
+    {
+      "index": 538,
+      "label": "msg_subquest_purpose_108_10",
+      "flags": 0,
+      "text": "Temukan tempat yang memenuhi {VAR:FF00:0005}syarat{VAR:FF00:0000}\n{VAR:FF00:0005}pemberi tugas.{VAR:FF00:0000}"
+    },
+    {
+      "index": 539,
+      "label": "msg_subquest_purpose_109_02",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 540,
+      "label": "msg_subquest_purpose_109_03",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 541,
+      "label": "msg_subquest_purpose_109_04",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 542,
+      "label": "msg_subquest_purpose_109_05",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 543,
+      "label": "msg_subquest_purpose_109_10",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 544,
+      "label": "msg_subquest_purpose_109_20",
+      "flags": 0,
+      "text": "Cari saudara perempuan pemberi tugas di\nsaluran pembuangan yang dimasuki Litwick."
+    },
+    {
+      "index": 545,
+      "label": "msg_subquest_purpose_110_10",
+      "flags": 4,
+      "text": "Gunakan jurus {VAR:FF00:0005}Water Gun{VAR:FF00:0000} untuk membilas\ntumpukan lumpur temuan pemberi tugas."
+    },
+    {
+      "index": 546,
+      "label": "msg_subquest_purpose_111_10",
+      "flags": 0,
+      "text": "Kalahkan Chespin."
+    },
+    {
+      "index": 547,
+      "label": "msg_subquest_purpose_111_20",
+      "flags": 0,
+      "text": "Terima Chespin."
+    },
+    {
+      "index": 548,
+      "label": "msg_subquest_purpose_112_10",
+      "flags": 0,
+      "text": "Bicara dengan ahli herbal di Café Classe\ndi Vernal Avenue."
+    },
+    {
+      "index": 549,
+      "label": "msg_subquest_purpose_112_20",
+      "flags": 0,
+      "text": "Cari {VAR:FF00:0005}Revitalizing Twig{VAR:FF00:0000} di Wild Zone 5."
+    },
+    {
+      "index": 550,
+      "label": "msg_subquest_purpose_112_30",
+      "flags": 0,
+      "text": "Beri Fennekin {VAR:FF00:0005}Revitalizing Twig{VAR:FF00:0000}."
+    },
+    {
+      "index": 551,
+      "label": "msg_subquest_purpose_112_40",
+      "flags": 0,
+      "text": "Terima Fennekin."
+    },
+    {
+      "index": 552,
+      "label": "msg_subquest_purpose_113_10",
+      "flags": 0,
+      "text": "Capai ujung lintasan perancah\ndalam 30 detik."
+    },
+    {
+      "index": 553,
+      "label": "msg_subquest_purpose_113_20",
+      "flags": 0,
+      "text": "Capai ujung lintasan perancah\ndalam 40 detik."
+    },
+    {
+      "index": 554,
+      "label": "msg_subquest_purpose_113_30",
+      "flags": 0,
+      "text": "Ikuti pemohon dan Froakie."
+    },
+    {
+      "index": 555,
+      "label": "msg_subquest_purpose_113_40",
+      "flags": 0,
+      "text": "Capai ujung lintasan perancah\ndalam 50 detik."
+    },
+    {
+      "index": 556,
+      "label": "msg_subquest_purpose_113_50",
+      "flags": 0,
+      "text": "Terima Froakie."
+    },
+    {
+      "index": 557,
+      "label": "msg_subquest_purpose_114_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 558,
+      "label": "msg_subquest_purpose_114_20",
+      "flags": 0,
+      "text": "Kalahkan Duo Pangoro."
+    },
+    {
+      "index": 559,
+      "label": "msg_subquest_purpose_115_10",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 560,
+      "label": "msg_subquest_purpose_115_20",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 561,
+      "label": "msg_subquest_purpose_115_25",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 562,
+      "label": "msg_subquest_purpose_115_30",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 563,
+      "label": "msg_subquest_purpose_115_40",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 564,
+      "label": "msg_subquest_purpose_116_10",
+      "flags": 0,
+      "text": "Tunjukkan {VAR:FF00:0005}Avalugg dengan{VAR:FF00:0000}\n{VAR:FF00:0005}klasifikasi ukuran XL{VAR:FF00:0000} kepada pemohon."
+    },
+    {
+      "index": 565,
+      "label": "msg_subquest_purpose_117_10",
+      "flags": 0,
+      "text": "Minta bantuan Gwynn untuk mencari\nGengar yang hilang."
+    },
+    {
+      "index": 566,
+      "label": "msg_subquest_purpose_117_20",
+      "flags": 0,
+      "text": "Cari Gengar yang hilang di Hotel\nRichissime."
+    },
+    {
+      "index": 567,
+      "label": "msg_subquest_purpose_117_30",
+      "flags": 0,
+      "text": "Cari Gengar yang hilang di jalur air\nVert Sector 9."
+    },
+    {
+      "index": 568,
+      "label": "msg_subquest_purpose_117_40",
+      "flags": 0,
+      "text": "Cari Gengar yang hilang di arkade\nbelanja Rouge Sector 2."
+    },
+    {
+      "index": 569,
+      "label": "msg_subquest_purpose_118_10",
+      "flags": 0,
+      "text": "Pergi ke Pokémon Research Lab dan cari\ntahu apa yang Mable inginkan."
+    },
+    {
+      "index": 570,
+      "label": "msg_subquest_purpose_118_20",
+      "flags": 0,
+      "text": "Pilih salah satu dari tiga Pokémon."
+    },
+    {
+      "index": 571,
+      "label": "msg_subquest_purpose_119_10",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 572,
+      "label": "msg_subquest_purpose_119_20",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 573,
+      "label": "msg_subquest_purpose_119_30",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 574,
+      "label": "msg_subquest_purpose_119_40",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 575,
+      "label": "msg_subquest_purpose_119_50",
+      "flags": 0,
+      "text": "Tangkap Diancie."
+    },
+    {
+      "index": 576,
+      "label": "msg_subquest_purpose_120_10",
+      "flags": 0,
+      "text": "Tangkap Mewtwo."
+    },
+    {
+      "index": 577,
+      "label": "msg_subquest_purpose_121_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 578,
+      "label": "msg_subquest_purpose_122_10",
+      "flags": 0,
+      "text": "Ambil mentega dari kios tukang roti di\nMagenta Sector 6."
+    },
+    {
+      "index": 579,
+      "label": "msg_subquest_purpose_122_20",
+      "flags": 0,
+      "text": "Bawa kembali mentega itu ke Ansha."
+    },
+    {
+      "index": 580,
+      "label": "msg_subquest_purpose_122_30",
+      "flags": 0,
+      "text": "Minta Ansha membuatkan donat untukmu."
+    },
+    {
+      "index": 581,
+      "label": "msg_subquest_purpose_122_40",
+      "flags": 0,
+      "text": "Temui Ansha di dekat Saison Canal!"
+    },
+    {
+      "index": 582,
+      "label": "msg_subquest_purpose_122_50",
+      "flags": 4,
+      "text": "Jelajahi ruang aneh ini untuk cari Ansha."
+    },
+    {
+      "index": 583,
+      "label": "msg_subquest_purpose_122_60",
+      "flags": 0,
+      "text": "Cepat hampiri Ansha."
+    },
+    {
+      "index": 584,
+      "label": "msg_subquest_purpose_123_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 585,
+      "label": "msg_subquest_purpose_124_10",
+      "flags": 0,
+      "text": "Bertarunglah melawan duo Raichu tangguh."
+    },
+    {
+      "index": 586,
+      "label": "msg_subquest_purpose_125_10",
+      "flags": 0,
+      "text": "Antarkan suratnya ke kepala sekolah\nAcadémie Étoile."
+    },
+    {
+      "index": 587,
+      "label": "msg_subquest_purpose_125_20",
+      "flags": 0,
+      "text": "Pergi ke Racine Construction untuk cari\ntahu lebih lanjut."
+    },
+    {
+      "index": 588,
+      "label": "msg_subquest_purpose_125_30",
+      "flags": 0,
+      "text": "Kalahkan Tarragon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 589,
+      "label": "msg_subquest_purpose_126_10",
+      "flags": 0,
+      "text": "Bawa satu Pokémon ke gerbang utara\nDormez Bien Cemetery pada malam hari.\nUcapkan mantra dan masuk ke pemakaman."
+    },
+    {
+      "index": 590,
+      "label": "msg_subquest_purpose_127_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 591,
+      "label": "msg_subquest_purpose_128_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 592,
+      "label": "msg_subquest_purpose_128_20",
+      "flags": 0,
+      "text": "Pilih salah satu dari tiga Meowth."
+    },
+    {
+      "index": 593,
+      "label": "msg_subquest_purpose_129_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Indeedee{VAR:FF00:0000} kepada peminta misi."
+    },
+    {
+      "index": 594,
+      "label": "msg_subquest_purpose_130_10",
+      "flags": 0,
+      "text": "Bicaralah dengan tetangga peminta misi."
+    },
+    {
+      "index": 595,
+      "label": "msg_subquest_purpose_130_20",
+      "flags": 0,
+      "text": "Sampaikan ke peminta misi apa yang kamu\ndengar dari tetangganya."
+    },
+    {
+      "index": 596,
+      "label": "msg_subquest_purpose_130_30",
+      "flags": 0,
+      "text": "Sampaikan ke tetangganya apa yang kamu\ndengar dari peminta misi."
+    },
+    {
+      "index": 597,
+      "label": "msg_subquest_purpose_130_40",
+      "flags": 0,
+      "text": "Sampaikan ke peminta misi apa yang kamu\ndengar dari tetangganya."
+    },
+    {
+      "index": 598,
+      "label": "msg_subquest_purpose_130_50",
+      "flags": 0,
+      "text": "Sampaikan ke tetangganya apa yang kamu\ndengar dari peminta misi."
+    },
+    {
+      "index": 599,
+      "label": "msg_subquest_purpose_130_60",
+      "flags": 0,
+      "text": "Sampaikan ke peminta misi apa yang kamu\ndengar dari tetangganya."
+    },
+    {
+      "index": 600,
+      "label": "msg_subquest_purpose_131_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Scovillain{VAR:FF00:0000} yang menguasai\n{VAR:FF00:0005}Spicy Extract{VAR:FF00:0000} ke timmu lalu lapor ke\npeminta misi."
+    },
+    {
+      "index": 601,
+      "label": "msg_subquest_purpose_131_20",
+      "flags": 4,
+      "text": "Gunakan Move {VAR:FF00:0005}Spicy Extract{VAR:FF00:0000} ke hidangan\ndi tiap meja untuk memuaskan semua\npelanggan restoran."
+    },
+    {
+      "index": 602,
+      "label": "msg_subquest_purpose_132_10",
+      "flags": 0,
+      "text": "Amati foto peminta misi baik-baik dan\ntemukan bangku yang ada di dalamnya."
+    },
+    {
+      "index": 603,
+      "label": "msg_subquest_purpose_132_20",
+      "flags": 0,
+      "text": "Amati foto peminta misi baik-baik dan\ncari posisi pas untuk meniru sudut foto\nyang sama persis."
+    },
+    {
+      "index": 604,
+      "label": "msg_subquest_purpose_133_10",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Porygon{VAR:FF00:0000} dengan Porygon milik\npeminta misi."
+    },
+    {
+      "index": 605,
+      "label": "msg_subquest_purpose_134_10",
+      "flags": 0,
+      "text": "Beri donat ke Gulpin di Hotel Z agar ia\nmerasa puas."
+    },
+    {
+      "index": 606,
+      "label": "msg_subquest_purpose_135_10",
+      "flags": 0,
+      "text": "Tangkap Pokémon yang muncul di tutup\nlubang utilitas di Rouge District lalu\ntunjukkan ke peminta misi."
+    },
+    {
+      "index": 607,
+      "label": "msg_subquest_purpose_136_10",
+      "flags": 0,
+      "text": "Tentukan nama untuk jalan tersebut."
+    },
+    {
+      "index": 608,
+      "label": "msg_subquest_purpose_137_10",
+      "flags": 0,
+      "text": "Masukkan Pokémon ke timmu sesuai semua\nsyarat yang diminta peminta misi."
+    },
+    {
+      "index": 609,
+      "label": "msg_subquest_purpose_138_10",
+      "flags": 0,
+      "text": "Masukkan Pokémon ke timmu sesuai semua\nsyarat yang diminta peminta misi."
+    },
+    {
+      "index": 610,
+      "label": "msg_subquest_purpose_139_10",
+      "flags": 0,
+      "text": "Masukkan Pokémon ke timmu sesuai semua\nsyarat yang diminta peminta misi."
+    },
+    {
+      "index": 611,
+      "label": "msg_subquest_purpose_140_10",
+      "flags": 0,
+      "text": "Temukan kata sandi Taunie/Urbain di kamar 201."
+    },
+    {
+      "index": 612,
+      "label": "msg_subquest_purpose_140_20",
+      "flags": 0,
+      "text": "Bertarunglah melawan {VAR:018B:0001}."
+    },
+    {
+      "index": 613,
+      "label": "msg_subquest_purpose_140_30",
+      "flags": 0,
+      "text": "Bicaralah dengan {VAR:018B:0001} di atap Hotel Z."
+    },
+    {
+      "index": 614,
+      "label": "msg_subquest_purpose_141_10",
+      "flags": 0,
+      "text": "Bertarung melawan Lida."
+    },
+    {
+      "index": 615,
+      "label": "msg_subquest_purpose_142_10",
+      "flags": 0,
+      "text": "Bertarung melawan Naveen."
+    },
+    {
+      "index": 616,
+      "label": "msg_subquest_purpose_143_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate."
+    },
+    {
+      "index": 617,
+      "label": "msg_subquest_purpose_143_20",
+      "flags": 0,
+      "text": "Selesaikan tugas hyperspace untuk meraih\npoin survei bagi sistem special scan."
+    },
+    {
+      "index": 618,
+      "label": "msg_subquest_purpose_143_30",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate."
+    },
+    {
+      "index": 619,
+      "label": "msg_subquest_purpose_143_40",
+      "flags": 0,
+      "text": "Bicara dengan Philippe untuk melakukan\nspecial scan."
+    },
+    {
+      "index": 620,
+      "label": "msg_subquest_purpose_144_10",
+      "flags": 0,
+      "text": "Kalahkan Korrina dalam pertarungan Pokémon\nhanya dengan {VAR:FF00:0005}satu Lucario saja{VAR:FF00:0000}."
+    },
+    {
+      "index": 621,
+      "label": "msg_subquest_purpose_145_10",
+      "flags": 0,
+      "text": "Temukan orang yang sesuai dengan ciri-ciri\nyang diberikan peminta misi."
+    },
+    {
+      "index": 622,
+      "label": "msg_subquest_purpose_146_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Mimikyu{VAR:FF00:0000} kepada Vinnie."
+    },
+    {
+      "index": 623,
+      "label": "msg_subquest_purpose_147_10",
+      "flags": 0,
+      "text": "Coba tantangan Defenseless Dodger."
+    },
+    {
+      "index": 624,
+      "label": "msg_subquest_purpose_148_10",
+      "flags": 0,
+      "text": "Pergi bicara dengan kepala barista di\nNouveau Café Truck No. 3."
+    },
+    {
+      "index": 625,
+      "label": "msg_subquest_purpose_148_20",
+      "flags": 0,
+      "text": "Tunggu mantan barista itu di depan\nLysandre Café."
+    },
+    {
+      "index": 626,
+      "label": "msg_subquest_purpose_149_10",
+      "flags": 4,
+      "text": "Gunakan Move Pokémon {VAR:FF00:0005}Octolock{VAR:FF00:0000} kepada\npeminta misi."
+    },
+    {
+      "index": 627,
+      "label": "msg_subquest_purpose_150_10",
+      "flags": 4,
+      "text": "Gunakan Move {VAR:FF00:0005}Hypnosis{VAR:FF00:0000} pada Flamigo\nyang dibawa pelanggan Noda."
+    },
+    {
+      "index": 628,
+      "label": "msg_subquest_purpose_150_20",
+      "flags": 4,
+      "text": "Gunakan Move {VAR:FF00:0005}Dream Eater{VAR:FF00:0000} pada Flamigo\nyang dibawa pelanggan Noda."
+    },
+    {
+      "index": 629,
+      "label": "msg_subquest_purpose_151_10",
+      "flags": 0,
+      "text": "Tunjukkan {VAR:FF00:0005}Seviper{VAR:FF00:0000} ke peminta misi."
+    },
+    {
+      "index": 630,
+      "label": "msg_subquest_purpose_152_10",
+      "flags": 0,
+      "text": "Bicara dengan peminta agar Mime Jr.\nberangkat menjalankan tugas besarnya."
+    },
+    {
+      "index": 631,
+      "label": "msg_subquest_purpose_152_20",
+      "flags": 0,
+      "text": "Ikuti Mime Jr. menuju kotak pos—\ntapi jangan sampai ketahuan!"
+    },
+    {
+      "index": 632,
+      "label": "msg_subquest_purpose_152_30",
+      "flags": 0,
+      "text": "Ikuti Mime Jr. sampai ke kotak pos\ntanpa kehilangan jejaknya."
+    },
+    {
+      "index": 633,
+      "label": "msg_subquest_purpose_153_10",
+      "flags": 0,
+      "text": "Kejar Pokémon yang kamu lihat di atas\natap."
+    },
+    {
+      "index": 634,
+      "label": "msg_subquest_purpose_154_10",
+      "flags": 0,
+      "text": "Tunjukkan {VAR:FF00:0005}Gholdengo{VAR:FF00:0000} kepada peminta."
+    },
+    {
+      "index": 635,
+      "label": "msg_subquest_purpose_155_10",
+      "flags": 0,
+      "text": "Jaga kios selagi peminta pergi."
+    },
+    {
+      "index": 636,
+      "label": "msg_subquest_purpose_156_10",
+      "flags": 0,
+      "text": "Ajak Fidough jalan-jalan menyusuri\nrute biasanya."
+    },
+    {
+      "index": 637,
+      "label": "msg_subquest_purpose_156_20",
+      "flags": 0,
+      "text": "Ajak Fidough jalan-jalan menyusuri\nrute biasanya."
+    },
+    {
+      "index": 638,
+      "label": "msg_subquest_purpose_156_30",
+      "flags": 0,
+      "text": "Ajak Fidough jalan-jalan menyusuri\nrute biasanya."
+    },
+    {
+      "index": 639,
+      "label": "msg_subquest_purpose_156_40",
+      "flags": 0,
+      "text": "Ajak Fidough jalan-jalan menyusuri\nrute biasanya."
+    },
+    {
+      "index": 640,
+      "label": "msg_subquest_purpose_156_50",
+      "flags": 0,
+      "text": "Kembali ke peminta bersama Fidough."
+    },
+    {
+      "index": 641,
+      "label": "msg_subquest_purpose_157_10",
+      "flags": 0,
+      "text": "Cek apa yang terjadi di Wild Zone 8."
+    },
+    {
+      "index": 642,
+      "label": "msg_subquest_purpose_158_10",
+      "flags": 0,
+      "text": "Pergi ke tempat Pokémon tersangkut di\ndalam pipa."
+    },
+    {
+      "index": 643,
+      "label": "msg_subquest_purpose_158_20",
+      "flags": 0,
+      "text": "Coba bebaskan Dondozo dengan memakai\njurus Pokémon padanya."
+    },
+    {
+      "index": 644,
+      "label": "msg_subquest_purpose_159_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Foongus{VAR:FF00:0000} kepada peminta."
+    },
+    {
+      "index": 645,
+      "label": "msg_subquest_purpose_160_10",
+      "flags": 0,
+      "text": "Bicara dengan peminta untuk mulai\nmencari camilan yang hilang itu."
+    },
+    {
+      "index": 646,
+      "label": "msg_subquest_purpose_160_20",
+      "flags": 0,
+      "text": "Kejar Nickit yang lari masuk ke\narkade perbelanjaan."
+    },
+    {
+      "index": 647,
+      "label": "msg_subquest_purpose_160_30",
+      "flags": 0,
+      "text": "Kejar Nickit yang lari masuk ke\narkade perbelanjaan."
+    },
+    {
+      "index": 648,
+      "label": "msg_subquest_purpose_160_40",
+      "flags": 0,
+      "text": "Tangkap Nickit!"
+    },
+    {
+      "index": 649,
+      "label": "msg_subquest_purpose_161_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin DYN4MO dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 650,
+      "label": "msg_subquest_purpose_162_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin Fist of Justice\ndalam pertarungan Pokémon."
+    },
+    {
+      "index": 651,
+      "label": "msg_subquest_purpose_163_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin Rust Syndicate\ndalam pertarungan Pokémon."
+    },
+    {
+      "index": 652,
+      "label": "msg_subquest_purpose_164_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin SBC dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 653,
+      "label": "msg_subquest_purpose_165_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin Team Flare\nNouveau dalam pertarungan Pokémon."
+    },
+    {
+      "index": 654,
+      "label": "msg_subquest_purpose_166_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin DYN4MO dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 655,
+      "label": "msg_subquest_purpose_167_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin Fist of Justice\ndalam pertarungan Pokémon."
+    },
+    {
+      "index": 656,
+      "label": "msg_subquest_purpose_168_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin Rust Syndicate\ndalam pertarungan Pokémon."
+    },
+    {
+      "index": 657,
+      "label": "msg_subquest_purpose_169_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin SBC dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 658,
+      "label": "msg_subquest_purpose_170_10",
+      "flags": 0,
+      "text": "Kalahkan para pemimpin Team Flare\nNouveau dalam pertarungan Pokémon."
+    },
+    {
+      "index": 659,
+      "label": "msg_subquest_purpose_171_10",
+      "flags": 0,
+      "text": "Ikuti duel setelah mengatur timmu agar\nhanya berisi {VAR:FF00:0005}satu Sawk{VAR:FF00:0000} atau {VAR:FF00:0005}satu Throh{VAR:FF00:0000}."
+    },
+    {
+      "index": 660,
+      "label": "msg_subquest_purpose_172_10",
+      "flags": 4,
+      "text": "Terima Auspicious Armor atau Malicious\nArmor."
+    },
+    {
+      "index": 661,
+      "label": "msg_subquest_purpose_172_20",
+      "flags": 0,
+      "text": "Lawan peminta dengan hanya menggunakan\n{VAR:FF00:0005}satu{VAR:FF00:0000} {VAR:FF00:0005}Armarouge{VAR:FF00:0000}."
+    },
+    {
+      "index": 662,
+      "label": "msg_subquest_purpose_172_120",
+      "flags": 0,
+      "text": "Lawan peminta dengan hanya menggunakan\n{VAR:FF00:0005}satu{VAR:FF00:0000} {VAR:FF00:0005}Ceruledge{VAR:FF00:0000}."
+    },
+    {
+      "index": 663,
+      "label": "msg_subquest_purpose_173_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Feebas{VAR:FF00:0000} kepada peminta."
+    },
+    {
+      "index": 664,
+      "label": "msg_subquest_purpose_174_10",
+      "flags": 0,
+      "text": "Minta Asami di Boutique Couture melihat\nDirty Scarf itu."
+    },
+    {
+      "index": 665,
+      "label": "msg_subquest_purpose_174_20",
+      "flags": 0,
+      "text": "Cari orang yang dicari Corvisquire di\nAcadémie Étoile."
+    },
+    {
+      "index": 666,
+      "label": "msg_subquest_purpose_174_30",
+      "flags": 0,
+      "text": "Lawan Pokémon milik Destin."
+    },
+    {
+      "index": 667,
+      "label": "msg_subquest_purpose_175_10",
+      "flags": 0,
+      "text": "Bicara dengan para Trainer di Wild Zone 10."
+    },
+    {
+      "index": 668,
+      "label": "msg_subquest_purpose_175_20",
+      "flags": 0,
+      "text": "Kembali ke peminta."
+    },
+    {
+      "index": 669,
+      "label": "msg_subquest_purpose_176_10",
+      "flags": 0,
+      "text": "Pergi ke gang belakang Rouge Sector 7\ndi malam hari dengan hanya {VAR:FF00:0005}satu Farfetch’d{VAR:FF00:0000}\nyang memegang {VAR:FF00:0005}Leek{VAR:FF00:0000} di timmu."
+    },
+    {
+      "index": 670,
+      "label": "msg_subquest_purpose_177_10",
+      "flags": 4,
+      "text": "Masuk ke saluran air lewat pintu di\narea Saison Canalside."
+    },
+    {
+      "index": 671,
+      "label": "msg_subquest_purpose_177_20",
+      "flags": 0,
+      "text": "Periksa apakah ada orang yang\nterjebak di dalam Cofagrigus."
+    },
+    {
+      "index": 672,
+      "label": "msg_subquest_purpose_178_10",
+      "flags": 0,
+      "text": "Serang Wigglytuff dengan {VAR:FF00:0005}Bubble Beam{VAR:FF00:0000}\nsaat bertarung melawan peminta."
+    },
+    {
+      "index": 673,
+      "label": "msg_subquest_purpose_179_10",
+      "flags": 0,
+      "text": "Kalahkan Palossand milik peminta dalam\n30 detik atau kurang."
+    },
+    {
+      "index": 674,
+      "label": "msg_subquest_purpose_180_10",
+      "flags": 0,
+      "text": "Bicara dengan peminta untuk ikut serta\ndalam skenario latihan."
+    },
+    {
+      "index": 675,
+      "label": "msg_subquest_purpose_180_20",
+      "flags": 0,
+      "text": "Curi pakaian kuno Sinnoh dari lantai\ndua museum."
+    },
+    {
+      "index": 676,
+      "label": "msg_subquest_purpose_180_30",
+      "flags": 0,
+      "text": "Curi pakaian kuno Sinnoh dari lantai\ndua museum."
+    },
+    {
+      "index": 677,
+      "label": "msg_subquest_purpose_180_40",
+      "flags": 0,
+      "text": "Curi pakaian kuno Sinnoh dari lantai\ndua museum."
+    },
+    {
+      "index": 678,
+      "label": "msg_subquest_purpose_181_10",
+      "flags": 0,
+      "text": "Hentikan Duel Rogue Mega antara para\nMega Crabominable."
+    },
+    {
+      "index": 679,
+      "label": "msg_subquest_purpose_182_10",
+      "flags": 0,
+      "text": "Cari Rosebud di Wild Zone 6."
+    },
+    {
+      "index": 680,
+      "label": "msg_subquest_purpose_183_10",
+      "flags": 4,
+      "text": "Jawab pertanyaan pertama."
+    },
+    {
+      "index": 681,
+      "label": "msg_subquest_purpose_183_20",
+      "flags": 4,
+      "text": "Jawab pertanyaan kedua."
+    },
+    {
+      "index": 682,
+      "label": "msg_subquest_purpose_183_30",
+      "flags": 4,
+      "text": "Jawab pertanyaan ketiga."
+    },
+    {
+      "index": 683,
+      "label": "msg_subquest_purpose_184_10",
+      "flags": 0,
+      "text": "Tantang Squawkabilly bertarung di atas\natap."
+    },
+    {
+      "index": 684,
+      "label": "msg_subquest_purpose_185_10",
+      "flags": 0,
+      "text": "Tunjukkan {VAR:FF00:0005}ketiga bentuk{VAR:FF00:0000} {VAR:FF00:0005}Tatsugiri{VAR:FF00:0000}\nkepada peminta."
+    },
+    {
+      "index": 685,
+      "label": "msg_subquest_purpose_186_10",
+      "flags": 0,
+      "text": "Habiskan secangkir kopi {SYM:E300}1.000.000, jika\nkamu siap membayar harga selangit."
+    },
+    {
+      "index": 686,
+      "label": "msg_539379aad79a8f4182fa09652e9e927e",
+      "flags": 0,
+      "text": "{VAR:BDFF:02AE}"
+    },
+    {
+      "index": 687,
+      "label": "msg_subquest_purpose_188_10",
+      "flags": 0,
+      "text": "Bantu kencan pertama peminta sukses."
+    },
+    {
+      "index": 688,
+      "label": "msg_subquest_purpose_189_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 689,
+      "label": "msg_subquest_purpose_190_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 690,
+      "label": "msg_subquest_purpose_191_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 691,
+      "label": "msg_subquest_purpose_192_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 692,
+      "label": "msg_subquest_purpose_193_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 693,
+      "label": "msg_subquest_purpose_194_10",
+      "flags": 0,
+      "text": "Selesaikan ketiga ujian."
+    },
+    {
+      "index": 694,
+      "label": "msg_subquest_purpose_195_10",
+      "flags": 0,
+      "text": "Bicara dengan peminta untuk mulai\nbertarung melawan Morpeko miliknya."
+    },
+    {
+      "index": 695,
+      "label": "msg_subquest_purpose_196_10",
+      "flags": 0,
+      "text": "Kumpulkan {VAR:FF00:0005}keempat Drive{VAR:FF00:0000}, lalu tunjukkan\nkepada peminta."
+    },
+    {
+      "index": 696,
+      "label": "msg_subquest_purpose_196_20",
+      "flags": 0,
+      "text": "Ikuti fitur pemandu peta menuju lokasi\nyang ditunjukkan."
+    },
+    {
+      "index": 697,
+      "label": "msg_subquest_purpose_196_30",
+      "flags": 4,
+      "text": "Masuki distorsi hyperspace di titik\nyang ditentukan dan lakukan survei."
+    },
+    {
+      "index": 698,
+      "label": "msg_subquest_purpose_197_10",
+      "flags": 0,
+      "text": "“Saat ujung bayangan terbesar menembus\npusat lingkaran merah dan putih... mereka\nyang berani menghunjamkan tinjunya ke\nbumi mungkin akan menemukan...” Apa artinya?"
+    },
+    {
+      "index": 699,
+      "label": "msg_subquest_purpose_198_10",
+      "flags": 0,
+      "text": "Lawan kakak-beradik misterius yang\nkamu temui di hyperspace."
+    },
+    {
+      "index": 700,
+      "label": "msg_subquest_purpose_199_10",
+      "flags": 0,
+      "text": "Berikan 999 Mega Shard kepada Jett."
+    },
+    {
+      "index": 701,
+      "label": "msg_subquest_purpose_199_20",
+      "flags": 0,
+      "text": "Terima Magearna dari Jett."
+    },
+    {
+      "index": 702,
+      "label": "msg_subquest_purpose_200_10",
+      "flags": 0,
+      "text": "Tangkap Meltan yang muncul di bank."
+    },
+    {
+      "index": 703,
+      "label": "msg_subquest_purpose_200_20",
+      "flags": 4,
+      "text": "Selidiki distorsi hyperspace yang\nmuncul di dinding bank."
+    },
+    {
+      "index": 704,
+      "label": "msg_subquest_purpose_200_30",
+      "flags": 0,
+      "text": "Bicara dengan gadis di hyperspace."
+    },
+    {
+      "index": 705,
+      "label": "msg_subquest_purpose_200_40",
+      "flags": 4,
+      "text": "Kabur dari Hyperspace Lumiose."
+    },
+    {
+      "index": 706,
+      "label": "msg_subquest_purpose_201_10",
+      "flags": 0,
+      "text": "Bicara dengan Mable dan hadapi\nVolcanion yang terlepas."
+    },
+    {
+      "index": 707,
+      "label": "msg_subquest_purpose_202_10",
+      "flags": 0,
+      "text": "Periksa distorsi hyperspace mengkhawatirkan\nyang dideteksi Corbeau."
+    },
+    {
+      "index": 708,
+      "label": "msg_subquest_purpose_202_20",
+      "flags": 0,
+      "text": "Hoopa sudah tenang berkat Prison Bottle.\nCoba periksa keadaannya."
+    },
+    {
+      "index": 709,
+      "label": "msg_subquest_purpose_203_10",
+      "flags": 0,
+      "text": "Temui Emma di depan stasiun Gare de\nLumiose."
+    },
+    {
+      "index": 710,
+      "label": "msg_subquest_purpose_203_20",
+      "flags": 0,
+      "text": "Bicara dengan Emma untuk masuk ke\ndistorsi hyperspace di layar TV besar."
+    }
+  ]
+}

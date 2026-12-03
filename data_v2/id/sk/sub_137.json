@@ -1,0 +1,361 @@
+{
+  "category": "sk",
+  "stem": "sub_137",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_137.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_137_01_talk_01",
+      "flags": 0,
+      "text": "Kamu... Tunggu dulu—bukankah kamu Trainer\nyang bernama {VAR:0100:0000}? Dari Team MZ?{VAR:0114:01B5}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_137_01_select_01",
+      "flags": 0,
+      "text": "Ya, tebakanmu tepat"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_137_01_select_02",
+      "flags": 0,
+      "text": "Banyak yang mengira begitu, tapi bukan"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_137_01_talk_02",
+      "flags": 4,
+      "text": "Sudah kuduga aku mengenalimu.{VAR:0114:01B5}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_137_01_talk_03",
+      "flags": 4,
+      "text": "Oh, tak usah malu-malu. Aku sangat paham\nbeban ketenaran. Rahasiamu aman bersamaku.{VAR:0114:01B5}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_137_01_talk_04",
+      "flags": 4,
+      "text": "Bolehkah aku merepotkan Trainer terkenal\nsepertimu dengan permintaan kecil?{VAR:0114:01B5}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_137_01_talk_05",
+      "flags": 4,
+      "text": "Aku ini seorang sastrawan—penulis novel hebat.\nWalau bakatku jarang dihargai khalayak ramai...{VAR:BE01}\nTapi aku baru dapat ide untuk naskah baruku!{VAR:0114:01B5}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_137_01_talk_06",
+      "flags": 0,
+      "text": "Satu-satunya yang kurang adalah jajaran tokohnya.\nTrainer kondang sepertimu bisa melengkapi peran{VAR:BE00}\ndan memberiku inspirasi yang kucari selama ini.{VAR:0114:01B5}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_137_01_talk_07",
+      "flags": 4,
+      "text": "Aku sudah punya gambaran Pokémon yang kubutuhkan.\nBisakah kamu mengumpulkannya untukku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_137_01_talk_08",
+      "flags": 0,
+      "text": "Pertama, kita butuh Pokémon tipe Ground.\nLalu, Pokémon yang menguasai Flamethrower.{VAR:BE00}\nTerakhir, Pokémon yang membawa Mega Stone!{VAR:0114:01B5}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_137_01_talk_09",
+      "flags": 4,
+      "text": "Aku harus melihat ketiganya! Pasti inspirasiku\nakan langsung mengalir deras.{VAR:BE01}\nBawa ketiganya di party-mu dan tunjukkan padaku,\nya? Aku bisa mengulang daftarnya kapan saja.{VAR:0114:01B5}"
+    },
+    {
+      "index": 11,
+      "label": "msg_6c3085346aa0d72741f63996592590f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_137_10_talk_01",
+      "flags": 0,
+      "text": "Sudahkah kamu membawakan tiga Pokémon\nyang kubutuhkan untuk kisahku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_137_10_select_01",
+      "flags": 4,
+      "text": "Sudah kubawa"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_137_10_select_02",
+      "flags": 0,
+      "text": "Sebutkan lagi daftarnya"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_137_10_select_05",
+      "flags": 0,
+      "text": "Belum lengkap..."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_137_10_talk_02",
+      "flags": 0,
+      "text": "Inilah tiga Pokémon yang perlu kulihat.{VAR:0114:01B5}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_137_10_talk_18",
+      "flags": 0,
+      "text": "Pertama, Pokémon tipe Ground.{VAR:0114:01B5}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_137_10_talk_19",
+      "flags": 0,
+      "text": "Kedua, Pokémon yang menguasai Flamethrower.{VAR:0114:01B5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_137_10_talk_27",
+      "flags": 4,
+      "text": "Dan terakhir, Pokémon yang membawa Mega Stone.{VAR:0114:01B5}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_137_10_talk_03",
+      "flags": 4,
+      "text": "Aku harus melihat ketiganya untuk menulis\nnovel hebatku.{VAR:BE01}\nBisa masukkan Pokémon yang kubutuhkan ke\nparty kamu lalu tunjukkan padaku? Aku bisa\nmengulang daftarnya kapan saja.{VAR:0114:01B5}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_137_10_talk_04",
+      "flags": 0,
+      "text": "Kamu bahkan belum bawa tiga Pokémon! Mana bisa\naku menulis cerita tanpa melihat ketiganya.{VAR:BE00}\nKamu kira aku mengarang semua ini begitu saja?{VAR:0114:01B5}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_137_10_talk_20",
+      "flags": 4,
+      "text": "Setidaknya jumlah Pokémon-mu sudah cukup.\nTapi apakah mereka memenuhi syaratku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_137_10_talk_21",
+      "flags": 0,
+      "text": "Mari mulai dari awal. Mana Pokémon tipe\nGround milikmu?{VAR:0114:01B5}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_137_10_select_10",
+      "flags": 0,
+      "text": "{VAR:0102:0002}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_137_10_select_11",
+      "flags": 0,
+      "text": "{VAR:0102:0003}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_137_10_select_12",
+      "flags": 0,
+      "text": "{VAR:0102:0004}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_137_10_select_13",
+      "flags": 0,
+      "text": "{VAR:0102:0005}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_137_10_select_14",
+      "flags": 0,
+      "text": "{VAR:0102:0006}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_137_10_select_15",
+      "flags": 0,
+      "text": "{VAR:0102:0007}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_137_10_select_16",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_137_10_talk_22",
+      "flags": 4,
+      "text": "Tunjukkan padaku Pokémon tipe GROUND.\nKurasa syarat yang ini sudah sangat jelas.{VAR:0114:01B5}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_137_10_talk_23",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0008}! Pilihan yang menarik. Oh ya,\nini mulai memicu beberapa ide...{VAR:0114:01B5}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_137_10_talk_35",
+      "flags": 0,
+      "text": "Lanjut ke tokoh berikutnya. Mana Pokémon\nyang menguasai jurus Flamethrower?{VAR:0114:01B5}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_137_10_talk_24",
+      "flags": 4,
+      "text": "Aku ingin kamu menunjukkan Pokémon yang bisa\njurus Flamethrower. Jangan kecewakan aku.{VAR:0114:01B5}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_137_10_talk_25",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ya! {VAR:0101:0009}! Adegan-adegannya\nmulai terbayang jelas sekarang!{VAR:0114:01B5}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_137_10_talk_36",
+      "flags": 0,
+      "text": "Kita butuh penutup yang kuat! Mana Pokémon\nyang membawa Mega Stone perkasa?{VAR:0114:01B5}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_137_10_talk_26",
+      "flags": 0,
+      "text": "Kumohon, tunjukkan padaku Pokémon yang\nsedang memegang Mega Stone!{VAR:0114:01B5}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_137_10_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:000A}! Menakjubkan! Tak pernah\nterpikir olehku—!{VAR:BE01}\nTerima kasih, kawan. Kamu memberiku tepat apa\nyang kuminta. Kini aku bisa merangkai mahakarya.{VAR:0114:01B5}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_137_10_talk_06",
+      "flags": 4,
+      "text": "Ini akan jadi novel petualangan.{VAR:BE01}\nKarena peranmu begitu penting dalam kisah ini,\naku tak keberatan membocorkan sedikit alurnya.{VAR:0114:01B5}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_137_10_talk_07",
+      "flags": 4,
+      "text": "Kisah kita bermula jauh di alam liar wilayah\nKalos...{VAR:0114:01B5}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_137_10_talk_28",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Di sebuah hutan yang penuh keagungan alam,\nPokémon bernama {VAR:0102:0002} membatin...\n“Andai aku bisa Mega Evolve.”{VAR:0114:01B5}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_137_10_talk_08",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Maka sang pahlawan pun berkelana mencari\nMega Stone, didampingi Trainer {VAR:0100:0000}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_137_10_talk_10",
+      "flags": 0,
+      "text": "Mereka tiba di Tower of Mastery, tempat mereka\nbertemu... {VAR:0102:0004}!{VAR:BE01}\nYang ternyata membawa Mega Stone yang mereka\ncari-cari!{VAR:0114:01B5}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_137_10_talk_29",
+      "flags": 0,
+      "text": "“Kalahkan aku dalam pertarungan sejati,” seru\nlawannya, “dan Mega Stone ini boleh kauambil.”{VAR:0114:01B5}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_137_10_talk_11",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Menerima tantangan itu,\n{VAR:0102:0002} mengirim {VAR:0100:0000} maju bertarung!{VAR:0114:01B5}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_137_10_talk_30",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tiba-tiba, rival lain muncul entah dari mana\nuntuk mengincar batu itu!{VAR:BE01}\n{VAR:0102:0003} melancarkan Flamethrower demi\nmerebut Mega Stone itu untuk dirinya sendiri!{VAR:0114:01B5}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_137_10_talk_12",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000} melompat ke depan\n{VAR:0102:0002} untuk melindunginya dari Flamethrower...{VAR:0114:01B5}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_137_10_talk_31",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Dia lalu melempar {VAR:0102:0003} dan\n{VAR:0102:0004} ke Sea Spirit’s Den,\ndi lautan Kalos yang ganas!{VAR:0114:01B5}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_137_10_talk_13",
+      "flags": 0,
+      "text": "{VAR:018B:0001}, sosok misterius nan perkasa\npenguasa seluruh Mega Evolution, melihat semua.{VAR:0114:01B5}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_137_10_talk_32",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Dia mengakui serta menghadiahi {VAR:0100:0000},\nmemberinya Mega Evolution miliknya sendiri!{VAR:0114:01B5}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_137_10_talk_14",
+      "flags": 0,
+      "text": "Ya—itulah Mega Evolution Manusia pertama!{VAR:0114:01B5}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_137_10_talk_33",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Menyaksikan keajaiban itu,\nkeyakinan {VAR:0102:0002} pada kekuatan\nMega Evolution pun semakin teguh.{VAR:0114:01B5}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_137_10_talk_34",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Terinspirasi, {VAR:0102:0002} bertekad bulat\nuntuk menemukan Mega Stone miliknya sendiri...{VAR:BE01}\nYa, batu {VAR:0102:0002}ite miliknya sendiri!{VAR:0114:01B5}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_137_10_talk_15",
+      "flags": 0,
+      "text": "Huh. Ini pasti bakal jadi buku laris—aku yakin.{VAR:0114:01B5}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_137_10_select_03",
+      "flags": 0,
+      "text": "He'em! Pasti dong!"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_137_10_select_04",
+      "flags": 0,
+      "text": "He'em... Iya deh..."
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_137_10_talk_16",
+      "flags": 0,
+      "text": "Sekarang aku harus segera menuliskannya biar\nbisa kukirim ke Lumiose Press!{VAR:0114:01B5}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_137_10_talk_17",
+      "flags": 4,
+      "text": "Terima kasih banyak atas bantuanmu! Nanti pas\nbukunya terbit, buatin ulasan singkat ya?{VAR:0114:01B5}"
+    }
+  ]
+}

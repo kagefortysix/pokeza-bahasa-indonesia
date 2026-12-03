@@ -1,0 +1,259 @@
+{
+  "category": "sk",
+  "stem": "sub_170",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_170.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_170_01_talk_01",
+      "flags": 4,
+      "text": "Harus kuakui, Philippe—namamu selalu\nkudengar tiap kali aku mengobrol dengan\npara koki hebat di Lumiose.{VAR:BE01}\nAku jadi penasaran, jangan-jangan kamu\nmenyimpan sesuatu di balik penampilanmu.{VAR:0114:0017}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_170_01_talk_02",
+      "flags": 4,
+      "text": "Aku cuma preman biasa yang tumbuh besar\ndi Lumiose City ini.{VAR:0114:0014}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_170_01_talk_03",
+      "flags": 0,
+      "text": "Tapi dulu aku sempat kenal seorang koki.{VAR:BE01}\nDia sering cerita betapa kerasnya usaha\nmereka demi memasak hidangan, padahal{VAR:BE00}\nhasil kerja keras itu lenyap begitu\nsaja saat dinikmati.{VAR:0114:0014}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_170_01_talk_04",
+      "flags": 0,
+      "text": "Pertemuan itu membuatku belajar untuk\nmenghargai setiap hidangan sepenuh hati.\nItu saja.{VAR:0114:0014}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_170_01_talk_05",
+      "flags": 0,
+      "text": "Kamu sendiri kelihatannya juga sangat\nteliti soal beginian.{VAR:BE01}\nCroissant buatanmu selalu matang\nsempurna, dan taburan garamnya pun pas.{VAR:0114:0014}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_170_01_talk_06",
+      "flags": 0,
+      "text": "Memasak itu ilmu pasti. Kalau takarannya\npresisi dan langkahnya runtut, hasilnya\ntak akan pernah gagal.{VAR:0114:0017}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_170_01_talk_07",
+      "flags": 4,
+      "text": "Aku juga melatih timku agar bisa\nmengatur suhu Move api mereka hingga\nke derajat yang akurat.{VAR:0114:0017}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_170_01_talk_08",
+      "flags": 0,
+      "text": "Wah, hebat juga! Ketelitian seperti itu\nyang membuatmu jadi Trainer tangguh!{VAR:0114:0014}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_170_01_talk_09",
+      "flags": 4,
+      "text": "Memang benar, mengendalikan kekuatan\nadalah faktor penting dalam pertarungan.{VAR:0114:0017}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_170_01_talk_10",
+      "flags": 0,
+      "text": "Serius deh... Siapa sih yang punya\ntenaga buat sebegitu terobsesinya\nsama makanan?{VAR:0114:0018}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_170_01_talk_11",
+      "flags": 4,
+      "text": "Apa pun pasti terasa enak kalau perut\nsudah keroncongan sepulang kerja seharian.{VAR:0114:0018}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_170_01_talk_12",
+      "flags": 0,
+      "text": "Griselle!{VAR:BE01}\nAku ingin sekali bertarung melawan\nPhilippe. Maukah kamu ikut bersamaku?{VAR:0114:0017}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_170_01_talk_13",
+      "flags": 4,
+      "text": "Boleh saja. Seperti kataku—rasa lapar\nitu bumbu terbaik, dan bertarung memang\nbikin nafsu makan naik.{VAR:0114:0018}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_170_01_talk_14",
+      "flags": 0,
+      "text": "Mau bertarung di sisiku sekalian?{VAR:0114:0014}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_170_01_select_01",
+      "flags": 4,
+      "text": "Dengan senang hati!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_170_01_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar..."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_170_01_talk_15",
+      "flags": 0,
+      "text": "Kami tidak akan menahanmu lama-lama.\nTemui kami di lapangan pertarungan.{VAR:0114:0014}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_170_01_talk_16",
+      "flags": 0,
+      "text": "Bagus. Ayo buat pertarungan ini\nbenar-benar berkesan.{VAR:0114:0014}"
+    },
+    {
+      "index": 18,
+      "label": "msg_e74cb1235faa1e23baaabade6c9eaf39",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_170_10_talk_01",
+      "flags": 0,
+      "text": "Terima kasih sudah bergabung. Aku ingin\nmemberi Philippe pertarungan yang layak{VAR:BE00}\nuntuk menghargai kecintaannya pada\nmasakan berkualitas.{VAR:0114:0017}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_170_10_talk_02",
+      "flags": 0,
+      "text": "Ayolah, langsung mulai saja ya? Grisham\nkelihatannya sudah ngebet banget mau\nbertarung soalnya.{VAR:0114:0018}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_170_10_select_01",
+      "flags": 0,
+      "text": "Yang jelas, kami bakal menang!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_170_10_select_02",
+      "flags": 4,
+      "text": "Aku masih perlu bersiap..."
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_170_10_talk_03",
+      "flags": 0,
+      "text": "Silakan. Aku tak akan puas dengan bara\nyang redup. Semangat kalian harus\nbenar-benar menyala!{VAR:0114:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_170_10_talk_04",
+      "flags": 0,
+      "text": "Charizard! Semburkan api hitammu!{VAR:0114:0017}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_170_10_talk_05",
+      "flags": 0,
+      "text": "Lalu buat apa kita di sini?{VAR:0114:0018}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_170_10_talk_06",
+      "flags": 0,
+      "text": "Bersiaplah hangus tak bersisa!{VAR:0114:0018}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_170_10_talk_07",
+      "flags": 4,
+      "text": "Terima kasih sudah mau berpartner\ndenganku di pertarungan ini.{VAR:0114:0014}"
+    },
+    {
+      "index": 28,
+      "label": "msg_05fbd61e6644e6297b0e282cfc64896a",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_170_10_btl_01",
+      "flags": 0,
+      "text": "Kita akan menyala terang hingga menyilaukan.\nAyo kobarkan Mega Evolution, Charizard!{VAR:0114:0017}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_170_10_btl_02",
+      "flags": 0,
+      "text": "Nouveau itu soal membangun hidup baru bagi kita!\nAyo Mega Evolve menjadi sesuatu yang baru!{VAR:0114:0018}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_170_10_btl_03",
+      "flags": 0,
+      "text": "Ayo, Skarmory. Bantu aku bertarung jantan.{VAR:0114:0014}"
+    },
+    {
+      "index": 32,
+      "label": "msg_182bca0c1f4b900f38b1c4efd06d5e13",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_170_11_talk_01",
+      "flags": 0,
+      "text": "Walau kami kalah, aku senang bisa\nbertarung melawan Philippe yang begitu\nberapi-api.{VAR:0114:0017}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_170_11_talk_02",
+      "flags": 4,
+      "text": "Rasanya semangatku dalam memasak\nkembali berkobar lagi.{VAR:0114:0017}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_170_11_talk_03",
+      "flags": 0,
+      "text": "Iya deh, terserah. Nih, ada sedikit\nhadiah buat kamu karena sudah ikut\nmeramaikan.{VAR:0114:0018}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_170_11_talk_04",
+      "flags": 0,
+      "text": "Kamu menerima pilihan warna tambahan\nuntuk Grisham’s Chef Top Set!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_170_11_talk_05",
+      "flags": 0,
+      "text": "Coba padukan juga dengan gaya rambut\nkhasnya Grisham. Pasti keren tuh.{VAR:0114:0018}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_170_11_talk_06",
+      "flags": 0,
+      "text": "Bertemu orang yang tepat dalam hidup\nbisa membimbing kita ke jalan yang\nbenar, bukan?{VAR:0114:0017}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_170_11_wait_01",
+      "flags": 4,
+      "text": "Aku ingin mengasah kemampuan memasak\ndan bertarungku hingga ke puncak\nterbaiknya.{VAR:0114:0017}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_170_11_wait_02",
+      "flags": 4,
+      "text": "Lapar banget habis bertarung tadi—\nkardus pun rasanya bakal enak sekarang.{VAR:0114:0018}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_170_11_wait_03",
+      "flags": 0,
+      "text": "Makanan itu bagian dari hidup. Keduanya\nharus dinikmati sepuas mungkin.{VAR:0114:0014}"
+    }
+  ]
+}

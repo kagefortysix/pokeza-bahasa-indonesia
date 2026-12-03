@@ -1,0 +1,433 @@
+{
+  "category": "script",
+  "stem": "sub_011",
+  "rel_dat_path": "ik_message/dat/English/script/sub_011.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_4e98117615c7b5fc71c963812555d126",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_011_001_talk_01",
+      "flags": 0,
+      "text": "Halo, Anak Muda! Apa kamu kenal dengan\nPokémon yang bernama Budew?{VAR:0114:0130}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_011_001_talk_03",
+      "flags": 0,
+      "text": "Dedew!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_011_001_talk_04",
+      "flags": 0,
+      "text": "Budew itu makhluk kecil yang tangguh. Ia tabah\nmenahan dingin hingga saatnya kuncupnya mekar.{VAR:0114:0130}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_011_001_talk_06",
+      "flags": 4,
+      "text": "Aku melihat potensi besar dalam dirimu.\nKamu mungkin berbakat membuat Budew mekar.{VAR:BE01}\nBagaimana kalau ikut kontes Budew kami?{VAR:0114:0130}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_011_001_talk_08",
+      "flags": 4,
+      "text": "Kalau tertarik, datanglah ke alun-alun air\nmancur di Bleu Sector 8. Kutunggu di sana, ya.{VAR:0114:0130}"
+    },
+    {
+      "index": 6,
+      "label": "msg_22fc8da27d6d01e7b9e22cdcf64f41d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_011_002_talk_01",
+      "flags": 4,
+      "text": "Budew harus selalu dijaga kesehatannya.\nBagiku, itulah hal yang paling utama!{VAR:0114:0194}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_011_002_talk_03",
+      "flags": 0,
+      "text": "Saat menilai Budew, aku mencari nilai seni\ndari ekspresi dan gerak-geriknya.{VAR:0114:0193}"
+    },
+    {
+      "index": 9,
+      "label": "msg_5e748aff9708d054945800daae831121",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_011_010_talk_01",
+      "flags": 0,
+      "text": "Halo, Anak Muda. Syukurlah kamu mau bergabung.{VAR:0114:0130}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_011_010_talk_02",
+      "flags": 0,
+      "text": "Eh, ada apa ini? Kamu tidak membawa Budew...?\nKembalilah lagi kalau sudah membawanya, ya.{VAR:0114:0130}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_011_010_talk_03",
+      "flags": 4,
+      "text": "Kamu membawa Budew juga. Luar biasa!{VAR:0114:0130}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_011_010_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Namamu... {VAR:0100:0000}, ya? Nama yang\npenuh potensi untuk bermekaran.{VAR:0114:0130}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_011_010_talk_06",
+      "flags": 0,
+      "text": "Nah, sekarang untuk ikut lomba ini, kamu perlu\nmembayar biaya pendaftaran sebesar {SYM:E300}5.800.{VAR:0114:0130}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_011_010_select_01",
+      "flags": 0,
+      "text": "Ini uangnya!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_011_010_select_02",
+      "flags": 4,
+      "text": "Harus bayar?!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_011_010_talk_10",
+      "flags": 4,
+      "text": "Aku paham kekhawatiranmu, tapi tenang saja,\nkamu dan Budew-mu pasti aman ikut lomba ini.{VAR:0114:0130}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_011_010_talk_11",
+      "flags": 4,
+      "text": "Aduh, sayang sekali. Sepertinya kamu perlu\nmengumpulkan uang lebih banyak lagi...{VAR:0114:0130}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_011_010_talk_12",
+      "flags": 0,
+      "text": "Bagus sekali! Ayo kita mulai acaranya!{VAR:0114:0130}"
+    },
+    {
+      "index": 20,
+      "label": "msg_938be4ed85f2634c91223bc391976ea8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_011_011_talk_01",
+      "flags": 4,
+      "text": "Senang melihatmu... tapi di mana Budew-mu?\nKembalilah kalau sudah ada satu di timmu, ya.{VAR:0114:0130}"
+    },
+    {
+      "index": 22,
+      "label": "msg_0bed9dcbf21f470a7428d3b403e38429",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_011_030_talk_50",
+      "flags": 4,
+      "text": "Peserta pertama kita adalah...\nBudew milik Florèle!{VAR:0114:0130}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_011_030_talk_51",
+      "flags": 0,
+      "text": "B-bu."
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_011_030_talk_52",
+      "flags": 4,
+      "text": "Ooh, kilau pada kuncupnya ini benar-benar\nluar biasa memesona! Sangat mengagumkan.{VAR:0114:0194}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_011_030_talk_53",
+      "flags": 0,
+      "text": "Ya, tapi bahasa tubuhnya kurang memantik rasa\nkagum. Di bagian itu masih kurang berkesan...{VAR:0114:0193}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_011_030_talk_54",
+      "flags": 0,
+      "text": "Dilihat dari suaranya, kasihan sekali ia\nsepertinya sedang demam panggung.{VAR:0114:0130}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_011_030_talk_55",
+      "flags": 0,
+      "text": "Mari lanjut ke peserta nomor dua...\nBudew milik Balsam!{VAR:0114:0130}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_011_030_talk_56",
+      "flags": 0,
+      "text": "Budi!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_011_030_talk_57",
+      "flags": 4,
+      "text": "Oh ya, indah sekali. Posturnya memancarkan\nwibawa dan kekuatan yang luar biasa. Bagus!{VAR:0114:0193}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_011_030_talk_58",
+      "flags": 4,
+      "text": "Suaranya... lumayan lah, kurasa.{VAR:0114:0130}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_011_030_talk_59",
+      "flags": 0,
+      "text": "Hmm... Tapi warnanya tampak kurang cerah.\nBudew ini butuh lebih banyak sinar matahari.{VAR:0114:0194}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_011_030_talk_60",
+      "flags": 0,
+      "text": "Berikutnya—ini dia peserta nomor tiga...\nBudew milik Marigold!{VAR:0114:0130}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_011_030_talk_61",
+      "flags": 0,
+      "text": "Bubu!!!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_011_030_talk_62",
+      "flags": 0,
+      "text": "Wah, lihat itu! Ukurannya besar sekali!\nPasti serbuk sarinya melimpah ruah, nih.{VAR:0114:0194}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_011_030_talk_63",
+      "flags": 0,
+      "text": "Caranya bergoyang ke kanan dan kiri dengan\npenuh percaya diri sungguh ikonik. Inspiratif!{VAR:0114:0193}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_011_030_talk_64",
+      "flags": 0,
+      "text": "Ya, tapi ada nada kesal dalam suaranya...\nKurasa Budew ini sedang sedikit stres.{VAR:0114:0130}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_011_030_talk_65",
+      "flags": 0,
+      "text": "Terakhir tapi tak kalah penting, peserta keempat:\nBudew milik {VAR:0100:0000}!{VAR:0114:0130}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_011_030_talk_66",
+      "flags": 0,
+      "text": "Budeeew!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_011_030_talk_67",
+      "flags": 4,
+      "text": "Astaga!{VAR:0114:0193}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_011_030_talk_68",
+      "flags": 0,
+      "text": "Luar biasa!{VAR:0114:0194}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_011_030_talk_69",
+      "flags": 4,
+      "text": "Mengesankan...{VAR:0114:0130}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_011_030_talk_70",
+      "flags": 0,
+      "text": "Lihatlah kilaunya yang bercahaya itu! Dan, oh,\nkuncupnya sungguh rimbun. Kokoh pula!{VAR:0114:0194}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_011_030_talk_71",
+      "flags": 4,
+      "text": "Kaki mungilnya yang lincah seakan menari ke\ndalam hatiku! Senyumnya pun sangat memikat!{VAR:0114:0193}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_011_030_talk_72",
+      "flags": 4,
+      "text": "Aku setuju. Dan bukan hanya keindahan luar\nBudew ini saja yang patut dipuji...{VAR:0114:0130}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_011_030_talk_73",
+      "flags": 4,
+      "text": "Ia jelas memercayai Trainer-nya sepenuhnya\ntanpa ragu. Bagaimana lagi ia bisa punya{VAR:BE00}\naura yang begitu memukau?{VAR:0114:0130}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_011_030_talk_74",
+      "flags": 4,
+      "text": "Sudah tak terhitung Budew yang kunilai selama\nini, tapi belum pernah kulihat yang seperti ini!{VAR:0114:0194}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_011_030_talk_75",
+      "flags": 0,
+      "text": "Ketua... Kurasa Budew inilah pemenangnya.{VAR:0114:0193}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_011_030_talk_76",
+      "flags": 0,
+      "text": "Ya. Sepertinya kita semua sepakat.{VAR:0114:0130}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_011_030_talk_77",
+      "flags": 0,
+      "text": "Terima kasih sudah menunjukkan Budew-mu yang\nhebat ini kepada kami.{VAR:0114:0130}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_011_030_talk_78",
+      "flags": 0,
+      "text": "Boleh ceritakan bagaimana kalian berdua\npertama kali bertemu?{VAR:0114:0130}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_011_030_select_10",
+      "flags": 4,
+      "text": "Cuma kebetulan bertemu"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_011_030_select_11",
+      "flags": 0,
+      "text": "Takdir yang mempertemukan kami"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_011_030_talk_79",
+      "flags": 4,
+      "text": "Lalu bagaimana kamu melatih Budew-mu?{VAR:0114:0130}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_011_030_select_12",
+      "flags": 4,
+      "text": "Ah, aku tidak melakukan hal khusus"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_011_030_select_13",
+      "flags": 0,
+      "text": "Kami punya jadwal latihan ketat"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_011_030_talk_80",
+      "flags": 4,
+      "text": "Ada hal khusus yang kamu perhatikan dalam\nkeseharian Budew?{VAR:0114:0130}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_011_030_select_14",
+      "flags": 4,
+      "text": "Kupastikan ia cukup istirahat"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_011_030_select_15",
+      "flags": 4,
+      "text": "Kuberi makan bergizi tiga kali sehari"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_011_030_talk_81",
+      "flags": 0,
+      "text": "Apakah kamu punya prinsip hidup?{VAR:0114:0130}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_011_030_select_16",
+      "flags": 0,
+      "text": "Hiduplah seolah tak ada hari esok!"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_011_030_select_17",
+      "flags": 0,
+      "text": "Pelan tapi pasti akan membuahkan hasil"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_011_030_talk_82",
+      "flags": 0,
+      "text": "Wah, aku terkesan lagi!{VAR:BE01}\nSudah kuduga, jawaban sebagus ini pasti datang\ndari yang membesarkan Budew sebaik ini.{VAR:0114:0130}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_011_030_talk_30",
+      "flags": 4,
+      "text": "Syukurlah aku mengikuti firasatku dan\nmengundangmu ke kontes ini. Budew-mu hebat!{VAR:0114:0130}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_011_030_talk_33",
+      "flags": 0,
+      "text": "Sebelum aku lupa—kamu belum menerima hadiah\nuangmu! Ini {SYM:E300}10.000 khusus untukmu.{VAR:0114:0130}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_011_030_talk_34",
+      "flags": 0,
+      "text": "Kamu punya potensi luar biasa sebagai Pokémon\nTrainer, lho.{VAR:0114:0130}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_011_030_talk_38",
+      "flags": 0,
+      "text": "Pastikan kamu menyayangi semua Pokémon-mu agar\nmereka mekar seindah Budew milikmu ini!{VAR:0114:0130}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_011_030_talk_39",
+      "flags": 0,
+      "text": "Budi diii! ♪"
+    },
+    {
+      "index": 69,
+      "label": "msg_63f6c921c1dbf6fadfe964ac2e866a24",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_011_255_talk_01",
+      "flags": 0,
+      "text": "Pastikan kamu menyayangi semua Pokémon-mu agar\nmereka mekar seindah Budew milikmu ini!{VAR:0114:0130}"
+    }
+  ]
+}

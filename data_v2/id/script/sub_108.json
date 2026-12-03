@@ -1,0 +1,217 @@
+{
+  "category": "script",
+  "stem": "sub_108",
+  "rel_dat_path": "ik_message/dat/English/script/sub_108.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_cbe0900165e735c507aad7a855b034cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_108_001_talk_01",
+      "flags": 4,
+      "text": "Duh, cari tempat tinggal di Lumiose ribetnya!{VAR:0114:0184}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_108_001_talk_02",
+      "flags": 0,
+      "text": "Banyak banget pilihan yang keren, tahu gak sih?{VAR:0114:0184}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_108_001_talk_03",
+      "flags": 4,
+      "text": "Aku terus mantengin iklan saking bagusnya.\nKalau gini terus, gak jadi-jadi pilih rumah!{VAR:0114:0184}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_108_001_talk_04",
+      "flags": 4,
+      "text": "Sebenarnya, mungkin kamu bisa bantu. Cuma ini\nyang kubutuhkan...{VAR:0114:0184}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_108_001_talk_05",
+      "flags": 0,
+      "text": "Pertama, ini Lumiose, jadi wajib ada pemandangan\nmenaranya, kan?{VAR:BE01}\nJelas apartemen impianku harus ada tepat\n{VAR:FF00:0006}di depan Prism Tower{VAR:FF00:0000}.{VAR:0114:0184}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_108_001_talk_06",
+      "flags": 4,
+      "text": "Terus kota ini terkenal dengan apa lagi? Yap,\nSaison Canal!{VAR:BE01}\nAku mau tinggal {VAR:FF00:0006}di sepanjang kanal{VAR:FF00:0000} biar bisa\nmemandangi alirannya yang tenang tiap hari.{VAR:0114:0184}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_108_001_talk_07",
+      "flags": 0,
+      "text": "Terus tentu saja ada Heliolisk punyaku! Harus\nada {VAR:FF00:0006}akses atap {VAR:FF00:0000}buat dia. Dia suka berjemur.{VAR:0114:0184}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_108_001_talk_08",
+      "flags": 4,
+      "text": "Dan aku mau santai bareng dia di atas, jadi\natapnya harus ada {VAR:FF00:0006}meja{VAR:FF00:0000} dan {VAR:FF00:0006}payung{VAR:FF00:0000} juga...{VAR:0114:0184}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_108_001_talk_09",
+      "flags": 4,
+      "text": "Terus jangan sampai kejauhan dari {VAR:FF00:0006}kafe{VAR:FF00:0000} atau\n{VAR:FF00:0006}Pokémon Center{VAR:FF00:0000}, kan? Itu penting banget.{VAR:0114:0184}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_108_001_talk_10",
+      "flags": 4,
+      "text": "Apa syaratku kebanyakan? Aku lihat banyak tempat\nbagus, tapi gak ada yang cocok semua.{VAR:0114:0184}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_108_001_talk_11",
+      "flags": 0,
+      "text": "Gimana kalau kamu yang cari tempat pas buatku?{VAR:0114:0184}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_108_001_talk_12",
+      "flags": 0,
+      "text": "Ayolah, Sob. Cariin tempat tinggal yang pas buat\naku dan Heliolisk. Aku yakin kamu bisa!{VAR:0114:0184}"
+    },
+    {
+      "index": 13,
+      "label": "msg_98b33f2bbe18e59da4ab9118da3c5090",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_108_002_talk_01",
+      "flags": 0,
+      "text": "Tempat impianku harus di depan Prism Tower,\ndi sepanjang kanal, dan punya area atap{VAR:BE00}\ndengan meja dan payung!{VAR:BE01}\nOh, aku juga mau dekat Pokémon Center\ndan kafe!{VAR:0114:0184}"
+    },
+    {
+      "index": 15,
+      "label": "msg_860f8c197da4e096a980de2889f78aa8",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_108_010_sys_01",
+      "flags": 4,
+      "text": "Gedung apartemen tepat di samping Prism Tower,\ndi sepanjang Saison Canal, dan punya area atap{VAR:BE00}\ndengan meja serta payung... Sempurna!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_108_010_talk_01",
+      "flags": 0,
+      "text": "Sobat terbaik baruku! Katamu sudah ketemu\ntempat yang pas buat aku dan Heliolisk?{VAR:0114:0184}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_108_010_talk_02",
+      "flags": 0,
+      "text": "Wah, mantap juga tempat ini!{VAR:0114:0184}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_108_010_talk_03",
+      "flags": 4,
+      "text": "Letaknya di depan Prism Tower!{VAR:0114:0184}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_108_010_talk_04",
+      "flags": 4,
+      "text": "Tepat di sebelah Saison Canal!{VAR:0114:0184}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_108_010_talk_05",
+      "flags": 4,
+      "text": "Ada meja dan payung di atap yang keren!{VAR:0114:0184}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_108_010_talk_14",
+      "flags": 4,
+      "text": "Bahkan dekat sama kafe dan Pokémon Center!{VAR:0114:0184}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_108_010_talk_06",
+      "flags": 0,
+      "text": "Ini dia! Pasti ini! Aku mau langsung ngobrol\nsama kantor pengelolanya sekarang juga!{VAR:0114:0184}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_108_010_talk_07",
+      "flags": 0,
+      "text": "Kabar baik, Sob! Katanya ada unit kosong,\njadi aku bisa langsung pindah!{VAR:0114:0184}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_108_010_talk_08",
+      "flags": 4,
+      "text": "Lihat deh senangnya Heliolisk! Kebayang kan\nbetapa nyamannya dia hidup di atas sini?{VAR:0114:0184}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_108_010_talk_09",
+      "flags": 0,
+      "text": "Li li li!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_108_010_talk_10",
+      "flags": 0,
+      "text": "Tapi... uang sewanya gila-gilaan. Kalau ambil\ntempat ini, biaya hidupku gak bakal cukup!{VAR:0114:0184}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_108_010_talk_15",
+      "flags": 0,
+      "text": "Li li liiiiii..."
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_108_010_talk_11",
+      "flags": 0,
+      "text": "Tapi aku sudah memutuskan!{VAR:0114:0184}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_108_010_talk_12",
+      "flags": 4,
+      "text": "Aku terlalu sayang Heliolisk buat kompromi soal\nhidup kami bersama! Harus tempat ini!{VAR:0114:0184}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_108_010_talk_13",
+      "flags": 0,
+      "text": "Jadi makasih sudah nemuin! Soal uang sewa,\nyah... kayaknya aku harus jago di Z-A Royale!{VAR:0114:0184}"
+    },
+    {
+      "index": 32,
+      "label": "msg_d79e17c17e165deb6d01c2cd218af2f8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_108_255_talk_01",
+      "flags": 0,
+      "text": "Lihat senangnya Heliolisk di sini! Apa pun bakal\nkulakukan demi menjaga senyum di wajahnya.{VAR:0114:0184}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_108_255_talk_02",
+      "flags": 0,
+      "text": "Li li lisk!"
+    }
+  ]
+}

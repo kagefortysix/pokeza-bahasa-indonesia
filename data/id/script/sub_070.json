@@ -1,0 +1,115 @@
+{
+  "category": "script",
+  "stem": "sub_070",
+  "rel_dat_path": "ik_message/dat/English/script/sub_070.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_02d54c62ee2ae5fbeda074f7a85ecbda",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_070_001_talk_01",
+      "flags": 4,
+      "text": "Dalam 30 detik...{VAR:0114:0168}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_070_001_select_01",
+      "flags": 0,
+      "text": "Memangnya bakal terjadi apa?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_070_001_select_02",
+      "flags": 0,
+      "text": "Kamu ngomongin apa sih?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_070_001_talk_02",
+      "flags": 4,
+      "text": "Kalau kamu ingin tahu arti dari 30 detik...\nlawan aku dan dengar nyanyian Pokémon-ku...{VAR:0114:0168}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_070_001_talk_03",
+      "flags": 0,
+      "text": "Bicaralah padaku kalau kamu siap bertarung.\nSaat itu kamu akan tahu kebenaran 30 detik...{VAR:0114:0168}"
+    },
+    {
+      "index": 6,
+      "label": "msg_20c42ebe0f4d3399069bd1a93cc9600f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_070_010_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu ingin tahu arti dari 30 detik...\nlawan aku dan dengar nyanyian Pokémon-ku...{VAR:0114:0168}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_070_010_select_01",
+      "flags": 0,
+      "text": "Boleh, kudengarkan!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_070_010_select_02",
+      "flags": 4,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_070_010_talk_02",
+      "flags": 0,
+      "text": "Maksudmu nggak usah, gitu? Tak kusangka\nkamu memilih pilihan seperti itu...{VAR:0114:0168}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_070_010_talk_03",
+      "flags": 0,
+      "text": "Kalau begitu nikmatilah... Nikmati suara...\ndari Perish Song...{VAR:0114:0168}"
+    },
+    {
+      "index": 12,
+      "label": "msg_95067227a76e3c69ed441294dd61cf83",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_070_020_talk_01",
+      "flags": 4,
+      "text": "Pokémon mana pun yang mendengar Perish Song\nakan pingsan setelah 30 detik...{VAR:BE01}\nTermasuk Pokémon yang menyanyikannya,\ntentu saja.{VAR:0114:0168}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_070_020_talk_02",
+      "flags": 0,
+      "text": "Tapi jangan takut...{VAR:0114:0168}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_070_020_talk_03",
+      "flags": 4,
+      "text": "Kalau kamu menukar Pokémon lain ke arena,\nPokémon yang dengar Perish Song takkan pingsan.{VAR:0114:0168}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_070_020_talk_04",
+      "flags": 0,
+      "text": "Jadi, kapan pun kamu mau memaksa lawan keluar\ndari arena... nikmati trik 30 detik ini...{VAR:0114:0168}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_070_020_talk_05",
+      "flags": 0,
+      "text": "Perish Song...{VAR:BE01}\nLagu sendu yang membuat Pokémon mana pun yang\nmendengarnya pingsan dalam 30 detik...{VAR:0114:0168}"
+    }
+  ]
+}

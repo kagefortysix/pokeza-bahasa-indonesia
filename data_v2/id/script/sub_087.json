@@ -1,0 +1,187 @@
+{
+  "category": "script",
+  "stem": "sub_087",
+  "rel_dat_path": "ik_message/dat/English/script/sub_087.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_2123dfbfd0a2a8dde8ac29b2f99d562c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_087_001_talk_01",
+      "flags": 4,
+      "text": "Aku tahu aku bilang ini tiap kita ngobrol... tapi\nakan kuucapkan lagi!{VAR:BE01}\nHai! Aku desainer lensa kontak warna! Mungkin\nkamu pernah pakai salah satu desainku?{VAR:0114:0173}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_087_001_talk_02",
+      "flags": 4,
+      "text": "Salah satu pelangganku cerita beberapa hari lalu\nkalau Medicham sudah menguasai seni yoga!{VAR:BE00}\nKeren banget, kan?{VAR:0114:0173}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_087_001_talk_03",
+      "flags": 4,
+      "text": "Kurasa buat Medicham, ini bukan Mega Evolution\nmelainkan...{VAR:0114:0173}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_087_001_talk_04",
+      "flags": 0,
+      "text": "Yoga Evolution...?{VAR:0114:0173}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_087_001_talk_05",
+      "flags": 4,
+      "text": "Aku mau lihat! Aku harus lihat Mega Medicham!{VAR:0114:0173}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_087_001_talk_06",
+      "flags": 0,
+      "text": "Untuk pertarungan terakhir kita, tolong tunjukkan\nMega Evolution milik Medicham!{VAR:0114:0173}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_087_001_talk_07",
+      "flags": 4,
+      "text": "Kayaknya kamu bisa beli Mega Stone milik\nMedicham di Stone Emporium.{VAR:0114:0173}"
+    },
+    {
+      "index": 8,
+      "label": "msg_d011c5478cfb87fae027887be330d6cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_087_002_talk_01",
+      "flags": 0,
+      "text": "Untuk pertarungan terakhir kita, aku mau lihat\nMega Medicham! Kamu harus bawa Medicham.{VAR:0114:0173}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_087_002_talk_02",
+      "flags": 0,
+      "text": "Untuk pertarungan terakhir kita, aku mau lihat\nMega Medicham!{VAR:BE01}\nTapi Medicham-mu belum memegang Mega Stone!\nIa tak bisa Mega Evolve tanpanya, lho.{VAR:0114:0173}"
+    },
+    {
+      "index": 11,
+      "label": "msg_f2a2c204b4e3eb8b17bab26b4cbe8df0",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_087_010_talk_01",
+      "flags": 0,
+      "text": "Tunjukkan Mega Medicham di pertarungan kita!{VAR:0114:0173}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_087_010_select_01",
+      "flags": 0,
+      "text": "Boleh banget!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_087_010_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_087_010_talk_02",
+      "flags": 0,
+      "text": "Tolong ya! Aku butuh inspirasi untuk bikin lensa\nkontak warna baru yang segar buat semua orang!{VAR:0114:0173}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_087_010_talk_03",
+      "flags": 0,
+      "text": "Mega Medicham-mu pasti bakal membuka pikiranku\ndan membantuku bikin lensa kontak warna baru!{VAR:0114:0173}"
+    },
+    {
+      "index": 17,
+      "label": "msg_1c6f7375c7326e2458390aa488328145",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_087_011_talk_01",
+      "flags": 0,
+      "text": "Percuma kita bertarung kalau kamu tak tunjukkan\nMega Medicham! Kita harus coba lagi!{VAR:0114:0173}"
+    },
+    {
+      "index": 19,
+      "label": "msg_4f00f1e00fa796ad0ff6102f3a1166a3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_087_020_talk_01",
+      "flags": 0,
+      "text": "Medicham hebat sekali... Sampai-sampai semua\ninspirasiku langsung melayang keluar dari kepala!{VAR:0114:0173}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_087_020_talk_02",
+      "flags": 0,
+      "text": "Satu-satunya yang ada di pikiranku sekarang\nhanyalah...{VAR:0114:0173}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_087_020_talk_04",
+      "flags": 0,
+      "text": "Poké Ball untuk Pokémon!{VAR:0114:0173}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_087_020_talk_05",
+      "flags": 4,
+      "text": "Dan Box dunia maya tempat kamu menyimpannya!{VAR:0114:0173}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_087_020_talk_06",
+      "flags": 4,
+      "text": "Aku siap menghadirkan pengalaman baru bagi tiap\npenggemar lensa kontak warna di Lumiose!{VAR:0114:0173}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_087_020_sys_01",
+      "flags": 0,
+      "text": "Kamu menerima lensa kontak warna desain baru:\n“Poké Ball” dan “siber”!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_087_020_talk_07",
+      "flags": 0,
+      "text": "Terima kasih banyak atas semua bantuanmu!{VAR:BE01}\nMulai sekarang, aku akan berusaha Mega Evolve\nPokémon-ku sendiri demi mencari inspirasi.{VAR:0114:0173}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_087_020_talk_08",
+      "flags": 0,
+      "text": "Cobalah semua lensa kontak warna yang kamu punya!\nKalau ketemu yang suka, ayo foto swafoto!{VAR:0114:0173}"
+    },
+    {
+      "index": 28,
+      "label": "msg_036b542208fc5a5ec88ef47a5d1805a1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_087_255_talk_01",
+      "flags": 0,
+      "text": "Cobalah semua lensa kontak warna yang kamu punya!\nKalau ketemu yang suka, ayo foto swafoto!{VAR:0114:0173}"
+    }
+  ]
+}

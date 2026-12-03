@@ -1,0 +1,199 @@
+{
+  "category": "sk",
+  "stem": "sub_192",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_192.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_192_001_talk_01",
+      "flags": 0,
+      "text": "Bocah, kamu tahu apa yang paling menentukan\ndalam pertarungan Pokémon?{VAR:0114:01E7}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_192_001_select_01",
+      "flags": 0,
+      "text": "Daya serangnya!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_192_001_select_02",
+      "flags": 0,
+      "text": "Pertahanannya!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_192_001_select_03",
+      "flags": 0,
+      "text": "Strateginya!"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_192_001_select_04",
+      "flags": 0,
+      "text": "Kehendak takdir!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_192_001_talk_02",
+      "flags": 0,
+      "text": "Pffft! Mana mungkin kamu bisa menebaknya!{VAR:0114:01E7}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_192_001_talk_03",
+      "flags": 0,
+      "text": "Dengar baik-baik. Pertarungan Pokémon itu\nbergantung pada...{VAR:0114:01E7}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_192_001_talk_04",
+      "flags": 0,
+      "text": "KECEPATAN MUTLAK!{VAR:0114:01E7}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_192_001_talk_05",
+      "flags": 0,
+      "text": "Kamu bisa menerjang lawan atau menghindar di\nsaat genting—kalau gerakmu cukup cepat!{VAR:0114:01E7}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_192_001_talk_06",
+      "flags": 0,
+      "text": "Aku dan Cyclizar-ku berkeliling Lumiose tiap\nhari, dan kami belajar jurus untuk melibas{VAR:BE00}\nlawan lebih cepat lagi!{VAR:0114:01E7}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_192_001_talk_07",
+      "flags": 0,
+      "text": "Kami yang tercepat di kota ini—artinya kamu\ntak akan bisa mengalahkan kami!{VAR:0114:01E7}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_192_001_talk_08",
+      "flags": 4,
+      "text": "Agyaoh!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_192_001_talk_09",
+      "flags": 0,
+      "text": "Gu-gyaaah!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_192_001_talk_10",
+      "flags": 0,
+      "text": "Gyaos!!!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_192_001_talk_11",
+      "flags": 0,
+      "text": "Tak percaya? Ayo bertarung lawan kami!{VAR:0114:01E7}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_192_001_talk_12",
+      "flags": 0,
+      "text": "Datanglah lagi kalau kamu merasa sudah siap.{VAR:0114:01E7}"
+    },
+    {
+      "index": 16,
+      "label": "msg_86e30e68bc4613d3d90aa8ea3e8756ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_192_010_talk_01",
+      "flags": 0,
+      "text": "Siap bertarung? Cyclizar-ku sudah panas\nsemua nih.{VAR:0114:01E7}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_192_010_select_01",
+      "flags": 0,
+      "text": "Mesinku sudah mengaum!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_192_010_select_02",
+      "flags": 0,
+      "text": "Injak rem dulu deh"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_192_010_talk_02",
+      "flags": 0,
+      "text": "Kalau kelamaan nunggu, kami bisa langsung\ntancap gas duluan lho!{VAR:0114:01E7}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_192_010_talk_03",
+      "flags": 0,
+      "text": "Di sinilah legenda tim Cyclizar tercepat\ndan terkuat dimulai!{VAR:0114:01E7}"
+    },
+    {
+      "index": 22,
+      "label": "msg_b79ea1e2d1be66b32bb8fe9abb8f22ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_192_020_talk_01",
+      "flags": 0,
+      "text": "Kamu... kamu benar-benar bisa mengimbangi kami!{VAR:0114:01E7}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_192_020_talk_02",
+      "flags": 0,
+      "text": "Kamu hebat juga! Sepertinya kami harus kerja\nkeras lagi biar makin cepat...{VAR:0114:01E7}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_192_020_talk_03",
+      "flags": 0,
+      "text": "Ambil TM ini. Kamu pantas mendapatkannya.{VAR:0114:01E7}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_192_020_talk_04",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Flame Charge{VAR:FF00:0000} bukan cuma memberi damage—jurus\nini juga bikin Pokémon-mu bergerak lebih cepat.{VAR:0114:01E7}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_192_020_talk_05",
+      "flags": 0,
+      "text": "Percayalah—tak ada perasaan seasyik berputar\nmengelilingi lawanmu!{VAR:0114:01E7}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_192_020_talk_06",
+      "flags": 4,
+      "text": "Baiklah, kru Cyclizar! Ayo kelilingi Lumiose\nsepuas hati kita!{VAR:0114:01E7}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_192_020_talk_07",
+      "flags": 4,
+      "text": "Agyaoh!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_192_020_talk_08",
+      "flags": 0,
+      "text": "Gu-gyaaah!"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_192_020_talk_09",
+      "flags": 0,
+      "text": "Gyaos!!!"
+    }
+  ]
+}

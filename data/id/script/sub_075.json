@@ -1,0 +1,139 @@
+{
+  "category": "script",
+  "stem": "sub_075",
+  "rel_dat_path": "ik_message/dat/English/script/sub_075.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_dbd44216de93b250c9f3b0484ddbda1f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_075_000_talk_01",
+      "flags": 0,
+      "text": "Tolong! Tolooooong! Siapa aja, tolong!{VAR:0114:0004}"
+    },
+    {
+      "index": 2,
+      "label": "msg_3b32b99ce8882e2be2c2d4935275521a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_075_001_talk_01",
+      "flags": 0,
+      "text": "Sial! Aku kena lagi sama mereka!{VAR:0114:0004}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_075_001_talk_02",
+      "flags": 0,
+      "text": "Tolong keluarin aku dari sini! Cepat!{VAR:BE01}\nSuruh Pokémon kamu serang jaring ini pakai\nmove yang kuat—nggak usah sungkan!{VAR:0114:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_075_001_sys_01",
+      "flags": 0,
+      "text": "Seseorang terbungkus jaring Pokémon.{VAR:BE01}\nHantam dengan move Pokémon berdaya besar\nuntuk merobeknya dan menolongnya!"
+    },
+    {
+      "index": 6,
+      "label": "msg_f69c5c484018ed1a65e93bd91da6b6d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_075_010_talk_01",
+      "flags": 0,
+      "text": "Pakai move yang lebih kuat dari itu dong!{VAR:BE01}\nUntuk cek kekuatan move, buka menu,\npilih Pokémon, lalu pilih “Ubah jurus.”{VAR:0114:0004}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_075_010_talk_02",
+      "flags": 0,
+      "text": "Fuh!{VAR:0114:016D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_075_010_talk_03",
+      "flags": 0,
+      "text": "Makasih udah bantu keluarin aku dari\nsituasi lengket tadi! Kamu penyelamatku!{VAR:0114:016D}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_075_010_select_01",
+      "flags": 0,
+      "text": "Kok bisa gitu?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_075_010_select_02",
+      "flags": 0,
+      "text": "Siapa yang ngelakuin itu?"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_075_010_talk_05",
+      "flags": 0,
+      "text": "Ini ulah Spinarak yang ada di sini nih.{VAR:0114:016D}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_075_010_talk_06",
+      "flags": 0,
+      "text": "Sebenarnya mereka bertiga partnerku—aku\nmanggil mereka Trio Spinarak Bersaudara!{VAR:0114:016D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_075_010_talk_07",
+      "flags": 0,
+      "text": "Kalau lagi ngambek, mereka selalu bungkus\ndan ninggalin aku nyangkut gitu aja...{VAR:0114:016D}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_075_010_talk_08",
+      "flags": 0,
+      "text": "Spin spin!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_075_010_talk_09",
+      "flags": 0,
+      "text": "Kali ini aku salah nggak sengaja ngerusak\njaring yang baru selesai mereka bikin. Parah!{VAR:0114:016D}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_075_010_talk_10",
+      "flags": 0,
+      "text": "Mereka bertiga langsung ngegantung aku,\npadahal mbok ya dikasih ampun dikit...{VAR:BE00}\nKan aku nggak sengaja ngelakuinnya!{VAR:0114:016D}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_075_010_talk_13",
+      "flags": 0,
+      "text": "SPIN SPIN!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_075_010_talk_14",
+      "flags": 4,
+      "text": "Oke, oke! Aku ngerti! Lain kali aku janji\nbakal lebih hati-hati kok!{VAR:0114:016D}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_075_010_talk_15",
+      "flags": 0,
+      "text": "Tapi tahu nggak, benang ini lebih berguna\ndijadiin jaring atau tali buat dijual lho!{VAR:0114:016D}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_075_010_talk_16",
+      "flags": 4,
+      "text": "Canda! Cuma bercanda kok! Jangan gantung\naku lagi, Trio Spinarak Bersaudaraaaa!{VAR:0114:016D}"
+    }
+  ]
+}

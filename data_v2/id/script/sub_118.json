@@ -1,0 +1,151 @@
+{
+  "category": "script",
+  "stem": "sub_118",
+  "rel_dat_path": "ik_message/dat/English/script/sub_118.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_118_001_talk_03",
+      "flags": 0,
+      "text": "Rotom Phone-mu berdering..."
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_118_001_talk_01",
+      "flags": 0,
+      "text": "Hei, ada yang kubutuhkan darimu.{VAR:0114:0007}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_118_001_talk_02",
+      "flags": 0,
+      "text": "Datanglah ke Pokémon Research Lab kalau ada\nwaktu, ya?{VAR:0114:0007}"
+    },
+    {
+      "index": 3,
+      "label": "msg_9ceb59a48a6a4fa40c7cc357971360a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_118_010_talk_01",
+      "flags": 0,
+      "text": "Makasih sudah datang.{VAR:0114:0007}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_118_010_talk_02",
+      "flags": 0,
+      "text": "Sudah kepikiran buat apa aku memanggilmu?{VAR:0114:0007}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_118_010_select_01",
+      "flags": 4,
+      "text": "Aku sama sekali nggak tahu"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_118_010_select_02",
+      "flags": 0,
+      "text": "Langsung jelaskan saja, bisa?"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_118_010_talk_03",
+      "flags": 0,
+      "text": "Wah! Jawaban yang membosankan sekali, ya?{VAR:0114:0007}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_118_010_talk_04",
+      "flags": 0,
+      "text": "Baiklah. Kalau kamu mau membosankan begitu, aku\nlangsung ke intinya saja.{VAR:BE01}\nBegini, pendahuluku mewariskan sedikit\ntugas rumah untukku.{VAR:0114:0007}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_118_010_talk_05",
+      "flags": 0,
+      "text": "Dia memintaku menitipkan sebagian Pokémon-nya\npada Trainer menarik yang kutemui saat bekerja.{VAR:BE01}\nWalau reaksimu barusan agak mengecewakan,\numumnya kamu cukup menarik juga.{VAR:0114:0007}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_118_010_talk_06",
+      "flags": 0,
+      "text": "Tapi sepertinya kamu tidak bisa membawa\nlebih banyak Pokémon lagi.{VAR:BE01}\nCek dulu Box milikmu, lalu temui aku lagi.{VAR:0114:0007}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_118_010_talk_07",
+      "flags": 0,
+      "text": "Pokémon. Tunjukkan diri kalian dengan baik.{VAR:0114:0007}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_118_010_talk_08",
+      "flags": 0,
+      "text": "Jangan malu-malu! Ayo pilih satu.{VAR:0114:0007}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_118_010_talk_09",
+      "flags": 0,
+      "text": "Itu Charmander, Pokémon tipe Fire.{VAR:0114:0007}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_118_010_talk_10",
+      "flags": 0,
+      "text": "Itu Squirtle, Pokémon tipe Water.{VAR:0114:0007}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_118_010_talk_11",
+      "flags": 0,
+      "text": "Itu Bulbasaur, Pokémon tipe Grass.{VAR:0114:0007}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_118_010_talk_12",
+      "flags": 4,
+      "text": "Kan sudah kubilang untuk memilih Pokémon!{VAR:0114:0007}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_118_010_talk_13",
+      "flags": 0,
+      "text": "Jadi kamu mau {VAR:0101:0002}?{VAR:0114:0007}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_118_010_select_03",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_118_010_select_04",
+      "flags": 0,
+      "text": "Tunggu dulu..."
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_118_010_talk_14",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Jangan kecewakan aku yang mengira kamu\nasik diajak kerja sama. Tunjukkan pada\n{VAR:0101:0002} ini dunia yang luas penuh\npemandangan dan pengalaman baru!{VAR:0114:0007}"
+    },
+    {
+      "index": 22,
+      "label": "msg_c572f83b3284263159d5a2c140ca600d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_118_255_talk_01",
+      "flags": 4,
+      "text": "Anggaranku sudah habis buat iklan, tapi tetap\nsaja belum ada yang mau bantu risetku...{VAR:BE01}\nAku berharap banyak padamu, Nak!{VAR:0114:0007}"
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "category": "script",
+  "stem": "sub_010",
+  "rel_dat_path": "ik_message/dat/English/script/sub_010.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_99083f1218b34ba756f12c5a75f3edaf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_010_001_talk_01",
+      "flags": 0,
+      "text": "Sudah kubilang berkali-kali! {VAR:FF00:0006}Poison{VAR:FF00:0000} itu\nkondisi status paling hebat, titik!{VAR:0114:012E}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_010_001_talk_02",
+      "flags": 4,
+      "text": "Itu mengikis HP lawan sedikit demi sedikit.\nJELAS itu cara paling cerdas buat menang!{VAR:0114:012E}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_010_001_talk_03",
+      "flags": 0,
+      "text": "Wah, aku sama sekali nggak setuju! Menurutku,\n{VAR:FF00:0006}Paralysis{VAR:FF00:0000} jauh lebih unggul dari semuanya!{VAR:0114:012F}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_010_001_talk_04",
+      "flags": 0,
+      "text": "Lawan yang terkena Paralysis kecepatan\ngeraknya bakal turun drastis, lho.{VAR:0114:012F}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_010_001_talk_05",
+      "flags": 0,
+      "text": "Menghajar mereka selagi lambat, lalu menang\ndengan elegan—begitu dong caranya!{VAR:0114:012F}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_010_001_talk_06",
+      "flags": 0,
+      "text": "Hei kamu, yang lagi lewat! Kebetulan banget\nkamu datang di saat yang pas.{VAR:0114:012E}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_010_001_talk_07",
+      "flags": 0,
+      "text": "Bantu kami tentukan, ya? Mana yang lebih\nhebat: Poison atau Paralysis?{VAR:0114:012E}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_010_001_talk_08",
+      "flags": 0,
+      "text": "Artinya kamu harus bertarung melawan kami—\ndimulai dariku! Bagaimana, bersedia?{VAR:0114:012F}"
+    },
+    {
+      "index": 9,
+      "label": "msg_a20027a67f80ff26a26da6ac14bf2a8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_010_010_talk_01",
+      "flags": 0,
+      "text": "Bantu kami buktikan mana yang lebih hebat,\nPoison atau Paralysis, ya?{VAR:0114:012F}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_010_010_talk_02",
+      "flags": 0,
+      "text": "Pertama, hadapi dulu timku dengan jurus\nParalysis yang mematikan! Siap, ya?{VAR:0114:012F}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_010_010_select_01",
+      "flags": 0,
+      "text": "Ayo mulai!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_010_010_select_02",
+      "flags": 0,
+      "text": "Jangan dulu"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_010_010_talk_03",
+      "flags": 0,
+      "text": "Wah! Nggak nyangka kamu bakal langsung kaku\nketakutan sebelum kita mulai!{VAR:0114:012F}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_010_010_talk_04",
+      "flags": 0,
+      "text": "Pokémon yang terkena Paralysis mengalami\npenurunan kecepatan gerak yang signifikan.{VAR:0114:012F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_010_010_talk_05",
+      "flags": 4,
+      "text": "Aku bakal menyerang habis-habisan selagi\nPokémon-mu tak berdaya!{VAR:0114:012F}"
+    },
+    {
+      "index": 17,
+      "label": "msg_7006bc1db7acf03fa1874bc300902271",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_010_011_talk_01",
+      "flags": 0,
+      "text": "Meski Poison itu kondisi status nomor satu,\naku nggak keberatan bertarung belakangan.{VAR:0114:012E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_e0a51f4cb14d5018ef9be5820b933c8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_010_020_talk_01",
+      "flags": 0,
+      "text": "Aku kalah telak olehmu...{VAR:0114:012F}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_010_020_talk_02",
+      "flags": 4,
+      "text": "Oh! Tapi hati-hati, efek Paralysis tetap\nbertahan meski pertarungan selesai, lho!{VAR:0114:012F}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_010_020_talk_03",
+      "flags": 4,
+      "text": "Kalau ada Pokémon-mu yang terkena Paralysis,\npastikan sembuhkan dengan Paralyze Heal.{VAR:0114:012F}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_010_020_talk_04",
+      "flags": 0,
+      "text": "Jadi kamu bisa bertahan melawan jurus Paralysis\nmilik Lyse? Boleh juga, tuh...{VAR:0114:012E}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_010_020_talk_05",
+      "flags": 0,
+      "text": "Tapi lawanmu berikutnya adalah aku! Racun\nhebatku bakal menguras habis HP Pokémon-mu!{VAR:0114:012E}"
+    },
+    {
+      "index": 25,
+      "label": "msg_b0f08457fda31f42bc574f2453eefd5b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_010_030_talk_01",
+      "flags": 0,
+      "text": "Giliran Poison! Kamu siap bertarung?{VAR:0114:012E}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_010_030_select_01",
+      "flags": 0,
+      "text": "Siap banget!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_010_030_select_02",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_010_030_talk_02",
+      "flags": 0,
+      "text": "Mendadak jadi takut sama Poison, nih?{VAR:0114:012E}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_010_030_talk_03",
+      "flags": 0,
+      "text": "Pokémon yang terkena Poison bakal terus\nmenerima damage berkali-kali.{VAR:0114:012E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_010_030_talk_04",
+      "flags": 0,
+      "text": "Sebentar lagi kamu bakal lihat betapa\nmenakutkannya efek itu!{VAR:0114:012E}"
+    },
+    {
+      "index": 32,
+      "label": "msg_9548440ce23aec167cb1fd3d6029f258",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_010_031_talk_01",
+      "flags": 4,
+      "text": "Kalau Pokémon-mu terkena Paralysis, ingat,\nParalyze Heal bisa langsung menyembuhkannya!{VAR:0114:012F}"
+    },
+    {
+      "index": 34,
+      "label": "msg_ffc9f81e0d5446b42e1ee2e0fe25699e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_010_040_talk_01",
+      "flags": 4,
+      "text": "Aku sih nggak kaget pas Lyse kalah, tapi aku\nnggak nyangka bakal ikut kalah juga!{VAR:0114:012E}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_010_040_talk_02",
+      "flags": 0,
+      "text": "Nah, kamu sudah lawan kami berdua. Jawab jujur,\nkondisi status mana yang lebih susah dihadapi?{VAR:0114:012E}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_010_040_select_01",
+      "flags": 0,
+      "text": "Paralisis"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_010_040_select_02",
+      "flags": 0,
+      "text": "Racun"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_010_040_select_03",
+      "flags": 0,
+      "text": "Dua-duanya biasa aja!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_010_040_talk_03",
+      "flags": 0,
+      "text": "Apa?!{VAR:0114:012E}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_010_040_talk_04",
+      "flags": 4,
+      "text": "Tuh kan, benar! Kamu kewalahan juga kan\nmenghadapi taktik Paralysis milikku!{VAR:0114:012F}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_010_040_talk_05",
+      "flags": 0,
+      "text": "B-benarkah? Maksudku, ya iyalah!{VAR:0114:012E}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_010_040_talk_06",
+      "flags": 0,
+      "text": "Omong kosong! Nggak ada ceritanya Paralysis\nitu kalah bagus!{VAR:0114:012F}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_010_040_talk_07",
+      "flags": 0,
+      "text": "A-apa katamu?!{VAR:0114:012E}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_010_040_talk_08",
+      "flags": 4,
+      "text": "Maksudmu kamu nggak terganggu sama sekali\ndengan kondisi status?!{VAR:0114:012F}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_010_040_talk_09",
+      "flags": 0,
+      "text": "...Tapi memang benar sih, nggak ada dari kami\nberdua yang berhasil menang.{VAR:0114:012F}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_010_040_talk_10",
+      "flags": 0,
+      "text": "Sepertinya kita berdua masih harus banyak\nbelajar, ya?{VAR:0114:012E}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_010_040_talk_11",
+      "flags": 0,
+      "text": "Masih banyak kondisi status lain di luar sana,\ndan aku ingin menguasai semuanya!{VAR:0114:012E}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_010_040_talk_12",
+      "flags": 4,
+      "text": "Oh, kami juga nggak lupa sama Pokémon-mu,\nkok.{VAR:BE01}\nKalau ada yang masih kena kondisi status dari\ntadi, pakai Full Heal ini buat menyembuhkannya.{VAR:0114:012F}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_010_040_talk_13",
+      "flags": 0,
+      "text": "Item itu bisa menyembuhkan segala jenis\nkondisi status. Kami selalu sedia banyak.{VAR:0114:012F}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_010_040_talk_14",
+      "flags": 0,
+      "text": "Ingat—kondisi status harus disembuhkan\nsecepat mungkin.{VAR:BE01}\nKasihan kalau Pokémon-mu harus menahan rasa\ntidak nyaman terlalu lama!{VAR:0114:012F}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_010_040_talk_15",
+      "flags": 0,
+      "text": "Itu pesanku untukmu, sesama Trainer.{VAR:0114:012F}"
+    },
+    {
+      "index": 53,
+      "label": "msg_56cdf535a2ae114d219fead828bb57bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0035}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_010_255_talk_01",
+      "flags": 4,
+      "text": "Suatu hari nanti, aku bakal jadi ahli dalam\nmemberikan segala jenis kondisi status!{VAR:0114:012E}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_010_255_talk_02",
+      "flags": 0,
+      "text": "Pastikan sembuhkan kondisi status Pokémon-mu\nsecepat mungkin, ya!{VAR:0114:012F}"
+    }
+  ]
+}

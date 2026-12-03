@@ -1,0 +1,349 @@
+{
+  "category": "sk",
+  "stem": "sub_183",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_183.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_183_001_talk_01",
+      "flags": 0,
+      "text": "Halo, aku papan tips!{VAR:0114:01DC}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_183_001_talk_02",
+      "flags": 4,
+      "text": "Ya, anggap saja begitu. Namaku Avise, dan aku\ndi sini untuk berbagi informasi ke semua orang!{VAR:0114:01DC}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_183_001_talk_03",
+      "flags": 4,
+      "text": "Yang kupikirkan cuma menyusun Trainer Tips baru\nyang berguna dan bikin warga Lumiose senang.{VAR:0114:01DC}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_183_001_talk_04",
+      "flags": 0,
+      "text": "Tapi mana bisa pasang Trainer Tips kalau tidak\npunya info menarik untuk dibagikan!{VAR:BE01}\nDan masih banyak hal di dunia ini yang belum\nkuketahui!{VAR:0114:01DC}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_183_001_talk_05",
+      "flags": 0,
+      "text": "Kamu kelihatannya berpengalaman banget. Bisa\nbantu aku merancang beberapa tips baru?{VAR:0114:01DC}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_183_001_talk_06",
+      "flags": 0,
+      "text": "Kabari aku kalau sudah siap, nanti aku bakal\nperas sedikit isi otakmu!{VAR:0114:01DC}"
+    },
+    {
+      "index": 6,
+      "label": "msg_da84f38f5790ef23477f91f41f980457",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_183_010_talk_01",
+      "flags": 0,
+      "text": "Pertanyaan pertama!{VAR:0114:01DC}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_183_010_talk_02",
+      "flags": 0,
+      "text": "Coba lihat apakah kamu tahu ini!{VAR:BE01}\nKalau kamu masuk ke Hyperspace Lumiose untuk\nmencari Shiny Pokémon, Flavor Power{VAR:BE00}\napa yang sebaiknya ada di donatmu?{VAR:0114:01DC}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_183_010_select_01",
+      "flags": 0,
+      "text": "Sparkling Power"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_183_010_select_02",
+      "flags": 0,
+      "text": "Delightful Power"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_183_010_select_03",
+      "flags": 4,
+      "text": "Awesome Power"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_183_010_select_04",
+      "flags": 0,
+      "text": "Surprise Power"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_183_010_talk_03",
+      "flags": 0,
+      "text": "Hmm. Bukan itu yang kudengar.{VAR:0114:01DC}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_183_010_talk_04",
+      "flags": 0,
+      "text": "Jawaban bagus!{VAR:0114:01DC}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_183_010_talk_05",
+      "flags": 0,
+      "text": "Tapi tunggu sebentar, biar aku menyingkir dulu\nuntuk mengecek ke sumberku...{VAR:0114:01DC}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_183_010_talk_06",
+      "flags": 4,
+      "text": "Oke, sumberku sudah memastikan jawabannya!{VAR:BE01}\nSparkling Power memperbesar peluangmu bertemu\nShiny Pokémon. Makin tinggi Sparkling Power,{VAR:BE00}\nmakin cerah peluangmu!{VAR:0114:01DC}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_183_010_talk_07",
+      "flags": 0,
+      "text": "Itu tips baru yang bisa kubagikan ke para\nTrainer. Makasih bantuannya!{VAR:BE01}\nMasih ada lagi yang mau kutanyakan, tapi ayo\nistirahat sebentar biar otakmu rileks.{VAR:0114:01DC}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_183_010_talk_08",
+      "flags": 0,
+      "text": "Kabari aku kalau sudah siap kuinterogasi lagi!{VAR:0114:01DC}"
+    },
+    {
+      "index": 19,
+      "label": "msg_5957169c3ab0420f63ac93bff1c9118f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_183_020_talk_01",
+      "flags": 0,
+      "text": "Pertanyaan kedua!{VAR:0114:01DC}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_183_020_talk_02",
+      "flags": 0,
+      "text": "Coba lihat apakah kamu tahu ini!{VAR:BE01}\nJika hyperspace level Pokémon sudah mentok,\nkira-kira sampai level berapa totalnya?{VAR:0114:01DC}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_183_020_select_01",
+      "flags": 0,
+      "text": "Lv. 150"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_183_020_select_02",
+      "flags": 0,
+      "text": "Lv. 200"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_183_020_select_03",
+      "flags": 0,
+      "text": "Lv. 500"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_183_020_select_04",
+      "flags": 0,
+      "text": "Lv. 999"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_183_020_talk_03",
+      "flags": 0,
+      "text": "Hmm. Bukan itu yang kudengar.{VAR:0114:01DC}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_183_020_talk_04",
+      "flags": 0,
+      "text": "Jawaban bagus!{VAR:0114:01DC}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_183_020_talk_05",
+      "flags": 0,
+      "text": "Tapi tunggu sebentar, biar aku menyingkir dulu\nuntuk mengecek ke sumberku...{VAR:0114:01DC}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_183_020_talk_06",
+      "flags": 4,
+      "text": "Oke, sumberku sudah memastikan jawabannya!{VAR:BE01}\nJika hyperspace level Pokémon sudah mentok penuh,\ntotalnya bisa mencapai Lv. 200!{VAR:BE01}\nWah. Sepertinya kamu perlu memaksimalkan Flavor\nScore donatmu untuk Level Boost yang mantap!{VAR:0114:01DC}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_183_020_talk_07",
+      "flags": 0,
+      "text": "Sudah dua tips baru yang bisa kubagikan ke\npara Trainer. Makasih bantuannya!{VAR:BE01}\nMasih ada lagi yang mau kutanyakan, tapi ayo\nistirahat sebentar biar otakmu rileks.{VAR:0114:01DC}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_183_020_talk_08",
+      "flags": 0,
+      "text": "Kabari aku kalau sudah siap kuinterogasi lagi!{VAR:0114:01DC}"
+    },
+    {
+      "index": 32,
+      "label": "msg_b18699763b54a265237ab4f81735e983",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_183_030_talk_01",
+      "flags": 0,
+      "text": "Pertanyaan ketiga!{VAR:0114:01DC}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_183_030_talk_02",
+      "flags": 0,
+      "text": "Coba lihat apakah kamu tahu ini!{VAR:BE01}\nJika kamu menyelesaikan ketiga tugas hyperspace\ndi kantong Hyperspace Lumiose, apa yang muncul?{VAR:0114:01DC}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_183_030_select_01",
+      "flags": 4,
+      "text": "Pokémon emas"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_183_030_select_02",
+      "flags": 4,
+      "text": "Trainer emas"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_183_030_select_03",
+      "flags": 4,
+      "text": "Poké Ball emas"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_183_030_select_04",
+      "flags": 4,
+      "text": "Berry emas"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_183_030_talk_03",
+      "flags": 0,
+      "text": "Hmm. Bukan itu yang kudengar.{VAR:0114:01DC}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_183_030_talk_04",
+      "flags": 0,
+      "text": "Jawaban bagus!{VAR:0114:01DC}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_183_030_talk_05",
+      "flags": 0,
+      "text": "Tapi tunggu sebentar, biar aku menyingkir dulu\nuntuk mengecek ke sumberku...{VAR:0114:01DC}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_183_030_talk_06",
+      "flags": 4,
+      "text": "Oke, sumberku sudah memastikan jawabannya!{VAR:BE01}\nKalau kamu selesaikan ketiga misi hyperspace,\nPoké Ball emas penuh item keren bakal{VAR:BE00}\nmuncul di suatu tempat di hyperspace itu!{VAR:BE01}\nTapi kabarnya itu cuma berlaku di hyperspace\nwild zone dan hyperspace battle zone saja.{VAR:0114:01DC}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_183_030_talk_07",
+      "flags": 0,
+      "text": "Sudah tiga tip baru yang bisa kubagikan ke\npara Trainer. Makasih bantuannya!{VAR:0114:01DC}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_183_030_talk_08",
+      "flags": 4,
+      "text": "Satu pertanyaan terakhir: Dari tiga topik\ntadi, mana yang KAMU mau jadi Trainer Tip?{VAR:0114:01DC}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_183_030_select_05",
+      "flags": 0,
+      "text": "Yang pertama—Sparkling Power"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_183_030_select_06",
+      "flags": 0,
+      "text": "Yang kedua—level hyperspace"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_183_030_select_07",
+      "flags": 0,
+      "text": "Yang ketiga—Poké Ball emas"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_183_030_talk_09",
+      "flags": 0,
+      "text": "Dicatat! Pilihan yang bagus.{VAR:0114:01DC}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_183_030_talk_10",
+      "flags": 0,
+      "text": "Masalahnya, di sini kita nggak bisa asal\npasang papan pengumuman baru begitu saja.{VAR:0114:01DC}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_183_030_talk_11",
+      "flags": 0,
+      "text": "Harus urus izin ke balai kota dulu, lalu\nsewa jasa konstruksi—bikin pusing saja!{VAR:0114:01DC}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_183_030_select_08",
+      "flags": 0,
+      "text": "Jadi gimana caranya?"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_183_030_select_09",
+      "flags": 0,
+      "text": "Jadi kamu mau nyerah?"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_183_030_talk_12",
+      "flags": 4,
+      "text": "Aku cuma punya satu cara...{VAR:0114:01DC}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_183_030_talk_13",
+      "flags": 4,
+      "text": "Aku yang jadi papan tip-nya!{VAR:0114:01DC}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_183_030_talk_14",
+      "flags": 4,
+      "text": "Sekalian saja, kan! Aku bisa kasih tahu\norang-orang secara langsung!{VAR:0114:01DC}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_183_030_talk_15",
+      "flags": 0,
+      "text": "Tentu saja sampai pembangunan papan tip resmi\nyang baru dimulai.{VAR:BE01}\nMakasih banyak bantuannya! Aku senang bisa\nbantu para Trainer pencari tip!{VAR:0114:01DC}"
+    }
+  ]
+}

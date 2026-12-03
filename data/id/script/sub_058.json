@@ -1,0 +1,199 @@
+{
+  "category": "script",
+  "stem": "sub_058",
+  "rel_dat_path": "ik_message/dat/English/script/sub_058.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_211bf9d92bdc52887da500f626c4c10b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_058_000_talk_01",
+      "flags": 0,
+      "text": "Maaf, yang ini sedang tidak bisa dipakai dulu."
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_058_000_talk_02",
+      "flags": 0,
+      "text": "Wah! Hei, Nak! Menjauh dari Holovator itu—\nberbahaya!{VAR:0114:0159}"
+    },
+    {
+      "index": 3,
+      "label": "msg_7e244dbda311a704f8de545f0ade32de",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_058_001_talk_01",
+      "flags": 0,
+      "text": "Aduh, kacau nih... Sekelompok Beldum\nngerumunin Holovator itu.{VAR:0114:0159}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_058_001_talk_02",
+      "flags": 4,
+      "text": "Padahal baru saja kubetulin sampai nyala, eh\nsekarang tidak ada yang bisa memakainya...{VAR:0114:0159}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_058_001_talk_03",
+      "flags": 4,
+      "text": "Mau kuusir, tapi entah sanggup tidak menghadapi\nkeempatnya sekaligus... Duh, gimana ya...{VAR:0114:0159}"
+    },
+    {
+      "index": 7,
+      "label": "msg_a308ce58c4a66aa98f024453a39bc937",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_058_002_talk_01",
+      "flags": 0,
+      "text": "Aduh, kacau nih... Holovator-nya dikelilingi\nBeldum...{VAR:0114:0159}"
+    },
+    {
+      "index": 9,
+      "label": "msg_fffc2f8eaf89bc9d36a57b8d6edccdd2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_058_010_sys_01",
+      "flags": 0,
+      "text": "Empat Pokémon liar mengelilingi Holovator.{VAR:BE01}\nLawan dan usir mereka agar kamu bisa\nmenggunakan Holovator?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_058_010_select_01",
+      "flags": 4,
+      "text": "Aku akan mengusir mereka"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_058_010_select_02",
+      "flags": 4,
+      "text": "Biarkan saja"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_058_010_talk_01",
+      "flags": 0,
+      "text": "Bel bel!"
+    },
+    {
+      "index": 14,
+      "label": "msg_4a41a656e2e6e4d730fd11c56fbf33bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_058_020_talk_01",
+      "flags": 0,
+      "text": "Wah, kamu berhasil mengusir para Beldum!\nTerima kasih!{VAR:0114:0159}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_058_020_talk_02",
+      "flags": 0,
+      "text": "Sekarang orang-orang akhirnya bisa...{VAR:0114:0159}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_058_020_talk_03",
+      "flags": 0,
+      "text": "Tunggu, mereka balik lagi?!{VAR:0114:0159}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_058_020_talk_04",
+      "flags": 0,
+      "text": "Aduh... Kenapa terus begini sih nasibku?{VAR:0114:0159}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_058_020_talk_05",
+      "flags": 0,
+      "text": "Hai, Aimant. Gimana perkembangannya?"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_058_020_talk_06",
+      "flags": 4,
+      "text": "Oh! Maaf, Pak! Soalnya anak-anak kecil ini...{VAR:0114:0159}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_058_020_talk_07",
+      "flags": 0,
+      "text": "Wah, lihat semua Beldum itu. Beruntung kamu!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_058_020_talk_08",
+      "flags": 0,
+      "text": "Soalnya, Beldum terbuat dari magnet. Mereka suka\ngelombang elektromagnetik dari Holovator."
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_058_020_talk_10",
+      "flags": 4,
+      "text": "Artinya kamu berhasil memperbaiki Holovator-nya\ndengan baik! Aku balik ke posku dulu, ya."
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_058_020_talk_11",
+      "flags": 0,
+      "text": "Berarti... para Beldum ini datang karena suka\nsama Holovator yang kuperbaiki...?{VAR:0114:0159}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_058_020_talk_12",
+      "flags": 0,
+      "text": "Bel bel!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_058_020_talk_13",
+      "flags": 0,
+      "text": "Kayaknya kalau ada Beldum ini, gampang banget\ntahu kalau ada Holovator yang rusak!{VAR:0114:0159}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_058_020_talk_14",
+      "flags": 4,
+      "text": "Oke, rencana baru: kutangkap anak-anak nakal ini\ndan kujadikan partnerku!{VAR:0114:0159}"
+    },
+    {
+      "index": 28,
+      "label": "msg_0b0a9f88bf967ad83c6287c0f00ca6ff",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_058_255_talk_01",
+      "flags": 0,
+      "text": "Fiuh... Keempat Beldum sudah kutangkap, sekarang\nkita bisa lanjut kerja lagi!{VAR:0114:0159}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_058_255_talk_02",
+      "flags": 0,
+      "text": "Lihat ini! Ingat para Beldum yang kutangkap?\nMereka berevolusi jadi Metang!{VAR:BE01}\nNggak kebayang deh perbaiki Holovator tanpa\npara asisten kecilku yang cekatan ini.{VAR:0114:0159}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_058_255_talk_03",
+      "flags": 0,
+      "text": "Hei, lihat ini! Beldum yang kutangkap dulu\nakhirnya berevolusi jadi Metagross!{VAR:BE01}\nNggak nyangka bisa sebesar ini... Dan dia masih\nbetahan bantu kerjaan perbaikanku!{VAR:0114:0159}"
+    }
+  ]
+}

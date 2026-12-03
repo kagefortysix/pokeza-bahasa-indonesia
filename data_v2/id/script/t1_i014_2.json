@@ -1,0 +1,121 @@
+{
+  "category": "script",
+  "stem": "t1_i014_2",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i014_2.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "t1_i014_2_bg_01",
+      "flags": 4,
+      "text": "Patung Pokémon yang membungkuk agar lawan\nlengah sebelum menebas dengan bilah kepalanya.{VAR:BE01}\nApa ini emas murni? Kelihatannya mahal...\nSebaiknya jangan disentuh."
+    },
+    {
+      "index": 1,
+      "label": "t1_i014_2_bg_02",
+      "flags": 0,
+      "text": "Ada kipas lipat besar dan beberapa barang lain\nyang tampak sangat mengesankan.{VAR:BE01}\nSemuanya tampak “mahal sekali”. Sebaiknya\njangan sentuh apa-apa."
+    },
+    {
+      "index": 2,
+      "label": "t1_i014_2_bg_03",
+      "flags": 0,
+      "text": "Ada gulungan lukisan dinding dan... semacam\nvas? Jelas barang koleksi.{VAR:BE01}\nEntah berapa harganya, tapi pasti mahal.\nSebaiknya jangan sentuh apa-apa."
+    },
+    {
+      "index": 3,
+      "label": "t1_i014_2_bg_04",
+      "flags": 0,
+      "text": "Ada gulungan lukisan di dinding dan cermin\nperunggu berbentuk mirip Bronzor.{VAR:BE01}\nEntah berapa harganya, tapi pasti mahal.\nSebaiknya jangan sentuh apa-apa."
+    },
+    {
+      "index": 4,
+      "label": "t1_i014_2_bg_05",
+      "flags": 0,
+      "text": "Ada gulungan gantung di dinding serta patung\n“Sneasel pembawa hoki”.{VAR:BE01}\nEntah berapa harganya, tapi pasti mahal.\nSebaiknya jangan sentuh apa-apa."
+    },
+    {
+      "index": 5,
+      "label": "t1_i014_2_bg_06",
+      "flags": 0,
+      "text": "Ada semacam gulungan gantung di sini, serta\nbenda mirip bidak permainan papan.{VAR:BE01}\nEntah berapa harganya, tapi pasti mahal.\nSebaiknya jangan sentuh apa-apa."
+    },
+    {
+      "index": 6,
+      "label": "t1_i014_2_bg_07",
+      "flags": 4,
+      "text": "Vas yang sepertinya meniru bentuk Pokémon\nberjulukan “iblis lautan”.{VAR:BE01}\nKelihatannya sangat berharga.\nSebaiknya jangan disentuh."
+    },
+    {
+      "index": 7,
+      "label": "t1_i014_2_bg_08",
+      "flags": 4,
+      "text": "A-apa ini katana sungguhan?{VAR:BE01}\nAsli atau bukan, kelihatannya berbahaya.\nSebaiknya jangan disentuh."
+    },
+    {
+      "index": 8,
+      "label": "t1_i014_2_talk_03",
+      "flags": 0,
+      "text": "Mana mungkin aku kalah! Masih banyak sekali\nyang harus kulakukan.{VAR:0114:0013}"
+    },
+    {
+      "index": 9,
+      "label": "t1_i014_2_talk_01",
+      "flags": 0,
+      "text": "Tolong jangan keluyuran terlalu jauh.\nAku selalu punya kerjaan kalau kamu bosan.{VAR:0114:0013}"
+    },
+    {
+      "index": 10,
+      "label": "t1_i014_2_talk_04",
+      "flags": 0,
+      "text": "Kita harus berbuat sesuatu soal menara itu.\nKalau tidak, warga biasa takkan bisa tenang!{VAR:0114:0013}"
+    },
+    {
+      "index": 11,
+      "label": "t1_i014_2_talk_05",
+      "flags": 0,
+      "text": "Bagaimana kalau kita adakan duel antar tim,\nTeam MZ melawan Rust Syndicate?{VAR:BE01}\nPasti jauh lebih seru daripada acara apa pun\nyang bisa dibuat Jacinthe.{VAR:0114:0013}"
+    },
+    {
+      "index": 12,
+      "label": "t1_i014_2_talk_09",
+      "flags": 4,
+      "text": "Aku minta kamu terus lanjutkan survei\nhyperspace itu. Jangan malas-malasan.{VAR:BE01}\nTapi kalau merasa poinmu sudah cukup,\nsegera lapor ke Philippe di sana.{VAR:0114:0013}"
+    },
+    {
+      "index": 13,
+      "label": "t1_i014_2_talk_02",
+      "flags": 4,
+      "text": "Aturan dan kebiasaan aneh di organisasi ada\nkarena ada yang diuntungkan.{VAR:BE01}\nContohnya suku bunga kami.{VAR:0114:0014}"
+    },
+    {
+      "index": 14,
+      "label": "t1_i014_2_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tolong beri tahu {VAR:018B:0001} bahwa kami\nmenantikan video terbarunya.{VAR:0114:0014}"
+    },
+    {
+      "index": 15,
+      "label": "t1_i014_2_talk_07",
+      "flags": 0,
+      "text": "Simbol utama Lumiose bermasalah?\nItu pertanda sangat buruk menurutku.{VAR:0114:0014}"
+    },
+    {
+      "index": 16,
+      "label": "t1_i014_2_talk_08",
+      "flags": 0,
+      "text": "Suasana hati bos selalu tampak membaik\nsetiap kali kamu berkunjung ke sini.{VAR:0114:0014}"
+    },
+    {
+      "index": 17,
+      "label": "t1_i014_2_bg_10",
+      "flags": 0,
+      "text": "Peta holo-tech ini menunjukkan lokasi tiap\ndistorsi hyperspace di Lumiose City.{VAR:BE01}\nBerbagai laporan data tentang distorsi itu\njuga ikut ditampilkan."
+    },
+    {
+      "index": 18,
+      "label": "t1_i014_2_talk_10",
+      "flags": 0,
+      "text": "Kami nantikan kerja sama kita selanjutnya.\nTapi tetap jaga jarak, tentu saja.{VAR:0114:0014}"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "category": "sk",
+  "stem": "dim_info",
+  "rel_dat_path": "ik_message/dat/English/sk/dim_info.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "dim_info_01_01",
+      "flags": 0,
+      "text": "Hyperspace Wild Zone kecil terdeteksi!"
+    },
+    {
+      "index": 1,
+      "label": "dim_info_01_02",
+      "flags": 0,
+      "text": "Hyperspace Wild Zone sedang terdeteksi!"
+    },
+    {
+      "index": 2,
+      "label": "dim_info_01_03",
+      "flags": 0,
+      "text": "Hyperspace Wild Zone besar terdeteksi!"
+    },
+    {
+      "index": 3,
+      "label": "dim_info_01_11",
+      "flags": 0,
+      "text": "Hyperspace Battle Zone kecil terdeteksi!"
+    },
+    {
+      "index": 4,
+      "label": "dim_info_01_12",
+      "flags": 0,
+      "text": "Hyperspace Battle Zone sedang terdeteksi!"
+    },
+    {
+      "index": 5,
+      "label": "dim_info_01_13",
+      "flags": 0,
+      "text": "Hyperspace Battle Zone besar terdeteksi!"
+    },
+    {
+      "index": 6,
+      "label": "dim_info_01_21",
+      "flags": 0,
+      "text": "Info detail tidak tersedia?!"
+    },
+    {
+      "index": 7,
+      "label": "dim_info_01_22",
+      "flags": 0,
+      "text": "Misi sampingan terdeteksi!"
+    },
+    {
+      "index": 8,
+      "label": "dim_info_01_23",
+      "flags": 4,
+      "text": "Mega Stone tak dikenal terdeteksi!"
+    },
+    {
+      "index": 9,
+      "label": "dim_info_01_24",
+      "flags": 0,
+      "text": "Misi sampingan terdeteksi!\nMega Stone tak dikenal terdeteksi!"
+    },
+    {
+      "index": 10,
+      "label": "dim_info_01_30",
+      "flags": 0,
+      "text": "Mega Power tak terkendali terdeteksi!"
+    },
+    {
+      "index": 11,
+      "label": "dim_info_01_31",
+      "flags": 4,
+      "text": "Energi luar biasa besar terdeteksi!"
+    },
+    {
+      "index": 12,
+      "label": "dim_info_01_32",
+      "flags": 0,
+      "text": "Kekuatan rubi akhir segalanya terdeteksi!"
+    },
+    {
+      "index": 13,
+      "label": "dim_info_01_33",
+      "flags": 0,
+      "text": "Kekuatan safir awal segalanya terdeteksi!"
+    },
+    {
+      "index": 14,
+      "label": "dim_info_01_34",
+      "flags": 0,
+      "text": "Kekuatan yang bersinar setinggi langit terdeteksi!"
+    },
+    {
+      "index": 15,
+      "label": "dim_info_01_35",
+      "flags": 0,
+      "text": "Kekuatan setajam gelegar petir terdeteksi!"
+    },
+    {
+      "index": 16,
+      "label": "dim_info_01_40",
+      "flags": 0,
+      "text": "Terdeteksi lewat pemindaian khusus!"
+    },
+    {
+      "index": 17,
+      "label": "dim_info_02_01",
+      "flags": 0,
+      "text": "Tipe Umum"
+    },
+    {
+      "index": 18,
+      "label": "dim_info_02_02",
+      "flags": 0,
+      "text": "Potensi Hadiah"
+    },
+    {
+      "index": 19,
+      "label": "dim_info_03_01",
+      "flags": 4,
+      "text": "Perkiraan Level Hyperspace"
+    },
+    {
+      "index": 20,
+      "label": "dim_info_04_01",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 21,
+      "label": "dim_info_04_02",
+      "flags": 0,
+      "text": "Lv. ???"
+    },
+    {
+      "index": 22,
+      "label": "dim_info_04_03",
+      "flags": 0,
+      "text": "Lv. ■■■"
+    }
+  ]
+}

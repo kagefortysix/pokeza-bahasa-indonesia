@@ -1,0 +1,103 @@
+{
+  "category": "script",
+  "stem": "sub_047",
+  "rel_dat_path": "ik_message/dat/English/script/sub_047.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_123ae85370ca170747cff7248f2779a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_047_001_talk_01",
+      "flags": 0,
+      "text": "Saat Pokémon gentar (flinch), ia tak bisa\nmelancarkan move yang mau dipakainya!{VAR:0114:014F}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_047_001_talk_02",
+      "flags": 4,
+      "text": "Kalau Pokémon-mu bisa menyerang normal,\ntapi Pokémon lawan tak bisa menyerang...{VAR:BE00}\nrasanya seperti menyerang DUA KALI!{VAR:0114:014F}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_047_001_talk_03",
+      "flags": 0,
+      "text": "Gaya bertarungku soalnya ngandelin bikin\nPokémon lawan gentar demi menang mudah!{VAR:BE01}\nKalau mau hadapi aku, siap-siap saja\nbertarung sengit!{VAR:0114:014F}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_047_001_talk_04",
+      "flags": 0,
+      "text": "Ajak aku ngobrol lagi kalau sudah siap!{VAR:0114:014F}"
+    },
+    {
+      "index": 5,
+      "label": "msg_58f2f8a6c13bcb2a15d727369587c492",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_047_010_talk_01",
+      "flags": 4,
+      "text": "Pokémon yang gentar tak bakal bisa\nmelancarkan move yang diinginkannya!{VAR:BE01}\nKamu tetap mau melawanku meski tahu betapa\nsulitnya menang lawan strategiku?{VAR:0114:014F}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_047_010_select_01",
+      "flags": 4,
+      "text": "Aku hadapi kamu!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_047_010_select_02",
+      "flags": 0,
+      "text": "Jangan dulu deh..."
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_047_010_talk_02",
+      "flags": 0,
+      "text": "Kayaknya kamu sudah gentar duluan\nsebelum Pokémon-mu sempat merasakannya.{VAR:0114:014F}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_047_010_talk_03",
+      "flags": 0,
+      "text": "Heh. Aku suka tekadmu yang tak gentar itu!{VAR:0114:014F}"
+    },
+    {
+      "index": 11,
+      "label": "msg_6ccfce6a0c44561f255945d3622c50ce",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_047_020_talk_01",
+      "flags": 4,
+      "text": "Kurasa tak masalah entah kamu gentar\natau tidak...{VAR:BE01}\nJadi Pokémon Trainer itu soal meraih\nkemenangan dengan caramu sendiri!{VAR:0114:014F}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_047_020_talk_02",
+      "flags": 0,
+      "text": "Tekad mentalmu selama pertarungan tadi\nbenar-benar agung dan berwibawa!{VAR:BE01}\nKarena itu, ini hadiah yang pas buatmu.{VAR:0114:014F}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_047_020_talk_03",
+      "flags": 4,
+      "text": "Pokémon yang memegang King’s Rock kadang\nbisa bikin lawan gentar lewat serangannya.{VAR:0114:014F}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_047_020_talk_04",
+      "flags": 0,
+      "text": "Raih keunggulan dengan bikin lawan kewalahan!\nAku menantikan aksi hebatmu nanti!{VAR:0114:014F}"
+    }
+  ]
+}

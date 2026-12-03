@@ -1,0 +1,1423 @@
+{
+  "category": "script",
+  "stem": "t1",
+  "rel_dat_path": "ik_message/dat/English/script/t1.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_bbbea62c982f310adbb4c1ff37e0db9c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ac0498b279c3ccb2f9be0060618e168a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "msg_681aff09482714e2446cdbae1e522a25",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_d9d72a06a982e2474893d6f27b73864f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_faa741d9e09b07a5d1b551be694df6a5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_24a72e2283a72fae7857f2ea51ce44c6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_778e01f0567f201984157c921ba849d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_29f6b0b1efc147276b1cc07b00d9452c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_15ec4128ee8eeff474c850691803bd49",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_b3018a811ede0e32271f828d6a590eda",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_0d355be8f8e2ad7e678651eda6ee2f5e",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_aa9ebb49c303f1907462a17d31ca246b",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_1d2f62fd2d33cb91d11562eca75360d6",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_b2940fb31f230a3ae900767718471d60",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_9024dda499dda5230dce58c553046e15",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_8d3252f6df74b925295eb3f508b739e5",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_e01f54da0b7a96f72bf32fa089084020",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_a61889e9617534f29ffa738bf64fe907",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_8b89a50ae45e1cb7ef0b3a5806f3c710",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_694dcdb98f32425fccd549ee4f832413",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_16082bc0f5901315291b1c012600db44",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_523836b26d1772014be904e6b1580c65",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_d34a1c307b72a8dbefcee1bd601436dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_6e04c9d6591890e941813f27bc3a2039",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_804a9d25e246009dc589b899e6a5a294",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_d4ebc2a1ab4c022949a44f8fe0a3989f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_38bee45fe0d643ea733bb7f837fc4381",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_b2623a2e63ac15e6019562649eb473d1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_a402186d2e23924b79859266930d367b",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_d1dad17fb25b054cf71e0f96e017ce9f",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_818af07d060f22744df33846788b815f",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_d32b1bb2a73b7ee5f617c72cff1cf6fc",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_51d8aa13c0c5ea146672150d87ff8eb2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_5fd9ae0093f9b2bfbe9a37bb001527af",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_89ce1d317dda35d0af9f14d9b4f9a074",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_7b0483cc7fd84da78dde70141b6f4e8e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "msg_a1dff218fcfe0898b717e63f360bc8aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_44c54b07501bab4517b02931435e54c9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_2227945392ac50d9c23f13ca8d8eb2af",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_a667cc8a64a5eb4a28a70b2f121eff8e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_4dbe9b1efcca4a8e6d73689945afd074",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_e4b6ea75f46324386f0e8b0b6d9b64ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_99e1cb9b5f2201cb1784ecdb411cab73",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_fe9b2f64258d194ffcfd57a1288d3c19",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_e68c7bd26c5f411e4d09b3c8ec086b09",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_b94b35b3aa64967bf7f95ee89f5c18c4",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_3dde630b7ddeb7d1cf73a733bb03f63c",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_a77f943c05a3ce474148794dd5f1e65b",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_0f7d1b6100c7ad93c6aaf412e9aa34b5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_3dbf550ec8dfc47e81f320c678fe4731",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_80a9af3a203c08f80d45eb91f4f64252",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_8b6f5394399a498f0c10286c873f1199",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_6d6329b87b18eabf4f6234c1fa3a5aad",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_3c66920662f48c3b7a03092fbf0bb47e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0035}"
+    },
+    {
+      "index": 54,
+      "label": "msg_a5425167f033fa707e79f441b5cda27c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_613e04690a9423fd6211a8c4bfec23c0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0037}"
+    },
+    {
+      "index": 56,
+      "label": "msg_63fece932967df265b1e632e871af986",
+      "flags": 0,
+      "text": "{VAR:BDFF:0038}"
+    },
+    {
+      "index": 57,
+      "label": "msg_faadf7532bc39ca7b64433b6ef8cec8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_437c026cd32c46a27425bc241684801a",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_f1d890e8401fb9a3561dca5a57242994",
+      "flags": 0,
+      "text": "{VAR:BDFF:003B}"
+    },
+    {
+      "index": 60,
+      "label": "msg_bd06fbc4221f80e860e0b230fd02f2cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_ae6cf2e30f52e92885b1b3412d63eeeb",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "msg_aff2006973c3c22a3e380d556e7f9068",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_42b3dedbd837843343696de3a97bce94",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_5ab7b9698b4a35e14a01183adb180e35",
+      "flags": 0,
+      "text": "{VAR:BDFF:0040}"
+    },
+    {
+      "index": 65,
+      "label": "msg_e2622b75c7f2bf0e53f1804ca0503c8d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_be81b1d2e121d7cb65c2687e2ae2de60",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_b6fe28f742be124cc46886ba0b5e2d8a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_13fe5ab05648816cf7392bccc681693e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0044}"
+    },
+    {
+      "index": 69,
+      "label": "msg_b1da2aa196b6fd54facfa3fafa425287",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_83af92a3547fc8d2d059da32c911b055",
+      "flags": 0,
+      "text": "{VAR:BDFF:0046}"
+    },
+    {
+      "index": 71,
+      "label": "msg_67d6c104b3740329c4b7a263f46003fc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0047}"
+    },
+    {
+      "index": 72,
+      "label": "msg_8edca1c07fe4c1639cac1e254f7963f0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0048}"
+    },
+    {
+      "index": 73,
+      "label": "msg_9a05e4a2d67bb2c2b9b6b0d8d62445cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0049}"
+    },
+    {
+      "index": 74,
+      "label": "msg_ad696b5fd10f38a3f432092892fa5a09",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "msg_033c06990f44797c34fc25c6dacc1d18",
+      "flags": 0,
+      "text": "{VAR:BDFF:004B}"
+    },
+    {
+      "index": 76,
+      "label": "msg_c5afbd9de14148e218241a908a67aff6",
+      "flags": 0,
+      "text": "{VAR:BDFF:004C}"
+    },
+    {
+      "index": 77,
+      "label": "msg_79aa8fa84913bd5f9bb802df10b27e76",
+      "flags": 0,
+      "text": "{VAR:BDFF:004D}"
+    },
+    {
+      "index": 78,
+      "label": "msg_4c1ac56ac4967a20fc6b30ce681c0b4e",
+      "flags": 0,
+      "text": "{VAR:BDFF:004E}"
+    },
+    {
+      "index": 79,
+      "label": "msg_78fc6d5e8d1c81a164acf0689f7e05d4",
+      "flags": 0,
+      "text": "{VAR:BDFF:004F}"
+    },
+    {
+      "index": 80,
+      "label": "msg_5dac440aa69e394af50502f8e15b1008",
+      "flags": 0,
+      "text": "{VAR:BDFF:0050}"
+    },
+    {
+      "index": 81,
+      "label": "msg_bbab07b75ff5a520a20855936d117924",
+      "flags": 0,
+      "text": "{VAR:BDFF:0051}"
+    },
+    {
+      "index": 82,
+      "label": "msg_1c114a8c686201574d384dd9cffd52d1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_457a89804f701f064a26b227935475ad",
+      "flags": 0,
+      "text": "{VAR:BDFF:0053}"
+    },
+    {
+      "index": 84,
+      "label": "msg_64fbe32b05745b8087579d2f545996bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0054}"
+    },
+    {
+      "index": 85,
+      "label": "msg_079b542db9419135acc796ec68c5c573",
+      "flags": 0,
+      "text": "{VAR:BDFF:0055}"
+    },
+    {
+      "index": 86,
+      "label": "msg_0f6355163f77121cc304b6ec9cc890e2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0056}"
+    },
+    {
+      "index": 87,
+      "label": "msg_0ea05f95e52787a9f5bf2ad7ec6eb6eb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0057}"
+    },
+    {
+      "index": 88,
+      "label": "msg_98297e3d6072c8a6abd831dc7dfbcfd3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_401a11de6e02ee30fd746a1d868c39f6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "msg_ef2bd9a2526a302c3f8550edd0c9ff93",
+      "flags": 0,
+      "text": "{VAR:BDFF:005A}"
+    },
+    {
+      "index": 91,
+      "label": "msg_529a8a31e8e058b2fbdb2ccfe4d3fddd",
+      "flags": 0,
+      "text": "{VAR:BDFF:005B}"
+    },
+    {
+      "index": 92,
+      "label": "msg_1bbe5e6cfe1a7107c8ee017b5cbfb0c4",
+      "flags": 0,
+      "text": "{VAR:BDFF:005C}"
+    },
+    {
+      "index": 93,
+      "label": "msg_ad06c4e584a86bbb591f87f7f914a7f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:005D}"
+    },
+    {
+      "index": 94,
+      "label": "msg_48a0b6274177a4e3dd27c5783eae5b42",
+      "flags": 0,
+      "text": "{VAR:BDFF:005E}"
+    },
+    {
+      "index": 95,
+      "label": "msg_04ff2daec88de5ba2b70adbf6a3005b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:005F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_46eb4a753de5e2d60916834f5825ebca",
+      "flags": 0,
+      "text": "{VAR:BDFF:0060}"
+    },
+    {
+      "index": 97,
+      "label": "msg_eab70366d3516e14bc17ca9f44cfd64f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0061}"
+    },
+    {
+      "index": 98,
+      "label": "msg_46ffb95a880d74cc72cb0986d6657e27",
+      "flags": 0,
+      "text": "{VAR:BDFF:0062}"
+    },
+    {
+      "index": 99,
+      "label": "msg_72de4d76eb1a7fce0f6930ea306f9753",
+      "flags": 0,
+      "text": "{VAR:BDFF:0063}"
+    },
+    {
+      "index": 100,
+      "label": "msg_f44164b410dae3769b94af8cf075bf09",
+      "flags": 0,
+      "text": "{VAR:BDFF:0064}"
+    },
+    {
+      "index": 101,
+      "label": "msg_efab3202327d5010df7ed874e9e05d7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0065}"
+    },
+    {
+      "index": 102,
+      "label": "msg_c20c6ea87ac6a90b4f7d0b8fdbc4604b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0066}"
+    },
+    {
+      "index": 103,
+      "label": "msg_4d6ca19726ad3e6f912b5a7feee0080a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0067}"
+    },
+    {
+      "index": 104,
+      "label": "msg_6070f8b9c19793ead6b13f2241b4c71b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0068}"
+    },
+    {
+      "index": 105,
+      "label": "msg_bb14d579b3eb431ca2dda00f3c788524",
+      "flags": 0,
+      "text": "{VAR:BDFF:0069}"
+    },
+    {
+      "index": 106,
+      "label": "msg_1a6ea9c6a0d26253846a7f535c5527f9",
+      "flags": 0,
+      "text": "{VAR:BDFF:006A}"
+    },
+    {
+      "index": 107,
+      "label": "msg_3cb3ba70ff49d4e74dc364705e3ed6b4",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "msg_2b96c8f39b68bdc402e244e4b3d72cba",
+      "flags": 0,
+      "text": "{VAR:BDFF:006C}"
+    },
+    {
+      "index": 109,
+      "label": "msg_790d572f5d78cffe46f0ac64c439b8bb",
+      "flags": 0,
+      "text": "{VAR:BDFF:006D}"
+    },
+    {
+      "index": 110,
+      "label": "msg_c65780253a0a9a00225bbe46dc0d7e2d",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "msg_6a42fe02327774ed1fc6bd65acc5d6ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:006F}"
+    },
+    {
+      "index": 112,
+      "label": "msg_901f4741d22c5235f1ef890e5cbfa60d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0070}"
+    },
+    {
+      "index": 113,
+      "label": "msg_05a6afefcbb63dccd172cff47ba46caa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0071}"
+    },
+    {
+      "index": 114,
+      "label": "msg_e83a699efc57b1bc2695ab17b62cb18a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0072}"
+    },
+    {
+      "index": 115,
+      "label": "msg_92eecfd4ffe6ef01f056fabed0e9e849",
+      "flags": 0,
+      "text": "{VAR:BDFF:0073}"
+    },
+    {
+      "index": 116,
+      "label": "msg_835ebccf2cf2bee0f77f4092c4314120",
+      "flags": 0,
+      "text": "{VAR:BDFF:0074}"
+    },
+    {
+      "index": 117,
+      "label": "msg_0eec38d8f05c43c21cdd4ca455b3b03f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0075}"
+    },
+    {
+      "index": 118,
+      "label": "msg_47b7084e5b51bbd69ff591542d82a846",
+      "flags": 0,
+      "text": "{VAR:BDFF:0076}"
+    },
+    {
+      "index": 119,
+      "label": "msg_44d6a21c1b27c8235edac35e781f2a98",
+      "flags": 0,
+      "text": "{VAR:BDFF:0077}"
+    },
+    {
+      "index": 120,
+      "label": "msg_bd72cf667671ae0c041214f796fda087",
+      "flags": 0,
+      "text": "{VAR:BDFF:0078}"
+    },
+    {
+      "index": 121,
+      "label": "msg_425fb184df353873096253380f5dd778",
+      "flags": 0,
+      "text": "{VAR:BDFF:0079}"
+    },
+    {
+      "index": 122,
+      "label": "msg_49625e9ba15da36ba730237f8015af15",
+      "flags": 0,
+      "text": "{VAR:BDFF:007A}"
+    },
+    {
+      "index": 123,
+      "label": "msg_37607f31d206d42bbf111bddbde48809",
+      "flags": 0,
+      "text": "{VAR:BDFF:007B}"
+    },
+    {
+      "index": 124,
+      "label": "msg_e68c8e47c2748a3bedfba56946cd8eb3",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "msg_508ea0a12aefe9f45df699cbe8b57ac7",
+      "flags": 0,
+      "text": "{VAR:BDFF:007D}"
+    },
+    {
+      "index": 126,
+      "label": "msg_f73607a487bea510e2902e060916d9e2",
+      "flags": 0,
+      "text": "{VAR:BDFF:007E}"
+    },
+    {
+      "index": 127,
+      "label": "msg_51def2346a5fe3af968466c2358b617d",
+      "flags": 0,
+      "text": "{VAR:BDFF:007F}"
+    },
+    {
+      "index": 128,
+      "label": "msg_7dcad71bac54da9801e10cde0212e55b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0080}"
+    },
+    {
+      "index": 129,
+      "label": "msg_d9f12403a6a3b1f743492962d3d4a74a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0081}"
+    },
+    {
+      "index": 130,
+      "label": "msg_dfc5862b35835447a182d8a80ea035f8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0082}"
+    },
+    {
+      "index": 131,
+      "label": "msg_e63558ce25f792fc220fe4503c3875b0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0083}"
+    },
+    {
+      "index": 132,
+      "label": "msg_03ac3e01d8d577f4d73a0a32f7088daf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0084}"
+    },
+    {
+      "index": 133,
+      "label": "msg_7ed0516367a09e584e82290ed2877bbe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0085}"
+    },
+    {
+      "index": 134,
+      "label": "msg_888670a4a86cc59554273b67a803b634",
+      "flags": 0,
+      "text": "{VAR:BDFF:0086}"
+    },
+    {
+      "index": 135,
+      "label": "msg_36e56d5ee87de3536a67b254397bbe97",
+      "flags": 0,
+      "text": "{VAR:BDFF:0087}"
+    },
+    {
+      "index": 136,
+      "label": "msg_ecc2f7747601387bcc4b3c645d9d7bae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0088}"
+    },
+    {
+      "index": 137,
+      "label": "msg_e32d6faaeb0e0b33dbf03c69bb7420fd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0089}"
+    },
+    {
+      "index": 138,
+      "label": "msg_16a016c226e6c9e06ca7e81590d7ac53",
+      "flags": 0,
+      "text": "{VAR:BDFF:008A}"
+    },
+    {
+      "index": 139,
+      "label": "msg_9124e1204768672be04809940be8b697",
+      "flags": 0,
+      "text": "{VAR:BDFF:008B}"
+    },
+    {
+      "index": 140,
+      "label": "msg_fd2a865549a90eaea1dacc730e868c13",
+      "flags": 0,
+      "text": "{VAR:BDFF:008C}"
+    },
+    {
+      "index": 141,
+      "label": "msg_6fbb13878300dd7f0091bc78b6df2469",
+      "flags": 0,
+      "text": "{VAR:BDFF:008D}"
+    },
+    {
+      "index": 142,
+      "label": "msg_ac6d26f11b65a5b23f3cefba3b7c0be4",
+      "flags": 0,
+      "text": "{VAR:BDFF:008E}"
+    },
+    {
+      "index": 143,
+      "label": "msg_0206c6cbc0ae7bbd9e96f3d5d60614a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:008F}"
+    },
+    {
+      "index": 144,
+      "label": "msg_b55572c33ebd52e12ccbb9142fa76885",
+      "flags": 0,
+      "text": "{VAR:BDFF:0090}"
+    },
+    {
+      "index": 145,
+      "label": "msg_fe332c04ef6f6ab704ae4cc31d79718b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0091}"
+    },
+    {
+      "index": 146,
+      "label": "msg_c19c4ecbf77d54e7aaee7d5c9722ef17",
+      "flags": 0,
+      "text": "{VAR:BDFF:0092}"
+    },
+    {
+      "index": 147,
+      "label": "msg_24d6c27fb6b81b4c4349f54b19a6683a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0093}"
+    },
+    {
+      "index": 148,
+      "label": "msg_7cd147e8668ff651f0d0cbb242afb5c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0094}"
+    },
+    {
+      "index": 149,
+      "label": "msg_36fa7937f28719bea91f4c4f249dc7f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0095}"
+    },
+    {
+      "index": 150,
+      "label": "msg_2a80b9c8009faa0c8fe0140a1abcb502",
+      "flags": 0,
+      "text": "{VAR:BDFF:0096}"
+    },
+    {
+      "index": 151,
+      "label": "msg_fb53cd1744d6f94f9e4cec87a41da3b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0097}"
+    },
+    {
+      "index": 152,
+      "label": "msg_6d7ec5c64532d0281bce9568d03a42cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0098}"
+    },
+    {
+      "index": 153,
+      "label": "msg_12e32d1b9218cf2fa573de91dda56798",
+      "flags": 0,
+      "text": "{VAR:BDFF:0099}"
+    },
+    {
+      "index": 154,
+      "label": "msg_efab41b5dc25dd15217dce0e381123e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:009A}"
+    },
+    {
+      "index": 155,
+      "label": "msg_d93d95af8457ea5744c751f5bdc7ace5",
+      "flags": 0,
+      "text": "{VAR:BDFF:009B}"
+    },
+    {
+      "index": 156,
+      "label": "msg_71b3ddc84dbd7b369de08e457d38d8fb",
+      "flags": 0,
+      "text": "{VAR:BDFF:009C}"
+    },
+    {
+      "index": 157,
+      "label": "msg_6c55e508d50441aae7a166826716c97c",
+      "flags": 0,
+      "text": "{VAR:BDFF:009D}"
+    },
+    {
+      "index": 158,
+      "label": "msg_3a08902738ebcf8f245a143f502f5950",
+      "flags": 0,
+      "text": "{VAR:BDFF:009E}"
+    },
+    {
+      "index": 159,
+      "label": "msg_e4e57e630af85cca10f94b9ee9b8f193",
+      "flags": 0,
+      "text": "{VAR:BDFF:009F}"
+    },
+    {
+      "index": 160,
+      "label": "msg_2bb8d93d589caf34efbeaffddd6a34f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A0}"
+    },
+    {
+      "index": 161,
+      "label": "msg_d98b27899e2c9e0bef08ba166e899410",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A1}"
+    },
+    {
+      "index": 162,
+      "label": "msg_5a10e0a7b4000c360afdffd076ceabb0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A2}"
+    },
+    {
+      "index": 163,
+      "label": "msg_11f8152b3d8471c487880c6dc1cdc9f7",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A3}"
+    },
+    {
+      "index": 164,
+      "label": "msg_455994c59f85c9da95438f937e9025de",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A4}"
+    },
+    {
+      "index": 165,
+      "label": "msg_21117face16f5514cd1fecdb3930242a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A5}"
+    },
+    {
+      "index": 166,
+      "label": "msg_916a8c4ad05e5a48d52c79faa18d3654",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A6}"
+    },
+    {
+      "index": 167,
+      "label": "msg_a581df58d6ef6533bed957ae7de12d04",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A7}"
+    },
+    {
+      "index": 168,
+      "label": "msg_a9c476685c91e4009c52ecfa804a4d86",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A8}"
+    },
+    {
+      "index": 169,
+      "label": "msg_af81430737bd4c489d88e6007180a47a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A9}"
+    },
+    {
+      "index": 170,
+      "label": "msg_6d25a0a38676c79ef94ab3d78a3225aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AA}"
+    },
+    {
+      "index": 171,
+      "label": "msg_4a10b654a35f45497bd3b5cb1886a10c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AB}"
+    },
+    {
+      "index": 172,
+      "label": "msg_7d7ed42d55200e9c988e2de6e90f7644",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AC}"
+    },
+    {
+      "index": 173,
+      "label": "msg_e39c24ecd42fb70d36836d8a4cba3487",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AD}"
+    },
+    {
+      "index": 174,
+      "label": "msg_hud_simple_rival_main01_01_f",
+      "flags": 0,
+      "text": "Cepat! Kejar Pokémon itu!"
+    },
+    {
+      "index": 175,
+      "label": "msg_hud_simple_rival_main01_01_m",
+      "flags": 0,
+      "text": "Ayo! Kita harus kejar\nPokémon itu!"
+    },
+    {
+      "index": 176,
+      "label": "msg_hud_simple_rival_main01_02_f",
+      "flags": 0,
+      "text": "Pancham itu lari ke sana!"
+    },
+    {
+      "index": 177,
+      "label": "msg_hud_simple_rival_main01_02_m",
+      "flags": 0,
+      "text": "Pancham itu lari ke sana!"
+    },
+    {
+      "index": 178,
+      "label": "msg_hud_simple_rival_main01_03_f",
+      "flags": 0,
+      "text": "Kayaknya aku lihat Pokémon itu\nlari lurus ke depan!"
+    },
+    {
+      "index": 179,
+      "label": "msg_hud_simple_rival_main01_03_m",
+      "flags": 4,
+      "text": "Aku yakin tadi lihat Pokémon itu\nlari lurus ke depan!"
+    },
+    {
+      "index": 180,
+      "label": "msg_hud_simple_rival_main01_04_f",
+      "flags": 0,
+      "text": "Pokémon yang ngambil barangmu\nmasuk ke gang itu!"
+    },
+    {
+      "index": 181,
+      "label": "msg_hud_simple_rival_main01_04_m",
+      "flags": 0,
+      "text": "Pokémon yang ngambil barangmu\nmasuk ke gang itu!"
+    },
+    {
+      "index": 182,
+      "label": "msg_hud_simple_rival_main01_05_f",
+      "flags": 4,
+      "text": "Dia masuk ke gang di sebelah sana!"
+    },
+    {
+      "index": 183,
+      "label": "msg_hud_simple_rival_main01_05_m",
+      "flags": 4,
+      "text": "Dia masuk ke gang di sebelah sana!"
+    },
+    {
+      "index": 184,
+      "label": "msg_hud_simple_rival_main01_06_f",
+      "flags": 0,
+      "text": "Wah, larinya kencang banget!"
+    },
+    {
+      "index": 185,
+      "label": "msg_hud_simple_rival_main01_06_m",
+      "flags": 0,
+      "text": "Astaga, Pokémon itu cepat sekali!"
+    },
+    {
+      "index": 186,
+      "label": "msg_hud_simple_rival_main01_07_f",
+      "flags": 0,
+      "text": "Belok kiri sebelum jalan buntu itu!"
+    },
+    {
+      "index": 187,
+      "label": "msg_hud_simple_rival_main01_07_m",
+      "flags": 0,
+      "text": "Kiri! Belok kiri sebelum jalan buntu ini!"
+    },
+    {
+      "index": 188,
+      "label": "msg_hud_simple_rival_main01_08_f",
+      "flags": 0,
+      "text": "Ayo, ikuti aku!"
+    },
+    {
+      "index": 189,
+      "label": "msg_hud_simple_rival_main01_08_m",
+      "flags": 0,
+      "text": "Tetap ikuti tepat di belakangku!"
+    },
+    {
+      "index": 190,
+      "label": "msg_hud_simple_rival_main01_09_f",
+      "flags": 0,
+      "text": "Lewat sini!"
+    },
+    {
+      "index": 191,
+      "label": "msg_hud_simple_rival_main01_09_m",
+      "flags": 4,
+      "text": "Ke sebelah sini!"
+    },
+    {
+      "index": 192,
+      "label": "msg_c066eaf4480975db5eee99231abbfde0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C0}"
+    },
+    {
+      "index": 193,
+      "label": "msg_b5c6a03ae5e5909e31f332bc72bc55c0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C1}"
+    },
+    {
+      "index": 194,
+      "label": "msg_e8a99f1d865dd59f70c4abc9cb389723",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C2}"
+    },
+    {
+      "index": 195,
+      "label": "msg_55cda0f6c389684b005c440a2e126225",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C3}"
+    },
+    {
+      "index": 196,
+      "label": "msg_43d1cb484e3035086ede4443d5e508a0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C4}"
+    },
+    {
+      "index": 197,
+      "label": "msg_cfa714d68f2a17206b10a1bb9db3217c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C5}"
+    },
+    {
+      "index": 198,
+      "label": "msg_a594a3d574e7b6ea2b36b5702a150c1f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C6}"
+    },
+    {
+      "index": 199,
+      "label": "msg_hud_simple_rival_main03_03_f",
+      "flags": 4,
+      "text": "Battle Zone sudah muncul!\nCek petamu untuk menemukannya!{VAR:0114:0006}"
+    },
+    {
+      "index": 200,
+      "label": "msg_hud_simple_rival_main03_03_m",
+      "flags": 4,
+      "text": "Battle Zone sudah muncul!\nCek petamu untuk menemukannya!{VAR:0114:0005}"
+    },
+    {
+      "index": 201,
+      "label": "msg_ecb863334a7cf470adff0043e65d9cca",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C9}"
+    },
+    {
+      "index": 202,
+      "label": "msg_125b5547c024622637e553b62ccd961b",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CA}"
+    },
+    {
+      "index": 203,
+      "label": "msg_0f714b532e071e6e25d817ad3affc3b1",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CB}"
+    },
+    {
+      "index": 204,
+      "label": "msg_e07e46eaf24dad6529fc64b94189fa12",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CC}"
+    },
+    {
+      "index": 205,
+      "label": "msg_7f6d461ea7592624025454e45738bbf7",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CD}"
+    },
+    {
+      "index": 206,
+      "label": "msg_a811b56444cc02efc5fefa41da3de427",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CE}"
+    },
+    {
+      "index": 207,
+      "label": "msg_18c55b8d665eaed2ad22fb1c508b5be6",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CF}"
+    },
+    {
+      "index": 208,
+      "label": "msg_adda6ba6cb6e0e30307c3836f87f69ff",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D0}"
+    },
+    {
+      "index": 209,
+      "label": "msg_3ad78af07ff010446f152601b2ac1110",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D1}"
+    },
+    {
+      "index": 210,
+      "label": "msg_7d432741466a71d154c16dbdc22faa20",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D2}"
+    },
+    {
+      "index": 211,
+      "label": "msg_1ac83b8e0f22284535b9130d7561adac",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D3}"
+    },
+    {
+      "index": 212,
+      "label": "msg_04c55dd52bd615a65962a01df65f7b08",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D4}"
+    },
+    {
+      "index": 213,
+      "label": "msg_wildzone_01_01",
+      "flags": 4,
+      "text": "Kalau kamu Trainer dan ingin melatih\nPokémon-mu jadi kuat, pastikan mereka{VAR:BE00}\nbertarung melawan Pokémon liar."
+    },
+    {
+      "index": 214,
+      "label": "msg_wildzone_02_01",
+      "flags": 0,
+      "text": "Trik biar Poké Ball kena ke Pokémon adalah\nfokus ke target sambil menahan {ICON:ZL}!"
+    },
+    {
+      "index": 215,
+      "label": "msg_wildzone_03_speech_01",
+      "flags": 4,
+      "text": "Sahabat-sahabat terbaikku ada\ndi sini bersamaku! {ICON:Text_icon1}"
+    },
+    {
+      "index": 216,
+      "label": "msg_wildzone_03_01",
+      "flags": 4,
+      "text": "Kalau diserang Pokémon liar, pilihanmu ada\ndua: lawan pakai Pokémon-mu sendiri,{VAR:BE00}\natau kabur secepat kilat! Putuskan cepat!"
+    },
+    {
+      "index": 217,
+      "label": "msg_0ee2d7ae766b586551da3bf505cc341d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D9}"
+    },
+    {
+      "index": 218,
+      "label": "msg_wildzone_05_speech_01",
+      "flags": 0,
+      "text": "Jadi aku jongkok pakai {ICON:Stick_L_Push}...\nlalu mengendap-endap mendekat... {ICON:Text_icon1}"
+    },
+    {
+      "index": 219,
+      "label": "msg_wildzone_05_01",
+      "flags": 0,
+      "text": "Sst! Ada Pokémon pemalu di sekitar sini\nyang langsung kabur begitu melihatmu.{VAR:BE01}\nKalau mau mendekati Pokémon seperti itu,\njongkok pakai {ICON:Stick_L_Push} lalu jalan pelan-pelan."
+    },
+    {
+      "index": 220,
+      "label": "msg_39fc3954e447cbe286453ac3a2132e82",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DC}"
+    },
+    {
+      "index": 221,
+      "label": "msg_wildzone_07_01",
+      "flags": 4,
+      "text": "Meski sekarang dikelilingi Wild Zone,\ntoko kami tetap harus buka!{VAR:BE01}\nMasih ada pelanggan yang datang ke sini,\ndan banyak Pokémon juga mau roti."
+    },
+    {
+      "index": 222,
+      "label": "msg_wildzone_08_01",
+      "flags": 0,
+      "text": "Sial... Ilmu karateku masih belum cukup\nuntuk menghancurkan batu besar.{VAR:BE01}\nCoba aku ini Pokémon—pasti bisa langsung\nbelajar Move hebat pakai TM!"
+    },
+    {
+      "index": 223,
+      "label": "msg_7959a3c11b891b6089b6aa5bca750bf5",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DF}"
+    },
+    {
+      "index": 224,
+      "label": "msg_vert_talk_173",
+      "flags": 0,
+      "text": "De den."
+    },
+    {
+      "index": 225,
+      "label": "msg_vert_talk_174",
+      "flags": 0,
+      "text": "Dede!"
+    },
+    {
+      "index": 226,
+      "label": "msg_075_speech_01",
+      "flags": 0,
+      "text": "Tolong! Toloooong!\nSiapa saja, tolong! {ICON:Text_icon1}"
+    },
+    {
+      "index": 227,
+      "label": "msg_wildzone_01_01",
+      "flags": 0,
+      "text": "Wild Zone tepat di tengah kota!\nTempat yang ada demi para Pokémon liar!{VAR:BE01}\nKalau itu bikin kamu bersemangat, coba\ncek dan lawan Pokémon liar sepuasmu!"
+    },
+    {
+      "index": 228,
+      "label": "msg_wildzone_02_01",
+      "flags": 0,
+      "text": "Trik biar Poké Ball kena ke Pokémon adalah\nfokus ke target sambil menahan {ICON:ZL}!"
+    },
+    {
+      "index": 229,
+      "label": "msg_wildzone_03_01",
+      "flags": 0,
+      "text": "Lihat batu-batu besar di sekitar kota?\nKamu bisa hancurkan pakai Move yang tepat."
+    },
+    {
+      "index": 230,
+      "label": "msg_wildzone_04_01",
+      "flags": 0,
+      "text": "Kekuatan sains memang luar biasa!{VAR:BE01}\nCahaya hijau yang mengelilingi Wild Zone\nitu teknologi terbaru dari Quasartico Inc.!"
+    },
+    {
+      "index": 231,
+      "label": "msg_wildzone_05_01",
+      "flags": 0,
+      "text": "Sst! Ada Pokémon pemalu di sekitar sini\nyang langsung kabur begitu melihatmu.{VAR:BE01}\nKalau mau mendekati Pokémon seperti itu,\njongkok pakai {ICON:Stick_L_Push} lalu jalan pelan-pelan."
+    },
+    {
+      "index": 232,
+      "label": "msg_wildzone_06_01",
+      "flags": 0,
+      "text": "Nggak ada yang tahu bagian kota mana yang\njadi Battle Zone sampai malam tiba!{VAR:BE01}\nLumiose memang kota yang seru, ya?"
+    },
+    {
+      "index": 233,
+      "label": "msg_wildzone_07_01",
+      "flags": 4,
+      "text": "Meski sekarang dikelilingi Wild Zone,\ntoko kami tetap harus buka!{VAR:BE01}\nMasih ada pelanggan yang datang ke sini,\ndan banyak Pokémon juga mau roti."
+    },
+    {
+      "index": 234,
+      "label": "msg_wildzone_08_01",
+      "flags": 0,
+      "text": "Sial... Ilmu karateku masih belum cukup\nuntuk menghancurkan batu besar.{VAR:BE01}\nCoba aku ini Pokémon—pasti bisa langsung\nbelajar Move hebat pakai TM!"
+    },
+    {
+      "index": 235,
+      "label": "msg_grave_01",
+      "flags": 0,
+      "text": "Di sini bersemayam AZ, penguasa penciptaan\ndan kehancuran, sang awal dan akhir.{VAR:BE01}\nSelama 3.000 tahun ia hidup mengembara,\ntanpa teman di jalanan sunyi dunia.{VAR:BE01}\nNamun di Lumiose, ia menemukan sahabat\nsetia dan bertemu lagi dengan Pokémon terkasih.{VAR:BE01}\nDi Lumiose pula, ia mengembuskan napas\nterakhirnya."
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "category": "sk",
+  "stem": "sub_203",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_203.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_203_000_talk_01",
+      "flags": 0,
+      "text": "Pii hya?!"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_203_000_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}\nWah! Ada apa, Hoopa?{VAR:BE01}\nApa {VAR:0100:0000} bawa sesuatu\nyang bikin kamu bersemangat?{VAR:0114:01A5}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_203_000_talk_03",
+      "flags": 0,
+      "text": "Apa itu suara gemerisik bungkus permen\ndi dalam Tas kamu?{VAR:0114:01A5}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_203_000_select_01",
+      "flags": 0,
+      "text": "Iya, ini Popping Candy"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_203_000_select_02",
+      "flags": 0,
+      "text": "Kamu mau coba sedikit?"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_203_000_talk_06",
+      "flags": 4,
+      "text": "Aduh... Jujur aku agak gugup dengan\nsensasi meledak-ledak Popping Candy.{VAR:BE01}\nTapi mungkin ini bisa jadi pengalaman baru.{VAR:0114:01A5}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_203_000_talk_07",
+      "flags": 4,
+      "text": "Kayaknya aku mau coba sedikit, kalau boleh.{VAR:0114:01A5}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_203_000_talk_08",
+      "flags": 0,
+      "text": "Astaga!{VAR:0114:01A5}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_203_000_talk_09",
+      "flags": 4,
+      "text": "Aku baru saja dapat ilham—ilham tentang\ndonat baru yang luar biasa!{VAR:0114:01A5}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_203_000_talk_10",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tunggu sebentar ya,\n{VAR:0100:0000}!{VAR:0114:01A5}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_203_000_talk_11",
+      "flags": 4,
+      "text": "Baiklah! Aku sudah menemukan resep yang pas.{VAR:0114:01A5}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_203_000_talk_12",
+      "flags": 0,
+      "text": "Profil rasa donat ini minimal harus punya\n40 poin manis, 200 pedas, 400 asam,{VAR:BE00}\n280 pahit, dan 40 segar.{VAR:0114:01A5}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_203_000_talk_13",
+      "flags": 0,
+      "text": "Kabari aku kalau kamu mau coba membuatnya!{VAR:0114:01A5}"
+    },
+    {
+      "index": 13,
+      "label": "msg_17c4b63cc453dedadf6c9451856f8206",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_203_001_talk_01",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Donat Glasir Plasma{VAR:FF00:0000}-nya jadi sama\nindahnya—dan mengejutkannya—seperti harapanku.{VAR:BE00}\nBenar-benar sepadan dengan Popping Candy!{VAR:0114:01A5}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_203_001_talk_02",
+      "flags": 4,
+      "text": "Kira-kira celah Hyperspace Lumiose menarik apa\nyang menantimu setelah Hoopa makan donat ini.{VAR:0114:01A5}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_203_001_talk_03",
+      "flags": 0,
+      "text": "{VAR:0100:0000}!{VAR:0114:0008}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_203_001_talk_04",
+      "flags": 4,
+      "text": "Kamu harus ke {VAR:FF00:0006}depan stasiun{VAR:FF00:0000}, secepatnya!{VAR:0114:0008}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_203_001_talk_05",
+      "flags": 4,
+      "text": "Kayaknya masalah datang menghampiri lagi.{VAR:BE01}\nTapi apa pun itu, aku tahu kamu pasti bisa\nmengatasinya, {VAR:0100:0000}!{VAR:0114:01A5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_a0e10838cd6b3728fdbf46d19b84c1e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_203_010_talk_01",
+      "flags": 0,
+      "text": "Lihat ke atas sana!{VAR:0114:0008}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_203_010_talk_02",
+      "flags": 4,
+      "text": "Taruhan, kamu pun belum pernah lihat distorsi\nhyperspace seperti itu sebelumnya, kan?{VAR:0114:0008}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_203_010_select_01",
+      "flags": 4,
+      "text": "Memang belum"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_203_010_select_02",
+      "flags": 0,
+      "text": "Warna kuningnya baru"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_203_010_talk_03",
+      "flags": 4,
+      "text": "Aku memanggilmu karena aku nggak tahu Pokémon\nmacam apa yang menunggu di dalam sana.{VAR:0114:0008}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_203_010_talk_04",
+      "flags": 0,
+      "text": "Hei, bocah. Aku mau minta tolong.{VAR:0114:0013}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_203_010_talk_05",
+      "flags": 0,
+      "text": "Kami mendeteksi distorsi hyperspace yang\nbesar banget!{VAR:BE01}\nAku yakin ada Pokémon super kuat di dalam sana.\nKalau dia Rogue Mega Evolve, kita bisa gawat.{VAR:0114:0013}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_203_010_talk_06",
+      "flags": 0,
+      "text": "Bisa nggak kamu dan trio andalanmu tangani ini?\nAku hubungi Nona Mega Stones dan temanmu itu.{VAR:0114:0013}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_203_010_talk_07",
+      "flags": 4,
+      "text": "Oh ya, sebelum lupa—distorsinya ada di\n{VAR:FF00:0006}depan stasiun{VAR:FF00:0000} Gare de Lumiose.{VAR:0114:0013}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_203_010_select_03",
+      "flags": 0,
+      "text": "Yap, aku sudah di sana"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_203_010_select_04",
+      "flags": 0,
+      "text": "Ya, kami sudah menemukannya"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_203_010_talk_08",
+      "flags": 0,
+      "text": "Ha! Sudah kuduga. Kalau begitu, silakan\nberaksi!{VAR:0114:0013}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_203_010_talk_09",
+      "flags": 0,
+      "text": "Tahu nggak, Corbeau kayaknya cocok juga\njadi wali kota atau semacamnya.{VAR:0114:0008}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_203_010_talk_10",
+      "flags": 4,
+      "text": "Saatnya Korrina beraksi!{VAR:0114:0192}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_203_010_talk_11",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Hei, {VAR:0100:0000}. Ada kabar\nburuk—{VAR:018B:0001} tidak bisa datang.{VAR:0114:0192}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_203_010_talk_12",
+      "flags": 4,
+      "text": "Kali ini cuma kita berdua yang turun\ntangan.{VAR:0114:0192}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_203_010_talk_13",
+      "flags": 4,
+      "text": "Aku bisa menggantikannya.{VAR:0114:0008}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_203_010_talk_14",
+      "flags": 4,
+      "text": "Oh! Kamu... Emma, kan?{VAR:0114:0192}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_203_010_talk_15",
+      "flags": 0,
+      "text": "Benar! Kita bertemu di Hyperspace Lumiose\ntepat sebelum Operasi Donat Mega.{VAR:0114:0008}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_203_010_talk_16",
+      "flags": 4,
+      "text": "Kudengar kamu juga jago banget soal\nMega Evolution!{VAR:0114:0192}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_203_010_talk_17",
+      "flags": 0,
+      "text": "Ayo! Debut trio baru kita!{VAR:0114:0192}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_203_010_talk_18",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Beri tahu aku kalau kamu sudah siap,\n{VAR:0100:0000}.{VAR:0114:0008}"
+    },
+    {
+      "index": 42,
+      "label": "msg_b89c11581be8744983a8fbbc6777c7df",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_203_020_talk_01",
+      "flags": 0,
+      "text": "Siap menerjang masuk?{VAR:0114:0192}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_203_020_select_01",
+      "flags": 0,
+      "text": "Ayo berangkat!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_203_020_select_02",
+      "flags": 4,
+      "text": "Aku perlu bersiap dulu"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_203_020_talk_02",
+      "flags": 4,
+      "text": "Debut trio baru! Pastikan persiapanmu\nbenar-benar matang ya.{VAR:0114:0192}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_203_020_talk_03",
+      "flags": 4,
+      "text": "Aku siap kapan saja kamu siap. Kita harus\njaga Lumiose tetap aman!{VAR:0114:0008}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_203_020_talk_04",
+      "flags": 0,
+      "text": "Tunggu, {VAR:0100:0000}!{VAR:BE01}\nJangan masuk kalau semua Box penuh. Kamu\nharus menangkap Pokémon apa pun di dalam!{VAR:0114:0008}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_203_020_talk_05",
+      "flags": 0,
+      "text": "Insting detektifku bilang kamu butuh\ndonat khusus untuk distorsi spesial ini!{VAR:0114:0008}"
+    },
+    {
+      "index": 50,
+      "label": "msg_f7936416d2556f20552eafb421d5032e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_203_021_talk_01",
+      "flags": 0,
+      "text": "Zeraora?!{VAR:0114:0192}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_203_021_talk_02",
+      "flags": 0,
+      "text": "Itu salah satu Pokémon tipe Electric\nterkuat yang ada...{VAR:BE01}\nTak kebayang seberapa parah jadinya kalau\nRogue Mega Zeraora berkeliaran bebas!{VAR:0114:0192}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_203_021_talk_03",
+      "flags": 0,
+      "text": "Wah, Korrina—sekuat itukah dia sampai\nbikin Trainer sekalibermu gentar?{VAR:0114:0008}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_203_021_talk_04",
+      "flags": 0,
+      "text": "Ha! Bercanda, ya?{VAR:0114:0192}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_203_021_talk_05",
+      "flags": 0,
+      "text": "Kita bisa bertarung habis-habisan lawan\nZeraora yang tangguh! Aku bersemangat!{VAR:0114:0192}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_203_021_talk_06",
+      "flags": 4,
+      "text": "Dan aku senang kita bisa membebaskannya\ndari derita Rogue Mega Evolution juga!{VAR:0114:0192}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_203_021_talk_07",
+      "flags": 0,
+      "text": "Konsentrasi Mega Power di sekitarmu\nmeningkat pesat!{VAR:BE01}\nPeringatan: Rogue Mega Evolution akan terjadi!"
+    },
+    {
+      "index": 58,
+      "label": "msg_2cfbe7fbe9345b23cdef34b4cf0549f7",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_203_022_talk_01",
+      "flags": 0,
+      "text": "GROOOAR!"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_203_022_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ayo tangkap Zeraora,\n{VAR:0100:0000}!{VAR:0114:0192}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_203_022_talk_02",
+      "flags": 0,
+      "text": "Kamu memang luar biasa kuat, Zeraora.\nSalut.{VAR:0114:0192}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_203_022_talk_03",
+      "flags": 0,
+      "text": "Zeraora terkadang muncul di kota manusia,\nseperti sedang haus akan pertarungan.{VAR:BE01}\nKudengar ia bahkan sesekali bertindak\nseperti pengawal bagi orang-orang.{VAR:0114:0008}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_203_022_talk_04",
+      "flags": 0,
+      "text": "Mungkin ruang Hyperspace Lumiose ini\nlahir dari hasratnya akan duel seru.{VAR:0114:0192}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_203_022_talk_09",
+      "flags": 4,
+      "text": "Kurasa urusan kita selesai. Ayo kembali\nke Lumiose kita yang biasa!{VAR:0114:0008}"
+    },
+    {
+      "index": 65,
+      "label": "msg_9b7a4058e35e088ad2609a3c8d0fa845",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_203_040_talk_01",
+      "flags": 0,
+      "text": "Sekarang aku lebih paham bagaimana kalian\nberdua menjaga Lumiose selama ini.{VAR:0114:0008}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_203_040_talk_09",
+      "flags": 4,
+      "text": "Ini benar-benar kerja keras, jadi terima\nkasih sudah melakukannya!{VAR:0114:0008}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_203_040_talk_02",
+      "flags": 4,
+      "text": "Aww, Emma, harusnya kami yang berterima\nkasih. Tanpa kamu, Zeraora takkan teratasi!{VAR:0114:0192}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_203_040_talk_03_f",
+      "flags": 4,
+      "text": "Aku datang, aku datang! Maaf terlambat!{VAR:0114:0006}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_203_040_talk_03_m",
+      "flags": 4,
+      "text": "Aku datang, aku datang! Maaf terlambat!{VAR:0114:0005}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_203_040_talk_04",
+      "flags": 0,
+      "text": "Kami, eh... Kami sudah selesai.{VAR:0114:0192}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_203_040_talk_05_f",
+      "flags": 0,
+      "text": "Apa katamu?{VAR:BE01}\nTunggu... Emma? Jangan bilang...{VAR:0114:0006}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_203_040_talk_05_m",
+      "flags": 0,
+      "text": "Apa katamu?{VAR:BE01}\nTunggu... Emma? Jangan bilang...{VAR:0114:0005}"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_203_040_talk_06",
+      "flags": 0,
+      "text": "Betul—aku berusaha keras menggantikan\nperanmu di Hyperspace Lumiose!{VAR:0114:0008}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_203_040_talk_07",
+      "flags": 0,
+      "text": "Yap! Lumiose resmi punya trio terkuat\nyang baru!{VAR:0114:0192}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_sub_203_040_talk_08_f",
+      "flags": 0,
+      "text": "G-nggak mungkin!{VAR:0114:0006}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_203_040_talk_08_m",
+      "flags": 0,
+      "text": "G-nggak mungkin!{VAR:0114:0005}"
+    }
+  ]
+}

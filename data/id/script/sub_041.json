@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "sub_041",
+  "rel_dat_path": "ik_message/dat/English/script/sub_041.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_0996a634876dcf420751b35aff0354df",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_041_001_talk_01",
+      "flags": 4,
+      "text": "Aku ingin berseni dalam segala hal... bahkan\ndalam pertarungan Pokémon!{VAR:0114:014A}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_041_001_talk_02",
+      "flags": 0,
+      "text": "Yang bikin petarung bersinar adalah indah,\nkuat... dan betapa singkatnya semua itu!{VAR:0114:014A}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_041_001_talk_03",
+      "flags": 0,
+      "text": "Kamu belum paham maksudku?{VAR:0114:014A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_041_001_talk_04",
+      "flags": 0,
+      "text": "Kamu akan tahu kalau bertarung melawanku!{VAR:0114:014A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_041_001_talk_05",
+      "flags": 0,
+      "text": "Ajak aku bicara kalau sudah siap bertarung!{VAR:0114:014A}"
+    },
+    {
+      "index": 6,
+      "label": "msg_9b8ae1b22774002bdcf2c07ea71702b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_041_010_talk_01",
+      "flags": 4,
+      "text": "Aku mau bertarung dengan penuh seni!{VAR:0114:014A}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_041_010_select_01",
+      "flags": 0,
+      "text": "Kalau begitu, ayo!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_041_010_select_02",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_041_010_talk_02",
+      "flags": 0,
+      "text": "Jangan bikin aku menunggu begini dong!{VAR:0114:014A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_041_010_talk_03",
+      "flags": 4,
+      "text": "Demi seni... bersiaplah!{VAR:0114:014A}"
+    },
+    {
+      "index": 12,
+      "label": "msg_28256b429f314c62382191377680d8a3",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_041_020_talk_01",
+      "flags": 0,
+      "text": "Self-Destruct... Explosion!{VAR:0114:014A}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_041_020_talk_02",
+      "flags": 4,
+      "text": "Dulu aku pernah melawan Trainer yang selalu\nteriak “Ayo kerahkan segalanya!” tiap duel.{VAR:0114:014A}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_041_020_talk_03",
+      "flags": 0,
+      "text": "Berkat dia, aku dan Pokémon-ku sadar arti\nsebenarnya mengerahkan seluruh kemampuan!{VAR:0114:014A}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_041_020_talk_04",
+      "flags": 0,
+      "text": "Tapi tenang saja!{VAR:0114:014A}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_041_020_talk_06",
+      "flags": 0,
+      "text": "Tempat pertama yang kudatangi setelah duel\nselalu Pokémon Center.{VAR:0114:014A}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_041_020_talk_07",
+      "flags": 0,
+      "text": "Keindahan fana dalam pertarungan singkat...\ndan pemulihan demi membangkitkan ketangguhan!{VAR:0114:014A}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_041_020_talk_08",
+      "flags": 0,
+      "text": "Inilah gaya kami yang sesungguhnya!{VAR:0114:014A}"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "category": "script",
+  "stem": "sub_103",
+  "rel_dat_path": "ik_message/dat/English/script/sub_103.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_5e6875a2646e4a47c590e50d649a145f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_103_001_speech_01",
+      "flags": 4,
+      "text": "Yang benar saja? Mana mungkin!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_103_001_speech_02",
+      "flags": 0,
+      "text": "Hei, siapa pelanggannya di sini?!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_103_001_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Oh, hai, {VAR:0100:0000}! Maaf\nmendadak, tapi bisa bantuin aku sebentar?{VAR:0114:002C}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_103_001_talk_02",
+      "flags": 0,
+      "text": "Orang ini butuh bantuan bawa barang, tapi\npas kami tawarin jasa, permintaannya gila!{VAR:BE01}\nJadi kubilang gak bisa, eh sekarang dia\nmalah ngamuk minta battle!{VAR:0114:002C}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_103_001_talk_03",
+      "flags": 4,
+      "text": "Aku cuma minta kalian menggendong Aggron\nkesayanganku, tapi kalian bilang gak bisa?!{VAR:0114:018E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_103_001_talk_04",
+      "flags": 4,
+      "text": "Berat Aggron hampir 360 kilo! Mana ada\norang yang sanggup menggendongnya?!{VAR:0114:002C}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_103_001_talk_05",
+      "flags": 4,
+      "text": "Gak mau dengar! Berani-beraninya nawarin\njasa terus langsung mengingkarinya.{VAR:BE01}\nBakal kuhajar kalian berdua sampai kapok!{VAR:0114:018E}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_103_001_talk_06",
+      "flags": 4,
+      "text": "Aku datang ke Lumiose buat ikut Z-A Royale!{VAR:BE01}\nKalau dua anak baru kayak kalian gak bisa\nkukalahkan, mending aku pulang saja!{VAR:0114:018E}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_103_001_talk_07",
+      "flags": 0,
+      "text": "Kayaknya omongan udah gak mempan ke dia.\nAyo, hadapi dia bareng aku!{VAR:0114:002C}"
+    },
+    {
+      "index": 10,
+      "label": "msg_f00891e10baf2aab4a6bec67a654402c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_103_010_talk_01",
+      "flags": 0,
+      "text": "Kamu siap battle lawan dia bareng aku?{VAR:0114:002C}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_103_010_select_01",
+      "flags": 0,
+      "text": "Ayo, kita mulai"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_103_010_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_103_010_talk_02",
+      "flags": 0,
+      "text": "Mau sampai kapan kamu ulur-ulur waktu?{VAR:0114:002C}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_103_010_talk_03",
+      "flags": 0,
+      "text": "Ingat awal kita ketemu? Lucu ya, dulu Pancham\nbawain barangmu ke aku, eh sekarang begini.{VAR:0114:002C}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_103_010_talk_04",
+      "flags": 0,
+      "text": "Maaf soal kejadian waktu itu, dan makasih\nsudah mau bantuin aku sekarang!{VAR:0114:002C}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_103_010_talk_05",
+      "flags": 4,
+      "text": "Aggron dan Pokémon-ku yang lain bakal\nbikin kalian semua terpental!{VAR:0114:018E}"
+    },
+    {
+      "index": 18,
+      "label": "msg_28a9b4492b1e70dfc79d56b7e5f0d21b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_103_020_talk_01",
+      "flags": 4,
+      "text": "Gak nyangka Trainer di Lumiose City\nsehebat ini!{VAR:0114:018E}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_103_020_talk_02",
+      "flags": 4,
+      "text": "Oke, lupakan soal Z-A Royale! Abis jalan-\njalan sebentar, kami langsung pulang!{VAR:0114:018E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_103_020_talk_03",
+      "flags": 0,
+      "text": "“Gendong Aggron-ku,” katanya... Duh, kalau\nmintanya wajar, kami pasti senang hati{VAR:BE00}\najak dia keliling.{VAR:0114:002C}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_103_020_talk_04",
+      "flags": 0,
+      "text": "Panch!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_103_020_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Makasih, {VAR:0100:0000}. Kamu\nbeneran ngebantu!{VAR:BE01}\nAku hargai kamu mau turun tangan, padahal\ndulu kami sempat ngambil tasmu.{VAR:0114:002C}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_103_020_talk_06",
+      "flags": 4,
+      "text": "Aku juga berutang budi padamu. Lihat Pancham\nbawain tasmu waktu itu bikin aku punya ide...{VAR:0114:002C}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_103_020_talk_07",
+      "flags": 0,
+      "text": "Jadi aku buka jasa memandu turis keliling\nLumiose sambil bawain tas mereka.{VAR:0114:002C}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_103_020_talk_08",
+      "flags": 4,
+      "text": "Lagipula, Pokémon seperti Pancham bisa\nmemanjat pagar dan masuk ke tempat yang tak\nbisa dijangkau manusia.{VAR:0114:002C}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_103_020_talk_09",
+      "flags": 0,
+      "text": "Hei! Kamu telat—apa semua baik-baik saja?{VAR:0114:002D}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_103_020_talk_10",
+      "flags": 4,
+      "text": "Andre? Ya, semua beres kok.{VAR:0114:002C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_103_020_talk_11",
+      "flags": 0,
+      "text": "Kami sempat kena masalah, tapi sudah beres.\nAku ke sana sekarang!{VAR:0114:002C}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_103_020_talk_12",
+      "flags": 4,
+      "text": "Kudengar kamu tampil cukup oke di Z-A Royale.{VAR:BE01}\nJadi bangga rasanya ingat pertarungan Pokémon\npertamamu di Lumiose itu melawanku.{VAR:0114:002C}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_103_020_talk_13",
+      "flags": 4,
+      "text": "Oke, sampai jumpa nanti. Kuharap kita bisa\nketemu lagi!{VAR:0114:002C}"
+    }
+  ]
+}

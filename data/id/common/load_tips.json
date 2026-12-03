@@ -1,0 +1,1135 @@
+{
+  "category": "common",
+  "stem": "load_tips",
+  "rel_dat_path": "ik_message/dat/English/common/load_tips.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "load_tips_title_0010",
+      "flags": 0,
+      "text": "Rotom Phone"
+    },
+    {
+      "index": 1,
+      "label": "load_tips_0010",
+      "flags": 0,
+      "text": "Ponsel pintar ini dihuni Pokémon bernama {VAR:FF00:0006}Rotom{VAR:FF00:0000}.\nPonsel ini bisa melayang di udara dengan tenaganya\nsendiri, jadi tanganmu bebas melakukan hal lain."
+    },
+    {
+      "index": 2,
+      "label": "load_tips_title_0020",
+      "flags": 0,
+      "text": "Lumiose City"
+    },
+    {
+      "index": 3,
+      "label": "load_tips_0020",
+      "flags": 0,
+      "text": "Kota metropolis ini adalah permata wilayah Kalos.\nSeluruh kotanya tertata membentuk lingkaran besar,\ndengan {VAR:FF00:0006}Prism Tower{VAR:FF00:0000} menjulang megah di pusatnya."
+    },
+    {
+      "index": 4,
+      "label": "load_tips_title_0030",
+      "flags": 0,
+      "text": "Mencapai Puncak Z-A Royale"
+    },
+    {
+      "index": 5,
+      "label": "load_tips_0030",
+      "flags": 0,
+      "text": "Trainer yang mencapai {VAR:FF00:0006}Rank A {VAR:FF00:0000}di Z-A Royale akan\ndiakui sebagai Trainer terkuat di kota dan berhak\nmendapat satu permintaan dari penyelenggara turnamen."
+    },
+    {
+      "index": 6,
+      "label": "load_tips_title_0040",
+      "flags": 0,
+      "text": "Quasartico Inc."
+    },
+    {
+      "index": 7,
+      "label": "load_tips_0040",
+      "flags": 4,
+      "text": "Perusahaan besar yang menjalankan {VAR:FF00:0006}rencana tata ulang kota{VAR:FF00:0000}\nLumiose City bersama pemerintah setempat.\nGedung raksasa mereka berada di Magenta District."
+    },
+    {
+      "index": 8,
+      "label": "load_tips_title_0050",
+      "flags": 0,
+      "text": "Prism Tower"
+    },
+    {
+      "index": 9,
+      "label": "load_tips_0050",
+      "flags": 0,
+      "text": "Dikenal luas sebagai simbol Lumiose City. Dek\nobservasinya dulu terbuka untuk umum, tapi kini\nditutup sementara karena sedang dalam {VAR:FF00:0006}renovasi{VAR:FF00:0000}."
+    },
+    {
+      "index": 10,
+      "label": "load_tips_title_0060",
+      "flags": 0,
+      "text": "Mega Crystal"
+    },
+    {
+      "index": 11,
+      "label": "load_tips_0060",
+      "flags": 0,
+      "text": "Gugus kristal ini diduga terbentuk saat banyak\n{VAR:FF00:0006}Mega Power{VAR:FF00:0000} menumpuk. Pihak berwenang mengimbau agar\nkristal ini dihancurkan demi menjaga kota tetap rapi."
+    },
+    {
+      "index": 12,
+      "label": "load_tips_title_0070",
+      "flags": 0,
+      "text": "Rogue Mega Evolution"
+    },
+    {
+      "index": 13,
+      "label": "load_tips_0070",
+      "flags": 0,
+      "text": "Fenomena ini dapat terjadi saat Pokémon menyerap\n{VAR:FF00:0006}Mega Power dalam jumlah berlebih{VAR:FF00:0000}. Kondisi ini memberi\ntekanan yang berbahaya bagi tubuh Pokémon tersebut."
+    },
+    {
+      "index": 14,
+      "label": "load_tips_title_0080",
+      "flags": 0,
+      "text": "Mega Ring-mu"
+    },
+    {
+      "index": 15,
+      "label": "load_tips_0080",
+      "flags": 0,
+      "text": "Mega Ring-mu tertanam {VAR:FF00:0006}Key Stone{VAR:FF00:0000} yang menyalurkan\nkekuatan Mega Evolution dengan memperkuat ikatan\nantara kamu dan Pokémon-mu."
+    },
+    {
+      "index": 16,
+      "label": "msg_b8f2fc3b62e66cd768bc80cf0dab9607",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 17,
+      "label": "msg_aa9b472ce64b4b604678fc0a688004b5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 18,
+      "label": "msg_9373a35810d1667f4b3ee3ed585fb255",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 19,
+      "label": "msg_11541e78a1bb312c4a26279d2131a963",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 20,
+      "label": "msg_88d14715ce8a8325244e6b71ac3d66ac",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 21,
+      "label": "msg_c46f35a16114005180d4b67636d1052a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 22,
+      "label": "msg_c9c61ab089695f8ffca15ef3a578a8af",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 23,
+      "label": "msg_dd8735553e1ea1a31b6a811700d9309b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 24,
+      "label": "msg_dee317d41a2b95dbebb76f80eb5e9f35",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 25,
+      "label": "msg_2010e72589637ba082898ef4660f6ee6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 26,
+      "label": "msg_4e8a9b0a84e8240ef7947f5e21dbb173",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 27,
+      "label": "msg_b2adbd025d20b4422d2ed0a1ec9aad1d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 28,
+      "label": "msg_7c4f30694ddaedb93d33c1d5e4ea68d1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 29,
+      "label": "msg_977d6338fa3ccb7083b76dfafa28d9df",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 30,
+      "label": "msg_6d77ec9df0361df85a9e7847bb4cfaa7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 31,
+      "label": "msg_73b0ec441a0480cb849946aee27a2379",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 32,
+      "label": "load_tips_title_1010",
+      "flags": 0,
+      "text": "Berlari Cepat"
+    },
+    {
+      "index": 33,
+      "label": "load_tips_1010",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Cancel}{VAR:FF00:0000} untuk {VAR:FF00:0006}berlari cepat{VAR:FF00:0000}. Tak perlu menahan\ntombolnya—kamu akan terus berlari cepat selama\nkamu tetap bergerak."
+    },
+    {
+      "index": 34,
+      "label": "load_tips_title_1020",
+      "flags": 0,
+      "text": "Peluang Tangkap"
+    },
+    {
+      "index": 35,
+      "label": "load_tips_1020",
+      "flags": 0,
+      "text": "Saat membidik Pokémon liar dengan {VAR:FF00:0008}{ICON:ZL}{VAR:FF00:0000}, perhatikan\n{VAR:FF00:0006}ikon ∧{VAR:FF00:0000} yang muncul. Makin banyak ikon tersebut,\nmakin mudah kamu menangkap Pokémon itu."
+    },
+    {
+      "index": 36,
+      "label": "load_tips_title_1030",
+      "flags": 0,
+      "text": "Berjongkok"
+    },
+    {
+      "index": 37,
+      "label": "load_tips_1030",
+      "flags": 0,
+      "text": "Kamu bisa berjongkok dengan menekan {VAR:FF00:0008}{ICON:Stick_L}{VAR:FF00:0000}. Berjongkok\ndi rumput tinggi atau balik penghalang membantu\n{VAR:FF00:0006}menyembunyikan keberadaanmu{VAR:FF00:0000} agar tak mudah terlihat."
+    },
+    {
+      "index": 38,
+      "label": "load_tips_title_1040",
+      "flags": 4,
+      "text": "Memakai Aplikasi Kamera"
+    },
+    {
+      "index": 39,
+      "label": "load_tips_1040",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Minus} {VAR:FF00:0000}untuk membuka kamera Rotom Phone.\nJika kamu {VAR:FF00:0006}menahan{VAR:FF00:0000} {VAR:FF00:0008}{ICON:Minus} {VAR:FF00:0000}saat membuka aplikasi,\nkamu akan langsung masuk ke mode swafoto."
+    },
+    {
+      "index": 40,
+      "label": "load_tips_title_1050",
+      "flags": 0,
+      "text": "Mengubah Sudut Pandang Saat Membidik"
+    },
+    {
+      "index": 41,
+      "label": "load_tips_1050",
+      "flags": 0,
+      "text": "Saat membidik Pokémon dengan {VAR:FF00:0008}{ICON:ZL}{VAR:FF00:0000}, kamu bisa menahan\n{VAR:FF00:0008}{ICON:R} {VAR:FF00:0000}lalu memakai {VAR:FF00:0008}{ICON:Stick_R}{VAR:FF00:0000} untuk {VAR:FF00:0006}melihat sekitar {VAR:FF00:0000}tanpa\nkehilangan fokus pada Pokémon targetmu."
+    },
+    {
+      "index": 42,
+      "label": "load_tips_title_2010",
+      "flags": 0,
+      "text": "Menu Utama"
+    },
+    {
+      "index": 43,
+      "label": "load_tips_2010",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Sp_1}{VAR:FF00:0000} untuk membuka {VAR:FF00:0006}menu utama{VAR:FF00:0000}. Dari sini,\nkamu bisa mengecek kondisi party-mu, memakai item,\ndan lainnya."
+    },
+    {
+      "index": 44,
+      "label": "load_tips_title_2020",
+      "flags": 0,
+      "text": "Bantuan & Pengaturan"
+    },
+    {
+      "index": 45,
+      "label": "load_tips_2020",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:L} {VAR:FF00:0000}dari menu utama untuk membuka menu Bantuan\n& Pengaturan. Kamu bisa mengecek kontrol game,\nmembaca tips, serta {VAR:FF00:0006}mengubah pengaturan tertentu{VAR:FF00:0000}."
+    },
+    {
+      "index": 46,
+      "label": "load_tips_title_2030",
+      "flags": 0,
+      "text": "Nama Panggilan Pokémon"
+    },
+    {
+      "index": 47,
+      "label": "load_tips_2030",
+      "flags": 4,
+      "text": "Jika kamu memilih Pokémon di Box, kamu bisa memberinya\n{VAR:FF00:0006}nama panggilan{VAR:FF00:0000}. Kamu bisa mengubahnya sesuka hati\njika kamu adalah Trainer asli Pokémon tersebut."
+    },
+    {
+      "index": 48,
+      "label": "load_tips_title_2040",
+      "flags": 0,
+      "text": "Riset Mable"
+    },
+    {
+      "index": 49,
+      "label": "load_tips_2040",
+      "flags": 0,
+      "text": "Kamu bisa mendapat {VAR:FF00:0006}hadiah berharga{VAR:FF00:0000}, termasuk TM,\ndengan membantu Riset Mable. Permintaan riset baru\nakan terus ditambahkan dari waktu ke waktu."
+    },
+    {
+      "index": 50,
+      "label": "load_tips_title_2050",
+      "flags": 0,
+      "text": "Foto Profil Z-A Royale-mu"
+    },
+    {
+      "index": 51,
+      "label": "load_tips_2050",
+      "flags": 0,
+      "text": "Saat membuka aplikasi Z-A Royale, kamu bisa menekan\n{VAR:FF00:0008}{ICON:Sp_2}{VAR:FF00:0000} untuk {VAR:FF00:0006}mengambil ulang foto profil{VAR:FF00:0000}. Ekspresikan\ndirimu lewat foto agar lawan tahu siapa yang dihadapi!"
+    },
+    {
+      "index": 52,
+      "label": "load_tips_title_2060",
+      "flags": 0,
+      "text": "Mempelajari Jurus Baru"
+    },
+    {
+      "index": 53,
+      "label": "load_tips_2060",
+      "flags": 0,
+      "text": "Cek efek, kekuatan, dan detail lain dari jurus baru\nyang dipelajari Pokémon-mu, lalu tentukan mana yang\ningin dipasang sebagai {VAR:FF00:0006}jurus aktif{VAR:FF00:0000} mereka."
+    },
+    {
+      "index": 54,
+      "label": "load_tips_title_2070",
+      "flags": 0,
+      "text": "Tukar Pokémon"
+    },
+    {
+      "index": 55,
+      "label": "load_tips_2070",
+      "flags": 0,
+      "text": "Kamu bisa bertukar Pokémon dengan teman lewat\ninternet atau koneksi lokal. Pokémon yang kamu terima\ndari orang lain akan {VAR:FF00:0006}naik level lebih cepat{VAR:FF00:0000}."
+    },
+    {
+      "index": 56,
+      "label": "load_tips_title_2080",
+      "flags": 0,
+      "text": "Item Dipegang Pokémon"
+    },
+    {
+      "index": 57,
+      "label": "load_tips_2080",
+      "flags": 0,
+      "text": "Beberapa item memiliki efek khusus saat {VAR:FF00:0006}dipegang{VAR:FF00:0000}\n{VAR:FF00:0006}oleh Pokémon{VAR:FF00:0000}. Pilih item terbaik untuk Pokémon-mu\ndengan membaca deskripsi masing-masing item."
+    },
+    {
+      "index": 58,
+      "label": "load_tips_title_3010",
+      "flags": 0,
+      "text": "Menjual Item"
+    },
+    {
+      "index": 59,
+      "label": "load_tips_3010",
+      "flags": 0,
+      "text": "Beberapa item, seperti {VAR:FF00:0006}Pretty Feathers{VAR:FF00:0000} dan {VAR:FF00:0006}Tiny{VAR:FF00:0000}\n{VAR:FF00:0006}Mushrooms{VAR:FF00:0000}, bisa dijual dengan harga lumayan mahal.\nJual saja saat kamu sedang butuh uang."
+    },
+    {
+      "index": 60,
+      "label": "load_tips_title_3020",
+      "flags": 0,
+      "text": "Lokasi Tujuan"
+    },
+    {
+      "index": 61,
+      "label": "load_tips_3020",
+      "flags": 0,
+      "text": "Pokémon Center, kafe, dan tempat sejenis akan tercatat\nsebagai {VAR:FF00:0006}titik perjalanan {VAR:FF00:0000}di petamu setelah dikunjungi."
+    },
+    {
+      "index": 62,
+      "label": "load_tips_title_3030",
+      "flags": 4,
+      "text": "Penghalang Akibat Pokémon"
+    },
+    {
+      "index": 63,
+      "label": "load_tips_3030",
+      "flags": 0,
+      "text": "Kamu mungkin menemukan {VAR:FF00:0006}penghalang{VAR:FF00:0000} di sekitar kota,\nseperti batu besar atau semak duri, akibat aktivitas\nPokémon. Ada yang hanya bisa disingkirkan jurus tertentu."
+    },
+    {
+      "index": 64,
+      "label": "load_tips_title_3040",
+      "flags": 4,
+      "text": "Alpha Pokémon"
+    },
+    {
+      "index": 65,
+      "label": "load_tips_3040",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Alpha Pokémon{VAR:FF00:0000} berukuran jauh lebih besar dari\nspesiesnya. Selain itu, mereka selalu menguasai satu\njurus yang biasanya tak bisa dipelajari spesiesnya."
+    },
+    {
+      "index": 66,
+      "label": "load_tips_title_3050",
+      "flags": 0,
+      "text": "Canari Plush"
+    },
+    {
+      "index": 67,
+      "label": "load_tips_3050",
+      "flags": 0,
+      "text": "Sekadar memiliki {VAR:FF00:0006}Canari Plush{VAR:FF00:0000} saja sudah memberi\nkeuntungan, seperti menaikkan peluang menangkap\nPokémon liar. Dapatkan di Racine Construction."
+    },
+    {
+      "index": 68,
+      "label": "load_tips_title_3060",
+      "flags": 4,
+      "text": "Kegunaan Mega Shard"
+    },
+    {
+      "index": 69,
+      "label": "load_tips_3060",
+      "flags": 4,
+      "text": "Dapatkan {VAR:FF00:0006}Mega Shard{VAR:FF00:0000} dengan menghancurkan gugus\nMega Crystal di kota. Resepsionis di Quasartico Inc.\nakan menukarkan shard ini dengan Mega Stone."
+    },
+    {
+      "index": 70,
+      "label": "load_tips_title_3070",
+      "flags": 0,
+      "text": "Bersantai di Kafe"
+    },
+    {
+      "index": 71,
+      "label": "load_tips_3070",
+      "flags": 4,
+      "text": "Konon, meluangkan waktu bersantai dengan Pokémon-mu\ndi {VAR:FF00:0006}kafe{VAR:FF00:0000} tak hanya memulihkan HP mereka, tapi juga\nmempererat ikatan kalian."
+    },
+    {
+      "index": 72,
+      "label": "load_tips_title_3080",
+      "flags": 0,
+      "text": "Seed of Mastery"
+    },
+    {
+      "index": 73,
+      "label": "load_tips_3080",
+      "flags": 4,
+      "text": "Jika kamu memberi {VAR:FF00:0006}Seed of Mastery{VAR:FF00:0000} ke Josée di\nJustice Dojo, ia bisa meningkatkan salah satu jurus\nPokémon-mu agar bisa dipakai sebagai Plus Move."
+    },
+    {
+      "index": 74,
+      "label": "load_tips_title_3090",
+      "flags": 0,
+      "text": "Pokémon Siang dan Malam"
+    },
+    {
+      "index": 75,
+      "label": "load_tips_3090",
+      "flags": 0,
+      "text": "Pokémon yang muncul malam dan siang bisa\nberbeda. Kalau susah mencari spesies tertentu,\ncoba cari lagi di {VAR:FF00:0006}waktu yang berbeda{VAR:FF00:0000}."
+    },
+    {
+      "index": 76,
+      "label": "load_tips_title_3100",
+      "flags": 0,
+      "text": "Menaikkan Level Pokémon"
+    },
+    {
+      "index": 77,
+      "label": "load_tips_3100",
+      "flags": 4,
+      "text": "Kalau mau menaikkan level Pokémon-mu,\nmengalahkan Trainer di {VAR:FF00:0006}Battle Zone{VAR:FF00:0000} adalah\ncara yang paling efisien."
+    },
+    {
+      "index": 78,
+      "label": "load_tips_title_3110",
+      "flags": 0,
+      "text": "Poké Ball yang Hilang"
+    },
+    {
+      "index": 79,
+      "label": "load_tips_3110",
+      "flags": 4,
+      "text": "Kalau lemparan Poké Ball-mu ke Pokémon liar\nmeleset, tenang! {VAR:FF00:0006}Kolektor Poké Ball hilang{VAR:FF00:0000}\nakan memungut bola yang terbuang itu."
+    },
+    {
+      "index": 80,
+      "label": "load_tips_title_3120",
+      "flags": 0,
+      "text": "Beragam Jenis Poké Ball"
+    },
+    {
+      "index": 81,
+      "label": "load_tips_3120",
+      "flags": 0,
+      "text": "Selain jenis dasar, ada banyak {VAR:FF00:0006}jenis Poké Ball{VAR:FF00:0000}\n{VAR:FF00:0006}dengan efek berbeda{VAR:FF00:0000}. Sambil menahan {VAR:FF00:0008}{ICON:ZR}{VAR:FF00:0000} untuk\nmembidik, tekan {VAR:FF00:0008}{ICON:Button_Left}{VAR:FF00:0000} atau {VAR:FF00:0008}{ICON:Button_Right}{VAR:FF00:0000} untuk menggantinya."
+    },
+    {
+      "index": 82,
+      "label": "load_tips_title_3130",
+      "flags": 0,
+      "text": "Teknik Menangkap"
+    },
+    {
+      "index": 83,
+      "label": "load_tips_3130",
+      "flags": 4,
+      "text": "Kalau kamu {VAR:FF00:0006}melempar dari belakang Pokémon{VAR:FF00:0000} dengan\nPoké Ball, peluang tangkapmu lebih besar. Teknik\nini dikenal sebagai back strike."
+    },
+    {
+      "index": 84,
+      "label": "load_tips_title_3140",
+      "flags": 0,
+      "text": "Stone Emporium"
+    },
+    {
+      "index": 85,
+      "label": "load_tips_3140",
+      "flags": 0,
+      "text": "Stone Emporium di Vernal Avenue menjual\n{VAR:FF00:0006}Mega{VAR:FF00:0000} {VAR:FF00:0006}Stone{VAR:FF00:0000} serta berbagai batu lainnya,\nseperti Evolution Stone."
+    },
+    {
+      "index": 86,
+      "label": "load_tips_title_3150",
+      "flags": 0,
+      "text": "Lumi Cab"
+    },
+    {
+      "index": 87,
+      "label": "load_tips_3150",
+      "flags": 0,
+      "text": "Naik taksi adalah cara cepat pergi ke {VAR:FF00:0006}tempat{VAR:FF00:0000}\n{VAR:FF00:0006}yang belum pernah kamu kunjungi{VAR:FF00:0000}. Plus, kamu bisa\ndengar gosip seru dari sopir taksi Lumiose!"
+    },
+    {
+      "index": 88,
+      "label": "msg_9f68b1cfbaa9d4888f883284426bf73b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_c473140ea1d3c713c3b8b1197f63131a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "load_tips_title_3170",
+      "flags": 0,
+      "text": "Bangku"
+    },
+    {
+      "index": 91,
+      "label": "load_tips_3170",
+      "flags": 0,
+      "text": "Kamu bisa {VAR:FF00:0006}menghabiskan waktu{VAR:FF00:0000} dengan duduk di\nbangku yang tersebar di Lumiose City. Bangku selalu\nada di samping Pokémon Center dan area lain."
+    },
+    {
+      "index": 92,
+      "label": "load_tips_title_3180",
+      "flags": 0,
+      "text": "Hyper Training"
+    },
+    {
+      "index": 93,
+      "label": "load_tips_3180",
+      "flags": 0,
+      "text": "Statistik Pokémon-mu bisa dilatih intensif di\nJustice Dojo. Tapi ingat, layanan ini butuh\n{VAR:FF00:0006}Bottle Cap{VAR:FF00:0000}, item yang langka dan berharga!"
+    },
+    {
+      "index": 94,
+      "label": "load_tips_title_3190",
+      "flags": 4,
+      "text": "Pokémon Mengamuk"
+    },
+    {
+      "index": 95,
+      "label": "load_tips_3190",
+      "flags": 4,
+      "text": "Jika terus-terusan melempar Poké Ball ke Pokémon,\nia bisa mengamuk. Pokémon {VAR:FF00:0006}tak bisa ditangkap{VAR:FF00:0000}\nselama berada dalam kondisi ini."
+    },
+    {
+      "index": 96,
+      "label": "load_tips_title_3200",
+      "flags": 0,
+      "text": "Jurus yang Dipelajari dari TM"
+    },
+    {
+      "index": 97,
+      "label": "load_tips_3200",
+      "flags": 0,
+      "text": "Jurus yang dipelajari lewat TM {VAR:FF00:0006}tak bisa{VAR:FF00:0000}\n{VAR:FF00:0006}dikuasai sendiri{VAR:FF00:0000} oleh Pokémon-mu. Josée dari\nFist of Justice bisa meng-upgrade-nya jadi Plus Move."
+    },
+    {
+      "index": 98,
+      "label": "load_tips_title_4010",
+      "flags": 0,
+      "text": "Waspadai Pokémon Liar!"
+    },
+    {
+      "index": 99,
+      "label": "load_tips_4010",
+      "flags": 4,
+      "text": "Jika Trainer terlalu sering terkena serangan Pokémon\nliar, mereka akan {VAR:FF00:0006}pingsan{VAR:FF00:0000}. Kalau merasa dalam bahaya,\nlebih baik segera lari menghindar."
+    },
+    {
+      "index": 100,
+      "label": "load_tips_title_4020",
+      "flags": 0,
+      "text": "Menukar Pokémon"
+    },
+    {
+      "index": 101,
+      "label": "load_tips_4020",
+      "flags": 0,
+      "text": "Pilih Pokémon di party dengan {VAR:FF00:0008}{ICON:Button_Left} {VAR:FF00:0000}atau {VAR:FF00:0008}{ICON:Button_Right}{VAR:FF00:0000}.\nLalu tekan {VAR:FF00:0008}{ICON:Button_Up}{VAR:FF00:0000} untuk {VAR:FF00:0006}menukarnya{VAR:FF00:0000} ke pertarungan.\nMemilih Pokémon yang tepat adalah kunci kemenangan."
+    },
+    {
+      "index": 102,
+      "label": "load_tips_title_4030",
+      "flags": 0,
+      "text": "Statistik Speed"
+    },
+    {
+      "index": 103,
+      "label": "load_tips_4030",
+      "flags": 0,
+      "text": "Makin tinggi {VAR:FF00:0006}Speed {VAR:FF00:0000}Pokémon, makin cepat ia\nbisa memakai jurus—dengan kata lain, stat ini\nmemperpendek waktu cooldown antarjurus."
+    },
+    {
+      "index": 104,
+      "label": "load_tips_title_4040",
+      "flags": 0,
+      "text": "Jurus Physical"
+    },
+    {
+      "index": 105,
+      "label": "load_tips_4040",
+      "flags": 0,
+      "text": "Jurus bertipe {VAR:FF00:0006}physical{VAR:FF00:0000} menghasilkan damage lebih\nbesar jika pengguna punya Attack tinggi, tapi lebih\nkecil jika target punya Defense tinggi."
+    },
+    {
+      "index": 106,
+      "label": "load_tips_title_4050",
+      "flags": 0,
+      "text": "Jurus Special"
+    },
+    {
+      "index": 107,
+      "label": "load_tips_4050",
+      "flags": 0,
+      "text": "Jurus bertipe {VAR:FF00:0006}special{VAR:FF00:0000} menghasilkan damage lebih\nbesar jika pengguna punya Sp. Atk tinggi, tapi lebih\nkecil jika target punya Sp. Def tinggi."
+    },
+    {
+      "index": 108,
+      "label": "load_tips_title_4060",
+      "flags": 0,
+      "text": "Jurus Status"
+    },
+    {
+      "index": 109,
+      "label": "load_tips_4060",
+      "flags": 0,
+      "text": "Jurus kategori {VAR:FF00:0006}status{VAR:FF00:0000} punya beragam efek,\nseperti menaikkan stat milikmu sementara waktu\natau memberi efek merugikan pada lawan."
+    },
+    {
+      "index": 110,
+      "label": "load_tips_title_4070",
+      "flags": 0,
+      "text": "Menumpuk Jurus Status"
+    },
+    {
+      "index": 111,
+      "label": "load_tips_4070",
+      "flags": 4,
+      "text": "Memakai beberapa jurus peningkat stat yang sama\ntidak akan melipatgandakan efeknya, tapi akan\nmembuat peningkatan stat itu {VAR:FF00:0006}bertahan lebih lama{VAR:FF00:0000}."
+    },
+    {
+      "index": 112,
+      "label": "load_tips_title_4080",
+      "flags": 0,
+      "text": "Kondisi Bingung"
+    },
+    {
+      "index": 113,
+      "label": "load_tips_4080",
+      "flags": 0,
+      "text": "Pokémon yang {VAR:FF00:0006}bingung{VAR:FF00:0000} akan bertingkah aneh.\nNamun, mereka akan pulih otomatis setelah\nbeberapa saat."
+    },
+    {
+      "index": 114,
+      "label": "load_tips_title_4090",
+      "flags": 0,
+      "text": "Status Mengantuk"
+    },
+    {
+      "index": 115,
+      "label": "load_tips_4090",
+      "flags": 4,
+      "text": "Jika Pokémon {VAR:FF00:0006}mengantuk{VAR:FF00:0000}, waktu cooldown jurusnya\nakan menjadi lebih lama. Kondisi ini bisa\ndisembuhkan dengan Awakening."
+    },
+    {
+      "index": 116,
+      "label": "load_tips_title_4100",
+      "flags": 0,
+      "text": "Status Lumpuh"
+    },
+    {
+      "index": 117,
+      "label": "load_tips_4100",
+      "flags": 4,
+      "text": "Jika Pokémon {VAR:FF00:0006}lumpuh{VAR:FF00:0000}, kecepatan geraknya\nakan melambat. Kondisi ini bisa disembuhkan\ndengan memakai Paralyze Heal."
+    },
+    {
+      "index": 118,
+      "label": "load_tips_title_4110",
+      "flags": 0,
+      "text": "Status Keracunan"
+    },
+    {
+      "index": 119,
+      "label": "load_tips_4110",
+      "flags": 4,
+      "text": "Pokémon yang {VAR:FF00:0006}keracunan{VAR:FF00:0000} akan kehilangan HP perlahan.\nJika {VAR:FF00:0006}keracunan{VAR:FF00:0000} {VAR:FF00:0006}parah{VAR:FF00:0000}, HP yang berkurang makin besar.\nGunakan Antidote untuk menyembuhkan racun."
+    },
+    {
+      "index": 120,
+      "label": "load_tips_title_4120",
+      "flags": 0,
+      "text": "Status Terbakar"
+    },
+    {
+      "index": 121,
+      "label": "load_tips_4120",
+      "flags": 4,
+      "text": "Pokémon yang {VAR:FF00:0006}terbakar{VAR:FF00:0000} akan terus kehilangan HP,\ndan kekuatan jurus fisiknya melemah. Luka bakar\nbisa diobati dengan memakai Burn Heal."
+    },
+    {
+      "index": 122,
+      "label": "load_tips_title_4130",
+      "flags": 0,
+      "text": "Status Membeku"
+    },
+    {
+      "index": 123,
+      "label": "load_tips_4130",
+      "flags": 4,
+      "text": "Pokémon yang {VAR:FF00:0006}membeku{VAR:FF00:0000} tidak akan bisa bergerak\nselama beberapa waktu. Gunakan Ice Heal untuk\nmencairkannya."
+    },
+    {
+      "index": 124,
+      "label": "load_tips_title_4140",
+      "flags": 0,
+      "text": "Dasar-Dasar Plus Move"
+    },
+    {
+      "index": 125,
+      "label": "load_tips_4140",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Plus}{VAR:FF00:0000} sebelum memilih jurus untuk memakainya\nsebagai {VAR:FF00:0006}Plus Move{VAR:FF00:0000}. Plus Move memakai sedikit Mega Power\ntapi punya daya serang dan area efek lebih besar."
+    },
+    {
+      "index": 126,
+      "label": "load_tips_title_4150",
+      "flags": 0,
+      "text": "Plus Move yang Sangat Efektif"
+    },
+    {
+      "index": 127,
+      "label": "load_tips_4150",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Plus Move{VAR:FF00:0000} yang sangat efektif menghasilkan damage\njauh lebih besar dibanding jurus biasa yang sangat efektif."
+    },
+    {
+      "index": 128,
+      "label": "load_tips_title_4160",
+      "flags": 0,
+      "text": "Plus Move Kategori Status"
+    },
+    {
+      "index": 129,
+      "label": "load_tips_4160",
+      "flags": 4,
+      "text": "Jika jurus status dipakai sebagai {VAR:FF00:0006}Plus Move{VAR:FF00:0000},\nefeknya meningkat sesuai jurus yang dipilih. Misalnya,\ndurasi efek beberapa jurus bisa bertahan lebih lama."
+    },
+    {
+      "index": 130,
+      "label": "load_tips_title_4170",
+      "flags": 0,
+      "text": "Plus Move Tidak Bisa Diblokir"
+    },
+    {
+      "index": 131,
+      "label": "load_tips_4170",
+      "flags": 0,
+      "text": "Jurus seperti {VAR:FF00:0006}Protect{VAR:FF00:0000} atau {VAR:FF00:0006}Detect{VAR:FF00:0000} bisa melindungi\nPokémon dari serangan lawan. Namun, jurus tersebut\ntidak bisa menahan Plus Move."
+    },
+    {
+      "index": 132,
+      "label": "load_tips_title_4180",
+      "flags": 0,
+      "text": "Plus Move Pokémon Mega Evolution"
+    },
+    {
+      "index": 133,
+      "label": "load_tips_4180",
+      "flags": 0,
+      "text": "Pokémon yang sedang Mega Evolve otomatis memakai\njurus sebagai Plus Move—bahkan {VAR:FF00:0006}yang belum dikuasai{VAR:FF00:0000}."
+    },
+    {
+      "index": 134,
+      "label": "load_tips_title_4190",
+      "flags": 0,
+      "text": "Kekuatan di Mega Ring-mu"
+    },
+    {
+      "index": 135,
+      "label": "load_tips_4190",
+      "flags": 0,
+      "text": "Mega Ring-mu mengisi {VAR:FF00:0006}Mega Power{VAR:FF00:0000} tiap kali kamu\nmenyuruh Pokémon memakai jurus. Makin dekat posisimu\ndengan Pokémon-mu, makin banyak Mega Power didapat."
+    },
+    {
+      "index": 136,
+      "label": "load_tips_title_4200",
+      "flags": 0,
+      "text": "Efektivitas Tipe Pokémon Rogue Mega"
+    },
+    {
+      "index": 137,
+      "label": "load_tips_4200",
+      "flags": 4,
+      "text": "Jurus Pokémon Rogue Mega Evolution sangatlah kuat.\nSerangan yang biasanya tak mempan pada tipe\nPokémon-mu pun akan {VAR:FF00:0006}tetap memberi damage{VAR:FF00:0000}."
+    },
+    {
+      "index": 138,
+      "label": "load_tips_title_4210",
+      "flags": 4,
+      "text": "Memakai Item Saat Bertarung"
+    },
+    {
+      "index": 139,
+      "label": "load_tips_4210",
+      "flags": 0,
+      "text": "Saat bertarung, tekan {VAR:FF00:0008}{ICON:Sp_1} {VAR:FF00:0000}untuk membuka menu\ndan memakai Potion atau item lain. Setelah memakai item,\n{VAR:FF00:0006}kamu harus menunggu sebentar untuk pakai lagi{VAR:FF00:0000}."
+    },
+    {
+      "index": 140,
+      "label": "load_tips_title_4220",
+      "flags": 4,
+      "text": "Catatan tentang Titik Perjalanan"
+    },
+    {
+      "index": 141,
+      "label": "load_tips_4220",
+      "flags": 0,
+      "text": "Kamu {VAR:FF00:0006}tak bisa memilih titik perjalanan{VAR:FF00:0000} di peta saat\nsedang bertarung melawan Pokémon liar. Pastikan kamu\nberada di lokasi aman sebelum menggunakannya."
+    },
+    {
+      "index": 142,
+      "label": "load_tips_title_5010",
+      "flags": 0,
+      "text": "Menyelinap"
+    },
+    {
+      "index": 143,
+      "label": "load_tips_5010",
+      "flags": 4,
+      "text": "Jika lawan {VAR:FF00:0006}menyadari keberadaanmu{VAR:FF00:0000} di Battle Zone,\nkamu akan langsung masuk ke pertarungan. Bergeraklah\npelan agar tidak ketahuan!"
+    },
+    {
+      "index": 144,
+      "label": "load_tips_title_5020",
+      "flags": 0,
+      "text": "Trainer Berperingkat Lebih Tinggi"
+    },
+    {
+      "index": 145,
+      "label": "load_tips_5020",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Trainer dengan peringkat lebih tinggi darimu{VAR:FF00:0000} di\nBattle Zone sering mencoba menyergapmu untuk bertarung."
+    },
+    {
+      "index": 146,
+      "label": "load_tips_title_5030",
+      "flags": 0,
+      "text": "Peringkat Lawanmu"
+    },
+    {
+      "index": 147,
+      "label": "load_tips_5030",
+      "flags": 4,
+      "text": "Di Battle Zone, {VAR:FF00:0006}makin tinggi peringkat lawanmu{VAR:FF00:0000},\nmakin banyak medali hadiah yang kamu dapat\nsetelah mengalahkan mereka."
+    },
+    {
+      "index": 148,
+      "label": "load_tips_title_5040",
+      "flags": 0,
+      "text": "Bonus Mengalahkan Trainer"
+    },
+    {
+      "index": 149,
+      "label": "load_tips_5040",
+      "flags": 0,
+      "text": "Saat medali hadiahmu dihitung di akhir malam,\nkamu akan mendapat bonus sesuai {VAR:FF00:0006}jumlah Trainer{VAR:FF00:0000}\nyang kamu kalahkan di Battle Zone malam itu."
+    },
+    {
+      "index": 150,
+      "label": "load_tips_title_5050",
+      "flags": 0,
+      "text": "Bonus Card"
+    },
+    {
+      "index": 151,
+      "label": "load_tips_5050",
+      "flags": 4,
+      "text": "Terkadang, ada kartu bonus {VAR:FF00:0006}spesial{VAR:FF00:0000} yang memberi\nhadiah besar dengan mudah. Cari kartu dengan angka\npoin yang bersinar."
+    },
+    {
+      "index": 152,
+      "label": "load_tips_title_5060",
+      "flags": 0,
+      "text": "Hadiah dari Trainer"
+    },
+    {
+      "index": 153,
+      "label": "load_tips_5060",
+      "flags": 0,
+      "text": "Beberapa lawan di Battle Zone akan memberimu\n{VAR:FF00:0006}hadiah{VAR:FF00:0000} atau menyembuhkan Pokémon-mu setelah\nkamu mengalahkan mereka."
+    },
+    {
+      "index": 154,
+      "label": "msg_e7835d39044a40d5891b4978078e5b9d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 155,
+      "label": "msg_7938582ab29140014f875ff3a97ef90c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 156,
+      "label": "msg_81d269bdfbd1f8951328543360d6da24",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 157,
+      "label": "msg_8962f001f843697b4cd2f7aa839ce510",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 158,
+      "label": "msg_b2692d749be61d19556c04064e22c527",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 159,
+      "label": "msg_184a3ec91ed243cd492fa6ec9737f2d7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 160,
+      "label": "msg_b0d146b43578bf830c3656e4ab92f27d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 161,
+      "label": "msg_bf1fb30b1cfaf90785a5924332ad4ffe",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 162,
+      "label": "msg_6e03d1f9ef48d26e0d0d9038da341e57",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 163,
+      "label": "msg_5969674675277cb21f15c29dda63af0f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 164,
+      "label": "msg_a368ba596af79ba3bc0e664942b99115",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 165,
+      "label": "msg_b6da8a28b5447b0444fa883e9c00a780",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 166,
+      "label": "msg_721238ecc3716995e91a85c2434e2397",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 167,
+      "label": "msg_133626f5a05c51563c89be241596eb19",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 168,
+      "label": "msg_ecb5ce305b51d8afbc1dbc4ff9ea67de",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 169,
+      "label": "msg_e51af8e2997b276a091130eea447ed76",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 170,
+      "label": "msg_d721d5c782ee8ca6d251e7ce35c9a6f5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 171,
+      "label": "msg_8b80e3436c77b75a4ef13028b4ec486e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 172,
+      "label": "msg_d659dd13e070a0e3a70e7fb3143a1b5c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 173,
+      "label": "msg_70cbfd6c6997ae1ee176c283f9872776",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 174,
+      "label": "msg_71bc1dc66e54a2add091b31e5e439950",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 175,
+      "label": "msg_d3ef891f65eac051f9eb6f80931e55d9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 176,
+      "label": "msg_0868dddb2774a51429b43075f4a3df6d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 177,
+      "label": "msg_2899132c6d8cce9701d1ab62f542b05c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 178,
+      "label": "msg_a23cfa837725d1a3b4b4209550ee3965",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 179,
+      "label": "msg_137322ee80826ad5f17a91b7ae3aa7f2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 180,
+      "label": "msg_79bcf6e2e7f6a839fb18d0c6f249dfca",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 181,
+      "label": "msg_fd348669b9bdc4f79a407baf0acc70c2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 182,
+      "label": "msg_e891dd04ad75a5c4a67ec576103658cd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 183,
+      "label": "msg_d40f0239875d6f2c82d4276ae54e38ff",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 184,
+      "label": "msg_adfd63a891d7bd3f11c3febe0ed3c5ab",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 185,
+      "label": "msg_838726f0bb7d4101cf1335a88a1a9e34",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 186,
+      "label": "msg_8b24e8dda3b0f83e8276e6da79ed9e17",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 187,
+      "label": "msg_ca43f1c6f0801c7202d560ba4aa938a8",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "category": "sk",
+  "stem": "sub_164",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_164.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_164_01_talk_01",
+      "flags": 0,
+      "text": "Sungguh ramah dirimu datang jauh-jauh\nmenemui kami, {VAR:0100:0000}.{VAR:BE01}\nIzinkan aku membalasnya dengan menantangmu\ndalam pertarungan Pokémon!{VAR:0114:0015}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_164_01_talk_02",
+      "flags": 0,
+      "text": "Kamu bicara padaku dulu, bukan Nona\nJacinthe? Selera yang bagus juga.{VAR:BE01}\nBaiklah, waktunya bertarung!{VAR:0114:0016}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_164_01_talk_03",
+      "flags": 0,
+      "text": "Tunggu dulu! Jumlahnya nggak adil tuh!\nAku bantu ya, {VAR:0100:0000}!{VAR:0114:000C}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_164_01_talk_04",
+      "flags": 0,
+      "text": "Sudah siap? Ayo langsung bertarung!{VAR:0114:000C}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_164_01_select_01",
+      "flags": 0,
+      "text": "Ayo!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_164_01_select_02",
+      "flags": 0,
+      "text": "Tunggu!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_164_01_talk_05",
+      "flags": 0,
+      "text": "Ya, wajar sih, ini semua mendadak banget!{VAR:BE01}\nBicara saja dengan salah satu anggota SBC\ndi sini kalau kamu sudah siap!{VAR:0114:000C}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_164_01_talk_06",
+      "flags": 0,
+      "text": "Ayo tunjukkan pada dua elite SBC ini\nbetapa hebatnya Team MZ!{VAR:0114:000C}"
+    },
+    {
+      "index": 8,
+      "label": "msg_f132f0dfca2f51a2e47a345e4e25569d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_164_10_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sudilah kiranya bertarung denganku,\n{VAR:0100:0000}.{VAR:0114:0015}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_164_10_talk_02",
+      "flags": 0,
+      "text": "Kamu mau bertarung denganku, ya?{VAR:0114:0016}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_164_10_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_164_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_164_10_talk_03",
+      "flags": 0,
+      "text": "Menjengkelkan sekali membuatku menunggu...\nKuharap jawaban setujumu segera kudengar!{VAR:0114:0015}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_164_10_talk_04",
+      "flags": 0,
+      "text": "Dengan Lebanne di sisiku, kemenangan sudah\npasti di tangan!{VAR:0114:0015}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_164_10_talk_05",
+      "flags": 4,
+      "text": "Aku terlahir untuk melawanmu, jadi\nberhentilah mengulur waktu!{VAR:0114:0016}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_164_10_talk_06",
+      "flags": 4,
+      "text": "Asyik! Lihat saja nanti—aku bakal tampil\njauh lebih baik dari Nona Jacinthe.{VAR:0114:0016}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_164_10_talk_07",
+      "flags": 0,
+      "text": "Bicara ke Jacinthe atau Lebanne kalau siap\ntunjukkan siapa bosnya ke SBC, oke?{VAR:0114:000C}"
+    },
+    {
+      "index": 18,
+      "label": "msg_af27ddffbc09f69068763bd13d29a6f0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_164_10_btl_01",
+      "flags": 4,
+      "text": "Sudah jadi tanggung jawab kita sebagai\nkaum elit untuk membimbing rakyat, Clefable!{VAR:0114:0015}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_164_10_btl_02",
+      "flags": 0,
+      "text": "Saatnya senjata rahasia! Mega Evolve biar\nkita bisa sikat mereka, Dragalge!{VAR:0114:0016}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_164_10_btl_03",
+      "flags": 0,
+      "text": "Ayo, Starmie! Tunjukkan jurus-jurus\nterbaik kita pada mereka!{VAR:0114:000C}"
+    },
+    {
+      "index": 22,
+      "label": "msg_9098d73978f232dd316694818e65a861",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_164_11_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Woooo! Kita menang! Kita menang,\n{VAR:0100:0000}!{VAR:0114:000C}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_164_11_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Aku tahu kamu petarung berbakat,\n{VAR:0100:0000}... Tapi Lida, luar biasa!{VAR:BE01}\nKamu dan Starmie-mu bergerak memukau!{VAR:0114:0015}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_164_11_talk_03",
+      "flags": 4,
+      "text": "Permisi, Nona Jacinthe...{VAR:0114:0016}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_164_11_talk_04",
+      "flags": 0,
+      "text": "Penari punya kekuatan inti dan kendali\ntubuh yang hebat. Cocok untuk bela diri.{VAR:BE01}\nSaat Trainer punya kekuatan dan kendali\nitu, Pokémon mereka pun bisa terbantu.{VAR:0114:0016}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_164_11_talk_05",
+      "flags": 0,
+      "text": "Apakah semua ini membuat Anda tertarik\nbelajar menari, Nona Jacinthe?{VAR:0114:0016}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_164_11_talk_06",
+      "flags": 0,
+      "text": "Kamu tahu betul kepekaan ritmeku sangat\nburuk, Lebanne.{VAR:0114:0015}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_164_11_talk_07",
+      "flags": 4,
+      "text": "Aku bisa mengajarimu!{VAR:0114:000C}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_164_11_talk_08",
+      "flags": 4,
+      "text": "Aku... Terima kasih. Banyak.{VAR:0114:0015}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_164_11_talk_09",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Dan {VAR:0100:0000}, terimalah ini\nsebagai bukti kemenanganmu.{VAR:0114:0015}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_164_11_talk_11",
+      "flags": 0,
+      "text": "Kamu mendapatkan Jacinthe’s Dress!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_164_11_talk_10",
+      "flags": 0,
+      "text": "Wah, kamu bisa pakai baju kembaran sama\nJacinthe?! Apa pun beneran bisa terjadi{VAR:BE00}\ndi Hyperspace Lumiose!{VAR:0114:000C}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_164_11_wait_01",
+      "flags": 4,
+      "text": "Kalau Jacinthe di hyperspace ini sensitif\nsoal tak punya ritme... apakah Jacinthe{VAR:BE00}\nyang asli juga begitu?{VAR:0114:000C}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_164_11_wait_02",
+      "flags": 4,
+      "text": "Aku sudah berusaha keras menghindari segala\nbentuk tarian, bahkan dansa ballroom...{VAR:0114:0015}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_164_11_wait_03",
+      "flags": 4,
+      "text": "Aku sendiri cukup menyukai menari.{VAR:BE01}\nJika Nona Jacinthe berkenan, aku tak\nkeberatan mengajarinya satu dua hal...{VAR:0114:0016}"
+    }
+  ]
+}

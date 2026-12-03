@@ -1,0 +1,3859 @@
+{
+  "category": "common",
+  "stem": "btl_std",
+  "rel_dat_path": "ik_message/dat/English/common/btl_std.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "BTL_STRID_STD_NULL",
+      "flags": 0,
+      "text": "●●"
+    },
+    {
+      "index": 1,
+      "label": "BTL_STRID_STD_Encount_Wild1",
+      "flags": 0,
+      "text": "Kamu bertemu {VAR:0101:0000} liar!"
+    },
+    {
+      "index": 2,
+      "label": "BTL_STRID_STD_Encount_Wild2",
+      "flags": 0,
+      "text": "Wah! {VAR:0101:0000} liar melompat keluar!"
+    },
+    {
+      "index": 3,
+      "label": "BTL_STRID_STD_Encount_Wild_Move",
+      "flags": 4,
+      "text": "Oh! {VAR:0101:0000} liar muncul!"
+    },
+    {
+      "index": 4,
+      "label": "BTL_STRID_STD_Encount_Wild_Talk",
+      "flags": 0,
+      "text": "Kamu bertemu {VAR:0101:0000} liar!"
+    },
+    {
+      "index": 5,
+      "label": "BTL_STRID_STD_Encount_Wild_Ride",
+      "flags": 0,
+      "text": "Wah! {VAR:0101:0000} yang kamu injak menyerang!"
+    },
+    {
+      "index": 6,
+      "label": "BTL_STRID_STD_Encount_Wild_Legend",
+      "flags": 0,
+      "text": "{VAR:0101:0000} muncul!"
+    },
+    {
+      "index": 7,
+      "label": "BTL_STRID_STD_Encount_Band",
+      "flags": 0,
+      "text": "Wah! Sekelompok {VAR:0101:0000} muncul!"
+    },
+    {
+      "index": 8,
+      "label": "BTL_STRID_STD_Encount_Nusi",
+      "flags": 0,
+      "text": "Kamu ditantang oleh Titan {VAR:0101:0000}!"
+    },
+    {
+      "index": 9,
+      "label": "BTL_STRID_STD_Encount_NPC1",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu ditantang oleh\n{VAR:019E:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 10,
+      "label": "BTL_STRID_STD_Encount_Player1",
+      "flags": 0,
+      "text": "{VAR:0100:0000} menantangmu bertarung!{VAR:BE01}"
+    },
+    {
+      "index": 11,
+      "label": "BTL_STRID_STD_Encount_NPC2",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu ditantang oleh\n{VAR:019E:0000}\ndan {VAR:019E:0002}!{VAR:BE01}"
+    },
+    {
+      "index": 12,
+      "label": "BTL_STRID_STD_Encount_Player2",
+      "flags": 0,
+      "text": "{VAR:0100:0000} dan {VAR:0100:0001} menantangmu bertarung!{VAR:BE01}"
+    },
+    {
+      "index": 13,
+      "label": "BTL_STRID_STD_PutSingle",
+      "flags": 0,
+      "text": "Maju, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 14,
+      "label": "BTL_STRID_STD_PutDouble",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Maju, {VAR:01D1:0000} dan\n{VAR:01D1:0001}!"
+    },
+    {
+      "index": 15,
+      "label": "BTL_STRID_STD_PutTriple",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Maju, {VAR:0102:0000}, {VAR:0102:0001},\ndan {VAR:0102:0002}!"
+    },
+    {
+      "index": 16,
+      "label": "BTL_STRID_STD_PutSingle_NPC",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:019E:0000} mengeluarkan\n{VAR:0102:0002}!"
+    },
+    {
+      "index": 17,
+      "label": "BTL_STRID_STD_PutDouble_NPC",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:019E:0000} mengeluarkan\n{VAR:0102:0002} dan {VAR:0102:0003}!"
+    },
+    {
+      "index": 18,
+      "label": "BTL_STRID_STD_PutTriple_NPC",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:019E:0000} mengeluarkan\n{VAR:0102:0002}, {VAR:0102:0003},\ndan {VAR:0102:0004}!"
+    },
+    {
+      "index": 19,
+      "label": "BTL_STRID_STD_PutSingle_Player",
+      "flags": 0,
+      "text": "{VAR:0100:0000} mengeluarkan {VAR:01D1:0001}!"
+    },
+    {
+      "index": 20,
+      "label": "BTL_STRID_STD_PutDouble_Player",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000} mengeluarkan\n{VAR:01D1:0001} dan {VAR:01D1:0002}!"
+    },
+    {
+      "index": 21,
+      "label": "BTL_STRID_STD_PutTriple_Player",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000} mengeluarkan {VAR:0102:0001},\n{VAR:0102:0002}, dan {VAR:0102:0003}!"
+    },
+    {
+      "index": 22,
+      "label": "BTL_STRID_STD_IrekaeConfirm",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:019E:0000} akan segera\nmengeluarkan {VAR:0102:0002}.\nMau ganti Pokémon-mu?"
+    },
+    {
+      "index": 23,
+      "label": "BTL_STRID_STD_PutChange1",
+      "flags": 0,
+      "text": "Aku serahkan padamu, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 24,
+      "label": "BTL_STRID_STD_PutChange2",
+      "flags": 0,
+      "text": "Semangat, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 25,
+      "label": "BTL_STRID_STD_PutChange3",
+      "flags": 0,
+      "text": "Sedikit lagi!\nBertahanlah, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 26,
+      "label": "BTL_STRID_STD_PutChange4",
+      "flags": 0,
+      "text": "Lawan sudah lemah!\nHajar, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 27,
+      "label": "BTL_STRID_STD_BackChange1",
+      "flags": 0,
+      "text": "{VAR:0102:0000}, ganti dulu!\nKembalilah!"
+    },
+    {
+      "index": 28,
+      "label": "BTL_STRID_STD_BackChange2",
+      "flags": 0,
+      "text": "{VAR:0102:0000}, kembalilah!"
+    },
+    {
+      "index": 29,
+      "label": "BTL_STRID_STD_BackChange3",
+      "flags": 0,
+      "text": "{VAR:0102:0000}, cukup sekian!\nKembalilah!"
+    },
+    {
+      "index": 30,
+      "label": "BTL_STRID_STD_BackChange4",
+      "flags": 4,
+      "text": "Oke, {VAR:0102:0000}!\nKembalilah!"
+    },
+    {
+      "index": 31,
+      "label": "BTL_STRID_STD_BackChange5",
+      "flags": 0,
+      "text": "Kerja bagus, {VAR:0102:0000}!\nKembalilah!"
+    },
+    {
+      "index": 32,
+      "label": "BTL_STRID_STD_BackChange_NPC",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:019E:0000}\nmenarik kembali {VAR:0102:0002}!"
+    },
+    {
+      "index": 33,
+      "label": "BTL_STRID_STD_BackChange_Player",
+      "flags": 0,
+      "text": "{VAR:0100:0000} menarik kembali {VAR:0102:0001}!"
+    },
+    {
+      "index": 34,
+      "label": "BTL_STRID_STD_Hit_PluralTimes",
+      "flags": 0,
+      "text": "Pokémon terkena serangan {VAR:0201:0000} kali!"
+    },
+    {
+      "index": 35,
+      "label": "BTL_STRID_STD_UseItem_Self",
+      "flags": 0,
+      "text": "Kamu memakai {VAR:010A:0001}!"
+    },
+    {
+      "index": 36,
+      "label": "BTL_STRID_STD_UseItem_Player",
+      "flags": 0,
+      "text": "{VAR:0100:0000} memakai {VAR:010A:0001}!"
+    },
+    {
+      "index": 37,
+      "label": "BTL_STRID_STD_UseItem_NPC",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:019E:0000} memakai\n{VAR:010A:0002}!"
+    },
+    {
+      "index": 38,
+      "label": "msg_0f9fbfde8602c37b536653d25af86d0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_ce638194cb051d51e9af6c910cb2307e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_f5242e7a601be7200ec2488e19d0e583",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_4f80c4453373bf016530e130a43b6fb0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_6f0ecef663e9ce06300a0faa81c0d7a6",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_44afc8fc23b569a6bc89dd0ec284ba90",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "BTL_STRID_STD_GetExp",
+      "flags": 0,
+      "text": "{VAR:010C:0000} mendapat {VAR:0206:0001,002C} poin EXP!"
+    },
+    {
+      "index": 45,
+      "label": "BTL_STRID_STD_GetExp_Bonus",
+      "flags": 0,
+      "text": "{VAR:010C:0000} mendapat {VAR:0206:0001,002C} poin EXP ekstra!"
+    },
+    {
+      "index": 46,
+      "label": "BTL_STRID_STD_GetExp_Bench",
+      "flags": 0,
+      "text": "Anggota timmu yang lain ikut mendapat poin EXP berkat Exp. Share!"
+    },
+    {
+      "index": 47,
+      "label": "BTL_STRID_STD_WazaOboe_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} ingin mempelajari\njurus {VAR:0107:0001}.{VAR:BE01}\nLupakan jurus lain untuk diganti\ndengan {VAR:0107:0001}?"
+    },
+    {
+      "index": 48,
+      "label": "BTL_STRID_STD_WazaOboe_02",
+      "flags": 4,
+      "text": "Satu...{VAR:BE02:000A}dua...{VAR:BE02:000A}dan...{VAR:BE02:000A}{VAR:BE02:0014}tada!{VAR:BE05:0003}{VAR:BE05:0006}{VAR:BE01}\n{VAR:010C:0000} melupakan {VAR:0107:0001}.{VAR:BE01}\nLalu..."
+    },
+    {
+      "index": 49,
+      "label": "BTL_STRID_STD_WazaOboe_03",
+      "flags": 0,
+      "text": "{VAR:BE05:0006}{VAR:010C:0000} mempelajari {VAR:0107:0001}!{VAR:BE05:0004}"
+    },
+    {
+      "index": 50,
+      "label": "BTL_STRID_STD_WazaOboe_04",
+      "flags": 0,
+      "text": "{VAR:010C:0000} tidak mempelajari {VAR:0107:0001}.{VAR:BE01}"
+    },
+    {
+      "index": 51,
+      "label": "BTL_STRID_STD_WinTrainer",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mengalahkan\n{VAR:019E:0000}!"
+    },
+    {
+      "index": 52,
+      "label": "BTL_STRID_STD_WinTrainer2",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mengalahkan {VAR:019E:0000}\ndan {VAR:019E:0002}!"
+    },
+    {
+      "index": 53,
+      "label": "BTL_STRID_STD_LoseTrainer",
+      "flags": 0,
+      "text": "Kamu kalah dari {VAR:019E:0000}!"
+    },
+    {
+      "index": 54,
+      "label": "BTL_STRID_STD_DrawTrainer",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Pertarunganmu melawan\n{VAR:019E:0000} berakhir seri!"
+    },
+    {
+      "index": 55,
+      "label": "BTL_STRID_STD_WinComm",
+      "flags": 0,
+      "text": "Kamu mengalahkan {VAR:0100:0000}!"
+    },
+    {
+      "index": 56,
+      "label": "BTL_STRID_STD_WinCommMulti",
+      "flags": 0,
+      "text": "Kamu mengalahkan {VAR:0100:0000} dan {VAR:0100:0001}!"
+    },
+    {
+      "index": 57,
+      "label": "BTL_STRID_STD_LoseComm",
+      "flags": 0,
+      "text": "Kamu kalah dari {VAR:0100:0000}!"
+    },
+    {
+      "index": 58,
+      "label": "BTL_STRID_STD_LoseCommMulti",
+      "flags": 0,
+      "text": "Kamu kalah dari {VAR:0100:0000} dan {VAR:0100:0001}!"
+    },
+    {
+      "index": 59,
+      "label": "BTL_STRID_STD_DrawComm",
+      "flags": 0,
+      "text": "Pertarunganmu melawan {VAR:0100:0000} berakhir seri!"
+    },
+    {
+      "index": 60,
+      "label": "BTL_STRID_STD_DrawCommMulti",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Pertarunganmu melawan\n{VAR:0100:0000} dan {VAR:0100:0001} berakhir seri!"
+    },
+    {
+      "index": 61,
+      "label": "msg_f53574c74200358e711d58417a727d51",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "BTL_STRID_STD_WinNusi",
+      "flags": 0,
+      "text": "Kamu mengalahkan Titan {VAR:0101:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 63,
+      "label": "BTL_STRID_STD_LoseStart",
+      "flags": 0,
+      "text": "Kamu kehabisan Pokémon yang bisa bertarung!{VAR:BE01}"
+    },
+    {
+      "index": 64,
+      "label": "BTL_STRID_STD_LoseMoneyWild",
+      "flags": 0,
+      "text": "Kamu panik dan menjatuhkan {SYM:E300}{VAR:0204:0001,002C}..."
+    },
+    {
+      "index": 65,
+      "label": "BTL_STRID_STD_LoseMoneyTrainer",
+      "flags": 0,
+      "text": "Kamu menyerahkan {SYM:E300}{VAR:0204:0001,002C} kepada pemenang..."
+    },
+    {
+      "index": 66,
+      "label": "BTL_STRID_STD_LoseEnd",
+      "flags": 4,
+      "text": "Semuanya menjadi gelap!"
+    },
+    {
+      "index": 67,
+      "label": "BTL_STRID_STD_GetMoney",
+      "flags": 0,
+      "text": "Kamu mendapat {SYM:E300}{VAR:0205:0001,002C} karena menang!{VAR:BE01}"
+    },
+    {
+      "index": 68,
+      "label": "msg_29767212611a3bb18e07f4308b9aad1f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 69,
+      "label": "BTL_STRID_STD_LevelUp",
+      "flags": 0,
+      "text": "{VAR:010C:0000} naik ke Lv. {VAR:0202:0001}!"
+    },
+    {
+      "index": 70,
+      "label": "BTL_STRID_STD_BallThrow0",
+      "flags": 4,
+      "text": "Ya ampun!\nPokémon-nya lepas!"
+    },
+    {
+      "index": 71,
+      "label": "BTL_STRID_STD_BallThrow1",
+      "flags": 4,
+      "text": "Yah!\nPadahal tadi kelihatannya sudah tertangkap!"
+    },
+    {
+      "index": 72,
+      "label": "BTL_STRID_STD_BallThrow2",
+      "flags": 4,
+      "text": "Aduh!\nNyaris saja tertangkap!"
+    },
+    {
+      "index": 73,
+      "label": "BTL_STRID_STD_BallThrow3",
+      "flags": 0,
+      "text": "Gawat!\nSedikit lagi padahal!"
+    },
+    {
+      "index": 74,
+      "label": "BTL_STRID_STD_BallThrowS",
+      "flags": 0,
+      "text": "Berhasil!\n{VAR:0101:0000} tertangkap!"
+    },
+    {
+      "index": 75,
+      "label": "BTL_STRID_STD_ZukanRegister",
+      "flags": 0,
+      "text": "Data {VAR:0101:0000} telah ditambahkan ke Pokédex."
+    },
+    {
+      "index": 76,
+      "label": "BTL_STRID_STD_BallThrowTrainer",
+      "flags": 0,
+      "text": "Trainer itu menangkis Poké Ball-mu!{VAR:BE01}\nJangan jadi pencuri!"
+    },
+    {
+      "index": 77,
+      "label": "BTL_STRID_STD_Ball_NG1",
+      "flags": 4,
+      "text": "Tidak bisa! Kamu tidak bisa membidik kalau ada lebih dari satu Pokémon!"
+    },
+    {
+      "index": 78,
+      "label": "BTL_STRID_STD_Ball_NG2",
+      "flags": 0,
+      "text": "Box kamu sudah penuh!"
+    },
+    {
+      "index": 79,
+      "label": "BTL_STRID_STD_Ball_NG3",
+      "flags": 4,
+      "text": "Tidak bisa membidik tanpa fokus dulu!"
+    },
+    {
+      "index": 80,
+      "label": "BTL_STRID_STD_Ball_NG4",
+      "flags": 4,
+      "text": "Tidak bisa! Mustahil membidik Pokémon yang tidak terlihat!"
+    },
+    {
+      "index": 81,
+      "label": "BTL_STRID_STD_UseItem_NoEffect",
+      "flags": 0,
+      "text": "Tapi tidak mempan sama sekali!"
+    },
+    {
+      "index": 82,
+      "label": "BTL_STRID_STD_SelectAction",
+      "flags": 0,
+      "text": "Apa yang harus dilakukan {VAR:010C:0000}?"
+    },
+    {
+      "index": 83,
+      "label": "BTL_STRID_STD_SelectRotation",
+      "flags": 0,
+      "text": "Apa yang akan kamu lakukan?"
+    },
+    {
+      "index": 84,
+      "label": "BTL_STRID_STD_SelectFriendship",
+      "flags": 0,
+      "text": "{VAR:010C:0000} menunggu perintahmu..."
+    },
+    {
+      "index": 85,
+      "label": "BTL_STRID_STD_WazaFail",
+      "flags": 0,
+      "text": "Tapi gagal!"
+    },
+    {
+      "index": 86,
+      "label": "BTL_STRID_STD_EscapeSuccess",
+      "flags": 0,
+      "text": "Kamu berhasil kabur dengan aman!"
+    },
+    {
+      "index": 87,
+      "label": "BTL_STRID_STD_EscapeFail",
+      "flags": 0,
+      "text": "Kamu tidak bisa kabur!"
+    },
+    {
+      "index": 88,
+      "label": "BTL_STRID_STD_EscapeProhibit",
+      "flags": 0,
+      "text": "Kamu tidak bisa melarikan diri!"
+    },
+    {
+      "index": 89,
+      "label": "BTL_STRID_STD_EscapeWild",
+      "flags": 0,
+      "text": "{VAR:0102:0000} liar kabur!"
+    },
+    {
+      "index": 90,
+      "label": "BTL_STRID_STD_EscapeCant",
+      "flags": 0,
+      "text": "Tidak bisa! Kamu tidak boleh kabur dari pertarungan ini!"
+    },
+    {
+      "index": 91,
+      "label": "BTL_STRID_STD_EscapeCheck",
+      "flags": 0,
+      "text": "Apakah kamu ingin menyerah dalam pertarungan ini?\nMenyerah akan dihitung sebagai kekalahan."
+    },
+    {
+      "index": 92,
+      "label": "BTL_STRID_STD_AffGood",
+      "flags": 4,
+      "text": "Serangan sangat efektif!"
+    },
+    {
+      "index": 93,
+      "label": "BTL_STRID_STD_AffBad",
+      "flags": 4,
+      "text": "Serangan kurang efektif..."
+    },
+    {
+      "index": 94,
+      "label": "BTL_STRID_STD_KonranExe",
+      "flags": 4,
+      "text": "Ia melukai dirinya sendiri karena bingung!"
+    },
+    {
+      "index": 95,
+      "label": "BTL_STRID_STD_CriticalHit",
+      "flags": 0,
+      "text": "{VAR:FF00:0005}Serangan kritis!{VAR:FF00:0000}"
+    },
+    {
+      "index": 96,
+      "label": "BTL_STRID_STD_PP_Short",
+      "flags": 0,
+      "text": "Tapi PP jurus itu sudah habis!"
+    },
+    {
+      "index": 97,
+      "label": "BTL_STRID_STD_CommSupport",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000} datang membantu dan memulihkan\nkesehatan {VAR:0102:0001}!"
+    },
+    {
+      "index": 98,
+      "label": "BTL_STRID_STD_ShineStart",
+      "flags": 0,
+      "text": "Cahaya matahari menjadi sangat terik!"
+    },
+    {
+      "index": 99,
+      "label": "BTL_STRID_STD_RainStart",
+      "flags": 4,
+      "text": "Hujan mulai turun!"
+    },
+    {
+      "index": 100,
+      "label": "BTL_STRID_STD_StormStart",
+      "flags": 4,
+      "text": "Badai pasir mulai bertiup!"
+    },
+    {
+      "index": 101,
+      "label": "msg_4dc78018821e075a01e9e0c18c8d51d2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0065}"
+    },
+    {
+      "index": 102,
+      "label": "BTL_STRID_STD_MistStart",
+      "flags": 0,
+      "text": "Kabut tebal menyelimuti area!"
+    },
+    {
+      "index": 103,
+      "label": "BTL_STRID_STD_SnowStart",
+      "flags": 4,
+      "text": "Salju mulai turun!"
+    },
+    {
+      "index": 104,
+      "label": "BTL_STRID_STD_ShineEnd",
+      "flags": 0,
+      "text": "Cahaya matahari yang terik mulai mereda."
+    },
+    {
+      "index": 105,
+      "label": "BTL_STRID_STD_RainEnd",
+      "flags": 0,
+      "text": "Hujan telah berhenti."
+    },
+    {
+      "index": 106,
+      "label": "BTL_STRID_STD_StormEnd",
+      "flags": 0,
+      "text": "Badai pasir telah mereda."
+    },
+    {
+      "index": 107,
+      "label": "msg_08dfaaa19dfd500597e9d772fe84bcad",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "BTL_STRID_STD_MistEnd",
+      "flags": 0,
+      "text": "Kabut telah menghilang."
+    },
+    {
+      "index": 109,
+      "label": "BTL_STRID_STD_SnowEnd",
+      "flags": 0,
+      "text": "Salju telah berhenti."
+    },
+    {
+      "index": 110,
+      "label": "BTL_STRID_STD_AirLock",
+      "flags": 0,
+      "text": "Efek cuaca menghilang."
+    },
+    {
+      "index": 111,
+      "label": "BTL_STRID_STD_SandAttack",
+      "flags": 0,
+      "text": "Badai pasir mengamuk."
+    },
+    {
+      "index": 112,
+      "label": "msg_9f96f66bca22d5b9474537debd84d128",
+      "flags": 0,
+      "text": "{VAR:BDFF:0070}"
+    },
+    {
+      "index": 113,
+      "label": "BTL_STRID_STD_SnowAttack",
+      "flags": 0,
+      "text": "Salju bertiup kencang!"
+    },
+    {
+      "index": 114,
+      "label": "BTL_STRID_STD_Ichigeki",
+      "flags": 4,
+      "text": "Langsung KO dalam satu serangan!"
+    },
+    {
+      "index": 115,
+      "label": "BTL_STRID_STD_KinomiEff_WazaWeak",
+      "flags": 0,
+      "text": "{VAR:0109:0000} melemahkan\nkekuatan {VAR:0107:0001}!"
+    },
+    {
+      "index": 116,
+      "label": "BTL_STRID_STD_KodawariLock",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0109:0000} hanya mengizinkan\npemakaian {VAR:0107:0001}!"
+    },
+    {
+      "index": 117,
+      "label": "BTL_STRID_STD_TotsugekiLock",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Efek {VAR:0109:0000} mencegah jurus\nstatus untuk digunakan!"
+    },
+    {
+      "index": 118,
+      "label": "BTL_STRID_STD_WazaLock",
+      "flags": 0,
+      "text": "{VAR:010C:0000} hanya bisa memakai {VAR:0107:0001}!"
+    },
+    {
+      "index": 119,
+      "label": "BTL_STRID_STD_RankReset",
+      "flags": 4,
+      "text": "Semua perubahan stat {VAR:010C:0000}\ndihapus oleh kabut!"
+    },
+    {
+      "index": 120,
+      "label": "BTL_STRID_STD_NotHappen",
+      "flags": 0,
+      "text": "Tapi tidak terjadi apa-apa!"
+    },
+    {
+      "index": 121,
+      "label": "BTL_STRID_STD_TokWin",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0106:0001}\nmilik {VAR:0102:0000}"
+    },
+    {
+      "index": 122,
+      "label": "BTL_STRID_STD_Magnitude1",
+      "flags": 0,
+      "text": "Magnitude 4!"
+    },
+    {
+      "index": 123,
+      "label": "BTL_STRID_STD_Magnitude2",
+      "flags": 0,
+      "text": "Magnitude 5!"
+    },
+    {
+      "index": 124,
+      "label": "BTL_STRID_STD_Magnitude3",
+      "flags": 0,
+      "text": "Magnitude 6!"
+    },
+    {
+      "index": 125,
+      "label": "BTL_STRID_STD_Magnitude4",
+      "flags": 0,
+      "text": "Magnitude 7!"
+    },
+    {
+      "index": 126,
+      "label": "BTL_STRID_STD_Magnitude5",
+      "flags": 0,
+      "text": "Magnitude 8!"
+    },
+    {
+      "index": 127,
+      "label": "BTL_STRID_STD_Magnitude6",
+      "flags": 0,
+      "text": "Magnitude 9!"
+    },
+    {
+      "index": 128,
+      "label": "BTL_STRID_STD_Magnitude7",
+      "flags": 0,
+      "text": "Magnitude 10!"
+    },
+    {
+      "index": 129,
+      "label": "BTL_STRID_STD_IyasinoSuzu",
+      "flags": 4,
+      "text": "Suara lonceng berdentang!"
+    },
+    {
+      "index": 130,
+      "label": "BTL_STRID_STD_AlomaTherapy",
+      "flags": 4,
+      "text": "Aroma yang menenangkan menyebar ke seluruh area!"
+    },
+    {
+      "index": 131,
+      "label": "BTL_STRID_STD_Itamiwake",
+      "flags": 0,
+      "text": "Para petarung saling berbagi rasa sakit!"
+    },
+    {
+      "index": 132,
+      "label": "BTL_STRID_STD_Mizuasobi",
+      "flags": 0,
+      "text": "Kekuatan api melemah!"
+    },
+    {
+      "index": 133,
+      "label": "BTL_STRID_STD_MizuasobiOff",
+      "flags": 0,
+      "text": "Efek Water Sport telah memudar."
+    },
+    {
+      "index": 134,
+      "label": "BTL_STRID_STD_Doroasobi",
+      "flags": 4,
+      "text": "Kekuatan listrik melemah!"
+    },
+    {
+      "index": 135,
+      "label": "BTL_STRID_STD_DoroasobiOff",
+      "flags": 0,
+      "text": "Efek Mud Sport telah memudar."
+    },
+    {
+      "index": 136,
+      "label": "BTL_STRID_STD_TrickRoomOff",
+      "flags": 0,
+      "text": "Dimensi yang terpelintir kembali normal!"
+    },
+    {
+      "index": 137,
+      "label": "BTL_STRID_STD_Jyuryoku",
+      "flags": 0,
+      "text": "Gravitasi menguat!"
+    },
+    {
+      "index": 138,
+      "label": "BTL_STRID_STD_JyuryokuOff",
+      "flags": 0,
+      "text": "Gravitasi kembali normal!"
+    },
+    {
+      "index": 139,
+      "label": "BTL_STRID_STD_HorobiNoUta",
+      "flags": 4,
+      "text": "Semua Pokémon yang mendengar lagu itu\nakan pingsan dalam 30 detik!"
+    },
+    {
+      "index": 140,
+      "label": "BTL_STRID_STD_YubiWoFuru",
+      "flags": 0,
+      "text": "Goyangan jarinya membuatnya memakai {VAR:0107:0000}!"
+    },
+    {
+      "index": 141,
+      "label": "BTL_STRID_STD_SizenNoTikara",
+      "flags": 0,
+      "text": "Nature Power berubah menjadi {VAR:0107:0000}!"
+    },
+    {
+      "index": 142,
+      "label": "BTL_STRID_STD_NekoNiKoban",
+      "flags": 0,
+      "text": "Koin berserakan di mana-mana!"
+    },
+    {
+      "index": 143,
+      "label": "BTL_STRID_STD_MigawariFail",
+      "flags": 0,
+      "text": "Tapi HP-nya tidak cukup untuk membuat\npengganti!"
+    },
+    {
+      "index": 144,
+      "label": "BTL_STRID_STD_Reflector",
+      "flags": 0,
+      "text": "Reflect akan melindungi Pokémon di sisi\n{VAR:0102:0000} dari jurus fisik!"
+    },
+    {
+      "index": 145,
+      "label": "BTL_STRID_STD_Reflector_E",
+      "flags": 0,
+      "text": "Reflect membuat tim lawan lebih kuat terhadap jurus fisik!"
+    },
+    {
+      "index": 146,
+      "label": "BTL_STRID_STD_ReflectorOff",
+      "flags": 0,
+      "text": "Reflect yang melindungi Pokémon di sisi\n{VAR:0102:0000} telah habis!"
+    },
+    {
+      "index": 147,
+      "label": "BTL_STRID_STD_ReflectorOff_E",
+      "flags": 0,
+      "text": "Reflect milik tim lawan telah habis!"
+    },
+    {
+      "index": 148,
+      "label": "BTL_STRID_STD_HikariNoKabe",
+      "flags": 0,
+      "text": "Light Screen akan melindungi Pokémon\ndi sisi {VAR:0102:0000} dari jurus spesial!"
+    },
+    {
+      "index": 149,
+      "label": "BTL_STRID_STD_HikariNoKabe_E",
+      "flags": 0,
+      "text": "Light Screen membuat tim lawan lebih kuat terhadap jurus spesial!"
+    },
+    {
+      "index": 150,
+      "label": "BTL_STRID_STD_HikariNoKabeOff",
+      "flags": 0,
+      "text": "Light Screen yang melindungi Pokémon\ndi sisi {VAR:0102:0000} telah habis!"
+    },
+    {
+      "index": 151,
+      "label": "BTL_STRID_STD_HikariNoKabeOff_E",
+      "flags": 0,
+      "text": "Light Screen milik tim lawan telah habis!"
+    },
+    {
+      "index": 152,
+      "label": "BTL_STRID_STD_AuroraVeil",
+      "flags": 4,
+      "text": "Aurora Veil membuat timmu lebih kuat terhadap jurus fisik dan spesial!"
+    },
+    {
+      "index": 153,
+      "label": "BTL_STRID_STD_AuroraVeil_E",
+      "flags": 4,
+      "text": "Aurora Veil membuat tim lawan lebih kuat\nterhadap jurus fisik dan spesial!"
+    },
+    {
+      "index": 154,
+      "label": "BTL_STRID_STD_AuroraVeilOff",
+      "flags": 0,
+      "text": "Aurora Veil milik timmu telah habis!"
+    },
+    {
+      "index": 155,
+      "label": "BTL_STRID_STD_AuroraVeilOff_E",
+      "flags": 0,
+      "text": "Aurora Veil milik tim lawan telah habis!"
+    },
+    {
+      "index": 156,
+      "label": "BTL_STRID_STD_SinpiNoMamori",
+      "flags": 0,
+      "text": "{VAR:0102:0000} diselimuti oleh\nkekuatan misterius!"
+    },
+    {
+      "index": 157,
+      "label": "BTL_STRID_STD_SinpiNoMamori_E",
+      "flags": 0,
+      "text": "Tim lawan menyelimuti diri dengan tabir mistis!"
+    },
+    {
+      "index": 158,
+      "label": "BTL_STRID_STD_SinpiNoMamoriOff",
+      "flags": 0,
+      "text": "{VAR:0102:0000} tidak lagi dilindungi\noleh kekuatan misterius!"
+    },
+    {
+      "index": 159,
+      "label": "BTL_STRID_STD_SinpiNoMamoriOff_E",
+      "flags": 0,
+      "text": "Tim lawan tidak lagi dilindungi oleh Safeguard!"
+    },
+    {
+      "index": 160,
+      "label": "BTL_STRID_STD_SiroiKiri",
+      "flags": 0,
+      "text": "Timmu diselimuti kabut!"
+    },
+    {
+      "index": 161,
+      "label": "BTL_STRID_STD_SiroiKiri_E",
+      "flags": 0,
+      "text": "Tim lawan diselimuti kabut!"
+    },
+    {
+      "index": 162,
+      "label": "BTL_STRID_STD_SiroiKiriOff",
+      "flags": 0,
+      "text": "Timmu tidak lagi dilindungi oleh kabut!"
+    },
+    {
+      "index": 163,
+      "label": "BTL_STRID_STD_SiroiKiriOff_E",
+      "flags": 0,
+      "text": "Tim lawan tidak lagi dilindungi oleh kabut!"
+    },
+    {
+      "index": 164,
+      "label": "BTL_STRID_STD_Oikaze",
+      "flags": 0,
+      "text": "Tailwind berembus dari belakang timmu!"
+    },
+    {
+      "index": 165,
+      "label": "BTL_STRID_STD_Oikaze_E",
+      "flags": 0,
+      "text": "Tailwind berembus dari belakang tim lawan!"
+    },
+    {
+      "index": 166,
+      "label": "BTL_STRID_STD_OikazeOff",
+      "flags": 0,
+      "text": "Tailwind timmu telah mereda!"
+    },
+    {
+      "index": 167,
+      "label": "BTL_STRID_STD_OikazeOff_E",
+      "flags": 0,
+      "text": "Tailwind tim lawan telah mereda!"
+    },
+    {
+      "index": 168,
+      "label": "BTL_STRID_STD_Omajinai",
+      "flags": 0,
+      "text": "Lucky Chant melindungi timmu dari serangan kritis!"
+    },
+    {
+      "index": 169,
+      "label": "BTL_STRID_STD_Omajinai_E",
+      "flags": 0,
+      "text": "Lucky Chant melindungi tim lawan dari serangan kritis!"
+    },
+    {
+      "index": 170,
+      "label": "BTL_STRID_STD_OmajinaiOff",
+      "flags": 0,
+      "text": "Lucky Chant timmu telah habis!"
+    },
+    {
+      "index": 171,
+      "label": "BTL_STRID_STD_OmajinaiOff_E",
+      "flags": 0,
+      "text": "Lucky Chant tim lawan telah habis!"
+    },
+    {
+      "index": 172,
+      "label": "BTL_STRID_STD_Makibisi",
+      "flags": 0,
+      "text": "Duri tajam tersebar di tanah sekitar timmu!"
+    },
+    {
+      "index": 173,
+      "label": "BTL_STRID_STD_Makibisi_E",
+      "flags": 0,
+      "text": "Duri tajam tersebar di tanah sekitar tim lawan!"
+    },
+    {
+      "index": 174,
+      "label": "BTL_STRID_STD_MakibisiOff",
+      "flags": 0,
+      "text": "Duri tajam di tanah sekitar timmu menghilang!"
+    },
+    {
+      "index": 175,
+      "label": "BTL_STRID_STD_MakibisiOff_E",
+      "flags": 0,
+      "text": "Duri tajam di tanah sekitar tim lawan menghilang!"
+    },
+    {
+      "index": 176,
+      "label": "BTL_STRID_STD_Dokubisi",
+      "flags": 0,
+      "text": "Duri beracun tersebar di tanah sekitar timmu!"
+    },
+    {
+      "index": 177,
+      "label": "BTL_STRID_STD_Dokubisi_E",
+      "flags": 0,
+      "text": "Duri beracun tersebar di tanah sekitar tim lawan!"
+    },
+    {
+      "index": 178,
+      "label": "BTL_STRID_STD_DokubisiOff",
+      "flags": 0,
+      "text": "Duri beracun di tanah sekitar timmu menghilang!"
+    },
+    {
+      "index": 179,
+      "label": "BTL_STRID_STD_DokubisiOff_E",
+      "flags": 0,
+      "text": "Duri beracun di tanah sekitar tim lawan\nmenghilang!"
+    },
+    {
+      "index": 180,
+      "label": "BTL_STRID_STD_StealthRock",
+      "flags": 0,
+      "text": "Batu runcing melayang di udara sekitar timmu!"
+    },
+    {
+      "index": 181,
+      "label": "BTL_STRID_STD_StealthRock_E",
+      "flags": 0,
+      "text": "Batu runcing melayang di udara sekitar tim lawan!"
+    },
+    {
+      "index": 182,
+      "label": "BTL_STRID_STD_StealthRockOff",
+      "flags": 0,
+      "text": "Batu runcing di sekitar timmu menghilang!"
+    },
+    {
+      "index": 183,
+      "label": "BTL_STRID_STD_StealthRockOff_E",
+      "flags": 0,
+      "text": "Batu runcing di sekitar tim lawan menghilang!"
+    },
+    {
+      "index": 184,
+      "label": "BTL_STRID_STD_WideGuard",
+      "flags": 0,
+      "text": "Wide Guard melindungi timmu!"
+    },
+    {
+      "index": 185,
+      "label": "BTL_STRID_STD_WideGuard_E",
+      "flags": 0,
+      "text": "Wide Guard melindungi tim lawan!"
+    },
+    {
+      "index": 186,
+      "label": "BTL_STRID_STD_FastGuard",
+      "flags": 0,
+      "text": "Quick Guard melindungi timmu!"
+    },
+    {
+      "index": 187,
+      "label": "BTL_STRID_STD_FastGuard_E",
+      "flags": 0,
+      "text": "Quick Guard melindungi tim lawan!"
+    },
+    {
+      "index": 188,
+      "label": "BTL_STRID_STD_Rainbow",
+      "flags": 4,
+      "text": "Pelangi muncul di langit sisi timmu!"
+    },
+    {
+      "index": 189,
+      "label": "BTL_STRID_STD_Rainbow_E",
+      "flags": 4,
+      "text": "Pelangi muncul di langit sisi tim lawan!"
+    },
+    {
+      "index": 190,
+      "label": "BTL_STRID_STD_RainbowOff",
+      "flags": 0,
+      "text": "Pelangi di sisi timmu menghilang!"
+    },
+    {
+      "index": 191,
+      "label": "BTL_STRID_STD_RainbowOff_E",
+      "flags": 0,
+      "text": "Pelangi di sisi tim lawan menghilang!"
+    },
+    {
+      "index": 192,
+      "label": "BTL_STRID_STD_Burning",
+      "flags": 4,
+      "text": "Lautan api menyelimuti timmu!"
+    },
+    {
+      "index": 193,
+      "label": "BTL_STRID_STD_Burning_E",
+      "flags": 4,
+      "text": "Lautan api menyelimuti tim lawan!"
+    },
+    {
+      "index": 194,
+      "label": "BTL_STRID_STD_BurningOff",
+      "flags": 0,
+      "text": "Lautan api di sekitar timmu menghilang!"
+    },
+    {
+      "index": 195,
+      "label": "BTL_STRID_STD_BurningOff_E",
+      "flags": 0,
+      "text": "Lautan api di sekitar tim lawan menghilang!"
+    },
+    {
+      "index": 196,
+      "label": "BTL_STRID_STD_Moor",
+      "flags": 4,
+      "text": "Rawa menyelimuti timmu!"
+    },
+    {
+      "index": 197,
+      "label": "BTL_STRID_STD_Moor_E",
+      "flags": 4,
+      "text": "Rawa menyelimuti tim lawan!"
+    },
+    {
+      "index": 198,
+      "label": "BTL_STRID_STD_MoorOff",
+      "flags": 0,
+      "text": "Rawa di sekitar timmu menghilang!"
+    },
+    {
+      "index": 199,
+      "label": "BTL_STRID_STD_MoorOff_E",
+      "flags": 0,
+      "text": "Rawa di sekitar tim lawan menghilang!"
+    },
+    {
+      "index": 200,
+      "label": "BTL_STRID_STD_Kinchoukan",
+      "flags": 0,
+      "text": "Timmu terlalu gugup untuk makan Berry!"
+    },
+    {
+      "index": 201,
+      "label": "BTL_STRID_STD_Kinchoukan_E",
+      "flags": 0,
+      "text": "Tim lawan terlalu gugup untuk makan Berry!"
+    },
+    {
+      "index": 202,
+      "label": "BTL_STRID_STD_WonderRoom_Start",
+      "flags": 4,
+      "text": "Area aneh tercipta di mana stat Defense dan Sp. Def ditukar!"
+    },
+    {
+      "index": 203,
+      "label": "BTL_STRID_STD_WonderRoom_End",
+      "flags": 0,
+      "text": "Wonder Room telah habis, stat Defense dan Sp. Def kembali normal!"
+    },
+    {
+      "index": 204,
+      "label": "BTL_STRID_STD_MagicRoom_Start",
+      "flags": 4,
+      "text": "Area aneh tercipta di mana item yang dipegang Pokémon kehilangan efeknya!"
+    },
+    {
+      "index": 205,
+      "label": "BTL_STRID_STD_MagicRoom_End",
+      "flags": 0,
+      "text": "Magic Room telah habis, efek item yang dipegang kembali normal!"
+    },
+    {
+      "index": 206,
+      "label": "BTL_STRID_STD_Juel",
+      "flags": 0,
+      "text": "{VAR:0109:0000} meningkatkan\nkekuatan {VAR:0107:0001}!"
+    },
+    {
+      "index": 207,
+      "label": "BTL_STRID_STD_BattleTimeOver",
+      "flags": 0,
+      "text": "Waktu sudah habis!\nPertarungan berakhir!"
+    },
+    {
+      "index": 208,
+      "label": "BTL_STRID_STD_BattleTimeOver_Your",
+      "flags": 0,
+      "text": "Waktu pemain lawan sudah habis!\nPertarungan berakhir!"
+    },
+    {
+      "index": 209,
+      "label": "BTL_STRID_STD_BattleTimeOver_My",
+      "flags": 0,
+      "text": "Waktumu sudah habis!\nPertarungan berakhir!"
+    },
+    {
+      "index": 210,
+      "label": "BTL_STRID_STD_BatteRecBufferOver",
+      "flags": 0,
+      "text": "Pertarungannya terlalu panjang.\nPemutaran ulang dibatalkan."
+    },
+    {
+      "index": 211,
+      "label": "BTL_STRID_STD_DarumaOn",
+      "flags": 0,
+      "text": "Zen Mode aktif!"
+    },
+    {
+      "index": 212,
+      "label": "BTL_STRID_STD_DarumaOff",
+      "flags": 0,
+      "text": "Zen Mode berakhir!"
+    },
+    {
+      "index": 213,
+      "label": "BTL_STRID_STD_CombiWazaExe",
+      "flags": 0,
+      "text": "Kedua jurus menyatu jadi satu!\nIni adalah jurus gabungan!"
+    },
+    {
+      "index": 214,
+      "label": "BTL_STRID_STD_Sabotage1",
+      "flags": 0,
+      "text": "{VAR:010C:0000} tidak mau menurut!"
+    },
+    {
+      "index": 215,
+      "label": "BTL_STRID_STD_Sabotage2",
+      "flags": 0,
+      "text": "{VAR:010C:0000} malah bermalas-malasan!"
+    },
+    {
+      "index": 216,
+      "label": "BTL_STRID_STD_Sabotage3",
+      "flags": 0,
+      "text": "{VAR:010C:0000} membuang muka!"
+    },
+    {
+      "index": 217,
+      "label": "BTL_STRID_STD_Sabotage4",
+      "flags": 0,
+      "text": "{VAR:010C:0000} pura-pura tidak mendengarmu!"
+    },
+    {
+      "index": 218,
+      "label": "BTL_STRID_STD_Sabotage_OtherWaza",
+      "flags": 0,
+      "text": "{VAR:010C:0000} mengabaikan perintah!"
+    },
+    {
+      "index": 219,
+      "label": "BTL_STRID_STD_Sabotage_GoSleep",
+      "flags": 0,
+      "text": "{VAR:010C:0000} malah mulai tidur siang!"
+    },
+    {
+      "index": 220,
+      "label": "BTL_STRID_STD_Sabotage_Sleeping",
+      "flags": 0,
+      "text": "{VAR:010C:0000} mengabaikan perintah dan terus tidur!"
+    },
+    {
+      "index": 221,
+      "label": "BTL_STRID_STD_ResetMove",
+      "flags": 4,
+      "text": "Pusat otomatis!"
+    },
+    {
+      "index": 222,
+      "label": "BTL_STRID_STD_ItemNoEffPos",
+      "flags": 0,
+      "text": "Tapi item itu tidak berefek apa-apa di sana!"
+    },
+    {
+      "index": 223,
+      "label": "BTL_STRID_STD_FreeFallBind",
+      "flags": 0,
+      "text": "Sky Drop tidak melepaskan {VAR:010C:0000}!"
+    },
+    {
+      "index": 224,
+      "label": "BTL_STRID_STD_Retired",
+      "flags": 0,
+      "text": "Pertarungan dibatalkan."
+    },
+    {
+      "index": 225,
+      "label": "BTL_STRID_STD_GrassGround_Start",
+      "flags": 0,
+      "text": "Rumput tumbuh menutupi arena pertarungan!"
+    },
+    {
+      "index": 226,
+      "label": "BTL_STRID_STD_GrassGround_End",
+      "flags": 0,
+      "text": "Rumput menghilang dari arena pertarungan."
+    },
+    {
+      "index": 227,
+      "label": "BTL_STRID_STD_MistGround_Start",
+      "flags": 0,
+      "text": "Kabut berputar menyelimuti arena pertarungan!"
+    },
+    {
+      "index": 228,
+      "label": "BTL_STRID_STD_MistGround_End",
+      "flags": 0,
+      "text": "Kabut menghilang dari arena pertarungan."
+    },
+    {
+      "index": 229,
+      "label": "BTL_STRID_STD_ElecField_Start",
+      "flags": 4,
+      "text": "Arus listrik mengalir di seluruh arena pertarungan!"
+    },
+    {
+      "index": 230,
+      "label": "BTL_STRID_STD_ElecField_End",
+      "flags": 0,
+      "text": "Aliran listrik menghilang dari arena pertarungan."
+    },
+    {
+      "index": 231,
+      "label": "BTL_STRID_STD_TrickGuard",
+      "flags": 0,
+      "text": "Crafty Shield melindungi timmu!"
+    },
+    {
+      "index": 232,
+      "label": "BTL_STRID_STD_TrickGuard_E",
+      "flags": 0,
+      "text": "Crafty Shield melindungi tim lawan!"
+    },
+    {
+      "index": 233,
+      "label": "BTL_STRID_STD_TatamiGaeshi",
+      "flags": 0,
+      "text": "{VAR:0107:0000} terhalang oleh tikar yang ditendang ke atas!"
+    },
+    {
+      "index": 234,
+      "label": "BTL_STRID_STD_NebaNebaNet",
+      "flags": 4,
+      "text": "Jaring lengket terbentang di tanah sekitar timmu!"
+    },
+    {
+      "index": 235,
+      "label": "BTL_STRID_STD_NebaNebaNet_E",
+      "flags": 4,
+      "text": "Jaring lengket terbentang di tanah sekitar tim lawan!"
+    },
+    {
+      "index": 236,
+      "label": "BTL_STRID_STD_NebaNebaNetOff",
+      "flags": 0,
+      "text": "Jaring lengket di tanah sekitarmu sudah menghilang!"
+    },
+    {
+      "index": 237,
+      "label": "BTL_STRID_STD_NebaNebaNetOff_E",
+      "flags": 0,
+      "text": "Jaring lengket di tanah sekitar tim lawan sudah menghilang!"
+    },
+    {
+      "index": 238,
+      "label": "BTL_STRID_STD_GeppuWarn",
+      "flags": 0,
+      "text": "Pokémon-mu tidak bisa memakai jurus ini karena belum makan Berry!"
+    },
+    {
+      "index": 239,
+      "label": "BTL_STRID_STD_GetBonusItem",
+      "flags": 0,
+      "text": "Kamu menemukan {VAR:010A:0001} di sisa pertarungan!"
+    },
+    {
+      "index": 240,
+      "label": "BTL_STRID_STD_FR_Korae",
+      "flags": 0,
+      "text": "{VAR:010C:0000} bertahan kuat agar kamu tidak sedih!"
+    },
+    {
+      "index": 241,
+      "label": "BTL_STRID_STD_FR_CureNemuri",
+      "flags": 0,
+      "text": "{VAR:010C:0000} memaksa diri bangun agar kamu tidak khawatir!"
+    },
+    {
+      "index": 242,
+      "label": "BTL_STRID_STD_FR_CureDoku",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} berhasil mengeluarkan racunnya\nagar kamu tidak khawatir!"
+    },
+    {
+      "index": 243,
+      "label": "BTL_STRID_STD_FR_CureYakedo",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} menyembuhkan luka bakarnya dengan\ntekad kuat agar kamu tidak khawatir!"
+    },
+    {
+      "index": 244,
+      "label": "BTL_STRID_STD_FR_CureMahi",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} mengumpulkan seluruh tenaganya untuk\nmelawan lumpuhnya agar kamu tidak khawatir!"
+    },
+    {
+      "index": 245,
+      "label": "BTL_STRID_STD_FR_CureKoori",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} mencairkan es dengan tekad membara\nagar kamu tidak khawatir!"
+    },
+    {
+      "index": 246,
+      "label": "BTL_STRID_STD_FR_Avoid",
+      "flags": 0,
+      "text": "{VAR:010C:0000} berhasil menghindari serangan berkat teriakanmu!"
+    },
+    {
+      "index": 247,
+      "label": "BTL_STRID_STD_FR_Critical",
+      "flags": 0,
+      "text": "{VAR:010C:0000} melancarkan {VAR:FF00:0005}serangan kritis{VAR:FF00:0000} karena ingin dipuji!"
+    },
+    {
+      "index": 248,
+      "label": "BTL_STRID_STD_FR_Ready_Special",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} menoleh ke arahmu lalu mengangguk\ntanda mengerti!"
+    },
+    {
+      "index": 249,
+      "label": "BTL_STRID_STD_FR_Ready_150_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} menatapmu dengan sorot mata penuh\ntekad dan kesungguhan!"
+    },
+    {
+      "index": 250,
+      "label": "BTL_STRID_STD_FR_Ready_150_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} mengharapkan kamu memikirkan\nstrategi yang jitu!"
+    },
+    {
+      "index": 251,
+      "label": "BTL_STRID_STD_FR_Ready_150_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu dan {VAR:010C:0000} bernapas selaras\ndengan sempurna!"
+    },
+    {
+      "index": 252,
+      "label": "BTL_STRID_STD_FR_Ready_150_04",
+      "flags": 0,
+      "text": "{VAR:010C:0000} tampak penasaran dengan gaya pakaianmu."
+    },
+    {
+      "index": 253,
+      "label": "BTL_STRID_STD_FR_Ready_150_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} tampak santai. Melihatmu mungkin\nmembuatnya merasa lebih tenang."
+    },
+    {
+      "index": 254,
+      "label": "BTL_STRID_STD_FR_Ready_100_01",
+      "flags": 0,
+      "text": "{VAR:010C:0000} ingin sekali bermain bersamamu."
+    },
+    {
+      "index": 255,
+      "label": "BTL_STRID_STD_FR_Ready_100_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} sepertinya tertarik dengan aroma\nPokémon lain..."
+    },
+    {
+      "index": 256,
+      "label": "BTL_STRID_STD_FR_Ready_100_03",
+      "flags": 0,
+      "text": "{VAR:010C:0000} merasa tenang mencium aromamu yang familier..."
+    },
+    {
+      "index": 257,
+      "label": "BTL_STRID_STD_FR_Ready_100_04",
+      "flags": 0,
+      "text": "{VAR:010C:0000} sedang mengagumi pemandangan sekitar."
+    },
+    {
+      "index": 258,
+      "label": "BTL_STRID_STD_FR_Ready_100_05",
+      "flags": 0,
+      "text": "{VAR:010C:0000} teringat saat pertama kali bertemu denganmu..."
+    },
+    {
+      "index": 259,
+      "label": "BTL_STRID_STD_FR_Ready_50_01",
+      "flags": 0,
+      "text": "{VAR:010C:0000} sedang membayangkan piknik..."
+    },
+    {
+      "index": 260,
+      "label": "BTL_STRID_STD_FR_Ready_50_02",
+      "flags": 0,
+      "text": "{VAR:010C:0000} mulai terkantuk-kantuk... Pasti mengantuk."
+    },
+    {
+      "index": 261,
+      "label": "BTL_STRID_STD_FR_Ready_50_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010C:0000} tampak sedikit cemas apakah bisa\nbertarung dengan baik..."
+    },
+    {
+      "index": 262,
+      "label": "BTL_STRID_STD_FR_Ready_50_05",
+      "flags": 0,
+      "text": "{VAR:010C:0000} sepertinya ingin dielus..."
+    },
+    {
+      "index": 263,
+      "label": "BTL_STRID_STD_FR_PutPoke",
+      "flags": 0,
+      "text": "Maju, {VAR:01D1:0000}!\nAku tahu kamu pasti bisa!"
+    },
+    {
+      "index": 264,
+      "label": "BTL_STRID_STD_FR_ChangeBack",
+      "flags": 0,
+      "text": "Kembali dulu, {VAR:010C:0000}!\nKamu sudah berjuang hebat!"
+    },
+    {
+      "index": 265,
+      "label": "BTL_STRID_STD_FR_AffGood",
+      "flags": 0,
+      "text": "Nah, gitu dong! Aku tahu kamu pasti bisa!"
+    },
+    {
+      "index": 266,
+      "label": "BTL_STRID_STD_FR_Pinch",
+      "flags": 0,
+      "text": "{VAR:010C:0000} sedang terdesak.\nKelihatannya ia hampir menangis..."
+    },
+    {
+      "index": 267,
+      "label": "BTL_STRID_STD_FR_ItemRecover",
+      "flags": 0,
+      "text": "{VAR:010C:0000} senang bukan main!"
+    },
+    {
+      "index": 268,
+      "label": "BTL_STRID_STD_FR_Sleep",
+      "flags": 0,
+      "text": "Zzz... Zzz..."
+    },
+    {
+      "index": 269,
+      "label": "msg_927a3d19a5dcab7d42333841311ff7b6",
+      "flags": 0,
+      "text": "{VAR:BDFF:010D}"
+    },
+    {
+      "index": 270,
+      "label": "BTL_STRID_STD_DeadPlural",
+      "flags": 0,
+      "text": "Kamu mengalahkan {VAR:0200:0000} Pokémon sekaligus!"
+    },
+    {
+      "index": 271,
+      "label": "BTL_STRID_STD_BattleSwitch_Sord",
+      "flags": 4,
+      "text": "Aegislash berubah ke Blade Forme!"
+    },
+    {
+      "index": 272,
+      "label": "BTL_STRID_STD_BattleSwitch_Shield",
+      "flags": 4,
+      "text": "Aegislash berubah ke Shield Forme!"
+    },
+    {
+      "index": 273,
+      "label": "BTL_STRID_STD_OmitoosiCont",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0000} digeledah, ternyata\nmembawa {VAR:0109:0001}!"
+    },
+    {
+      "index": 274,
+      "label": "BTL_STRID_STD_HappyTime",
+      "flags": 4,
+      "text": "Semua larut dalam suasana yang ceria!"
+    },
+    {
+      "index": 275,
+      "label": "msg_9b117f16d204611ef505d429ac5e7e85",
+      "flags": 0,
+      "text": "{VAR:BDFF:0113}"
+    },
+    {
+      "index": 276,
+      "label": "BTL_STRID_STD_PlasmaShower",
+      "flags": 4,
+      "text": "Hujan deras partikel ion mengguyur arena pertarungan!"
+    },
+    {
+      "index": 277,
+      "label": "BTL_STRID_STD_FairyLock",
+      "flags": 0,
+      "text": "Tidak ada yang bisa kabur pada giliran berikutnya!"
+    },
+    {
+      "index": 278,
+      "label": "BTL_STRID_STD_FunjinBakuhatsu",
+      "flags": 0,
+      "text": "Saat api menyentuh serbuk di tubuh Pokémon, terjadilah ledakan!"
+    },
+    {
+      "index": 279,
+      "label": "BTL_STRID_STD_YubiFuruDebug",
+      "flags": 0,
+      "text": "Metronome {VAR:0202:0001} milik {VAR:0200:0000}: {VAR:0107:0002}"
+    },
+    {
+      "index": 280,
+      "label": "BTL_STRID_STD_Encount_Wild_Grass",
+      "flags": 0,
+      "text": "Wah! {VAR:0101:0000} liar melompat keluar dari semak tinggi!"
+    },
+    {
+      "index": 281,
+      "label": "BTL_STRID_STD_Encount_Wild_Ground",
+      "flags": 0,
+      "text": "Wah! {VAR:0101:0000} liar melompat keluar dari dalam tanah!"
+    },
+    {
+      "index": 282,
+      "label": "BTL_STRID_STD_Encount_Wild_Fly",
+      "flags": 0,
+      "text": "Wah! {VAR:0101:0000} liar menukik turun dari langit!"
+    },
+    {
+      "index": 283,
+      "label": "BTL_STRID_STD_Encount_Wild_Fall",
+      "flags": 0,
+      "text": "Wah! {VAR:0101:0000} liar menyambar turun dari atas!"
+    },
+    {
+      "index": 284,
+      "label": "BTL_STRID_STD_Encount_Wild_Trash",
+      "flags": 0,
+      "text": "Wah! {VAR:0101:0000} liar melompat keluar dari tempat sampah!"
+    },
+    {
+      "index": 285,
+      "label": "msg_edba69037c6645408e7592846166d43c",
+      "flags": 0,
+      "text": "{VAR:BDFF:011D}"
+    },
+    {
+      "index": 286,
+      "label": "BTL_STRID_STD_Congratulations",
+      "flags": 0,
+      "text": "Selamat, {VAR:0100:0000}!"
+    },
+    {
+      "index": 287,
+      "label": "BTL_STRID_STD_SirenEscape",
+      "flags": 0,
+      "text": "Tidak bisa! Kamu tidak bisa kabur dari ujian!"
+    },
+    {
+      "index": 288,
+      "label": "BTL_STRID_STD_RainStormStart",
+      "flags": 4,
+      "text": "Hujan sangat deras mulai turun!"
+    },
+    {
+      "index": 289,
+      "label": "BTL_STRID_STD_RainStormEnd",
+      "flags": 0,
+      "text": "Hujan sangat deras sudah reda!"
+    },
+    {
+      "index": 290,
+      "label": "BTL_STRID_STD_DayStart",
+      "flags": 0,
+      "text": "Sinar matahari menjadi sangat terik!"
+    },
+    {
+      "index": 291,
+      "label": "BTL_STRID_STD_DayEnd",
+      "flags": 0,
+      "text": "Sinar matahari yang sangat terik memudar!"
+    },
+    {
+      "index": 292,
+      "label": "BTL_STRID_STD_TurbulenceStart",
+      "flags": 0,
+      "text": "Angin kencang misterius melindungi Pokémon tipe Flying!"
+    },
+    {
+      "index": 293,
+      "label": "BTL_STRID_STD_TurbulenceEnd",
+      "flags": 0,
+      "text": "Angin kencang misterius telah mereda!"
+    },
+    {
+      "index": 294,
+      "label": "BTL_STRID_STD_RainStormFail",
+      "flags": 0,
+      "text": "Serangan tipe Fire padam di tengah hujan sangat deras!"
+    },
+    {
+      "index": 295,
+      "label": "BTL_STRID_STD_DayFail",
+      "flags": 0,
+      "text": "Serangan tipe Water menguap di bawah sinar matahari yang sangat terik!"
+    },
+    {
+      "index": 296,
+      "label": "BTL_STRID_STD_RainStormFail_Weather",
+      "flags": 0,
+      "text": "Hujan sangat deras ini tak kunjung reda!"
+    },
+    {
+      "index": 297,
+      "label": "BTL_STRID_STD_DayFail_Weather",
+      "flags": 0,
+      "text": "Sinar matahari yang sangat terik sama sekali tidak berkurang!"
+    },
+    {
+      "index": 298,
+      "label": "BTL_STRID_STD_TurbulenceFail",
+      "flags": 0,
+      "text": "Angin kencang misterius melemahkan serangan itu!"
+    },
+    {
+      "index": 299,
+      "label": "BTL_STRID_STD_TurbulenceFail_Weather",
+      "flags": 0,
+      "text": "Angin kencang misterius tetap bertiup kencang!"
+    },
+    {
+      "index": 300,
+      "label": "BTL_STRID_STD_IjigemRushFail_Foopa",
+      "flags": 0,
+      "text": "Tapi {VAR:0102:0000} tidak bisa memakainya\ndalam wujudnya saat ini!"
+    },
+    {
+      "index": 301,
+      "label": "BTL_STRID_STD_IjigemRushFail_Another",
+      "flags": 0,
+      "text": "Tapi {VAR:0102:0000} tidak bisa memakai jurus itu!"
+    },
+    {
+      "index": 302,
+      "label": "BTL_STRID_STD_PutBand_AquaMagma_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Para Grunt {VAR:010E:0000} mengirim\ngerombolan Poochyena!"
+    },
+    {
+      "index": 303,
+      "label": "BTL_STRID_STD_PutBand_AquaMagma_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Para Grunt {VAR:010E:0000} mengirim\ngerombolan Mightyena!"
+    },
+    {
+      "index": 304,
+      "label": "BTL_STRID_STD_Encount_NPC1_Band",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu ditantang oleh\n{VAR:019E:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 305,
+      "label": "BTL_STRID_STD_WinTrainer_Band",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mengalahkan\n{VAR:019E:0000}!"
+    },
+    {
+      "index": 306,
+      "label": "BTL_STRID_STD_AuraWeatherBall",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:01B0:0000} berubah menjadi\n{VAR:01B0:0001} karena cuaca!"
+    },
+    {
+      "index": 307,
+      "label": "msg_a6b4f8c111682778f81b4b0da4da1f77",
+      "flags": 0,
+      "text": "{VAR:BDFF:0133}"
+    },
+    {
+      "index": 308,
+      "label": "msg_6553b2f70f958d283e616c104a39acca",
+      "flags": 0,
+      "text": "{VAR:BDFF:0134}"
+    },
+    {
+      "index": 309,
+      "label": "msg_7ccc4ccb17330b2d35bb669cbfc85c00",
+      "flags": 0,
+      "text": "{VAR:BDFF:0135}"
+    },
+    {
+      "index": 310,
+      "label": "msg_8793767ce0f29358a3ae7a35d7c49a9a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0136}"
+    },
+    {
+      "index": 311,
+      "label": "msg_75932fe33a74243a0832246f557784b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0137}"
+    },
+    {
+      "index": 312,
+      "label": "msg_61522b6b9db9d62aefa4156870006312",
+      "flags": 0,
+      "text": "{VAR:BDFF:0138}"
+    },
+    {
+      "index": 313,
+      "label": "msg_6811fbdbff20ba5919424e6833970c14",
+      "flags": 0,
+      "text": "{VAR:BDFF:0139}"
+    },
+    {
+      "index": 314,
+      "label": "msg_423aff4376bfafc738501d1f7091583e",
+      "flags": 0,
+      "text": "{VAR:BDFF:013A}"
+    },
+    {
+      "index": 315,
+      "label": "msg_405f6c2d85866676cf4c90940c31460e",
+      "flags": 0,
+      "text": "{VAR:BDFF:013B}"
+    },
+    {
+      "index": 316,
+      "label": "msg_ea44e4651905aab574f9369adda67569",
+      "flags": 0,
+      "text": "{VAR:BDFF:013C}"
+    },
+    {
+      "index": 317,
+      "label": "msg_823f209e721d746ad12c977c46f8e612",
+      "flags": 0,
+      "text": "{VAR:BDFF:013D}"
+    },
+    {
+      "index": 318,
+      "label": "msg_81561851800adfcc3781e32b57d4d3e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:013E}"
+    },
+    {
+      "index": 319,
+      "label": "msg_a2576af4327b09a886d7a71a9b2bbcf9",
+      "flags": 0,
+      "text": "{VAR:BDFF:013F}"
+    },
+    {
+      "index": 320,
+      "label": "msg_5a80939835b59ccb5bb4d87ab543aa1a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0140}"
+    },
+    {
+      "index": 321,
+      "label": "msg_6e562a500d08c4bf456630d5ef5f76ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0141}"
+    },
+    {
+      "index": 322,
+      "label": "msg_15f8d0eec7dc02c33ee5234cd5bd766a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0142}"
+    },
+    {
+      "index": 323,
+      "label": "msg_3d61bd9c2b432ab7a1371a53844549d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0143}"
+    },
+    {
+      "index": 324,
+      "label": "msg_9aeca75ed617d5359ddd457e44b18909",
+      "flags": 0,
+      "text": "{VAR:BDFF:0144}"
+    },
+    {
+      "index": 325,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Atk_1",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nAttack-nya naik!"
+    },
+    {
+      "index": 326,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Atk_2",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nAttack-nya naik drastis!"
+    },
+    {
+      "index": 327,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Atk_3",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nAttack-nya naik sangat drastis!"
+    },
+    {
+      "index": 328,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Def_1",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nDefense-nya naik!"
+    },
+    {
+      "index": 329,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Def_2",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nDefense-nya naik drastis!"
+    },
+    {
+      "index": 330,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Def_3",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nDefense-nya naik sangat drastis!"
+    },
+    {
+      "index": 331,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Spatk_1",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara! Sp. Atk-nya naik!"
+    },
+    {
+      "index": 332,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Spatk_2",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara! Sp. Atk-nya naik drastis!"
+    },
+    {
+      "index": 333,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Spatk_3",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara! Sp. Atk-nya naik sangat drastis!"
+    },
+    {
+      "index": 334,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Spdef_1",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nSp. Def-nya naik!"
+    },
+    {
+      "index": 335,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Spdef_2",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nSp. Def-nya naik drastis!"
+    },
+    {
+      "index": 336,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Spdef_3",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nSp. Def-nya naik sangat drastis!"
+    },
+    {
+      "index": 337,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Agi_1",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nSpeed-nya naik!"
+    },
+    {
+      "index": 338,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Agi_2",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nSpeed-nya naik drastis!"
+    },
+    {
+      "index": 339,
+      "label": "BTL_STRID_STD_DefaultPowerUp_Agi_3",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nSpeed-nya naik sangat drastis!"
+    },
+    {
+      "index": 340,
+      "label": "BTL_STRID_STD_DefaultPowerUp_All_1",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nStat-nya naik!"
+    },
+    {
+      "index": 341,
+      "label": "BTL_STRID_STD_DefaultPowerUp_All_2",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nStat-nya naik drastis!"
+    },
+    {
+      "index": 342,
+      "label": "BTL_STRID_STD_DefaultPowerUp_All_3",
+      "flags": 0,
+      "text": "Aura {VAR:0101:0000} menyala membara!\nStat-nya naik sangat drastis!"
+    },
+    {
+      "index": 343,
+      "label": "BTL_STRID_STD_Intrude_Call",
+      "flags": 0,
+      "text": "{VAR:0101:0000} memanggil bantuan!"
+    },
+    {
+      "index": 344,
+      "label": "BTL_STRID_STD_Intrude_Call_Nusi",
+      "flags": 0,
+      "text": "{VAR:0101:0000} memanggil Pokémon rekannya!"
+    },
+    {
+      "index": 345,
+      "label": "BTL_STRID_STD_Intrude_Wait",
+      "flags": 0,
+      "text": "...{VAR:BE02:0014} ...{VAR:BE02:0014} ...{VAR:BE02:0014}"
+    },
+    {
+      "index": 346,
+      "label": "BTL_STRID_STD_Intrude_NotAppeared",
+      "flags": 4,
+      "text": "Bantuannya tidak muncul!"
+    },
+    {
+      "index": 347,
+      "label": "BTL_STRID_STD_Intrude_Appear",
+      "flags": 0,
+      "text": "{VAR:0101:0000} muncul!"
+    },
+    {
+      "index": 348,
+      "label": "BTL_STRID_STD_Bibiridama",
+      "flags": 0,
+      "text": "Adrenaline Orb membuat Pokémon liar itu gugup!"
+    },
+    {
+      "index": 349,
+      "label": "BTL_STRID_STD_PhychoField_Start",
+      "flags": 0,
+      "text": "Medan pertarungan menjadi aneh!"
+    },
+    {
+      "index": 350,
+      "label": "BTL_STRID_STD_PhychoField_End",
+      "flags": 0,
+      "text": "Keanehan menghilang dari medan pertarungan!"
+    },
+    {
+      "index": 351,
+      "label": "msg_668a50502dc77fa298dde6d8a98e436c",
+      "flags": 0,
+      "text": "{VAR:BDFF:015F}"
+    },
+    {
+      "index": 352,
+      "label": "msg_cbb98aef80196170ab87b2b7d719e59b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0160}"
+    },
+    {
+      "index": 353,
+      "label": "msg_2d47f13d610dab167e63beeb1fc79693",
+      "flags": 0,
+      "text": "{VAR:BDFF:0161}"
+    },
+    {
+      "index": 354,
+      "label": "msg_15e7b7924857c6692cd015d6e5e554af",
+      "flags": 0,
+      "text": "{VAR:BDFF:0162}"
+    },
+    {
+      "index": 355,
+      "label": "msg_cc37913efe7f4515931a9fb590570a9f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0163}"
+    },
+    {
+      "index": 356,
+      "label": "msg_489a71ccb293299b0550238ef2cd45b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0164}"
+    },
+    {
+      "index": 357,
+      "label": "msg_cc2cde13b8c067f6120521036135e7d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0165}"
+    },
+    {
+      "index": 358,
+      "label": "msg_240ae68f41bef0ccb0999aa01c16b648",
+      "flags": 0,
+      "text": "{VAR:BDFF:0166}"
+    },
+    {
+      "index": 359,
+      "label": "msg_89f340277951428d3850460875c2b249",
+      "flags": 0,
+      "text": "{VAR:BDFF:0167}"
+    },
+    {
+      "index": 360,
+      "label": "msg_e05226fa45829d44a456e3e2d9de62d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0168}"
+    },
+    {
+      "index": 361,
+      "label": "msg_9206effe637807e7ab3fab3962459542",
+      "flags": 0,
+      "text": "{VAR:BDFF:0169}"
+    },
+    {
+      "index": 362,
+      "label": "msg_23dcff6721a6665250d488b8c6cff1df",
+      "flags": 0,
+      "text": "{VAR:BDFF:016A}"
+    },
+    {
+      "index": 363,
+      "label": "BTL_STRID_STD_LimitShieldOn",
+      "flags": 0,
+      "text": "Shields Down dinonaktifkan!"
+    },
+    {
+      "index": 364,
+      "label": "BTL_STRID_STD_LimitShieldOff",
+      "flags": 0,
+      "text": "Shields Down diaktifkan!"
+    },
+    {
+      "index": 365,
+      "label": "BTL_STRID_STD_SwarmChange",
+      "flags": 0,
+      "text": "Kamu merasakan kehadiran yang sangat banyak!"
+    },
+    {
+      "index": 366,
+      "label": "BTL_STRID_STD_UB_SecretName",
+      "flags": 0,
+      "text": "???"
+    },
+    {
+      "index": 367,
+      "label": "BTL_STRID_STD_Bakenokawa",
+      "flags": 4,
+      "text": "Samarannya menjadi umpan pelindung!"
+    },
+    {
+      "index": 368,
+      "label": "BTL_STRID_STD_Encount_Tag",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu ditantang oleh {VAR:010E:0000}\n{VAR:0100:0001} dan {VAR:0100:0002}!{VAR:BE01}"
+    },
+    {
+      "index": 369,
+      "label": "BTL_STRID_STD_WinTrainer_Tag",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mengalahkan {VAR:010E:0000}\n{VAR:0100:0001} dan {VAR:0100:0002}!"
+    },
+    {
+      "index": 370,
+      "label": "BTL_STRID_STD_Rotom_01",
+      "flags": 4,
+      "text": "Aku belum pernah melihat Pokémon ini! Zzzt!"
+    },
+    {
+      "index": 371,
+      "label": "BTL_STRID_STD_Rotom_02",
+      "flags": 0,
+      "text": "{VAR:0100:0000}! Aku belum pernah melihat Pokémon ini! Zzzt!"
+    },
+    {
+      "index": 372,
+      "label": "BTL_STRID_STD_Rotom_03",
+      "flags": 0,
+      "text": "{VAR:0100:0000}! Aku belum pernah melihat Pokémon ini! Zzzt!"
+    },
+    {
+      "index": 373,
+      "label": "BTL_STRID_STD_Rotom_04",
+      "flags": 0,
+      "text": "{VAR:0189:0000}! Aku belum pernah melihat Pokémon ini! Zzzt!"
+    },
+    {
+      "index": 374,
+      "label": "BTL_STRID_STD_dummy_04",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 375,
+      "label": "BTL_STRID_STD_dummy_05",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 376,
+      "label": "BTL_STRID_STD_dummy_06",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 377,
+      "label": "BTL_STRID_STD_dummy_07",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 378,
+      "label": "BTL_STRID_STD_Captureup",
+      "flags": 0,
+      "text": "Peluangmu menangkap Pokémon meningkat!"
+    },
+    {
+      "index": 379,
+      "label": "BTL_STRID_STD_ZROTOM",
+      "flags": 0,
+      "text": "Berkat dukungan Rotom, kamu bisa memakai Z-Power lagi!"
+    },
+    {
+      "index": 380,
+      "label": "BTL_STRID_STD_ZROTOM_support",
+      "flags": 0,
+      "text": "Rotom Power terbuka! Zzz-zzzt!"
+    },
+    {
+      "index": 381,
+      "label": "BTL_STRID_STD_ZROTOM_supportZ",
+      "flags": 0,
+      "text": "Terima dukungan persahabatan Z-Power dariku! Zzz-zzzt!"
+    },
+    {
+      "index": 382,
+      "label": "BTL_STRID_STD_RAID_Boss_00",
+      "flags": 0,
+      "text": "Penghalang misterius melindungi {VAR:0102:0000}\ndari dampak jurus tersebut!"
+    },
+    {
+      "index": 383,
+      "label": "BTL_STRID_STD_RAID_Boss_01",
+      "flags": 0,
+      "text": "{VAR:0102:0000} meniadakan perubahan stat\ndan Ability Pokémon lain!"
+    },
+    {
+      "index": 384,
+      "label": "msg_4967ba736a2701f9c7661e5f1c58329b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0180}"
+    },
+    {
+      "index": 385,
+      "label": "BTL_STRID_STD_RAID_Boss_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Dynamax Energy yang terkumpul membuat\n{VAR:0102:0000} melancarkan jurus lagi!"
+    },
+    {
+      "index": 386,
+      "label": "BTL_STRID_STD_RAID_Boss_04",
+      "flags": 0,
+      "text": "Penghalang misterius yang melindungi {VAR:0102:0000} lenyap!"
+    },
+    {
+      "index": 387,
+      "label": "BTL_STRID_STD_RAID_Boss_05",
+      "flags": 4,
+      "text": "Penghalang misterius muncul di depan {VAR:0102:0000}\ndan melindunginya dari semua serangan!"
+    },
+    {
+      "index": 388,
+      "label": "BTL_STRID_STD_RAID_Boss_06",
+      "flags": 0,
+      "text": "{VAR:0102:0000} mulai terdesak!\nSerangannya semakin agresif!"
+    },
+    {
+      "index": 389,
+      "label": "BTL_STRID_STD_RAID_Boss_07",
+      "flags": 0,
+      "text": "{VAR:0100:0000} sekarang bisa Dynamax!"
+    },
+    {
+      "index": 390,
+      "label": "BTL_STRID_STD_RAID_Boss_08",
+      "flags": 0,
+      "text": "Menang!\n{VAR:0101:0000} berhasil dikalahkan!"
+    },
+    {
+      "index": 391,
+      "label": "BTL_STRID_STD_RAID_Boss_09",
+      "flags": 0,
+      "text": "{VAR:0101:0000} sudah lemah!\nLempar Poké Ball sekarang!"
+    },
+    {
+      "index": 392,
+      "label": "BTL_STRID_STD_RAID_Boss_10",
+      "flags": 0,
+      "text": "{VAR:0100:0000} sedang menimbang untuk melempar Poké Ball..."
+    },
+    {
+      "index": 393,
+      "label": "BTL_STRID_STD_RAID_Boss_11",
+      "flags": 0,
+      "text": "Badai bertambah kuat!"
+    },
+    {
+      "index": 394,
+      "label": "BTL_STRID_STD_RAID_Boss_12",
+      "flags": 0,
+      "text": "Pokémon milik {VAR:0100:0000} pulih dari pingsan!"
+    },
+    {
+      "index": 395,
+      "label": "BTL_STRID_STD_RAID_Boss_13",
+      "flags": 0,
+      "text": "Kamu tidak bisa memakai item apa pun!"
+    },
+    {
+      "index": 396,
+      "label": "BTL_STRID_STD_RAID_GRights_Get",
+      "flags": 0,
+      "text": "Dynamax Energy berkumpul di sekitar {VAR:0100:0000}!"
+    },
+    {
+      "index": 397,
+      "label": "BTL_STRID_STD_RAID_Boss_14",
+      "flags": 0,
+      "text": "Badai yang mengamuk di atasmu semakin kuat!"
+    },
+    {
+      "index": 398,
+      "label": "BTL_STRID_STD_RAID_Boss_15",
+      "flags": 0,
+      "text": "Badai semakin bertambah kuat!"
+    },
+    {
+      "index": 399,
+      "label": "BTL_STRID_STD_RAID_Boss_16",
+      "flags": 0,
+      "text": "Badai sudah terlalu kuat untuk ditahan!"
+    },
+    {
+      "index": 400,
+      "label": "BTL_STRID_STD_RAID_Boss_17",
+      "flags": 0,
+      "text": "Kamu dan yang lainnya terhempas keluar dari gua!"
+    },
+    {
+      "index": 401,
+      "label": "BTL_STRID_STD_RAID_Boss_18",
+      "flags": 0,
+      "text": "{VAR:0101:0000} menghilang entah ke mana..."
+    },
+    {
+      "index": 402,
+      "label": "BTL_STRID_STD_RAID_Boss_19",
+      "flags": 0,
+      "text": "Kamu menyemangati timmu!"
+    },
+    {
+      "index": 403,
+      "label": "BTL_STRID_STD_RAID_Boss_20",
+      "flags": 0,
+      "text": "Sorakanmu diperkuat oleh seluruh\nDynamax Energy!"
+    },
+    {
+      "index": 404,
+      "label": "BTL_STRID_STD_RAID_Boss_21",
+      "flags": 0,
+      "text": "Sorakan itu bergema lemah di sekitar area..."
+    },
+    {
+      "index": 405,
+      "label": "BTL_STRID_STD_RAID_Boss_22",
+      "flags": 0,
+      "text": "Serangan yang telak!\nPenghalang misterius itu rusak parah!"
+    },
+    {
+      "index": 406,
+      "label": "BTL_STRID_STD_Kuraituku",
+      "flags": 0,
+      "text": "Kedua Pokémon tidak bisa kabur!"
+    },
+    {
+      "index": 407,
+      "label": "BTL_STRID_STD_Ochakai",
+      "flags": 4,
+      "text": "Waktunya minum teh! Semua menyantap Berry mereka!"
+    },
+    {
+      "index": 408,
+      "label": "BTL_STRID_STD_Ochakai_Failed",
+      "flags": 0,
+      "text": "Tapi tidak terjadi apa-apa!"
+    },
+    {
+      "index": 409,
+      "label": "BTL_STRID_STD_HorobiNoSango",
+      "flags": 0,
+      "text": "Kedua Pokémon akan pingsan dalam tiga giliran!"
+    },
+    {
+      "index": 410,
+      "label": "BTL_STRID_STD_KagakuHenkaGas",
+      "flags": 0,
+      "text": "Gas penetral memenuhi area!"
+    },
+    {
+      "index": 411,
+      "label": "BTL_STRID_STD_KagakuHenkaGas_End",
+      "flags": 0,
+      "text": "Efek gas penetral menghilang!"
+    },
+    {
+      "index": 412,
+      "label": "BTL_STRID_STD_Hoobaru_Failed",
+      "flags": 4,
+      "text": "Jurus itu gagal karena ia tidak punya Berry!"
+    },
+    {
+      "index": 413,
+      "label": "BTL_STRID_STD_vsJoker_00",
+      "flags": 0,
+      "text": "{VAR:0102:0000} tidak bisa memakai jurus\nkarena kekuatan misterius."
+    },
+    {
+      "index": 414,
+      "label": "BTL_STRID_STD_vsJoker_01",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sedang mengumpulkan energinya..."
+    },
+    {
+      "index": 415,
+      "label": "BTL_STRID_STD_vsJoker_02",
+      "flags": 0,
+      "text": "Sekarang bukan waktunya untuk itu!"
+    },
+    {
+      "index": 416,
+      "label": "BTL_STRID_STD_vsJoker_03",
+      "flags": 0,
+      "text": "Sekarang bukan waktunya untuk kabur!"
+    },
+    {
+      "index": 417,
+      "label": "BTL_STRID_STD_vsJoker_04",
+      "flags": 0,
+      "text": "Tidak bisa kabur!"
+    },
+    {
+      "index": 418,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_ATK",
+      "flags": 0,
+      "text": "Attack Pokémon rekanmu naik!"
+    },
+    {
+      "index": 419,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_DEF",
+      "flags": 0,
+      "text": "Defense Pokémon rekanmu naik!"
+    },
+    {
+      "index": 420,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_SPATK",
+      "flags": 0,
+      "text": "Sp. Atk Pokémon rekanmu naik!"
+    },
+    {
+      "index": 421,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_SPDEF",
+      "flags": 0,
+      "text": "Sp. Def Pokémon rekanmu naik!"
+    },
+    {
+      "index": 422,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_AGI",
+      "flags": 0,
+      "text": "Speed Pokémon rekanmu naik!"
+    },
+    {
+      "index": 423,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_HIT",
+      "flags": 0,
+      "text": "Akurasi Pokémon rekanmu naik!"
+    },
+    {
+      "index": 424,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_AVOID",
+      "flags": 0,
+      "text": "Daya hindar Pokémon rekanmu naik!"
+    },
+    {
+      "index": 425,
+      "label": "BTL_STRID_STD_GShockWave_RankUp2_ATK",
+      "flags": 0,
+      "text": "Attack Pokémon rekanmu naik drastis!"
+    },
+    {
+      "index": 426,
+      "label": "BTL_STRID_STD_GShockWave_RankUp2_DEF",
+      "flags": 0,
+      "text": "Defense Pokémon rekanmu naik drastis!"
+    },
+    {
+      "index": 427,
+      "label": "BTL_STRID_STD_GShockWave_RankUp2_SPATK",
+      "flags": 0,
+      "text": "Sp. Atk Pokémon rekanmu naik drastis!"
+    },
+    {
+      "index": 428,
+      "label": "BTL_STRID_STD_GShockWave_RankUp2_SPDEF",
+      "flags": 0,
+      "text": "Sp. Def Pokémon rekanmu naik drastis!"
+    },
+    {
+      "index": 429,
+      "label": "BTL_STRID_STD_GShockWave_RankUp2_AGI",
+      "flags": 0,
+      "text": "Speed Pokémon rekanmu naik drastis!"
+    },
+    {
+      "index": 430,
+      "label": "BTL_STRID_STD_GShockWave_RankUp2_HIT",
+      "flags": 0,
+      "text": "Akurasi Pokémon rekanmu naik drastis!"
+    },
+    {
+      "index": 431,
+      "label": "BTL_STRID_STD_GShockWave_RankUp2_AVOID",
+      "flags": 0,
+      "text": "Daya hindar Pokémon rekanmu naik drastis!"
+    },
+    {
+      "index": 432,
+      "label": "BTL_STRID_STD_GShockWave_RankDown_ATK",
+      "flags": 0,
+      "text": "Attack Pokémon rekanmu turun!"
+    },
+    {
+      "index": 433,
+      "label": "BTL_STRID_STD_GShockWave_RankDown_DEF",
+      "flags": 0,
+      "text": "Defense Pokémon rekanmu turun!"
+    },
+    {
+      "index": 434,
+      "label": "BTL_STRID_STD_GShockWave_RankDown_SPATK",
+      "flags": 0,
+      "text": "Sp. Atk Pokémon rekanmu turun!"
+    },
+    {
+      "index": 435,
+      "label": "BTL_STRID_STD_GShockWave_RankDown_SPDEF",
+      "flags": 0,
+      "text": "Sp. Def Pokémon rekanmu turun!"
+    },
+    {
+      "index": 436,
+      "label": "BTL_STRID_STD_GShockWave_RankDown_AGI",
+      "flags": 0,
+      "text": "Speed Pokémon rekanmu turun!"
+    },
+    {
+      "index": 437,
+      "label": "BTL_STRID_STD_GShockWave_RankDown_HIT",
+      "flags": 0,
+      "text": "Akurasi Pokémon rekanmu turun!"
+    },
+    {
+      "index": 438,
+      "label": "BTL_STRID_STD_GShockWave_RankDown_AVOID",
+      "flags": 0,
+      "text": "Daya hindar Pokémon rekanmu turun!"
+    },
+    {
+      "index": 439,
+      "label": "BTL_STRID_STD_GShockWave_RankDown2_ATK",
+      "flags": 0,
+      "text": "Attack Pokémon rekanmu turun drastis!"
+    },
+    {
+      "index": 440,
+      "label": "BTL_STRID_STD_GShockWave_RankDown2_DEF",
+      "flags": 0,
+      "text": "Defense Pokémon rekanmu turun drastis!"
+    },
+    {
+      "index": 441,
+      "label": "BTL_STRID_STD_GShockWave_RankDown2_SPATK",
+      "flags": 0,
+      "text": "Sp. Atk Pokémon rekanmu turun drastis!"
+    },
+    {
+      "index": 442,
+      "label": "BTL_STRID_STD_GShockWave_RankDown2_SPDEF",
+      "flags": 0,
+      "text": "Sp. Def Pokémon rekanmu turun drastis!"
+    },
+    {
+      "index": 443,
+      "label": "BTL_STRID_STD_GShockWave_RankDown2_AGI",
+      "flags": 0,
+      "text": "Speed Pokémon rekanmu turun drastis!"
+    },
+    {
+      "index": 444,
+      "label": "BTL_STRID_STD_GShockWave_RankDown2_HIT",
+      "flags": 0,
+      "text": "Akurasi Pokémon rekanmu turun drastis!"
+    },
+    {
+      "index": 445,
+      "label": "BTL_STRID_STD_GShockWave_RankDown2_AVOID",
+      "flags": 0,
+      "text": "Daya hindar Pokémon rekanmu turun drastis!"
+    },
+    {
+      "index": 446,
+      "label": "BTL_STRID_STD_GShockWave_RankUp_CRITICAL",
+      "flags": 0,
+      "text": "Pokémon rekanmu mulai bersemangat!"
+    },
+    {
+      "index": 447,
+      "label": "BTL_STRID_STD_GShockWave_Doku",
+      "flags": 0,
+      "text": "Pokémon rekanmu keracunan!"
+    },
+    {
+      "index": 448,
+      "label": "BTL_STRID_STD_GShockWave_Mahi",
+      "flags": 0,
+      "text": "Pokémon rekanmu lumpuh dan mungkin tidak bisa bergerak!"
+    },
+    {
+      "index": 449,
+      "label": "BTL_STRID_STD_GShockWave_Nemuri",
+      "flags": 0,
+      "text": "Pokémon rekanmu tertidur!"
+    },
+    {
+      "index": 450,
+      "label": "BTL_STRID_STD_GShockWave_Koori",
+      "flags": 0,
+      "text": "Pokémon rekanmu membeku!"
+    },
+    {
+      "index": 451,
+      "label": "BTL_STRID_STD_GShockWave_Yakedo",
+      "flags": 0,
+      "text": "Pokémon rekanmu terbakar!"
+    },
+    {
+      "index": 452,
+      "label": "BTL_STRID_STD_GShockWave_Konran",
+      "flags": 0,
+      "text": "Pokémon rekanmu menjadi bingung!"
+    },
+    {
+      "index": 453,
+      "label": "BTL_STRID_STD_GShockWave_MeroMero",
+      "flags": 0,
+      "text": "Pokémon rekanmu jatuh cinta!"
+    },
+    {
+      "index": 454,
+      "label": "BTL_STRID_STD_GShockWave_Sick",
+      "flags": 0,
+      "text": "Pokémon rekanmu terkena kondisi status!"
+    },
+    {
+      "index": 455,
+      "label": "BTL_STRID_STD_GShockWave_CureSick",
+      "flags": 0,
+      "text": "Kondisi status Pokémon rekanmu sembuh!"
+    },
+    {
+      "index": 456,
+      "label": "BTL_STRID_STD_GShockWave_CantEsc",
+      "flags": 0,
+      "text": "Pokémon rekanmu tidak bisa kabur lagi!"
+    },
+    {
+      "index": 457,
+      "label": "BTL_STRID_STD_GShockWave_Ichamon",
+      "flags": 0,
+      "text": "Pokémon rekanmu terkena siksaan!"
+    },
+    {
+      "index": 458,
+      "label": "BTL_STRID_STD_GShockWave_Sunajigoku",
+      "flags": 0,
+      "text": "Pokémon rekanmu terperangkap di pasir hisap!"
+    },
+    {
+      "index": 459,
+      "label": "BTL_STRID_STD_GShockWave_HonoNoUzu",
+      "flags": 0,
+      "text": "Pokémon rekanmu terperangkap dalam pusaran api!"
+    },
+    {
+      "index": 460,
+      "label": "BTL_STRID_STD_GShockWave_HP_Recover",
+      "flags": 0,
+      "text": "HP Pokémon rekanmu pulih!"
+    },
+    {
+      "index": 461,
+      "label": "BTL_STRID_STD_GShockWave_PP_Reduce",
+      "flags": 0,
+      "text": "PP Pokémon rekanmu berkurang!"
+    },
+    {
+      "index": 462,
+      "label": "BTL_STRID_STD_StealthRock_Hagane",
+      "flags": 0,
+      "text": "Pecahan baja tajam mulai melayang di sekitar Pokémon rekanmu!"
+    },
+    {
+      "index": 463,
+      "label": "BTL_STRID_STD_StealthRock_Hagane_E",
+      "flags": 0,
+      "text": "Pecahan baja tajam mulai melayang di sekitar Pokémon lawan!"
+    },
+    {
+      "index": 464,
+      "label": "BTL_STRID_STD_StealthRockOff_Hagane",
+      "flags": 0,
+      "text": "Pecahan baja di sekitar Pokémon rekanmu menghilang!"
+    },
+    {
+      "index": 465,
+      "label": "BTL_STRID_STD_StealthRockOff_Hagane_E",
+      "flags": 0,
+      "text": "Pecahan baja di sekitar Pokémon lawan menghilang!"
+    },
+    {
+      "index": 466,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Honoo",
+      "flags": 0,
+      "text": "Pokémon rekanmu dikelilingi oleh api!"
+    },
+    {
+      "index": 467,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Honoo_E",
+      "flags": 0,
+      "text": "Pokémon lawan dikelilingi oleh api!"
+    },
+    {
+      "index": 468,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Iwa",
+      "flags": 0,
+      "text": "Pokémon rekanmu dikelilingi oleh bebatuan!"
+    },
+    {
+      "index": 469,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Iwa_E",
+      "flags": 0,
+      "text": "Pokémon lawan dikelilingi oleh bebatuan!"
+    },
+    {
+      "index": 470,
+      "label": "BTL_STRID_STD_vsLegendDemo_00",
+      "flags": 0,
+      "text": "Entah kenapa kamu tidak bisa kabur!"
+    },
+    {
+      "index": 471,
+      "label": "BTL_STRID_STD_vsLegendDemo_01",
+      "flags": 0,
+      "text": "Jurusnya tidak mempan?!"
+    },
+    {
+      "index": 472,
+      "label": "BTL_STRID_STD_vsLegendDemo_02",
+      "flags": 4,
+      "text": "Aaaaaah!"
+    },
+    {
+      "index": 473,
+      "label": "BTL_STRID_STD_RAID_WazaFailed",
+      "flags": 0,
+      "text": "Jurusnya terhalang oleh kekuatan Dynamax!"
+    },
+    {
+      "index": 474,
+      "label": "BTL_STRID_STD_BallThrowLevelCap",
+      "flags": 0,
+      "text": "{VAR:0102:0000} memantulkan balik Poké Ball-mu!{VAR:BE01}\nKamu belum punya cukup Gym Badge\nuntuk menangkap Pokémon sekuat ini!"
+    },
+    {
+      "index": 475,
+      "label": "BTL_STRID_STD_Ball_NG5",
+      "flags": 0,
+      "text": "Kamu belum bisa melempar Poké Ball!"
+    },
+    {
+      "index": 476,
+      "label": "BTL_STRID_STD_vsJoker_05",
+      "flags": 0,
+      "text": "{VAR:0100:0000}!\nKeluarkan pedangnya!"
+    },
+    {
+      "index": 477,
+      "label": "BTL_STRID_STD_vsJoker_06",
+      "flags": 0,
+      "text": "{VAR:0100:0000}!\nKeluarkan perisainya!"
+    },
+    {
+      "index": 478,
+      "label": "BTL_STRID_STD_Ball_NG6",
+      "flags": 0,
+      "text": "Kamu tidak bisa melempar Poké Ball!"
+    },
+    {
+      "index": 479,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankUp_Atk",
+      "flags": 0,
+      "text": "Attack dan Sp. Atk {VAR:0102:0000} naik!"
+    },
+    {
+      "index": 480,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankUp_Atk_2",
+      "flags": 0,
+      "text": "Attack dan Sp. Atk {VAR:0102:0000} naik drastis!"
+    },
+    {
+      "index": 481,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankUp_Def",
+      "flags": 0,
+      "text": "Defense dan Sp. Def {VAR:0102:0000} naik!"
+    },
+    {
+      "index": 482,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankUp_Def_2",
+      "flags": 0,
+      "text": "Defense dan Sp. Def {VAR:0102:0000} naik drastis!"
+    },
+    {
+      "index": 483,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankUp_Agi",
+      "flags": 0,
+      "text": "Speed {VAR:0102:0000} naik!"
+    },
+    {
+      "index": 484,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankUp_Agi_2",
+      "flags": 0,
+      "text": "Speed {VAR:0102:0000} naik drastis!"
+    },
+    {
+      "index": 485,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankDown_Atk",
+      "flags": 0,
+      "text": "Attack dan Sp. Atk {VAR:0102:0000} turun!"
+    },
+    {
+      "index": 486,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankDown_Atk_2",
+      "flags": 0,
+      "text": "Attack dan Sp. Atk {VAR:0102:0000} turun drastis!"
+    },
+    {
+      "index": 487,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankDown_Def",
+      "flags": 0,
+      "text": "Defense dan Sp. Def {VAR:0102:0000} turun!"
+    },
+    {
+      "index": 488,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankDown_Def_2",
+      "flags": 0,
+      "text": "Defense dan Sp. Def {VAR:0102:0000} turun drastis!"
+    },
+    {
+      "index": 489,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankDown_Agi",
+      "flags": 0,
+      "text": "Speed {VAR:0102:0000} turun!"
+    },
+    {
+      "index": 490,
+      "label": "BTL_STRID_STD_FairyGymQuiz_RankDown_Agi_2",
+      "flags": 0,
+      "text": "Speed {VAR:0102:0000} turun drastis!"
+    },
+    {
+      "index": 491,
+      "label": "BTL_STRID_STD_PutSingle_AnotherName",
+      "flags": 0,
+      "text": "Maju, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 492,
+      "label": "BTL_STRID_STD_PutDouble_AnotherName",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Maju, {VAR:01D1:0000} dan\n{VAR:01D1:0001}!"
+    },
+    {
+      "index": 493,
+      "label": "BTL_STRID_STD_PutSingle_Player_AnotherName",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000} mengirim\n{VAR:01D1:0001}!"
+    },
+    {
+      "index": 494,
+      "label": "BTL_STRID_STD_PutDouble_Player_AnotherName",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000} mengirim {VAR:01D1:0001}\ndan {VAR:01D1:0002}!"
+    },
+    {
+      "index": 495,
+      "label": "BTL_STRID_STD_PutChange1_AnotherName",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kuserahkan padamu,\n{VAR:01D1:0000}!"
+    },
+    {
+      "index": 496,
+      "label": "BTL_STRID_STD_PutChange2_AnotherName",
+      "flags": 0,
+      "text": "Semangat, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 497,
+      "label": "BTL_STRID_STD_PutChange3_AnotherName",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sedikit lagi! Bertahanlah,\n{VAR:01D1:0000}!"
+    },
+    {
+      "index": 498,
+      "label": "BTL_STRID_STD_PutChange4_AnotherName",
+      "flags": 0,
+      "text": "Lawan sudah lemah!\nHajar, {VAR:01D1:0000}!"
+    },
+    {
+      "index": 499,
+      "label": "BTL_STRID_STD_FR_PutPoke_AnotherName",
+      "flags": 0,
+      "text": "Maju, {VAR:01D1:0000}!\nAku tahu kamu pasti bisa!"
+    },
+    {
+      "index": 500,
+      "label": "msg_4583cfcb035af7446acbb5fb77a3b722",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F4}"
+    },
+    {
+      "index": 501,
+      "label": "BTL_STRID_STD_Raid_01",
+      "flags": 0,
+      "text": "Para Pokémon dihantam badai pasir!"
+    },
+    {
+      "index": 502,
+      "label": "BTL_STRID_STD_GrassGround_OnBattleStart",
+      "flags": 0,
+      "text": "Medan pertarungan diselimuti rerumputan!"
+    },
+    {
+      "index": 503,
+      "label": "BTL_STRID_STD_MistGround_OnBattleStart",
+      "flags": 0,
+      "text": "Kabut berputar-putar di medan pertarungan!"
+    },
+    {
+      "index": 504,
+      "label": "BTL_STRID_STD_ElecField_OnBattleStart",
+      "flags": 4,
+      "text": "Arus listrik mengalir di medan pertarungan!"
+    },
+    {
+      "index": 505,
+      "label": "BTL_STRID_STD_PhychoField_OnBattleStart",
+      "flags": 0,
+      "text": "Medan pertarungan terasa aneh!"
+    },
+    {
+      "index": 506,
+      "label": "BTL_STRID_STD_ShineStart_OnBattleStart",
+      "flags": 0,
+      "text": "Sinar matahari sangat terik!"
+    },
+    {
+      "index": 507,
+      "label": "BTL_STRID_STD_RainStart_OnBattleStart",
+      "flags": 4,
+      "text": "Hujan turun!"
+    },
+    {
+      "index": 508,
+      "label": "BTL_STRID_STD_StormStart_OnBattleStart",
+      "flags": 0,
+      "text": "Badai pasir mengamuk!"
+    },
+    {
+      "index": 509,
+      "label": "BTL_STRID_STD_SnowStart_OnBattleStart",
+      "flags": 4,
+      "text": "Salju turun!"
+    },
+    {
+      "index": 510,
+      "label": "BTL_STRID_STD_Ball_NG7",
+      "flags": 0,
+      "text": "Kamu tidak bisa melempar Poké Ball!\nPokémon itu tidak menurunkan kewaspadaannya!"
+    },
+    {
+      "index": 511,
+      "label": "BTL_STRID_STD_Waza_NG",
+      "flags": 0,
+      "text": "Kamu tidak bisa memakai jurus ini!"
+    },
+    {
+      "index": 512,
+      "label": "BTL_STRID_STD_Encount_Wild_strong1",
+      "flags": 4,
+      "text": "{VAR:0101:0000} yang terlihat sangat kuat muncul!"
+    },
+    {
+      "index": 513,
+      "label": "BTL_STRID_STD_Encount_Wild_strong2",
+      "flags": 0,
+      "text": "Whoa! {VAR:0101:0000} yang terlihat sangat kuat melompat keluar!"
+    },
+    {
+      "index": 514,
+      "label": "BTL_STRID_STD_Encount_Wild_Move_strong",
+      "flags": 4,
+      "text": "Oh! {VAR:0101:0000} yang terlihat sangat kuat muncul!"
+    },
+    {
+      "index": 515,
+      "label": "BTL_STRID_STD_Encount_Wild_Talk_strong",
+      "flags": 0,
+      "text": "Kamu bertemu {VAR:0101:0000} yang terlihat sangat kuat!"
+    },
+    {
+      "index": 516,
+      "label": "BTL_STRID_STD_Encount_Wild_Ride_strong",
+      "flags": 0,
+      "text": "Whoa! {VAR:0101:0000} yang terlihat sangat kuat melompat keluar!"
+    },
+    {
+      "index": 517,
+      "label": "BTL_STRID_STD_Encount_Wild_Legend_strong",
+      "flags": 4,
+      "text": "{VAR:0101:0000} yang terlihat sangat kuat muncul!"
+    },
+    {
+      "index": 518,
+      "label": "BTL_STRID_STD_EscapeProhibit2",
+      "flags": 0,
+      "text": "Kamu tidak bisa membiarkan Pokémon itu mengamuk begitu saja!"
+    },
+    {
+      "index": 519,
+      "label": "BTL_STRID_STD_EscapeProhibit3",
+      "flags": 0,
+      "text": "Kamu tidak bisa membiarkan Zacian mengamuk begitu saja!"
+    },
+    {
+      "index": 520,
+      "label": "BTL_STRID_STD_EscapeProhibit4",
+      "flags": 0,
+      "text": "Kamu tidak bisa membiarkan Zamazenta mengamuk begitu saja!"
+    },
+    {
+      "index": 521,
+      "label": "BTL_STRID_STD_itemlost",
+      "flags": 0,
+      "text": "{VAR:0109:0000} sudah habis terpakai..."
+    },
+    {
+      "index": 522,
+      "label": "BTL_STRID_STD_RAID_Boss_19_you",
+      "flags": 0,
+      "text": "{VAR:0100:0000} menyemangati pihakmu!"
+    },
+    {
+      "index": 523,
+      "label": "BTL_STRID_STD_RAID_Boss_20_you",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sorakan {VAR:0100:0000} diperkuat oleh\nseluruh Energi Dynamax!"
+    },
+    {
+      "index": 524,
+      "label": "BTL_STRID_STD_PutMulti_NPC_and_NPC",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:019E:0000} mengirim {VAR:0102:0002}!\n{VAR:019E:0003} mengirim {VAR:0102:0005}!"
+    },
+    {
+      "index": 525,
+      "label": "BTL_STRID_STD_PutMulti_Myself_and_NPC",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Majulah! {VAR:0102:0000}!\n{VAR:019E:0001} mengirim {VAR:0102:0003}!"
+    },
+    {
+      "index": 526,
+      "label": "BTL_STRID_STD_PutMulti_Player_and_Player",
+      "flags": 0,
+      "text": "{VAR:0100:0000} mengirim {VAR:0102:0001}!{VAR:BE00}\n{VAR:0100:0002} mengirim {VAR:0102:0003}!"
+    },
+    {
+      "index": 527,
+      "label": "BTL_STRID_STD_PutMulti_Myself_and_Player",
+      "flags": 0,
+      "text": "Majulah! {VAR:0102:0000}!{VAR:BE00}\n{VAR:0100:0001} mengirim {VAR:0102:0002}!"
+    },
+    {
+      "index": 528,
+      "label": "BTL_STRID_STD_GShockWave_PP_Reduce_E",
+      "flags": 0,
+      "text": "PP Pokémon lawan berkurang!"
+    },
+    {
+      "index": 529,
+      "label": "BTL_STRID_STD_PutMulti_Ally_Player",
+      "flags": 0,
+      "text": "{VAR:0100:0000} mengirim {VAR:0102:0001}!"
+    },
+    {
+      "index": 530,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Kusa",
+      "flags": 0,
+      "text": "Pokémon rekanmu terjerat tanaman merambat!"
+    },
+    {
+      "index": 531,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Kusa_E",
+      "flags": 0,
+      "text": "Pokémon lawan terjerat tanaman rambat!"
+    },
+    {
+      "index": 532,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Mizu",
+      "flags": 0,
+      "text": "Pokémon sekutumu terjebak pusaran air!"
+    },
+    {
+      "index": 533,
+      "label": "BTL_STRID_STD_GShockWave_SideEffect_Mizu_E",
+      "flags": 0,
+      "text": "Pokémon lawan terjebak pusaran air!"
+    },
+    {
+      "index": 534,
+      "label": "BTL_STRID_STD_Encount_kimawari",
+      "flags": 4,
+      "text": "Oh! Sunflora itu menyerangmu!"
+    },
+    {
+      "index": 535,
+      "label": "BTL_STRID_STD_Ball_NG_kimawari",
+      "flags": 0,
+      "text": "Sunflora itu milik Gym! Kamu tidak bisa menangkapnya!"
+    },
+    {
+      "index": 536,
+      "label": "BTL_STRID_STD_Encount_Yadon",
+      "flags": 4,
+      "text": "Oh! Itu Slowpoke yang gesit!\nKalahkan dan rebut kembali Dojo Uniform!"
+    },
+    {
+      "index": 537,
+      "label": "BTL_STRID_STD_Ball_NG_Yadon",
+      "flags": 0,
+      "text": "Slowpoke gesit itu Pokémon milik sang master!\nKamu tidak bisa menangkapnya!"
+    },
+    {
+      "index": 538,
+      "label": "BTL_STRID_STD_Chika_01",
+      "flags": 0,
+      "text": "Sepertinya petualangan ini sudah berakhir!"
+    },
+    {
+      "index": 539,
+      "label": "BTL_STRID_STD_Chika_02",
+      "flags": 0,
+      "text": "Kamu memutuskan terus maju tanpa menangkap {VAR:0101:0000}!"
+    },
+    {
+      "index": 540,
+      "label": "BTL_STRID_STD_Okatazuke",
+      "flags": 0,
+      "text": "Beres-beres selesai!"
+    },
+    {
+      "index": 541,
+      "label": "BTL_STRID_STD_GigaHammerWarn",
+      "flags": 0,
+      "text": "Kamu tidak bisa memakai {VAR:0107:0000} dua kali berturut-turut!"
+    },
+    {
+      "index": 542,
+      "label": "BTL_STRID_STD_RAID_Boss_yell_01",
+      "flags": 0,
+      "text": "Kamu menyemangati semua sekutu dengan sorakan “{VAR:01C0:0001}”"
+    },
+    {
+      "index": 543,
+      "label": "BTL_STRID_STD_RAID_Boss_yell_02",
+      "flags": 4,
+      "text": "Attack dan Sp. Atk semua sekutu naik!"
+    },
+    {
+      "index": 544,
+      "label": "BTL_STRID_STD_RAID_Boss_yell_03",
+      "flags": 4,
+      "text": "Defense dan Sp. Def semua sekutu naik!"
+    },
+    {
+      "index": 545,
+      "label": "BTL_STRID_STD_RAID_Boss_yell_04",
+      "flags": 4,
+      "text": "HP semua sekutu pulih!"
+    },
+    {
+      "index": 546,
+      "label": "BTL_STRID_STD_RAID_Boss_charge_01",
+      "flags": 4,
+      "text": "Energi mulai terkumpul di sekitar {VAR:0101:0000}!"
+    },
+    {
+      "index": 547,
+      "label": "BTL_STRID_STD_RAID_Boss_charge_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0000} kewalahan oleh gempuran dan\nkuda-kudanya buyar!"
+    },
+    {
+      "index": 548,
+      "label": "msg_d9f927562330aa9ecebb2d2b39f69431",
+      "flags": 0,
+      "text": "{VAR:BDFF:0224}"
+    },
+    {
+      "index": 549,
+      "label": "msg_d26f57303f641ff452b1c82cc33ac1a2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0225}"
+    },
+    {
+      "index": 550,
+      "label": "BTL_STRID_STD_RAID_Boss_charge_05",
+      "flags": 0,
+      "text": "Terastallize Pokémon-mu untuk menghentikan {VAR:0101:0000}!"
+    },
+    {
+      "index": 551,
+      "label": "BTL_STRID_STD_RAID_Boss_final_01",
+      "flags": 0,
+      "text": "Kamu bisa merasakan energi besar terkumpul! Waktunya tidak banyak lagi!"
+    },
+    {
+      "index": 552,
+      "label": "BTL_STRID_STD_RAID_Boss_final_02",
+      "flags": 0,
+      "text": "{VAR:0101:0000} melepaskan energi yang terkumpul!"
+    },
+    {
+      "index": 553,
+      "label": "msg_e2729f81c4fd6b88cd9fa0f1aff0b8dc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0229}"
+    },
+    {
+      "index": 554,
+      "label": "msg_666523d655fd5593845c223999b0d77d",
+      "flags": 0,
+      "text": "{VAR:BDFF:022A}"
+    },
+    {
+      "index": 555,
+      "label": "msg_a56dfa4439652ad56fec3873235d7c45",
+      "flags": 0,
+      "text": "{VAR:BDFF:022B}"
+    },
+    {
+      "index": 556,
+      "label": "msg_0a890dd88ac0c83073a5cff9214cae60",
+      "flags": 0,
+      "text": "{VAR:BDFF:022C}"
+    },
+    {
+      "index": 557,
+      "label": "msg_18375e695460d32df54ceadaec40ce26",
+      "flags": 0,
+      "text": "{VAR:BDFF:022D}"
+    },
+    {
+      "index": 558,
+      "label": "msg_1160732f3fb7805cdf65889d15d5caf3",
+      "flags": 0,
+      "text": "{VAR:BDFF:022E}"
+    },
+    {
+      "index": 559,
+      "label": "BTL_STRID_STD_RAID_Boss_action_01",
+      "flags": 0,
+      "text": "{VAR:0101:0000} menghilangkan efek negatif dari dirinya!"
+    },
+    {
+      "index": 560,
+      "label": "BTL_STRID_STD_RAID_Boss_action_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0000} meniadakan perubahan stat dan Ability\nyang memengaruhi timmu!"
+    },
+    {
+      "index": 561,
+      "label": "BTL_STRID_STD_RAID_Boss_action_03",
+      "flags": 0,
+      "text": "{VAR:0101:0000} mencuri sebagian daya Tera Orb-mu!"
+    },
+    {
+      "index": 562,
+      "label": "BTL_STRID_STD_RAID_terracecount",
+      "flags": 0,
+      "text": "Daya Tera Orb-mu belum cukup untuk Terastallize Pokémon-mu!\nSetelah {VAR:0200:0000} serangan lagi, energimu akan cukup!"
+    },
+    {
+      "index": 563,
+      "label": "BTL_STRID_STD_RAID_Boss_escape",
+      "flags": 4,
+      "text": "Percuma! Kamu tidak menemukan celah untuk kabur\ndari lawan sekuat itu!"
+    },
+    {
+      "index": 564,
+      "label": "BTL_STRID_JOBAN_LEGEND_01",
+      "flags": 0,
+      "text": "Kamu tidak menemukan celah untuk menukar Pokémon!"
+    },
+    {
+      "index": 565,
+      "label": "BTL_STRID_JOBAN_LEGEND_02",
+      "flags": 0,
+      "text": "Mana mungkin kamu bisa kabur dari lawan ini!"
+    },
+    {
+      "index": 566,
+      "label": "BTL_STRID_JOBAN_LEGEND_03",
+      "flags": 0,
+      "text": "Tanganmu gemetar hebat sampai tidak bisa mengambil item dari Tas!"
+    },
+    {
+      "index": 567,
+      "label": "BTL_STRID_LASTBATTLE_01",
+      "flags": 0,
+      "text": "Kamu tidak bisa bertarung tanpa Pokémon di arena!"
+    },
+    {
+      "index": 568,
+      "label": "BTL_STRID_LASTBATTLE_02",
+      "flags": 0,
+      "text": "Poké Ball-mu terkunci! Kamu tidak bisa menukar Pokémon!"
+    },
+    {
+      "index": 569,
+      "label": "BTL_STRID_LASTBATTLE_03",
+      "flags": 0,
+      "text": "Poké Ball-mu terkunci! Kamu tidak bisa memakai item itu!"
+    },
+    {
+      "index": 570,
+      "label": "BTL_STRID_LASTBATTLE_04",
+      "flags": 0,
+      "text": "Kalau kabur, semua orang akan berada dalam bahaya!"
+    },
+    {
+      "index": 571,
+      "label": "BTL_STRID_BACKATTACK_01",
+      "flags": 0,
+      "text": "{VAR:0101:0000} liar itu lengah dan tidak bisa bergerak!"
+    },
+    {
+      "index": 572,
+      "label": "BTL_STRID_BACKATTACK_02",
+      "flags": 0,
+      "text": "Kamu membuat {VAR:0101:0000} liar lengah!"
+    },
+    {
+      "index": 573,
+      "label": "msg_5bcf5d688ab7c929b1097bdfdbbcf853",
+      "flags": 0,
+      "text": "{VAR:BDFF:023D}"
+    },
+    {
+      "index": 574,
+      "label": "msg_f53dc16440492177a470a75a1f5babc1",
+      "flags": 0,
+      "text": "{VAR:BDFF:023E}"
+    },
+    {
+      "index": 575,
+      "label": "msg_22162298c2ef8ae738a2ed7f5997d390",
+      "flags": 0,
+      "text": "{VAR:BDFF:023F}"
+    },
+    {
+      "index": 576,
+      "label": "msg_f9068474ec0b74ccd589ab7f8b70c74e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0240}"
+    },
+    {
+      "index": 577,
+      "label": "msg_ede173e5b96f299e0ecabb09eb5d332f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0241}"
+    },
+    {
+      "index": 578,
+      "label": "msg_e2cc717badf399edbd087831887c6fa5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0242}"
+    },
+    {
+      "index": 579,
+      "label": "msg_2f445de69418402f31c39f476a4e1121",
+      "flags": 0,
+      "text": "{VAR:BDFF:0243}"
+    },
+    {
+      "index": 580,
+      "label": "msg_6133094b64a614bb245c73fa103ec9f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0244}"
+    },
+    {
+      "index": 581,
+      "label": "msg_e8d50e226a75db7b203f361f8da40d61",
+      "flags": 0,
+      "text": "{VAR:BDFF:0245}"
+    },
+    {
+      "index": 582,
+      "label": "msg_969e3ca6fedeac50b074b12214ee9b5d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0246}"
+    },
+    {
+      "index": 583,
+      "label": "msg_b8a152beba950c2920fa5ea1e0f77477",
+      "flags": 0,
+      "text": "{VAR:BDFF:0247}"
+    },
+    {
+      "index": 584,
+      "label": "msg_6f9ad9bf1e39957bdd36c93a8ee07006",
+      "flags": 0,
+      "text": "{VAR:BDFF:0248}"
+    },
+    {
+      "index": 585,
+      "label": "msg_b7104d7a9d5edc305823eef8bb4c29a6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0249}"
+    },
+    {
+      "index": 586,
+      "label": "msg_2d1b01dc3a1f70aac60966ece2b4b030",
+      "flags": 0,
+      "text": "{VAR:BDFF:024A}"
+    },
+    {
+      "index": 587,
+      "label": "msg_ac0b043d07d46717fa3b9d73a6f2a436",
+      "flags": 0,
+      "text": "{VAR:BDFF:024B}"
+    },
+    {
+      "index": 588,
+      "label": "msg_c429b3df3b1d8b3c208639a9399b7f68",
+      "flags": 0,
+      "text": "{VAR:BDFF:024C}"
+    },
+    {
+      "index": 589,
+      "label": "msg_dff823f87f7ac2845505b4c3388bc34a",
+      "flags": 0,
+      "text": "{VAR:BDFF:024D}"
+    },
+    {
+      "index": 590,
+      "label": "msg_1076c5d98c5f00a2cc6ed33dbfd03416",
+      "flags": 0,
+      "text": "{VAR:BDFF:024E}"
+    },
+    {
+      "index": 591,
+      "label": "msg_abb5005b1e41f40a34519f9eb094ad48",
+      "flags": 0,
+      "text": "{VAR:BDFF:024F}"
+    },
+    {
+      "index": 592,
+      "label": "msg_e6bb087dee89c680347344efc28b233a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0250}"
+    },
+    {
+      "index": 593,
+      "label": "msg_50cfd35f9091cb8947256a6a066e850e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0251}"
+    },
+    {
+      "index": 594,
+      "label": "msg_e2efdb01a6d90cbebcad8243712d7875",
+      "flags": 0,
+      "text": "{VAR:BDFF:0252}"
+    },
+    {
+      "index": 595,
+      "label": "msg_26d6da0edc502cc338b2c24a855f015b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0253}"
+    },
+    {
+      "index": 596,
+      "label": "msg_91a0086b9ceb70911a3878baa8b95064",
+      "flags": 0,
+      "text": "{VAR:BDFF:0254}"
+    },
+    {
+      "index": 597,
+      "label": "BTL_STRID_STD_IrekaeConfirm_noTRTYPE",
+      "flags": 0,
+      "text": "{VAR:0100:0000} akan mengeluarkan {VAR:0102:0001}.\nApakah kamu mau menukar Pokémon-mu?"
+    },
+    {
+      "index": 598,
+      "label": "BTL_STRID_STD_PutSingle_NPC_lastbattle",
+      "flags": 0,
+      "text": "Paradise Protection Protocol mengeluarkan {VAR:0102:0000}!"
+    },
+    {
+      "index": 599,
+      "label": "BTL_STRID_STD_WinTrainer_lastbattle",
+      "flags": 0,
+      "text": "Kamu mengalahkan Paradise Protection Protocol!"
+    },
+    {
+      "index": 600,
+      "label": "BTL_STRID_STD_Irekae_hinshi",
+      "flags": 0,
+      "text": "Tidak ada Pokémon-mu di arena. Apa yang akan kamu lakukan?"
+    },
+    {
+      "index": 601,
+      "label": "BTL_STRID_STD_Encount_lastbattle1",
+      "flags": 0,
+      "text": "{VAR:0100:0000} memulai pertarungan!{VAR:BE01}"
+    },
+    {
+      "index": 602,
+      "label": "BTL_STRID_STD_PutSingle_lastbattle1",
+      "flags": 0,
+      "text": "{VAR:0100:0000} mengeluarkan {VAR:01D1:0001}!"
+    },
+    {
+      "index": 603,
+      "label": "BTL_STRID_STD_BackChange_lastbattle1",
+      "flags": 0,
+      "text": "{VAR:0100:0000} menarik kembali {VAR:0102:0001}!"
+    },
+    {
+      "index": 604,
+      "label": "BTL_STRID_STD_Win_lastbattle1",
+      "flags": 0,
+      "text": "Kamu mengalahkan {VAR:0100:0000}!"
+    },
+    {
+      "index": 605,
+      "label": "BTL_STRID_STD_Lose_lastbattle1",
+      "flags": 0,
+      "text": "Kamu kalah dari {VAR:0100:0000}!"
+    },
+    {
+      "index": 606,
+      "label": "BTL_STRID_STD_mew_battle_01",
+      "flags": 0,
+      "text": "Mew akan berjuang habis-habisan melawan lawan tangguh ini!"
+    },
+    {
+      "index": 607,
+      "label": "BTL_STRID_STD_lastbattle_message_01",
+      "flags": 0,
+      "text": "Terapagos menyerap energi Terastal!"
+    },
+    {
+      "index": 608,
+      "label": "BTL_STRID_STD_lastbattle_message_02",
+      "flags": 0,
+      "text": "Terapagos memakai kekuatan fenomena Terastal untuk mengubah tipenya!"
+    },
+    {
+      "index": 609,
+      "label": "msg_42f2e81a7ac988d977e974fe2026e910",
+      "flags": 0,
+      "text": "{VAR:BDFF:0261}"
+    },
+    {
+      "index": 610,
+      "label": "msg_b1daac5115ad82a18d7b71fd29629201",
+      "flags": 0,
+      "text": "{VAR:BDFF:0262}"
+    },
+    {
+      "index": 611,
+      "label": "msg_35c7c52784636591a25ce1c66867b1f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0263}"
+    },
+    {
+      "index": 612,
+      "label": "BTL_STRID_STD_Tower_intro_01",
+      "flags": 4,
+      "text": "Ange Floette siap menghancurkan siapa saja\nyang berani mendekat!"
+    },
+    {
+      "index": 613,
+      "label": "BTL_STRID_STD_Tower_01",
+      "flags": 4,
+      "text": "Ange Floette tampaknya sedang mengumpulkan kekuatan..."
+    },
+    {
+      "index": 614,
+      "label": "BTL_STRID_STD_Tower_02",
+      "flags": 4,
+      "text": "Ange Floette menembakkan cahaya yang sangat kuat!"
+    },
+    {
+      "index": 615,
+      "label": "BTL_STRID_STD_Tower_03",
+      "flags": 0,
+      "text": "Light of Ruin menghujani arena!"
+    },
+    {
+      "index": 616,
+      "label": "BTL_STRID_STD_za_disadvantage_01",
+      "flags": 0,
+      "text": "{VAR:0102:0000} terlalu terkejut sampai tidak bisa bergerak!"
+    },
+    {
+      "index": 617,
+      "label": "BTL_STRID_STD_Encount_Wild3",
+      "flags": 0,
+      "text": "Kamu terlibat pertarungan melawan\n{VAR:0101:0000} liar!"
+    },
+    {
+      "index": 618,
+      "label": "BTL_STRID_STD_Encount_Wild4",
+      "flags": 0,
+      "text": "Kamu terlibat pertarungan melawan Pokémon liar!"
+    },
+    {
+      "index": 619,
+      "label": "BTL_STRID_STD_Encount_Event1",
+      "flags": 0,
+      "text": "Kamu terlibat pertarungan melawan penjaga\n{VAR:0101:0000}!"
+    },
+    {
+      "index": 620,
+      "label": "BTL_STRID_STD_Encount_Event2",
+      "flags": 0,
+      "text": "Kamu terlibat pertarungan melawan Pokémon\nmisterius {VAR:0101:0000}!"
+    },
+    {
+      "index": 621,
+      "label": "BTL_STRID_STD_Encount_Event3",
+      "flags": 0,
+      "text": "Kamu terlibat pertarungan melawan\n{VAR:0101:0000} milik {VAR:0100:0002}!"
+    },
+    {
+      "index": 622,
+      "label": "BTL_STRID_STD_Encount_Event6",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu terlibat pertarungan melawan tim\n{VAR:0101:0000} milik {VAR:0100:0002}!"
+    },
+    {
+      "index": 623,
+      "label": "BTL_STRID_STD_Btl_Net_01",
+      "flags": 4,
+      "text": "Sedikit HP semua Pokémon di party-mu\ntelah dipulihkan!"
+    },
+    {
+      "index": 624,
+      "label": "BTL_STRID_STD_Btl_Net_02",
+      "flags": 4,
+      "text": "Sebagian HP semua Pokémon di party-mu\ntelah dipulihkan!"
+    },
+    {
+      "index": 625,
+      "label": "BTL_STRID_STD_Btl_Net_03",
+      "flags": 4,
+      "text": "HP semua Pokémon di party-mu pulih dan\nkondisi statusnya sembuh!"
+    },
+    {
+      "index": 626,
+      "label": "BTL_STRID_STD_Btl_Net_04",
+      "flags": 4,
+      "text": "Kekuatan jurus semua Pokémon di party-mu\nmeningkat!"
+    },
+    {
+      "index": 627,
+      "label": "BTL_STRID_STD_Btl_Net_05",
+      "flags": 4,
+      "text": "Semua Pokémon di party-mu sekarang\nmenerima lebih sedikit damage!"
+    },
+    {
+      "index": 628,
+      "label": "BTL_STRID_STD_AquaRingOff",
+      "flags": 0,
+      "text": "Cincin air di sekitar {VAR:0102:0000}\ntelah menghilang!"
+    },
+    {
+      "index": 629,
+      "label": "BTL_STRID_STD_Encount_Event4",
+      "flags": 0,
+      "text": "Saatnya bertarung melawan Pokémon milik Gourmet!"
+    },
+    {
+      "index": 630,
+      "label": "BTL_STRID_STD_Encount_Event5",
+      "flags": 0,
+      "text": "Saatnya bertarung melawan Pokémon milik Gourmet!"
+    },
+    {
+      "index": 631,
+      "label": "msg_65397582b2f65c5b05496751faa9b152",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 632,
+      "label": "msg_459a0fee99699c37f28bdc8e4c07231a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 633,
+      "label": "msg_216ca6d55bb1a93f5b3aaaa8f04a066c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 634,
+      "label": "msg_f564daa1aaa054d491c855bf6d7c41d0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 635,
+      "label": "msg_31d946a1eb7bf399920146376d92fb7e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 636,
+      "label": "msg_bfe7acc86b007cb78599e352661af9e4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 637,
+      "label": "msg_cbd7e5ea132e88b7dbe3a9ab33e23f5b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 638,
+      "label": "msg_693564d9d93a9a9c3309b3f69bc392e9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 639,
+      "label": "msg_d30df9bff2a5eb7e5717a55575bcb966",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 640,
+      "label": "msg_233fed08682899e1a1b6a8158fcff0cf",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 641,
+      "label": "msg_8a55b566db75198834b9f0f07b77d1b9",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

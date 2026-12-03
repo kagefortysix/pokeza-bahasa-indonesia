@@ -1,0 +1,37 @@
+{
+  "category": "common",
+  "stem": "common_text",
+  "rel_dat_path": "ik_message/dat/English/common/common_text.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ui_common_text_01",
+      "flags": 0,
+      "text": "Data cadangan telah dimuat. Perlu diingat bahwa\ndata ini akan tersimpan saat kamu simpan game."
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_common_text_02",
+      "flags": 0,
+      "text": "Tidak ada data cadangan yang bisa dimuat.\nKamu akan dikembalikan ke layar judul."
+    },
+    {
+      "index": 2,
+      "label": "msg_ui_common_text_03",
+      "flags": 0,
+      "text": "Sedang menyimpan..."
+    },
+    {
+      "index": 3,
+      "label": "msg_4890a120966008763510f01764920596",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_bcf6d120089a269eebe6a7f1c434feb1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    }
+  ]
+}

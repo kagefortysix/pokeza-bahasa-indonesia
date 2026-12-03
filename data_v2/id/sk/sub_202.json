@@ -1,0 +1,409 @@
+{
+  "category": "sk",
+  "stem": "sub_202",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_202.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_202_01_talk_01_f",
+      "flags": 0,
+      "text": "Hei! Waktu beres-beres kamar AZ, aku nemu\nsesuatu yang menarik.{VAR:0114:0006}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_202_01_talk_01_m",
+      "flags": 0,
+      "text": "Hei! Waktu beres-beres kamar AZ, aku nemu\nsesuatu yang menarik.{VAR:0114:0005}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_202_01_talk_02_f",
+      "flags": 4,
+      "text": "Namanya Prison Bottle!{VAR:0114:0006}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_202_01_talk_02_m",
+      "flags": 4,
+      "text": "Namanya Prison Bottle!{VAR:0114:0005}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_202_01_talk_03",
+      "flags": 0,
+      "text": "Pii hya."
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_202_01_talk_04",
+      "flags": 0,
+      "text": "Ada apa, Hoopa? Apa mendengar tentang botol\nitu membuatmu ketakutan?{VAR:0114:01A5}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_202_01_talk_05",
+      "flags": 0,
+      "text": "Pii hya."
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_202_01_talk_06",
+      "flags": 4,
+      "text": "Kira-kira ada apa, ya?{VAR:0114:01A5}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_202_01_talk_07",
+      "flags": 0,
+      "text": "Hei! Darurat!{VAR:0114:0013}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_202_01_talk_08",
+      "flags": 0,
+      "text": "Distorsi aneh ini mendadak muncul...{VAR:0114:0013}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_202_01_talk_09",
+      "flags": 0,
+      "text": "Ada energi aneh yang memancar keluar dari situ!{VAR:0114:0013}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_202_01_talk_10",
+      "flags": 4,
+      "text": "Kayaknya sih nggak ada hubungannya dengan\nRogue Mega Evolution, tapi tetap saja...{VAR:BE01}\nApa pun yang ada di pusat kekuatan itu bikin\nbulu kudukku merinding!{VAR:0114:0013}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_202_01_select_01",
+      "flags": 0,
+      "text": "“Pusat”...?"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_202_01_select_02",
+      "flags": 0,
+      "text": "Kenapa cemas begitu?"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_202_01_talk_11",
+      "flags": 0,
+      "text": "Ada sesuatu jauh di dalam distorsi itu,\ntepat di titik energi terkuatnya...{VAR:BE00}\ndan bentuknya mirip Hoopa!{VAR:0114:0013}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_202_01_talk_12",
+      "flags": 0,
+      "text": "Jadi, ya—kamu harus turun tangan! Cek sana!{VAR:0114:0013}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_202_01_talk_13_f",
+      "flags": 0,
+      "text": "Sebenarnya apa yang terjadi, sih?{VAR:0114:0006}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_202_01_talk_13_m",
+      "flags": 0,
+      "text": "Sebenarnya apa yang terjadi, sih?{VAR:0114:0005}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_202_01_talk_14",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Permisi—{VAR:018B:0001}?\n{VAR:0100:0000}?{VAR:BE01}\nPerasaanku bilang hal yang bikin Hoopa takut\nada kaitannya dengan distorsi aneh itu.{VAR:0114:01A5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_202_01_talk_15",
+      "flags": 4,
+      "text": "Dan Hoopa tampak gelisah cuma karena\nmendengar ada Hoopa lain.{VAR:0114:01A5}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_202_01_talk_16",
+      "flags": 0,
+      "text": "Pii hya!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_202_01_talk_17_f",
+      "flags": 0,
+      "text": "Iya, kayaknya memang begitu.{VAR:BE01}\nKarena ini menyangkut Hoopa, anggap saja\npermintaan ini datang dari Ansha.{VAR:0114:0006}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_202_01_talk_17_m",
+      "flags": 4,
+      "text": "Aku mengerti.{VAR:BE01}\nKarena ini menyangkut Hoopa, anggap saja\npermintaan ini datang dari Ansha.{VAR:0114:0005}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_202_01_talk_18_f",
+      "flags": 0,
+      "text": "Firasatku bilang kamu harus bawa Prison Bottle\nini buat jaga-jaga, dan firasatku benar sekitar{VAR:BE00}\nseperlima dari waktunya!{VAR:0114:0006}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_202_01_talk_18_m",
+      "flags": 0,
+      "text": "Firasatku bilang kamu harus bawa Prison Bottle\nini buat jaga-jaga, dan firasatku benar sekitar{VAR:BE00}\n20 persen dari waktunya!{VAR:0114:0005}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_202_01_talk_19",
+      "flags": 0,
+      "text": "Mungkin sebaiknya firasatmu diperiksa...{VAR:0114:01A5}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_202_01_talk_20_f",
+      "flags": 4,
+      "text": "Sebaiknya kamu periksa distorsi itu deh.\nSemoga itu bisa bikin Hoopa tenang juga!{VAR:0114:0006}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_202_01_talk_20_m",
+      "flags": 4,
+      "text": "Sebaiknya kamu periksa distorsi itu deh.\nSemoga itu bisa bikin Hoopa tenang juga!{VAR:0114:0005}"
+    },
+    {
+      "index": 28,
+      "label": "msg_7317b08e84fc105da287e1ddbe370aca",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_202_10_talk_01",
+      "flags": 4,
+      "text": "Gelombang Mega Power yang luar biasa besar\nterdeteksi di dalam Hyperspace Lumiose!{VAR:BE01}\nApakah kamu mau masuk dan menyelidiki\ncelah hyperspace ini?"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_202_10_select_01",
+      "flags": 4,
+      "text": "Aku masuk sekarang!"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_202_10_select_02",
+      "flags": 4,
+      "text": "Aku perlu bersiap dulu"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_202_10_talk_02",
+      "flags": 0,
+      "text": "Kamu tersedot ke dalam Hyperspace Lumiose!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_202_10_talk_03",
+      "flags": 0,
+      "text": "Nggak salah lagi. Yang tepat di depanmu itu\npasti Hoopa!{VAR:0114:0013}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_202_10_talk_04",
+      "flags": 0,
+      "text": "Tapi jelas bukan teman kecilnya Ansha.\nKekuatannya berada di level yang berbeda!{VAR:0114:0013}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_202_10_talk_05",
+      "flags": 0,
+      "text": "Awas!{VAR:0114:0013}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_202_10_talk_06",
+      "flags": 0,
+      "text": "RrroOOOooOAAAHHH!"
+    },
+    {
+      "index": 37,
+      "label": "msg_c6cf984b2f58a0834ef86b5dea1d6a7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_202_11_talk_01_f",
+      "flags": 0,
+      "text": "Wah! Kamu baru saja mengalahkan Hoopa\nversi hyperspace itu?!{VAR:0114:0006}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_202_11_talk_01_m",
+      "flags": 0,
+      "text": "Wah! Kamu baru saja mengalahkan Hoopa\nversi hyperspace itu?!{VAR:0114:0005}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_202_11_talk_02_f",
+      "flags": 0,
+      "text": "Cepat, pakai Prison Bottle-nya! Sekarang!{VAR:0114:0006}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_202_11_talk_02_m",
+      "flags": 0,
+      "text": "Cepat, pakai Prison Bottle-nya! Sekarang!{VAR:0114:0005}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_202_11_talk_03",
+      "flags": 0,
+      "text": "Setelah terikat, Hoopa tampaknya siap\nmengakui kekalahannya!"
+    },
+    {
+      "index": 43,
+      "label": "msg_5fa114f9308b4dceebb656f9c243134c",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_202_20_talk_01",
+      "flags": 0,
+      "text": "Hoopa tampaknya ingin ikut denganmu."
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_202_20_talk_02",
+      "flags": 0,
+      "text": "Kamu memutuskan untuk membawa Hoopa ikut!"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_202_20_talk_03",
+      "flags": 0,
+      "text": "Tapi Box kamu sudah penuh..."
+    },
+    {
+      "index": 47,
+      "label": "msg_d62cab366f124e3d22949e68ac897127",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_202_30_talk_01",
+      "flags": 4,
+      "text": "Sepertinya kamu sudah membereskan permintaan\nitu dengan sangat rapi, {VAR:0100:0000}!{VAR:0114:01A5}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_202_30_talk_02",
+      "flags": 4,
+      "text": "Dan kamu juga bawa Hoopa sebagai teman?\nKalau begitu... ayo coba bawa ke Hotel Z!{VAR:0114:01A5}"
+    },
+    {
+      "index": 50,
+      "label": "msg_9101302f02168871ce4a202b2a2006ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_202_31_talk_01",
+      "flags": 0,
+      "text": "Pii hya?!"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_202_31_talk_02",
+      "flags": 0,
+      "text": "Heh heh hoo."
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_202_31_talk_03_f",
+      "flags": 4,
+      "text": "Aku sempat cari tahu lebih banyak soal Hoopa\ndan Prison Bottle selagi kamu menyelidiki.{VAR:0114:0006}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_202_31_talk_03_m",
+      "flags": 4,
+      "text": "Aku sempat cari tahu lebih banyak soal Hoopa\ndan Prison Bottle selagi kamu menyelidiki.{VAR:0114:0005}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_202_31_talk_04_f",
+      "flags": 4,
+      "text": "Sepertinya Prison Bottle dulu dipakai untuk\nmengekang kekuatan Hoopa supaya dia nggak{VAR:BE00}\nmengamuk ke mana-mana.{VAR:0114:0006}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_202_31_talk_04_m",
+      "flags": 4,
+      "text": "Sepertinya Prison Bottle dulu dipakai untuk\nmengekang kekuatan Hoopa supaya dia nggak{VAR:BE00}\nmengamuk ke mana-mana.{VAR:0114:0005}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_202_31_talk_05_f",
+      "flags": 0,
+      "text": "Wujud Hoopa yang kamu lawan di hyperspace itu\ndisebut Hoopa Unbound. Begitulah wujudnya{VAR:BE00}\nsebelum kekuatannya disegel.{VAR:0114:0006}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_202_31_talk_05_m",
+      "flags": 0,
+      "text": "Wujud Hoopa yang kamu lawan di hyperspace itu\ndisebut Hoopa Unbound. Begitulah wujudnya{VAR:BE00}\nsebelum kekuatannya disegel.{VAR:0114:0005}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_202_31_talk_06",
+      "flags": 4,
+      "text": "Rupanya Hoopa milikku memiliki wujud yang\ndikenal sebagai Hoopa Confined.{VAR:0114:01A5}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_202_31_talk_07_f",
+      "flags": 0,
+      "text": "Hebatnya, Prison Bottle bukan cuma menyegel\nkekuatan Hoopa—tapi bisa membukanya juga.{VAR:BE01}\nKamu bisa memakainya untuk mengubah Hoopa\nConfined menjadi Hoopa Unbound!{VAR:0114:0006}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_202_31_talk_07_m",
+      "flags": 0,
+      "text": "Hebatnya, Prison Bottle bukan cuma menyegel\nkekuatan Hoopa—tapi bisa membukanya juga.{VAR:BE01}\nKamu bisa memakainya untuk mengubah Hoopa\nConfined menjadi Hoopa Unbound!{VAR:0114:0005}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_202_31_talk_08_f",
+      "flags": 0,
+      "text": "Walau Hoopa punya Ansha kayaknya nggak suka\nsama Prison Bottle, jadi mungkin nggak akan{VAR:BE00}\nberubah wujud dalam waktu dekat!{VAR:0114:0006}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_202_31_talk_08_m",
+      "flags": 0,
+      "text": "Walau Hoopa punya Ansha kayaknya nggak suka\nsama Prison Bottle, jadi mungkin nggak akan{VAR:BE00}\nberubah wujud dalam waktu dekat!{VAR:0114:0005}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_202_31_talk_09",
+      "flags": 0,
+      "text": "Pii hya hya!"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_202_31_talk_10",
+      "flags": 0,
+      "text": "Benar. Tolong jangan mengayun-ayunkan Prison\nBottle di depan Hoopa-ku yang malang.{VAR:0114:01A5}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_202_31_talk_11",
+      "flags": 0,
+      "text": "Tetap saja, aku senang kita jadi tahu soal ini.\nSekarang aku makin paham tentang Hoopa!{VAR:0114:01A5}"
+    }
+  ]
+}

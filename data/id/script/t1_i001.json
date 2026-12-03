@@ -1,0 +1,211 @@
+{
+  "category": "script",
+  "stem": "t1_i001",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i001.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "t1_i001_talk_01",
+      "flags": 0,
+      "text": "Kyururu. ♪"
+    },
+    {
+      "index": 1,
+      "label": "t1_i001_talk_02",
+      "flags": 0,
+      "text": "Kyukyuru. ♪"
+    },
+    {
+      "index": 2,
+      "label": "t1_i001_talk_03",
+      "flags": 0,
+      "text": "Kyuru. ♪"
+    },
+    {
+      "index": 3,
+      "label": "t1_i001_talk_04",
+      "flags": 0,
+      "text": "Kyururu. ♪"
+    },
+    {
+      "index": 4,
+      "label": "t1_i001_talk_05",
+      "flags": 0,
+      "text": "Kyukyuru. ♪"
+    },
+    {
+      "index": 5,
+      "label": "t1_i001_talk_06",
+      "flags": 0,
+      "text": "Kyuru. ♪"
+    },
+    {
+      "index": 6,
+      "label": "t1_i001_talk_07",
+      "flags": 0,
+      "text": "Kyururu. ♪"
+    },
+    {
+      "index": 7,
+      "label": "t1_i001_talk_08",
+      "flags": 0,
+      "text": "Kyukyuru. ♪"
+    },
+    {
+      "index": 8,
+      "label": "t1_i001_talk_09",
+      "flags": 0,
+      "text": "Kyuru. ♪"
+    },
+    {
+      "index": 9,
+      "label": "t1_i001_talk_10",
+      "flags": 0,
+      "text": "Chiko!"
+    },
+    {
+      "index": 10,
+      "label": "t1_i001_talk_11",
+      "flags": 0,
+      "text": "Sniiirt!"
+    },
+    {
+      "index": 11,
+      "label": "t1_i001_talk_12",
+      "flags": 0,
+      "text": "Toh! Toh!"
+    },
+    {
+      "index": 12,
+      "label": "t1_i001_bg_01",
+      "flags": 4,
+      "text": "Ini bendera Team MZ buatan Naveen."
+    },
+    {
+      "index": 13,
+      "label": "t1_i001_talk_13",
+      "flags": 4,
+      "text": "Kalau tamu lihat orang bertarung Pokémon\ndi depan, hotel ini pasti dikira aneh...{VAR:0114:000C}"
+    },
+    {
+      "index": 14,
+      "label": "t1_i001_talk_14",
+      "flags": 0,
+      "text": "Curahkan isi hatimu saat bertarung.\nBegitulah cara kita saling mengenal.{VAR:0114:000A}"
+    },
+    {
+      "index": 15,
+      "label": "t1_i001_talk_15",
+      "flags": 0,
+      "text": "Dengan Pokémon di sisi kita, lebih mudah\nuntuk menyapa orang yang belum dikenal.{VAR:BE01}\nArtinya, Pokémon memberi kita peluang untuk\nlebih memahami dunia di sekitar kita.{VAR:0114:000A}"
+    },
+    {
+      "index": 16,
+      "label": "t1_i001_talk_16",
+      "flags": 0,
+      "text": "Sekadar tinggal di kota yang sama tak cukup\nuntuk mendekatkan manusia dan Pokémon.{VAR:0114:000A}"
+    },
+    {
+      "index": 17,
+      "label": "t1_i001_talk_17",
+      "flags": 0,
+      "text": "Lumiose penuh keajaiban. Merasakan takjub\nadalah awal dari belajar dan memahami.{VAR:0114:000A}"
+    },
+    {
+      "index": 18,
+      "label": "t1_i001_talk_18",
+      "flags": 4,
+      "text": "Kamu takkan menang di Z-A Royale jika tak bisa\nmengerahkan kekuatan penuh Pokémon-mu.{VAR:BE01}\nCaranya tentu saja dengan mengenal\nPokémon-mu dengan sungguh-sungguh.{VAR:0114:000A}"
+    },
+    {
+      "index": 19,
+      "label": "t1_i001_talk_19",
+      "flags": 4,
+      "text": "Aku yakin Emma akan membimbingmu di jalan\nyang tepat untuk memahami kota ini.{VAR:0114:000A}"
+    },
+    {
+      "index": 20,
+      "label": "t1_i001_talk_30",
+      "flags": 4,
+      "text": "Kuharap kamu menikmati Infinite Z-A Royale—\nasal jangan lupa tidur yang cukup, ya.{VAR:0114:000B}"
+    },
+    {
+      "index": 21,
+      "label": "t1_i001_talk_31",
+      "flags": 4,
+      "text": "Setelah bencana besar seperti di Prism Tower\nkemarin, biasanya masalah baru ikut menyusul...{VAR:0114:000B}"
+    },
+    {
+      "index": 22,
+      "label": "t1_i001_talk_32",
+      "flags": 0,
+      "text": "Orang-orang di Quasartico pasti lagi kewalahan\nmengurus semuanya...{VAR:BE01}\nPaling {VAR:018B:0001} juga memaksa mereka makan\nkari croissant buatannya.{VAR:0114:000B}"
+    },
+    {
+      "index": 23,
+      "label": "t1_i001_talk_33",
+      "flags": 0,
+      "text": "Memangnya kamu punya waktu buat santai-santai,\nPresiden {VAR:018B:0001}?{VAR:0114:000B}"
+    },
+    {
+      "index": 24,
+      "label": "t1_i001_talk_40",
+      "flags": 4,
+      "text": "Pengalamanku bertambah drastis berkat\nInfinite Z-A Royale.{VAR:BE01}\nKayaknya aku punya peluang menang besar, nih!{VAR:0114:000C}"
+    },
+    {
+      "index": 25,
+      "label": "t1_i001_talk_41",
+      "flags": 0,
+      "text": "Serius deh, kakek itu kenapa sih?\nAura misteriusnya nggak pernah luntur.{VAR:0114:000C}"
+    },
+    {
+      "index": 26,
+      "label": "t1_i001_talk_42",
+      "flags": 0,
+      "text": "Mau dia ada di hotel bareng kita atau nggak,\n{VAR:018B:0001} tetap pemimpin tim kita!{VAR:0114:000C}"
+    },
+    {
+      "index": 27,
+      "label": "t1_i001_talk_43",
+      "flags": 4,
+      "text": "Halah, Naveen. Gayanya aja sok kalem, padahal\nkelihatan banget dia senang {VAR:018B:0001} ada di sini!{VAR:0114:000C}"
+    },
+    {
+      "index": 28,
+      "label": "t1_i001_talk_50_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Bagian favoritku dari Infinite Z-A Royale\nadalah bisa makin sering bertarung denganmu,\n{VAR:0100:0000}!{VAR:0114:0006}"
+    },
+    {
+      "index": 29,
+      "label": "t1_i001_talk_50_m",
+      "flags": 0,
+      "text": "Saat kita bertarung di Infinite Z-A Royale, aku\ncuma rivalmu—lupakan semua hal lainnya!{VAR:0114:0005}"
+    },
+    {
+      "index": 30,
+      "label": "t1_i001_talk_51_f",
+      "flags": 4,
+      "text": "Aku tahu sekarang aku sering sibuk jadi CEO\nyang andal daripada nongkrong di sini...{VAR:BE01}\nTapi aku nggak akan bisa fokus kalau nggak ada\nkalian untuk diandalkan. Makasih banyak, ya.{VAR:0114:0006}"
+    },
+    {
+      "index": 31,
+      "label": "t1_i001_talk_52_m",
+      "flags": 4,
+      "text": "Aku tahu sekarang aku sering sibuk jadi CEO\nyang andal daripada nongkrong di sini...{VAR:BE01}\nTapi aku nggak akan bisa fokus kalau nggak ada\nkalian untuk diandalkan. Makasih banyak, ya.{VAR:0114:0005}"
+    },
+    {
+      "index": 32,
+      "label": "msg_212629b4fc83a08216d7f1440696d5ce",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 33,
+      "label": "msg_3dba11f5f7b0b75d0c8280e03a9c0bb6",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

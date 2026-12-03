@@ -1,0 +1,439 @@
+{
+  "category": "script",
+  "stem": "main_hud",
+  "rel_dat_path": "ik_message/dat/English/script/main_hud.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_main_030400_hud_01_f",
+      "flags": 4,
+      "text": "Meski banyak konstruksi begini,\nkelihatan ya betapa besar menaranya!"
+    },
+    {
+      "index": 1,
+      "label": "msg_main_030400_hud_01_m",
+      "flags": 4,
+      "text": "Meski banyak proyek konstruksi,\nmenaranya tetap keren, kan?"
+    },
+    {
+      "index": 2,
+      "label": "msg_main_030400_hud_02_f",
+      "flags": 4,
+      "text": "Ngomong-ngomong, tim kita jadi\nmakin seru sejak kamu bergabung!"
+    },
+    {
+      "index": 3,
+      "label": "msg_main_030400_hud_02_m",
+      "flags": 4,
+      "text": "Ngomong-ngomong, semua tampak\nsenang kamu ada di tim ini!"
+    },
+    {
+      "index": 4,
+      "label": "msg_main_030400_hud_03_f",
+      "flags": 0,
+      "text": "Lida penasaran banget sama kamu!\nDia terus-terusan nanya ke aku."
+    },
+    {
+      "index": 5,
+      "label": "msg_main_030400_hud_03_m",
+      "flags": 0,
+      "text": "Lida kelihatannya cukup\npenasaran sama kamu!"
+    },
+    {
+      "index": 6,
+      "label": "msg_main_030400_hud_04_f",
+      "flags": 4,
+      "text": "Dan aku yakin Naveen juga\nbakal akrab sama kamu nanti!"
+    },
+    {
+      "index": 7,
+      "label": "msg_main_030400_hud_04_m",
+      "flags": 4,
+      "text": "Dan aku yakin Naveen juga\nbakal akrab sama kamu nanti!"
+    },
+    {
+      "index": 8,
+      "label": "msg_main_030400_hud_05_f",
+      "flags": 4,
+      "text": "Emma itu detektif\nyang super berbakat!"
+    },
+    {
+      "index": 9,
+      "label": "msg_main_030400_hud_05_m",
+      "flags": 4,
+      "text": "Emma itu detektif\nyang super berbakat!"
+    },
+    {
+      "index": 10,
+      "label": "msg_1c3106753837a6a88510d9c4840ae21f",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_main_031200_hud_01_f",
+      "flags": 4,
+      "text": "Katanya kamu bisa nemu Abra di\nWild Zone 5! Keren, kan?"
+    },
+    {
+      "index": 12,
+      "label": "msg_main_031200_hud_01_m",
+      "flags": 4,
+      "text": "Kudengar kamu bisa menemukan Abra\ndi Wild Zone 5! Menarik, kan?"
+    },
+    {
+      "index": 13,
+      "label": "msg_c254b3b59c3e20b4c8e82345fa20692d",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_main_031200_hud_02",
+      "flags": 0,
+      "text": "Kamu harus segera ke Battle Zone.\nTak terasa sebentar lagi fajar."
+    },
+    {
+      "index": 15,
+      "label": "msg_cc64b7fbbd8c03f4f104f817376dfc03",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_main_032200_hud_01",
+      "flags": 4,
+      "text": "Katanya ada alpha Pokémon\ndi Wild Zone 6."
+    },
+    {
+      "index": 17,
+      "label": "msg_main_032200_hud_02",
+      "flags": 0,
+      "text": "Cuma ngasih tahu, soalnya kamu\nkelihatannya tipe yang tertarik."
+    },
+    {
+      "index": 18,
+      "label": "msg_f9d0cbe6006891313f909b592092e86c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_main_032200_hud_03",
+      "flags": 0,
+      "text": "Kira-kira di mana ya\nBattle Zone malam ini."
+    },
+    {
+      "index": 20,
+      "label": "msg_111ea65fe3c145140a7ae54bebcafbc6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_main_032300_hud_01",
+      "flags": 0,
+      "text": "Jangan sampai kabur!"
+    },
+    {
+      "index": 22,
+      "label": "msg_main_032300_hud_02",
+      "flags": 4,
+      "text": "Kamu masih membuntuti Zygarde?"
+    },
+    {
+      "index": 23,
+      "label": "msg_main_032300_hud_03",
+      "flags": 4,
+      "text": "Aku hampir menyusul!"
+    },
+    {
+      "index": 24,
+      "label": "msg_49220befe28990724f82ec674fee4cba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_main_040200_hud_01",
+      "flags": 0,
+      "text": "Info Lumiose News: Jumlah\nWild Zone kini bertambah!"
+    },
+    {
+      "index": 26,
+      "label": "msg_67a10b369f1dd6b055723e4e80494fca",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_main_040300_hud_01",
+      "flags": 0,
+      "text": "Sudah cek Wild Zone baru\nyang ada di dekat lokasimu?"
+    },
+    {
+      "index": 28,
+      "label": "msg_577899ad5942211855ab2797cadcea03",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_main_050200_hud_01",
+      "flags": 0,
+      "text": "Info Lumiose News: Jumlah\nWild Zone kini bertambah!"
+    },
+    {
+      "index": 30,
+      "label": "msg_36493189fcb361e35b7d2b4b57aeac0d",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_main_061000_hud_01",
+      "flags": 0,
+      "text": "Info Lumiose News: Jumlah\nWild Zone kini bertambah!"
+    },
+    {
+      "index": 32,
+      "label": "msg_3620eac049c55c33c118908b6493aec5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_main_070022_hud_01",
+      "flags": 0,
+      "text": "Info Lumiose News: Jumlah\nWild Zone kini bertambah!"
+    },
+    {
+      "index": 34,
+      "label": "msg_007c96b2aa7f8f97c06025ab12cb3399",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_main_080100_hud_01",
+      "flags": 0,
+      "text": "Info Lumiose News: Jumlah\nWild Zone kini bertambah!"
+    },
+    {
+      "index": 36,
+      "label": "msg_6344e83c9ad1a14ae27783da7baa5a44",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_main_090040_hud_01",
+      "flags": 0,
+      "text": "Kerusakan di Centrico Plaza dan\nsekitarnya tampaknya minimal."
+    },
+    {
+      "index": 38,
+      "label": "msg_main_090040_hud_02",
+      "flags": 4,
+      "text": "Sepertinya para Trainer dekat menara\nsudah bergerak mengamankan area."
+    },
+    {
+      "index": 39,
+      "label": "msg_main_090040_hud_03",
+      "flags": 4,
+      "text": "Semua Trainer di Lumiose\nmemang benar-benar hebat!"
+    },
+    {
+      "index": 40,
+      "label": "msg_8cc1ff0676143565d6b59c61c81d2bdc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_main_091135_hud_01_f",
+      "flags": 4,
+      "text": "Gawat. Pokémon liar pada Mega Evolve\ndi mana-mana di bawah sana!"
+    },
+    {
+      "index": 42,
+      "label": "msg_main_091135_hud_01_m",
+      "flags": 4,
+      "text": "Gawat. Pokémon liar pada Mega Evolve\ndi mana-mana di bawah sana!"
+    },
+    {
+      "index": 43,
+      "label": "msg_main_091135_hud_02_f",
+      "flags": 0,
+      "text": "Tapi aku percaya pada tim kita!\nDan Floette juga! Kita pasti bisa!"
+    },
+    {
+      "index": 44,
+      "label": "msg_main_091135_hud_02_m",
+      "flags": 0,
+      "text": "Tapi Floette pasti baik-baik\nsaja—aku percaya padanya!"
+    },
+    {
+      "index": 45,
+      "label": "msg_15ec688e55323d84db3a13f7f4587bcd",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_main_092000_hud_01",
+      "flags": 0,
+      "text": "Titik kumpulmu dengan Ivor\ndan Gwynn ada di depan!"
+    },
+    {
+      "index": 47,
+      "label": "msg_main_092000_hud_02",
+      "flags": 4,
+      "text": "Begitu sampai, bantu mereka\nkalau ternyata ada masalah."
+    },
+    {
+      "index": 48,
+      "label": "msg_2da72aab865b96adb5da9dd44248a208",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_main_092100_hud_01",
+      "flags": 0,
+      "text": "Bagus, kamu berhasil menyeberang!\nKakak streamer ada di depan."
+    },
+    {
+      "index": 50,
+      "label": "msg_main_092100_hud_02",
+      "flags": 0,
+      "text": "Namanya Canari! CA-NA-RI!\nDia bukan streamer sembarangan!"
+    },
+    {
+      "index": 51,
+      "label": "msg_7c0e5b9f0750ec8e4b6792ab45907198",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_main_092200_hud_01",
+      "flags": 0,
+      "text": "Bisa lebih cepat nggak?\nAku mulai capek nih..."
+    },
+    {
+      "index": 53,
+      "label": "msg_main_092200_hud_02",
+      "flags": 4,
+      "text": "Aku masih sanggup bertarung!\nKeadilan pasti ditegakkan!"
+    },
+    {
+      "index": 54,
+      "label": "msg_7009ca83df2b3b1d6013a16ad2d6661c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_main_092300_hud_01",
+      "flags": 4,
+      "text": "Aku siap melawanmu—atau berjuang\nbersamamu—di mana dan kapan saja!"
+    },
+    {
+      "index": 56,
+      "label": "msg_main_092300_hud_02",
+      "flags": 4,
+      "text": "Setelah semua ini berakhir, ayo\nbertarung lagi, sahabatku!"
+    },
+    {
+      "index": 57,
+      "label": "msg_5bfd6cd961a1d63b16721750a508055b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_main_092300_hud_03",
+      "flags": 0,
+      "text": "Kerja bagus!\nCorbeau sudah di depan!"
+    },
+    {
+      "index": 59,
+      "label": "msg_main_092300_hud_04",
+      "flags": 0,
+      "text": "Saatnya gantian bikin DIA\nyang menanggung utang."
+    },
+    {
+      "index": 60,
+      "label": "msg_c9f93f08ceec32c9af7c7cf54cecc41b",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_main_092315_hud_01",
+      "flags": 4,
+      "text": "Selama Eelektross bersamaku,\naku akan terus melaju ke depan!"
+    },
+    {
+      "index": 62,
+      "label": "msg_main_092315_hud_02",
+      "flags": 0,
+      "text": "Tetap fokus pada pertarungan!\nMikir boleh, asal jangan kebanyakan!"
+    },
+    {
+      "index": 63,
+      "label": "msg_0d10f9067e47b7303b98f6b2d6c25640",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_main_050200_hud_01_f",
+      "flags": 0,
+      "text": "Panjat tangga di belakang hotel.\nAda yang harus kuberi tahu ke kamu!"
+    },
+    {
+      "index": 65,
+      "label": "msg_main_050200_hud_01_m",
+      "flags": 0,
+      "text": "Panjat tangga di belakang hotel.\nAda yang harus kuberi tahu ke kamu!"
+    },
+    {
+      "index": 66,
+      "label": "msg_94a6d3b8c7619e3dd76664ede91f95dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_main_051100_hud_mega_01",
+      "flags": 0,
+      "text": "Pilihan Mega Stone di\nQuasartico Inc. makin banyak!"
+    },
+    {
+      "index": 68,
+      "label": "msg_main_061400_hud_mega_01",
+      "flags": 0,
+      "text": "Pilihan Mega Stone di\nQuasartico Inc. makin banyak!"
+    },
+    {
+      "index": 69,
+      "label": "msg_main_071000_hud_mega_01",
+      "flags": 0,
+      "text": "Pilihan Mega Stone di\nQuasartico Inc. makin banyak!"
+    },
+    {
+      "index": 70,
+      "label": "msg_main_080200_hud_mega_01",
+      "flags": 0,
+      "text": "Pilihan Mega Stone di\nQuasartico Inc. makin banyak!"
+    },
+    {
+      "index": 71,
+      "label": "msg_e5f643be17aeb4ba097425334af59b43",
+      "flags": 0,
+      "text": "{VAR:BDFF:0047}"
+    }
+  ]
+}

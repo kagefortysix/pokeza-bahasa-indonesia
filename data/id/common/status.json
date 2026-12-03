@@ -1,0 +1,715 @@
+{
+  "category": "common",
+  "stem": "status",
+  "rel_dat_path": "ik_message/dat/English/common/status.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ui_status_pokemon_name_00",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_status_pokemon_level_00",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 2,
+      "label": "msg_ui_status_pokemon_name_02",
+      "flags": 0,
+      "text": "Nama"
+    },
+    {
+      "index": 3,
+      "label": "msg_ui_status_pokemon_name_03",
+      "flags": 0,
+      "text": "{VAR:0101:0000}"
+    },
+    {
+      "index": 4,
+      "label": "msg_2f026966fa2dd8bcc485cebdb36c04d7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_ui_status_pokemon_name_05",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 6,
+      "label": "msg_ui_status_pokemon_name_06",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 7,
+      "label": "msg_ui_status_parent_00",
+      "flags": 4,
+      "text": "Trainer Asli"
+    },
+    {
+      "index": 8,
+      "label": "msg_ui_status_parent_01",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 9,
+      "label": "msg_c98f08b5391230e387ffadb5283377c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_ui_status_parent_id_00",
+      "flags": 4,
+      "text": "No. ID"
+    },
+    {
+      "index": 11,
+      "label": "msg_ui_status_parent_id_01",
+      "flags": 0,
+      "text": "{VAR:0205:0000,0000}"
+    },
+    {
+      "index": 12,
+      "label": "msg_aa9c1e90bb31ab71dde801481e831a4b",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_ui_status_now_exp_00",
+      "flags": 0,
+      "text": "Jumlah Poin EXP saat ini"
+    },
+    {
+      "index": 14,
+      "label": "msg_ui_status_now_exp_01",
+      "flags": 0,
+      "text": "{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 15,
+      "label": "msg_8e13870630a809f3900852a5b5bcad4a",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_ui_status_next_exp_00",
+      "flags": 0,
+      "text": "Poin yang dibutuhkan untuk naik level"
+    },
+    {
+      "index": 17,
+      "label": "msg_5013a8747ceaabcdaf18af473d2da03b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_757c93df213c2407bb414f51a8cd2a58",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_ui_status_next_exp_03",
+      "flags": 0,
+      "text": "{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 20,
+      "label": "msg_c591c0573132e12a8553915b11d21296",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_ui_status_size_01",
+      "flags": 0,
+      "text": "Klasifikasi ukuran"
+    },
+    {
+      "index": 22,
+      "label": "msg_ui_status_pokemon_equip_00",
+      "flags": 0,
+      "text": "Item Dipegang"
+    },
+    {
+      "index": 23,
+      "label": "msg_ui_status_pokemon_equip_01",
+      "flags": 0,
+      "text": "{VAR:0109:0000}"
+    },
+    {
+      "index": 24,
+      "label": "msg_ui_status_pokemon_equip_02",
+      "flags": 0,
+      "text": "—"
+    },
+    {
+      "index": 25,
+      "label": "msg_ui_status_button_01",
+      "flags": 0,
+      "text": "Atur ulang"
+    },
+    {
+      "index": 26,
+      "label": "msg_ui_status_button_02",
+      "flags": 0,
+      "text": "Ubah Julukan"
+    },
+    {
+      "index": 27,
+      "label": "msg_ui_status_button_03",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 28,
+      "label": "msg_ui_status_button_04",
+      "flags": 0,
+      "text": "Ganti Jurus"
+    },
+    {
+      "index": 29,
+      "label": "msg_ui_status_button_05",
+      "flags": 0,
+      "text": "Judge"
+    },
+    {
+      "index": 30,
+      "label": "msg_ui_status_button_06",
+      "flags": 0,
+      "text": "Atur Ulang/Cek"
+    },
+    {
+      "index": 31,
+      "label": "msg_ui_status_pokemon_hp_00",
+      "flags": 0,
+      "text": "HP"
+    },
+    {
+      "index": 32,
+      "label": "msg_ui_status_pokemon_hp_01",
+      "flags": 0,
+      "text": "{VAR:0202:0000}/{VAR:0202:0001}"
+    },
+    {
+      "index": 33,
+      "label": "msg_ui_status_pokemon_01_01",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 34,
+      "label": "msg_ui_status_pokemon_attack_00",
+      "flags": 4,
+      "text": "Attack"
+    },
+    {
+      "index": 35,
+      "label": "msg_ui_status_pokemon_defense_00",
+      "flags": 0,
+      "text": "Defense"
+    },
+    {
+      "index": 36,
+      "label": "msg_ui_status_pokemon_speed_00",
+      "flags": 0,
+      "text": "Speed"
+    },
+    {
+      "index": 37,
+      "label": "msg_ui_status_pokemon_spdefense_00",
+      "flags": 0,
+      "text": "Sp. Def"
+    },
+    {
+      "index": 38,
+      "label": "msg_ui_status_pokemon_spattack_00",
+      "flags": 0,
+      "text": "Sp. Atk"
+    },
+    {
+      "index": 39,
+      "label": "msg_bc1253e4083fc7a9af7af1231dbb0398",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_aa70344e9ca0d9269eb1f06119fd0627",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_c885be5e9c0359546893d0ae1e657399",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_ac68c15d2f2b8da0cbc8630f7743b89a",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_ui_status_skill_00",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 44,
+      "label": "msg_19a304c5d295623fa6213d7c96658ac0",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_fe0b29819eb33c2148205f32dadbb7cb",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_c890df1d514c93ae921f443e3ff53381",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_b3076fa6c3520dce2363db2f93ae61a5",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_1b6f255d922df7f11469fda54d6e1703",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_a9c2f6faefe366f915b1e5e284c70eb9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_ui_status_zukan_01",
+      "flags": 0,
+      "text": "No."
+    },
+    {
+      "index": 51,
+      "label": "msg_ui_status_zukan_02",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 52,
+      "label": "msg_ui_status_zukan_03",
+      "flags": 0,
+      "text": "---"
+    },
+    {
+      "index": 53,
+      "label": "msg_ui_status_skill_category_00",
+      "flags": 0,
+      "text": "Kategori"
+    },
+    {
+      "index": 54,
+      "label": "msg_ui_status_skill_power_00",
+      "flags": 0,
+      "text": "Kekuatan"
+    },
+    {
+      "index": 55,
+      "label": "msg_ui_status_skill_power_01",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 56,
+      "label": "msg_ui_status_skill_power_02",
+      "flags": 0,
+      "text": "—"
+    },
+    {
+      "index": 57,
+      "label": "msg_0f08d3bf45bee8fb99b9906fcd152904",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_ui_status_skill_kaifuku_01",
+      "flags": 0,
+      "text": "Waktu Cooldown"
+    },
+    {
+      "index": 59,
+      "label": "msg_ui_status_skill_kaifuku_02",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 60,
+      "label": "msg_9bc77f1c4eff40411a427a131c9a0404",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_9d2f93a085818b2fb3d860e760d1f812",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "msg_aad8439d0e18813ba4a9bda0fb82b394",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_e9d5f739625bf3b3b263be34854cdee4",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_b197e07fa6efc261dc4fa18fd66dd507",
+      "flags": 0,
+      "text": "{VAR:BDFF:0040}"
+    },
+    {
+      "index": 65,
+      "label": "msg_71c2a84d642d71b73c74c7e6e04dd227",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_d554330a6bd7d2a1479463c4b822b5bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_c5e1fc29d7d04482a7ffaa01b2211553",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_6c7bb41b3d2014bbb20b4f2cd7686630",
+      "flags": 0,
+      "text": "{VAR:BDFF:0044}"
+    },
+    {
+      "index": 69,
+      "label": "msg_ca9fc781ff7ca158058af42b15927fde",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_f4684ca398781c159c33aac65d5984aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0046}"
+    },
+    {
+      "index": 71,
+      "label": "msg_ui_status_pokemon_type_00",
+      "flags": 0,
+      "text": "Tipe"
+    },
+    {
+      "index": 72,
+      "label": "msg_1385c23b797b3e95159a7b53e177d37c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0048}"
+    },
+    {
+      "index": 73,
+      "label": "msg_bc1eb684e556fb6015ab374c6b4a93bb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0049}"
+    },
+    {
+      "index": 74,
+      "label": "msg_0119fdbe806c293e1a13e703c404bd07",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "msg_ff01cb024671beea5b08a291821d889d",
+      "flags": 0,
+      "text": "{VAR:BDFF:004B}"
+    },
+    {
+      "index": 76,
+      "label": "msg_ui_status_trd_confirm_00",
+      "flags": 0,
+      "text": "Pokémon ini akan ditukar. Kamu yakin?"
+    },
+    {
+      "index": 77,
+      "label": "msg_ui_status_trd_confirm_01",
+      "flags": 4,
+      "text": "Tawarkan untuk ditukar"
+    },
+    {
+      "index": 78,
+      "label": "msg_ui_status_trd_confirm_02",
+      "flags": 0,
+      "text": "Kembali ke Box"
+    },
+    {
+      "index": 79,
+      "label": "msg_ui_status_trd_confirm_03",
+      "flags": 0,
+      "text": "Lanjut memeriksa"
+    },
+    {
+      "index": 80,
+      "label": "msg_5ec99b3a062a3ebf9927ed056f2a809a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0050}"
+    },
+    {
+      "index": 81,
+      "label": "msg_7f482a177dc8d0dd49a97a6f9fb4cf4c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0051}"
+    },
+    {
+      "index": 82,
+      "label": "msg_a2b293c7db6e1e6cf670f992d390fb88",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_bfdb11e292ce3aa275f3bb76733c6ac1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0053}"
+    },
+    {
+      "index": 84,
+      "label": "msg_fb2d8fbc0327793d6cf8af930044853f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0054}"
+    },
+    {
+      "index": 85,
+      "label": "msg_a7e32af94652a2912816fd66d89c8b79",
+      "flags": 0,
+      "text": "{VAR:BDFF:0055}"
+    },
+    {
+      "index": 86,
+      "label": "msg_673f5589f29707e671f9d033153fedb4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0056}"
+    },
+    {
+      "index": 87,
+      "label": "msg_058d4d381bbd91b28847b63a08dbc5a0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0057}"
+    },
+    {
+      "index": 88,
+      "label": "msg_ui_status_category_01",
+      "flags": 0,
+      "text": "Statistik"
+    },
+    {
+      "index": 89,
+      "label": "msg_93a41a8c274ec8216ce1b56fa784e9f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "msg_ui_status_waza_title_00",
+      "flags": 0,
+      "text": "Jurus Saat Ini"
+    },
+    {
+      "index": 91,
+      "label": "msg_ui_status_judge_title_00",
+      "flags": 0,
+      "text": "Judge"
+    },
+    {
+      "index": 92,
+      "label": "msg_ui_status_custom_title_00",
+      "flags": 0,
+      "text": "Ganti Jurus"
+    },
+    {
+      "index": 93,
+      "label": "msg_d4746878b96aec34d622d5e3394e13d7",
+      "flags": 0,
+      "text": "{VAR:BDFF:005D}"
+    },
+    {
+      "index": 94,
+      "label": "msg_ui_status_memo_title_00",
+      "flags": 0,
+      "text": "Catatan Trainer"
+    },
+    {
+      "index": 95,
+      "label": "msg_6fece4e00f880c77a578291b65052c00",
+      "flags": 0,
+      "text": "{VAR:BDFF:005F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_bb9c75236f6e3df83c5c00dc3e777ed0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0060}"
+    },
+    {
+      "index": 97,
+      "label": "msg_e96d04e749165a4ffc5d0c8d185e5bfa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0061}"
+    },
+    {
+      "index": 98,
+      "label": "msg_ui_status_option_decision_00",
+      "flags": 0,
+      "text": "Konfirmasi"
+    },
+    {
+      "index": 99,
+      "label": "msg_ui_status_colon_00",
+      "flags": 0,
+      "text": ":"
+    },
+    {
+      "index": 100,
+      "label": "msg_ui_status_marking_00",
+      "flags": 0,
+      "text": "Penanda"
+    },
+    {
+      "index": 101,
+      "label": "msg_ui_status_judge_01",
+      "flags": 4,
+      "text": "Stat cukup oke"
+    },
+    {
+      "index": 102,
+      "label": "msg_ui_status_judge_02",
+      "flags": 0,
+      "text": "Stat bagus"
+    },
+    {
+      "index": 103,
+      "label": "msg_ui_status_judge_03",
+      "flags": 0,
+      "text": "Stat hebat!"
+    },
+    {
+      "index": 104,
+      "label": "msg_ui_status_judge_04",
+      "flags": 4,
+      "text": "Stat luar biasa!"
+    },
+    {
+      "index": 105,
+      "label": "msg_ui_status_judge_05",
+      "flags": 0,
+      "text": "Kurang bagus"
+    },
+    {
+      "index": 106,
+      "label": "msg_ui_status_judge_06",
+      "flags": 0,
+      "text": "Lumayan"
+    },
+    {
+      "index": 107,
+      "label": "msg_ui_status_judge_07",
+      "flags": 0,
+      "text": "Cukup bagus"
+    },
+    {
+      "index": 108,
+      "label": "msg_ui_status_judge_08",
+      "flags": 0,
+      "text": "Sangat bagus"
+    },
+    {
+      "index": 109,
+      "label": "msg_ui_status_judge_09",
+      "flags": 0,
+      "text": "Fantastis"
+    },
+    {
+      "index": 110,
+      "label": "msg_ui_status_judge_10",
+      "flags": 0,
+      "text": "Terbaik!"
+    },
+    {
+      "index": 111,
+      "label": "msg_ui_status_judge_11",
+      "flags": 0,
+      "text": "Hyper Trained!"
+    },
+    {
+      "index": 112,
+      "label": "msg_ui_status_itemcount_01",
+      "flags": 0,
+      "text": "{VAR:0202:0000}/{VAR:0202:0001}"
+    },
+    {
+      "index": 113,
+      "label": "msg_ui_status_tokkun_01",
+      "flags": 0,
+      "text": "Mulai latihan!"
+    },
+    {
+      "index": 114,
+      "label": "msg_ui_status_tokkun_max",
+      "flags": 0,
+      "text": "Statistik ini sudah tidak bisa dilatih lagi!{VAR:BE01}"
+    },
+    {
+      "index": 115,
+      "label": "msg_ui_status_tokkun_no_item",
+      "flags": 0,
+      "text": "Bottle Cap kamu tidak cukup.{VAR:BE01}"
+    },
+    {
+      "index": 116,
+      "label": "msg_ui_status_tokkun_mg_01",
+      "flags": 0,
+      "text": "Mau mulai latihan sekarang?{VAR:BE01}"
+    },
+    {
+      "index": 117,
+      "label": "msg_ui_status_pokename_01",
+      "flags": 0,
+      "text": "Nama panggilan Pokémon ini hanya bisa diubah\nsatu kali, jadi pilih baik-baik ya!{VAR:BE01}"
+    }
+  ]
+}

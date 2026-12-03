@@ -1,0 +1,301 @@
+{
+  "category": "sk",
+  "stem": "sub_163",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_163.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_163_01_talk_01",
+      "flags": 0,
+      "text": "Hm. Sudut Hyperspace Lumiose yang ini kurang\nmenarik juga, ya?{VAR:0114:0013}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_163_01_talk_02",
+      "flags": 0,
+      "text": "Ini... cuma gedung tua biasa. Persis seperti\nyang bisa ditemukan di Lumiose asli.{VAR:0114:0014}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_163_01_talk_03_f",
+      "flags": 0,
+      "text": "Tuan Corbeau!{VAR:0114:0006}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_163_01_talk_03_m",
+      "flags": 0,
+      "text": "Tuan Corbeau!{VAR:0114:0005}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_163_01_talk_04",
+      "flags": 0,
+      "text": "Apa?{VAR:0114:0013}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_163_01_talk_05_f",
+      "flags": 4,
+      "text": "Aku mau berterima kasih dengan benar karena\nsudah boleh melunasi utangku. Tip besar itu\nsangat membantu!{VAR:0114:0006}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_163_01_talk_05_m",
+      "flags": 4,
+      "text": "Aku mau berterima kasih dengan benar karena\nsudah boleh melunasi utangku. Tip besar itu\nsangat membantu!{VAR:0114:0005}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_163_01_talk_06",
+      "flags": 0,
+      "text": "Jangan lupa, Nak—kalau berutang uang ke orang,\nnyawamu taruhannya.{VAR:BE01}\nAku cuma merasa kita perlu berada di posisi\nsetara. Lain kali belum tentu aku semurah ini.{VAR:0114:0013}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_163_01_talk_07",
+      "flags": 0,
+      "text": "Ngomong-ngomong, mumpung kita semua di sini...\ngimana kalau bertarung?{VAR:0114:0013}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_163_01_talk_08_f",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Aku siap! Kamu juga kan,\n{VAR:0100:0000}?{VAR:0114:0006}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_163_01_talk_08_m",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Aku siap! Kamu juga kan,\n{VAR:0100:0000}?{VAR:0114:0005}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_163_01_select_01",
+      "flags": 0,
+      "text": "Pastinya!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_163_01_select_02",
+      "flags": 4,
+      "text": "Eh..."
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_163_01_talk_09_f",
+      "flags": 4,
+      "text": "Ayolah, jangan bikin Corbeau menunggu!{VAR:0114:0006}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_163_01_talk_09_m",
+      "flags": 4,
+      "text": "Yah, ayolah! Kamu beneran mau bikin Corbeau\nmenunggu?{VAR:0114:0005}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_163_01_talk_10_f",
+      "flags": 4,
+      "text": "Sip! Kita pemimpin dan senjata rahasia Team MZ.\nKita pasti bisa!{VAR:0114:0006}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_163_01_talk_10_m",
+      "flags": 4,
+      "text": "Sip! Kita pemimpin dan senjata rahasia Team MZ.\nKita pasti bisa!{VAR:0114:0005}"
+    },
+    {
+      "index": 17,
+      "label": "msg_a857b785125b9194dc0e1973503e5956",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_163_10_talk_01",
+      "flags": 4,
+      "text": "Aku ingin jadi sosok yang membanggakan buat\nScolipede milikku. Kubuktikan di pertarungan!{VAR:0114:0013}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_163_10_talk_02",
+      "flags": 0,
+      "text": "Ini kesempatanku mengingatkan Bos bahwa dia\nbisa mengandalkanku.{VAR:0114:0014}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_163_10_select_01",
+      "flags": 0,
+      "text": "Ayo, kita bertarung!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_163_10_select_02",
+      "flags": 4,
+      "text": "Sebentar dulu, ya"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_163_10_talk_03",
+      "flags": 4,
+      "text": "Ayolah—cepetan kita bertarung.{VAR:0114:0013}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_163_10_talk_04",
+      "flags": 4,
+      "text": "Kali ini kupastikan kamu pulang sambil nangis!{VAR:0114:0013}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_163_10_talk_05",
+      "flags": 4,
+      "text": "Aku sekukuh baja, dan sama sabarnya. Aku bisa\nmenunggu selama apa pun yang dibutuhkan.{VAR:0114:0014}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_163_10_talk_06",
+      "flags": 0,
+      "text": "Nama baik Bos dipertaruhkan, jadi jangan\nharap aku akan menahan diri!{VAR:0114:0014}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_163_10_talk_07_f",
+      "flags": 0,
+      "text": "Kita nggak boleh bikin Corbeau kelamaan\nmenunggu. Ayo cepat bertarung!{VAR:0114:0006}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_163_10_talk_07_m",
+      "flags": 0,
+      "text": "Kita nggak boleh bikin Corbeau kelamaan\nmenunggu. Ayo cepat bertarung!{VAR:0114:0005}"
+    },
+    {
+      "index": 28,
+      "label": "msg_e44224660f311c0012d8537cdde9fdc2",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_163_10_btl_01",
+      "flags": 0,
+      "text": "Scolipede! Selama ada kamu, aku bisa hadapi\nkeadaan terjepit apa pun sambil tersenyum!{VAR:0114:0013}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_163_10_btl_02",
+      "flags": 0,
+      "text": "Mega Evolution membuktikan ikatan kami!\nBiar kutunjukkan keindahan sejati Skarmory!{VAR:0114:0014}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_163_10_btl_03_f",
+      "flags": 4,
+      "text": "Senang kita bisa bertarung bareng—kita jadi\nbisa melampaui batas yang kita kira ada!{VAR:0114:0006}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_163_10_btl_03_m",
+      "flags": 4,
+      "text": "Senang kita bisa bertarung bareng—kita jadi\nbisa melampaui batas yang kita kira ada!{VAR:0114:0005}"
+    },
+    {
+      "index": 33,
+      "label": "msg_0c7b77dd01b7f79064602b24dd21b18a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_163_11_talk_01_f",
+      "flags": 0,
+      "text": "Gaya bertarungmu benar-benar menyengat seperti\nracun, Corbeau!{VAR:0114:0006}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_163_11_talk_01_m",
+      "flags": 0,
+      "text": "Gaya bertarungmu benar-benar menyengat seperti\nracun, Corbeau!{VAR:0114:0005}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_163_11_talk_02",
+      "flags": 4,
+      "text": "Kerja sama kami ternyata belum cukup melawan\ndua Trainer teratas di Z-A Royale.{VAR:0114:0013}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_163_11_talk_03",
+      "flags": 4,
+      "text": "Maafkan saya, Bos. Ini takkan terjadi seandainya\nsaya lebih kuat...{VAR:0114:0014}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_163_11_talk_04",
+      "flags": 0,
+      "text": "Kerja bagus, Philippe. Selalu begitu.\nAku selalu bersyukur ada kamu.{VAR:0114:0013}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_163_11_talk_05",
+      "flags": 0,
+      "text": "Bagaimana kalau kita akhiri ini? Toh kita\nsering ketemu di Lumiose yang asli.{VAR:0114:0013}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_163_11_talk_06",
+      "flags": 0,
+      "text": "Nih, ambil setelan ini. Tapi aku punya\nsatu permintaan sebagai gantinya.{VAR:0114:0013}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_163_11_talk_10",
+      "flags": 0,
+      "text": "Kamu mendapatkan Corbeau’s Suit & Tie Set!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_163_11_talk_07",
+      "flags": 0,
+      "text": "Begini, kurasa Team MZ dan Rust Syndicate\nbelakangan jadi agak... terlalu akrab.{VAR:0114:0013}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_163_11_talk_08",
+      "flags": 0,
+      "text": "Jadi, aku mau kamu ingat betapa kejam dan\nberbahayanya Rust Syndicate.{VAR:BE01}\nKami tak segan membuang Magikarp terdampar\nke dasar sungai, atau menguliti Ekans{VAR:BE00}\nyang sedang ganti kulit!{VAR:0114:0013}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_163_11_talk_09",
+      "flags": 0,
+      "text": "Intinya, kami punya reputasi yang harus\ndijaga. Hati-hati dan ingat siapa kami!{VAR:0114:0013}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_163_11_wait_01",
+      "flags": 0,
+      "text": "Pada akhirnya, Lumiose akan selalu menjadi\nkota yang membentuk diriku.{VAR:0114:0013}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_163_11_wait_02",
+      "flags": 0,
+      "text": "Jangan coba-coba pakai baju bos lalu\nmenirukannya untuk menakuti orang lain.{VAR:0114:0014}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_163_11_wait_03_f",
+      "flags": 4,
+      "text": "Pertarungan Pokémon itu seru, kan?{VAR:0114:0006}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_163_11_wait_03_m",
+      "flags": 4,
+      "text": "Pertarungan Pokémon itu seru, kan?{VAR:0114:0005}"
+    }
+  ]
+}

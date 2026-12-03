@@ -1,0 +1,163 @@
+{
+  "category": "sk",
+  "stem": "sub_135",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_135.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_135_001_speech_01",
+      "flags": 0,
+      "text": "Tutup gorong-gorong yang bagus."
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_135_001_talk_07",
+      "flags": 0,
+      "text": "Berhenti di situ!{VAR:0114:01B1}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_135_001_talk_08",
+      "flags": 0,
+      "text": "Bagus! Sekarang lihat ke bawah...{VAR:0114:01B1}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_135_001_talk_01",
+      "flags": 0,
+      "text": "Pernahkah kamu perhatikan desain Pokémon di\ntutup gorong-gorong di Lumiose ini?{VAR:0114:01B1}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_135_001_talk_02",
+      "flags": 4,
+      "text": "Aku menyebutnya tutup Pokémon!{VAR:0114:01B1}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_135_001_talk_03",
+      "flags": 4,
+      "text": "Dan kamu baru saja menemukan satu!{VAR:0114:01B1}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_135_001_talk_04",
+      "flags": 0,
+      "text": "Ini salah satu tutup gorong-gorong Gogoat\nyang terkenal di Vert District!{VAR:0114:01B1}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_135_001_talk_05",
+      "flags": 0,
+      "text": "Nah, bagaimana kalau kuis kecil?{VAR:0114:01B1}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_135_001_talk_06",
+      "flags": 0,
+      "text": "Pokémon apa yang tergambar di tutup\ngorong-gorong di Rouge District?{VAR:BE01}\nTebak Pokémon yang ada di sana, lalu\ntunjukkan Pokémon itu padaku!{VAR:0114:01B1}"
+    },
+    {
+      "index": 9,
+      "label": "msg_3a212b51a0493d75746da11208b7e4b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_135_010_talk_01",
+      "flags": 4,
+      "text": "Sudah siap menunjukkan Pokémon yang ada di\ntutup gorong-gorong Rouge District?{VAR:0114:01B1}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_135_010_select_01",
+      "flags": 4,
+      "text": "Aku siap!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_135_010_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_135_010_talk_02",
+      "flags": 4,
+      "text": "Kalau merasa tahu jawabannya, bawa Pokémon\nitu lain kali kamu bicara denganku!{VAR:0114:01B1}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_135_010_talk_03",
+      "flags": 0,
+      "text": "Tunjukkan Pokémon mana yang menurutmu ada di\ntutup gorong-gorong itu.{VAR:0114:01B1}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_135_010_talk_04",
+      "flags": 0,
+      "text": "Ayolah, tunjukkan Pokémon yang tepat!\nMasa kamu tidak yakin bisa menemukannya?{VAR:0114:01B1}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_135_010_talk_12",
+      "flags": 0,
+      "text": "Maaf! Tebakanmu meleset!{VAR:0114:01B1}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_135_010_talk_05",
+      "flags": 4,
+      "text": "Pyroar jantan... Oooh, nyaris banget,\ntapi bukan itu jawabannya!{VAR:0114:01B1}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_135_010_talk_06",
+      "flags": 4,
+      "text": "Pyroar betina...{VAR:0114:01B1}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_135_010_talk_07",
+      "flags": 0,
+      "text": "Ta-da-da-daaaah! ♪{VAR:0114:01B1}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_135_010_talk_08",
+      "flags": 0,
+      "text": "Jawabannya benar! Keren banget!{VAR:0114:01B1}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_135_010_talk_09",
+      "flags": 4,
+      "text": "Tiap seri tutup gorong-gorong punya tema.\nTema Rouge District adalah “tekad”.{VAR:BE00}\nPyroar betina cocok banget mewakilinya!{VAR:0114:01B1}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_135_010_talk_10",
+      "flags": 4,
+      "text": "Kalau kamu penasaran, tema Vert District\nadalah “kebersamaan”.{VAR:BE01}\nTema Bleu District konon “kerendahan hati”,\nMagenta “keanggunan”, dan Jaune “keceriaan”.{VAR:0114:01B1}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_135_010_talk_11",
+      "flags": 0,
+      "text": "Sesekali sempatkanlah melihat ke bawah dan\nperhatikan tutup gorong-gorong.{VAR:BE01}\nTapi hati-hati, tetap perhatikan juga jalan\ndi depanmu!{VAR:0114:01B1}"
+    },
+    {
+      "index": 24,
+      "label": "msg_67451067b4ca598d9b2c46d6279bf946",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_135_255_talk_01",
+      "flags": 0,
+      "text": "Sesekali sempatkanlah melihat ke bawah dan\nperhatikan tutup gorong-gorong.{VAR:BE01}\nTapi hati-hati, tetap perhatikan juga jalan\ndi depanmu!{VAR:0114:01B1}"
+    }
+  ]
+}

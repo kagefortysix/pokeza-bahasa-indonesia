@@ -1,0 +1,205 @@
+{
+  "category": "script",
+  "stem": "sub_008",
+  "rel_dat_path": "ik_message/dat/English/script/sub_008.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_c8581680c04d91f8d23d300e328c3a2e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_008_001_talk_01",
+      "flags": 4,
+      "text": "Duh, Slurpuff... Aku paling sedih lihat kamu\ncemberut begini.{VAR:BE01}\nGimana kalau kita beli camilan favoritmu?\nApakah itu bakal bikin kamu baikan?{VAR:0114:012C}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_008_001_talk_02",
+      "flags": 0,
+      "text": "Hmff!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_008_001_talk_03",
+      "flags": 0,
+      "text": "Hmm. Mungkin kita bisa minta bantuan sedikit\ndari Trainer yang ini...{VAR:0114:012C}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_008_001_talk_04",
+      "flags": 0,
+      "text": "Halo, anak muda. Slurpuff-ku ini lagi...\nmogok kerja, istilahnya. Dia nggak mau kerja.{VAR:0114:012C}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_008_001_talk_05",
+      "flags": 4,
+      "text": "Biasanya dia langsung ceria lagi dengan camilan\nfavoritnya dari Café Soleil... tapi aku lagi{VAR:BE00}\nbertugas, jadi nggak bisa ke sana sendiri.{VAR:0114:012C}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_008_001_talk_06",
+      "flags": 0,
+      "text": "Bisa minta tolong antar Slurpuff-ku ke Café\nSoleil sebentar?{VAR:BE01}\nNggak jauh kok—kamu tinggal turun ke South\nBoulevard lalu lurus terus saja.{VAR:0114:012C}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_008_001_talk_07",
+      "flags": 0,
+      "text": "Tolong antar Slurpuff-ku ke Café Soleil, ya!{VAR:0114:012C}"
+    },
+    {
+      "index": 8,
+      "label": "msg_c546567b1c16ef89b7f8d1067fcf2a5f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_008_010_talk_01",
+      "flags": 4,
+      "text": "Oh, bukankah itu Slurpuff! Wah, hari ini bawa\nteman baru, ya.{VAR:BE01}\nEntah ke mana si malang Meuse kamu tinggal,\ntapi kurasa kamu mau pesanan biasa?"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_008_010_talk_02",
+      "flags": 0,
+      "text": "Terima kasih sudah mengantar Slurpuff.\nSilakan duduk dan santai sejenak juga."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_008_010_talk_03",
+      "flags": 0,
+      "text": "Sluuurp! ♪"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_008_010_select_01",
+      "flags": 4,
+      "text": "Enak banget kayaknya, ya?"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_008_010_select_02",
+      "flags": 0,
+      "text": "Ini pesanan biasamu?"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_008_010_talk_04",
+      "flags": 0,
+      "text": "Puff."
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_008_010_talk_05",
+      "flags": 4,
+      "text": "Dan ini untukmu, Soleil Blend."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_008_010_select_03",
+      "flags": 0,
+      "text": "Eh? Tapi kenapa?"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_008_010_select_04",
+      "flags": 0,
+      "text": "Tapi aku kan nggak pesan..."
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_008_010_talk_06",
+      "flags": 4,
+      "text": "Kopi gratis itu imbalan kecil dariku buat siapa\nsaja yang baik hati menemani Slurpuff."
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_008_010_talk_07",
+      "flags": 0,
+      "text": "Puff puff!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_008_010_select_05",
+      "flags": 0,
+      "text": "Masih ngambek nih?"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_008_010_select_06",
+      "flags": 4,
+      "text": "Sekarang sudah baikan?"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_008_010_talk_08",
+      "flags": 0,
+      "text": "Puh?"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_008_010_talk_09",
+      "flags": 4,
+      "text": "Pasti Slurpuff sudah girang seperti Clamperl!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_008_010_talk_10",
+      "flags": 4,
+      "text": "Aku dapat waktu istirahat, jadi aku jemput\nSlurpuff-ku sekalian!{VAR:0114:012C}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_008_010_talk_11",
+      "flags": 4,
+      "text": "Nah, apakah si marshmallow kecil pemarahku\nsudah merasa baikan sekarang?{VAR:0114:012C}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_008_010_talk_12",
+      "flags": 0,
+      "text": "Puff puff! ♪"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_008_010_talk_13",
+      "flags": 0,
+      "text": "Kelihatannya semangatmu sudah balik! Sudah\nkuduga Soleil Sweets Smorgasbord pasti ampuh!{VAR:0114:012C}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_008_010_talk_14",
+      "flags": 4,
+      "text": "Sebagai tanda terima kasih sudah antar\nSlurpuff, ini ada hadiah Whipped Dream buatmu!{VAR:0114:012C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_008_010_talk_15",
+      "flags": 4,
+      "text": "Oke, ayo balik ke Shutterbug. Pelanggan kita\nsendiri nggak boleh dibiarkan menunggu, kan!{VAR:0114:012C}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_008_010_talk_16",
+      "flags": 0,
+      "text": "Puuuff. ♪"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_008_010_talk_17",
+      "flags": 0,
+      "text": "Sesusah apa pun masalahnya, dalam sekejap\nmereka langsung akrab lagi seperti semula..."
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_008_010_talk_18",
+      "flags": 0,
+      "text": "Ikatan antara Trainer dan Pokémon-nya\nmemang sesuatu yang ajaib, ya?"
+    }
+  ]
+}

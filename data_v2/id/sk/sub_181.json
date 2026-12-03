@@ -1,0 +1,91 @@
+{
+  "category": "sk",
+  "stem": "sub_181",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_181.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_181_001_talk_01",
+      "flags": 0,
+      "text": "Tolooong!{VAR:0114:01D9}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_181_001_talk_02",
+      "flags": 0,
+      "text": "Dua Pokémon Rogue Mega-Evolved bertarung!\nIni... Ini adalah...{VAR:0114:01D9}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_181_001_talk_03",
+      "flags": 0,
+      "text": "ROGUE MEGA SHOWDOWN!{VAR:0114:01D9}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_181_001_talk_04",
+      "flags": 0,
+      "text": "Kita tak bisa membiarkan mereka... Tempat ini\nbisa hancur berkeping-keping dihajar mereka!{VAR:0114:01D9}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_181_001_talk_05",
+      "flags": 0,
+      "text": "Tolong turun tangan dan hentikan Rogue Mega\nShowdown para Mega Crabominable itu!{VAR:0114:01D9}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_181_001_talk_06",
+      "flags": 0,
+      "text": "Untuk menghentikan Rogue Mega Showdown, kamu\nharus membuat keduanya pingsan!{VAR:0114:01D9}"
+    },
+    {
+      "index": 6,
+      "label": "msg_4670cb84057ef40923359b88b7fc9b9c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_181_010_talk_01",
+      "flags": 0,
+      "text": "Menghentikan Rogue Mega Showdown antara dua\nRogue Mega Crabominable... Kamu memang{VAR:BE00}\nistimewa, Nak!{VAR:0114:01D9}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_181_010_talk_02",
+      "flags": 0,
+      "text": "Yang kamu dapat itu batu Crabominite, bukan?\nKeren juga.{VAR:0114:01D9}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_181_010_talk_03",
+      "flags": 0,
+      "text": "Crabominable selalu mengincar posisi puncak dan\nmenghajar apa pun yang terlihat demi itu.{VAR:0114:01D9}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_181_010_talk_04",
+      "flags": 0,
+      "text": "Tabiat itulah yang mungkin meledak menjadi\nRogue Mega Showdown seperti barusan...{VAR:0114:01D9}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_181_010_talk_05",
+      "flags": 4,
+      "text": "Pokoknya, kerja bagus, Nak. Beruntung sekali ada\nTrainer tangguh sepertimu yang lewat!{VAR:0114:01D9}"
+    },
+    {
+      "index": 12,
+      "label": "msg_8a4092d39265418c3391a72647bb9a9c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_181_255_talk_01",
+      "flags": 0,
+      "text": "Kerja bagus, Nak. Beruntung sekali ada Trainer\ntangguh sepertimu yang lewat!{VAR:0114:01D9}"
+    }
+  ]
+}

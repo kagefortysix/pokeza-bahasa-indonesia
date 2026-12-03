@@ -1,0 +1,259 @@
+{
+  "category": "sk",
+  "stem": "sub_126",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_126.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_126_001_talk_01",
+      "flags": 0,
+      "text": "Ada rumor yang beredar di kalangan kurir.{VAR:0114:01A7}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_126_001_talk_02",
+      "flags": 0,
+      "text": "Kamu tahu Dormez Bien Cemetery? Katanya ada\nsatu batu nisan yang gerak sendiri pas malam!{VAR:0114:01A7}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_126_001_talk_03",
+      "flags": 0,
+      "text": "Yang makin aneh, teman-teman kurirku bilang\nitu cuma terjadi kalau syaratnya terpenuhi!{VAR:0114:01A7}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_126_001_talk_04",
+      "flags": 4,
+      "text": "Satu: Harus malam hari.{VAR:0114:01A7}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_126_001_talk_05",
+      "flags": 0,
+      "text": "Dua: Kamu cuma boleh bawa satu Pokémon.{VAR:0114:01A7}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_126_001_talk_06",
+      "flags": 0,
+      "text": "Tiga: Kamu harus masuk ke kuburan lewat\ngerbang utara.{VAR:0114:01A7}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_126_001_talk_07",
+      "flags": 0,
+      "text": "Empat: Kamu harus ucapkan mantra ini dalam\nhati... Sendiri sepi kuburan itu terasa seram.{VAR:0114:01A7}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_126_001_talk_08",
+      "flags": 0,
+      "text": "Bisa tolong cek rumornya benar atau tidak?\nAku terlalu takut buat coba sendiri...{VAR:0114:01A7}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_126_001_talk_09",
+      "flags": 4,
+      "text": "Oke, jadi ulangi lagi—empat syarat ini harus\nterpenuhi biar batu nisannya bergerak.{VAR:BE01}\nSatu: Harus malam hari.{VAR:BE01}\nDua: Kamu cuma boleh bawa satu Pokémon.{VAR:BE01}\nTiga: Kamu harus masuk ke kuburan lewat\ngerbang utara.{VAR:BE01}\nEmpat: Kamu harus ulangi mantra ini...\nSendiri sepi kuburan itu terasa seram.{VAR:0114:01A7}"
+    },
+    {
+      "index": 9,
+      "label": "msg_04654eae1a37ac14f6a0303a015befa2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_126_010_talk_01",
+      "flags": 0,
+      "text": "Bagaimana awal mantranya?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_126_010_select_01",
+      "flags": 0,
+      "text": "Kuburan itu..."
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_126_010_select_02",
+      "flags": 0,
+      "text": "Terasa..."
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_126_010_select_03",
+      "flags": 0,
+      "text": "Sendiri..."
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_126_010_talk_04",
+      "flags": 4,
+      "text": "Setelah itu?"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_126_010_select_04",
+      "flags": 0,
+      "text": "Terasa..."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_126_010_select_05",
+      "flags": 0,
+      "text": "Kuburan itu..."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_126_010_select_06",
+      "flags": 0,
+      "text": "Sepi..."
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_126_010_talk_05",
+      "flags": 0,
+      "text": "Lalu?"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_126_010_select_07",
+      "flags": 0,
+      "text": "Seram..."
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_126_010_select_08",
+      "flags": 0,
+      "text": "Kuburan itu..."
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_126_010_select_09",
+      "flags": 0,
+      "text": "Sendiri..."
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_126_010_talk_06",
+      "flags": 4,
+      "text": "Kemudian?"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_126_010_select_10",
+      "flags": 0,
+      "text": "Seram..."
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_126_010_select_11",
+      "flags": 0,
+      "text": "Terasa..."
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_126_010_select_12",
+      "flags": 0,
+      "text": "Sendiri..."
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_126_010_talk_07",
+      "flags": 4,
+      "text": "Dan terakhir?"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_126_010_select_13",
+      "flags": 0,
+      "text": "...Kuburan!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_126_010_select_14",
+      "flags": 0,
+      "text": "...Sepi!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_126_010_select_15",
+      "flags": 0,
+      "text": "...Seram!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_126_010_talk_02",
+      "flags": 0,
+      "text": "Hmm... Kayaknya bukan begitu."
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_126_010_talk_03",
+      "flags": 0,
+      "text": "Beberapa Pokémon muncul!"
+    },
+    {
+      "index": 32,
+      "label": "msg_37d6d8aefaefd4360872f3aa86b71de3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_126_011_talk_01",
+      "flags": 0,
+      "text": "Serius?! Aku langsung ke sana sekarang!{VAR:0114:01A7}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_126_011_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Makasih sudah menyelidiki rumornya,\n{VAR:0100:0000}!{VAR:0114:01A7}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_126_011_talk_03",
+      "flags": 0,
+      "text": "Jadi gak ada batu nisan bergerak, ya? Cuma\nHoundstone dan beberapa Greavard?{VAR:0114:01A7}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_126_011_talk_04",
+      "flags": 0,
+      "text": "Yah, syukurlah kalau cuma itu ternyata.{VAR:0114:01A7}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_126_011_talk_05",
+      "flags": 0,
+      "text": "...Tunggu.{VAR:BE01}\nDari mana pula datangnya Greavard dan\nHoundstone tadi?{VAR:0114:01A7}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_126_011_talk_06",
+      "flags": 4,
+      "text": "Apalagi dikepung Greavard dan Houndstone\nsendiri di kuburan sepi pada malam hari...{VAR:0114:01A7}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_126_011_talk_07",
+      "flags": 0,
+      "text": "kedengarannya terasa seram!{VAR:0114:01A7}"
+    },
+    {
+      "index": 40,
+      "label": "msg_14ac043ee9c6e37a4cfb4fe0c897c151",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_126_255_talk_01",
+      "flags": 0,
+      "text": "Jadi kamu dikepung Greavard dan Houndstone\ndi kuburan saat malam hari...{VAR:BE00}\nKedengarannya terasa seram!{VAR:0114:01A7}"
+    }
+  ]
+}

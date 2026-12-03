@@ -1,0 +1,6421 @@
+{
+  "category": "sk",
+  "stem": "donut_flavor",
+  "rel_dat_path": "ik_message/dat/English/sk/donut_flavor.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_d41d8cd98f00b204e9800998ecf8427e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "donut_kurabo_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 2,
+      "label": "donut_kurabo_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 3,
+      "label": "donut_kurabo_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 4,
+      "label": "donut_kurabo_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 5,
+      "label": "donut_kurabo_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 6,
+      "label": "donut_kurabo_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 7,
+      "label": "donut_kago_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 8,
+      "label": "donut_kago_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 9,
+      "label": "donut_kago_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 10,
+      "label": "donut_kago_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 11,
+      "label": "donut_kago_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 12,
+      "label": "donut_kago_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 13,
+      "label": "donut_momon_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 14,
+      "label": "donut_momon_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 15,
+      "label": "donut_momon_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 16,
+      "label": "donut_momon_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 17,
+      "label": "donut_momon_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 18,
+      "label": "donut_momon_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 19,
+      "label": "donut_chigo_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 20,
+      "label": "donut_chigo_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 21,
+      "label": "donut_chigo_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 22,
+      "label": "donut_chigo_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 23,
+      "label": "donut_chigo_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 24,
+      "label": "donut_chigo_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 25,
+      "label": "donut_nanashi_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 26,
+      "label": "donut_nanashi_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 27,
+      "label": "donut_nanashi_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 28,
+      "label": "donut_nanashi_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 29,
+      "label": "donut_nanashi_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 30,
+      "label": "donut_nanashi_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 31,
+      "label": "donut_oren_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 32,
+      "label": "donut_oren_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 33,
+      "label": "donut_oren_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 34,
+      "label": "donut_oren_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 35,
+      "label": "donut_oren_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 36,
+      "label": "donut_oren_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 37,
+      "label": "donut_ki_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 38,
+      "label": "donut_ki_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 39,
+      "label": "donut_ki_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 40,
+      "label": "donut_ki_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 41,
+      "label": "donut_ki_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 42,
+      "label": "donut_ki_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 43,
+      "label": "donut_ramu_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 44,
+      "label": "donut_ramu_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 45,
+      "label": "donut_ramu_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 46,
+      "label": "donut_ramu_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 47,
+      "label": "donut_ramu_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 48,
+      "label": "donut_ramu_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 49,
+      "label": "donut_obon_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 50,
+      "label": "donut_obon_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 51,
+      "label": "donut_obon_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 52,
+      "label": "donut_obon_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 53,
+      "label": "donut_obon_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 54,
+      "label": "donut_obon_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 55,
+      "label": "donut_zaroku_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 56,
+      "label": "donut_zaroku_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 57,
+      "label": "donut_zaroku_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 58,
+      "label": "donut_zaroku_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 59,
+      "label": "donut_zaroku_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 60,
+      "label": "donut_zaroku_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 61,
+      "label": "donut_nekobu_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 62,
+      "label": "donut_nekobu_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 63,
+      "label": "donut_nekobu_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 64,
+      "label": "donut_nekobu_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 65,
+      "label": "donut_nekobu_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 66,
+      "label": "donut_nekobu_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 67,
+      "label": "donut_taporu_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 68,
+      "label": "donut_taporu_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 69,
+      "label": "donut_taporu_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 70,
+      "label": "donut_taporu_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 71,
+      "label": "donut_taporu_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 72,
+      "label": "donut_taporu_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 73,
+      "label": "donut_rome_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 74,
+      "label": "donut_rome_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 75,
+      "label": "donut_rome_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 76,
+      "label": "donut_rome_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 77,
+      "label": "donut_rome_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 78,
+      "label": "donut_rome_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 79,
+      "label": "donut_ubu_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 80,
+      "label": "donut_ubu_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 81,
+      "label": "donut_ubu_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 82,
+      "label": "donut_ubu_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 83,
+      "label": "donut_ubu_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 84,
+      "label": "donut_ubu_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 85,
+      "label": "donut_matoma_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 86,
+      "label": "donut_matoma_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 87,
+      "label": "donut_matoma_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 88,
+      "label": "donut_matoma_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 89,
+      "label": "donut_matoma_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 90,
+      "label": "donut_matoma_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 91,
+      "label": "donut_okka_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 92,
+      "label": "donut_okka_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 93,
+      "label": "donut_okka_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 94,
+      "label": "donut_okka_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 95,
+      "label": "donut_okka_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 96,
+      "label": "donut_okka_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 97,
+      "label": "donut_itoke_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 98,
+      "label": "donut_itoke_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 99,
+      "label": "donut_itoke_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 100,
+      "label": "donut_itoke_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 101,
+      "label": "donut_itoke_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 102,
+      "label": "donut_itoke_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 103,
+      "label": "donut_sokuno_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 104,
+      "label": "donut_sokuno_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 105,
+      "label": "donut_sokuno_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 106,
+      "label": "donut_sokuno_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 107,
+      "label": "donut_sokuno_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 108,
+      "label": "donut_sokuno_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 109,
+      "label": "donut_rindo_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 110,
+      "label": "donut_rindo_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 111,
+      "label": "donut_rindo_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 112,
+      "label": "donut_rindo_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 113,
+      "label": "donut_rindo_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 114,
+      "label": "donut_rindo_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 115,
+      "label": "donut_yatye_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 116,
+      "label": "donut_yatye_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 117,
+      "label": "donut_yatye_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 118,
+      "label": "donut_yatye_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 119,
+      "label": "donut_yatye_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 120,
+      "label": "donut_yatye_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 121,
+      "label": "donut_yopu_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 122,
+      "label": "donut_yopu_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 123,
+      "label": "donut_yopu_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 124,
+      "label": "donut_yopu_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 125,
+      "label": "donut_yopu_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 126,
+      "label": "donut_yopu_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 127,
+      "label": "donut_pia_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 128,
+      "label": "donut_pia_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 129,
+      "label": "donut_pia_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 130,
+      "label": "donut_pia_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 131,
+      "label": "donut_pia_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 132,
+      "label": "donut_pia_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 133,
+      "label": "donut_syuka_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 134,
+      "label": "donut_syuka_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 135,
+      "label": "donut_syuka_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 136,
+      "label": "donut_syuka_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 137,
+      "label": "donut_syuka_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 138,
+      "label": "donut_syuka_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 139,
+      "label": "donut_bakou_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 140,
+      "label": "donut_bakou_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 141,
+      "label": "donut_bakou_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 142,
+      "label": "donut_bakou_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 143,
+      "label": "donut_bakou_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 144,
+      "label": "donut_bakou_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 145,
+      "label": "donut_utan_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 146,
+      "label": "donut_utan_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 147,
+      "label": "donut_utan_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 148,
+      "label": "donut_utan_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 149,
+      "label": "donut_utan_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 150,
+      "label": "donut_utan_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 151,
+      "label": "donut_tanga_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 152,
+      "label": "donut_tanga_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 153,
+      "label": "donut_tanga_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 154,
+      "label": "donut_tanga_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 155,
+      "label": "donut_tanga_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 156,
+      "label": "donut_tanga_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 157,
+      "label": "donut_yorogi_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 158,
+      "label": "donut_yorogi_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 159,
+      "label": "donut_yorogi_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 160,
+      "label": "donut_yorogi_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 161,
+      "label": "donut_yorogi_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 162,
+      "label": "donut_yorogi_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 163,
+      "label": "donut_kashibu_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 164,
+      "label": "donut_kashibu_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 165,
+      "label": "donut_kashibu_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 166,
+      "label": "donut_kashibu_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 167,
+      "label": "donut_kashibu_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 168,
+      "label": "donut_kashibu_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 169,
+      "label": "donut_haban_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 170,
+      "label": "donut_haban_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 171,
+      "label": "donut_haban_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 172,
+      "label": "donut_haban_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 173,
+      "label": "donut_haban_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 174,
+      "label": "donut_haban_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 175,
+      "label": "donut_namo_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 176,
+      "label": "donut_namo_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 177,
+      "label": "donut_namo_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 178,
+      "label": "donut_namo_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 179,
+      "label": "donut_namo_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 180,
+      "label": "donut_namo_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 181,
+      "label": "donut_ririba_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 182,
+      "label": "donut_ririba_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 183,
+      "label": "donut_ririba_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 184,
+      "label": "donut_ririba_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 185,
+      "label": "donut_ririba_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 186,
+      "label": "donut_ririba_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 187,
+      "label": "donut_hozu_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 188,
+      "label": "donut_hozu_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 189,
+      "label": "donut_hozu_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 190,
+      "label": "donut_hozu_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 191,
+      "label": "donut_hozu_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 192,
+      "label": "donut_hozu_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 193,
+      "label": "donut_rozeru_sweet_info",
+      "flags": 4,
+      "text": "Donat dengan meringue super manis yang\nmelimpah dan parutan {VAR:1000}{VAR:0109:0000} di atasnya."
+    },
+    {
+      "index": 194,
+      "label": "donut_rozeru_spicy_info",
+      "flags": 4,
+      "text": "Donat dengan kari autentik berbahan\n{VAR:1000}{VAR:0109:0000} goreng. Bumbunya nendang banget!"
+    },
+    {
+      "index": 195,
+      "label": "donut_rozeru_sour_info",
+      "flags": 4,
+      "text": "Donat yang asam segar, diberi topping selai\nrebusan {VAR:1000}{VAR:0109:0000} yang menggoda."
+    },
+    {
+      "index": 196,
+      "label": "donut_rozeru_bitter_info",
+      "flags": 4,
+      "text": "Donat bertopping cokelat pahit-manis yang\ndipadukan langsung dengan {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 197,
+      "label": "donut_rozeru_fresh_info",
+      "flags": 4,
+      "text": "Donat lembut dengan krim segar yang\ndiberi perasa sari {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 198,
+      "label": "donut_rozeru_mix_info",
+      "flags": 4,
+      "text": "Donat dengan rasa tak terlukiskan berkat\nberagam bahan, termasuk {VAR:1000}{VAR:0109:0000}."
+    },
+    {
+      "index": 199,
+      "label": "donut_uni491_info",
+      "flags": 4,
+      "text": "Donat sehitam malam dari sesendok\nÉpice Noire. Cita rasanya begitu mendalam."
+    },
+    {
+      "index": 200,
+      "label": "donut_uni383_info",
+      "flags": 4,
+      "text": "Donat glasir berbalut sirup merah delima\nyang melimpah dan mengilap."
+    },
+    {
+      "index": 201,
+      "label": "donut_uni382_info",
+      "flags": 4,
+      "text": "Donat glasir berbalut sirup biru safir\nyang melimpah dan mengilap."
+    },
+    {
+      "index": 202,
+      "label": "donut_uni384_info",
+      "flags": 4,
+      "text": "Donat glasir berbentuk segitiga khas yang\ndiolah cermat dan digoreng minyak terbaik."
+    },
+    {
+      "index": 203,
+      "label": "donut_uni807_info",
+      "flags": 4,
+      "text": "Donat mengejutkan dengan campuran permen\nmeletus, meledak seru di setiap gigitan!"
+    },
+    {
+      "index": 204,
+      "label": "msg_e4a25d8edf7d30d632419c1d30049da0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CC}"
+    },
+    {
+      "index": 205,
+      "label": "flavor_name_sweet_01_lv1",
+      "flags": 4,
+      "text": "Alpha Power (Lv. 1)"
+    },
+    {
+      "index": 206,
+      "label": "flavor_name_sweet_01_lv2",
+      "flags": 4,
+      "text": "Alpha Power (Lv. 2)"
+    },
+    {
+      "index": 207,
+      "label": "flavor_name_sweet_01_lv3",
+      "flags": 4,
+      "text": "Alpha Power (Lv. 3)"
+    },
+    {
+      "index": 208,
+      "label": "msg_45c28218fb385eb1e18ca26b6eef58e4",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D0}"
+    },
+    {
+      "index": 209,
+      "label": "msg_d658d8cc244e886d888e14e84b444ffe",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D1}"
+    },
+    {
+      "index": 210,
+      "label": "msg_af0fd4d8bff574e969fdbf82c57adb7e",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D2}"
+    },
+    {
+      "index": 211,
+      "label": "flavor_name_sweet_03_lv1",
+      "flags": 0,
+      "text": "Sparkling Power: Normal (Lv. 1)"
+    },
+    {
+      "index": 212,
+      "label": "flavor_name_sweet_03_lv2",
+      "flags": 0,
+      "text": "Sparkling Power: Normal (Lv. 2)"
+    },
+    {
+      "index": 213,
+      "label": "flavor_name_sweet_03_lv3",
+      "flags": 0,
+      "text": "Sparkling Power: Normal (Lv. 3)"
+    },
+    {
+      "index": 214,
+      "label": "flavor_name_sweet_04_lv1",
+      "flags": 0,
+      "text": "Sparkling Power: Fire (Lv. 1)"
+    },
+    {
+      "index": 215,
+      "label": "flavor_name_sweet_04_lv2",
+      "flags": 0,
+      "text": "Sparkling Power: Fire (Lv. 2)"
+    },
+    {
+      "index": 216,
+      "label": "flavor_name_sweet_04_lv3",
+      "flags": 0,
+      "text": "Sparkling Power: Fire (Lv. 3)"
+    },
+    {
+      "index": 217,
+      "label": "flavor_name_sweet_05_lv1",
+      "flags": 0,
+      "text": "Sparkling Power: Water (Lv. 1)"
+    },
+    {
+      "index": 218,
+      "label": "flavor_name_sweet_05_lv2",
+      "flags": 0,
+      "text": "Sparkling Power: Water (Lv. 2)"
+    },
+    {
+      "index": 219,
+      "label": "flavor_name_sweet_05_lv3",
+      "flags": 0,
+      "text": "Sparkling Power: Water (Lv. 3)"
+    },
+    {
+      "index": 220,
+      "label": "flavor_name_sweet_06_lv1",
+      "flags": 0,
+      "text": "Sparkling Power: Electric (Lv. 1)"
+    },
+    {
+      "index": 221,
+      "label": "flavor_name_sweet_06_lv2",
+      "flags": 0,
+      "text": "Sparkling Power: Electric (Lv. 2)"
+    },
+    {
+      "index": 222,
+      "label": "flavor_name_sweet_06_lv3",
+      "flags": 0,
+      "text": "Sparkling Power: Electric (Lv. 3)"
+    },
+    {
+      "index": 223,
+      "label": "flavor_name_sweet_07_lv1",
+      "flags": 0,
+      "text": "Sparkling Power: Grass (Lv. 1)"
+    },
+    {
+      "index": 224,
+      "label": "flavor_name_sweet_07_lv2",
+      "flags": 0,
+      "text": "Sparkling Power: Grass (Lv. 2)"
+    },
+    {
+      "index": 225,
+      "label": "flavor_name_sweet_07_lv3",
+      "flags": 0,
+      "text": "Sparkling Power: Grass (Lv. 3)"
+    },
+    {
+      "index": 226,
+      "label": "flavor_name_sweet_08_lv1",
+      "flags": 0,
+      "text": "Sparkling Power: Ice (Lv. 1)"
+    },
+    {
+      "index": 227,
+      "label": "flavor_name_sweet_08_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Ice (Lv. 2)"
+    },
+    {
+      "index": 228,
+      "label": "flavor_name_sweet_08_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Ice (Lv. 3)"
+    },
+    {
+      "index": 229,
+      "label": "flavor_name_sweet_09_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Fighting (Lv. 1)"
+    },
+    {
+      "index": 230,
+      "label": "flavor_name_sweet_09_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Fighting (Lv. 2)"
+    },
+    {
+      "index": 231,
+      "label": "flavor_name_sweet_09_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Fighting (Lv. 3)"
+    },
+    {
+      "index": 232,
+      "label": "flavor_name_sweet_10_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Poison (Lv. 1)"
+    },
+    {
+      "index": 233,
+      "label": "flavor_name_sweet_10_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Poison (Lv. 2)"
+    },
+    {
+      "index": 234,
+      "label": "flavor_name_sweet_10_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Poison (Lv. 3)"
+    },
+    {
+      "index": 235,
+      "label": "flavor_name_sweet_11_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Ground (Lv. 1)"
+    },
+    {
+      "index": 236,
+      "label": "flavor_name_sweet_11_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Ground (Lv. 2)"
+    },
+    {
+      "index": 237,
+      "label": "flavor_name_sweet_11_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Ground (Lv. 3)"
+    },
+    {
+      "index": 238,
+      "label": "flavor_name_sweet_12_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Flying (Lv. 1)"
+    },
+    {
+      "index": 239,
+      "label": "flavor_name_sweet_12_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Flying (Lv. 2)"
+    },
+    {
+      "index": 240,
+      "label": "flavor_name_sweet_12_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Flying (Lv. 3)"
+    },
+    {
+      "index": 241,
+      "label": "flavor_name_sweet_13_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Psychic (Lv. 1)"
+    },
+    {
+      "index": 242,
+      "label": "flavor_name_sweet_13_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Psychic (Lv. 2)"
+    },
+    {
+      "index": 243,
+      "label": "flavor_name_sweet_13_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Psychic (Lv. 3)"
+    },
+    {
+      "index": 244,
+      "label": "flavor_name_sweet_14_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Bug (Lv. 1)"
+    },
+    {
+      "index": 245,
+      "label": "flavor_name_sweet_14_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Bug (Lv. 2)"
+    },
+    {
+      "index": 246,
+      "label": "flavor_name_sweet_14_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Bug (Lv. 3)"
+    },
+    {
+      "index": 247,
+      "label": "flavor_name_sweet_15_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Rock (Lv. 1)"
+    },
+    {
+      "index": 248,
+      "label": "flavor_name_sweet_15_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Rock (Lv. 2)"
+    },
+    {
+      "index": 249,
+      "label": "flavor_name_sweet_15_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Rock (Lv. 3)"
+    },
+    {
+      "index": 250,
+      "label": "flavor_name_sweet_16_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Ghost (Lv. 1)"
+    },
+    {
+      "index": 251,
+      "label": "flavor_name_sweet_16_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Ghost (Lv. 2)"
+    },
+    {
+      "index": 252,
+      "label": "flavor_name_sweet_16_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Ghost (Lv. 3)"
+    },
+    {
+      "index": 253,
+      "label": "flavor_name_sweet_17_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Dragon (Lv. 1)"
+    },
+    {
+      "index": 254,
+      "label": "flavor_name_sweet_17_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Dragon (Lv. 2)"
+    },
+    {
+      "index": 255,
+      "label": "flavor_name_sweet_17_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Dragon (Lv. 3)"
+    },
+    {
+      "index": 256,
+      "label": "flavor_name_sweet_18_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Dark (Lv. 1)"
+    },
+    {
+      "index": 257,
+      "label": "flavor_name_sweet_18_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Dark (Lv. 2)"
+    },
+    {
+      "index": 258,
+      "label": "flavor_name_sweet_18_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Dark (Lv. 3)"
+    },
+    {
+      "index": 259,
+      "label": "flavor_name_sweet_19_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Steel (Lv. 1)"
+    },
+    {
+      "index": 260,
+      "label": "flavor_name_sweet_19_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Steel (Lv. 2)"
+    },
+    {
+      "index": 261,
+      "label": "flavor_name_sweet_19_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Steel (Lv. 3)"
+    },
+    {
+      "index": 262,
+      "label": "flavor_name_sweet_20_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Fairy (Lv. 1)"
+    },
+    {
+      "index": 263,
+      "label": "flavor_name_sweet_20_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Fairy (Lv. 2)"
+    },
+    {
+      "index": 264,
+      "label": "flavor_name_sweet_20_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Fairy (Lv. 3)"
+    },
+    {
+      "index": 265,
+      "label": "flavor_name_sweet_21_lv1",
+      "flags": 0,
+      "text": "Daya Berkilau: Semua Tipe (Lv. 1)"
+    },
+    {
+      "index": 266,
+      "label": "flavor_name_sweet_21_lv2",
+      "flags": 0,
+      "text": "Daya Berkilau: Semua Tipe (Lv. 2)"
+    },
+    {
+      "index": 267,
+      "label": "flavor_name_sweet_21_lv3",
+      "flags": 0,
+      "text": "Daya Berkilau: Semua Tipe (Lv. 3)"
+    },
+    {
+      "index": 268,
+      "label": "flavor_name_spicy_01_lv1",
+      "flags": 4,
+      "text": "Daya Attack (Lv. 1)"
+    },
+    {
+      "index": 269,
+      "label": "flavor_name_spicy_01_lv2",
+      "flags": 4,
+      "text": "Daya Attack (Lv. 2)"
+    },
+    {
+      "index": 270,
+      "label": "flavor_name_spicy_01_lv3",
+      "flags": 4,
+      "text": "Daya Attack (Lv. 3)"
+    },
+    {
+      "index": 271,
+      "label": "flavor_name_spicy_02_lv1",
+      "flags": 0,
+      "text": "Daya Sp. Atk (Lv. 1)"
+    },
+    {
+      "index": 272,
+      "label": "flavor_name_spicy_02_lv2",
+      "flags": 0,
+      "text": "Daya Sp. Atk (Lv. 2)"
+    },
+    {
+      "index": 273,
+      "label": "flavor_name_spicy_02_lv3",
+      "flags": 0,
+      "text": "Daya Sp. Atk (Lv. 3)"
+    },
+    {
+      "index": 274,
+      "label": "flavor_name_spicy_03_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Normal (Lv. 1)"
+    },
+    {
+      "index": 275,
+      "label": "flavor_name_spicy_03_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Normal (Lv. 2)"
+    },
+    {
+      "index": 276,
+      "label": "flavor_name_spicy_03_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Normal (Lv. 3)"
+    },
+    {
+      "index": 277,
+      "label": "flavor_name_spicy_04_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Fire (Lv. 1)"
+    },
+    {
+      "index": 278,
+      "label": "flavor_name_spicy_04_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Fire (Lv. 2)"
+    },
+    {
+      "index": 279,
+      "label": "flavor_name_spicy_04_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Fire (Lv. 3)"
+    },
+    {
+      "index": 280,
+      "label": "flavor_name_spicy_05_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Water (Lv. 1)"
+    },
+    {
+      "index": 281,
+      "label": "flavor_name_spicy_05_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Water (Lv. 2)"
+    },
+    {
+      "index": 282,
+      "label": "flavor_name_spicy_05_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Water (Lv. 3)"
+    },
+    {
+      "index": 283,
+      "label": "flavor_name_spicy_06_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Electric (Lv. 1)"
+    },
+    {
+      "index": 284,
+      "label": "flavor_name_spicy_06_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Electric (Lv. 2)"
+    },
+    {
+      "index": 285,
+      "label": "flavor_name_spicy_06_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Electric (Lv. 3)"
+    },
+    {
+      "index": 286,
+      "label": "flavor_name_spicy_07_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Grass (Lv. 1)"
+    },
+    {
+      "index": 287,
+      "label": "flavor_name_spicy_07_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Grass (Lv. 2)"
+    },
+    {
+      "index": 288,
+      "label": "flavor_name_spicy_07_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Grass (Lv. 3)"
+    },
+    {
+      "index": 289,
+      "label": "flavor_name_spicy_08_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Ice (Lv. 1)"
+    },
+    {
+      "index": 290,
+      "label": "flavor_name_spicy_08_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Ice (Lv. 2)"
+    },
+    {
+      "index": 291,
+      "label": "flavor_name_spicy_08_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Ice (Lv. 3)"
+    },
+    {
+      "index": 292,
+      "label": "flavor_name_spicy_09_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Fighting (Lv. 1)"
+    },
+    {
+      "index": 293,
+      "label": "flavor_name_spicy_09_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Fighting (Lv. 2)"
+    },
+    {
+      "index": 294,
+      "label": "flavor_name_spicy_09_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Fighting (Lv. 3)"
+    },
+    {
+      "index": 295,
+      "label": "flavor_name_spicy_10_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Poison (Lv. 1)"
+    },
+    {
+      "index": 296,
+      "label": "flavor_name_spicy_10_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Poison (Lv. 2)"
+    },
+    {
+      "index": 297,
+      "label": "flavor_name_spicy_10_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Poison (Lv. 3)"
+    },
+    {
+      "index": 298,
+      "label": "flavor_name_spicy_11_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Ground (Lv. 1)"
+    },
+    {
+      "index": 299,
+      "label": "flavor_name_spicy_11_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Ground (Lv. 2)"
+    },
+    {
+      "index": 300,
+      "label": "flavor_name_spicy_11_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Ground (Lv. 3)"
+    },
+    {
+      "index": 301,
+      "label": "flavor_name_spicy_12_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Flying (Lv. 1)"
+    },
+    {
+      "index": 302,
+      "label": "flavor_name_spicy_12_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Flying (Lv. 2)"
+    },
+    {
+      "index": 303,
+      "label": "flavor_name_spicy_12_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Flying (Lv. 3)"
+    },
+    {
+      "index": 304,
+      "label": "flavor_name_spicy_13_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Psychic (Lv. 1)"
+    },
+    {
+      "index": 305,
+      "label": "flavor_name_spicy_13_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Psychic (Lv. 2)"
+    },
+    {
+      "index": 306,
+      "label": "flavor_name_spicy_13_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Psychic (Lv. 3)"
+    },
+    {
+      "index": 307,
+      "label": "flavor_name_spicy_14_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Bug (Lv. 1)"
+    },
+    {
+      "index": 308,
+      "label": "flavor_name_spicy_14_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Bug (Lv. 2)"
+    },
+    {
+      "index": 309,
+      "label": "flavor_name_spicy_14_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Bug (Lv. 3)"
+    },
+    {
+      "index": 310,
+      "label": "flavor_name_spicy_15_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Rock (Lv. 1)"
+    },
+    {
+      "index": 311,
+      "label": "flavor_name_spicy_15_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Rock (Lv. 2)"
+    },
+    {
+      "index": 312,
+      "label": "flavor_name_spicy_15_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Rock (Lv. 3)"
+    },
+    {
+      "index": 313,
+      "label": "flavor_name_spicy_16_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Ghost (Lv. 1)"
+    },
+    {
+      "index": 314,
+      "label": "flavor_name_spicy_16_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Ghost (Lv. 2)"
+    },
+    {
+      "index": 315,
+      "label": "flavor_name_spicy_16_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Ghost (Lv. 3)"
+    },
+    {
+      "index": 316,
+      "label": "flavor_name_spicy_17_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Dragon (Lv. 1)"
+    },
+    {
+      "index": 317,
+      "label": "flavor_name_spicy_17_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Dragon (Lv. 2)"
+    },
+    {
+      "index": 318,
+      "label": "flavor_name_spicy_17_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Dragon (Lv. 3)"
+    },
+    {
+      "index": 319,
+      "label": "flavor_name_spicy_18_lv1",
+      "flags": 0,
+      "text": "Daya Jurus: Dark (Lv. 1)"
+    },
+    {
+      "index": 320,
+      "label": "flavor_name_spicy_18_lv2",
+      "flags": 0,
+      "text": "Daya Jurus: Dark (Lv. 2)"
+    },
+    {
+      "index": 321,
+      "label": "flavor_name_spicy_18_lv3",
+      "flags": 0,
+      "text": "Daya Jurus: Dark (Lv. 3)"
+    },
+    {
+      "index": 322,
+      "label": "flavor_name_spicy_19_lv1",
+      "flags": 0,
+      "text": "Kekuatan Move: Steel (Lv. 1)"
+    },
+    {
+      "index": 323,
+      "label": "flavor_name_spicy_19_lv2",
+      "flags": 0,
+      "text": "Kekuatan Move: Steel (Lv. 2)"
+    },
+    {
+      "index": 324,
+      "label": "flavor_name_spicy_19_lv3",
+      "flags": 0,
+      "text": "Kekuatan Move: Steel (Lv. 3)"
+    },
+    {
+      "index": 325,
+      "label": "flavor_name_spicy_20_lv1",
+      "flags": 0,
+      "text": "Kekuatan Move: Fairy (Lv. 1)"
+    },
+    {
+      "index": 326,
+      "label": "flavor_name_spicy_20_lv2",
+      "flags": 0,
+      "text": "Kekuatan Move: Fairy (Lv. 2)"
+    },
+    {
+      "index": 327,
+      "label": "flavor_name_spicy_20_lv3",
+      "flags": 0,
+      "text": "Kekuatan Move: Fairy (Lv. 3)"
+    },
+    {
+      "index": 328,
+      "label": "flavor_name_spicy_21_lv1",
+      "flags": 0,
+      "text": "Kekuatan Speed (Lv. 1)"
+    },
+    {
+      "index": 329,
+      "label": "flavor_name_spicy_21_lv2",
+      "flags": 0,
+      "text": "Kekuatan Speed (Lv. 2)"
+    },
+    {
+      "index": 330,
+      "label": "flavor_name_spicy_21_lv3",
+      "flags": 0,
+      "text": "Kekuatan Speed (Lv. 3)"
+    },
+    {
+      "index": 331,
+      "label": "flavor_name_sour_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan Panen Besar (Lv. 1)"
+    },
+    {
+      "index": 332,
+      "label": "flavor_name_sour_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan Panen Besar (Lv. 2)"
+    },
+    {
+      "index": 333,
+      "label": "flavor_name_sour_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan Panen Besar (Lv. 3)"
+    },
+    {
+      "index": 334,
+      "label": "flavor_name_sour_02_lv1",
+      "flags": 4,
+      "text": "Kekuatan Item: Berry (Lv. 1)"
+    },
+    {
+      "index": 335,
+      "label": "flavor_name_sour_02_lv2",
+      "flags": 4,
+      "text": "Kekuatan Item: Berry (Lv. 2)"
+    },
+    {
+      "index": 336,
+      "label": "flavor_name_sour_02_lv3",
+      "flags": 4,
+      "text": "Kekuatan Item: Berry (Lv. 3)"
+    },
+    {
+      "index": 337,
+      "label": "flavor_name_sour_03_lv1",
+      "flags": 4,
+      "text": "Kekuatan Item: Permen (Lv. 1)"
+    },
+    {
+      "index": 338,
+      "label": "flavor_name_sour_03_lv2",
+      "flags": 4,
+      "text": "Kekuatan Item: Permen (Lv. 2)"
+    },
+    {
+      "index": 339,
+      "label": "flavor_name_sour_03_lv3",
+      "flags": 4,
+      "text": "Kekuatan Item: Permen (Lv. 3)"
+    },
+    {
+      "index": 340,
+      "label": "flavor_name_sour_04_lv1",
+      "flags": 4,
+      "text": "Kekuatan Item: Harta Karun (Lv. 1)"
+    },
+    {
+      "index": 341,
+      "label": "flavor_name_sour_04_lv2",
+      "flags": 4,
+      "text": "Kekuatan Item: Harta Karun (Lv. 2)"
+    },
+    {
+      "index": 342,
+      "label": "flavor_name_sour_04_lv3",
+      "flags": 4,
+      "text": "Kekuatan Item: Harta Karun (Lv. 3)"
+    },
+    {
+      "index": 343,
+      "label": "flavor_name_sour_05_lv1",
+      "flags": 4,
+      "text": "Kekuatan Item: Poké Ball (Lv. 1)"
+    },
+    {
+      "index": 344,
+      "label": "flavor_name_sour_05_lv2",
+      "flags": 4,
+      "text": "Kekuatan Item: Poké Ball (Lv. 2)"
+    },
+    {
+      "index": 345,
+      "label": "flavor_name_sour_05_lv3",
+      "flags": 4,
+      "text": "Kekuatan Item: Poké Ball (Lv. 3)"
+    },
+    {
+      "index": 346,
+      "label": "flavor_name_sour_06_lv1",
+      "flags": 4,
+      "text": "Kekuatan Item: Spesial (Lv. 1)"
+    },
+    {
+      "index": 347,
+      "label": "flavor_name_sour_06_lv2",
+      "flags": 4,
+      "text": "Kekuatan Item: Spesial (Lv. 2)"
+    },
+    {
+      "index": 348,
+      "label": "flavor_name_sour_06_lv3",
+      "flags": 4,
+      "text": "Kekuatan Item: Spesial (Lv. 3)"
+    },
+    {
+      "index": 349,
+      "label": "flavor_name_sour_07_lv1",
+      "flags": 4,
+      "text": "Kekuatan Item: Koin (Lv. 1)"
+    },
+    {
+      "index": 350,
+      "label": "flavor_name_sour_07_lv2",
+      "flags": 4,
+      "text": "Kekuatan Item: Koin (Lv. 2)"
+    },
+    {
+      "index": 351,
+      "label": "flavor_name_sour_07_lv3",
+      "flags": 4,
+      "text": "Kekuatan Item: Koin (Lv. 3)"
+    },
+    {
+      "index": 352,
+      "label": "flavor_name_sour_08_lv1",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 353,
+      "label": "flavor_name_sour_08_lv2",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 354,
+      "label": "flavor_name_sour_08_lv3",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 355,
+      "label": "flavor_name_sour_09_lv1",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 356,
+      "label": "flavor_name_sour_09_lv2",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 357,
+      "label": "flavor_name_sour_09_lv3",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 358,
+      "label": "flavor_name_sour_10_lv1",
+      "flags": 0,
+      "text": "Pengisian Mega Power (Lv. 1)"
+    },
+    {
+      "index": 359,
+      "label": "flavor_name_sour_10_lv2",
+      "flags": 0,
+      "text": "Pengisian Mega Power (Lv. 2)"
+    },
+    {
+      "index": 360,
+      "label": "flavor_name_sour_10_lv3",
+      "flags": 0,
+      "text": "Pengisian Mega Power (Lv. 3)"
+    },
+    {
+      "index": 361,
+      "label": "flavor_name_sour_11_lv1",
+      "flags": 0,
+      "text": "Penghematan Mega Power (Lv. 1)"
+    },
+    {
+      "index": 362,
+      "label": "flavor_name_sour_11_lv2",
+      "flags": 0,
+      "text": "Penghematan Mega Power (Lv. 2)"
+    },
+    {
+      "index": 363,
+      "label": "flavor_name_sour_11_lv3",
+      "flags": 0,
+      "text": "Penghematan Mega Power (Lv. 3)"
+    },
+    {
+      "index": 364,
+      "label": "flavor_name_bitter_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan Defense (Lv. 1)"
+    },
+    {
+      "index": 365,
+      "label": "flavor_name_bitter_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan Defense (Lv. 2)"
+    },
+    {
+      "index": 366,
+      "label": "flavor_name_bitter_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan Defense (Lv. 3)"
+    },
+    {
+      "index": 367,
+      "label": "flavor_name_bitter_02_lv1",
+      "flags": 0,
+      "text": "Kekuatan Sp. Def (Lv. 1)"
+    },
+    {
+      "index": 368,
+      "label": "flavor_name_bitter_02_lv2",
+      "flags": 0,
+      "text": "Kekuatan Sp. Def (Lv. 2)"
+    },
+    {
+      "index": 369,
+      "label": "flavor_name_bitter_02_lv3",
+      "flags": 0,
+      "text": "Kekuatan Sp. Def (Lv. 3)"
+    },
+    {
+      "index": 370,
+      "label": "flavor_name_bitter_03_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Normal (Lv. 1)"
+    },
+    {
+      "index": 371,
+      "label": "flavor_name_bitter_03_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Normal (Lv. 2)"
+    },
+    {
+      "index": 372,
+      "label": "flavor_name_bitter_03_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Normal (Lv. 3)"
+    },
+    {
+      "index": 373,
+      "label": "flavor_name_bitter_04_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fire (Lv. 1)"
+    },
+    {
+      "index": 374,
+      "label": "flavor_name_bitter_04_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fire (Lv. 2)"
+    },
+    {
+      "index": 375,
+      "label": "flavor_name_bitter_04_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fire (Lv. 3)"
+    },
+    {
+      "index": 376,
+      "label": "flavor_name_bitter_05_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Water (Lv. 1)"
+    },
+    {
+      "index": 377,
+      "label": "flavor_name_bitter_05_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Water (Lv. 2)"
+    },
+    {
+      "index": 378,
+      "label": "flavor_name_bitter_05_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Water (Lv. 3)"
+    },
+    {
+      "index": 379,
+      "label": "flavor_name_bitter_06_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Electric (Lv. 1)"
+    },
+    {
+      "index": 380,
+      "label": "flavor_name_bitter_06_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Electric (Lv. 2)"
+    },
+    {
+      "index": 381,
+      "label": "flavor_name_bitter_06_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Electric (Lv. 3)"
+    },
+    {
+      "index": 382,
+      "label": "flavor_name_bitter_07_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Grass (Lv. 1)"
+    },
+    {
+      "index": 383,
+      "label": "flavor_name_bitter_07_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Grass (Lv. 2)"
+    },
+    {
+      "index": 384,
+      "label": "flavor_name_bitter_07_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Grass (Lv. 3)"
+    },
+    {
+      "index": 385,
+      "label": "flavor_name_bitter_08_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ice (Lv. 1)"
+    },
+    {
+      "index": 386,
+      "label": "flavor_name_bitter_08_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ice (Lv. 2)"
+    },
+    {
+      "index": 387,
+      "label": "flavor_name_bitter_08_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ice (Lv. 3)"
+    },
+    {
+      "index": 388,
+      "label": "flavor_name_bitter_09_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fighting (Lv. 1)"
+    },
+    {
+      "index": 389,
+      "label": "flavor_name_bitter_09_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fighting (Lv. 2)"
+    },
+    {
+      "index": 390,
+      "label": "flavor_name_bitter_09_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fighting (Lv. 3)"
+    },
+    {
+      "index": 391,
+      "label": "flavor_name_bitter_10_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Poison (Lv. 1)"
+    },
+    {
+      "index": 392,
+      "label": "flavor_name_bitter_10_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Poison (Lv. 2)"
+    },
+    {
+      "index": 393,
+      "label": "flavor_name_bitter_10_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Poison (Lv. 3)"
+    },
+    {
+      "index": 394,
+      "label": "flavor_name_bitter_11_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ground (Lv. 1)"
+    },
+    {
+      "index": 395,
+      "label": "flavor_name_bitter_11_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ground (Lv. 2)"
+    },
+    {
+      "index": 396,
+      "label": "flavor_name_bitter_11_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ground (Lv. 3)"
+    },
+    {
+      "index": 397,
+      "label": "flavor_name_bitter_12_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Flying (Lv. 1)"
+    },
+    {
+      "index": 398,
+      "label": "flavor_name_bitter_12_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Flying (Lv. 2)"
+    },
+    {
+      "index": 399,
+      "label": "flavor_name_bitter_12_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Flying (Lv. 3)"
+    },
+    {
+      "index": 400,
+      "label": "flavor_name_bitter_13_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Psychic (Lv. 1)"
+    },
+    {
+      "index": 401,
+      "label": "flavor_name_bitter_13_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Psychic (Lv. 2)"
+    },
+    {
+      "index": 402,
+      "label": "flavor_name_bitter_13_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Psychic (Lv. 3)"
+    },
+    {
+      "index": 403,
+      "label": "flavor_name_bitter_14_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Bug (Lv. 1)"
+    },
+    {
+      "index": 404,
+      "label": "flavor_name_bitter_14_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Bug (Lv. 2)"
+    },
+    {
+      "index": 405,
+      "label": "flavor_name_bitter_14_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Bug (Lv. 3)"
+    },
+    {
+      "index": 406,
+      "label": "flavor_name_bitter_15_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Rock (Lv. 1)"
+    },
+    {
+      "index": 407,
+      "label": "flavor_name_bitter_15_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Rock (Lv. 2)"
+    },
+    {
+      "index": 408,
+      "label": "flavor_name_bitter_15_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Rock (Lv. 3)"
+    },
+    {
+      "index": 409,
+      "label": "flavor_name_bitter_16_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ghost (Lv. 1)"
+    },
+    {
+      "index": 410,
+      "label": "flavor_name_bitter_16_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ghost (Lv. 2)"
+    },
+    {
+      "index": 411,
+      "label": "flavor_name_bitter_16_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Ghost (Lv. 3)"
+    },
+    {
+      "index": 412,
+      "label": "flavor_name_bitter_17_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Dragon (Lv. 1)"
+    },
+    {
+      "index": 413,
+      "label": "flavor_name_bitter_17_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Dragon (Lv. 2)"
+    },
+    {
+      "index": 414,
+      "label": "flavor_name_bitter_17_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Dragon (Lv. 3)"
+    },
+    {
+      "index": 415,
+      "label": "flavor_name_bitter_18_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Dark (Lv. 1)"
+    },
+    {
+      "index": 416,
+      "label": "flavor_name_bitter_18_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Dark (Lv. 2)"
+    },
+    {
+      "index": 417,
+      "label": "flavor_name_bitter_18_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Dark (Lv. 3)"
+    },
+    {
+      "index": 418,
+      "label": "flavor_name_bitter_19_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Steel (Lv. 1)"
+    },
+    {
+      "index": 419,
+      "label": "flavor_name_bitter_19_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Steel (Lv. 2)"
+    },
+    {
+      "index": 420,
+      "label": "flavor_name_bitter_19_lv3",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Steel (Lv. 3)"
+    },
+    {
+      "index": 421,
+      "label": "flavor_name_bitter_20_lv1",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fairy (Lv. 1)"
+    },
+    {
+      "index": 422,
+      "label": "flavor_name_bitter_20_lv2",
+      "flags": 0,
+      "text": "Kekuatan Resistensi: Fairy (Lv. 2)"
+    },
+    {
+      "index": 423,
+      "label": "flavor_name_bitter_20_lv3",
+      "flags": 0,
+      "text": "Daya Tahan: Fairy (Lv. 3)"
+    },
+    {
+      "index": 424,
+      "label": "flavor_name_fresh_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan Raksasa (Lv. 1)"
+    },
+    {
+      "index": 425,
+      "label": "flavor_name_fresh_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan Raksasa (Lv. 2)"
+    },
+    {
+      "index": 426,
+      "label": "flavor_name_fresh_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan Raksasa (Lv. 3)"
+    },
+    {
+      "index": 427,
+      "label": "flavor_name_fresh_02_lv1",
+      "flags": 0,
+      "text": "Kekuatan Mini (Lv. 1)"
+    },
+    {
+      "index": 428,
+      "label": "flavor_name_fresh_02_lv2",
+      "flags": 0,
+      "text": "Kekuatan Mini (Lv. 2)"
+    },
+    {
+      "index": 429,
+      "label": "flavor_name_fresh_02_lv3",
+      "flags": 0,
+      "text": "Kekuatan Mini (Lv. 3)"
+    },
+    {
+      "index": 430,
+      "label": "flavor_name_fresh_03_lv1",
+      "flags": 4,
+      "text": "Kekuatan Pertemuan (Lv. 1)"
+    },
+    {
+      "index": 431,
+      "label": "flavor_name_fresh_03_lv2",
+      "flags": 4,
+      "text": "Kekuatan Pertemuan (Lv. 2)"
+    },
+    {
+      "index": 432,
+      "label": "flavor_name_fresh_03_lv3",
+      "flags": 4,
+      "text": "Kekuatan Pertemuan (Lv. 3)"
+    },
+    {
+      "index": 433,
+      "label": "flavor_name_fresh_04_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Normal (Lv. 1)"
+    },
+    {
+      "index": 434,
+      "label": "flavor_name_fresh_04_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Normal (Lv. 2)"
+    },
+    {
+      "index": 435,
+      "label": "flavor_name_fresh_04_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Normal (Lv. 3)"
+    },
+    {
+      "index": 436,
+      "label": "flavor_name_fresh_05_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fire (Lv. 1)"
+    },
+    {
+      "index": 437,
+      "label": "flavor_name_fresh_05_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fire (Lv. 2)"
+    },
+    {
+      "index": 438,
+      "label": "flavor_name_fresh_05_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fire (Lv. 3)"
+    },
+    {
+      "index": 439,
+      "label": "flavor_name_fresh_06_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Water (Lv. 1)"
+    },
+    {
+      "index": 440,
+      "label": "flavor_name_fresh_06_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Water (Lv. 2)"
+    },
+    {
+      "index": 441,
+      "label": "flavor_name_fresh_06_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Water (Lv. 3)"
+    },
+    {
+      "index": 442,
+      "label": "flavor_name_fresh_07_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Electric (Lv. 1)"
+    },
+    {
+      "index": 443,
+      "label": "flavor_name_fresh_07_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Electric (Lv. 2)"
+    },
+    {
+      "index": 444,
+      "label": "flavor_name_fresh_07_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Electric (Lv. 3)"
+    },
+    {
+      "index": 445,
+      "label": "flavor_name_fresh_08_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Grass (Lv. 1)"
+    },
+    {
+      "index": 446,
+      "label": "flavor_name_fresh_08_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Grass (Lv. 2)"
+    },
+    {
+      "index": 447,
+      "label": "flavor_name_fresh_08_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Grass (Lv. 3)"
+    },
+    {
+      "index": 448,
+      "label": "flavor_name_fresh_09_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ice (Lv. 1)"
+    },
+    {
+      "index": 449,
+      "label": "flavor_name_fresh_09_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ice (Lv. 2)"
+    },
+    {
+      "index": 450,
+      "label": "flavor_name_fresh_09_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ice (Lv. 3)"
+    },
+    {
+      "index": 451,
+      "label": "flavor_name_fresh_10_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fighting (Lv. 1)"
+    },
+    {
+      "index": 452,
+      "label": "flavor_name_fresh_10_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fighting (Lv. 2)"
+    },
+    {
+      "index": 453,
+      "label": "flavor_name_fresh_10_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fighting (Lv. 3)"
+    },
+    {
+      "index": 454,
+      "label": "flavor_name_fresh_11_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Poison (Lv. 1)"
+    },
+    {
+      "index": 455,
+      "label": "flavor_name_fresh_11_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Poison (Lv. 2)"
+    },
+    {
+      "index": 456,
+      "label": "flavor_name_fresh_11_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Poison (Lv. 3)"
+    },
+    {
+      "index": 457,
+      "label": "flavor_name_fresh_12_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ground (Lv. 1)"
+    },
+    {
+      "index": 458,
+      "label": "flavor_name_fresh_12_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ground (Lv. 2)"
+    },
+    {
+      "index": 459,
+      "label": "flavor_name_fresh_12_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ground (Lv. 3)"
+    },
+    {
+      "index": 460,
+      "label": "flavor_name_fresh_13_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Flying (Lv. 1)"
+    },
+    {
+      "index": 461,
+      "label": "flavor_name_fresh_13_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Flying (Lv. 2)"
+    },
+    {
+      "index": 462,
+      "label": "flavor_name_fresh_13_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Flying (Lv. 3)"
+    },
+    {
+      "index": 463,
+      "label": "flavor_name_fresh_14_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Psychic (Lv. 1)"
+    },
+    {
+      "index": 464,
+      "label": "flavor_name_fresh_14_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Psychic (Lv. 2)"
+    },
+    {
+      "index": 465,
+      "label": "flavor_name_fresh_14_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Psychic (Lv. 3)"
+    },
+    {
+      "index": 466,
+      "label": "flavor_name_fresh_15_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Bug (Lv. 1)"
+    },
+    {
+      "index": 467,
+      "label": "flavor_name_fresh_15_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Bug (Lv. 2)"
+    },
+    {
+      "index": 468,
+      "label": "flavor_name_fresh_15_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Bug (Lv. 3)"
+    },
+    {
+      "index": 469,
+      "label": "flavor_name_fresh_16_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Rock (Lv. 1)"
+    },
+    {
+      "index": 470,
+      "label": "flavor_name_fresh_16_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Rock (Lv. 2)"
+    },
+    {
+      "index": 471,
+      "label": "flavor_name_fresh_16_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Rock (Lv. 3)"
+    },
+    {
+      "index": 472,
+      "label": "flavor_name_fresh_17_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ghost (Lv. 1)"
+    },
+    {
+      "index": 473,
+      "label": "flavor_name_fresh_17_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ghost (Lv. 2)"
+    },
+    {
+      "index": 474,
+      "label": "flavor_name_fresh_17_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Ghost (Lv. 3)"
+    },
+    {
+      "index": 475,
+      "label": "flavor_name_fresh_18_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Dragon (Lv. 1)"
+    },
+    {
+      "index": 476,
+      "label": "flavor_name_fresh_18_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Dragon (Lv. 2)"
+    },
+    {
+      "index": 477,
+      "label": "flavor_name_fresh_18_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Dragon (Lv. 3)"
+    },
+    {
+      "index": 478,
+      "label": "flavor_name_fresh_19_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Dark (Lv. 1)"
+    },
+    {
+      "index": 479,
+      "label": "flavor_name_fresh_19_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Dark (Lv. 2)"
+    },
+    {
+      "index": 480,
+      "label": "flavor_name_fresh_19_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Dark (Lv. 3)"
+    },
+    {
+      "index": 481,
+      "label": "flavor_name_fresh_20_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Steel (Lv. 1)"
+    },
+    {
+      "index": 482,
+      "label": "flavor_name_fresh_20_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Steel (Lv. 2)"
+    },
+    {
+      "index": 483,
+      "label": "flavor_name_fresh_20_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Steel (Lv. 3)"
+    },
+    {
+      "index": 484,
+      "label": "flavor_name_fresh_21_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fairy (Lv. 1)"
+    },
+    {
+      "index": 485,
+      "label": "flavor_name_fresh_21_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fairy (Lv. 2)"
+    },
+    {
+      "index": 486,
+      "label": "flavor_name_fresh_21_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Fairy (Lv. 3)"
+    },
+    {
+      "index": 487,
+      "label": "flavor_name_fresh_22_lv1",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Semua Tipe (Lv. 1)"
+    },
+    {
+      "index": 488,
+      "label": "flavor_name_fresh_22_lv2",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Semua Tipe (Lv. 2)"
+    },
+    {
+      "index": 489,
+      "label": "flavor_name_fresh_22_lv3",
+      "flags": 0,
+      "text": "Kekuatan Tangkap: Semua Tipe (Lv. 3)"
+    },
+    {
+      "index": 490,
+      "label": "flavor_name_sp_01",
+      "flags": 0,
+      "text": "Kekuatan Hitam Pekat"
+    },
+    {
+      "index": 491,
+      "label": "flavor_name_sp_02",
+      "flags": 0,
+      "text": "Kekuatan Merah Delima"
+    },
+    {
+      "index": 492,
+      "label": "flavor_name_sp_03",
+      "flags": 0,
+      "text": "Kekuatan Biru Safir"
+    },
+    {
+      "index": 493,
+      "label": "flavor_name_sp_04",
+      "flags": 4,
+      "text": "Kekuatan Hijau Zamrud"
+    },
+    {
+      "index": 494,
+      "label": "flavor_name_sp_05",
+      "flags": 0,
+      "text": "Kekuatan Halilintar"
+    },
+    {
+      "index": 495,
+      "label": "msg_9798398d174ede2c54c6c3f61f16d84b",
+      "flags": 0,
+      "text": "{VAR:BDFF:01EF}"
+    },
+    {
+      "index": 496,
+      "label": "flavor_info_plain",
+      "flags": 4,
+      "text": "Mengaktifkan kekuatan Hoopa saat dimakan."
+    },
+    {
+      "index": 497,
+      "label": "flavor_info_sweet_01_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang bertemu Alpha."
+    },
+    {
+      "index": 498,
+      "label": "flavor_info_sweet_01_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang bertemu Alpha."
+    },
+    {
+      "index": 499,
+      "label": "flavor_info_sweet_01_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang bertemu Alpha."
+    },
+    {
+      "index": 500,
+      "label": "flavor_info_sweet_02_lv1",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 501,
+      "label": "flavor_info_sweet_02_lv2",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 502,
+      "label": "flavor_info_sweet_02_lv3",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 503,
+      "label": "flavor_info_sweet_03_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 504,
+      "label": "flavor_info_sweet_03_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 505,
+      "label": "flavor_info_sweet_03_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 506,
+      "label": "flavor_info_sweet_04_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 507,
+      "label": "flavor_info_sweet_04_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 508,
+      "label": "flavor_info_sweet_04_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 509,
+      "label": "flavor_info_sweet_05_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 510,
+      "label": "flavor_info_sweet_05_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 511,
+      "label": "flavor_info_sweet_05_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 512,
+      "label": "flavor_info_sweet_06_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 513,
+      "label": "flavor_info_sweet_06_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 514,
+      "label": "flavor_info_sweet_06_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 515,
+      "label": "flavor_info_sweet_07_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 516,
+      "label": "flavor_info_sweet_07_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 517,
+      "label": "flavor_info_sweet_07_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 518,
+      "label": "flavor_info_sweet_08_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 519,
+      "label": "flavor_info_sweet_08_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 520,
+      "label": "flavor_info_sweet_08_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 521,
+      "label": "flavor_info_sweet_09_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 522,
+      "label": "flavor_info_sweet_09_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 523,
+      "label": "flavor_info_sweet_09_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 524,
+      "label": "flavor_info_sweet_10_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 525,
+      "label": "flavor_info_sweet_10_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 526,
+      "label": "flavor_info_sweet_10_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 527,
+      "label": "flavor_info_sweet_11_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 528,
+      "label": "flavor_info_sweet_11_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 529,
+      "label": "flavor_info_sweet_11_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 530,
+      "label": "flavor_info_sweet_12_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 531,
+      "label": "flavor_info_sweet_12_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 532,
+      "label": "flavor_info_sweet_12_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 533,
+      "label": "flavor_info_sweet_13_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 534,
+      "label": "flavor_info_sweet_13_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 535,
+      "label": "flavor_info_sweet_13_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 536,
+      "label": "flavor_info_sweet_14_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 537,
+      "label": "flavor_info_sweet_14_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 538,
+      "label": "flavor_info_sweet_14_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 539,
+      "label": "flavor_info_sweet_15_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 540,
+      "label": "flavor_info_sweet_15_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 541,
+      "label": "flavor_info_sweet_15_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 542,
+      "label": "flavor_info_sweet_16_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 543,
+      "label": "flavor_info_sweet_16_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 544,
+      "label": "flavor_info_sweet_16_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 545,
+      "label": "flavor_info_sweet_17_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 546,
+      "label": "flavor_info_sweet_17_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 547,
+      "label": "flavor_info_sweet_17_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 548,
+      "label": "flavor_info_sweet_18_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 549,
+      "label": "flavor_info_sweet_18_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 550,
+      "label": "flavor_info_sweet_18_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 551,
+      "label": "flavor_info_sweet_19_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 552,
+      "label": "flavor_info_sweet_19_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 553,
+      "label": "flavor_info_sweet_19_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 554,
+      "label": "flavor_info_sweet_20_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 555,
+      "label": "flavor_info_sweet_20_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 556,
+      "label": "flavor_info_sweet_20_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 557,
+      "label": "flavor_info_sweet_21_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 558,
+      "label": "flavor_info_sweet_21_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 559,
+      "label": "flavor_info_sweet_21_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Shiny Pokémon."
+    },
+    {
+      "index": 560,
+      "label": "flavor_info_spicy_01_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan stat Attack Pokémon-mu."
+    },
+    {
+      "index": 561,
+      "label": "flavor_info_spicy_01_lv2",
+      "flags": 4,
+      "text": "Meningkatkan stat Attack Pokémon-mu."
+    },
+    {
+      "index": 562,
+      "label": "flavor_info_spicy_01_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan stat Attack Pokémon-mu."
+    },
+    {
+      "index": 563,
+      "label": "flavor_info_spicy_02_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan stat Sp. Atk Pokémon-mu."
+    },
+    {
+      "index": 564,
+      "label": "flavor_info_spicy_02_lv2",
+      "flags": 4,
+      "text": "Meningkatkan stat Sp. Atk Pokémon-mu."
+    },
+    {
+      "index": 565,
+      "label": "flavor_info_spicy_02_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan stat Sp. Atk Pokémon-mu."
+    },
+    {
+      "index": 566,
+      "label": "flavor_info_spicy_03_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 567,
+      "label": "flavor_info_spicy_03_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 568,
+      "label": "flavor_info_spicy_03_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 569,
+      "label": "flavor_info_spicy_04_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 570,
+      "label": "flavor_info_spicy_04_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 571,
+      "label": "flavor_info_spicy_04_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 572,
+      "label": "flavor_info_spicy_05_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 573,
+      "label": "flavor_info_spicy_05_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 574,
+      "label": "flavor_info_spicy_05_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 575,
+      "label": "flavor_info_spicy_06_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 576,
+      "label": "flavor_info_spicy_06_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 577,
+      "label": "flavor_info_spicy_06_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 578,
+      "label": "flavor_info_spicy_07_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 579,
+      "label": "flavor_info_spicy_07_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 580,
+      "label": "flavor_info_spicy_07_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 581,
+      "label": "flavor_info_spicy_08_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 582,
+      "label": "flavor_info_spicy_08_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 583,
+      "label": "flavor_info_spicy_08_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 584,
+      "label": "flavor_info_spicy_09_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 585,
+      "label": "flavor_info_spicy_09_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 586,
+      "label": "flavor_info_spicy_09_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 587,
+      "label": "flavor_info_spicy_10_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 588,
+      "label": "flavor_info_spicy_10_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 589,
+      "label": "flavor_info_spicy_10_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 590,
+      "label": "flavor_info_spicy_11_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 591,
+      "label": "flavor_info_spicy_11_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 592,
+      "label": "flavor_info_spicy_11_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 593,
+      "label": "flavor_info_spicy_12_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 594,
+      "label": "flavor_info_spicy_12_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 595,
+      "label": "flavor_info_spicy_12_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 596,
+      "label": "flavor_info_spicy_13_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 597,
+      "label": "flavor_info_spicy_13_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 598,
+      "label": "flavor_info_spicy_13_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 599,
+      "label": "flavor_info_spicy_14_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 600,
+      "label": "flavor_info_spicy_14_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 601,
+      "label": "flavor_info_spicy_14_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 602,
+      "label": "flavor_info_spicy_15_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 603,
+      "label": "flavor_info_spicy_15_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 604,
+      "label": "flavor_info_spicy_15_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 605,
+      "label": "flavor_info_spicy_16_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 606,
+      "label": "flavor_info_spicy_16_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 607,
+      "label": "flavor_info_spicy_16_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 608,
+      "label": "flavor_info_spicy_17_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 609,
+      "label": "flavor_info_spicy_17_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 610,
+      "label": "flavor_info_spicy_17_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 611,
+      "label": "flavor_info_spicy_18_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 612,
+      "label": "flavor_info_spicy_18_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 613,
+      "label": "flavor_info_spicy_18_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 614,
+      "label": "flavor_info_spicy_19_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 615,
+      "label": "flavor_info_spicy_19_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 616,
+      "label": "flavor_info_spicy_19_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 617,
+      "label": "flavor_info_spicy_20_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 618,
+      "label": "flavor_info_spicy_20_lv2",
+      "flags": 4,
+      "text": "Meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 619,
+      "label": "flavor_info_spicy_20_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan kekuatan move dari satu tipe."
+    },
+    {
+      "index": 620,
+      "label": "flavor_info_spicy_21_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan stat Speed Pokémon-mu."
+    },
+    {
+      "index": 621,
+      "label": "flavor_info_spicy_21_lv2",
+      "flags": 4,
+      "text": "Meningkatkan stat Speed Pokémon-mu."
+    },
+    {
+      "index": 622,
+      "label": "flavor_info_spicy_21_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan stat Speed Pokémon-mu."
+    },
+    {
+      "index": 623,
+      "label": "flavor_info_sour_01_lv1",
+      "flags": 4,
+      "text": "Membuatmu mendapat sedikit lebih banyak item dari biasanya."
+    },
+    {
+      "index": 624,
+      "label": "flavor_info_sour_01_lv2",
+      "flags": 4,
+      "text": "Membuatmu mendapat lebih banyak item dari biasanya."
+    },
+    {
+      "index": 625,
+      "label": "flavor_info_sour_01_lv3",
+      "flags": 4,
+      "text": "Membuatmu mendapat jauh lebih banyak item dari biasanya."
+    },
+    {
+      "index": 626,
+      "label": "flavor_info_sour_02_lv1",
+      "flags": 4,
+      "text": "Membuatmu sedikit lebih berpeluang menemukan Berry."
+    },
+    {
+      "index": 627,
+      "label": "flavor_info_sour_02_lv2",
+      "flags": 4,
+      "text": "Membuatmu lebih mudah menemukan Berry."
+    },
+    {
+      "index": 628,
+      "label": "flavor_info_sour_02_lv3",
+      "flags": 4,
+      "text": "Membuatmu jauh lebih mudah menemukan Berry."
+    },
+    {
+      "index": 629,
+      "label": "flavor_info_sour_03_lv1",
+      "flags": 4,
+      "text": "Membuatmu sedikit lebih mudah mendapat Exp. Candy."
+    },
+    {
+      "index": 630,
+      "label": "flavor_info_sour_03_lv2",
+      "flags": 4,
+      "text": "Membuatmu lebih mudah mendapat Exp. Candy."
+    },
+    {
+      "index": 631,
+      "label": "flavor_info_sour_03_lv3",
+      "flags": 4,
+      "text": "Membuatmu jauh lebih mudah mendapat Exp. Candy."
+    },
+    {
+      "index": 632,
+      "label": "flavor_info_sour_04_lv1",
+      "flags": 4,
+      "text": "Membuatmu sedikit lebih mudah menemukan harta karun."
+    },
+    {
+      "index": 633,
+      "label": "flavor_info_sour_04_lv2",
+      "flags": 4,
+      "text": "Membuatmu lebih mudah menemukan harta karun."
+    },
+    {
+      "index": 634,
+      "label": "flavor_info_sour_04_lv3",
+      "flags": 4,
+      "text": "Membuatmu jauh lebih mudah menemukan harta karun."
+    },
+    {
+      "index": 635,
+      "label": "flavor_info_sour_05_lv1",
+      "flags": 4,
+      "text": "Membuatmu sedikit lebih mudah menemukan Poké Ball."
+    },
+    {
+      "index": 636,
+      "label": "flavor_info_sour_05_lv2",
+      "flags": 4,
+      "text": "Membuatmu lebih mudah menemukan Poké Ball."
+    },
+    {
+      "index": 637,
+      "label": "flavor_info_sour_05_lv3",
+      "flags": 4,
+      "text": "Membuatmu jauh lebih mudah menemukan Poké Ball."
+    },
+    {
+      "index": 638,
+      "label": "flavor_info_sour_06_lv1",
+      "flags": 4,
+      "text": "Membuatmu sedikit lebih mudah mendapat item spesial."
+    },
+    {
+      "index": 639,
+      "label": "flavor_info_sour_06_lv2",
+      "flags": 4,
+      "text": "Membuatmu lebih mudah mendapat item spesial."
+    },
+    {
+      "index": 640,
+      "label": "flavor_info_sour_06_lv3",
+      "flags": 4,
+      "text": "Membuatmu jauh lebih mudah mendapat item spesial."
+    },
+    {
+      "index": 641,
+      "label": "flavor_info_sour_07_lv1",
+      "flags": 4,
+      "text": "Membuatmu sedikit lebih mudah menemukan koin."
+    },
+    {
+      "index": 642,
+      "label": "flavor_info_sour_07_lv2",
+      "flags": 4,
+      "text": "Membuatmu lebih mudah menemukan koin."
+    },
+    {
+      "index": 643,
+      "label": "flavor_info_sour_07_lv3",
+      "flags": 4,
+      "text": "Membuatmu jauh lebih mudah menemukan koin."
+    },
+    {
+      "index": 644,
+      "label": "flavor_info_sour_08_lv1",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 645,
+      "label": "flavor_info_sour_08_lv2",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 646,
+      "label": "flavor_info_sour_08_lv3",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 647,
+      "label": "flavor_info_sour_09_lv1",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 648,
+      "label": "flavor_info_sour_09_lv2",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 649,
+      "label": "flavor_info_sour_09_lv3",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 650,
+      "label": "flavor_info_sour_10_lv1",
+      "flags": 4,
+      "text": "Membuatmu mendapat Mega Power sedikit lebih cepat."
+    },
+    {
+      "index": 651,
+      "label": "flavor_info_sour_10_lv2",
+      "flags": 4,
+      "text": "Membuatmu mendapat Mega Power lebih cepat."
+    },
+    {
+      "index": 652,
+      "label": "flavor_info_sour_10_lv3",
+      "flags": 4,
+      "text": "Membuatmu mendapat Mega Power jauh lebih cepat."
+    },
+    {
+      "index": 653,
+      "label": "flavor_info_sour_11_lv1",
+      "flags": 4,
+      "text": "Membuat Mega Evolution bertahan sedikit lebih lama."
+    },
+    {
+      "index": 654,
+      "label": "flavor_info_sour_11_lv2",
+      "flags": 4,
+      "text": "Membuat Mega Evolution bertahan lebih lama."
+    },
+    {
+      "index": 655,
+      "label": "flavor_info_sour_11_lv3",
+      "flags": 4,
+      "text": "Membuat Mega Evolution bertahan jauh lebih lama."
+    },
+    {
+      "index": 656,
+      "label": "flavor_info_bitter_01_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan stat Defense Pokémon-mu."
+    },
+    {
+      "index": 657,
+      "label": "flavor_info_bitter_01_lv2",
+      "flags": 4,
+      "text": "Meningkatkan stat Defense Pokémon-mu."
+    },
+    {
+      "index": 658,
+      "label": "flavor_info_bitter_01_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan stat Defense Pokémon-mu."
+    },
+    {
+      "index": 659,
+      "label": "flavor_info_bitter_02_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan stat Sp. Def Pokémon-mu."
+    },
+    {
+      "index": 660,
+      "label": "flavor_info_bitter_02_lv2",
+      "flags": 4,
+      "text": "Meningkatkan stat Sp. Def Pokémon-mu."
+    },
+    {
+      "index": 661,
+      "label": "flavor_info_bitter_02_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan stat Sp. Def Pokémon-mu."
+    },
+    {
+      "index": 662,
+      "label": "flavor_info_bitter_03_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 663,
+      "label": "flavor_info_bitter_03_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 664,
+      "label": "flavor_info_bitter_03_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 665,
+      "label": "flavor_info_bitter_04_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 666,
+      "label": "flavor_info_bitter_04_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 667,
+      "label": "flavor_info_bitter_04_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 668,
+      "label": "flavor_info_bitter_05_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 669,
+      "label": "flavor_info_bitter_05_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 670,
+      "label": "flavor_info_bitter_05_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 671,
+      "label": "flavor_info_bitter_06_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 672,
+      "label": "flavor_info_bitter_06_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 673,
+      "label": "flavor_info_bitter_06_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 674,
+      "label": "flavor_info_bitter_07_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 675,
+      "label": "flavor_info_bitter_07_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 676,
+      "label": "flavor_info_bitter_07_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 677,
+      "label": "flavor_info_bitter_08_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 678,
+      "label": "flavor_info_bitter_08_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 679,
+      "label": "flavor_info_bitter_08_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 680,
+      "label": "flavor_info_bitter_09_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 681,
+      "label": "flavor_info_bitter_09_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 682,
+      "label": "flavor_info_bitter_09_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 683,
+      "label": "flavor_info_bitter_10_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 684,
+      "label": "flavor_info_bitter_10_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 685,
+      "label": "flavor_info_bitter_10_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 686,
+      "label": "flavor_info_bitter_11_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 687,
+      "label": "flavor_info_bitter_11_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 688,
+      "label": "flavor_info_bitter_11_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 689,
+      "label": "flavor_info_bitter_12_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 690,
+      "label": "flavor_info_bitter_12_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 691,
+      "label": "flavor_info_bitter_12_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 692,
+      "label": "flavor_info_bitter_13_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 693,
+      "label": "flavor_info_bitter_13_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 694,
+      "label": "flavor_info_bitter_13_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 695,
+      "label": "flavor_info_bitter_14_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 696,
+      "label": "flavor_info_bitter_14_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 697,
+      "label": "flavor_info_bitter_14_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 698,
+      "label": "flavor_info_bitter_15_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 699,
+      "label": "flavor_info_bitter_15_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 700,
+      "label": "flavor_info_bitter_15_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 701,
+      "label": "flavor_info_bitter_16_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 702,
+      "label": "flavor_info_bitter_16_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 703,
+      "label": "flavor_info_bitter_16_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 704,
+      "label": "flavor_info_bitter_17_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 705,
+      "label": "flavor_info_bitter_17_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 706,
+      "label": "flavor_info_bitter_17_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 707,
+      "label": "flavor_info_bitter_18_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 708,
+      "label": "flavor_info_bitter_18_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 709,
+      "label": "flavor_info_bitter_18_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 710,
+      "label": "flavor_info_bitter_19_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 711,
+      "label": "flavor_info_bitter_19_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 712,
+      "label": "flavor_info_bitter_19_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 713,
+      "label": "flavor_info_bitter_20_lv1",
+      "flags": 4,
+      "text": "Sedikit mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 714,
+      "label": "flavor_info_bitter_20_lv2",
+      "flags": 4,
+      "text": "Mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 715,
+      "label": "flavor_info_bitter_20_lv3",
+      "flags": 4,
+      "text": "Sangat mengurangi damage dari satu tipe Move."
+    },
+    {
+      "index": 716,
+      "label": "flavor_info_fresh_01_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Pokémon besar."
+    },
+    {
+      "index": 717,
+      "label": "flavor_info_fresh_01_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Pokémon besar."
+    },
+    {
+      "index": 718,
+      "label": "flavor_info_fresh_01_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Pokémon besar."
+    },
+    {
+      "index": 719,
+      "label": "flavor_info_fresh_02_lv1",
+      "flags": 4,
+      "text": "Sedikit meningkatkan peluang menemukan Pokémon kecil."
+    },
+    {
+      "index": 720,
+      "label": "flavor_info_fresh_02_lv2",
+      "flags": 4,
+      "text": "Meningkatkan peluang menemukan Pokémon kecil."
+    },
+    {
+      "index": 721,
+      "label": "flavor_info_fresh_02_lv3",
+      "flags": 4,
+      "text": "Sangat meningkatkan peluang menemukan Pokémon kecil."
+    },
+    {
+      "index": 722,
+      "label": "flavor_info_fresh_03_lv1",
+      "flags": 4,
+      "text": "Membuat jumlah Pokémon liar sedikit lebih banyak."
+    },
+    {
+      "index": 723,
+      "label": "flavor_info_fresh_03_lv2",
+      "flags": 4,
+      "text": "Membuat jumlah Pokémon liar lebih banyak."
+    },
+    {
+      "index": 724,
+      "label": "flavor_info_fresh_03_lv3",
+      "flags": 4,
+      "text": "Membuat jumlah Pokémon liar jauh lebih banyak."
+    },
+    {
+      "index": 725,
+      "label": "flavor_info_fresh_04_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 726,
+      "label": "flavor_info_fresh_04_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 727,
+      "label": "flavor_info_fresh_04_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 728,
+      "label": "flavor_info_fresh_05_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 729,
+      "label": "flavor_info_fresh_05_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 730,
+      "label": "flavor_info_fresh_05_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 731,
+      "label": "flavor_info_fresh_06_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 732,
+      "label": "flavor_info_fresh_06_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 733,
+      "label": "flavor_info_fresh_06_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 734,
+      "label": "flavor_info_fresh_07_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 735,
+      "label": "flavor_info_fresh_07_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 736,
+      "label": "flavor_info_fresh_07_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 737,
+      "label": "flavor_info_fresh_08_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 738,
+      "label": "flavor_info_fresh_08_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 739,
+      "label": "flavor_info_fresh_08_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 740,
+      "label": "flavor_info_fresh_09_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 741,
+      "label": "flavor_info_fresh_09_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 742,
+      "label": "flavor_info_fresh_09_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 743,
+      "label": "flavor_info_fresh_10_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 744,
+      "label": "flavor_info_fresh_10_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 745,
+      "label": "flavor_info_fresh_10_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 746,
+      "label": "flavor_info_fresh_11_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 747,
+      "label": "flavor_info_fresh_11_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 748,
+      "label": "flavor_info_fresh_11_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 749,
+      "label": "flavor_info_fresh_12_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 750,
+      "label": "flavor_info_fresh_12_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 751,
+      "label": "flavor_info_fresh_12_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 752,
+      "label": "flavor_info_fresh_13_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 753,
+      "label": "flavor_info_fresh_13_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 754,
+      "label": "flavor_info_fresh_13_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 755,
+      "label": "flavor_info_fresh_14_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 756,
+      "label": "flavor_info_fresh_14_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 757,
+      "label": "flavor_info_fresh_14_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 758,
+      "label": "flavor_info_fresh_15_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 759,
+      "label": "flavor_info_fresh_15_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 760,
+      "label": "flavor_info_fresh_15_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 761,
+      "label": "flavor_info_fresh_16_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 762,
+      "label": "flavor_info_fresh_16_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 763,
+      "label": "flavor_info_fresh_16_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 764,
+      "label": "flavor_info_fresh_17_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 765,
+      "label": "flavor_info_fresh_17_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 766,
+      "label": "flavor_info_fresh_17_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 767,
+      "label": "flavor_info_fresh_18_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 768,
+      "label": "flavor_info_fresh_18_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 769,
+      "label": "flavor_info_fresh_18_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 770,
+      "label": "flavor_info_fresh_19_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 771,
+      "label": "flavor_info_fresh_19_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 772,
+      "label": "flavor_info_fresh_19_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 773,
+      "label": "flavor_info_fresh_20_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 774,
+      "label": "flavor_info_fresh_20_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 775,
+      "label": "flavor_info_fresh_20_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 776,
+      "label": "flavor_info_fresh_21_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 777,
+      "label": "flavor_info_fresh_21_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 778,
+      "label": "flavor_info_fresh_21_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap satu tipe Pokémon."
+    },
+    {
+      "index": 779,
+      "label": "flavor_info_fresh_22_lv1",
+      "flags": 4,
+      "text": "Sedikit membantu menangkap semua tipe Pokémon."
+    },
+    {
+      "index": 780,
+      "label": "flavor_info_fresh_22_lv2",
+      "flags": 4,
+      "text": "Membantu menangkap semua tipe Pokémon."
+    },
+    {
+      "index": 781,
+      "label": "flavor_info_fresh_22_lv3",
+      "flags": 4,
+      "text": "Sangat membantu menangkap semua tipe Pokémon."
+    },
+    {
+      "index": 782,
+      "label": "flavor_info_sp_01",
+      "flags": 4,
+      "text": "Memungkinkanmu masuk ke distorsi raksasa di langit."
+    },
+    {
+      "index": 783,
+      "label": "flavor_info_sp_02",
+      "flags": 4,
+      "text": "Memungkinkanmu masuk ke distorsi rubi."
+    },
+    {
+      "index": 784,
+      "label": "flavor_info_sp_03",
+      "flags": 4,
+      "text": "Memungkinkanmu masuk ke distorsi safir."
+    },
+    {
+      "index": 785,
+      "label": "flavor_info_sp_04",
+      "flags": 4,
+      "text": "Memungkinkanmu masuk ke distorsi zamrud."
+    },
+    {
+      "index": 786,
+      "label": "flavor_info_sp_05",
+      "flags": 4,
+      "text": "Memungkinkanmu masuk ke distorsi bermuatan listrik."
+    },
+    {
+      "index": 787,
+      "label": "msg_c2d31fce121ff93ea6d426aae0fe92b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0313}"
+    },
+    {
+      "index": 788,
+      "label": "flavor_detail_sweet_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon alpha."
+    },
+    {
+      "index": 789,
+      "label": "flavor_detail_sweet_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon alpha."
+    },
+    {
+      "index": 790,
+      "label": "flavor_detail_sweet_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon alpha."
+    },
+    {
+      "index": 791,
+      "label": "flavor_detail_sweet_03_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Normal."
+    },
+    {
+      "index": 792,
+      "label": "flavor_detail_sweet_03_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Normal."
+    },
+    {
+      "index": 793,
+      "label": "flavor_detail_sweet_03_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Normal."
+    },
+    {
+      "index": 794,
+      "label": "flavor_detail_sweet_04_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Fire."
+    },
+    {
+      "index": 795,
+      "label": "flavor_detail_sweet_04_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Fire."
+    },
+    {
+      "index": 796,
+      "label": "flavor_detail_sweet_04_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Fire."
+    },
+    {
+      "index": 797,
+      "label": "flavor_detail_sweet_05_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Water."
+    },
+    {
+      "index": 798,
+      "label": "flavor_detail_sweet_05_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Water."
+    },
+    {
+      "index": 799,
+      "label": "flavor_detail_sweet_05_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Water."
+    },
+    {
+      "index": 800,
+      "label": "flavor_detail_sweet_06_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Electric."
+    },
+    {
+      "index": 801,
+      "label": "flavor_detail_sweet_06_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Electric."
+    },
+    {
+      "index": 802,
+      "label": "flavor_detail_sweet_06_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Electric."
+    },
+    {
+      "index": 803,
+      "label": "flavor_detail_sweet_07_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Grass."
+    },
+    {
+      "index": 804,
+      "label": "flavor_detail_sweet_07_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Grass."
+    },
+    {
+      "index": 805,
+      "label": "flavor_detail_sweet_07_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Grass."
+    },
+    {
+      "index": 806,
+      "label": "flavor_detail_sweet_08_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Ice."
+    },
+    {
+      "index": 807,
+      "label": "flavor_detail_sweet_08_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Ice."
+    },
+    {
+      "index": 808,
+      "label": "flavor_detail_sweet_08_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Ice."
+    },
+    {
+      "index": 809,
+      "label": "flavor_detail_sweet_09_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Fighting."
+    },
+    {
+      "index": 810,
+      "label": "flavor_detail_sweet_09_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Fighting."
+    },
+    {
+      "index": 811,
+      "label": "flavor_detail_sweet_09_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Fighting."
+    },
+    {
+      "index": 812,
+      "label": "flavor_detail_sweet_10_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Poison."
+    },
+    {
+      "index": 813,
+      "label": "flavor_detail_sweet_10_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Poison."
+    },
+    {
+      "index": 814,
+      "label": "flavor_detail_sweet_10_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Poison."
+    },
+    {
+      "index": 815,
+      "label": "flavor_detail_sweet_11_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Ground."
+    },
+    {
+      "index": 816,
+      "label": "flavor_detail_sweet_11_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Ground."
+    },
+    {
+      "index": 817,
+      "label": "flavor_detail_sweet_11_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Ground."
+    },
+    {
+      "index": 818,
+      "label": "flavor_detail_sweet_12_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Flying."
+    },
+    {
+      "index": 819,
+      "label": "flavor_detail_sweet_12_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Flying."
+    },
+    {
+      "index": 820,
+      "label": "flavor_detail_sweet_12_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Flying."
+    },
+    {
+      "index": 821,
+      "label": "flavor_detail_sweet_13_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Psychic."
+    },
+    {
+      "index": 822,
+      "label": "flavor_detail_sweet_13_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Psychic."
+    },
+    {
+      "index": 823,
+      "label": "flavor_detail_sweet_13_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Psychic."
+    },
+    {
+      "index": 824,
+      "label": "flavor_detail_sweet_14_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Bug."
+    },
+    {
+      "index": 825,
+      "label": "flavor_detail_sweet_14_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Bug."
+    },
+    {
+      "index": 826,
+      "label": "flavor_detail_sweet_14_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Bug."
+    },
+    {
+      "index": 827,
+      "label": "flavor_detail_sweet_15_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Rock."
+    },
+    {
+      "index": 828,
+      "label": "flavor_detail_sweet_15_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan peluang\nbertemu Pokémon Shiny tipe Rock."
+    },
+    {
+      "index": 829,
+      "label": "flavor_detail_sweet_15_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan peluang\nbertemu Pokémon Shiny tipe Rock."
+    },
+    {
+      "index": 830,
+      "label": "flavor_detail_sweet_16_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan peluang\nbertemu Pokémon Shiny tipe Ghost."
+    },
+    {
+      "index": 831,
+      "label": "flavor_detail_sweet_16_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang bertemu Pokémon Shiny tipe Ghost."
+    },
+    {
+      "index": 832,
+      "label": "flavor_detail_sweet_16_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang bertemu Pokémon Shiny tipe Ghost."
+    },
+    {
+      "index": 833,
+      "label": "flavor_detail_sweet_17_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang bertemu Pokémon Shiny tipe Dragon."
+    },
+    {
+      "index": 834,
+      "label": "flavor_detail_sweet_17_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang bertemu Pokémon Shiny tipe Dragon."
+    },
+    {
+      "index": 835,
+      "label": "flavor_detail_sweet_17_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang bertemu Pokémon Shiny tipe Dragon."
+    },
+    {
+      "index": 836,
+      "label": "flavor_detail_sweet_18_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang bertemu Pokémon Shiny tipe Dark."
+    },
+    {
+      "index": 837,
+      "label": "flavor_detail_sweet_18_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang bertemu Pokémon Shiny tipe Dark."
+    },
+    {
+      "index": 838,
+      "label": "flavor_detail_sweet_18_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang bertemu Pokémon Shiny tipe Dark."
+    },
+    {
+      "index": 839,
+      "label": "flavor_detail_sweet_19_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang bertemu Pokémon Shiny tipe Steel."
+    },
+    {
+      "index": 840,
+      "label": "flavor_detail_sweet_19_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang bertemu Pokémon Shiny tipe Steel."
+    },
+    {
+      "index": 841,
+      "label": "flavor_detail_sweet_19_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang bertemu Pokémon Shiny tipe Steel."
+    },
+    {
+      "index": 842,
+      "label": "flavor_detail_sweet_20_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang bertemu Pokémon Shiny tipe Fairy."
+    },
+    {
+      "index": 843,
+      "label": "flavor_detail_sweet_20_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang bertemu Pokémon Shiny tipe Fairy."
+    },
+    {
+      "index": 844,
+      "label": "flavor_detail_sweet_20_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang bertemu Pokémon Shiny tipe Fairy."
+    },
+    {
+      "index": 845,
+      "label": "flavor_detail_sweet_21_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang bertemu Pokémon Shiny."
+    },
+    {
+      "index": 846,
+      "label": "flavor_detail_sweet_21_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang bertemu Pokémon Shiny."
+    },
+    {
+      "index": 847,
+      "label": "flavor_detail_sweet_21_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang bertemu Pokémon Shiny."
+    },
+    {
+      "index": 848,
+      "label": "flavor_detail_spicy_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan stat\nAttack Pokémon di party kamu."
+    },
+    {
+      "index": 849,
+      "label": "flavor_detail_spicy_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan stat\nAttack Pokémon di party kamu."
+    },
+    {
+      "index": 850,
+      "label": "flavor_detail_spicy_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan stat\nAttack Pokémon di party kamu."
+    },
+    {
+      "index": 851,
+      "label": "flavor_detail_spicy_02_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan stat\nSp. Atk Pokémon di party kamu."
+    },
+    {
+      "index": 852,
+      "label": "flavor_detail_spicy_02_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan stat\nSp. Atk Pokémon di party kamu."
+    },
+    {
+      "index": 853,
+      "label": "flavor_detail_spicy_02_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan stat\nSp. Atk Pokémon di party kamu."
+    },
+    {
+      "index": 854,
+      "label": "flavor_detail_spicy_03_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Normal yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 855,
+      "label": "flavor_detail_spicy_03_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Normal yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 856,
+      "label": "flavor_detail_spicy_03_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Normal yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 857,
+      "label": "flavor_detail_spicy_04_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Fire yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 858,
+      "label": "flavor_detail_spicy_04_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Fire yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 859,
+      "label": "flavor_detail_spicy_04_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Fire yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 860,
+      "label": "flavor_detail_spicy_05_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Water yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 861,
+      "label": "flavor_detail_spicy_05_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Water yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 862,
+      "label": "flavor_detail_spicy_05_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Water yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 863,
+      "label": "flavor_detail_spicy_06_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Electric yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 864,
+      "label": "flavor_detail_spicy_06_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Electric yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 865,
+      "label": "flavor_detail_spicy_06_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Electric yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 866,
+      "label": "flavor_detail_spicy_07_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Grass yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 867,
+      "label": "flavor_detail_spicy_07_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Grass yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 868,
+      "label": "flavor_detail_spicy_07_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Grass yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 869,
+      "label": "flavor_detail_spicy_08_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Ice yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 870,
+      "label": "flavor_detail_spicy_08_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Ice yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 871,
+      "label": "flavor_detail_spicy_08_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Ice yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 872,
+      "label": "flavor_detail_spicy_09_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Fighting yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 873,
+      "label": "flavor_detail_spicy_09_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Fighting yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 874,
+      "label": "flavor_detail_spicy_09_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Fighting yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 875,
+      "label": "flavor_detail_spicy_10_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Poison yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 876,
+      "label": "flavor_detail_spicy_10_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Poison yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 877,
+      "label": "flavor_detail_spicy_10_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Poison yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 878,
+      "label": "flavor_detail_spicy_11_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Ground yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 879,
+      "label": "flavor_detail_spicy_11_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Ground yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 880,
+      "label": "flavor_detail_spicy_11_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Ground yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 881,
+      "label": "flavor_detail_spicy_12_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Flying yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 882,
+      "label": "flavor_detail_spicy_12_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Flying yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 883,
+      "label": "flavor_detail_spicy_12_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Flying yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 884,
+      "label": "flavor_detail_spicy_13_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Psychic yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 885,
+      "label": "flavor_detail_spicy_13_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Psychic yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 886,
+      "label": "flavor_detail_spicy_13_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Psychic yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 887,
+      "label": "flavor_detail_spicy_14_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Bug yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 888,
+      "label": "flavor_detail_spicy_14_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Bug yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 889,
+      "label": "flavor_detail_spicy_14_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Bug yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 890,
+      "label": "flavor_detail_spicy_15_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Rock yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 891,
+      "label": "flavor_detail_spicy_15_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Rock yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 892,
+      "label": "flavor_detail_spicy_15_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Rock yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 893,
+      "label": "flavor_detail_spicy_16_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Ghost yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 894,
+      "label": "flavor_detail_spicy_16_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Ghost yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 895,
+      "label": "flavor_detail_spicy_16_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Ghost yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 896,
+      "label": "flavor_detail_spicy_17_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Dragon yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 897,
+      "label": "flavor_detail_spicy_17_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Dragon yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 898,
+      "label": "flavor_detail_spicy_17_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Dragon yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 899,
+      "label": "flavor_detail_spicy_18_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Dark yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 900,
+      "label": "flavor_detail_spicy_18_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Dark yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 901,
+      "label": "flavor_detail_spicy_18_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Dark yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 902,
+      "label": "flavor_detail_spicy_19_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Steel yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 903,
+      "label": "flavor_detail_spicy_19_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Steel yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 904,
+      "label": "flavor_detail_spicy_19_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Steel yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 905,
+      "label": "flavor_detail_spicy_20_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan\ndaya jurus tipe Fairy yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 906,
+      "label": "flavor_detail_spicy_20_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan\ndaya jurus tipe Fairy yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 907,
+      "label": "flavor_detail_spicy_20_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan\ndaya jurus tipe Fairy yang dipakai\nPokémon di party kamu."
+    },
+    {
+      "index": 908,
+      "label": "flavor_detail_spicy_21_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan stat\nSpeed Pokémon di party kamu."
+    },
+    {
+      "index": 909,
+      "label": "flavor_detail_spicy_21_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini lumayan meningkatkan stat\nSpeed Pokémon di party kamu."
+    },
+    {
+      "index": 910,
+      "label": "flavor_detail_spicy_21_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan stat\nSpeed Pokémon di party kamu."
+    },
+    {
+      "index": 911,
+      "label": "flavor_detail_sour_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu mendapat\nitem sedikit lebih banyak dari biasanya\nlewat Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 912,
+      "label": "flavor_detail_sour_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu mendapat\nitem lumayan lebih banyak dari biasanya\nlewat Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 913,
+      "label": "flavor_detail_sour_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu mendapat\nitem jauh lebih banyak dari biasanya\nlewat Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 914,
+      "label": "flavor_detail_sour_02_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang mendapat Hyperspace Berry\ndari Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 915,
+      "label": "flavor_detail_sour_02_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang mendapat Hyperspace Berry\ndari Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 916,
+      "label": "flavor_detail_sour_02_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang mendapat Hyperspace Berry\ndari Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 917,
+      "label": "flavor_detail_sour_03_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang mendapat Exp. Candy dari\nPoké Ball melayang di hyperspace."
+    },
+    {
+      "index": 918,
+      "label": "flavor_detail_sour_03_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang mendapat Exp. Candy dari\nPoké Ball melayang di hyperspace."
+    },
+    {
+      "index": 919,
+      "label": "flavor_detail_sour_03_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu jauh lebih\nberpeluang mendapat Exp. Candy dari\nPoké Ball melayang di hyperspace."
+    },
+    {
+      "index": 920,
+      "label": "flavor_detail_sour_04_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu sedikit lebih\nberpeluang mendapat harta berharga dari\nPoké Ball melayang di hyperspace."
+    },
+    {
+      "index": 921,
+      "label": "flavor_detail_sour_04_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini bikin kamu lumayan lebih\nberpeluang mendapat harta berharga dari\nPoké Ball melayang di hyperspace."
+    },
+    {
+      "index": 922,
+      "label": "flavor_detail_sour_04_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu jauh lebih\nberpeluang mendapat harta berharga dari\nPoké Ball melayang yang ada di hyperspace."
+    },
+    {
+      "index": 923,
+      "label": "flavor_detail_sour_05_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu sedikit lebih\nberpeluang mendapat berbagai Poké Ball dari\nPoké Ball melayang yang ada di hyperspace."
+    },
+    {
+      "index": 924,
+      "label": "flavor_detail_sour_05_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu lumayan lebih\nberpeluang mendapat berbagai Poké Ball dari\nPoké Ball melayang yang ada di hyperspace."
+    },
+    {
+      "index": 925,
+      "label": "flavor_detail_sour_05_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu jauh lebih\nberpeluang mendapat berbagai Poké Ball dari\nPoké Ball melayang yang ada di hyperspace."
+    },
+    {
+      "index": 926,
+      "label": "flavor_detail_sour_06_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu sedikit lebih\nberpeluang mendapat item dengan efek khusus\ndari Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 927,
+      "label": "flavor_detail_sour_06_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu lumayan lebih\nberpeluang mendapat item dengan efek khusus\ndari Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 928,
+      "label": "flavor_detail_sour_06_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu jauh lebih\nberpeluang mendapat item dengan efek khusus\ndari Poké Ball melayang di hyperspace."
+    },
+    {
+      "index": 929,
+      "label": "flavor_detail_sour_07_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu sedikit lebih\nberpeluang mendapat Gimmighoul Coin dari\nPoké Ball melayang yang ada di hyperspace."
+    },
+    {
+      "index": 930,
+      "label": "flavor_detail_sour_07_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu lumayan lebih\nberpeluang mendapat Gimmighoul Coin dari\nPoké Ball melayang yang ada di hyperspace."
+    },
+    {
+      "index": 931,
+      "label": "flavor_detail_sour_07_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu jauh lebih\nberpeluang mendapat Gimmighoul Coin dari\nPoké Ball melayang yang ada di hyperspace."
+    },
+    {
+      "index": 932,
+      "label": "flavor_detail_sour_10_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Mega Power yang\ndibutuhkan untuk Mega Evolution sedikit\nlebih mudah dikumpulkan."
+    },
+    {
+      "index": 933,
+      "label": "flavor_detail_sour_10_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Mega Power yang\ndibutuhkan untuk Mega Evolution lumayan\nlebih mudah dikumpulkan."
+    },
+    {
+      "index": 934,
+      "label": "flavor_detail_sour_10_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Mega Power yang\ndibutuhkan untuk Mega Evolution jauh\nlebih mudah dikumpulkan."
+    },
+    {
+      "index": 935,
+      "label": "flavor_detail_sour_11_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Mega Power berkurang\nsedikit lebih lambat saat Pokémon milikmu\nsedang Mega Evolve."
+    },
+    {
+      "index": 936,
+      "label": "flavor_detail_sour_11_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Mega Power berkurang\nlumayan lebih lambat saat Pokémon milikmu\nsedang Mega Evolve."
+    },
+    {
+      "index": 937,
+      "label": "flavor_detail_sour_11_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Mega Power berkurang\njauh lebih lambat saat Pokémon milikmu\nsedang Mega Evolve."
+    },
+    {
+      "index": 938,
+      "label": "flavor_detail_bitter_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan status\nDefense Pokémon di timmu."
+    },
+    {
+      "index": 939,
+      "label": "flavor_detail_bitter_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan status\nDefense Pokémon di timmu."
+    },
+    {
+      "index": 940,
+      "label": "flavor_detail_bitter_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan status\nDefense Pokémon di timmu."
+    },
+    {
+      "index": 941,
+      "label": "flavor_detail_bitter_02_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit meningkatkan status\nSp. Def Pokémon di timmu."
+    },
+    {
+      "index": 942,
+      "label": "flavor_detail_bitter_02_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup meningkatkan status\nSp. Def Pokémon di timmu."
+    },
+    {
+      "index": 943,
+      "label": "flavor_detail_bitter_02_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat meningkatkan status\nSp. Def Pokémon di timmu."
+    },
+    {
+      "index": 944,
+      "label": "flavor_detail_bitter_03_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Normal\nmilik Pokémon lawan."
+    },
+    {
+      "index": 945,
+      "label": "flavor_detail_bitter_03_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nNormal milik Pokémon lawan."
+    },
+    {
+      "index": 946,
+      "label": "flavor_detail_bitter_03_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Normal\nmilik Pokémon lawan."
+    },
+    {
+      "index": 947,
+      "label": "flavor_detail_bitter_04_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Fire\nmilik Pokémon lawan."
+    },
+    {
+      "index": 948,
+      "label": "flavor_detail_bitter_04_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nFire milik Pokémon lawan."
+    },
+    {
+      "index": 949,
+      "label": "flavor_detail_bitter_04_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Fire\nmilik Pokémon lawan."
+    },
+    {
+      "index": 950,
+      "label": "flavor_detail_bitter_05_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Water\nmilik Pokémon lawan."
+    },
+    {
+      "index": 951,
+      "label": "flavor_detail_bitter_05_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nWater milik Pokémon lawan."
+    },
+    {
+      "index": 952,
+      "label": "flavor_detail_bitter_05_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Water\nmilik Pokémon lawan."
+    },
+    {
+      "index": 953,
+      "label": "flavor_detail_bitter_06_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Electric\nmilik Pokémon lawan."
+    },
+    {
+      "index": 954,
+      "label": "flavor_detail_bitter_06_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nElectric milik Pokémon lawan."
+    },
+    {
+      "index": 955,
+      "label": "flavor_detail_bitter_06_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Electric\nmilik Pokémon lawan."
+    },
+    {
+      "index": 956,
+      "label": "flavor_detail_bitter_07_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Grass\nmilik Pokémon lawan."
+    },
+    {
+      "index": 957,
+      "label": "flavor_detail_bitter_07_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nGrass milik Pokémon lawan."
+    },
+    {
+      "index": 958,
+      "label": "flavor_detail_bitter_07_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Grass\nmilik Pokémon lawan."
+    },
+    {
+      "index": 959,
+      "label": "flavor_detail_bitter_08_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Ice\nmilik Pokémon lawan."
+    },
+    {
+      "index": 960,
+      "label": "flavor_detail_bitter_08_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nIce milik Pokémon lawan."
+    },
+    {
+      "index": 961,
+      "label": "flavor_detail_bitter_08_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Ice\nmilik Pokémon lawan."
+    },
+    {
+      "index": 962,
+      "label": "flavor_detail_bitter_09_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Fighting\nmilik Pokémon lawan."
+    },
+    {
+      "index": 963,
+      "label": "flavor_detail_bitter_09_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nFighting milik Pokémon lawan."
+    },
+    {
+      "index": 964,
+      "label": "flavor_detail_bitter_09_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Fighting\nmilik Pokémon lawan."
+    },
+    {
+      "index": 965,
+      "label": "flavor_detail_bitter_10_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Poison\nmilik Pokémon lawan."
+    },
+    {
+      "index": 966,
+      "label": "flavor_detail_bitter_10_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nPoison milik Pokémon lawan."
+    },
+    {
+      "index": 967,
+      "label": "flavor_detail_bitter_10_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Poison\nmilik Pokémon lawan."
+    },
+    {
+      "index": 968,
+      "label": "flavor_detail_bitter_11_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Ground\nmilik Pokémon lawan."
+    },
+    {
+      "index": 969,
+      "label": "flavor_detail_bitter_11_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nGround milik Pokémon lawan."
+    },
+    {
+      "index": 970,
+      "label": "flavor_detail_bitter_11_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Ground\nmilik Pokémon lawan."
+    },
+    {
+      "index": 971,
+      "label": "flavor_detail_bitter_12_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Flying\nmilik Pokémon lawan."
+    },
+    {
+      "index": 972,
+      "label": "flavor_detail_bitter_12_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nFlying milik Pokémon lawan."
+    },
+    {
+      "index": 973,
+      "label": "flavor_detail_bitter_12_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Flying\nmilik Pokémon lawan."
+    },
+    {
+      "index": 974,
+      "label": "flavor_detail_bitter_13_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Psychic\nmilik Pokémon lawan."
+    },
+    {
+      "index": 975,
+      "label": "flavor_detail_bitter_13_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nPsychic milik Pokémon lawan."
+    },
+    {
+      "index": 976,
+      "label": "flavor_detail_bitter_13_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Psychic\nmilik Pokémon lawan."
+    },
+    {
+      "index": 977,
+      "label": "flavor_detail_bitter_14_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Bug\nmilik Pokémon lawan."
+    },
+    {
+      "index": 978,
+      "label": "flavor_detail_bitter_14_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nBug milik Pokémon lawan."
+    },
+    {
+      "index": 979,
+      "label": "flavor_detail_bitter_14_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Bug\nmilik Pokémon lawan."
+    },
+    {
+      "index": 980,
+      "label": "flavor_detail_bitter_15_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Rock\nmilik Pokémon lawan."
+    },
+    {
+      "index": 981,
+      "label": "flavor_detail_bitter_15_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nRock milik Pokémon lawan."
+    },
+    {
+      "index": 982,
+      "label": "flavor_detail_bitter_15_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Rock\nmilik Pokémon lawan."
+    },
+    {
+      "index": 983,
+      "label": "flavor_detail_bitter_16_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Ghost\nmilik Pokémon lawan."
+    },
+    {
+      "index": 984,
+      "label": "flavor_detail_bitter_16_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nGhost milik Pokémon lawan."
+    },
+    {
+      "index": 985,
+      "label": "flavor_detail_bitter_16_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Ghost\nmilik Pokémon lawan."
+    },
+    {
+      "index": 986,
+      "label": "flavor_detail_bitter_17_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Dragon\nmilik Pokémon lawan."
+    },
+    {
+      "index": 987,
+      "label": "flavor_detail_bitter_17_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nDragon milik Pokémon lawan."
+    },
+    {
+      "index": 988,
+      "label": "flavor_detail_bitter_17_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Dragon\nmilik Pokémon lawan."
+    },
+    {
+      "index": 989,
+      "label": "flavor_detail_bitter_18_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Dark\nmilik Pokémon lawan."
+    },
+    {
+      "index": 990,
+      "label": "flavor_detail_bitter_18_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nDark milik Pokémon lawan."
+    },
+    {
+      "index": 991,
+      "label": "flavor_detail_bitter_18_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Dark\nmilik Pokémon lawan."
+    },
+    {
+      "index": 992,
+      "label": "flavor_detail_bitter_19_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Steel\nmilik Pokémon lawan."
+    },
+    {
+      "index": 993,
+      "label": "flavor_detail_bitter_19_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nSteel milik Pokémon lawan."
+    },
+    {
+      "index": 994,
+      "label": "flavor_detail_bitter_19_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Steel\nmilik Pokémon lawan."
+    },
+    {
+      "index": 995,
+      "label": "flavor_detail_bitter_20_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini sedikit mengurangi damage\nyang diterima timmu dari jurus tipe Fairy\nmilik Pokémon lawan."
+    },
+    {
+      "index": 996,
+      "label": "flavor_detail_bitter_20_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini cukup banyak mengurangi\ndamage yang diterima timmu dari jurus tipe\nFairy milik Pokémon lawan."
+    },
+    {
+      "index": 997,
+      "label": "flavor_detail_bitter_20_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini sangat mengurangi damage\nyang diterima timmu dari jurus tipe Fairy\nmilik Pokémon lawan."
+    },
+    {
+      "index": 998,
+      "label": "flavor_detail_fresh_01_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu sedikit lebih\nberpeluang bertemu Pokémon berukuran besar."
+    },
+    {
+      "index": 999,
+      "label": "flavor_detail_fresh_01_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu lumayan lebih\nberpeluang bertemu Pokémon berukuran besar."
+    },
+    {
+      "index": 1000,
+      "label": "flavor_detail_fresh_01_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu jauh lebih\nberpeluang bertemu Pokémon berukuran besar."
+    },
+    {
+      "index": 1001,
+      "label": "flavor_detail_fresh_02_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu sedikit lebih\nberpeluang bertemu Pokémon berukuran kecil."
+    },
+    {
+      "index": 1002,
+      "label": "flavor_detail_fresh_02_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu lumayan lebih\nberpeluang bertemu Pokémon berukuran kecil."
+    },
+    {
+      "index": 1003,
+      "label": "flavor_detail_fresh_02_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu jauh lebih\nberpeluang bertemu Pokémon berukuran kecil."
+    },
+    {
+      "index": 1004,
+      "label": "flavor_detail_fresh_03_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu bertemu sedikit lebih\nbanyak Pokémon liar daripada biasanya."
+    },
+    {
+      "index": 1005,
+      "label": "flavor_detail_fresh_03_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu bertemu lumayan lebih\nbanyak Pokémon liar daripada biasanya."
+    },
+    {
+      "index": 1006,
+      "label": "flavor_detail_fresh_03_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuatmu bertemu jauh lebih\nbanyak Pokémon liar daripada biasanya."
+    },
+    {
+      "index": 1007,
+      "label": "flavor_detail_fresh_04_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Normal\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1008,
+      "label": "flavor_detail_fresh_04_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Normal\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1009,
+      "label": "flavor_detail_fresh_04_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Normal\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1010,
+      "label": "flavor_detail_fresh_05_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fire\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1011,
+      "label": "flavor_detail_fresh_05_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fire\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1012,
+      "label": "flavor_detail_fresh_05_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fire\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1013,
+      "label": "flavor_detail_fresh_06_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Water\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1014,
+      "label": "flavor_detail_fresh_06_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Water\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1015,
+      "label": "flavor_detail_fresh_06_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Water\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1016,
+      "label": "flavor_detail_fresh_07_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Electric\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1017,
+      "label": "flavor_detail_fresh_07_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Electric\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1018,
+      "label": "flavor_detail_fresh_07_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Electric\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1019,
+      "label": "flavor_detail_fresh_08_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Grass\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1020,
+      "label": "flavor_detail_fresh_08_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Grass\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1021,
+      "label": "flavor_detail_fresh_08_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Grass\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1022,
+      "label": "flavor_detail_fresh_09_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ice\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1023,
+      "label": "flavor_detail_fresh_09_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ice\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1024,
+      "label": "flavor_detail_fresh_09_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ice\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1025,
+      "label": "flavor_detail_fresh_10_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fighting\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1026,
+      "label": "flavor_detail_fresh_10_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fighting\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1027,
+      "label": "flavor_detail_fresh_10_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fighting\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1028,
+      "label": "flavor_detail_fresh_11_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Poison\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1029,
+      "label": "flavor_detail_fresh_11_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Poison\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1030,
+      "label": "flavor_detail_fresh_11_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Poison\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1031,
+      "label": "flavor_detail_fresh_12_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ground\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1032,
+      "label": "flavor_detail_fresh_12_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ground\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1033,
+      "label": "flavor_detail_fresh_12_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ground\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1034,
+      "label": "flavor_detail_fresh_13_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Flying\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1035,
+      "label": "flavor_detail_fresh_13_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Flying\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1036,
+      "label": "flavor_detail_fresh_13_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Flying\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1037,
+      "label": "flavor_detail_fresh_14_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Psychic\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1038,
+      "label": "flavor_detail_fresh_14_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Psychic\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1039,
+      "label": "flavor_detail_fresh_14_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Psychic\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1040,
+      "label": "flavor_detail_fresh_15_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Bug\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1041,
+      "label": "flavor_detail_fresh_15_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Bug\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1042,
+      "label": "flavor_detail_fresh_15_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Bug\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1043,
+      "label": "flavor_detail_fresh_16_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Rock\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1044,
+      "label": "flavor_detail_fresh_16_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Rock\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1045,
+      "label": "flavor_detail_fresh_16_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Rock\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1046,
+      "label": "flavor_detail_fresh_17_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ghost\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1047,
+      "label": "flavor_detail_fresh_17_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ghost\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1048,
+      "label": "flavor_detail_fresh_17_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Ghost\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1049,
+      "label": "flavor_detail_fresh_18_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Dragon\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1050,
+      "label": "flavor_detail_fresh_18_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Dragon\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1051,
+      "label": "flavor_detail_fresh_18_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Dragon\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1052,
+      "label": "flavor_detail_fresh_19_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Dark\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1053,
+      "label": "flavor_detail_fresh_19_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Dark\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1054,
+      "label": "flavor_detail_fresh_19_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Dark\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1055,
+      "label": "flavor_detail_fresh_20_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Steel\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1056,
+      "label": "flavor_detail_fresh_20_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Steel\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1057,
+      "label": "flavor_detail_fresh_20_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Steel\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1058,
+      "label": "flavor_detail_fresh_21_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fairy\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1059,
+      "label": "flavor_detail_fresh_21_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fairy\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1060,
+      "label": "flavor_detail_fresh_21_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat Pokémon tipe Fairy\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1061,
+      "label": "flavor_detail_fresh_22_lv1",
+      "flags": 0,
+      "text": "Kekuatan ini membuat semua tipe Pokémon\nsedikit lebih mudah ditangkap."
+    },
+    {
+      "index": 1062,
+      "label": "flavor_detail_fresh_22_lv2",
+      "flags": 0,
+      "text": "Kekuatan ini membuat semua tipe Pokémon\nlumayan lebih mudah ditangkap."
+    },
+    {
+      "index": 1063,
+      "label": "flavor_detail_fresh_22_lv3",
+      "flags": 0,
+      "text": "Kekuatan ini membuat semua tipe Pokémon\njauh lebih mudah ditangkap."
+    },
+    {
+      "index": 1064,
+      "label": "flavor_detail_sp_01",
+      "flags": 0,
+      "text": "Donat ini membuat kamu bisa masuk ke\ndistorsi raksasa yang muncul di langit\ndi atas Prism Tower."
+    },
+    {
+      "index": 1065,
+      "label": "flavor_detail_sp_02",
+      "flags": 0,
+      "text": "Donat ini membuat kamu bisa masuk ke\ndistorsi merah delima, tempat Groudon\nkonon bersemayam di baliknya."
+    },
+    {
+      "index": 1066,
+      "label": "flavor_detail_sp_03",
+      "flags": 0,
+      "text": "Donat ini membuat kamu bisa masuk ke\ndistorsi biru safir, tempat Kyogre\nkonon bersemayam di baliknya."
+    },
+    {
+      "index": 1067,
+      "label": "flavor_detail_sp_04",
+      "flags": 0,
+      "text": "Donat ini membuat kamu bisa masuk ke\ndistorsi hijau zamrud, tempat Rayquaza\nkonon bersemayam di baliknya."
+    },
+    {
+      "index": 1068,
+      "label": "flavor_detail_sp_05",
+      "flags": 0,
+      "text": "Donat ini membuat kamu bisa masuk ke\ndistorsi kuning cerah yang berderak\ndengan energi listrik."
+    }
+  ]
+}

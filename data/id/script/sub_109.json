@@ -1,0 +1,235 @@
+{
+  "category": "script",
+  "stem": "sub_109",
+  "rel_dat_path": "ik_message/dat/English/script/sub_109.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_f1fc9d7d3773a6ef170d3a8c8bf912e2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_109_001_talk_01",
+      "flags": 0,
+      "text": "Kamu harus bantu aku!{VAR:0114:0185}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_109_001_talk_08",
+      "flags": 0,
+      "text": "Adik perempuanku pergi mengejar Litwick!{VAR:0114:0185}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_109_001_talk_02",
+      "flags": 4,
+      "text": "Aku pernah dengar soal Litwick... Mereka itu\nPokémon yang mengisap energi kehidupan!{VAR:0114:0185}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_109_001_talk_06",
+      "flags": 0,
+      "text": "Gimana kalau energi hidup adikku terkuras...?\nGimana kalau dia gak pernah kembali...?{VAR:0114:0185}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_109_001_talk_07",
+      "flags": 0,
+      "text": "Tolong! Kamu harus bantu aku mencari adikku!{VAR:0114:0185}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_109_001_talk_09",
+      "flags": 0,
+      "text": "Wus... Syuu..."
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_109_001_talk_10",
+      "flags": 0,
+      "text": "Itu tadi Litwick!{VAR:0114:0185}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_109_001_talk_11",
+      "flags": 0,
+      "text": "Mungkin kalau kita ikuti, kita bisa menemukan\nadikku!{VAR:0114:0185}"
+    },
+    {
+      "index": 9,
+      "label": "msg_959d9a9510322e04859c088250f23b20",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_109_002_talk_01",
+      "flags": 4,
+      "text": "Pasti kalau ikuti Litwick itu, adikku ketemu!{VAR:0114:0185}"
+    },
+    {
+      "index": 11,
+      "label": "msg_7b4ea893c6efbed9110498f199d56527",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_109_003_talk_01",
+      "flags": 0,
+      "text": "Litwick pergi ke arah sana!{VAR:0114:0185}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_109_004_talk_01",
+      "flags": 4,
+      "text": "Dia ada di sebelah sana!{VAR:0114:0185}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_109_005_talk_01",
+      "flags": 4,
+      "text": "Dia melompat turun ke arah sungai!{VAR:0114:0185}"
+    },
+    {
+      "index": 15,
+      "label": "msg_db3f41e7b853c1e8ff3ddf7a76164087",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_109_010_sys_01",
+      "flags": 0,
+      "text": "Kayaknya gak ada satu pun Pokémon liar\ndi sekitar sini..."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_109_010_sys_02",
+      "flags": 0,
+      "text": "Mungkin sebaiknya kamu masuk lebih dalam ke\nsaluran air buat memeriksa."
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_109_010_talk_01",
+      "flags": 4,
+      "text": "Apa adikku beneran di bawah sini? Semoga dia\nbaik-baik saja...{VAR:0114:0185}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_109_010_talk_02",
+      "flags": 0,
+      "text": "Cepat! Jangan sampai kita kehilangan jejaknya!{VAR:0114:0185}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_109_010_talk_03",
+      "flags": 0,
+      "text": "Apa dia masuk ke sana...?{VAR:0114:0185}"
+    },
+    {
+      "index": 21,
+      "label": "msg_7ee43ca3464c0b1b7c71f46c95637c17",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_109_020_talk_01",
+      "flags": 0,
+      "text": "Siapa kamu...?{VAR:0114:0022}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_109_020_select_01",
+      "flags": 0,
+      "text": "Consei memintaku membantu"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_109_020_select_02",
+      "flags": 0,
+      "text": "Litwick tadi pergi ke mana?"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_109_020_talk_02",
+      "flags": 4,
+      "text": "Oh... Jadi kamu datang mencariku?{VAR:0114:0022}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_109_020_talk_18",
+      "flags": 0,
+      "text": "Kakakku terlalu khawatir...{VAR:0114:0022}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_109_020_talk_19",
+      "flags": 0,
+      "text": "Hihi... Yah, kami hampir selesai kok di sini...{VAR:0114:0022}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_109_020_talk_03",
+      "flags": 0,
+      "text": "Hei! Kamu gak apa-apa?!{VAR:0114:0185}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_109_020_talk_04",
+      "flags": 4,
+      "text": "Syukurlah... Aku khawatir kamu gak bakal\nbangun lagi.{VAR:0114:0185}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_109_020_talk_05",
+      "flags": 0,
+      "text": "Adikku bilang dia ke sini buat bantu\nLitwick ini.{VAR:0114:0185}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_109_020_talk_06",
+      "flags": 0,
+      "text": "Kasihan dia kelihatan lemas banget, jadi\nkubiarkan dia menyerap sedikit energi hidupku.{VAR:0114:0022}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_109_020_talk_20",
+      "flags": 4,
+      "text": "Aku dengar dari orang, itu yang bikin Litwick\ntetap senang dan sehat...{VAR:0114:0022}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_109_020_talk_07",
+      "flags": 0,
+      "text": "H-hal kayak gitu serahin ke orang dewasa kayak\nakulah! Energi hidupku jauh lebih banyak!{VAR:0114:0185}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_109_020_talk_08",
+      "flags": 0,
+      "text": "Iya deh, kayaknya...{VAR:0114:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_109_020_talk_09",
+      "flags": 0,
+      "text": "Makasih ya sudah datang mencariku.{VAR:0114:0022}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_109_020_talk_16",
+      "flags": 0,
+      "text": "Dadah. Semoga sekarang kamu baikan, Litwick.{VAR:0114:0022}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_109_020_talk_17",
+      "flags": 0,
+      "text": "Popopo!"
+    }
+  ]
+}

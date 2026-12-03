@@ -1,0 +1,379 @@
+{
+  "category": "sk",
+  "stem": "sub_136",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_136.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_136_001_talk_01",
+      "flags": 4,
+      "text": "Aku sih bukannya tak suka Opsi 2 dan Opsi 3.\nCuma menurutku Opsi 1 paling pas.{VAR:0114:01B2}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_136_001_talk_02",
+      "flags": 0,
+      "text": "Opsi 1 dan Opsi 3 kurang greget. Menurutku\nkita pilih usulku saja: Opsi 2.{VAR:0114:01B3}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_136_001_talk_03",
+      "flags": 0,
+      "text": "Usulanku, Opsi 3, itu yang paling cocok.\nTapi kalian berdua keras kepala sekali, ya?{VAR:0114:01B4}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_136_001_talk_04",
+      "flags": 0,
+      "text": "Kalau begitu, bagaimana kalau kita tanya\npendapat anak muda ini saja?{VAR:0114:01B2}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_136_001_talk_05",
+      "flags": 0,
+      "text": "Nah, akhirnya ada ide bagus! Kita tidak bakal\nkelar kalau cuma berdebat sendiri.{VAR:0114:01B3}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_136_001_talk_06",
+      "flags": 0,
+      "text": "Hei, kamu! Anak muda! Bisa bantu kami sebentar?{VAR:0114:01B4}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_136_001_talk_07",
+      "flags": 0,
+      "text": "Begini, jalan ini butuh nama baru—nama yang\nbakal langsung menarik perhatian orang.{VAR:0114:01B3}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_136_001_talk_08",
+      "flags": 0,
+      "text": "Kami ingin mengundang lebih banyak pengunjung\ndengan nama yang memicu imajinasi.{VAR:0114:01B3}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_136_001_talk_09",
+      "flags": 0,
+      "text": "Jadi, bantu kami memilih, ya? Lagi pula, kota\nini kelak jadi milik generasimu.{VAR:0114:01B4}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_136_001_talk_10",
+      "flags": 0,
+      "text": "Kami masing-masing punya ide sendiri.{VAR:0114:01B2}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_136_001_talk_11",
+      "flags": 0,
+      "text": "Ideku {VAR:FF00:0006}Lumiose Grand Avenue{VAR:FF00:0000}.{VAR:BE01}\nMemang agak terlalu megah untuk jalan kecil\nini, tapi itu bakal memikat pengunjung!{VAR:0114:01B2}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_136_001_talk_12",
+      "flags": 0,
+      "text": "Usulanku {VAR:FF00:0006}Mega Evolution Road{VAR:FF00:0000}.{VAR:BE01}\nMemang tak ada apa-apa soal Mega Evolution di\nsini sih, tapi kedengarannya keren, kan?{VAR:0114:01B3}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_136_001_talk_13",
+      "flags": 4,
+      "text": "Aku mengusulkan {VAR:FF00:0006}Borevard Boulevard{VAR:FF00:0000}.{VAR:BE01}\nSekalian saja beri tahu orang apa adanya,\njalannya memang membosankan sekali.{VAR:0114:01B4}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_136_001_talk_14",
+      "flags": 0,
+      "text": "Semuanya punya nilai jual, tapi belum ada\npemenang jelasnya.{VAR:BE01}\nRasanya kayak muter-muter antara tipe Fire,\nWater, dan Grass saja!{VAR:0114:01B2}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_136_001_talk_15",
+      "flags": 0,
+      "text": "Bagaimana menurutmu? Nama mana yang kamu pilih?{VAR:0114:01B3}"
+    },
+    {
+      "index": 15,
+      "label": "msg_0e84878e1491240501c31356f33201d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_136_010_talk_01",
+      "flags": 0,
+      "text": "Sudah memutuskan? Tahu kan nama mana yang\npaling pas untuk jalan kami?{VAR:0114:01B2}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_136_010_select_01",
+      "flags": 4,
+      "text": "Sudah kutentukan"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_136_010_select_02",
+      "flags": 0,
+      "text": "Biar kupikir dulu..."
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_136_010_talk_02",
+      "flags": 4,
+      "text": "Oh! Ayo langsung saja kita dengar!\nIde siapa di antara kami yang menang?{VAR:0114:01B3}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_136_010_select_11",
+      "flags": 4,
+      "text": "Opsi 1: Lumiose Grand Avenue"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_136_010_select_12",
+      "flags": 4,
+      "text": "Opsi 2: Mega Evolution Road"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_136_010_select_13",
+      "flags": 4,
+      "text": "Opsi 3: Borevard Boulevard"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_136_010_select_14",
+      "flags": 4,
+      "text": "Aku punya ide yang lebih bagus"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_136_010_talk_03",
+      "flags": 0,
+      "text": "Lumiose Grand Avenue!{VAR:BE01}\nYa! Memang agak berlebihan sekarang, tapi\nnanti jalan ini pasti pantas menyandangnya!{VAR:0114:01B2}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_136_010_talk_04",
+      "flags": 0,
+      "text": "Mega Evolution Road, mantap!{VAR:BE01}\nNanti orang-orang pasti bakal bikin cerita\nsendiri soal bagaimana Mega Evolution tumbuh{VAR:BE00}\ndan berkembang di kawasan ini!{VAR:0114:01B3}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_136_010_talk_05",
+      "flags": 0,
+      "text": "Ya! Borevard Boulevard!{VAR:BE01}\nCuma itu satu-satunya nama yang cocok\nuntuk jalan ini!{VAR:0114:01B4}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_136_010_talk_06",
+      "flags": 0,
+      "text": "K-kamu mau membuang semua usulan kami dan\nmulai merancang dari nol lagi?!{VAR:0114:01B4}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_136_010_talk_07",
+      "flags": 0,
+      "text": "{VAR:1003}{VAR:0100:0002}!{VAR:0114:01B3}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_136_010_talk_08",
+      "flags": 4,
+      "text": "Menurutku itu sempurna!{VAR:0114:01B2}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_136_010_talk_09",
+      "flags": 4,
+      "text": "Aku setuju.{VAR:0114:01B3}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_136_010_talk_10",
+      "flags": 4,
+      "text": "Aku juga sependapat! Ide itu sama sekali\ngak membosankan!{VAR:0114:01B4}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_136_010_talk_11",
+      "flags": 0,
+      "text": "Mulai hari ini, jalan ini akan dikenal\ndengan nama {VAR:1003}{VAR:0100:0002}!{VAR:0114:01B3}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_136_010_talk_13",
+      "flags": 0,
+      "text": "Mulai hari ini dan seterusnya, nama jalan ini\nadalah Lumiose Grand Avenue!{VAR:0114:01B3}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_136_010_talk_14",
+      "flags": 0,
+      "text": "Mulai hari ini dan seterusnya, nama jalan ini\nadalah Mega Evolution Road!{VAR:0114:01B3}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_136_010_talk_15",
+      "flags": 0,
+      "text": "Mulai hari ini dan seterusnya, nama jalan ini\nadalah Borevard Boulevard!{VAR:0114:01B3}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_136_010_talk_12",
+      "flags": 4,
+      "text": "Semoga semua warga Lumiose segera memakai\nnama itu.{VAR:0114:01B4}"
+    },
+    {
+      "index": 37,
+      "label": "msg_578543c307c9b6e718ce7b5e983a2c61",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_136_255_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:1003}{VAR:0100:0002}! Ya, nama itu\nmemang terdengar keren di telinga.{VAR:0114:01B2}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_136_255_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Semoga peta kita segera diperbarui jadi\n“{VAR:1003}{VAR:0100:0002}”!{VAR:0114:01B3}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_136_255_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Aku harap nama {VAR:1003}{VAR:0100:0002}\nbisa cepat populer!{VAR:0114:01B4}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_136_255_speech_04",
+      "flags": 0,
+      "text": "{VAR:1003}{VAR:0100:0002}!\nTerdengar keren juga. {ICON:Text_icon1}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_136_255_speech_05",
+      "flags": 0,
+      "text": "Ya, ini pasti\n“{VAR:1003}{VAR:0100:0002}”! {ICON:Text_icon1}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_136_255_speech_06",
+      "flags": 0,
+      "text": "Nikmati setiap langkahmu\ndi {VAR:1003}{VAR:0100:0002}! {ICON:Text_icon1}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_136_255_talk_11",
+      "flags": 0,
+      "text": "Lumiose Grand Avenue! Ya, nama itu\nmemang terdengar keren di telinga.{VAR:0114:01B2}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_136_255_talk_12",
+      "flags": 0,
+      "text": "Semoga peta kita segera diperbarui jadi\n“Lumiose Grand Avenue”!{VAR:0114:01B3}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_136_255_talk_13",
+      "flags": 4,
+      "text": "Aku harap nama Lumiose Grand Avenue\nbisa cepat populer!{VAR:0114:01B4}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_136_255_speech_14",
+      "flags": 0,
+      "text": "Lumiose Grand Avenue!\nTerdengar keren juga. {ICON:Text_icon1}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_136_255_speech_15",
+      "flags": 0,
+      "text": "Ya, ini jelas layak disebut\n“Lumiose Grand Avenue”! {ICON:Text_icon1}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_136_255_speech_16",
+      "flags": 0,
+      "text": "Semoga jalan-jalan di Lumiose\nGrand Avenue menyenangkan! {ICON:Text_icon1}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_136_255_talk_21",
+      "flags": 0,
+      "text": "Mega Evolution Road! Ya, nama itu\nmemang terdengar keren di telinga.{VAR:0114:01B2}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_136_255_talk_22",
+      "flags": 0,
+      "text": "Semoga peta kita segera diperbarui jadi\n“Mega Evolution Road”!{VAR:0114:01B3}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_136_255_talk_23",
+      "flags": 4,
+      "text": "Aku harap nama Mega Evolution Road\nbisa cepat populer!{VAR:0114:01B4}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_136_255_speech_24",
+      "flags": 0,
+      "text": "Mega Evolution Road!\nTerdengar keren juga. {ICON:Text_icon1}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_136_255_speech_25",
+      "flags": 0,
+      "text": "Ya, ini jelas layak disebut\n“Mega Evolution Road”! {ICON:Text_icon1}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_136_255_speech_26",
+      "flags": 0,
+      "text": "Semoga jalan-jalan di Mega\nEvolution Road menyenangkan! {ICON:Text_icon1}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_136_255_talk_31",
+      "flags": 0,
+      "text": "Borevard Boulevard! Ya, nama itu\nmemang terdengar keren di telinga.{VAR:0114:01B2}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_136_255_talk_32",
+      "flags": 0,
+      "text": "Semoga peta kita segera diperbarui jadi\n“Borevard Boulevard”!{VAR:0114:01B3}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_136_255_talk_33",
+      "flags": 4,
+      "text": "Aku harap nama Borevard Boulevard\nbisa cepat populer!{VAR:0114:01B4}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_136_255_speech_34",
+      "flags": 0,
+      "text": "Borevard Boulevard!\nTerdengar keren juga. {ICON:Text_icon1}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_136_255_speech_35",
+      "flags": 0,
+      "text": "Ya, ini jelas layak disebut\n“Borevard Boulevard”! {ICON:Text_icon1}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_136_255_speech_36",
+      "flags": 0,
+      "text": "Semoga jalan-jalan di Borevard\nBoulevard menyenangkan! {ICON:Text_icon1}"
+    }
+  ]
+}

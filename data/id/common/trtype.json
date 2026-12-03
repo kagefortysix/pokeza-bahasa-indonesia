@@ -1,0 +1,457 @@
+{
+  "category": "common",
+  "stem": "trtype",
+  "rel_dat_path": "ik_message/dat/English/common/trtype.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "MSG_TRTYPE_HERO",
+      "flags": 0,
+      "text": "Pokémon Trainer"
+    },
+    {
+      "index": 1,
+      "label": "MSG_TRTYPE_HEROINE",
+      "flags": 0,
+      "text": "Pokémon Trainer"
+    },
+    {
+      "index": 2,
+      "label": "MSG_TRTYPE_CHAMPION",
+      "flags": 0,
+      "text": "Juara"
+    },
+    {
+      "index": 3,
+      "label": "MSG_TRTYPE_E4",
+      "flags": 132,
+      "text": "Elite Four"
+    },
+    {
+      "index": 4,
+      "label": "MSG_TRTYPE_E4_F",
+      "flags": 132,
+      "text": "Elite Four"
+    },
+    {
+      "index": 5,
+      "label": "MSG_TRTYPE_TRAINER",
+      "flags": 512,
+      "text": "Pokémon Trainer"
+    },
+    {
+      "index": 6,
+      "label": "MSG_TRTYPE_TRAINER_F",
+      "flags": 512,
+      "text": "Pokémon Trainer"
+    },
+    {
+      "index": 7,
+      "label": "MSG_TRTYPE_GYMLEADER",
+      "flags": 512,
+      "text": "Gym Leader"
+    },
+    {
+      "index": 8,
+      "label": "MSG_TRTYPE_GYMLEADER_F",
+      "flags": 512,
+      "text": "Gym Leader"
+    },
+    {
+      "index": 9,
+      "label": "MSG_TRTYPE_TANPAN",
+      "flags": 768,
+      "text": "Anak Muda"
+    },
+    {
+      "index": 10,
+      "label": "MSG_TRTYPE_BUSINESS",
+      "flags": 772,
+      "text": "Pekerja Kantoran"
+    },
+    {
+      "index": 11,
+      "label": "MSG_TRTYPE_OL",
+      "flags": 772,
+      "text": "Pekerja Kantoran"
+    },
+    {
+      "index": 12,
+      "label": "MSG_TRTYPE_CHEF",
+      "flags": 768,
+      "text": "Koki"
+    },
+    {
+      "index": 13,
+      "label": "MSG_TRTYPE_WAITER",
+      "flags": 768,
+      "text": "Pelayan Pria"
+    },
+    {
+      "index": 14,
+      "label": "MSG_TRTYPE_WAITERESS",
+      "flags": 768,
+      "text": "Pelayan Wanita"
+    },
+    {
+      "index": 15,
+      "label": "MSG_TRTYPE_WORKERM",
+      "flags": 768,
+      "text": "Pekerja"
+    },
+    {
+      "index": 16,
+      "label": "MSG_TRTYPE_ARTIST",
+      "flags": 772,
+      "text": "Seniman"
+    },
+    {
+      "index": 17,
+      "label": "MSG_TRTYPE_BACKPACKER",
+      "flags": 768,
+      "text": "Backpacker"
+    },
+    {
+      "index": 18,
+      "label": "MSG_TRTYPE_BACKPACKER_F",
+      "flags": 768,
+      "text": "Backpacker"
+    },
+    {
+      "index": 19,
+      "label": "MSG_TRTYPE_KARATE",
+      "flags": 768,
+      "text": "Sabuk Hitam"
+    },
+    {
+      "index": 20,
+      "label": "MSG_TRTYPE_MODEL",
+      "flags": 768,
+      "text": "Model"
+    },
+    {
+      "index": 21,
+      "label": "MSG_TRTYPE_MUSICIAN",
+      "flags": 768,
+      "text": "Musisi"
+    },
+    {
+      "index": 22,
+      "label": "MSG_TRTYPE_BIRDDRIBER",
+      "flags": 768,
+      "text": "Pengemudi"
+    },
+    {
+      "index": 23,
+      "label": "MSG_TRTYPE_BIRDDRIBER_F",
+      "flags": 768,
+      "text": "Pengemudi"
+    },
+    {
+      "index": 24,
+      "label": "MSG_TRTYPE_RESEARCHER",
+      "flags": 768,
+      "text": "Ilmuwan"
+    },
+    {
+      "index": 25,
+      "label": "MSG_TRTYPE_MANIA",
+      "flags": 768,
+      "text": "Poké Maniac"
+    },
+    {
+      "index": 26,
+      "label": "MSG_TRTYPE_MOUNTAINGIRL",
+      "flags": 768,
+      "text": "Pendaki"
+    },
+    {
+      "index": 27,
+      "label": "MSG_TRTYPE_CLEANING",
+      "flags": 768,
+      "text": "Petugas Kebersihan"
+    },
+    {
+      "index": 28,
+      "label": "MSG_TRTYPE_DRAGONTAMER",
+      "flags": 768,
+      "text": "Penjinak Naga"
+    },
+    {
+      "index": 29,
+      "label": "MSG_TRTYPE_STUDENT",
+      "flags": 768,
+      "text": "Pelajar"
+    },
+    {
+      "index": 30,
+      "label": "MSG_TRTYPE_RICH",
+      "flags": 512,
+      "text": "Sosialita"
+    },
+    {
+      "index": 31,
+      "label": "MSG_TRTYPE_DELIVERY",
+      "flags": 768,
+      "text": "Kurir"
+    },
+    {
+      "index": 32,
+      "label": "MSG_TRTYPE_DELIVERY_F",
+      "flags": 768,
+      "text": "Kurir"
+    },
+    {
+      "index": 33,
+      "label": "MSG_TRTYPE_STAR_F_MZ",
+      "flags": 640,
+      "text": "Team MZ"
+    },
+    {
+      "index": 34,
+      "label": "MSG_TRTYPE_STAR_F_QUASAR",
+      "flags": 640,
+      "text": "Quasartico Inc."
+    },
+    {
+      "index": 35,
+      "label": "MSG_TRTYPE_STAR_F_DG4",
+      "flags": 640,
+      "text": "DYN4MO"
+    },
+    {
+      "index": 36,
+      "label": "MSG_TRTYPE_STAR_F_JUSTICE",
+      "flags": 128,
+      "text": "Fist of Justice"
+    },
+    {
+      "index": 37,
+      "label": "MSG_TRTYPE_STAR_F_SABI",
+      "flags": 0,
+      "text": "Rust Syndicate"
+    },
+    {
+      "index": 38,
+      "label": "MSG_TRTYPE_STAR_F_MSBC",
+      "flags": 128,
+      "text": "SBC"
+    },
+    {
+      "index": 39,
+      "label": "MSG_TRTYPE_STAR_F_MSBC_F",
+      "flags": 128,
+      "text": "SBC"
+    },
+    {
+      "index": 40,
+      "label": "MSG_TRTYPE_STAR_F_NUVO",
+      "flags": 640,
+      "text": "Team Flare Nouveau"
+    },
+    {
+      "index": 41,
+      "label": "MSG_TRTYPE_STAR_F_JOGGER",
+      "flags": 768,
+      "text": "Pelari"
+    },
+    {
+      "index": 42,
+      "label": "MSG_TRTYPE_STAR_F_JOGGER_F",
+      "flags": 768,
+      "text": "Pelari"
+    },
+    {
+      "index": 43,
+      "label": "MSG_TRTYPE_SKID",
+      "flags": 768,
+      "text": "Anak SD"
+    },
+    {
+      "index": 44,
+      "label": "MSG_TRTYPE_SKID_F",
+      "flags": 768,
+      "text": "Anak SD"
+    },
+    {
+      "index": 45,
+      "label": "MSG_TRTYPE_POLICE",
+      "flags": 768,
+      "text": "Petugas Polisi"
+    },
+    {
+      "index": 46,
+      "label": "MSG_TRTYPE_POLICE_F",
+      "flags": 768,
+      "text": "Petugas Polisi"
+    },
+    {
+      "index": 47,
+      "label": "MSG_TRTYPE_DHUSBAND",
+      "flags": 768,
+      "text": "Veteran"
+    },
+    {
+      "index": 48,
+      "label": "MSG_TRTYPE_DHUSBAND_F",
+      "flags": 768,
+      "text": "Veteran"
+    },
+    {
+      "index": 49,
+      "label": "MSG_TRTYPE_TOURISTW",
+      "flags": 768,
+      "text": "Wisatawan"
+    },
+    {
+      "index": 50,
+      "label": "MSG_TRTYPE_TOURISTM",
+      "flags": 768,
+      "text": "Wisatawan"
+    },
+    {
+      "index": 51,
+      "label": "MSG_TRTYPE_COLLECTOR",
+      "flags": 768,
+      "text": "Kolektor"
+    },
+    {
+      "index": 52,
+      "label": "MSG_TRTYPE_ELITEW",
+      "flags": 516,
+      "text": "Ace Trainer"
+    },
+    {
+      "index": 53,
+      "label": "MSG_TRTYPE_ELITEM",
+      "flags": 516,
+      "text": "Ace Trainer"
+    },
+    {
+      "index": 54,
+      "label": "MSG_TRTYPE_PRINCESS",
+      "flags": 512,
+      "text": "Nona Terhormat"
+    },
+    {
+      "index": 55,
+      "label": "MSG_TRTYPE_PRINCE",
+      "flags": 768,
+      "text": "Anak Orang Kaya"
+    },
+    {
+      "index": 56,
+      "label": "MSG_TRTYPE_KIMONO",
+      "flags": 768,
+      "text": "Gadis Furisode"
+    },
+    {
+      "index": 57,
+      "label": "MSG_TRTYPE_OCCULTW",
+      "flags": 768,
+      "text": "Maniak Mistis"
+    },
+    {
+      "index": 58,
+      "label": "MSG_TRTYPE_HOPEW",
+      "flags": 768,
+      "text": "Bintang Baru"
+    },
+    {
+      "index": 59,
+      "label": "MSG_TRTYPE_HOPEM",
+      "flags": 768,
+      "text": "Bintang Baru"
+    },
+    {
+      "index": 60,
+      "label": "MSG_TRTYPE_BATTLEG",
+      "flags": 768,
+      "text": "Gadis Petarung"
+    },
+    {
+      "index": 61,
+      "label": "MSG_TRTYPE_DETECTIVE",
+      "flags": 512,
+      "text": "Detektif"
+    },
+    {
+      "index": 62,
+      "label": "MSG_TRTYPE_PCFRONT",
+      "flags": 768,
+      "text": "Petugas Pokémon Center"
+    },
+    {
+      "index": 63,
+      "label": "MSG_TRTYPE_MASTER",
+      "flags": 772,
+      "text": "Pemilik"
+    },
+    {
+      "index": 64,
+      "label": "MSG_TRTYPE_GARSON",
+      "flags": 768,
+      "text": "Garçon"
+    },
+    {
+      "index": 65,
+      "label": "MSG_TRTYPE_VETERANWEP",
+      "flags": 768,
+      "text": "Wanita Mencurigakan"
+    },
+    {
+      "index": 66,
+      "label": "MSG_TRTYPE_GOURMET",
+      "flags": 768,
+      "text": "Pencinta Kuliner"
+    },
+    {
+      "index": 67,
+      "label": "MSG_TRTYPE_GOURMETW",
+      "flags": 768,
+      "text": "Pencinta Kuliner"
+    },
+    {
+      "index": 68,
+      "label": "MSG_TRTYPE_KEEPERS",
+      "flags": 128,
+      "text": "Kelompok Keamanan Lumiose"
+    },
+    {
+      "index": 69,
+      "label": "MSG_TRTYPE_STAR_F_SABI_F",
+      "flags": 128,
+      "text": "Rust Syndicate"
+    },
+    {
+      "index": 70,
+      "label": "msg_20ddc51414276ec5544943a1e56cf211",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 71,
+      "label": "msg_40c0494aaf2e2dd6d92e6ff21e664994",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 72,
+      "label": "msg_34de6c4c08d18af9aaf18e2fbdb4e3da",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 73,
+      "label": "msg_2b881f8e48614a8e9a495309375f6ca8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 74,
+      "label": "msg_b3d350a1077278addd8d9c1886d1ac1e",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

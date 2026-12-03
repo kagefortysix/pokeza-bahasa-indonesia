@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "sub_063",
+  "rel_dat_path": "ik_message/dat/English/script/sub_063.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_25b405dc9e0d8ecad81239b9af1b93d3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_063_001_talk_01",
+      "flags": 0,
+      "text": "“Move pembeku itu sangat kuat. Pokémon-mu\nbakal tak berdaya saat membeku keras.{VAR:0114:0162}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_063_001_talk_02",
+      "flags": 0,
+      "text": "“Soalnya Pokémon yang membeku tak bisa berbuat\napa-apa dalam pertarungan”...{VAR:0114:0162}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_063_001_talk_03",
+      "flags": 4,
+      "text": "Ehem. Kelihatan kan kalau aku lagi menirukan\nTrainer favoritku?{VAR:BE01}\nDia pakai Pokémon tipe Ice, jadi aku ikut!{VAR:0114:0162}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_063_001_talk_04",
+      "flags": 0,
+      "text": "Nah, bagaimana?{VAR:BE01}\nMau bertarung dingin-dingin melawan Pokémon\ntipe Ice milikku?{VAR:0114:0162}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_063_001_talk_05",
+      "flags": 4,
+      "text": "Kalau kedinginan sampai ke tulang terdengar\nasik buatmu, bilang saja ya!{VAR:0114:0162}"
+    },
+    {
+      "index": 6,
+      "label": "msg_f921bd9a8f937a6e66cbad8088a22b99",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_063_010_talk_01",
+      "flags": 4,
+      "text": "Siap bertarung melawan tim tipe Ice milikku?{VAR:0114:0162}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_063_010_select_01",
+      "flags": 0,
+      "text": "Ya!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_063_010_select_02",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_063_010_talk_02",
+      "flags": 0,
+      "text": "Wajar sih—terlalu dingin memang tak bagus.\nTapi kabari aku kalau berubah pikiran, ya!{VAR:0114:0162}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_063_010_talk_03",
+      "flags": 0,
+      "text": "Kalau begitu, saatnya kutipan ikonik lain dari\nTrainer favoritku! Ehem.{VAR:0114:0162}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_063_010_talk_04",
+      "flags": 0,
+      "text": "“Hahaha! Apa kamu sudah siap?”{VAR:0114:0162}"
+    },
+    {
+      "index": 13,
+      "label": "msg_08c3a8a7c33d238a8b93e23543728126",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_063_020_talk_01",
+      "flags": 0,
+      "text": "“Kamu lebih hebat dari dugaanku!{VAR:BE01}\n“Silakan lanjutkan perjalananmu!”{VAR:0114:0162}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_063_020_talk_06",
+      "flags": 0,
+      "text": "Hm... Kayaknya aku agak berlebihan pakai\nkutipannya.{VAR:0114:0162}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_063_020_talk_02",
+      "flags": 4,
+      "text": "Pokoknya, kamu kuat banget!{VAR:BE01}\nSedikit tips dariku—tak usah panik kalau\nPokémon-mu beku. Mereka akan mencair sendiri.{VAR:0114:0162}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_063_020_talk_03",
+      "flags": 4,
+      "text": "Atau kamu bisa pakai Flame Wheel, Steam\nEruption, atau Flare Blitz buat melelehkan es{VAR:BE00}\nkalau Pokémon-mu punya salah satu Move itu!{VAR:0114:0162}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_063_020_talk_04",
+      "flags": 0,
+      "text": "Tahu gak, aneh sekaligus keren ada tempat\nseperti ini di Lumiose. Kayak padang es!{VAR:0114:0162}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_063_020_talk_05",
+      "flags": 0,
+      "text": "Sekarang makin banyak Pokémon liar di kota,\nkita jadi bisa menikmati banyak hal baru!{VAR:BE01}\nNgomong-ngomong, aku tak sabar makan granita\ndingin bareng Pokémon tipe Ice milikku!{VAR:0114:0162}"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "category": "script",
+  "stem": "sub_037",
+  "rel_dat_path": "ik_message/dat/English/script/sub_037.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_8129d26be192fb6d089109c9b3b88147",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_037_001_talk_01",
+      "flags": 0,
+      "text": "Rasakan ENERGINYA!!!{VAR:0114:0146}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_037_001_talk_02",
+      "flags": 0,
+      "text": "Kalau Pokémon kamu memakai Focus Energy,\nserangannya lebih berpeluang kena CRITICAL hit!{VAR:0114:0146}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_037_001_talk_04",
+      "flags": 4,
+      "text": "Kalau ide Pokémon-ku memakai Focus Energy\ntidak bikin kamu KETAKUTAN, ayo bertarung!{VAR:0114:0146}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_037_001_talk_05",
+      "flags": 0,
+      "text": "Kabari aku kalau kamu sudah siap BERAKSI!{VAR:0114:0146}"
+    },
+    {
+      "index": 5,
+      "label": "msg_8f2283a3129932edb70731fabd24ef59",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_037_010_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu nggak takut sama Focus Energy,\nayo BERTARUNG!{VAR:0114:0146}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_037_010_select_01",
+      "flags": 0,
+      "text": "Siap—nggak ada kata takut!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_037_010_select_02",
+      "flags": 0,
+      "text": "Nggak dulu—aku ngeri banget"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_037_010_talk_02",
+      "flags": 0,
+      "text": "Ya kan, kena damage critical hit itu SAKIT\nbanget! Focus Energy emang GILA!{VAR:0114:0146}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_037_010_talk_03",
+      "flags": 0,
+      "text": "Nah, itu baru semangat! Ayo KITA MULAI!{VAR:0114:0146}"
+    },
+    {
+      "index": 11,
+      "label": "msg_d6228d018af937dc9d92917e0b81a1fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_037_020_talk_01",
+      "flags": 0,
+      "text": "Gah! Kamu menaklukkan taktik penuh energiku\nDAN Focus Energy Pokémon-ku! Luar biasa!{VAR:0114:0146}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_037_020_talk_04",
+      "flags": 0,
+      "text": "Seperti kataku tadi, Focus Energy bikin\nserangan penggunanya lebih sering critical hit!{VAR:0114:0146}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_037_020_talk_05",
+      "flags": 0,
+      "text": "Nah, apa jadinya kalau digabung dengan Move\nyang memang gampang kena critical hit, ha?!{VAR:BE01}\nAtau kalau digabung dengan Item yang menaikkan\nrasio critical hit?!{VAR:0114:0146}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_037_020_talk_06",
+      "flags": 0,
+      "text": "Wah, aku harus balik ke kantor SEKARANG JUGA\nbuat melakukan beberapa eksperimen!{VAR:BE01}\nTapi harus tarik napas dalam-dalam dulu buat\nfokusin energiku! Fwiiih... Haaah...{VAR:0114:0146}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_037_020_talk_07",
+      "flags": 0,
+      "text": "Nah! FOKUS SEMPURNA!{VAR:0114:0146}"
+    }
+  ]
+}

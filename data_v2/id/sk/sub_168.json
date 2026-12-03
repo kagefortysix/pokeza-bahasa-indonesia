@@ -1,0 +1,289 @@
+{
+  "category": "sk",
+  "stem": "sub_168",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_168.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_168_01_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}. Sungguh kebetulan\nmenemukanmu di sini pada saat seperti ini.{VAR:0114:000E}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_168_01_talk_02",
+      "flags": 4,
+      "text": "Aku ada rapat bisnis dengan rekanan tetap\nkami. Silakan ikut menyimak kalau kamu mau.{VAR:0114:000E}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_168_01_talk_03",
+      "flags": 4,
+      "text": "Maaf sudah membuat menunggu.{VAR:0114:0014}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_168_01_talk_04",
+      "flags": 0,
+      "text": "Karena rapat ini sudah agak molor dari jadwal,\nkami akan langsung ke intinya saja.{VAR:0114:0014}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_168_01_talk_05",
+      "flags": 0,
+      "text": "Kami sudah memeriksa laporan keuangan, dan\nrasanya Quasartico belum membayar bagian{VAR:BE00}\nyang adil atas survei hyperspace kami.{VAR:0114:0014}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_168_01_talk_06",
+      "flags": 4,
+      "text": "Begitu. Namun, ini pembagian yang kita\nsepakati di awal. Quasartico Inc. juga sudah{VAR:BE00}\nmendukung penuh secara materi dan finansial.{VAR:0114:000E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_168_01_talk_07",
+      "flags": 0,
+      "text": "Kami juga membiayai riset alat-alat tambahan\nyang sangat membantu seluruh proyek ini.{VAR:0114:000E}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_168_01_talk_08",
+      "flags": 0,
+      "text": "Kami tentu mengakui dan menghargai dukungan\nitu.{VAR:BE01}\nNamun, jumlah distorsi yang harus diselidiki\njauh melampaui perkiraan awal kami.{VAR:BE01}\nProyek ini memakan jauh lebih banyak tenaga\ndaripada anggaran yang sudah disiapkan.{VAR:0114:0014}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_168_01_talk_09",
+      "flags": 0,
+      "text": "Kerja keras itu melelahkan. Cara terbaik\nmenghargainya ya lewat sedikit bonus tunai.{VAR:0114:0013}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_168_01_talk_10",
+      "flags": 0,
+      "text": "Dicatat. Namun, perubahan anggaran apa pun\nbutuh persetujuan semua pemangku kepentingan.{VAR:BE00}\nItu bukan hal yang bisa langsung kuputuskan.{VAR:0114:000E}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_168_01_talk_11",
+      "flags": 0,
+      "text": "Sangat masuk akal bagi perusahaan besar\nyang mengurus pembangunan ulang kota ini.{VAR:0114:0014}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_168_01_talk_12",
+      "flags": 0,
+      "text": "Meski begitu, perlu kami tekankan bahwa\npenyelidikan kamilah yang memastikan kalian{VAR:BE00}\nMASIH punya kota untuk dibangun ulang.{VAR:0114:0014}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_168_01_talk_13",
+      "flags": 0,
+      "text": "Begini, kita semua ingin yang terbaik untuk\nLumiose City, tapi bicara terus tak ada ujung.{VAR:0114:0013}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_168_01_talk_14",
+      "flags": 0,
+      "text": "Bagaimana kalau perbedaan pendapat kecil ini\nkita selesaikan lewat pertarungan Pokémon?{VAR:0114:0014}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_168_01_talk_15",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}\nAku tidak keberatan.{VAR:BE01}\nNamun, izinkan aku menunjuk rekanku\n{VAR:0100:0000} di sini untuk menemaniku.{VAR:0114:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_168_01_select_01",
+      "flags": 0,
+      "text": "Ayo, kita mulai"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_168_01_select_02",
+      "flags": 0,
+      "text": "Kok aku?!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_168_01_talk_16",
+      "flags": 0,
+      "text": "Tolong terima ya. Tidak bijak membuat\nCorbeau menunggu. Mengecewakan mitra tidak{VAR:BE00}\nbaik untuk bisnis.{VAR:0114:000E}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_168_01_talk_17",
+      "flags": 4,
+      "text": "Kuakui, harga diriku juga ikut berperan.{VAR:0114:000E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_4a0036a687cc815dc4cadc522661795c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_168_10_talk_01",
+      "flags": 0,
+      "text": "Sepertinya kami harus menagih hak kami dari\nVinnie lewat pertarungan!{VAR:0114:0013}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_168_10_talk_02",
+      "flags": 4,
+      "text": "Aku akan mengerahkan segalanya untuk kalahkan\nkalian berdua. Reputasi bos taruhannya.{VAR:0114:0014}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_168_10_select_01",
+      "flags": 0,
+      "text": "Ayo kita mulai!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_168_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_168_10_talk_03",
+      "flags": 4,
+      "text": "Ayolah—cepetan kita bertarung.{VAR:0114:0013}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_168_10_talk_04",
+      "flags": 0,
+      "text": "Kata-kata manis memang bagus, tapi bukan itu\nyang sungguh memotivasi orang pada akhirnya!{VAR:0114:0013}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_168_10_talk_05",
+      "flags": 0,
+      "text": "Rust Syndicate punya harga diri. Kami takkan\nmembiarkan anggota kami kerja cuma-cuma.{VAR:0114:0014}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_168_10_talk_06",
+      "flags": 0,
+      "text": "Nama baik Bos dipertaruhkan, jadi jangan\nharap aku akan menahan diri!{VAR:0114:0014}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_168_10_talk_07",
+      "flags": 0,
+      "text": "Sebaiknya kita segera mulai pertarungan ini\ndan jangan buat Corbeau menunggu lama.{VAR:0114:000E}"
+    },
+    {
+      "index": 29,
+      "label": "msg_b1a024b4dc86d22d252a4c731c027dff",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_168_10_btl_01",
+      "flags": 0,
+      "text": "Scolipede! Selama ada kamu, aku bisa hadapi\nkeadaan terjepit apa pun sambil tersenyum!{VAR:0114:0013}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_168_10_btl_02",
+      "flags": 0,
+      "text": "Mega Evolution bukti ikatan kami. Lihatlah\nkeindahan sejati dari Skarmory!{VAR:0114:0014}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_168_10_btl_03",
+      "flags": 0,
+      "text": "Drampa, hati kita sudah seirama! Ayo kita\ntunjukkan kekuatan asli Mega Evolution!{VAR:0114:000E}"
+    },
+    {
+      "index": 33,
+      "label": "msg_9aa02562d83dbbde7ae3f19080b5e4f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_168_11_talk_01",
+      "flags": 0,
+      "text": "Pertarungan yang hebat. Rasanya aku takkan\nbisa menang tanpa {VAR:0100:0000}.{VAR:0114:000E}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_168_11_talk_02",
+      "flags": 0,
+      "text": "Tapi kalah tetap kalah. Soal biaya kami\ntangguhkan dulu untuk sementara.{VAR:0114:0013}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_168_11_talk_03",
+      "flags": 4,
+      "text": "Aku akan membantu keuangan sindikat dengan\nmengencangkan ikat pinggang dan memangkas{VAR:BE00}\npengeluaran pribadiku.{VAR:0114:0014}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_168_11_talk_04",
+      "flags": 4,
+      "text": "Tenang saja, aku akan membahas usulan anggaran\nbaru dengan para pemangku kepentingan.{VAR:BE01}\nBagaimanapun, kami mengandalkan Rust Syndicate\nuntuk menjalankan penyelidikan ini.{VAR:0114:000E}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_168_11_talk_05",
+      "flags": 0,
+      "text": "Sepertinya aku harus merogoh tabungan pribadi\nsedikit buat menutupi kekurangan di pihak kami.{VAR:0114:0013}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_168_11_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu juga pantas dapat bonus spesial,\n{VAR:0100:0000}!{VAR:0114:0013}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_168_11_talk_10",
+      "flags": 0,
+      "text": "Kamu mendapat pilihan warna tambahan\nuntuk Set Jas & Dasi Corbeau!"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_168_11_talk_07",
+      "flags": 4,
+      "text": "Kudengar di salon sekarang kamu bisa bikin\nrambut mirip punyaku. Bebas deh, Nak.{VAR:0114:0013}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_168_11_talk_08",
+      "flags": 0,
+      "text": "Vinnie, kawanku, semoga kita bisa terus bikin\nLumiose jadi kota hebat yang ramai dikunjungi{VAR:BE00}\ndan bikin orang betah belanja di sini.{VAR:0114:0013}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_168_11_talk_09",
+      "flags": 4,
+      "text": "Aku sangat setuju.{VAR:BE01}\nItulah sebabnya kami di Quasartico Inc. ingin\nterus menjaga kerja sama dengan Rust Syndicate.{VAR:0114:000E}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_168_11_wait_01",
+      "flags": 0,
+      "text": "Kota ini memang berubah, tapi tetap tempatku\ntinggal. Aku akan selalu mencintai tempat ini.{VAR:0114:0013}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_168_11_wait_02",
+      "flags": 0,
+      "text": "Dulu kami cuma berandalan kecil, tapi kota ini\nmemberi kami tempat pulang. Akan kubalas budinya.{VAR:0114:0014}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_168_11_wait_03",
+      "flags": 0,
+      "text": "Corbeau memang punya prinsipnya sendiri—sama\nseperti aku punya prinsipku.{VAR:0114:000E}"
+    }
+  ]
+}

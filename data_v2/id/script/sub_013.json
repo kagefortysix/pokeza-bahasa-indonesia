@@ -1,0 +1,133 @@
+{
+  "category": "script",
+  "stem": "sub_013",
+  "rel_dat_path": "ik_message/dat/English/script/sub_013.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ec51de8d844abfbe2da79f336625547e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_013_001_talk_01",
+      "flags": 4,
+      "text": "Wah! Kita bertemu lagi!{VAR:BE01}\nIngat aku? Aku peracik parfum yang membuat\nwewangian dari bahan milik Pokémon.{VAR:0114:0131}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_013_001_talk_02",
+      "flags": 0,
+      "text": "Kamu datang di saat yang tepat. Aku dapat ide\nbaru lagi untuk parfum berikutnya!{VAR:0114:0131}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_013_001_talk_03",
+      "flags": 0,
+      "text": "Kali ini aku ingin mencoba salju segar yang\ndihasilkan dari napas Vanillite.{VAR:0114:0131}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_013_001_talk_04",
+      "flags": 0,
+      "text": "Vanillite putih dan lembut sekali, persis\nseperti es krim cone. Aku penasaran sekali{VAR:BE00}\nseperti apa aromanya...{VAR:0114:0131}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_013_001_talk_06",
+      "flags": 0,
+      "text": "Jadi kalau kamu bisa membawakanku Vanillite,\naku akan sangat berterima kasih. Tolong ya!{VAR:0114:0131}"
+    },
+    {
+      "index": 6,
+      "label": "msg_8bab343c0968d745fda02691ef56044a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_013_002_talk_01",
+      "flags": 4,
+      "text": "Kalau berhasil menangkap Vanillite, masukkan\nke party-mu lalu bawa ke sini ya!{VAR:0114:0131}"
+    },
+    {
+      "index": 8,
+      "label": "msg_7ba61e9bcf367c6d15f4d694055677bf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_013_010_talk_01",
+      "flags": 4,
+      "text": "Oh, kamu bawa Vanillite! Makasih banyak ya!{VAR:0114:0131}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_013_010_talk_02",
+      "flags": 4,
+      "text": "Kalau begitu, aku ambil sejumput saljunya ya.{VAR:0114:0131}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_013_010_talk_03",
+      "flags": 0,
+      "text": "Astaga, dingin sekali!{VAR:BE01}\nYah, Vanillite mengembuskan udara bersuhu\nminus 58 derajat Fahrenheit, jadi wajar sih.{VAR:0114:0131}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_013_010_talk_04",
+      "flags": 0,
+      "text": "Salju biasa memang tidak berbau, tapi kurasa\nsalju Pokémon mungkin memberi kejutan.{VAR:BE00}\nMari kita cari tahu, yuk!{VAR:0114:0131}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_013_010_talk_05",
+      "flags": 0,
+      "text": "Parfum Vanillite buatanku sudah jadi!{VAR:0114:0131}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_013_010_talk_06",
+      "flags": 4,
+      "text": "Ternyata salju Vanillite punya aroma manis\nyang lembut. Siapa sangka, ya?{VAR:0114:0131}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_013_010_talk_08",
+      "flags": 0,
+      "text": "Menghirup aromanya saja langsung memberi rasa\nsejuk di tubuh. Benar-benar unik dan misterius!{VAR:0114:0131}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_013_010_talk_10",
+      "flags": 4,
+      "text": "Oh! Aku baru sadar...{VAR:0114:0131}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_013_010_talk_11",
+      "flags": 0,
+      "text": "Ini pasti laku keras di daerah tropis seperti\nwilayah Alola! Banyak sekali peluangnya!{VAR:0114:0131}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_013_010_talk_12",
+      "flags": 0,
+      "text": "Parfum Pokémon punya potensi besar, kan? Ayo\nkita buat bersama lagi lain waktu!{VAR:0114:0131}"
+    },
+    {
+      "index": 19,
+      "label": "msg_b5261b730b472cf912dfcaa3c63af894",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_013_255_talk_01",
+      "flags": 0,
+      "text": "Parfum Pokémon punya potensi besar, kan? Ayo\nkita buat bersama lagi lain waktu!{VAR:0114:0131}"
+    }
+  ]
+}

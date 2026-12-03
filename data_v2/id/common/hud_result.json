@@ -1,0 +1,49 @@
+{
+  "category": "common",
+  "stem": "hud_result",
+  "rel_dat_path": "ik_message/dat/English/common/hud_result.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_result_00_00",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 1,
+      "label": "hud_result_00_01",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 2,
+      "label": "hud_result_00_02",
+      "flags": 0,
+      "text": "+{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 3,
+      "label": "hud_result_01_01",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 4,
+      "label": "hud_result_01_02",
+      "flags": 0,
+      "text": "Bisa Berevolusi!"
+    },
+    {
+      "index": 5,
+      "label": "msg_1e7ba8d13974fd0b92fe9d6a07669c3d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "hud_result_01_04",
+      "flags": 0,
+      "text": "Plus Move!"
+    }
+  ]
+}

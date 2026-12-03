@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Extracted original Nintendo game files & caches (never commit)
+data/en/
+data/batch_cache/
+data/manifest.json
+data_v2/en/
+data_v2/batch_cache/
+
+# Compiled outputs, patched trpfd, and zip archives (distributed via GitHub Releases)
+dist/
+dist_v2/
+build_switch/
+backup/
+*.dat
+*.trpfd
+*.zip

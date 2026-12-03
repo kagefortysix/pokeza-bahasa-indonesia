@@ -1,0 +1,175 @@
+{
+  "category": "script",
+  "stem": "sub_045",
+  "rel_dat_path": "ik_message/dat/English/script/sub_045.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_424e00aaa64bd357483763c45cd4e83c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_045_001_talk_01",
+      "flags": 0,
+      "text": "Kamu mau tahu aku lagi apa? Aku lagi kasih\nmakan Aron liar ini!{VAR:0114:014D}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_045_001_talk_02",
+      "flags": 4,
+      "text": "Aron suka makan logam—mereka bahkan bisa\nmengunyah mobil kalau kita tidak hati-hati.{VAR:0114:014D}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_045_001_talk_03",
+      "flags": 0,
+      "text": "Jadi aku kasih mereka besi tua supaya\nmereka tidak makan barang sembarangan.{VAR:0114:014D}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_045_001_talk_04",
+      "flags": 4,
+      "text": "Tapi aku khawatir mereka bosan kalau terus\ndikasih makanan yang itu-itu saja.{VAR:0114:014D}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_045_001_talk_05",
+      "flags": 4,
+      "text": "Nah, aku jadi punya ide!{VAR:0114:014D}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_045_001_talk_06",
+      "flags": 0,
+      "text": "Menurutmu, move tipe Poison bakal nambahin\ncita rasa enak ke besi tua ini tidak?{VAR:0114:014D}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_045_001_talk_07",
+      "flags": 0,
+      "text": "Pokémon tipe Steel tidak bisa kena racun,\njadi itu sama sekali tidak mengganggu mereka!{VAR:0114:014D}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_045_001_talk_08",
+      "flags": 4,
+      "text": "Kalau kamu mau bantu uji ideku, serang\ntumpukan besi tua itu pakai {VAR:FF00:0006}Sludge Bomb{VAR:FF00:0000}{VAR:BE00}\nbiar jadi bumbu penyedap, ya!{VAR:0114:014D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_e8b871c19ae29918ca8b7b12a9cda49f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_045_002_talk_01",
+      "flags": 0,
+      "text": "Serang tumpukan besi tua itu pakai {VAR:FF00:0006}Sludge{VAR:FF00:0000}\n{VAR:FF00:0006}Bomb{VAR:FF00:0000} biar ada bumbunya!{VAR:0114:014D}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_045_002_talk_03",
+      "flags": 0,
+      "text": "Skreee!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_045_002_talk_04",
+      "flags": 0,
+      "text": "Grrruf!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_045_002_talk_05",
+      "flags": 4,
+      "text": "Arrr!"
+    },
+    {
+      "index": 14,
+      "label": "msg_6755ef2320b496af3d583b0dcac4cd6c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_045_010_talk_01",
+      "flags": 0,
+      "text": "Hei, tunggu! Kamu harus pakai {VAR:FF00:0006}Sludge Bomb{VAR:FF00:0000}\nbiar besi tuanya terbumbui dengan pas!{VAR:0114:014D}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_045_010_talk_02",
+      "flags": 4,
+      "text": "Oooh! Sludge Bomb tadi bikin besi tuanya\npunya aroma yang menggoda banget!{VAR:0114:014D}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_045_010_talk_04",
+      "flags": 0,
+      "text": "Gryaaa!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_045_010_talk_05",
+      "flags": 4,
+      "text": "Dan lihat! Para Aron juga kelihatan senang\nsama hasilnya. Mereka lahap banget makannya!{VAR:0114:014D}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_045_010_talk_06",
+      "flags": 4,
+      "text": "Senang banget ide isengku ini berhasil.{VAR:0114:014D}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_045_010_talk_07",
+      "flags": 0,
+      "text": "Makasih sudah bikin suasananya makin sedap.\nKamu sangat membantu, aku berterima kasih!{VAR:0114:014D}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_045_010_talk_08",
+      "flags": 4,
+      "text": "Setelah ini, kurasa aku mau meneliti move\ntipe Poison mana yang paling lezat buat Aron.{VAR:0114:014D}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_045_010_talk_09",
+      "flags": 0,
+      "text": "Jangan khawatir, teman-teman Aron kecilku!\nAku bakal terus kasih kalian besi tua sepuasnya.{VAR:0114:014D}"
+    },
+    {
+      "index": 23,
+      "label": "msg_94f2eb3cd7448ada796053dd3815877f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_045_255_talk_01",
+      "flags": 0,
+      "text": "Besi tua yang membosankan bisa disulap jadi\nsantapan lezat berkat move tipe Poison!{VAR:BE01}\nAron bertipe Steel, jadi aku tidak perlu\nkhawatir mereka keracunan.{VAR:0114:014D}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_045_255_talk_02",
+      "flags": 0,
+      "text": "Skreee!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_045_255_talk_03",
+      "flags": 0,
+      "text": "Grrruf!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_045_255_talk_04",
+      "flags": 4,
+      "text": "Arrr!"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "category": "sk",
+  "stem": "t1_i001_3",
+  "rel_dat_path": "ik_message/dat/English/sk/t1_i001_3.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "t1_i001_3_bg_01",
+      "flags": 4,
+      "text": "Ini peta Lumiose City.{VAR:BE01}\nSepertinya {VAR:018B:0001} mencatat berbagai\ninsiden Rogue Mega Evolution di sini."
+    },
+    {
+      "index": 1,
+      "label": "t1_i001_3_bg_02",
+      "flags": 4,
+      "text": "Laptop yang siap dipakai buat edit video.\nSebaiknya jangan intip file orang lain..."
+    },
+    {
+      "index": 2,
+      "label": "t1_i001_3_bg_03",
+      "flags": 0,
+      "text": "Ada beberapa pamflet perusahaan tentang\nQuasartico Inc."
+    },
+    {
+      "index": 3,
+      "label": "t1_i001_3_bg_04",
+      "flags": 4,
+      "text": "Apa ini tas milik Taunie/Urbain?"
+    },
+    {
+      "index": 4,
+      "label": "t1_i001_3_bg_05",
+      "flags": 4,
+      "text": "Setumpuk koran lama tentang Lumiose,\ndikumpulkan untuk mencari seseorang."
+    },
+    {
+      "index": 5,
+      "label": "msg_e74558ae336d92f182037cf1ea88654e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "t1_i001_3_bg_11",
+      "flags": 0,
+      "text": "Kain dan baju rancangan Naveen\nberserakan di seluruh kasur."
+    },
+    {
+      "index": 7,
+      "label": "t1_i001_3_bg_12",
+      "flags": 4,
+      "text": "Ini mesin jahit kesayangan Naveen."
+    },
+    {
+      "index": 8,
+      "label": "t1_i001_3_bg_13",
+      "flags": 4,
+      "text": "Kardus-kardus ini penuh dengan pakaian\nvintage koleksi Naveen."
+    },
+    {
+      "index": 9,
+      "label": "t1_i001_3_bg_14",
+      "flags": 0,
+      "text": "Berbagai sketsa dan alat jahit\nberserakan di mana-mana."
+    },
+    {
+      "index": 10,
+      "label": "t1_i001_3_bg_15",
+      "flags": 4,
+      "text": "Ini boneka Canari bertanda tangan darimu!{VAR:BE01}\nIni barang kesayangan Naveen. Katanya, dia\nsuka curhat soal petualangannya ke boneka ini."
+    },
+    {
+      "index": 11,
+      "label": "msg_9b4cf395c04f86b772e0b2713b9be72d",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "t1_i001_3_bg_21",
+      "flags": 0,
+      "text": "Tas yang cukup besar. Sepertinya penuh\ndengan banyak sekali pakaian."
+    },
+    {
+      "index": 13,
+      "label": "t1_i001_3_bg_22",
+      "flags": 4,
+      "text": "Ada banyak minuman olahraga di atas meja."
+    },
+    {
+      "index": 14,
+      "label": "t1_i001_3_bg_23",
+      "flags": 4,
+      "text": "Banyak minuman olahraga berjejer rapi\ndi depan lukisan."
+    },
+    {
+      "index": 15,
+      "label": "t1_i001_3_bg_24",
+      "flags": 4,
+      "text": "Cermin setinggi badan seperti ini pas\nbuat mengecek gerakan tari."
+    },
+    {
+      "index": 16,
+      "label": "t1_i001_3_bg_25",
+      "flags": 4,
+      "text": "Matras olahraga digulung dan didirikan\nagar tidak makan banyak tempat."
+    },
+    {
+      "index": 17,
+      "label": "t1_i001_3_bg_26",
+      "flags": 0,
+      "text": "Kartu pos ini sepertinya dikirim dari\nwilayah Hoenn."
+    }
+  ]
+}

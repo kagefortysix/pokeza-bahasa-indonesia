@@ -1,0 +1,91 @@
+{
+  "category": "script",
+  "stem": "affection",
+  "rel_dat_path": "ik_message/dat/English/script/affection.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_affection_talk_01",
+      "flags": 4,
+      "text": "Wah, Trainer yang menawan sekali!{VAR:BE01}\nBoleh aku lihat seberapa akrab Pokémon\nmilikmu denganmu?"
+    },
+    {
+      "index": 1,
+      "label": "msg_affection_select_01",
+      "flags": 0,
+      "text": "Silakan lihat!"
+    },
+    {
+      "index": 2,
+      "label": "msg_affection_select_02",
+      "flags": 0,
+      "text": "Lain kali saja"
+    },
+    {
+      "index": 3,
+      "label": "msg_affection_talk_02",
+      "flags": 0,
+      "text": "Pokémon mana yang mau kamu tunjukkan?"
+    },
+    {
+      "index": 4,
+      "label": "msg_affection_talk_03",
+      "flags": 4,
+      "text": "Wah, {VAR:0101:0001} milikmu ini..."
+    },
+    {
+      "index": 5,
+      "label": "msg_affection_talk_04",
+      "flags": 4,
+      "text": "Dia sangat akrab sekali denganmu! Dia\npasti bahagia sekali bisa bersamamu."
+    },
+    {
+      "index": 6,
+      "label": "msg_affection_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu sayang sekali pada {VAR:0101:0001}\ndan selalu membawanya di sisimu, ya?"
+    },
+    {
+      "index": 7,
+      "label": "msg_affection_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Menurutku kamu dan {VAR:0101:0001}\nmasih bisa jadi tim yang jauh lebih\nhebat lagi!"
+    },
+    {
+      "index": 8,
+      "label": "msg_affection_talk_07",
+      "flags": 0,
+      "text": "Kalian berdua cukup akrab, tapi aku tahu\nkalian masih bisa makin dekat lagi!"
+    },
+    {
+      "index": 9,
+      "label": "msg_affection_talk_08",
+      "flags": 0,
+      "text": "Yah, dia sudah mulai agak akrab\ndenganmu... Ya, kira-kira begitulah."
+    },
+    {
+      "index": 10,
+      "label": "msg_affection_talk_09",
+      "flags": 0,
+      "text": "Hmm... Sepertinya hubungan kalian masih\nperlu waktu untuk dibangun."
+    },
+    {
+      "index": 11,
+      "label": "msg_affection_talk_10",
+      "flags": 4,
+      "text": "Kelihatannya seperti kamu terus-terusan\nmembiarkannya KO di pertarungan, tapi\ntidak mungkin begitu, kan... ya kan?"
+    },
+    {
+      "index": 12,
+      "label": "msg_affection_talk_11",
+      "flags": 0,
+      "text": "Apa ini? Kamu tipe yang keras sekali?\nKasihan, Pokémon ini sama sekali tidak\nakrab denganmu!"
+    },
+    {
+      "index": 13,
+      "label": "msg_affection_talk_12",
+      "flags": 0,
+      "text": "Datanglah lagi kapan pun kamu ingin tahu\nseberapa akrab Pokémon milikmu denganmu!"
+    }
+  ]
+}

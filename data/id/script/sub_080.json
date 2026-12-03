@@ -1,0 +1,271 @@
+{
+  "category": "script",
+  "stem": "sub_080",
+  "rel_dat_path": "ik_message/dat/English/script/sub_080.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_f8a44f82585e39d32481906c0b5cf4d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_080_001_talk_01",
+      "flags": 0,
+      "text": "Ketemu lagi, kawan mudaku! Hari ini kita\nsyuting film kaiju!{VAR:0114:0170}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_080_001_talk_02",
+      "flags": 0,
+      "text": "Ceritanya begini: Pokémon purba hidup\nkembali dan mengamuk hebat!{VAR:0114:0170}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_080_001_talk_03",
+      "flags": 4,
+      "text": "Agar suasananya pas, aku butuh rekaman\nsang raja dunia purba—Tyrantrum!{VAR:0114:0170}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_080_001_talk_04",
+      "flags": 0,
+      "text": "Tapi katanya satu-satunya cara adalah\nbeli fosil mahal, lalu membangkitkannya.{VAR:0114:0170}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_080_001_talk_05",
+      "flags": 0,
+      "text": "Nah, makanya aku menunggumu!{VAR:0114:0170}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_080_001_talk_06",
+      "flags": 4,
+      "text": "Kalau kamu berhasil bangkitkan Tyrunt\ndari fosil lalu evolusikan ke Tyrantrum,{VAR:BE00}\ntolong bantu kami merekamnya ya!{VAR:0114:0170}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_080_001_talk_07",
+      "flags": 4,
+      "text": "Kalau mau bantu, kamu bahkan kubolehkan\nmain di film! Sebagai figuran, tentu!{VAR:0114:0170}"
+    },
+    {
+      "index": 8,
+      "label": "msg_fba0209eb9c3f35b65487be74b4eb334",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_080_002_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu bersedia bantu syuting kami,\ntolong bawakan Tyrantrum.{VAR:0114:0170}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_080_002_talk_02",
+      "flags": 0,
+      "text": "Mustahil kita dapat adegan ini. Anggaran\nkita tidak cukup.{VAR:0114:0195}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_080_002_talk_03",
+      "flags": 4,
+      "text": "Aku belum pernah lihat Pokémon purba...{VAR:0114:0196}"
+    },
+    {
+      "index": 12,
+      "label": "msg_f53ac3e2628c81e38cf228c1b53378b5",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_080_010_talk_01",
+      "flags": 0,
+      "text": "Kamu beneran bawa Tyrantrum?! Berarti\nkamu mau bantu syuting kami, kan?{VAR:0114:0170}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_080_010_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_080_010_select_02",
+      "flags": 0,
+      "text": "Tidak tertarik"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_080_010_talk_02",
+      "flags": 0,
+      "text": "Sial... Kayaknya satu-satunya cara ya\naku harus pakai kostum Tyrantrum!{VAR:0114:0170}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_080_010_talk_03",
+      "flags": 4,
+      "text": "Kutahu aku bisa mengandalkanmu! Jangan\nlupa akting total sebagai figuran ya.{VAR:0114:0170}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_080_010_talk_04",
+      "flags": 4,
+      "text": "Baiklah semuanya, ayo mulai!\nLampu... Kamera... AKSI!{VAR:0114:0170}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_080_010_talk_05",
+      "flags": 0,
+      "text": "A-apa itu?! Di sana! Lihat!{VAR:0114:0196}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_080_010_talk_06",
+      "flags": 0,
+      "text": "GRAOOOWWWR!!!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_080_010_select_03",
+      "flags": 0,
+      "text": "Makhluk apa itu?!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_080_010_select_04",
+      "flags": 4,
+      "text": "I-itu monster!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_080_010_talk_07",
+      "flags": 4,
+      "text": "Dia menuju ke sini!{VAR:0114:0195}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_080_010_talk_08",
+      "flags": 0,
+      "text": "Prrrm! Prrrrrrmmm!"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_080_010_talk_09",
+      "flags": 0,
+      "text": "CUUUT!!!{VAR:0114:0170}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_080_010_talk_10",
+      "flags": 0,
+      "text": "Ayolah, sekarang bukan waktunya manja ke\nTrainermu! Memangnya kamu mau memikat{VAR:BE00}\npenonton, gitu?{VAR:0114:0170}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_080_010_talk_11",
+      "flags": 4,
+      "text": "Eh, Sutradara? Meski tampangnya sangar,\nkayaknya Tyrantrum bisa jurus Charm deh.{VAR:0114:0195}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_080_010_talk_12",
+      "flags": 4,
+      "text": "Ternyata sifat ganasnya pun tidak bikin\ndia berhenti bermanja ke Trainernya!{VAR:0114:0195}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_080_010_talk_13",
+      "flags": 0,
+      "text": "Apa?! Itu artinya dia tidak boleh satu\nadegan dengan Trainernya!{VAR:0114:0170}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_080_010_talk_14",
+      "flags": 0,
+      "text": "Eh, tunggu sebentar... Pokémon purba\nyang menjalin ikatan dengan manusia...{VAR:0114:0170}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_080_010_talk_15",
+      "flags": 0,
+      "text": "Ya! Ya, kurasa itu bakal keren!{VAR:0114:0170}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_080_010_talk_16",
+      "flags": 4,
+      "text": "Yakin nih, Sutradara? Kayaknya belum ada\nsyuting yang sesuai naskah sama sekali...{VAR:0114:0196}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_080_010_talk_17",
+      "flags": 0,
+      "text": "Heh... Jangan khawatir!{VAR:0114:0170}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_080_010_talk_18",
+      "flags": 0,
+      "text": "Tema film kita bukan lagi “Kenyataan\nMengerikan Pokémon Liar”!{VAR:0114:0170}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_080_010_talk_19",
+      "flags": 4,
+      "text": "Sekarang temanya “Hidup Berdampingan\ndengan Pokémon Liar”!{VAR:0114:0170}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_080_010_talk_20",
+      "flags": 4,
+      "text": "Semua rekaman sisi hangat Pokémon cocok\nsekali dengan tema baru ini!{VAR:0114:0170}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_080_010_talk_21",
+      "flags": 4,
+      "text": "Dan kurasa ini lebih cocok untuk Lumiose daripada\nmenonjolkan sisi terornya.{VAR:0114:0170}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_080_010_talk_22",
+      "flags": 0,
+      "text": "Ya, ini pasti bakal jadi hit besar... Aku bisa\nmerasakannya!{VAR:0114:0170}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_080_010_talk_23",
+      "flags": 4,
+      "text": "Dan kami bisa beralih arah ini berkat bantuanmu,\nkawan mudaku! Terima kasih banyak!{VAR:0114:0170}"
+    },
+    {
+      "index": 40,
+      "label": "msg_5e7be4676278249dc14f590e338b89cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_080_255_talk_01",
+      "flags": 4,
+      "text": "Seri film yang menggambarkan hidup berdampingan\ndengan Pokémon... Pasti laris! Aku yakin!{VAR:0114:0170}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_080_255_talk_02",
+      "flags": 4,
+      "text": "Aku sih ikut saja karena dia yang menggajiku,\ntapi kurasa aku takkan jadi bintang terkenal{VAR:BE00}\nkalau kerja bareng sutradara ini...{VAR:0114:0195}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_080_255_talk_03",
+      "flags": 0,
+      "text": "Tyrantrum lucu banget! Sebenarnya, menurutku\nsemua Pokémon itu menggemaskan sih.{VAR:0114:0196}"
+    }
+  ]
+}

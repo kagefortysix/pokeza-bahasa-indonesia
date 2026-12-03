@@ -1,0 +1,433 @@
+{
+  "category": "sk",
+  "stem": "donut_oneword",
+  "rel_dat_path": "ik_message/dat/English/sk/donut_oneword.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "donut_oneword_start_01",
+      "flags": 4,
+      "text": "Aku bisa membuat berbagai macam donat,\nasal kamu punya Berry yang tepat!"
+    },
+    {
+      "index": 1,
+      "label": "donut_oneword_start_02",
+      "flags": 0,
+      "text": "Rahasia rasa spesial donatku adalah\nkombinasi Berry yang pas, lho!"
+    },
+    {
+      "index": 2,
+      "label": "donut_oneword_start_04",
+      "flags": 0,
+      "text": "Kamu tahu enggak kalau lubang di tengah\ndonat bikin matangnya lebih merata?"
+    },
+    {
+      "index": 3,
+      "label": "donut_oneword_start_05",
+      "flags": 0,
+      "text": "Menurutmu, apa dunia terlihat berbeda\nkalau dilihat lewat lubang donat?"
+    },
+    {
+      "index": 4,
+      "label": "donut_oneword_start_06",
+      "flags": 4,
+      "text": "Aku paling suka menguleni adonan donat.\nRasanya asyik sekali."
+    },
+    {
+      "index": 5,
+      "label": "donut_oneword_start_07",
+      "flags": 4,
+      "text": "Menambahkan ragi ke adonan bisa sangat\nmemengaruhi tekstur donatmu, lho."
+    },
+    {
+      "index": 6,
+      "label": "donut_oneword_start_08",
+      "flags": 0,
+      "text": "Selamat datang di Donat Ansha, toko\nkecil langgananmu di dalam Hotel Z!"
+    },
+    {
+      "index": 7,
+      "label": "donut_oneword_start_09",
+      "flags": 0,
+      "text": "Selamat datang di Donat Ansha! Mana bisa\nmenjelajahi Hyperspace Lumiose tanpa kami!"
+    },
+    {
+      "index": 8,
+      "label": "donut_oneword_start_10",
+      "flags": 0,
+      "text": "Selamat datang di Donat Ansha—\npemasok donat favoritnya Hoopa!"
+    },
+    {
+      "index": 9,
+      "label": "donut_oneword_start_11",
+      "flags": 4,
+      "text": "Kondisiku lagi prima banget hari ini.\nLihat saja—kubuatkan donat apa pun maumu!"
+    },
+    {
+      "index": 10,
+      "label": "donut_oneword_start_12",
+      "flags": 0,
+      "text": "“Ayo masuk! Pilih meja sesukamu!”{VAR:BE01}\nLucu juga ya kalau aku buka restoran!"
+    },
+    {
+      "index": 11,
+      "label": "donut_oneword_start_13",
+      "flags": 0,
+      "text": "Kamu tahu enggak kalau malasada yang\ndisukai di Alola juga termasuk donat?"
+    },
+    {
+      "index": 12,
+      "label": "donut_oneword_start_14",
+      "flags": 0,
+      "text": "Ayo sebarkan cinta pada donat! Bakal jadi\ncincin kebahagiaan yang melingkari dunia!"
+    },
+    {
+      "index": 13,
+      "label": "donut_oneword_start_15",
+      "flags": 4,
+      "text": "Aku sudah bikin banyak donat bersamamu...\ndan aku sama sekali belum bosan!"
+    },
+    {
+      "index": 14,
+      "label": "donut_oneword_start_03",
+      "flags": 4,
+      "text": "Aku akan coba buat donat terhebat—donat\nyang sanggup menahan Mega Power dahsyat!"
+    },
+    {
+      "index": 15,
+      "label": "donut_oneword_capa_01",
+      "flags": 0,
+      "text": "Sekarang aku bisa pakai hingga empat\nBerry saat membuatkanmu donat!"
+    },
+    {
+      "index": 16,
+      "label": "donut_oneword_capa_02",
+      "flags": 0,
+      "text": "Sekarang aku bisa pakai hingga lima\nBerry saat membuatkanmu donat!"
+    },
+    {
+      "index": 17,
+      "label": "donut_oneword_capa_03",
+      "flags": 0,
+      "text": "Sekarang aku bisa pakai hingga enam\nBerry saat membuatkanmu donat!"
+    },
+    {
+      "index": 18,
+      "label": "donut_oneword_capa_04",
+      "flags": 0,
+      "text": "Sekarang aku bisa pakai hingga tujuh\nBerry saat membuatkanmu donat!"
+    },
+    {
+      "index": 19,
+      "label": "donut_oneword_capa_05",
+      "flags": 0,
+      "text": "Sekarang aku bisa pakai hingga delapan\nBerry saat membuatkanmu donat!"
+    },
+    {
+      "index": 20,
+      "label": "donut_oneword_working_01",
+      "flags": 0,
+      "text": "Mau yang pedas? Atau manis dan asam?\nAtau mungkin rasa segar—atau pahit!"
+    },
+    {
+      "index": 21,
+      "label": "donut_oneword_working_02",
+      "flags": 0,
+      "text": "Terus pesan lebih banyak donat dan\nlanjutkan surveimu yang hebat itu, ya!"
+    },
+    {
+      "index": 22,
+      "label": "donut_oneword_working_03",
+      "flags": 4,
+      "text": "Kupanaskan menteganya sekarang juga—\nbentar lagi cair dan siap dipakai!"
+    },
+    {
+      "index": 23,
+      "label": "donut_oneword_working_04",
+      "flags": 4,
+      "text": "Kalau pesan banyak donat sekarang, kamu\ngak perlu bolak-balik ke Hotel Z lagi."
+    },
+    {
+      "index": 24,
+      "label": "donut_oneword_working_05",
+      "flags": 0,
+      "text": "Rahasia melumatkan Berry itu harus sampai\nhalus biar adonan pastanya lembut."
+    },
+    {
+      "index": 25,
+      "label": "donut_oneword_working_06",
+      "flags": 0,
+      "text": "Donat di Lumiose ini\ndibuat manis sekali!"
+    },
+    {
+      "index": 26,
+      "label": "donut_oneword_working_07",
+      "flags": 0,
+      "text": "Kami siap mendukung penyelidikanmu\ndengan donatku dan kekuatan Hoopa!"
+    },
+    {
+      "index": 27,
+      "label": "donut_oneword_working_08",
+      "flags": 0,
+      "text": "Coba cari kombinasi Berry yang pas untuk\nmendapatkan efek yang kamu inginkan."
+    },
+    {
+      "index": 28,
+      "label": "donut_oneword_working_09",
+      "flags": 4,
+      "text": "Lubang donat itu benda yang unik—\nbenda yang terbuat dari kehampaan."
+    },
+    {
+      "index": 29,
+      "label": "donut_oneword_working_10",
+      "flags": 0,
+      "text": "Sungguh, Hyperspace Berry itu Berry yang\npaling misterius dan menakjubkan."
+    },
+    {
+      "index": 30,
+      "label": "donut_oneword_working_11",
+      "flags": 0,
+      "text": "Jangan lupakan pentingnya Level Boost\nyang bagus saat memesan donatmu!"
+    },
+    {
+      "index": 31,
+      "label": "donut_oneword_working_12",
+      "flags": 4,
+      "text": "Kalau kamu gak kasih cukup Energi Donat\nke Hoopa, surveimu bisa terpotong, lho."
+    },
+    {
+      "index": 32,
+      "label": "donut_oneword_working_13",
+      "flags": 4,
+      "text": "Oh—aku ingin coba buat donat yang bikin\nkamu lebih sering bertemu Pokémon alpha!"
+    },
+    {
+      "index": 33,
+      "label": "donut_oneword_working_14",
+      "flags": 0,
+      "text": "Mungkin donat bisa membantumu bertemu\nlebih banyak Shiny Pokémon... Asyik ya!"
+    },
+    {
+      "index": 34,
+      "label": "donut_oneword_working_15",
+      "flags": 0,
+      "text": "Semakin tinggi Skor Rasa donat,\nsemakin kuat juga efeknya!"
+    },
+    {
+      "index": 35,
+      "label": "donut_oneword_max_01",
+      "flags": 0,
+      "text": "Hoopa suka banget sama donat manis!"
+    },
+    {
+      "index": 36,
+      "label": "donut_oneword_max_02",
+      "flags": 4,
+      "text": "Kurasa Shiny Pokémon suka sesuatu yang\nmenggoda—mungkin donat rasa manis?"
+    },
+    {
+      "index": 37,
+      "label": "donut_oneword_max_03",
+      "flags": 0,
+      "text": "Donat yang sangat manis harusnya bisa\nmembawa banyak keberuntungan buatmu."
+    },
+    {
+      "index": 38,
+      "label": "donut_oneword_max_04",
+      "flags": 4,
+      "text": "Donat pedas dengan kari pasti terasa\nkhas Hotel Z sekali, ya kan?"
+    },
+    {
+      "index": 39,
+      "label": "donut_oneword_max_05",
+      "flags": 0,
+      "text": "Mungkin rempah di donat kari bisa\nmemacu kemampuan menyerang Pokémon-mu."
+    },
+    {
+      "index": 40,
+      "label": "donut_oneword_max_06",
+      "flags": 4,
+      "text": "Kurasakan donat pedas bisa memberi\nkeunggulan saat menyerang di pertarungan."
+    },
+    {
+      "index": 41,
+      "label": "donut_oneword_max_07",
+      "flags": 0,
+      "text": "Hoopa juga suka rasa asam yang segar,\nkalau kamu bikin donat yang agak asam."
+    },
+    {
+      "index": 42,
+      "label": "donut_oneword_max_08",
+      "flags": 4,
+      "text": "Donat yang mempermudah dapat Berry artinya\nkamu bisa bawa lebih banyak bahan untukku!"
+    },
+    {
+      "index": 43,
+      "label": "donut_oneword_max_09",
+      "flags": 4,
+      "text": "Sepertinya donat asam bisa memberi macam-\nmacam efek untuk item yang kamu temukan."
+    },
+    {
+      "index": 44,
+      "label": "donut_oneword_max_10",
+      "flags": 0,
+      "text": "Mungkin gak disangka, tapi Hoopa juga\nsuka profil rasa pahit yang dewasa, lho."
+    },
+    {
+      "index": 45,
+      "label": "donut_oneword_max_11",
+      "flags": 4,
+      "text": "Semoga donat ini bisa melindungimu dari\nserangan tipe tertentu yang datang."
+    },
+    {
+      "index": 46,
+      "label": "donut_oneword_max_12",
+      "flags": 4,
+      "text": "Kurasa donat pahit bakal ampuh untuk\nmeningkatkan pertahanan timmu."
+    },
+    {
+      "index": 47,
+      "label": "donut_oneword_max_13",
+      "flags": 4,
+      "text": "Rasa segar yang nikmat pas banget untuk\nmemberi kejutan kecil di lidah Hoopa!"
+    },
+    {
+      "index": 48,
+      "label": "donut_oneword_max_14",
+      "flags": 4,
+      "text": "Kusarankan rasa segar kalau kamu bikin\ndonat biar bisa menangkap banyak Pokémon."
+    },
+    {
+      "index": 49,
+      "label": "donut_oneword_max_15",
+      "flags": 4,
+      "text": "Kurasa rasa segar bisa hasilkan donat\nyang bantu kamu menangkap Pokémon liar."
+    },
+    {
+      "index": 50,
+      "label": "donut_oneword_max_16",
+      "flags": 4,
+      "text": "Kira-kira efek apa ya yang muncul dari\nkombinasi ini. Kita lihat hasilnya nanti!"
+    },
+    {
+      "index": 51,
+      "label": "donut_oneword_max_17",
+      "flags": 0,
+      "text": "Ini akan jadi donat super spesial yang\npantas untuk Operasi Mega Donat!"
+    },
+    {
+      "index": 52,
+      "label": "donut_oneword_max_18",
+      "flags": 4,
+      "text": "Oh, semoga kamu bisa bertemu Groudon\nyang gagah! Ayo masukkan banyak Berry!"
+    },
+    {
+      "index": 53,
+      "label": "donut_oneword_max_19",
+      "flags": 4,
+      "text": "Oh, semoga kamu bisa bertemu Kyogre\nyang gagah! Ayo masukkan banyak Berry!"
+    },
+    {
+      "index": 54,
+      "label": "donut_oneword_max_20",
+      "flags": 4,
+      "text": "Oh, semoga kamu bisa bertemu Rayquaza\nyang gagah! Donat ini harus penuh Berry!"
+    },
+    {
+      "index": 55,
+      "label": "donut_oneword_max_21",
+      "flags": 4,
+      "text": "Firasatku sangat bagus—bersama kita akan\nbuat Donat Glaze Plasma yang paling hebat!"
+    },
+    {
+      "index": 56,
+      "label": "donut_oneword_leave_01",
+      "flags": 0,
+      "text": "Lagi mikir keras apa nih? Apa kamu\nlagi membayangkan donat yang aneh-aneh?"
+    },
+    {
+      "index": 57,
+      "label": "donut_oneword_leave_02",
+      "flags": 4,
+      "text": "Aku bisa bikin donat dari kombinasi Berry\napa saja—tunggu dan lihat saja!"
+    },
+    {
+      "index": 58,
+      "label": "donut_oneword_leave_03",
+      "flags": 4,
+      "text": "Waduh. Apa kamu kewalahan melihat\nsemua pilihan donat yang tersedia?"
+    },
+    {
+      "index": 59,
+      "label": "donut_oneword_leave_04",
+      "flags": 4,
+      "text": "Kalau bingung mau pilih yang mana, masukin\nsaja apa pun! Nanti kita bisa bikin lagi!"
+    },
+    {
+      "index": 60,
+      "label": "donut_oneword_leave_05",
+      "flags": 0,
+      "text": "Kamu kelihatan langsung terdiam!\nKebanyakan pilihan untuk dipilih?"
+    },
+    {
+      "index": 61,
+      "label": "donut_oneword_leave_06",
+      "flags": 4,
+      "text": "Lucu juga ya lihat kamu kadang bengong\njuga, {VAR:0100:0000}."
+    },
+    {
+      "index": 62,
+      "label": "donut_oneword_leave_07",
+      "flags": 0,
+      "text": "Bikin donat itu, pada dasarnya, bikin\nkebahagiaan. Setuju enggak?"
+    },
+    {
+      "index": 63,
+      "label": "donut_oneword_leave_08",
+      "flags": 4,
+      "text": "Mematuhi dasar-dasarnya dan mencurahkan\nhati akan menghasilkan donat yang enak."
+    },
+    {
+      "index": 64,
+      "label": "donut_oneword_leave_09",
+      "flags": 4,
+      "text": "Akan kulakukan segalanya demi membuat\ndonat yang lezat bagi para Pokémon!"
+    },
+    {
+      "index": 65,
+      "label": "donut_oneword_leave_10",
+      "flags": 4,
+      "text": "Katanya, selera seseorang bisa\nmengungkap banyak hal tentang dirinya."
+    },
+    {
+      "index": 66,
+      "label": "donut_oneword_leave_11",
+      "flags": 4,
+      "text": "Makan itu benar-benar pengalaman paling\nmendasar dari kehidupan, bukan?"
+    },
+    {
+      "index": 67,
+      "label": "donut_oneword_leave_12",
+      "flags": 0,
+      "text": "Masakan enak lahir dari dasar yang kuat.\nTerburu-buru gak ada gunanya buat siapa pun."
+    },
+    {
+      "index": 68,
+      "label": "donut_oneword_leave_13",
+      "flags": 0,
+      "text": "Silakan pikirkan pelan-pelan saja."
+    },
+    {
+      "index": 69,
+      "label": "donut_oneword_leave_14",
+      "flags": 0,
+      "text": "Din, din, don...\nDin, din, don... ♪"
+    },
+    {
+      "index": 70,
+      "label": "donut_oneword_leave_15",
+      "flags": 4,
+      "text": "Koki yang paling kukagumi sepertinya...\nTuan Siebold. Beliau luar biasa."
+    }
+  ]
+}

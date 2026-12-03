@@ -1,0 +1,169 @@
+{
+  "category": "common",
+  "stem": "hud_net",
+  "rel_dat_path": "ik_message/dat/English/common/hud_net.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_net_status_online",
+      "flags": 4,
+      "text": "Mode Online"
+    },
+    {
+      "index": 1,
+      "label": "hud_net_status_offline",
+      "flags": 4,
+      "text": "Mode Offline"
+    },
+    {
+      "index": 2,
+      "label": "hud_net_status_connecting",
+      "flags": 0,
+      "text": "Menghubungkan..."
+    },
+    {
+      "index": 3,
+      "label": "hud_net_status_online_message00",
+      "flags": 0,
+      "text": "Persiapan koneksi internet perlu dilakukan,\nlalu game kamu akan disimpan. Oke?"
+    },
+    {
+      "index": 4,
+      "label": "hud_net_status_online_message01",
+      "flags": 0,
+      "text": "Persiapan selesai.{VAR:BE01}"
+    },
+    {
+      "index": 5,
+      "label": "hud_net_status_online_message02",
+      "flags": 0,
+      "text": "Menghubungkan...\nMohon tunggu sebentar."
+    },
+    {
+      "index": 6,
+      "label": "hud_net_status_online_message03",
+      "flags": 0,
+      "text": "Menyimpan...\nMohon tunggu."
+    },
+    {
+      "index": 7,
+      "label": "hud_net_status_online_message04",
+      "flags": 0,
+      "text": "Kamu sudah terhubung ke internet."
+    },
+    {
+      "index": 8,
+      "label": "hud_net_status_offline_message01",
+      "flags": 0,
+      "text": "Koneksi internet kamu akan diputus.\nMau lanjut?"
+    },
+    {
+      "index": 9,
+      "label": "hud_net_status_offline_message02",
+      "flags": 0,
+      "text": "Memutus koneksi internet..."
+    },
+    {
+      "index": 10,
+      "label": "hud_net_status_offline_message03",
+      "flags": 0,
+      "text": "Koneksi internet kamu sudah terputus."
+    },
+    {
+      "index": 11,
+      "label": "hud_net_report_message00",
+      "flags": 0,
+      "text": "Menyimpan data...\nJangan matikan daya konsol."
+    },
+    {
+      "index": 12,
+      "label": "hud_net_menu_yes",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 13,
+      "label": "hud_net_menu_no",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 14,
+      "label": "hud_net_penalty_message00",
+      "flags": 0,
+      "text": "Kamu tidak memutus koneksi dengan benar saat\nterakhir bermain online.{VAR:BE01}\nMemutus koneksi di tengah permainan online\nbisa merepotkan pemain lain.{VAR:BE01}\nJika terus terputus di tengah permainan\nonline, akses online kamu akan diblokir{VAR:BE00}\nsementara, jadi pastikan koneksi internet{VAR:BE00}\nkamu bagus dan stabil sebelum bermain."
+    },
+    {
+      "index": 15,
+      "label": "hud_net_penalty_message01",
+      "flags": 0,
+      "text": "Kamu gagal memutus koneksi dengan benar saat terakhir\nkali bermain online.{VAR:BE01}\nKamu belum bisa mencoba terhubung lagi sebelum\n{VAR:0201:0000} menit berlalu.{VAR:BE01}\nPastikan koneksi internetmu stabil, lalu coba lagi\ndalam {VAR:0201:0000} menit.{VAR:BE01}"
+    },
+    {
+      "index": 16,
+      "label": "msg_01ec185605707577ef061cd50d01d4ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "hud_net_confirmation_message00",
+      "flags": 0,
+      "text": "Komunikasi gagal. Silakan coba lagi.{VAR:BE01}"
+    },
+    {
+      "index": 18,
+      "label": "hud_net_confirmation_message01",
+      "flags": 0,
+      "text": "Komunikasi gagal."
+    },
+    {
+      "index": 19,
+      "label": "msg_e0449551444841b0af896ef659eb0a64",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_59b626949bafb6352ea50bffefe1ee0d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_3234d5ed3267beeb5a237bbdbe06ddf7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "hud_net_01_01",
+      "flags": 0,
+      "text": "Sekarang terhubung ke internet.{VAR:BE01}"
+    },
+    {
+      "index": 23,
+      "label": "hud_net_01_02",
+      "flags": 0,
+      "text": "Sekarang memakai komunikasi lokal.{VAR:BE01}"
+    },
+    {
+      "index": 24,
+      "label": "hud_net_02_01",
+      "flags": 4,
+      "text": "Jika terjadi error komunikasi atau konsolmu\nmati saat bermain online, kamu mungkin tidak\nbisa terhubung ke internet lagi untuk sementara\nwaktu.\n\nPastikan baterai konsolmu terisi cukup dan\nkoneksi internetmu stabil."
+    },
+    {
+      "index": 25,
+      "label": "hud_net_02_02",
+      "flags": 0,
+      "text": "Kamu gagal memutus koneksi dengan benar saat\nterakhir kali bermain online.\n\nMemutus koneksi di tengah permainan online bisa\nmerepotkan pemain lain. Jika terus-terusan putus\ndi tengah permainan online, kamu akan diblokir\ndari permainan online untuk sementara waktu.\nJadi, pastikan koneksi internetmu bagus dan\nstabil sebelum bermain."
+    },
+    {
+      "index": 26,
+      "label": "hud_net_02_03",
+      "flags": 0,
+      "text": "Kamu gagal memutus koneksi dengan benar saat\nterakhir kali bermain online. Kamu belum bisa\nmencoba terhubung lagi sebelum {VAR:0201:0000} menit berlalu.\n\nPastikan koneksi internetmu stabil, lalu coba\nlagi dalam {VAR:0201:0000} menit."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "category": "sk",
+  "stem": "sub_search",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_search.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sys_sp_search_talk_01",
+      "flags": 0,
+      "text": "Mau kujalankan pemindaian khusus supaya\nkita bisa melacak distorsi langka?{VAR:0114:0014}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sys_sp_search_select_01",
+      "flags": 0,
+      "text": "Ayo mulai memindai!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sys_sp_search_select_02",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sys_sp_search_talk_02",
+      "flags": 4,
+      "text": "Beri tahu aku kalau kamu sudah siap.{VAR:0114:0014}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sys_sp_search_talk_03",
+      "flags": 4,
+      "text": "Mengerti. Memulai pemindaian khusus...\nsekarang!{VAR:0114:0014}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sys_sp_search_talk_04",
+      "flags": 0,
+      "text": "Kamu masih belum menyelidiki distorsi\ndari hasil pindaian terakhir.{VAR:BE01}\nYakin mau memindai lagi? Jejak distorsi\nyang sekarang bakal hilang kalau lanjut.{VAR:0114:0014}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sys_sp_search_talk_05",
+      "flags": 0,
+      "text": "Kerja kerasmu sangat kami hargai.{VAR:0114:0014}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sys_sp_search_talk_06",
+      "flags": 0,
+      "text": "Karena poinmu sudah cukup, kami siap\nmelakukan pemindaian khusus.{VAR:0114:0014}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sys_sp_search_talk_07",
+      "flags": 4,
+      "text": "Kalau tidak keberatan, ikutlah ke kantor\nbos. Kita bahas detailnya di sana.{VAR:0114:0014}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sys_sp_search_talk_08",
+      "flags": 0,
+      "text": "Poinmu belum cukup buat aku memindai.{VAR:BE01}\nSelesaikan lebih banyak pekerjaan di\nHyperspace Lumiose.{VAR:0114:0014}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sys_sp_search_talk_09",
+      "flags": 0,
+      "text": "Periksa distorsi khusus itu. Kami tak sabar\nmenantikan temuanmu di sana.{VAR:0114:0014}"
+    }
+  ]
+}

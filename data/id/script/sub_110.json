@@ -1,0 +1,181 @@
+{
+  "category": "script",
+  "stem": "sub_110",
+  "rel_dat_path": "ik_message/dat/English/script/sub_110.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_cad4b0a8bb864283b2fc25e411e1b006",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_110_000_talk_01",
+      "flags": 0,
+      "text": "Hei, lumpur itu punya kami! Jangan disentuh!{VAR:0114:0186}"
+    },
+    {
+      "index": 2,
+      "label": "msg_208eae60a0a7bf23e6782601dc569ecc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_110_001_talk_01",
+      "flags": 4,
+      "text": "Pasti kamu sering lihat tumpukan lumpur di\nkeliling kota, kan?{VAR:0114:0186}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_110_001_talk_02",
+      "flags": 0,
+      "text": "Persis kayak tumpukan di sebelah sana itu.{VAR:0114:0186}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_110_001_talk_03",
+      "flags": 0,
+      "text": "Otak encerku dapat ide nih. Aku pasti bisa kaya\nraya lewat bisnis pembersihan lumpur!{VAR:0114:0186}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_110_001_talk_04",
+      "flags": 0,
+      "text": "Jadi kutangkap Clauncher karena jago jurus\nWater Gun. Semua sudah beres!{VAR:0114:0186}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_110_001_talk_06",
+      "flags": 4,
+      "text": "Eh, ternyata belum!{VAR:BE01}\nClauncher gak tertarik sama sekali buat\nmencuci bersih lumpur itu!{VAR:0114:0186}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_110_001_talk_07",
+      "flags": 0,
+      "text": "Shwaaa!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_110_001_talk_08",
+      "flags": 0,
+      "text": "Jadi, aku butuh bantuanmu nih!{VAR:0114:0186}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_110_001_talk_09",
+      "flags": 0,
+      "text": "Tunjukin ke Clauncher-ku betapa kerennya\nPokémon-mu pakai Water Gun buat nyuci lumpur!{VAR:BE00}\nSiapa tahu nanti dia juga mau nyoba.{VAR:0114:0186}"
+    },
+    {
+      "index": 11,
+      "label": "msg_01ebfa1cf4f4ef801bfd81438aa96a24",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_110_002_talk_01",
+      "flags": 0,
+      "text": "Tunjukin ke Clauncher-ku betapa kerennya\nPokémon-mu pakai Water Gun buat nyuci lumpur!{VAR:BE00}\nSiapa tahu nanti dia juga mau nyoba.{VAR:0114:0186}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_110_002_talk_02",
+      "flags": 0,
+      "text": "Hei, kamu harus suruh Pokémon-mu pakai jurus\n{VAR:FF00:0006}Water Gun{VAR:FF00:0000}!{VAR:0114:0186}"
+    },
+    {
+      "index": 14,
+      "label": "msg_5d2cb896c9f180d5569d6002b011c1e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_110_010_talk_01",
+      "flags": 0,
+      "text": "Mantap! Bersih mengilap, enggak ada sisa\nlumpur sama sekali!{VAR:0114:0186}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_110_010_talk_02",
+      "flags": 0,
+      "text": "Lihat kan caranya, Clauncher?{VAR:BE01}\nTinggal tembak lumpurnya pakai Water Gun,\nlangsung bersih deh semuanya!{VAR:0114:0186}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_110_010_talk_03",
+      "flags": 0,
+      "text": "Shwaaa."
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_110_010_talk_04",
+      "flags": 0,
+      "text": "Bukan batu! Lumpur!{VAR:0114:0186}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_110_010_talk_05",
+      "flags": 0,
+      "text": "Shwaaahhh!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_110_010_talk_06",
+      "flags": 0,
+      "text": "A-apa?! Dia ngancurin batu pakai Water Gun?!{VAR:0114:0186}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_110_010_talk_07",
+      "flags": 0,
+      "text": "Wah, kerja bagus, Clauncher!\nTenagamu kuat banget!{VAR:0114:0186}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_110_010_talk_08",
+      "flags": 0,
+      "text": "Shwaaa!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_110_010_talk_09",
+      "flags": 0,
+      "text": "Pantas aja kamu enggak tertarik sama\nlumpur itu.{VAR:0114:0186}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_110_010_talk_10",
+      "flags": 0,
+      "text": "Tapi kita tetap harus bersihin semua lumpur\ndi sekitar kota!{VAR:0114:0186}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_110_010_talk_11",
+      "flags": 0,
+      "text": "Shwaaa?"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_110_010_talk_12",
+      "flags": 4,
+      "text": "Bukan cuma itu—kita juga bakal menaklukkan\ndunia pertarungan Pokémon dengan kekuatanmu{VAR:BE00}\nyang luar biasa itu!{VAR:0114:0186}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_110_010_talk_14",
+      "flags": 0,
+      "text": "Siapa bilang kita enggak bisa wujudin semua\nmimpi kita! Kita lakukan bareng, Partner!{VAR:0114:0186}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_110_010_talk_15",
+      "flags": 0,
+      "text": "Berkat kamu, aku jadi lihat potensi asli\nClauncher. Ini ngebuka peluang baru buat kami!{VAR:0114:0186}"
+    }
+  ]
+}

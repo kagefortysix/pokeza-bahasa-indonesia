@@ -1,0 +1,175 @@
+{
+  "category": "script",
+  "stem": "megarematch",
+  "rel_dat_path": "ik_message/dat/English/script/megarematch.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_megarematch_talk_01",
+      "flags": 0,
+      "text": "Simulasi Rogue Mega Evolution mana yang ingin\nkamu lawan?{VAR:0114:000E}"
+    },
+    {
+      "index": 1,
+      "label": "msg_megarematch_select_00",
+      "flags": 4,
+      "text": "Absol"
+    },
+    {
+      "index": 2,
+      "label": "msg_megarematch_select_01",
+      "flags": 0,
+      "text": "Slowbro"
+    },
+    {
+      "index": 3,
+      "label": "msg_megarematch_select_02",
+      "flags": 0,
+      "text": "Camerupt"
+    },
+    {
+      "index": 4,
+      "label": "msg_megarematch_select_03",
+      "flags": 0,
+      "text": "Victreebel"
+    },
+    {
+      "index": 5,
+      "label": "msg_megarematch_select_05",
+      "flags": 0,
+      "text": "Beedrill"
+    },
+    {
+      "index": 6,
+      "label": "msg_megarematch_select_06",
+      "flags": 0,
+      "text": "Hawlucha"
+    },
+    {
+      "index": 7,
+      "label": "msg_megarematch_select_07",
+      "flags": 0,
+      "text": "Banette"
+    },
+    {
+      "index": 8,
+      "label": "msg_megarematch_select_08",
+      "flags": 4,
+      "text": "Ampharos"
+    },
+    {
+      "index": 9,
+      "label": "msg_megarematch_select_09",
+      "flags": 0,
+      "text": "Barbaracle"
+    },
+    {
+      "index": 10,
+      "label": "msg_megarematch_select_10",
+      "flags": 0,
+      "text": "Mawile"
+    },
+    {
+      "index": 11,
+      "label": "msg_megarematch_select_11",
+      "flags": 0,
+      "text": "Froslass"
+    },
+    {
+      "index": 12,
+      "label": "msg_megarematch_select_12",
+      "flags": 4,
+      "text": "Altaria"
+    },
+    {
+      "index": 13,
+      "label": "msg_megarematch_select_13",
+      "flags": 0,
+      "text": "Venusaur"
+    },
+    {
+      "index": 14,
+      "label": "msg_megarematch_select_14",
+      "flags": 0,
+      "text": "Dragonite"
+    },
+    {
+      "index": 15,
+      "label": "msg_megarematch_select_15",
+      "flags": 0,
+      "text": "Tyranitar"
+    },
+    {
+      "index": 16,
+      "label": "msg_megarematch_select_16",
+      "flags": 0,
+      "text": "Starmie"
+    },
+    {
+      "index": 17,
+      "label": "msg_megarematch_select_04",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 18,
+      "label": "msg_megarematch_talk_02",
+      "flags": 0,
+      "text": "Simulasi Rogue Mega Evolution mana yang ingin\nkamu lawan?{VAR:0114:000E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_megarematch_talk_03",
+      "flags": 0,
+      "text": "Baiklah, {VAR:0101:0002}. Kamu sudah siap?{VAR:0114:000E}"
+    },
+    {
+      "index": 20,
+      "label": "msg_megarematch_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Rekor waktumu mengalahkan {VAR:0101:0002}\nadalah {VAR:0201:0003}:{VAR:0201:0004}.{VAR:0201:0005}. Siap untuk ronde\nberikutnya?{VAR:0114:000E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_megarematch_select_17",
+      "flags": 0,
+      "text": "Ya!"
+    },
+    {
+      "index": 22,
+      "label": "msg_megarematch_select_18",
+      "flags": 4,
+      "text": "Eh, tidak jadi"
+    },
+    {
+      "index": 23,
+      "label": "msg_megarematch_talk_05",
+      "flags": 0,
+      "text": "Luar biasa! Waktumu {VAR:0201:0003}:{VAR:0201:0004}.{VAR:0201:0005}.{VAR:0114:000E}"
+    },
+    {
+      "index": 24,
+      "label": "msg_megarematch_talk_06",
+      "flags": 4,
+      "text": "Dan kamu berhasil mencetak rekor baru!\nHasil yang sungguh mengesankan.{VAR:0114:000E}"
+    },
+    {
+      "index": 25,
+      "label": "msg_megarematch_talk_07",
+      "flags": 0,
+      "text": "Silakan terima hadiah ini. Kamu pantas\nmendapatkannya.{VAR:0114:000E}"
+    },
+    {
+      "index": 26,
+      "label": "msg_megarematch_talk_08",
+      "flags": 0,
+      "text": "Setidaknya simulasi melindungimu dari cedera\nfisik parah akibat kekalahan.{VAR:BE01}\nKamu hanya perlu memulihkan luka batinnya.{VAR:0114:000E}"
+    },
+    {
+      "index": 27,
+      "label": "msg_megarematch_talk_09",
+      "flags": 4,
+      "text": "Sampai jumpa di tantangan simulasi berikutnya.{VAR:0114:000E}"
+    }
+  ]
+}

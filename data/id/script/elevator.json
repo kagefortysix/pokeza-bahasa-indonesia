@@ -1,0 +1,103 @@
+{
+  "category": "script",
+  "stem": "elevator",
+  "rel_dat_path": "ik_message/dat/English/script/elevator.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_elevator_01",
+      "flags": 0,
+      "text": "Mau pergi ke lantai berapa?"
+    },
+    {
+      "index": 1,
+      "label": "msg_elevator_03",
+      "flags": 0,
+      "text": "Mau pergi ke lobi di 1F?"
+    },
+    {
+      "index": 2,
+      "label": "msg_elevator_02",
+      "flags": 0,
+      "text": "Kamu masuk ke dalam lift!"
+    },
+    {
+      "index": 3,
+      "label": "msg_select_cancel",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 4,
+      "label": "msg_select_hotelz_01",
+      "flags": 0,
+      "text": "1F (Lobi)"
+    },
+    {
+      "index": 5,
+      "label": "msg_select_hotelz_02",
+      "flags": 0,
+      "text": "2F"
+    },
+    {
+      "index": 6,
+      "label": "msg_select_hotelz_03",
+      "flags": 0,
+      "text": "3F"
+    },
+    {
+      "index": 7,
+      "label": "msg_select_hotelz_04",
+      "flags": 0,
+      "text": "Atap"
+    },
+    {
+      "index": 8,
+      "label": "msg_select_lab_01",
+      "flags": 0,
+      "text": "1F: Lobi"
+    },
+    {
+      "index": 9,
+      "label": "msg_select_lab_02",
+      "flags": 0,
+      "text": "2F: Laboratorium"
+    },
+    {
+      "index": 10,
+      "label": "msg_select_lab_03",
+      "flags": 0,
+      "text": "3F: Kantor Direktur"
+    },
+    {
+      "index": 11,
+      "label": "msg_select_richissime_01",
+      "flags": 4,
+      "text": "Pintu Masuk"
+    },
+    {
+      "index": 12,
+      "label": "msg_select_richissime_02",
+      "flags": 4,
+      "text": "Aula Acara"
+    },
+    {
+      "index": 13,
+      "label": "msg_select_labo_01",
+      "flags": 0,
+      "text": "B1F"
+    },
+    {
+      "index": 14,
+      "label": "msg_select_labo_02",
+      "flags": 0,
+      "text": "B2F"
+    },
+    {
+      "index": 15,
+      "label": "msg_select_labo_03",
+      "flags": 0,
+      "text": "B3F"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "category": "script",
+  "stem": "sub_068",
+  "rel_dat_path": "ik_message/dat/English/script/sub_068.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_881a3774b84072d7f8aa656ad62f98d1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_068_001_talk_01",
+      "flags": 0,
+      "text": "Kakek, Honedge-ku kayaknya lagi kurang sehat.\nSudah kubawa ke Pokémon Center pun tetap{VAR:BE00}\nnggak mempan...{VAR:0114:0166}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_068_001_talk_03",
+      "flags": 4,
+      "text": "Oh, Kakek tahu kenapa... Bilah pedangnya\nsudah tumpul!{VAR:0114:001E}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_068_001_talk_05",
+      "flags": 0,
+      "text": "Terus cara memperbaikinya gimana?{VAR:0114:0166}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_068_001_talk_06",
+      "flags": 4,
+      "text": "Kalau mau mengasah Honedge si Pokémon Pedang,\ncuma ada satu yang kamu butuhkan...{VAR:0114:001E}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_068_001_talk_07",
+      "flags": 0,
+      "text": "Pupitar!{VAR:0114:001E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_068_001_talk_08",
+      "flags": 0,
+      "text": "Maksud Kakek apa?!{VAR:0114:0166}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_068_001_talk_09",
+      "flags": 0,
+      "text": "Tubuh Pupitar itu luar biasa keras—saking\nkerasnya, menebasnya bakal otomatis mengasah{VAR:BE00}\nbilah Honedge!{VAR:0114:001E}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_068_001_talk_11",
+      "flags": 4,
+      "text": "Masa sih, Kek... Lagian aku nggak punya\nPupitar juga...{VAR:0114:0166}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_068_001_talk_12",
+      "flags": 4,
+      "text": "Oh! Hei, kamu! Kamu punya Pupitar? Ayo lawan\ndengan Honedge-ku!{VAR:0114:0166}"
+    },
+    {
+      "index": 10,
+      "label": "msg_06fb6a924a8be23c595bbba9feddfb19",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_068_002_talk_01",
+      "flags": 0,
+      "text": "Pastikan timmu cuma berisi satu Pupitar saja,\nlalu bertarunglah lawan aku dan Honedge!{VAR:0114:0166}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_068_002_talk_02",
+      "flags": 0,
+      "text": "Menebas tubuh keras Pupitar bakal mengasah\nHonedge sampai tajam sempurna!{VAR:0114:001E}"
+    },
+    {
+      "index": 13,
+      "label": "msg_61b792b746d3345ae6ae9840b5cf1540",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_068_010_talk_01",
+      "flags": 0,
+      "text": "Hei, kamu bawa Pupitar! Boleh nggak aku minta\ndia bertarung melawan Honedge-ku?{VAR:0114:0166}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_068_010_select_01",
+      "flags": 4,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_068_010_select_02",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_068_010_talk_02",
+      "flags": 4,
+      "text": "Yah, sayang sekali...{VAR:0114:0166}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_068_010_talk_03",
+      "flags": 0,
+      "text": "Asyik! Ayo mulai!{VAR:0114:0166}"
+    },
+    {
+      "index": 19,
+      "label": "msg_311fb6af5241fb51a9161a205ce3dff4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_068_020_talk_13",
+      "flags": 4,
+      "text": "Kayaknya kita kalah lagi, Honedge. Sini,\nkupulihkan dulu ya.{VAR:0114:0166}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_068_020_talk_01",
+      "flags": 0,
+      "text": "Sriiing!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_068_020_talk_02",
+      "flags": 0,
+      "text": "Lho? Honedge kelihatan semangat lagi!\nKakek benar ternyata!{VAR:0114:0166}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_068_020_talk_03",
+      "flags": 0,
+      "text": "Ho ho ho! Benar kan kata Kakek, pasti berhasil!{VAR:0114:001E}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_068_020_talk_05",
+      "flags": 0,
+      "text": "Pupitar memang kuncinya!{VAR:0114:001E}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_068_020_talk_08",
+      "flags": 0,
+      "text": "Tapi semua proses ini juga bagus buat Pupitar\nlho, Nak.{VAR:0114:001E}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_068_020_talk_09",
+      "flags": 0,
+      "text": "Menguji ketahanannya bikin dia makin percaya\ndiri dan bisa berevolusi tanpa khawatir!{VAR:0114:001E}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_068_020_talk_10",
+      "flags": 0,
+      "text": "Entahlah itu beneran atau nggak, tapi...{VAR:0114:0166}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_068_020_talk_11",
+      "flags": 0,
+      "text": "Honedge sudah kembali bersemangat seperti dulu!\nKita berutang budi pada Pupitar!{VAR:0114:0166}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_068_020_talk_12",
+      "flags": 0,
+      "text": "Makasih ya buat kamu dan Pupitar yang sudah\nbantu merawat Honedge-ku!{VAR:0114:0166}"
+    },
+    {
+      "index": 30,
+      "label": "msg_8a241bc3e66dcc0749c7fdbc008765dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_068_255_talk_01",
+      "flags": 4,
+      "text": "Pasti ada banyak Pokémon yang saling membantu\ndengan cara tak terduga.{VAR:0114:001E}"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "category": "common",
+  "stem": "net_save",
+  "rel_dat_path": "ik_message/dat/English/common/net_save.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "net_save_win_05",
+      "flags": 0,
+      "text": "Rekan tukarmu memilih berhenti bertukar.\nPertukaran akan diakhiri sekarang.{VAR:BE01}"
+    }
+  ]
+}

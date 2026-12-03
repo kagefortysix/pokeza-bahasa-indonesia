@@ -1,0 +1,253 @@
+{
+  "category": "script",
+  "stem": "field_event",
+  "rel_dat_path": "ik_message/dat/English/script/field_event.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_fld_loss_01",
+      "flags": 0,
+      "text": "Kamu kalah dalam pertarungan... Latih terus\nPokémon-mu dan coba lagi!"
+    },
+    {
+      "index": 1,
+      "label": "msg_fld_loss_02",
+      "flags": 0,
+      "text": "Kamu tidak boleh kalah di pertarungan ini!\nKamu harus mencoba lagi!"
+    },
+    {
+      "index": 2,
+      "label": "msg_fld_approval_01",
+      "flags": 0,
+      "text": "Challenger’s Ticket terverifikasi.\nKamu diizinkan memulai pertandingan promosi.{VAR:BE01}"
+    },
+    {
+      "index": 3,
+      "label": "msg_fld_rematch_01",
+      "flags": 0,
+      "text": "Mau mencoba bertarung lagi?"
+    },
+    {
+      "index": 4,
+      "label": "msg_fld_rematch_select_01",
+      "flags": 0,
+      "text": "Ulangi pertarungan"
+    },
+    {
+      "index": 5,
+      "label": "msg_fld_rematch_select_02",
+      "flags": 0,
+      "text": "Lanjutkan progres sebelumnya"
+    },
+    {
+      "index": 6,
+      "label": "msg_fld_rematch_select_03",
+      "flags": 0,
+      "text": "Menyerah"
+    },
+    {
+      "index": 7,
+      "label": "msg_fld_rematch_02",
+      "flags": 4,
+      "text": "Jika kamu memilih melanjutkan progres,\nkerusakan yang sudah kamu berikan pada lawan{VAR:BE00}\nakan tetap tersimpan.{VAR:BE01}\nApakah kamu ingin melanjutkan dari titik\nsebelum kamu pingsan?"
+    },
+    {
+      "index": 8,
+      "label": "msg_fld_rematch_select_04",
+      "flags": 0,
+      "text": "Simpan progres sebelumnya"
+    },
+    {
+      "index": 9,
+      "label": "msg_fld_rematch_select_05",
+      "flags": 0,
+      "text": "Reset semua kerusakan"
+    },
+    {
+      "index": 10,
+      "label": "msg_fld_rematch_select_06",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 11,
+      "label": "msg_fld_rematch_select_07",
+      "flags": 4,
+      "text": "Aku butuh bantuan"
+    },
+    {
+      "index": 12,
+      "label": "msg_fld_rematch_03",
+      "flags": 4,
+      "text": "Jika kamu kesulitan mengalahkan lawan ini,\ningatlah hal-hal berikut:{VAR:BE01}\nPertama, minta Lucario menyerang sebanyak\nmungkin, lalu kumpulkan bola Mega Power{VAR:BE00}\nyang keluar dari Absol saat terkena serangan."
+    },
+    {
+      "index": 13,
+      "label": "msg_fld_rematch_04",
+      "flags": 4,
+      "text": "Setelah Mega Power terkumpul cukup, tekan\n{ICON:Stick_R_Push} kuat-kuat untuk memicu Mega Evolution!{VAR:BE00}\nLalu bertarunglah dengan jurus lebih kuat!"
+    },
+    {
+      "index": 14,
+      "label": "msg_fld_rematch_05",
+      "flags": 4,
+      "text": "Jika kamu melihat Absol mulai mengumpulkan\nenergi, segera menjauh dan bersiaplah menghindar."
+    },
+    {
+      "index": 15,
+      "label": "msg_fld_rematch_06",
+      "flags": 0,
+      "text": "Terlalu dekat dengan Absol bisa berbahaya!\nJangan lupa kamu bisa menghindar dengan {ICON:Sp_2}!"
+    },
+    {
+      "index": 16,
+      "label": "msg_fld_ev_spray_01",
+      "flags": 0,
+      "text": "Efek semprotan pengusirnya telah habis!"
+    },
+    {
+      "index": 17,
+      "label": "msg_fld_ev_spray_02",
+      "flags": 0,
+      "text": "Efek semprotan pengusirnya telah habis! Mau\nmenggunakan satu lagi?"
+    },
+    {
+      "index": 18,
+      "label": "msg_fld_ev_spray_03",
+      "flags": 0,
+      "text": "Kamu menggunakan {VAR:010A:0001}."
+    },
+    {
+      "index": 19,
+      "label": "msg_egg_event_01",
+      "flags": 0,
+      "text": "...Oh?"
+    },
+    {
+      "index": 20,
+      "label": "msg_ride_check_ng_01",
+      "flags": 0,
+      "text": "Kamu tidak bisa menunggangi {VAR:0101:0000} di sini!"
+    },
+    {
+      "index": 21,
+      "label": "msg_ride_check_ng_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu tidak bisa menunggangi {VAR:0102:0000}\ndi sini!"
+    },
+    {
+      "index": 22,
+      "label": "msg_fld_ev_boxfull_01",
+      "flags": 0,
+      "text": "Box Pokémon milikmu sudah penuh! Sebaiknya\ncoba lagi nanti."
+    },
+    {
+      "index": 23,
+      "label": "msg_fld_ev_peoneymemo_01",
+      "flags": 0,
+      "text": "Kamu mencatat status saat ini di\n{VAR:0109:0001}."
+    },
+    {
+      "index": 24,
+      "label": "msg_fld_field_magicaltrade_01",
+      "flags": 0,
+      "text": "Ada Surprise Trade yang menunggu diselesaikan!\nSilakan sambungkan ke internet."
+    },
+    {
+      "index": 25,
+      "label": "msg_fld_field_cliff_return",
+      "flags": 0,
+      "text": "Mau kembali ke tempatmu sebelum terjatuh?"
+    },
+    {
+      "index": 26,
+      "label": "msg_fld_atlantis_back",
+      "flags": 0,
+      "text": "Kamu bergegas kembali ke yang lain agar tidak\nterpisah!"
+    },
+    {
+      "index": 27,
+      "label": "msg_fld_power_empty",
+      "flags": 4,
+      "text": "Sepertinya Hoopa kehabisan Energi Donat!"
+    },
+    {
+      "index": 28,
+      "label": "msg_fld_rematch_sa_01",
+      "flags": 0,
+      "text": "Kamu akan terlempar keluar dari ruang\nhiperspasial ini. Yakin mau menyerah?"
+    },
+    {
+      "index": 29,
+      "label": "msg_fld_rematch_select_10",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 30,
+      "label": "msg_fld_rematch_select_11",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 31,
+      "label": "msg_fld_izigen_mega_01",
+      "flags": 0,
+      "text": "Awas! Mega Chimecho akan menyerang!"
+    },
+    {
+      "index": 32,
+      "label": "msg_fld_izigen_mega_02",
+      "flags": 0,
+      "text": "Awas! Mega Garchomp Z akan menyerang!"
+    },
+    {
+      "index": 33,
+      "label": "msg_fld_izigen_mega_03",
+      "flags": 0,
+      "text": "Awas! Mega Golurk akan menyerang!"
+    },
+    {
+      "index": 34,
+      "label": "msg_fld_izigen_mega_04",
+      "flags": 0,
+      "text": "Awas! Mega Golisopod akan menyerang!"
+    },
+    {
+      "index": 35,
+      "label": "msg_fld_izigen_mega_05",
+      "flags": 0,
+      "text": "Awas! Mega Scovillain akan menyerang!"
+    },
+    {
+      "index": 36,
+      "label": "msg_fld_izigen_mega_06",
+      "flags": 0,
+      "text": "Awas! Mega Glimmora akan menyerang!"
+    },
+    {
+      "index": 37,
+      "label": "msg_7922e57b2b7e4c4cca040e453fd96a35",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_fld_izigen_legend_01",
+      "flags": 4,
+      "text": "Aku mendeteksi {VAR:0101:0002} di dekatmu!{VAR:0114:0007}"
+    },
+    {
+      "index": 39,
+      "label": "msg_fld_izigen_legend_02",
+      "flags": 0,
+      "text": "Cari dan tangkap dia!{VAR:0114:0007}"
+    },
+    {
+      "index": 40,
+      "label": "msg_fld_izigen_ball",
+      "flags": 4,
+      "text": "Beragam hadiah keren keluar dari\nBonus Ball emas!"
+    }
+  ]
+}

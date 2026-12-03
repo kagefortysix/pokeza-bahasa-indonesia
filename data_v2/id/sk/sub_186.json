@@ -1,0 +1,295 @@
+{
+  "category": "sk",
+  "stem": "sub_186",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_186.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_186_01_talk_01",
+      "flags": 4,
+      "text": "Akhirnya aku berhasil...{VAR:0114:01E0}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_186_01_talk_02",
+      "flags": 0,
+      "text": "Kata mereka itu mustahil, tapi kulakukan.\nDemi para pelanggan, akhirnya terwujud juga.{VAR:0114:01E0}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_186_01_talk_03",
+      "flags": 0,
+      "text": "Kamu mungkin tahu biji kopi pamungkas untuk\nUltimo Coffee, racikan {SYM:E300}100.000 kami.{VAR:BE01}\nNah, aku sudah dapatkan kasta tertinggi dari\nbiji kopi pamungkas itu—yang paling unggul.{VAR:0114:01E0}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_186_01_talk_04",
+      "flags": 0,
+      "text": "Hanya bisa dipanen di area tertentu. Dan sekali\npanen cuma menghasilkan segelintir saja.{VAR:0114:01E0}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_186_01_talk_05",
+      "flags": 0,
+      "text": "Tapi berkat kekuatan Pokémon, akhirnya kudapat:\nbiji pamungkas dari segala kepamungkasan!{VAR:0114:01E0}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_186_01_talk_06",
+      "flags": 0,
+      "text": "Ini adalah pencapaian seumur hidup.{VAR:0114:01E0}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_186_01_talk_07",
+      "flags": 0,
+      "text": "Apa kamu nggak mau cicipi racikan langka\nseumur hidupku ini?{VAR:0114:01E0}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_186_01_select_01",
+      "flags": 4,
+      "text": "Tentu saja mau"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_186_01_select_02",
+      "flags": 4,
+      "text": "Nggak usah, deh"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_186_01_talk_08",
+      "flags": 0,
+      "text": "Hmm. Kurasa kamu memang lebih cocok dengan\nsecangkir racikan biasa seharga {SYM:E300}100.000.{VAR:0114:01E0}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_186_01_talk_09",
+      "flags": 0,
+      "text": "Kalau begitu bersiaplah bayar harganya.\nBiayanya {SYM:E300}1.000.000.{VAR:0114:01E0}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_186_01_talk_10",
+      "flags": 4,
+      "text": "Jika kamu benar-benar tertarik—dan yakin nggak\nbakal menyesal—silakan saja. Pesan secangkir.{VAR:0114:01E0}"
+    },
+    {
+      "index": 12,
+      "label": "msg_e909a1eaed52513b11a4c30e9db9cfa2",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_186_10_talk_01",
+      "flags": 0,
+      "text": "Biji pamungkas dari segala kepamungkasan.\nKesempatan begini cuma datang seumur hidup.{VAR:BE01}\nKamu datang untuk mencicipi sajian pamungkasku?{VAR:0114:01E0}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_186_10_select_01",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_186_10_select_02",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_186_10_talk_02",
+      "flags": 0,
+      "text": "Hmph. Kurasa kamu memang lebih cocok dengan\nsecangkir racikan biasa seharga {SYM:E300}100.000.{VAR:0114:01E0}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_186_10_talk_03",
+      "flags": 0,
+      "text": "Hmph. Ngumpulin {SYM:E300}1.000.000 saja nggak sanggup?{VAR:BE01}\nKamu MEMANG lebih cocok dengan secangkir\nracikan biasa seharga {SYM:E300}100.000.{VAR:0114:01E0}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_186_10_talk_04",
+      "flags": 0,
+      "text": "Kamu betul-betul yakin?{VAR:BE01}\nKamu sungguh merasa layak menikmati racikan\nseharga {SYM:E300}1.000.000?{VAR:BE01}\nMenurutmu ini cara tepat habiskan tabunganmu?\nDan kamu bisa menghargai cita rasa racikan ini?{VAR:0114:01E0}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_186_10_select_11",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_186_10_select_12",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_186_10_talk_05",
+      "flags": 0,
+      "text": "Menghargai biji kopi selangka ini bukan sekadar\nbisa merasakan bedanya, lho.{VAR:BE01}\nIni soal memahami biji itu sendiri.{VAR:BE01}\nTahu cara tumbuhnya. Cara sangrainya.\nKapan. Di mana. Mengapa.{VAR:BE01}\nDan kamu masih bersikeras bisa menghargai\nsecangkir kopi {SYM:E300}1.000.000 ini?{VAR:0114:01E0}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_186_10_select_21",
+      "flags": 4,
+      "text": "Ya, tentu"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_186_10_select_22",
+      "flags": 0,
+      "text": "Nggak"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_186_10_talk_06",
+      "flags": 4,
+      "text": "Dan bisakah kamu ungkapkan ciri khas biji\nkopi itu—deskripsikan rasanya sendiri?{VAR:BE01}\nSekadar bilang rasanya seperti kopi seharga\n{SYM:E300}1.000.000 tidak cukup. Itu tak berarti.{VAR:BE00}\nSama sekali kosong. Bagai ampas di cangkirku.{VAR:BE01}\nYakin kamu bukan cuma mengejar ketenaran\ndangkal semata?{VAR:BE01}\nKamu ke sini bukan cuma mau pamer—dasar\nkaum awam—pernah minum kopi {SYM:E300}1.000.000?{VAR:0114:01E0}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_186_10_select_31",
+      "flags": 4,
+      "text": "Aku mau minum kopinya!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_186_10_select_32",
+      "flags": 0,
+      "text": "Kayaknya nggak sepadan deh"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_186_10_talk_07",
+      "flags": 0,
+      "text": "Jadi, kamu rela merogoh {SYM:E300}1.000.000 dari\nuang hasil jerih payahmu.{VAR:BE01}\nLalu melontarkan komentar asal-asalan soal\nrasanya dan mempermalukan dirimu sendiri.{VAR:BE00}\nRasa malunya takkan pernah hilang.{VAR:BE01}\nKamu sadar taruhannya, kan? Namun kamu\nmengaku siap mencicipi sajian pamungkasku—{VAR:BE00}\nkopi pamungkas yang paling pamungkas?{VAR:0114:01E0}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_186_10_select_41",
+      "flags": 4,
+      "text": "Pokoknya aku mau kopi itu!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_186_10_select_42",
+      "flags": 0,
+      "text": "Nggak ada yang sepadan sama ini"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_186_10_talk_08",
+      "flags": 0,
+      "text": "Kalau begitu, izinkan aku memastikan\nsekali lagi...{VAR:BE01}\nKamu ingin meminum sajian pamungkasku—\nseduhan langka yang cuma ada seumur hidup?{VAR:BE01}\nKamu menginginkan kopi pamungkas yang paling\npamungkas?{VAR:0114:01E0}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_186_10_select_51",
+      "flags": 0,
+      "text": "Udah deh, jual aja kopinya!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_186_10_select_52",
+      "flags": 0,
+      "text": "Cukup—aku nyerah sama kamu"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_186_10_talk_09",
+      "flags": 0,
+      "text": "Tekad seperti itu... Baru LAYAK menerima\nsajian seumur hidupku. Itulah yang pantas{VAR:BE00}\nmenikmati kopi pamungkas paling pamungkas.{VAR:0114:01E0}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_186_10_talk_10",
+      "flags": 4,
+      "text": "Maafkan aku karena telah menguji tekadmu\ndengan begitu gigih.{VAR:0114:01E0}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_186_10_talk_11",
+      "flags": 4,
+      "text": "Akan kusiapkan kopimu segera. Silakan\nduduk dan bersantailah.{VAR:0114:01E0}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_186_10_talk_17",
+      "flags": 0,
+      "text": "Silakan, pelanggan terhormat. Cicipi sajian\nini: kopi pamungkas yang paling pamungkas.{VAR:0114:01E0}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_186_10_select_71",
+      "flags": 4,
+      "text": "Oke... mari kita minum!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_186_10_select_72",
+      "flags": 0,
+      "text": "Tunggu... biar kuresapi dulu"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_186_10_talk_12",
+      "flags": 0,
+      "text": "Itu tadi, pelanggan terhormat, diseduh dari\nbiji kopi pamungkas yang paling pamungkas.{VAR:BE01}\nSajian pamungkasku—kelezatan seumur hidup.\nLalu, bagaimana kamu menggambarkan rasanya?{VAR:0114:01E0}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_186_10_select_61",
+      "flags": 4,
+      "text": "Kenikmatan yang mengalahkan segalanya"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_186_10_select_62",
+      "flags": 0,
+      "text": "Aroma dan rasa akhirnya paling unggul"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_186_10_select_63",
+      "flags": 0,
+      "text": "Sungguh rasa sekali dalam seribu tahun"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_186_10_select_64",
+      "flags": 0,
+      "text": "Biasa aja sih, kayaknya?"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_186_10_talk_16",
+      "flags": 0,
+      "text": "Ya. Dan menyadari hal itu sendiri pasti\npengalaman seharga {SYM:E300}1.000.000.{VAR:0114:01E0}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_186_10_talk_13",
+      "flags": 0,
+      "text": "Terima kasih atas kata-kata indahmu. Sangat\npantas untuk secangkir kopi {SYM:E300}1.000.000.{VAR:0114:01E0}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_186_10_talk_14",
+      "flags": 4,
+      "text": "Sekarang, soal tagihannya. Totalnya jadi\n{SYM:E300}1.000.000, silakan.{VAR:0114:01E0}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_186_10_talk_15",
+      "flags": 4,
+      "text": "Kurasa biji kopi pamungkas itu pasti senang\ntelah dinikmati oleh Trainer yang pamungkas.{VAR:0114:01E0}"
+    }
+  ]
+}

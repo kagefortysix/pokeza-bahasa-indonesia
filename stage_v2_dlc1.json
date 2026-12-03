@@ -1,0 +1,27 @@
+{
+  "stage": "v2_dlc1",
+  "description": "DLC Mega Dimension Bagian 1: UI, Donut, Misi DLC & Cerita Utama (main_d_*)",
+  "llm_files": [
+    "sk/aoc_error",
+    "sk/dim_battlezone",
+    "sk/dim_info",
+    "sk/dim_task",
+    "sk/donut_app",
+    "sk/donut_flavor",
+    "sk/donut_name",
+    "sk/donut_oneword",
+    "sk/hud_dim",
+    "sk/main_d_00",
+    "sk/main_d_01",
+    "sk/main_d_02",
+    "sk/main_d_03",
+    "sk/main_d_04",
+    "sk/main_d_05",
+    "sk/main_d_06",
+    "sk/main_d_07",
+    "sk/megashards_san",
+    "sk/questlist_dlc",
+    "sk/sa_main_hud",
+    "sk/t1_i001_3"
+  ]
+}

@@ -1,0 +1,2905 @@
+{
+  "category": "script",
+  "stem": "t1_A03",
+  "rel_dat_path": "ik_message/dat/English/script/t1_A03.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_A03_z01_01_speech_01",
+      "flags": 0,
+      "text": "Ayo beli Lumiose Galette di sini!\nDisukai manusia maupun Pokémon! {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_A03_z01_01_speech_02",
+      "flags": 0,
+      "text": "Pastikan kamu siap menghadapi\nPokémon di gang belakang! {ICON:Text_icon1}"
+    },
+    {
+      "index": 2,
+      "label": "msg_A03_z01_01_speech_03",
+      "flags": 0,
+      "text": "Suasana yang nyaman itu ngaruh\nbanget ke rasa makanan, lho! {ICON:Text_icon1}"
+    },
+    {
+      "index": 3,
+      "label": "msg_A03_z01_01_speech_04",
+      "flags": 4,
+      "text": "Kaget banget rasanya kalau lawan\nngirim Pokémon gede saat bertarung!"
+    },
+    {
+      "index": 4,
+      "label": "msg_A03_z01_01_speech_05",
+      "flags": 4,
+      "text": "Aku mau kumpulin banyak Mega Shard\ndan tukar dengan Mega Stone!"
+    },
+    {
+      "index": 5,
+      "label": "msg_A03_z01_01_talk_06",
+      "flags": 0,
+      "text": "Battle Zone malam hari itu seram! Aku main\ndi Battle Court siang saja deh, makasih."
+    },
+    {
+      "index": 6,
+      "label": "msg_A03_z01_01_talk_07",
+      "flags": 0,
+      "text": "Kalau jatuh cinta sama seseorang, kamu bakal\nsuka suaranya, bunyi langkah kakinya, bahkan{VAR:BE00}\nsuara yang dia buat saat lagi makan!"
+    },
+    {
+      "index": 7,
+      "label": "msg_A03_z01_01_talk_08",
+      "flags": 0,
+      "text": "Merek favoritku sepanjang masa itu\nValerie Kawaguchi!"
+    },
+    {
+      "index": 8,
+      "label": "msg_A03_z01_01_speech_09",
+      "flags": 4,
+      "text": "Aku butuh tempat tinggal baru, tapi\nharus cukup luas buat Pokémon-ku..."
+    },
+    {
+      "index": 9,
+      "label": "msg_A03_z01_01_talk_10",
+      "flags": 4,
+      "text": "Kudengar ada Poké Ball yang nggak pernah gagal\nnangkap Pokémon. Namanya Master Ball!"
+    },
+    {
+      "index": 10,
+      "label": "msg_A03_z01_01_talk_11",
+      "flags": 4,
+      "text": "Semua sibuk bahas hidup berdampingan sama\nPokémon, tapi aku heran ada nggak ya yang{VAR:BE00}\nnanya kemauan para Pokémon itu sendiri."
+    },
+    {
+      "index": 11,
+      "label": "msg_A03_z01_01_speech_12",
+      "flags": 0,
+      "text": "Ada sutradara yang merekam adegan\npakai Rotom Phone, kan ya?"
+    },
+    {
+      "index": 12,
+      "label": "msg_A03_z01_01_speech_13",
+      "flags": 0,
+      "text": "Berkat mode pendaratan aman, mereka\nbahkan bisa syuting di atas tebing!"
+    },
+    {
+      "index": 13,
+      "label": "msg_A03_z01_01_speech_14",
+      "flags": 4,
+      "text": "Kayaknya enak juga ya tinggal di\ndalam tenda di atas atap..."
+    },
+    {
+      "index": 14,
+      "label": "msg_A03_z01_01_speech_15",
+      "flags": 0,
+      "text": "Pokémon liar harusnya boleh hidup\nbebas di atas atap kita."
+    },
+    {
+      "index": 15,
+      "label": "msg_A03_z01_01_speech_40",
+      "flags": 0,
+      "text": "Kamu harus menikmati apa pun yang\ndatang kalau mau hidup santai."
+    },
+    {
+      "index": 16,
+      "label": "msg_A03_z01_01_talk_16",
+      "flags": 0,
+      "text": "Insiden yang disebabkan Team Flare lima tahun\nlalu memicu banyak perubahan di Lumiose ini."
+    },
+    {
+      "index": 17,
+      "label": "msg_A03_z01_01_speech_17",
+      "flags": 4,
+      "text": "Aku harus beli Berry\nuntuk Pokémon-ku..."
+    },
+    {
+      "index": 18,
+      "label": "msg_A03_z01_01_speech_18",
+      "flags": 0,
+      "text": "Orang-orang suka sekali sama roti\nbaguette, mentega, dan boule kami."
+    },
+    {
+      "index": 19,
+      "label": "msg_A03_z01_01_speech_19",
+      "flags": 0,
+      "text": "Campur minyak, cuka, dan moster,\njadilah saus salad! {ICON:Text_icon1}"
+    },
+    {
+      "index": 20,
+      "label": "msg_A03_z01_01_speech_20",
+      "flags": 4,
+      "text": "Semalam aku dapat beberapa kemenangan\nyang puas banget di Z-A Royale."
+    },
+    {
+      "index": 21,
+      "label": "msg_A03_z01_01_speech_21",
+      "flags": 0,
+      "text": "Duh. Rute terpendekku lewat atap\nyang penuh sama Pokémon."
+    },
+    {
+      "index": 22,
+      "label": "msg_A03_z01_01_talk_22",
+      "flags": 4,
+      "text": "Memangnya kasih makan Pokémon liar itu salah?"
+    },
+    {
+      "index": 23,
+      "label": "msg_A03_z01_01_talk_23",
+      "flags": 0,
+      "text": "Kata guru, kita harus biarkan Pokémon liar\ncari makan sendiri, seperti di alam bebas."
+    },
+    {
+      "index": 24,
+      "label": "msg_A03_z01_01_speech_24",
+      "flags": 0,
+      "text": "Riolu menggunakan auranya untuk\nmerasakan keadaan di sekitarnya."
+    },
+    {
+      "index": 25,
+      "label": "msg_A03_z01_01_talk_25",
+      "flags": 0,
+      "text": "Kami para Furisode Girl terkenal suka bertarung\ndengan Audino sebagai Pokémon partner!"
+    },
+    {
+      "index": 26,
+      "label": "msg_A03_z01_01_talk_26",
+      "flags": 4,
+      "text": "Aku suka menghabiskan hari berdiri di luar\nWild Zone, memandangi Pokémon liar di dalam."
+    },
+    {
+      "index": 27,
+      "label": "msg_A03_z01_01_speech_27",
+      "flags": 0,
+      "text": "Lari santai di rute yang sama\ndengan kecepatanku seperti biasa."
+    },
+    {
+      "index": 28,
+      "label": "msg_A03_z01_01_talk_28",
+      "flags": 4,
+      "text": "Aku pengin coba ikut Z-A Royale, tapi liburanku\nnggak cukup lama buat naik peringkat."
+    },
+    {
+      "index": 29,
+      "label": "msg_A03_z01_01_talk_29",
+      "flags": 4,
+      "text": "Aku lagi ngumpulin Colorful Screw biar bisa\nnambah koleksi boneka Canari-ku."
+    },
+    {
+      "index": 30,
+      "label": "msg_A03_z01_01_talk_30",
+      "flags": 0,
+      "text": "Malamnya aku patroli jalanan untuk Z-A Royale.\nSiangnya... aku berdoa kota ini tetap tenang."
+    },
+    {
+      "index": 31,
+      "label": "msg_A03_z01_01_speech_31",
+      "flags": 0,
+      "text": "Yap! Aku anak orang kaya!"
+    },
+    {
+      "index": 32,
+      "label": "msg_A03_z01_01_speech_32",
+      "flags": 0,
+      "text": "Tembok fisik sih bisa kuhancurkan.\nTapi tembok penghalang hidupku..."
+    },
+    {
+      "index": 33,
+      "label": "msg_A03_z01_01_speech_33",
+      "flags": 4,
+      "text": "Di ulangan nanti, kita harus mengeja\nsemua nama Pokémon dengan benar!"
+    },
+    {
+      "index": 34,
+      "label": "msg_A03_z01_01_speech_34",
+      "flags": 0,
+      "text": "Yah, aku tahu kok tipe dari\nsetiap Pokémon."
+    },
+    {
+      "index": 35,
+      "label": "msg_A03_z01_01_speech_35",
+      "flags": 4,
+      "text": "Aku lebih suka belajar sambil bertarung..."
+    },
+    {
+      "index": 36,
+      "label": "msg_A03_z01_01_speech_36",
+      "flags": 4,
+      "text": "Kalau mau jadi kayak Trainer idola,\npelajari semua hal tentang dia!"
+    },
+    {
+      "index": 37,
+      "label": "msg_A03_z01_01_talk_37",
+      "flags": 0,
+      "text": "Jangan kerja lembur terus, nanti Pokémon\npartner-mu kesepian, lho!"
+    },
+    {
+      "index": 38,
+      "label": "msg_A03_z01_01_talk_38",
+      "flags": 4,
+      "text": "Semua stresku kuluapkan di laga Z-A Royale.\nPokémon-ku juga ikut lega!"
+    },
+    {
+      "index": 39,
+      "label": "msg_dba9d14dfaa30fedc8fffa9c78346689",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_A03_z01_02_talk_01",
+      "flags": 0,
+      "text": "Beberapa tahun lalu, orang-orang bisa ikut kuis\ndi dalam Prism Tower. Seru juga waktu itu..."
+    },
+    {
+      "index": 41,
+      "label": "msg_A03_z01_02_speech_02",
+      "flags": 0,
+      "text": "Pikiranku selalu jadi kacau setiap\nkali mau kuungkapkan lewat kata-kata."
+    },
+    {
+      "index": 42,
+      "label": "msg_A03_z01_02_speech_03",
+      "flags": 0,
+      "text": "Apa harusnya aku tunggu sampai dia\nbisa belajar lebih banyak Move, ya...?"
+    },
+    {
+      "index": 43,
+      "label": "msg_A03_z01_02_speech_04",
+      "flags": 4,
+      "text": "Aku tahu traveling nggak bakal ubah\nhidupku... tapi tetap nggak bisa berhenti!"
+    },
+    {
+      "index": 44,
+      "label": "msg_A03_z01_02_speech_05",
+      "flags": 0,
+      "text": "Nggak ada yang bisa lihat isi hati,\njadi aku poles penampilanku biar keren!"
+    },
+    {
+      "index": 45,
+      "label": "msg_A03_z01_02_speech_06",
+      "flags": 0,
+      "text": "Tahu nggak, Spritzee itu\nmengeluarkan aroma yang harum sekali."
+    },
+    {
+      "index": 46,
+      "label": "msg_A03_z01_02_speech_07",
+      "flags": 0,
+      "text": "Sebenarnya, bagaimana sih cara\nPokémon bisa mempelajari Move?"
+    },
+    {
+      "index": 47,
+      "label": "msg_A03_z01_02_speech_08",
+      "flags": 0,
+      "text": "Pokémon pintar banget, ya—mereka bisa\npaham perintah Trainer-nya!"
+    },
+    {
+      "index": 48,
+      "label": "msg_A03_z01_02_talk_09",
+      "flags": 0,
+      "text": "Trainer terkuat adalah mereka yang bisa\nmenggunakan Mega Evolution.{VAR:BE01}\nKudengar peringkat atas Z-A Royale penuh dengan\nTrainer yang bisa Mega Evolve Pokémon-nya."
+    },
+    {
+      "index": 49,
+      "label": "msg_A03_z01_02_speech_10",
+      "flags": 0,
+      "text": "Yuk ke Café Gallant dan pesan\nGallant Dark Roast!"
+    },
+    {
+      "index": 50,
+      "label": "msg_A03_z01_02_speech_11",
+      "flags": 0,
+      "text": "Bukannya kemarin\nkita baru ke sana?"
+    },
+    {
+      "index": 51,
+      "label": "msg_A03_z01_02_speech_12",
+      "flags": 0,
+      "text": "Kalau aku sih pilih\nCafé Triste!"
+    },
+    {
+      "index": 52,
+      "label": "msg_A03_z01_02_talk_13",
+      "flags": 0,
+      "text": "Tak ada yang bisa kalahkan Pinsir milikku!"
+    },
+    {
+      "index": 53,
+      "label": "msg_A03_z01_02_talk_14",
+      "flags": 0,
+      "text": "Heracross milikku yang paling kuat!"
+    },
+    {
+      "index": 54,
+      "label": "msg_A03_z01_02_speech_15",
+      "flags": 0,
+      "text": "Ayolah, habis ini kita ke Paldea."
+    },
+    {
+      "index": 55,
+      "label": "msg_A03_z01_02_speech_16",
+      "flags": 4,
+      "text": "Aku lebih pengin ke Galar sih..."
+    },
+    {
+      "index": 56,
+      "label": "msg_A03_z01_02_talk_17",
+      "flags": 0,
+      "text": "Menguasai Move dari beragam tipe bikin\nkamu siap hadapi segala jenis lawan."
+    },
+    {
+      "index": 57,
+      "label": "msg_A03_z01_02_speech_18",
+      "flags": 4,
+      "text": "Aku mau pergi\nnonton film!"
+    },
+    {
+      "index": 58,
+      "label": "msg_A03_z01_02_speech_19",
+      "flags": 0,
+      "text": "Kita tak ke mana-mana sampai\nkalian berdua sepakat..."
+    },
+    {
+      "index": 59,
+      "label": "msg_A03_z01_02_speech_20",
+      "flags": 4,
+      "text": "Aku mau pergi\nbelanja!"
+    },
+    {
+      "index": 60,
+      "label": "msg_A03_z01_02_speech_21",
+      "flags": 0,
+      "text": "Nouveau Café itu semacam\nkelompok curhat gitu deh. {ICON:Text_icon1}"
+    },
+    {
+      "index": 61,
+      "label": "msg_A03_z01_02_talk_22",
+      "flags": 4,
+      "text": "Kudengar Trainer kuat bernama Leon\npernah tersesat parah waktu ke Lumiose!"
+    },
+    {
+      "index": 62,
+      "label": "msg_A03_z01_02_talk_23",
+      "flags": 4,
+      "text": "Aku mau bikin Pokémon-ku kuat biar orang\ndewasa tak bisa atur-atur aku lagi!"
+    },
+    {
+      "index": 63,
+      "label": "msg_A03_z01_02_talk_24",
+      "flags": 0,
+      "text": "Serunya bertarung Pokémon itu begitu!\nAnak kecil pun bisa menang lawan orang dewasa."
+    },
+    {
+      "index": 64,
+      "label": "msg_A03_z01_02_talk_25",
+      "flags": 4,
+      "text": "Asyiknya ngobrol sama teman lama di kafe\nlangganan, sambil nikmati menu andalan."
+    },
+    {
+      "index": 65,
+      "label": "msg_A03_z01_02_speech_26",
+      "flags": 4,
+      "text": "Semuanya terasa lancar sih,\ntapi entah kenapa aku masih gelisah..."
+    },
+    {
+      "index": 66,
+      "label": "msg_A03_z01_02_speech_27",
+      "flags": 0,
+      "text": "Hah. Aku jadi teringat mati lampu\nbesar lima tahun yang lalu itu."
+    },
+    {
+      "index": 67,
+      "label": "msg_A03_z01_02_talk_28",
+      "flags": 0,
+      "text": "Belum sah anak “Z-A Royale” kalau belum\nngopi hangat sambil lihat matahari terbit."
+    },
+    {
+      "index": 68,
+      "label": "msg_A03_z01_02_speech_29",
+      "flags": 0,
+      "text": "Lumiose adalah kota\nkuliner kelas atas!"
+    },
+    {
+      "index": 69,
+      "label": "msg_A03_z01_02_speech_30",
+      "flags": 4,
+      "text": "Aduh, baterai ponselku habis...\nKayaknya hari ini kebanyakan dipakai deh."
+    },
+    {
+      "index": 70,
+      "label": "msg_A03_z01_02_speech_31",
+      "flags": 0,
+      "text": "Jangan lupa isi ulang tenagamu\njuga ya pas kita sudah sampai rumah!"
+    },
+    {
+      "index": 71,
+      "label": "msg_A03_z01_02_speech_32",
+      "flags": 0,
+      "text": "Jalan-jalan jadi makin seru kalau\nkamu hafal nama bunga di sekitar!"
+    },
+    {
+      "index": 72,
+      "label": "msg_A03_z01_02_speech_33",
+      "flags": 4,
+      "text": "Kukira kerja di Nouveau bakal\nlebih seru daripada ini..."
+    },
+    {
+      "index": 73,
+      "label": "msg_A03_z01_02_speech_34",
+      "flags": 0,
+      "text": "Mau bikin kue atau camilan?\nBeli Berry di sini! {ICON:Text_icon1}"
+    },
+    {
+      "index": 74,
+      "label": "msg_e7b88a82cc2d1911602bf4201ec82dbb",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "msg_A03_z01_03_talk_01",
+      "flags": 4,
+      "text": "Aku mau lawan musuh yang bisa kukalahkan!{VAR:BE01}\nTapi masa iya tanya-tanya Pokémon mereka\ndulu sebelum mulai bertarung..."
+    },
+    {
+      "index": 76,
+      "label": "msg_A03_z01_03_talk_02",
+      "flags": 0,
+      "text": "Mau menang meski kalah kecocokan tipe?\nBerarti kamu harus naikkan level!"
+    },
+    {
+      "index": 77,
+      "label": "msg_A03_z01_03_talk_03",
+      "flags": 0,
+      "text": "Semua di Lumiose tetap di Lumiose... jadi\ntak masalah kalau aku kalah melulu di sini!"
+    },
+    {
+      "index": 78,
+      "label": "msg_A03_z01_03_speech_04",
+      "flags": 0,
+      "text": "Harusnya ada kontes buat pilih\nkafe terbaik di Lumiose! {ICON:Text_icon1}"
+    },
+    {
+      "index": 79,
+      "label": "msg_A03_z01_03_speech_05",
+      "flags": 4,
+      "text": "Aku cuma nonton film yang kusuka—\ntak pernah peduli sama ulasannya."
+    },
+    {
+      "index": 80,
+      "label": "msg_A03_z01_03_speech_06",
+      "flags": 4,
+      "text": "Tak sabar banget mau nonton\nfilm barunya Diantha!"
+    },
+    {
+      "index": 81,
+      "label": "msg_A03_z01_03_speech_07",
+      "flags": 4,
+      "text": "Serang atau bertahan? Tergantung\nposisimu di arena pertarungan."
+    },
+    {
+      "index": 82,
+      "label": "msg_A03_z01_03_talk_08",
+      "flags": 0,
+      "text": "Apa kamu tak takut naik tangga?\nApalagi pas di tempat tinggi?"
+    },
+    {
+      "index": 83,
+      "label": "msg_A03_z01_03_talk_09",
+      "flags": 0,
+      "text": "Nggak lah, kan ada Rotom Phone.\nKalaupun jatuh, pasti ditangkap sama dia!"
+    },
+    {
+      "index": 84,
+      "label": "msg_A03_z01_03_talk_10",
+      "flags": 0,
+      "text": "Lapangan tarung... Tempat para Trainer dan\nPokémon bertaruh segalanya!"
+    },
+    {
+      "index": 85,
+      "label": "msg_A03_z01_03_speech_11",
+      "flags": 4,
+      "text": "Aku payah soal bertarung, tapi aku\nsuka jadi komentator pertarungan."
+    },
+    {
+      "index": 86,
+      "label": "msg_A03_z01_03_speech_13",
+      "flags": 0,
+      "text": "Sempit banget gang ini... Semoga tak\ndiserang Pokémon liar tiba-tiba."
+    },
+    {
+      "index": 87,
+      "label": "msg_A03_z01_03_talk_14",
+      "flags": 0,
+      "text": "Asyik ya kalau ada alat mirip TM,\ntapi buat manusia? Jadi kita bisa{VAR:BE00}\nhafal macam-macam hal dalam sekejap!"
+    },
+    {
+      "index": 88,
+      "label": "msg_A03_z01_03_speech_15",
+      "flags": 0,
+      "text": "Kamu tak bisa ubah nama panggilan\nPokémon hasil pertukaran."
+    },
+    {
+      "index": 89,
+      "label": "msg_A03_z01_03_speech_16",
+      "flags": 4,
+      "text": "Aduh. Maaf ya aku kasih nama aneh\nke Pokémon yang kutukar ke kamu."
+    },
+    {
+      "index": 90,
+      "label": "msg_A03_z01_03_speech_17",
+      "flags": 0,
+      "text": "Tak ada yang bisa serang dari\nbelakang kalau punggungmu rapat dinding."
+    },
+    {
+      "index": 91,
+      "label": "msg_A03_z01_03_talk_18",
+      "flags": 0,
+      "text": "Ranselku berisi semua perlengkapan jalan.\nDan Poké Ball berisi rekan-rekan berhargaku!"
+    },
+    {
+      "index": 92,
+      "label": "msg_A03_z01_03_talk_19",
+      "flags": 0,
+      "text": "Holovator dan tangga fungsinya mirip,\ntapi rasanya beda banget lho!"
+    },
+    {
+      "index": 93,
+      "label": "msg_A03_z01_03_talk_20",
+      "flags": 0,
+      "text": "Indah sekali kimono ini. Apa ini\nbuatan lawas ya?"
+    },
+    {
+      "index": 94,
+      "label": "msg_A03_z01_03_talk_21",
+      "flags": 0,
+      "text": "Furisode yang ini harganya sekitar\n200 Big Nugget."
+    },
+    {
+      "index": 95,
+      "label": "msg_fc5facebffa987cf658fedd76086f52a",
+      "flags": 0,
+      "text": "{VAR:BDFF:005F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_A03_z01_04_speech_01",
+      "flags": 0,
+      "text": "Trubbish itu imut, tapi hati-hati\nsama gas beracun yang disemburkannya."
+    },
+    {
+      "index": 97,
+      "label": "msg_A03_z01_04_talk_02",
+      "flags": 4,
+      "text": "Katanya semua bambu di kantor Rust\nSyndicate ditanam khusus buat Pangoro."
+    },
+    {
+      "index": 98,
+      "label": "msg_A03_z01_04_speech_03",
+      "flags": 4,
+      "text": "Aku cuma dengerin musik elektronik."
+    },
+    {
+      "index": 99,
+      "label": "msg_A03_z01_04_talk_04",
+      "flags": 4,
+      "text": "Sebel deh Z-A Royale cuma ada malam.\nHarusnya sesekali diadakan siang biar{VAR:BE00}\nanak-anak juga bisa ikut!"
+    },
+    {
+      "index": 100,
+      "label": "msg_A03_z01_04_talk_05",
+      "flags": 0,
+      "text": "Serangan dadakan boleh di Z-A Royale\nkarena semua Trainer peserta sepakat."
+    },
+    {
+      "index": 101,
+      "label": "msg_A03_z01_04_talk_06",
+      "flags": 0,
+      "text": "Benar. Mematuhi aturan itu penting—\napalagi menyusunnya sejak awal."
+    },
+    {
+      "index": 102,
+      "label": "msg_A03_z01_04_speech_07",
+      "flags": 4,
+      "text": "Andai aku punya Pokémon pintar yang\nbisa ngerjain tugasku..."
+    },
+    {
+      "index": 103,
+      "label": "msg_A03_z01_04_talk_08",
+      "flags": 4,
+      "text": "Emma nemuin Patrat milikku yang hilang\npas aku minta tolong dia!"
+    },
+    {
+      "index": 104,
+      "label": "msg_A03_z01_04_talk_09",
+      "flags": 4,
+      "text": "Emma itu super kuat, ya kan?"
+    },
+    {
+      "index": 105,
+      "label": "msg_A03_z01_04_talk_10",
+      "flags": 0,
+      "text": "Dia juga pakai setelan keren itu!"
+    },
+    {
+      "index": 106,
+      "label": "msg_A03_z01_04_speech_11",
+      "flags": 4,
+      "text": "Aku jadi penasaran apa sih yang ada\ndi pikiran Lysandre waktu itu..."
+    },
+    {
+      "index": 107,
+      "label": "msg_A03_z01_04_speech_12",
+      "flags": 0,
+      "text": "Ke mana ya para mantan anggota\nTeam Flare sekarang?"
+    },
+    {
+      "index": 108,
+      "label": "msg_A03_z01_04_speech_13",
+      "flags": 4,
+      "text": "Aku cuma mau ke Wild Zone dan\nmenghindari serangan Pokémon! {ICON:Text_icon1}"
+    },
+    {
+      "index": 109,
+      "label": "msg_A03_z01_04_speech_14",
+      "flags": 4,
+      "text": "Kira-kira ada nggak ya Pokémon\nyang suka kopi... {ICON:Text_icon1}"
+    },
+    {
+      "index": 110,
+      "label": "msg_A03_z01_04_speech_15",
+      "flags": 4,
+      "text": "Aku rebutan Berry sama Pokémon-ku\nkalau lagi lapar... {ICON:Text_icon1}"
+    },
+    {
+      "index": 111,
+      "label": "msg_A03_z01_04_speech_16",
+      "flags": 4,
+      "text": "Tiap orang punya Pokémon jagoan yang\nmenurutnya paling kuat."
+    },
+    {
+      "index": 112,
+      "label": "msg_A03_z01_04_speech_17",
+      "flags": 4,
+      "text": "Bertahun-tahun aku bertarung gila-gilaan.\nWalau kalah terus, tetap aja seru. {ICON:Text_icon1}"
+    },
+    {
+      "index": 113,
+      "label": "msg_A03_z01_04_speech_18",
+      "flags": 0,
+      "text": "Apa sih arti “hidup berdampingan”\nyang sebenarnya? {ICON:Text_icon1}"
+    },
+    {
+      "index": 114,
+      "label": "msg_A03_z01_04_talk_19",
+      "flags": 4,
+      "text": "Siang kerja rodi, malamnya lanjut\nbertarung di Z-A Royale...{VAR:BE01}\nKapan aku tidurnya coba?"
+    },
+    {
+      "index": 115,
+      "label": "msg_A03_z01_04_speech_20",
+      "flags": 4,
+      "text": "Tak sabar pengin pulang dan\nmanjain Pokémon-ku!"
+    },
+    {
+      "index": 116,
+      "label": "msg_A03_z01_04_talk_21",
+      "flags": 4,
+      "text": "Asyik ya di atas atap begini?{VAR:BE01}\nKadang di sini ada Pokémon langka dan\ngumpalan besar Mega Crystal juga lho."
+    },
+    {
+      "index": 117,
+      "label": "msg_A03_z01_04_speech_22",
+      "flags": 4,
+      "text": "Aku suka tempat tinggi. Andai aja\naku boleh panjat Prism Tower..."
+    },
+    {
+      "index": 118,
+      "label": "msg_A03_z01_04_speech_23",
+      "flags": 0,
+      "text": "Memang sih orang ke kafe buat makan.\nTapi kebanyakan cuma mau ngobrol."
+    },
+    {
+      "index": 119,
+      "label": "msg_A03_z01_04_speech_24",
+      "flags": 4,
+      "text": "Aku harus berhenti nyeselin waktu\nsalah pilih Move kemarin."
+    },
+    {
+      "index": 120,
+      "label": "msg_A03_z01_04_talk_25",
+      "flags": 0,
+      "text": "Pokémon memang hebat bisa bertarung.\nTapi Trainer juga hebat lho!{VAR:BE01}\nMereka harus ambil keputusan sepersekian\ndetik di situasi genting."
+    },
+    {
+      "index": 121,
+      "label": "msg_A03_z01_04_talk_26",
+      "flags": 0,
+      "text": "Kalau kupikir bagaimana Pokémon bisa\npaham dan ikuti perintah Trainer-nya,{VAR:BE00}\nrasanya... wow. Pokémon luar biasa!"
+    },
+    {
+      "index": 122,
+      "label": "msg_A03_z01_04_speech_27",
+      "flags": 0,
+      "text": "Enaknya asah kelebihanku atau\ntutupi kekuranganku ya...?"
+    },
+    {
+      "index": 123,
+      "label": "msg_A03_z01_04_speech_28",
+      "flags": 4,
+      "text": "Idih, orang Galar nyebelin itu...\nDia lagi balas dendam leluhur apa gimana?"
+    },
+    {
+      "index": 124,
+      "label": "msg_A03_z01_04_speech_29",
+      "flags": 4,
+      "text": "Hari ini aku coba lewat jalan lain...\ndan sekarang aku benar-benar nyasar."
+    },
+    {
+      "index": 125,
+      "label": "msg_A03_z01_04_speech_30",
+      "flags": 4,
+      "text": "Aku cuma... cuma mau bertarung\nsekali lagi lawan Trainer itu..."
+    },
+    {
+      "index": 126,
+      "label": "msg_A03_z01_04_speech_31",
+      "flags": 4,
+      "text": "Astaga! Aku lupa foto-foto di kafe\nbuat kuposting di medsos."
+    },
+    {
+      "index": 127,
+      "label": "msg_A03_z01_04_speech_32",
+      "flags": 4,
+      "text": "Tak peduli kafe mana yang lagi viral.\nAku pergi ke tempat yang kusuka aja!"
+    },
+    {
+      "index": 128,
+      "label": "msg_A03_z01_04_speech_33",
+      "flags": 0,
+      "text": "Lumiose City luas sekali..."
+    },
+    {
+      "index": 129,
+      "label": "msg_e372a9bd596822f8c5a1857fd97e5ac7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0081}"
+    },
+    {
+      "index": 130,
+      "label": "msg_A03_z01_05_talk_01",
+      "flags": 0,
+      "text": "Aturan satu: nol kecelakaan! Aturan\ndua: baca situasi dan bertindak sigap!"
+    },
+    {
+      "index": 131,
+      "label": "msg_A03_z01_05_speech_02",
+      "flags": 4,
+      "text": "Lengah sedetik saja bisa bikin\nmenyesal seumur hidup."
+    },
+    {
+      "index": 132,
+      "label": "msg_A03_z01_05_speech_03",
+      "flags": 0,
+      "text": "Kemarin memang aman tanpa insiden,\ntapi bukan berarti hari ini pasti aman!"
+    },
+    {
+      "index": 133,
+      "label": "msg_A03_z01_05_speech_04",
+      "flags": 0,
+      "text": "Utamakan keselamatan!"
+    },
+    {
+      "index": 134,
+      "label": "msg_A03_z01_05_speech_05",
+      "flags": 0,
+      "text": "Peralatan kerja: aman!\nBarang di Tas: sudah dicek ulang!"
+    },
+    {
+      "index": 135,
+      "label": "msg_A03_z01_05_talk_06",
+      "flags": 0,
+      "text": "Mengusir Pokémon liar juga termasuk\ntugas kami."
+    },
+    {
+      "index": 136,
+      "label": "msg_A03_z01_05_speech_07",
+      "flags": 0,
+      "text": "Akhir-akhir ini makin banyak Pokémon\nliar yang mencuri listrik kami."
+    },
+    {
+      "index": 137,
+      "label": "msg_3b26b13c71f5e3694ad3e53639324f03",
+      "flags": 0,
+      "text": "{VAR:BDFF:0089}"
+    },
+    {
+      "index": 138,
+      "label": "msg_A03_z02_01_talk_01",
+      "flags": 4,
+      "text": "Aku mau kerjaan yang bikin aku bisa\nadu kemampuan lawan orang sedunia."
+    },
+    {
+      "index": 139,
+      "label": "msg_A03_z02_01_talk_02",
+      "flags": 0,
+      "text": "Tahu apa yang bikin kamu bisa lawan\nseluruh dunia? Bertarung Pokémon!"
+    },
+    {
+      "index": 140,
+      "label": "msg_A03_z02_01_speech_03",
+      "flags": 0,
+      "text": "Atap gedung tuh tempat PALING pas buat\nistirahat, bener nggak?"
+    },
+    {
+      "index": 141,
+      "label": "msg_A03_z02_01_talk_04",
+      "flags": 0,
+      "text": "Selalu ada orang yang sama duduk di meja\nyang sama, kafe sama, di jam yang sama...{VAR:BE00}\ntapi tak pernah sekalipun kuajak ngobrol."
+    },
+    {
+      "index": 142,
+      "label": "msg_A03_z02_01_speech_05",
+      "flags": 0,
+      "text": "Rahasia menang bertarung? Terus aja\ncoba sampai akhirnya kamu menang."
+    },
+    {
+      "index": 143,
+      "label": "msg_A03_z02_01_speech_06",
+      "flags": 0,
+      "text": "Diantha lagi fokus sama karier\naktingnya sekarang."
+    },
+    {
+      "index": 144,
+      "label": "msg_A03_z02_01_speech_07",
+      "flags": 0,
+      "text": "Harusnya kamu terus pakai\nMove yang kuat aja!"
+    },
+    {
+      "index": 145,
+      "label": "msg_A03_z02_01_speech_08",
+      "flags": 0,
+      "text": "Bukan, harusnya terus pakai\nMove yang cepat aja!"
+    },
+    {
+      "index": 146,
+      "label": "msg_A03_z02_01_talk_09",
+      "flags": 0,
+      "text": "Kalau proyek tata ulang kota selesai,\nbakal susah cari kerja konstruksi lagi..."
+    },
+    {
+      "index": 147,
+      "label": "msg_A03_z02_01_talk_10",
+      "flags": 0,
+      "text": "Angkat-angkat berat di lokasi kami serahkan\nke Pokémon. Wajar sih, mereka lebih jago."
+    },
+    {
+      "index": 148,
+      "label": "msg_A03_z02_01_speech_11",
+      "flags": 0,
+      "text": "Kita para Canatics harus terus ramaikan\nchat pas siaran langsung Canari!"
+    },
+    {
+      "index": 149,
+      "label": "msg_A03_z02_01_talk_12",
+      "flags": 0,
+      "text": "Liburan tahun ini kamu kepikiran mau ke mana?"
+    },
+    {
+      "index": 150,
+      "label": "msg_A03_z02_01_talk_13",
+      "flags": 0,
+      "text": "Hmm... Mungkin Treasure Hunt di Paldea?"
+    },
+    {
+      "index": 151,
+      "label": "msg_A03_z02_01_speech_14",
+      "flags": 0,
+      "text": "Antaran berikutnya ke apartemen\nlantai paling atas? Tangganya banyak..."
+    },
+    {
+      "index": 152,
+      "label": "msg_A03_z02_01_speech_15",
+      "flags": 0,
+      "text": "Nanti kalau aku meninggal, aku mau\ndikubur bareng Pokémon-ku."
+    },
+    {
+      "index": 153,
+      "label": "msg_A03_z02_01_speech_16",
+      "flags": 4,
+      "text": "Andai ranselku juga bisa kumasukkan\nsemuanya ke dalam Poké Ball."
+    },
+    {
+      "index": 154,
+      "label": "msg_A03_z02_01_talk_17",
+      "flags": 4,
+      "text": "Kira-kira dapat apa ya kalau menang penuh\ndi Z-A Royale?"
+    },
+    {
+      "index": 155,
+      "label": "msg_A03_z02_01_talk_18",
+      "flags": 0,
+      "text": "Mega Evolution itu saking kuatnya sampai\nbisa melukai Pokémon..."
+    },
+    {
+      "index": 156,
+      "label": "msg_A03_z02_01_speech_19",
+      "flags": 0,
+      "text": "Siebold keluar dari Elite Four\ndemi mengasah kemampuan memasaknya."
+    },
+    {
+      "index": 157,
+      "label": "msg_A03_z02_01_talk_20",
+      "flags": 0,
+      "text": "Kadang aku harus mengantar barang sambil\ndiserang atau dikejar-kejar Pokémon..."
+    },
+    {
+      "index": 158,
+      "label": "msg_A03_z02_01_talk_21",
+      "flags": 0,
+      "text": "Kalau mau kerja di Sushi High Roller,\nkamu harus pakai furisode."
+    },
+    {
+      "index": 159,
+      "label": "msg_A03_z02_01_speech_22",
+      "flags": 0,
+      "text": "Wali kota itu, masa pembangunan kota\nkita diserahkan ke perusahaan luar!"
+    },
+    {
+      "index": 160,
+      "label": "msg_A03_z02_01_speech_23",
+      "flags": 4,
+      "text": "Ini semua gara-gara ulah Team Flare\nyang bikin insiden besar itu!"
+    },
+    {
+      "index": 161,
+      "label": "msg_A03_z02_01_speech_24",
+      "flags": 4,
+      "text": "Katanya sih Mega Stone dan Mega\nCrystal terbuat dari bahan yang mirip."
+    },
+    {
+      "index": 162,
+      "label": "msg_A03_z02_01_speech_25",
+      "flags": 0,
+      "text": "Gimana caranya biar Pokémon-ku\ntumbuh jadi kuat, ya?"
+    },
+    {
+      "index": 163,
+      "label": "msg_A03_z02_01_speech_26",
+      "flags": 4,
+      "text": "Aku berutang nyawa pada\nRust Syndicate..."
+    },
+    {
+      "index": 164,
+      "label": "msg_40cd906f12d384039b6328a60e7db8ab",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A4}"
+    },
+    {
+      "index": 165,
+      "label": "msg_A03_z02_02_speech_01",
+      "flags": 4,
+      "text": "Aku benci bangun pagi, dan aku juga\nbenci harus tidur pas malam!"
+    },
+    {
+      "index": 166,
+      "label": "msg_A03_z02_02_speech_02",
+      "flags": 4,
+      "text": "Apa pun makanannya, pokoknya\naku suka semua!"
+    },
+    {
+      "index": 167,
+      "label": "msg_A03_z02_02_talk_03",
+      "flags": 4,
+      "text": "Aneh juga rasanya berdiri di atap sambil\nmelihat orang di bawah atau Pokémon di Wild Zone."
+    },
+    {
+      "index": 168,
+      "label": "msg_A03_z02_02_talk_04",
+      "flags": 0,
+      "text": "Pernah nggak lagi santai menyeruput kopi,\neh malah kelepeh gara-gara kepanasan?"
+    },
+    {
+      "index": 169,
+      "label": "msg_A03_z02_02_talk_05",
+      "flags": 4,
+      "text": "Pas hari libur kerja, enak bawa makanan ke\nrumah teman atau keluarga, lalu seharian{VAR:BE00}\nsantai sambil ngobrol bareng."
+    },
+    {
+      "index": 170,
+      "label": "msg_A03_z02_02_speech_06",
+      "flags": 4,
+      "text": "Aku tahu lho kalau Pokémon akur\nsama Trainer-nya! {ICON:Text_icon1}"
+    },
+    {
+      "index": 171,
+      "label": "msg_A03_z02_02_speech_07",
+      "flags": 0,
+      "text": "Di Lumiose kayaknya orang lebih\nsuka mandi shower daripada berendam."
+    },
+    {
+      "index": 172,
+      "label": "msg_A03_z02_02_speech_08",
+      "flags": 0,
+      "text": "Jangan pusingin hal sepele kalau\nkamu mau hidup bahagia."
+    },
+    {
+      "index": 173,
+      "label": "msg_A03_z02_02_speech_09",
+      "flags": 0,
+      "text": "Emangnya kenapa kalau bajuku sama terus\ntiap hari? Ini caraku mengekspresikan diri."
+    },
+    {
+      "index": 174,
+      "label": "msg_A03_z02_02_talk_10",
+      "flags": 0,
+      "text": "Belum pernah ada yang lihat langsung petugas\npungut Poké Ball nyasar lagi ngambilin bola..."
+    },
+    {
+      "index": 175,
+      "label": "msg_A03_z02_02_talk_11",
+      "flags": 0,
+      "text": "Jadi Champion sih keren, tapi masuk peringkat\natas di Z-A Royale juga keren banget."
+    },
+    {
+      "index": 176,
+      "label": "msg_A03_z02_02_talk_12",
+      "flags": 4,
+      "text": "Senang banget kita bisa ketemu Pokémon liar\nlangsung di tengah kota tanpa perlu pergi{VAR:BE00}\njauh-jauh."
+    },
+    {
+      "index": 177,
+      "label": "msg_A03_z02_02_talk_13",
+      "flags": 0,
+      "text": "Gimana ya kabar asistennya Profesor\nSycamore? Dexio sama Sina, bukan sih?"
+    },
+    {
+      "index": 178,
+      "label": "msg_A03_z02_02_speech_14",
+      "flags": 0,
+      "text": "Tiap kali aku bikin salah, aku pasti\nngirim buket bunga ke pasanganku..."
+    },
+    {
+      "index": 179,
+      "label": "msg_A03_z02_02_speech_15",
+      "flags": 4,
+      "text": "Aku cuma pengen suasana agak tenang...\nButuh istirahat dan santai nih!"
+    },
+    {
+      "index": 180,
+      "label": "msg_A03_z02_02_speech_16",
+      "flags": 0,
+      "text": "Kalau lagi capek, aku suka naik ke\natap terus teriak sekencang-kencangnya!"
+    },
+    {
+      "index": 181,
+      "label": "msg_A03_z02_02_speech_17",
+      "flags": 4,
+      "text": "Aku ke sini buat menangkap Pokémon\nyang cuma ada di Lumiose!"
+    },
+    {
+      "index": 182,
+      "label": "msg_A03_z02_02_talk_18",
+      "flags": 0,
+      "text": "Lebih cepat dari kemarin! Lebih giat lagi!{VAR:BE01}\nAku selalu berusaha melampaui hasil\nlatihan hari sebelumnya."
+    },
+    {
+      "index": 183,
+      "label": "msg_A03_z02_02_talk_19",
+      "flags": 4,
+      "text": "Salah satu pertarungan terbaik yang pernah\nkulihat itu Leon lawan Raihan di region Galar."
+    },
+    {
+      "index": 184,
+      "label": "msg_A03_z02_02_talk_20",
+      "flags": 0,
+      "text": "Bahagianya hidup bareng Pokémon makin terasa\nseiring berjalannya waktu."
+    },
+    {
+      "index": 185,
+      "label": "msg_A03_z02_02_speech_21",
+      "flags": 4,
+      "text": "Andai pelajaran tentang Pokémon\ncuma soal bertarung aja."
+    },
+    {
+      "index": 186,
+      "label": "msg_A03_z02_02_talk_22",
+      "flags": 0,
+      "text": "Kasurku empuk, jadi kubiarin Pokémon-ku tidur\ndi situ. Aku tidur di sofa keras aja."
+    },
+    {
+      "index": 187,
+      "label": "msg_A03_z02_02_talk_23",
+      "flags": 4,
+      "text": "Dulu waktu aku kecil sering ada karnaval\nkeliling ke sini. Aku suka komidi putar—rasanya{VAR:BE00}\nkayak lagi menunggangi Pokémon!"
+    },
+    {
+      "index": 188,
+      "label": "msg_A03_z02_02_speech_24",
+      "flags": 0,
+      "text": "Berjemur di bawah matahari bikin\nsemangat bertarungku membara!"
+    },
+    {
+      "index": 189,
+      "label": "msg_A03_z02_02_speech_25",
+      "flags": 4,
+      "text": "Hari ini aku memunguti bulu-bulu\nyang berjatuhan lagi."
+    },
+    {
+      "index": 190,
+      "label": "msg_A03_z02_02_speech_26",
+      "flags": 0,
+      "text": "Menurutmu suatu hari nanti Pokémon\nbisa jadi wali kota nggak, ya?"
+    },
+    {
+      "index": 191,
+      "label": "msg_A03_z02_02_speech_27",
+      "flags": 4,
+      "text": "Mustahil banget buat melihat\nsemua sudut di Lumiose!"
+    },
+    {
+      "index": 192,
+      "label": "msg_A03_z02_02_talk_28",
+      "flags": 4,
+      "text": "Siapa pun yang punya Pokémon itu Trainer,\ntapi nggak semuanya pengen jadi yang terhebat."
+    },
+    {
+      "index": 193,
+      "label": "msg_A03_z02_02_talk_29",
+      "flags": 0,
+      "text": "Melihat jejak kaki Pokémon di semen basah\nbikin hatiku senang banget."
+    },
+    {
+      "index": 194,
+      "label": "msg_A03_z02_02_talk_30",
+      "flags": 0,
+      "text": "Pichu-ku mungkin kelihatan kecil, tapi dia itu\npengawal pribadiku lho!"
+    },
+    {
+      "index": 195,
+      "label": "msg_A03_z02_02_talk_31",
+      "flags": 0,
+      "text": "Temanku pernah bilang: “Kalau aku jadi orang\ndewasa yang payah, janji pukul aku ya!”{VAR:BE01}\nSekarang dia di mana ya..."
+    },
+    {
+      "index": 196,
+      "label": "msg_A03_z02_02_talk_32",
+      "flags": 0,
+      "text": "Kalau terus begini, apa seluruh Lumiose bakal\npenuh sama Wild Zone ya?"
+    },
+    {
+      "index": 197,
+      "label": "msg_A03_z02_02_talk_33",
+      "flags": 0,
+      "text": "Tahu Lebanne dari SBC kan? Yang selalu\nngikutin Jacinthe ke mana-mana itu lho.{VAR:BE01}\nKatanya sih dulu dia jagoan di dunia\npertarungan, tapi bener nggak ya..."
+    },
+    {
+      "index": 198,
+      "label": "msg_A03_z02_02_speech_34",
+      "flags": 4,
+      "text": "Aku cuma mau makan yang enak-enak.\nSiapa tahu sisa makanku tinggal berapa kali?"
+    },
+    {
+      "index": 199,
+      "label": "msg_A03_z02_02_speech_35",
+      "flags": 4,
+      "text": "Kalau cuacanya cerah begini,\nrasanya selalu segar!"
+    },
+    {
+      "index": 200,
+      "label": "msg_A03_z02_02_talk_36",
+      "flags": 0,
+      "text": "Trainer harus terus mengganti Pokémon terbaik\nsesuai situasi pertarungan yang berubah-ubah."
+    },
+    {
+      "index": 201,
+      "label": "msg_A03_z02_02_speech_37",
+      "flags": 0,
+      "text": "Jumlah Pokémon liar di sekitar\nkota ini melonjak drastis."
+    },
+    {
+      "index": 202,
+      "label": "msg_A03_z02_02_speech_38",
+      "flags": 0,
+      "text": "*huft* Hari lain berlalu tanpa\nbereinkarnasi jadi Pokémon..."
+    },
+    {
+      "index": 203,
+      "label": "msg_bc1fe34602d06a43016e758480c9d2a7",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CB}"
+    },
+    {
+      "index": 204,
+      "label": "msg_A03_z02_03_speech_01",
+      "flags": 4,
+      "text": "Aku mau main bola bareng\nPokémon di Wild Zone!"
+    },
+    {
+      "index": 205,
+      "label": "msg_A03_z02_03_speech_02",
+      "flags": 4,
+      "text": "Aku mau lari keliling Lumiose\nsambil main kejar-kejaran!"
+    },
+    {
+      "index": 206,
+      "label": "msg_A03_z02_03_speech_03",
+      "flags": 4,
+      "text": "Aku lebih suka main petak umpet,\ntapi kayaknya nggak bakal kelar-kelar deh."
+    },
+    {
+      "index": 207,
+      "label": "msg_A03_z02_03_speech_04",
+      "flags": 4,
+      "text": "Aku lagi mengubah rutinitas harianku\nbiar cocok sama Pokémon-ku."
+    },
+    {
+      "index": 208,
+      "label": "msg_A03_z02_03_speech_05",
+      "flags": 4,
+      "text": "Enak kan? Kamu bisa tidur kapan\naja begitu merasa capek!"
+    },
+    {
+      "index": 209,
+      "label": "msg_A03_z02_03_speech_06",
+      "flags": 4,
+      "text": "Benar-benar bikin merasa hidup!"
+    },
+    {
+      "index": 210,
+      "label": "msg_A03_z02_03_talk_07",
+      "flags": 0,
+      "text": "Kalau tipe Pokémon cocok sama tipe Move\nyang dipakai, kekuatannya bakal meningkat!"
+    },
+    {
+      "index": 211,
+      "label": "msg_A03_z02_03_talk_08",
+      "flags": 0,
+      "text": "Tetap aja berguna buat ngajarin Pokémon\nberagam Move—meski tipenya nggak cocok{VAR:BE00}\nsama tipe Pokémon-mu."
+    },
+    {
+      "index": 212,
+      "label": "msg_A03_z02_03_speech_09",
+      "flags": 4,
+      "text": "Aku bisa bahas buku itu berjam-jam!\nSemoga teman-temanku juga baca deh."
+    },
+    {
+      "index": 213,
+      "label": "msg_A03_z02_03_talk_10",
+      "flags": 4,
+      "text": "Aku bakal habiskan seumur hidupku demi\nmenjawab misteri terbentuknya Mega Stone!"
+    },
+    {
+      "index": 214,
+      "label": "msg_A03_z02_03_talk_11",
+      "flags": 0,
+      "text": "Makin banyak orang pakai layanan pesan antar\nmakanan sekarang. Kami jadi sibuk banget!"
+    },
+    {
+      "index": 215,
+      "label": "msg_A03_z02_03_speech_12",
+      "flags": 4,
+      "text": "Aku akan jalani hidup sebaik mungkin\ndan jadi diriku yang kuimpikan!"
+    },
+    {
+      "index": 216,
+      "label": "msg_A03_z02_03_talk_13",
+      "flags": 0,
+      "text": "Kalau mikirin berapa lama kamu bakal bareng\nPokémon tangkapanmu, kamu pasti mikir matang{VAR:BE00}\nsebelum melempar Poké Ball."
+    },
+    {
+      "index": 217,
+      "label": "msg_A03_z02_03_talk_14",
+      "flags": 0,
+      "text": "Lumiose berubah cepat banget. Nanti pas aku\ngede, kota ini bakal jadi kayak apa ya?"
+    },
+    {
+      "index": 218,
+      "label": "msg_A03_z02_03_speech_15",
+      "flags": 0,
+      "text": "Pas Banette menatapku, rasanya aku\ndengar dia bilang, “Bukan yang ini.”"
+    },
+    {
+      "index": 219,
+      "label": "msg_A03_z02_03_speech_16",
+      "flags": 4,
+      "text": "Kerasa ada yang ngikutin, pas aku\nnoleh... ternyata ada Haunter!"
+    },
+    {
+      "index": 220,
+      "label": "msg_A03_z02_03_speech_17",
+      "flags": 0,
+      "text": "Pernah sekali pas lagi di kasur,\naku lihat Spinarak di langit-langit."
+    },
+    {
+      "index": 221,
+      "label": "msg_A03_z02_03_talk_18",
+      "flags": 4,
+      "text": "Aku ngumpulin Pokémon bukan asal koleksi—ini\nobsesi! Itu juga salah satu bentuk cinta."
+    },
+    {
+      "index": 222,
+      "label": "msg_A03_z02_03_talk_19",
+      "flags": 0,
+      "text": "Benar... Obsesiku sama Pokémon tipe Ghost\nitulah wujud cinta dalam bentuk lain..."
+    },
+    {
+      "index": 223,
+      "label": "msg_A03_z02_03_talk_20",
+      "flags": 0,
+      "text": "Kenapa orang heran lihat partner-ku Simisage?\nAku cuma beneran suka aja sama dia."
+    },
+    {
+      "index": 224,
+      "label": "msg_A03_z02_03_talk_21",
+      "flags": 0,
+      "text": "Milih gang sempit kayak gini buat ketemuan\nsama aja nyari masalah biar dua-duanya nyasar."
+    },
+    {
+      "index": 225,
+      "label": "msg_A03_z02_03_speech_22",
+      "flags": 0,
+      "text": "Mikir, MIKIR! Oleh-oleh apa yang\ncuma bisa didapat di Lumiose?"
+    },
+    {
+      "index": 226,
+      "label": "msg_A03_z02_03_speech_23",
+      "flags": 0,
+      "text": "Nggak sempat jalan-jalan—aku mau\nbertarung! Z-A Royale tujuanku!"
+    },
+    {
+      "index": 227,
+      "label": "msg_A03_z02_03_speech_24",
+      "flags": 0,
+      "text": "Jadi kalau keluar dari Centrico\nPlaza, itu Sector 1... lalu 2..."
+    },
+    {
+      "index": 228,
+      "label": "msg_A03_z02_03_speech_25",
+      "flags": 0,
+      "text": "Kasurku super efektif banget bikin\naku ngantuk. Pagi hari itu berat!"
+    },
+    {
+      "index": 229,
+      "label": "msg_A03_z02_03_talk_26",
+      "flags": 0,
+      "text": "Lumiose memang kota bergaya, tapi hidup di\nsini berat. Pertahankan kerjaan, bayar sewa...{VAR:BE00}\nbelum lagi urusan sama orang-orangnya!"
+    },
+    {
+      "index": 230,
+      "label": "msg_A03_z02_03_talk_27",
+      "flags": 4,
+      "text": "Senang sih bakal makin banyak Pokémon di kota,\ntapi kebutuhan warga manusia yang tinggal di{VAR:BE00}\nsini harusnya dipastikan terpenuhi dulu."
+    },
+    {
+      "index": 231,
+      "label": "msg_A03_z02_03_talk_28",
+      "flags": 4,
+      "text": "Penjualan Poké Ball dan perlengkapan Pokémon\nlainnya lagi laris manis di seluruh kota."
+    },
+    {
+      "index": 232,
+      "label": "msg_a4dcf76f3ec778800ac19f33d6b16314",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E8}"
+    },
+    {
+      "index": 233,
+      "label": "msg_A03_z02_04_talk_01",
+      "flags": 0,
+      "text": "Ayahku kerja di Quasartico, jadi aku juga\ndibolehin pakai lapangan tarung mereka."
+    },
+    {
+      "index": 234,
+      "label": "msg_A03_z02_04_talk_02",
+      "flags": 0,
+      "text": "Vinnie mengajariku banyak hal soal bertarung!"
+    },
+    {
+      "index": 235,
+      "label": "msg_A03_z02_04_talk_03",
+      "flags": 4,
+      "text": "Katanya banyak karyawan Quasartico yang jago\nbertarung. Mungkin karena perusahaannya jualan{VAR:BE00}\nbarang-barang Pokémon."
+    },
+    {
+      "index": 236,
+      "label": "msg_A03_z02_04_speech_04",
+      "flags": 0,
+      "text": "Belakangan banyak yang beli\nbarang buat Pokémon. {ICON:Text_icon1}"
+    },
+    {
+      "index": 237,
+      "label": "msg_A03_z02_04_speech_05",
+      "flags": 4,
+      "text": "Kalau Pokémon ikut masuk dunia kerja,\nnasib pekerja manusia gimana ya?"
+    },
+    {
+      "index": 238,
+      "label": "msg_A03_z02_04_speech_06",
+      "flags": 4,
+      "text": "Kira-kira kenapa ya Pokémon\npada datang ke kota ini?"
+    },
+    {
+      "index": 239,
+      "label": "msg_A03_z02_04_speech_07",
+      "flags": 4,
+      "text": "Semua orang pasti mau jadi lebih\nkuat dari dirinya yang dulu!"
+    },
+    {
+      "index": 240,
+      "label": "msg_A03_z02_04_speech_08",
+      "flags": 4,
+      "text": "Dulu pas awal pindah ke sini,\naku sempat susah beradaptasi."
+    },
+    {
+      "index": 241,
+      "label": "msg_A03_z02_04_speech_09",
+      "flags": 0,
+      "text": "Kerjaanku itu mikir. Biar hasilnya\nbagus, aku juga butuh santai."
+    },
+    {
+      "index": 242,
+      "label": "msg_A03_z02_04_speech_10",
+      "flags": 4,
+      "text": "Kalau sering melatih sesuatu, nanti\nbakal otomatis jadi refleks tubuh!"
+    },
+    {
+      "index": 243,
+      "label": "msg_A03_z02_04_talk_11",
+      "flags": 4,
+      "text": "Suatu hari aku mau jadi bos perusahaan besar\ndan punya gedung megah kayak gini!"
+    },
+    {
+      "index": 244,
+      "label": "msg_A03_z02_04_talk_12",
+      "flags": 0,
+      "text": "Direktur Quasartico itu berwibawa dan keren banget."
+    },
+    {
+      "index": 245,
+      "label": "msg_A03_z02_04_talk_13",
+      "flags": 0,
+      "text": "Gedung yang gede banget..."
+    },
+    {
+      "index": 246,
+      "label": "msg_A03_z02_04_speech_14",
+      "flags": 0,
+      "text": "Gimana coba cara bikin teknologi\nholo yang ada di Wild Zone itu?"
+    },
+    {
+      "index": 247,
+      "label": "msg_A03_z02_04_speech_15",
+      "flags": 0,
+      "text": "Banyak pegawai Quasartico\nyang jadi pelanggan kami."
+    },
+    {
+      "index": 248,
+      "label": "msg_A03_z02_04_speech_16",
+      "flags": 0,
+      "text": "Quasartico merekrut Trainer\nyang punya potensi bertarung."
+    },
+    {
+      "index": 249,
+      "label": "msg_A03_z02_04_speech_17",
+      "flags": 0,
+      "text": "Rasa lapar itu bumbu terbaik\nbuat makan malam yang lezat!"
+    },
+    {
+      "index": 250,
+      "label": "msg_A03_z02_04_speech_18",
+      "flags": 4,
+      "text": "Biasanya aku kerja remote, tapi\nhari ini harus datang buat tanding."
+    },
+    {
+      "index": 251,
+      "label": "msg_A03_z02_04_speech_19",
+      "flags": 0,
+      "text": "Makan siang pakai bento aja, ya?\nKayaknya enak dan sehat tuh."
+    },
+    {
+      "index": 252,
+      "label": "msg_A03_z02_04_talk_20",
+      "flags": 4,
+      "text": "Kudengar mereka menemukan Mega Stone saat\nmenggali untuk rencana tata ulang kota."
+    },
+    {
+      "index": 253,
+      "label": "msg_A03_z02_04_speech_21",
+      "flags": 0,
+      "text": "Vinnie emang kelihatan seram,\ntapi dia sayang banget sama anaknya."
+    },
+    {
+      "index": 254,
+      "label": "msg_A03_z02_04_speech_22",
+      "flags": 0,
+      "text": "Gara-gara rencana tata ulang kota,\nkerjaan nggak ada habisnya..."
+    },
+    {
+      "index": 255,
+      "label": "msg_A03_z02_04_talk_23",
+      "flags": 0,
+      "text": "Katanya sih, Pokémon pertama di Kalos yang\nmengalami Mega Evolution itu Lucario."
+    },
+    {
+      "index": 256,
+      "label": "msg_A03_z02_04_talk_24",
+      "flags": 4,
+      "text": "Aku mau menikmati suasana Lumiose dengan\ncaraku sendiri, jadi buku panduannya kubuang!"
+    },
+    {
+      "index": 257,
+      "label": "msg_A03_z02_04_talk_25",
+      "flags": 0,
+      "text": "Menurutmu, penata gaya di Lumiose ini\njago banget mewarnai rambut, ya?"
+    },
+    {
+      "index": 258,
+      "label": "msg_A03_z02_04_talk_26",
+      "flags": 0,
+      "text": "Insiden Team Flare lima tahun lalu itu\nmengguncang seluruh wilayah Kalos."
+    },
+    {
+      "index": 259,
+      "label": "msg_A03_z02_04_talk_27",
+      "flags": 0,
+      "text": "Lari membantuku melepas stres gara-gara\nkalah bertarung."
+    },
+    {
+      "index": 260,
+      "label": "msg_A03_z02_04_talk_28",
+      "flags": 0,
+      "text": "Pokémon yang hidup di kota mungkin bisa\nmenjalin hubungan baru dengan manusia."
+    },
+    {
+      "index": 261,
+      "label": "msg_A03_z02_04_speech_29",
+      "flags": 4,
+      "text": "Seharian isinya kirim ke Quasartico,\nambil barang dari Quasartico..."
+    },
+    {
+      "index": 262,
+      "label": "msg_A03_z02_04_speech_30",
+      "flags": 4,
+      "text": "Aku nggak bakal mau kalah\nsama Dedenne penjaga itu..."
+    },
+    {
+      "index": 263,
+      "label": "msg_A03_z02_04_speech_31",
+      "flags": 0,
+      "text": "Kita butuh aturan untuk menertibkan\njumlah Pokémon yang makin banyak."
+    },
+    {
+      "index": 264,
+      "label": "msg_A03_z02_04_speech_32",
+      "flags": 4,
+      "text": "Coba ada yang mau meneliti\nPokémon yang hidup di kota ini."
+    },
+    {
+      "index": 265,
+      "label": "msg_A03_z02_04_speech_33",
+      "flags": 0,
+      "text": "Kalau Pokémon makin banyak,\napa ruang buat manusia jadi sempit?"
+    },
+    {
+      "index": 266,
+      "label": "msg_7c944c0681478dd7a11aa92bfff7cf41",
+      "flags": 0,
+      "text": "{VAR:BDFF:010A}"
+    },
+    {
+      "index": 267,
+      "label": "msg_A03_z02_05_speech_01",
+      "flags": 0,
+      "text": "Kira-kira bakal jadi apa\nya Prism Tower nanti?"
+    },
+    {
+      "index": 268,
+      "label": "msg_A03_z02_05_talk_02",
+      "flags": 0,
+      "text": "Kalau ketemu Pokémon liar di atas perancah,\nnggak bakal bisa kabur ke mana-mana."
+    },
+    {
+      "index": 269,
+      "label": "msg_A03_z02_05_talk_03",
+      "flags": 0,
+      "text": "Nggak juga! Kalau punya Rotom Phone, tinggal\nloncat aja sambil teriak, “Minggiiir!”"
+    },
+    {
+      "index": 270,
+      "label": "msg_A03_z02_05_talk_04",
+      "flags": 0,
+      "text": "Perancah Racine Construction memang kokoh,\ntapi tetap nggak boleh buat main-main, ya."
+    },
+    {
+      "index": 271,
+      "label": "msg_A03_z02_05_speech_05",
+      "flags": 0,
+      "text": "Di hidup ini banyak orang baik,\ntapi yang jahat juga nggak sedikit."
+    },
+    {
+      "index": 272,
+      "label": "msg_A03_z02_05_speech_06",
+      "flags": 0,
+      "text": "Nggak ada yang ngalahin baguette\nhangat pakai mentega melimpah!"
+    },
+    {
+      "index": 273,
+      "label": "msg_A03_z02_05_speech_07",
+      "flags": 0,
+      "text": "Hah?! Pokémon tipe Poison\nnggak bisa kena racun?!"
+    },
+    {
+      "index": 274,
+      "label": "msg_A03_z02_05_talk_08",
+      "flags": 0,
+      "text": "Valerie itu asalnya dari wilayah jauh bernama\nJohto."
+    },
+    {
+      "index": 275,
+      "label": "msg_A03_z02_05_talk_09",
+      "flags": 4,
+      "text": "Ada Pokémon liar yang kabur bawa paketku\ndi gang belakang dekat sini.{VAR:BE01}\nAku mengejar dan berhasil merebutnya lagi,\ntapi itu semua berkat Pokémon rekanku."
+    },
+    {
+      "index": 276,
+      "label": "msg_A03_z02_05_talk_10",
+      "flags": 4,
+      "text": "Di Z-A Royale, saranku sih mengendap-endap\nmendekati lawan dan Pokémon-nya, lalu{VAR:BE00}\nhajar mereka dengan serangan kejutan!"
+    },
+    {
+      "index": 277,
+      "label": "msg_A03_z02_05_speech_11",
+      "flags": 4,
+      "text": "Aku siap bantu\nsebisaku!"
+    },
+    {
+      "index": 278,
+      "label": "msg_A03_z02_05_speech_12",
+      "flags": 0,
+      "text": "Hari ini aku harus nemu\nPokémon rekan impianku!"
+    },
+    {
+      "index": 279,
+      "label": "msg_A03_z02_05_speech_13",
+      "flags": 4,
+      "text": "Cintalah yang menyatukan manusia\ndan Pokémon, bukan Poké Ball."
+    },
+    {
+      "index": 280,
+      "label": "msg_A03_z02_05_speech_14",
+      "flags": 4,
+      "text": "Rasanya semua Pokémon yang kutangkap\nmemang sudah berjodoh denganku. {ICON:Text_icon1}"
+    },
+    {
+      "index": 281,
+      "label": "msg_A03_z02_05_speech_15",
+      "flags": 0,
+      "text": "Kamu harus lempar banyak Poké Ball\nbiar dihargai sama Pokémon!"
+    },
+    {
+      "index": 282,
+      "label": "msg_A03_z02_05_speech_16",
+      "flags": 0,
+      "text": "Pokémon dan Trainer-nya\nitu sudah seperti keluarga."
+    },
+    {
+      "index": 283,
+      "label": "msg_A03_z02_05_talk_17",
+      "flags": 4,
+      "text": "Kudengar ada orang-orang yang menaruh Potion\ndi jalan buat menolong Pokémon yang terluka."
+    },
+    {
+      "index": 284,
+      "label": "msg_A03_z02_05_talk_18",
+      "flags": 0,
+      "text": "Koperku dicuri tepat setelah aku tiba di\nLumiose...{VAR:BE01}\nUntungnya itu cuma keisengan, jadi semua\nbarangku bisa kembali."
+    },
+    {
+      "index": 285,
+      "label": "msg_139d9428838234f2c69967e42ff17840",
+      "flags": 0,
+      "text": "{VAR:BDFF:011D}"
+    },
+    {
+      "index": 286,
+      "label": "msg_A03_z02_06_talk_01",
+      "flags": 0,
+      "text": "Houndoom milikmu itu keren banget—sama\nmenyeramkannya dengan lucunya!"
+    },
+    {
+      "index": 287,
+      "label": "msg_A03_z02_06_talk_02",
+      "flags": 0,
+      "text": "Gabite milikmu juga nggak kalah menarik.\nSpesies itu jarang terlihat, pilihan bagus!"
+    },
+    {
+      "index": 288,
+      "label": "msg_A03_z02_06_speech_03",
+      "flags": 0,
+      "text": "Gosipnya ada Pokémon berwarna\ngelap yang muncul pas malam."
+    },
+    {
+      "index": 289,
+      "label": "msg_A03_z02_06_speech_04",
+      "flags": 4,
+      "text": "Oh ya—katanya sering kelihatan\nsama pria mencurigakan, kan?"
+    },
+    {
+      "index": 290,
+      "label": "msg_A03_z02_06_talk_05",
+      "flags": 0,
+      "text": "Ada beragam jenis Pokémon di dunia ini.\nMereka punya bermacam Move, gaya bertarung{VAR:BE00}\nyang unik, dan cara hidup masing-masing!"
+    },
+    {
+      "index": 291,
+      "label": "msg_A03_z02_06_speech_06",
+      "flags": 0,
+      "text": "Pergi ke mana pun kau mau,\nmati di mana pun takdirmu."
+    },
+    {
+      "index": 292,
+      "label": "msg_A03_z02_06_speech_07",
+      "flags": 0,
+      "text": "Malam ini aku pasti dapat\ntiket di Z-A Royale!"
+    },
+    {
+      "index": 293,
+      "label": "msg_A03_z02_06_talk_08",
+      "flags": 0,
+      "text": "Cara terbaik memulai hari itu dengan\naroma roti hangat dan kopi segar!"
+    },
+    {
+      "index": 294,
+      "label": "msg_A03_z02_06_talk_09",
+      "flags": 4,
+      "text": "Yakin deh, sebentar lagi bakal ada restoran\nyang khusus melayani Pokémon saja."
+    },
+    {
+      "index": 295,
+      "label": "msg_A03_z02_06_speech_10",
+      "flags": 0,
+      "text": "Delibird-ku menjatuhkan Berry\ndi mana-mana terus..."
+    },
+    {
+      "index": 296,
+      "label": "msg_A03_z02_06_speech_11",
+      "flags": 0,
+      "text": "Mega Crystal mulai bermunculan\nsejak tata ulang kota dimulai."
+    },
+    {
+      "index": 297,
+      "label": "msg_A03_z02_06_talk_12",
+      "flags": 0,
+      "text": "Katanya, Wild Zone itu justru menarik makin\nbanyak turis buat berkunjung ke Lumiose."
+    },
+    {
+      "index": 298,
+      "label": "msg_A03_z02_06_talk_13",
+      "flags": 0,
+      "text": "Jembatan itu tempat terbaik buat ketemuan\nsama teman di Lumiose. Area sekitar{VAR:BE00}\nPrism Tower terlalu luas, susah nyari orang."
+    },
+    {
+      "index": 299,
+      "label": "msg_A03_z02_06_speech_14",
+      "flags": 0,
+      "text": "Corbeau dari Rust Syndicate\nitu keren banget!"
+    },
+    {
+      "index": 300,
+      "label": "msg_A03_z02_06_speech_15",
+      "flags": 4,
+      "text": "Ivor dari Fist of Justice\nitu kuatnya bukan main!"
+    },
+    {
+      "index": 301,
+      "label": "msg_A03_z02_06_speech_16",
+      "flags": 0,
+      "text": "Tiap hari selalu beda, walau\nkadang terasa itu-itu saja."
+    },
+    {
+      "index": 302,
+      "label": "msg_A03_z02_06_speech_17",
+      "flags": 4,
+      "text": "Aku jago banget tidur, sampai\nbisa melakukannya sambil merem."
+    },
+    {
+      "index": 303,
+      "label": "msg_A03_z02_06_talk_18",
+      "flags": 4,
+      "text": "Nggak kebayang terbantunya kami saat Pokémon\nbawain bahan bangunan ke atas perancah."
+    },
+    {
+      "index": 304,
+      "label": "msg_A03_z02_06_speech_19",
+      "flags": 4,
+      "text": "Kota sebesar Lumiose pasti punya\nbanyak perantau tanpa tujuan."
+    },
+    {
+      "index": 305,
+      "label": "msg_A03_z02_06_talk_20",
+      "flags": 4,
+      "text": "Aku ini Pokémon Trainer tanpa tandingan!\nSecara harfiah, lho!{VAR:BE01}\nNggak ada yang mau terima tantanganku..."
+    },
+    {
+      "index": 306,
+      "label": "msg_A03_z02_06_talk_21",
+      "flags": 0,
+      "text": "Melatih Pokémon itu beda dengan menyayangi.\nKalian juga perlu melakukan hal lain bareng."
+    },
+    {
+      "index": 307,
+      "label": "msg_A03_z02_06_talk_22",
+      "flags": 4,
+      "text": "Aku sayang banget sama Pokémon-ku! Mereka\nmenggesekkan bulunya pas aku lagi sedih."
+    },
+    {
+      "index": 308,
+      "label": "msg_A03_z02_06_talk_23",
+      "flags": 4,
+      "text": "Kudengar beberapa Trainer yang ikut Z-A Royale\nbelakangan ini punya banyak banget penggemar."
+    },
+    {
+      "index": 309,
+      "label": "msg_A03_z02_06_talk_24",
+      "flags": 4,
+      "text": "Aku sendiri bukan petarung, tapi aku suka\ndengar cerita Trainer kuat dan Pokémon-nya."
+    },
+    {
+      "index": 310,
+      "label": "msg_A03_z02_06_talk_25",
+      "flags": 4,
+      "text": "Aku nggak pernah mikirin masa lalu atau depan.\nAku cuma menghargai setiap momen saat ini."
+    },
+    {
+      "index": 311,
+      "label": "msg_50b16fd04c28b0fde3ee8223872c598b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0137}"
+    },
+    {
+      "index": 312,
+      "label": "msg_A03_z03_01_talk_01",
+      "flags": 0,
+      "text": "Orang-orang di Lumiose lebih lama ngobrol\nhabis tanding daripada bertarungnya sendiri."
+    },
+    {
+      "index": 313,
+      "label": "msg_A03_z03_01_talk_02",
+      "flags": 4,
+      "text": "Kalau kamu mau bikin Pokémon-mu kuat,\nkamu sendiri harus kuat duluan."
+    },
+    {
+      "index": 314,
+      "label": "msg_A03_z03_01_speech_03",
+      "flags": 0,
+      "text": "Nggak guna punya rumah gede sendirian.\nKamar yang nyaman saja sudah cukup."
+    },
+    {
+      "index": 315,
+      "label": "msg_A03_z03_01_talk_04",
+      "flags": 4,
+      "text": "Pokémon dari spesies yang sama pun punya\nkekuatan yang berbeda-beda."
+    },
+    {
+      "index": 316,
+      "label": "msg_A03_z03_01_talk_05",
+      "flags": 0,
+      "text": "Pokémon yang dirawat manusia bakal tumbuh\nlebih kuat daripada Pokémon liar, lho."
+    },
+    {
+      "index": 317,
+      "label": "msg_A03_z03_01_speech_06",
+      "flags": 0,
+      "text": "Kerutan di sekitar mata itu bukti\nkamu sering tertawa seumur hidup."
+    },
+    {
+      "index": 318,
+      "label": "msg_A03_z03_01_speech_07",
+      "flags": 4,
+      "text": "Meski nggak tahu efek Move-nya,\ntetap kuajarin ke Pokémon-ku."
+    },
+    {
+      "index": 319,
+      "label": "msg_A03_z03_01_speech_08",
+      "flags": 0,
+      "text": "Pegawai di Stone Emporium tawanya\naneh banget—kayak “Po-ho-ho!”"
+    },
+    {
+      "index": 320,
+      "label": "msg_A03_z03_01_speech_09",
+      "flags": 0,
+      "text": "Pokémon bisa kesal sama Trainer-nya\nkalau sering pingsan pas bertarung."
+    },
+    {
+      "index": 321,
+      "label": "msg_A03_z03_01_talk_10",
+      "flags": 0,
+      "text": "Kamu kasih Pokémon-mu pegang Item pas tanding?\nKalau aku sih merekomendasikan Quick Claw."
+    },
+    {
+      "index": 322,
+      "label": "msg_A03_z03_01_talk_11",
+      "flags": 0,
+      "text": "Tahu Sushi High Roller? Kudengar orang tua\npemiliknya juga punya restoran sushi.{VAR:BE00}\nKira-kira mereka dari wilayah mana, ya..."
+    },
+    {
+      "index": 323,
+      "label": "msg_A03_z03_01_speech_12",
+      "flags": 4,
+      "text": "Aku bersyukur banget sama Pokémon-ku\nyang bikin hidupku nggak monoton lagi."
+    },
+    {
+      "index": 324,
+      "label": "msg_A03_z03_01_speech_13",
+      "flags": 0,
+      "text": "Manusia nggak bakal menang adu fisik\nlawan Pokémon, sekeras apa pun coba."
+    },
+    {
+      "index": 325,
+      "label": "msg_A03_z03_01_speech_14",
+      "flags": 4,
+      "text": "Aku ingat dulu waktu kecil sering\nmain pétanque di alun-alun."
+    },
+    {
+      "index": 326,
+      "label": "msg_A03_z03_01_speech_15",
+      "flags": 0,
+      "text": "Pokémon bisa makan Berry sendiri,\ntapi nggak bisa pakai Potion sendiri."
+    },
+    {
+      "index": 327,
+      "label": "msg_A03_z03_01_talk_16",
+      "flags": 0,
+      "text": "Gimana kalau kita ikut Z-A Royale bareng?\nKalau saling jaga, kita bakal unggul dari{VAR:BE00}\nsemua Trainer lain!"
+    },
+    {
+      "index": 328,
+      "label": "msg_A03_z03_01_talk_17",
+      "flags": 4,
+      "text": "Idenya sih nggak buruk, tapi gerak kita jadi\nagak terbatas nantinya."
+    },
+    {
+      "index": 329,
+      "label": "msg_A03_z03_01_talk_18",
+      "flags": 0,
+      "text": "Dunia ini luas! Bahkan tak terbatas! Pasti ada\nbanyak Pokémon di luar yang belum terlihat!"
+    },
+    {
+      "index": 330,
+      "label": "msg_A03_z03_01_speech_19",
+      "flags": 4,
+      "text": "Rasanya Pokémon mengerti aku.\nWalau cuma perasaan, rasanya senang."
+    },
+    {
+      "index": 331,
+      "label": "msg_A03_z03_01_speech_20",
+      "flags": 0,
+      "text": "Tapi tetap saja yang kubisa cuma\nbernyanyi—lagu sederhanaku ini. ♪"
+    },
+    {
+      "index": 332,
+      "label": "msg_A03_z03_01_speech_21",
+      "flags": 0,
+      "text": "Mungkin aku nggak bisa menyemangati\norang cuma lewat nada yang kumainkan. ♪"
+    },
+    {
+      "index": 333,
+      "label": "msg_A03_z03_01_speech_22",
+      "flags": 0,
+      "text": "Lagu-lagu ciptaan Piers\nkeren banget, ya?"
+    },
+    {
+      "index": 334,
+      "label": "msg_A03_z03_01_talk_23",
+      "flags": 4,
+      "text": "Aku nggak tahu benda ini apa, tapi pas lihat,\nrasanya hatiku kayak terenyuh gitu."
+    },
+    {
+      "index": 335,
+      "label": "msg_A03_z03_01_talk_24",
+      "flags": 4,
+      "text": "Namanya obelisk, ya? Kayak monumen buat\nmengingat sesuatu gitu, lho."
+    },
+    {
+      "index": 336,
+      "label": "msg_A03_z03_01_talk_25",
+      "flags": 4,
+      "text": "Bagiku, Pokémon itu sudah keluarga. Kita bikin\nbanyak banget kenangan bareng sepanjang hidup."
+    },
+    {
+      "index": 337,
+      "label": "msg_A03_z03_01_talk_26",
+      "flags": 0,
+      "text": "Ingatan pertamaku itu waktu aku diangkat\nmelayang sama Meowstic."
+    },
+    {
+      "index": 338,
+      "label": "msg_A03_z03_01_talk_27",
+      "flags": 0,
+      "text": "Hidup itu indah kalau ada Pokémon yang bikin\nkamu tertawa setiap hari."
+    },
+    {
+      "index": 339,
+      "label": "msg_A03_z03_01_speech_28",
+      "flags": 0,
+      "text": "Silakan lihat-lihat menu kami,\nsekadar kepo juga boleh kok."
+    },
+    {
+      "index": 340,
+      "label": "msg_A03_z03_01_talk_29",
+      "flags": 0,
+      "text": "Pas jalan-jalan ke Paldea, aku lihat patung\nkarya seniman bernama Brassius. Keren juga!"
+    },
+    {
+      "index": 341,
+      "label": "msg_A03_z03_01_talk_30",
+      "flags": 0,
+      "text": "Harusnya Lumiose Museum bikin pameran khusus\nbuat karya-karya itu! Aku pengin banget lihat."
+    },
+    {
+      "index": 342,
+      "label": "msg_A03_z03_01_talk_31",
+      "flags": 0,
+      "text": "Air di Kalos itu air mata air alami—kaya\nbanget sama kandungan mineral."
+    },
+    {
+      "index": 343,
+      "label": "msg_A03_z03_01_talk_32",
+      "flags": 0,
+      "text": "Beda wilayah, beda rasa air, ya? Tapi kalau\nsudah dikemas, semuanya disebut Fresh Water."
+    },
+    {
+      "index": 344,
+      "label": "msg_A03_z03_01_speech_33",
+      "flags": 0,
+      "text": "Diam terus nggak ada untungnya\ndalam hidup. Ngomong aja terus!"
+    },
+    {
+      "index": 345,
+      "label": "msg_A03_z03_01_speech_34",
+      "flags": 4,
+      "text": "Apa aku tetap disebut kurir\nwalaupun lagi nggak ngirim paket?"
+    },
+    {
+      "index": 346,
+      "label": "msg_A03_z03_01_speech_35",
+      "flags": 4,
+      "text": "Aku udah bertarung 50 tahun...\nTulang tua ini udah capek."
+    },
+    {
+      "index": 347,
+      "label": "msg_A03_z03_01_talk_36",
+      "flags": 0,
+      "text": "Sebaiknya simpan Mega Power kamu biar\nbisa pakai Plus Moves saat bertarung."
+    },
+    {
+      "index": 348,
+      "label": "msg_A03_z03_01_speech_37",
+      "flags": 4,
+      "text": "Aku baru tahu kalau staf Pokémon\nCenter kerjanya pakai sistem shift!"
+    },
+    {
+      "index": 349,
+      "label": "msg_A03_z03_01_speech_38",
+      "flags": 0,
+      "text": "Masak nggak penting buatku—\naku cuma mau makan yang kusuka."
+    },
+    {
+      "index": 350,
+      "label": "msg_A03_z03_01_talk_39",
+      "flags": 4,
+      "text": "Kayaknya aku bisa dapat seratusan langkah\ncuma dengan sekali keliling Magenta Plaza."
+    },
+    {
+      "index": 351,
+      "label": "msg_A03_z03_01_speech_40",
+      "flags": 0,
+      "text": "Ember Roast yang disajikan di\nNouveau Café enaaak banget!"
+    },
+    {
+      "index": 352,
+      "label": "msg_A03_z03_01_speech_41",
+      "flags": 4,
+      "text": "Aku merasa tenang banget kalau\nada Pokémon tipe Fire di sebelahku."
+    },
+    {
+      "index": 353,
+      "label": "msg_A03_z03_01_speech_42",
+      "flags": 0,
+      "text": "Sebenarnya apa sih yang bikin\nfilm arthouse terasa berseni?"
+    },
+    {
+      "index": 354,
+      "label": "msg_A03_z03_01_talk_43",
+      "flags": 4,
+      "text": "Apa bertarung itu memang sudah jadi\ninsting alami Pokémon, ya?"
+    },
+    {
+      "index": 355,
+      "label": "msg_A03_z03_01_speech_44",
+      "flags": 4,
+      "text": "Pakai hari liburmu buat istirahat.\nMain sama Pokémon kamu, ya?"
+    },
+    {
+      "index": 356,
+      "label": "msg_A03_z03_01_talk_45",
+      "flags": 0,
+      "text": "Dari awal, apa Pokémon sebenarnya mau\nhidup berdampingan sama manusia?"
+    },
+    {
+      "index": 357,
+      "label": "msg_A03_z03_01_talk_46",
+      "flags": 4,
+      "text": "Seni itu bukan soal mengerti. Tapi soal\nkeinginan melukis, menggambar, dan berkarya!"
+    },
+    {
+      "index": 358,
+      "label": "msg_A03_z03_01_speech_47",
+      "flags": 0,
+      "text": "Jadi kamu lagi olahraga buat\npersiapan masuk ke Wild Zone?"
+    },
+    {
+      "index": 359,
+      "label": "msg_A03_z03_01_speech_48",
+      "flags": 4,
+      "text": "Aku udah lama nggak joging, dan...\nwaduh, badanku kaku semua!"
+    },
+    {
+      "index": 360,
+      "label": "msg_A03_z03_01_speech_49",
+      "flags": 0,
+      "text": "Bukannya dulu pernah ada\nyang namanya Battle Test?"
+    },
+    {
+      "index": 361,
+      "label": "msg_A03_z03_01_talk_50",
+      "flags": 4,
+      "text": "Aku suka pakai Pokémon yang dikira lemah!\nItu bikin lawan kaget, dan rasanya puas{VAR:BE00}\nbanget kalau bisa menang begitu."
+    },
+    {
+      "index": 362,
+      "label": "msg_A03_z03_01_speech_51",
+      "flags": 4,
+      "text": "A-aku nggak percaya.\nPokémon-ku kalah?"
+    },
+    {
+      "index": 363,
+      "label": "msg_A03_z03_01_speech_52",
+      "flags": 0,
+      "text": "Di Kalos ada Mega Evolution, dan\ndi Paldea ada Terastallization..."
+    },
+    {
+      "index": 364,
+      "label": "msg_A03_z03_01_speech_53",
+      "flags": 0,
+      "text": "Kira-kira siapa yang menang:\nTera Pokémon atau Pokémon Mega-Evolve?"
+    },
+    {
+      "index": 365,
+      "label": "msg_A03_z03_01_speech_54",
+      "flags": 4,
+      "text": "Kalau Speed Pokémon meningkat,\ndia bisa keluarin jurusnya lebih cepat!"
+    },
+    {
+      "index": 366,
+      "label": "msg_5ca302072d310c6d4a1978b7b4464f56",
+      "flags": 0,
+      "text": "{VAR:BDFF:016E}"
+    },
+    {
+      "index": 367,
+      "label": "msg_A03_r01_speech_01",
+      "flags": 0,
+      "text": "Pas lagi kepepet, sifat asli\nseseorang bakal kelihatan."
+    },
+    {
+      "index": 368,
+      "label": "msg_A03_r01_speech_02",
+      "flags": 4,
+      "text": "Aku bisa ngalahin manajerku kalau\nbertarung! Nggak adil banget!"
+    },
+    {
+      "index": 369,
+      "label": "msg_A03_r01_speech_03",
+      "flags": 0,
+      "text": "Orang-orang di Lumiose suka\nbanget baca komik, ya?"
+    },
+    {
+      "index": 370,
+      "label": "msg_A03_r01_talk_04",
+      "flags": 0,
+      "text": "Katanya Lumiose dijuluki Kota Cahaya\nkarena semua datang membawa harapan{VAR:BE00}\ndan mimpi, bikin kota ini berkilau."
+    },
+    {
+      "index": 371,
+      "label": "msg_A03_r01_talk_05",
+      "flags": 4,
+      "text": "Aku nggak mau bertarung kalau ujungnya\nharus lihat Pokémon-ku terluka."
+    },
+    {
+      "index": 372,
+      "label": "msg_A03_r01_talk_06",
+      "flags": 0,
+      "text": "Tapi mana yang lebih buruk buat Pokémon?\nKalah sekali dua kali, atau lemah selamanya?"
+    },
+    {
+      "index": 373,
+      "label": "msg_A03_r01_talk_07",
+      "flags": 0,
+      "text": "Satu-satunya yang Pokémon butuhkan biar\nkuat cuma kasih sayang dari Trainer-nya."
+    },
+    {
+      "index": 374,
+      "label": "msg_A03_r01_speech_08",
+      "flags": 4,
+      "text": "Banyak yang bilang aku harus pilih\nPokémon yang kuat buat jadi partner."
+    },
+    {
+      "index": 375,
+      "label": "msg_A03_r01_speech_09",
+      "flags": 4,
+      "text": "Kalau nggak jujur sama maumu,\norang nggak akan pernah paham."
+    },
+    {
+      "index": 376,
+      "label": "msg_A03_r01_speech_10",
+      "flags": 0,
+      "text": "Pokémon pakai jurus sesuai arahan\nTrainer-nya. Keren banget!"
+    },
+    {
+      "index": 377,
+      "label": "msg_A03_r01_talk_11",
+      "flags": 4,
+      "text": "Makan sampai kenyang itu bikin bahagia!{VAR:BE01}\n...Tapi jadi sedih juga sih, soalnya habis\nitu nggak bisa makan apa-apa lagi."
+    },
+    {
+      "index": 378,
+      "label": "msg_A03_r01_speech_12",
+      "flags": 0,
+      "text": "Di apartemenku yang sempit, cuma\nmuat satu kasur tua..."
+    },
+    {
+      "index": 379,
+      "label": "msg_A03_r01_talk_13",
+      "flags": 4,
+      "text": "Aku harus kelarin antar barang mumpung masih\nterang, atau nanti kejebak di Z-A Royale."
+    },
+    {
+      "index": 380,
+      "label": "msg_A03_r01_speech_14",
+      "flags": 0,
+      "text": "Kamarku jadi sempit kalau Pokémon-ku\ndikeluarin semua, tapi aku suka!"
+    },
+    {
+      "index": 381,
+      "label": "msg_A03_r01_talk_15",
+      "flags": 4,
+      "text": "Kalau ada celah buat tumbangkan lawan, pakai\njurus cepat ketimbang yang supereffective!"
+    },
+    {
+      "index": 382,
+      "label": "msg_90d178d960e134dbe46cbfe4e6047dbf",
+      "flags": 0,
+      "text": "{VAR:BDFF:017E}"
+    },
+    {
+      "index": 383,
+      "label": "msg_A03_r02_speech_01",
+      "flags": 0,
+      "text": "Butuh berapa langkah ya buat\nkelilingin Lumiose satu putaran?"
+    },
+    {
+      "index": 384,
+      "label": "msg_A03_r02_speech_02",
+      "flags": 0,
+      "text": "Hari biasa lagi sambil bersenandung\nlagu yang belum selesai kubuat."
+    },
+    {
+      "index": 385,
+      "label": "msg_A03_r02_talk_03",
+      "flags": 4,
+      "text": "Aku sering mimpi ikutan balapan Pokémon\nyang mengelilingi seluruh Lumiose.{VAR:BE01}\nAku tahu balapan kayak gitu mustahil\nkarena banyak Wild Zone, tapi tetap aja..."
+    },
+    {
+      "index": 386,
+      "label": "msg_A03_r02_speech_04",
+      "flags": 0,
+      "text": "Magikarp itu lemah banget, berenang\nlawan arus aja nggak sanggup."
+    },
+    {
+      "index": 387,
+      "label": "msg_A03_r02_speech_05",
+      "flags": 4,
+      "text": "Di Lumiose, nggak ada yang heran lihat\npria raksasa atau bocah berguling-guling."
+    },
+    {
+      "index": 388,
+      "label": "msg_A03_r02_talk_06",
+      "flags": 0,
+      "text": "Ada penari terkenal bernama Tierno yang\nkatanya lagi naik daun di Unova."
+    },
+    {
+      "index": 389,
+      "label": "msg_A03_r02_talk_07",
+      "flags": 0,
+      "text": "Kami para polisi semua harus lulus tes\nbertarung Pokémon buat dapat kerjaan ini."
+    },
+    {
+      "index": 390,
+      "label": "msg_A03_r02_speech_08",
+      "flags": 0,
+      "text": "Dulu orang-orang takut sama Pokémon,\ntapi sekarang kita hidup berdampingan..."
+    },
+    {
+      "index": 391,
+      "label": "msg_A03_r02_speech_09",
+      "flags": 4,
+      "text": "Semua perahu ini diam di kanal...\nMau pergi ke mana ya mereka?"
+    },
+    {
+      "index": 392,
+      "label": "msg_A03_r02_speech_10",
+      "flags": 0,
+      "text": "Air Saison Canal terus mengalir\nseperti biasanya..."
+    },
+    {
+      "index": 393,
+      "label": "msg_A03_r02_speech_11",
+      "flags": 0,
+      "text": "Waktu berlalu sekejap mata pas\naku lagi milih mau makan apa..."
+    },
+    {
+      "index": 394,
+      "label": "msg_A03_r02_speech_12",
+      "flags": 4,
+      "text": "Aku suka duduk di bangku dan\nbaca buku pas cuacanya cerah."
+    },
+    {
+      "index": 395,
+      "label": "msg_A03_r02_speech_13",
+      "flags": 0,
+      "text": "Sama kayak manusia, Pokémon juga\nmakin berkarisma seiring usia."
+    },
+    {
+      "index": 396,
+      "label": "msg_A03_r02_talk_14",
+      "flags": 4,
+      "text": "Kalau ada yang mau kamu lakukan, lakuin.\nMenunda cuma bikin kamu kehilangan{VAR:BE00}\nsemangat dan akhirnya nggak jadi."
+    },
+    {
+      "index": 397,
+      "label": "msg_A03_r02_talk_15",
+      "flags": 0,
+      "text": "Aku susah bersikap “formal” dan “profesional”.\nAku suka bertarung karena bisa jadi diri sendiri."
+    },
+    {
+      "index": 398,
+      "label": "msg_A03_r02_talk_16",
+      "flags": 0,
+      "text": "Society of Battle Connoisseurs melatih\nanggotanya buat bertarung dengan elegan."
+    },
+    {
+      "index": 399,
+      "label": "msg_A03_r02_speech_17",
+      "flags": 0,
+      "text": "Lumiose Sewers itu dibangun\nlebih dari seabad yang lalu."
+    },
+    {
+      "index": 400,
+      "label": "msg_A03_r02_talk_18",
+      "flags": 0,
+      "text": "Kamu kenal Mable dari Pokémon\nResearch Lab?{VAR:BE01}\nDari mana ya dia dapat semua\npengetahuan soal Pokémon itu?"
+    },
+    {
+      "index": 401,
+      "label": "msg_A03_r02_talk_19",
+      "flags": 0,
+      "text": "Lumiose menarik orang dari berbagai\nregion, jadi kamu bisa nikmati beragam{VAR:BE00}\nbudaya di sini!"
+    },
+    {
+      "index": 402,
+      "label": "msg_A03_r02_talk_20",
+      "flags": 4,
+      "text": "Aku lagi nganter paket, malah nyasar.\nKayaknya tadi aku lihat petanya kebalik..."
+    },
+    {
+      "index": 403,
+      "label": "msg_A03_r02_speech_21",
+      "flags": 4,
+      "text": "Aku udah ketemu banyak teman\nlewat pertarungan Pokémon."
+    },
+    {
+      "index": 404,
+      "label": "msg_A03_r02_speech_22",
+      "flags": 0,
+      "text": "C’est la vie, begitulah hidup!"
+    },
+    {
+      "index": 405,
+      "label": "msg_A03_r02_talk_23",
+      "flags": 0,
+      "text": "Gaun yang sering dipakai Jacinthe itu\nhaute couture terbaik—cuma ada satu di dunia."
+    },
+    {
+      "index": 406,
+      "label": "msg_A03_r02_talk_24",
+      "flags": 0,
+      "text": "Benaaar banget. Dia punya desainer\npribadi penuh waktu, kan?"
+    },
+    {
+      "index": 407,
+      "label": "msg_A03_r02_talk_25",
+      "flags": 0,
+      "text": "Ada banyak restoran di Lumiose yang bisa\nkurekomendasikan, tapi ikutin aja kata hatimu.{VAR:BE01}\nKalaupun nggak cocok, itu tetap jadi\npengalaman yang berharga!"
+    },
+    {
+      "index": 408,
+      "label": "msg_A03_r02_talk_26",
+      "flags": 0,
+      "text": "Tapi aku nggak mau buang-buang liburan\nberhargaku buat makan makanan nggak enak!"
+    },
+    {
+      "index": 409,
+      "label": "msg_A03_r02_talk_27",
+      "flags": 4,
+      "text": "Kalau kamu daftarin ulang tahunmu di Pokémon\nCenter, mereka bakal rayain di hari spesialmu!"
+    },
+    {
+      "index": 410,
+      "label": "msg_A03_r02_talk_28",
+      "flags": 0,
+      "text": "Yang aneh buat seseorang belum tentu aneh\nbuat orang lain. Aku misalnya, terobsesi{VAR:BE00}\nbanget nyari Pokémon berukuran kecil."
+    },
+    {
+      "index": 411,
+      "label": "msg_A03_r02_speech_29",
+      "flags": 0,
+      "text": "Pokémon-ku rakus banget, sih!\nKerjanya makan melulu..."
+    },
+    {
+      "index": 412,
+      "label": "msg_A03_r02_speech_30",
+      "flags": 0,
+      "text": "Gimana kalau kasih Berry enak\nbuat Pokémon kamu? {ICON:Text_icon1}"
+    },
+    {
+      "index": 413,
+      "label": "msg_A03_r02_talk_31",
+      "flags": 4,
+      "text": "Pokémon yang megang Berry saat bertarung\nbisa langsung memakannya tanpa disuruh!"
+    },
+    {
+      "index": 414,
+      "label": "msg_A03_r02_talk_32",
+      "flags": 0,
+      "text": "Banyak Pokémon di kota ini, jadi\nharus ekstra hati-hati pas nyetir."
+    },
+    {
+      "index": 415,
+      "label": "msg_A03_r02_talk_33",
+      "flags": 0,
+      "text": "Aku tahu Lumiose bukan kota mobil—kota ini\nhidup bareng Pokémon. Dan aku nggak masalah."
+    },
+    {
+      "index": 416,
+      "label": "msg_A03_r02_talk_34",
+      "flags": 4,
+      "text": "Kalau mau tahu hal-hal yang cuma diketahui\nsopir taksi, ya panggil aja taksinya!"
+    },
+    {
+      "index": 417,
+      "label": "msg_A03_r02_talk_35",
+      "flags": 0,
+      "text": "Banyak hal aneh terjadi kalau hidup bareng\nPokémon, sampai ketemu orang setinggi hampir{VAR:BE00}\ntiga meter pun rasanya udah biasa aja."
+    },
+    {
+      "index": 418,
+      "label": "msg_A03_r02_speech_36",
+      "flags": 0,
+      "text": "Supnya disajikan dengan roti.\nSebaiknya dicelupin yang banyak."
+    },
+    {
+      "index": 419,
+      "label": "msg_A03_r02_speech_37",
+      "flags": 0,
+      "text": "Hidup itu soal makan dan tidur—\nbaik buat manusia maupun Pokémon."
+    },
+    {
+      "index": 420,
+      "label": "msg_ada151025269b4b0c22212e4e488218c",
+      "flags": 0,
+      "text": "{VAR:BDFF:01A4}"
+    },
+    {
+      "index": 421,
+      "label": "msg_A03_r03_talk_01",
+      "flags": 0,
+      "text": "Orang bilang Team Flare itu penjahat,\ntapi pemimpinnya, Lysandre, dulu juga suka{VAR:BE00}\nmenolong orang yang kesusahan."
+    },
+    {
+      "index": 422,
+      "label": "msg_A03_r03_talk_02",
+      "flags": 0,
+      "text": "Kamu nggak bakal tahu berbakat di suatu\nhal kalau nggak pernah nyoba melakukannya."
+    },
+    {
+      "index": 423,
+      "label": "msg_A03_r03_speech_03",
+      "flags": 0,
+      "text": "Kalau South Boulevard disingkat,\njadinya “SoBo”."
+    },
+    {
+      "index": 424,
+      "label": "msg_A03_r03_speech_04",
+      "flags": 0,
+      "text": "Iya sih, tapi kamu tetap harus\nnyelesain kerjaanmu kapan-kapan!"
+    },
+    {
+      "index": 425,
+      "label": "msg_A03_r03_speech_05",
+      "flags": 0,
+      "text": "Santai aja di pagi hari,\ndan nggak usah buru-buru di sore hari."
+    },
+    {
+      "index": 426,
+      "label": "msg_A03_r03_speech_06",
+      "flags": 4,
+      "text": "Aku nggak punya waktu\nbuat main-main."
+    },
+    {
+      "index": 427,
+      "label": "msg_A03_r03_talk_07",
+      "flags": 0,
+      "text": "Gimana kalau sesekali bertarung pakai\nPokémon lain? Belajar hal baru itu penting."
+    },
+    {
+      "index": 428,
+      "label": "msg_A03_r03_talk_08",
+      "flags": 4,
+      "text": "Akhir-akhir ini aku merasa belum bisa\nmaksimalin potensi Simipour-ku."
+    },
+    {
+      "index": 429,
+      "label": "msg_A03_r03_speech_09",
+      "flags": 4,
+      "text": "Aku suka banget sama deg-degannya\npas lihat Poké Ball goyang-goyang!"
+    },
+    {
+      "index": 430,
+      "label": "msg_A03_r03_speech_10",
+      "flags": 0,
+      "text": "Menurutmu aman nggak makan Tiny\nMushroom yang kutemuin di tanah ini?"
+    },
+    {
+      "index": 431,
+      "label": "msg_A03_r03_talk_11",
+      "flags": 0,
+      "text": "Akhir-akhir ini sering banget Pokémon\nyang bukain pintu buat nerima paket dariku."
+    },
+    {
+      "index": 432,
+      "label": "msg_A03_r03_speech_12",
+      "flags": 0,
+      "text": "Buat memahami diri sendiri, kamu\nperlu ngobrol sama orang lain."
+    },
+    {
+      "index": 433,
+      "label": "msg_A03_r03_talk_13",
+      "flags": 0,
+      "text": "Kalau udah sering bertarung bareng Pokémon,\nkamu bakal peka jurus apa yang paling pengin{VAR:BE00}\nmereka pakai."
+    },
+    {
+      "index": 434,
+      "label": "msg_A03_r03_talk_14",
+      "flags": 4,
+      "text": "Beberapa tahun lalu, aku belajar trik\nsepatu roda bernama drift-and-dash dari{VAR:BE00}\nseseorang di Vert Plaza."
+    },
+    {
+      "index": 435,
+      "label": "msg_A03_r03_talk_15",
+      "flags": 0,
+      "text": "Lumiose memang kota yang indah, tapi\nperjalanan ke sini juga penuh momen seru."
+    },
+    {
+      "index": 436,
+      "label": "msg_A03_r03_speech_16",
+      "flags": 0,
+      "text": "Lewat jalan memutar bikin hidup\nterasa lebih santai dan nggak terburu-buru."
+    },
+    {
+      "index": 437,
+      "label": "msg_A03_r03_speech_17",
+      "flags": 4,
+      "text": "Aku sayang Pokémon-ku dan mobilku—\ndua-duanya kurawat baik-baik!"
+    },
+    {
+      "index": 438,
+      "label": "msg_A03_r03_talk_18",
+      "flags": 0,
+      "text": "Mungkin karena Pokémon nggak bisa diajak\nngobrol santai, sedangkan sopir taksi bisa?"
+    },
+    {
+      "index": 439,
+      "label": "msg_A03_r03_talk_19",
+      "flags": 0,
+      "text": "Heran deh... Kenapa orang lebih milih naik\ntaksi daripada naik Pokémon berkeliling?"
+    },
+    {
+      "index": 440,
+      "label": "msg_A03_r03_speech_20",
+      "flags": 0,
+      "text": "Menemukan jati diri lewat\njalan-jalan itu cuma mitos."
+    },
+    {
+      "index": 441,
+      "label": "msg_A03_r03_speech_21",
+      "flags": 0,
+      "text": "Kota ini penuh sesak sama orang...\ndan nggak ada satu pun yang kukenal!"
+    },
+    {
+      "index": 442,
+      "label": "msg_A03_r03_talk_22",
+      "flags": 4,
+      "text": "Kalau ada polisi lari-larian sambil\nmelambaikan tangan, warga pasti panik!{VAR:BE00}\nKita harus tetap tenang di situasi apa pun."
+    },
+    {
+      "index": 443,
+      "label": "msg_A03_r03_talk_23",
+      "flags": 0,
+      "text": "Jangan risih kalau ada yang mengajak ngobrol.\nSiapa tahu kamu dapat ilmu bagus dari mereka."
+    },
+    {
+      "index": 444,
+      "label": "msg_A03_r03_talk_24",
+      "flags": 4,
+      "text": "Kalau pasangan mau cintanya langgeng,\nmereka harus berusaha menjaga keharmonisannya!"
+    },
+    {
+      "index": 445,
+      "label": "msg_A03_r03_speech_25",
+      "flags": 0,
+      "text": "Bunga yang tumbuh dari celah beton\nitu benar-benar pejuang tangguh!"
+    },
+    {
+      "index": 446,
+      "label": "msg_A03_r03_speech_26",
+      "flags": 0,
+      "text": "Mau minum sesuatu? {ICON:Text_icon1}"
+    },
+    {
+      "index": 447,
+      "label": "msg_A03_r03_speech_27",
+      "flags": 4,
+      "text": "Aku selalu memastikan membawa\nsetidaknya beberapa Super Potion."
+    },
+    {
+      "index": 448,
+      "label": "msg_A03_r03_speech_28",
+      "flags": 4,
+      "text": "Kalau klienku menang di pertarungan nanti,\nneraca keuanganku bakal jeblok parah..."
+    },
+    {
+      "index": 449,
+      "label": "msg_0d5ca980ad4ded694bd145f60e77d640",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C1}"
+    },
+    {
+      "index": 450,
+      "label": "msg_A03_r04_speech_01",
+      "flags": 0,
+      "text": "Orang mulai kehilangan akal sehatnya\nkalau bekerja terlalu keras..."
+    },
+    {
+      "index": 451,
+      "label": "msg_A03_r04_speech_02",
+      "flags": 0,
+      "text": "Cicipi sajian andalan kami! {ICON:Text_icon1}"
+    },
+    {
+      "index": 452,
+      "label": "msg_A03_r04_talk_03",
+      "flags": 0,
+      "text": "Anugerah gelap yang pahit itu...{VAR:BE01}\nEspresso adalah pelumas yang bikin mesin\nkami terus berputar mulus!"
+    },
+    {
+      "index": 453,
+      "label": "msg_A03_r04_talk_04",
+      "flags": 0,
+      "text": "Keserakahan bikin kamu lupa hal yang penting.\nMenurutku, sederhana itu yang terbaik."
+    },
+    {
+      "index": 454,
+      "label": "msg_A03_r04_speech_05",
+      "flags": 0,
+      "text": "Di Kalos ini hujannya cuma gerimis sebentar.\nTahu-tahu sudah reda lagi."
+    },
+    {
+      "index": 455,
+      "label": "msg_A03_r04_speech_06",
+      "flags": 4,
+      "text": "Aku penasaran soal makanan yang\nkatanya Super Lumiose Galette itu."
+    },
+    {
+      "index": 456,
+      "label": "msg_A03_r04_talk_07",
+      "flags": 4,
+      "text": "Kabarnya Professor Sycamore dan Trevor lagi\nmelakukan riset di region yang jauh sana."
+    },
+    {
+      "index": 457,
+      "label": "msg_A03_r04_talk_08",
+      "flags": 0,
+      "text": "Dengar dulu, ya—kalau teknologi holo di sekitar\nWild Zone mendadak mati...{VAR:BE00}\napa kota ini bakal diserbu Pokémon liar?"
+    },
+    {
+      "index": 458,
+      "label": "msg_A03_r04_talk_09",
+      "flags": 4,
+      "text": "Kalau kamu pegang teguh hal yang kamu suka dan\nyang penting bagimu, urusan hidup lainnya{VAR:BE00}\npasti beres sendiri pada akhirnya."
+    },
+    {
+      "index": 459,
+      "label": "msg_A03_r04_speech_10",
+      "flags": 0,
+      "text": "Apa yang bakal terjadi pada\nPokémon-ku kalau aku sudah tiada?"
+    },
+    {
+      "index": 460,
+      "label": "msg_A03_r04_speech_11",
+      "flags": 0,
+      "text": "Memangnya kenapa kalau tersesat? Hidupku\nsaja enggak pernah jelas arahnya ke mana!"
+    },
+    {
+      "index": 461,
+      "label": "msg_A03_r04_speech_12",
+      "flags": 4,
+      "text": "Aku mau keluarkan Pokémon-ku dari\nPoké Ball dan mengelus mereka sepuasnya."
+    },
+    {
+      "index": 462,
+      "label": "msg_A03_r04_talk_13",
+      "flags": 4,
+      "text": "Aku enggak peduli lari pagi itu sehat atau\nenggak. Aku lari karena memang lagi pengin aja!"
+    },
+    {
+      "index": 463,
+      "label": "msg_A03_r04_speech_14",
+      "flags": 4,
+      "text": "Kalau ada hal yang pengin kamu coba,\nlangsung terjun saja!"
+    },
+    {
+      "index": 464,
+      "label": "msg_A03_r04_talk_15",
+      "flags": 4,
+      "text": "Aku enggak pernah bisa pilih satu Pokémon\nfavorit, tapi aku tertarik banget sama tipe Poison."
+    },
+    {
+      "index": 465,
+      "label": "msg_A03_r04_talk_16",
+      "flags": 4,
+      "text": "Rasanya kita bisa menebak sifat seseorang\ncuma dari melihat Pokémon favoritnya."
+    },
+    {
+      "index": 466,
+      "label": "msg_A03_r04_talk_17",
+      "flags": 0,
+      "text": "Bagiku, Clauncher tetap juaranya! Pokémon\npertamaku dulu adalah Clauncher."
+    },
+    {
+      "index": 467,
+      "label": "msg_A03_r04_speech_18",
+      "flags": 0,
+      "text": "Siapa sih yang pesan... air bergalon-galon...?\nCapek banget... Hah... gila..."
+    },
+    {
+      "index": 468,
+      "label": "msg_A03_r04_speech_19",
+      "flags": 4,
+      "text": "Katanya Multi Train di Unova\nsudah beroperasi lagi, lho!"
+    },
+    {
+      "index": 469,
+      "label": "msg_A03_r04_talk_20",
+      "flags": 0,
+      "text": "Hmm. Tapi aku enggak terlalu pengin bikin\nPokémon-ku lebih kuat. Jadi ragu nih..."
+    },
+    {
+      "index": 470,
+      "label": "msg_A03_r04_talk_21",
+      "flags": 0,
+      "text": "Mau tukar Pokémon denganku? Pokémon hasil\ntukaran itu lebih cepat kuat dari biasanya, lho!"
+    },
+    {
+      "index": 471,
+      "label": "msg_A03_r04_speech_22",
+      "flags": 0,
+      "text": "Bagaimana ya cara Eevee\nberevolusi jadi Sylveon?"
+    },
+    {
+      "index": 472,
+      "label": "msg_A03_r04_talk_23",
+      "flags": 0,
+      "text": "Makin banyak belajar, makin sadar betapa\nsedikit yang kita tahu! Contohnya Pokémon—{VAR:BE00}\nsebagian besar masih misteri bagi kita!"
+    },
+    {
+      "index": 473,
+      "label": "msg_A03_r04_talk_24",
+      "flags": 0,
+      "text": "Trainer yang kamu hadapi akan makin kuat\nseiring naiknya peringkatmu di Z-A Royale.{VAR:BE00}\nAku sudah enggak sabar mau ikut!"
+    },
+    {
+      "index": 474,
+      "label": "msg_A03_r04_talk_25",
+      "flags": 0,
+      "text": "Orang-orang yang mengelola kartu bonus dan\nbagian lain Z-A Royale pasti punya{VAR:BE00}\ndana yang super besar."
+    },
+    {
+      "index": 475,
+      "label": "msg_A03_r04_speech_26",
+      "flags": 4,
+      "text": "Aku lebih suka naik peringkat\ndi SBC daripada Z-A Royale."
+    },
+    {
+      "index": 476,
+      "label": "msg_A03_r04_speech_27",
+      "flags": 4,
+      "text": "Coba aku lebih tinggi, pasti bisa nipu\norang biar dikira alpha Pokémon!"
+    },
+    {
+      "index": 477,
+      "label": "msg_A03_r04_talk_28",
+      "flags": 0,
+      "text": "Bangunan yang ada hantunya pasti punya\nnilai sejarah yang tinggi."
+    },
+    {
+      "index": 478,
+      "label": "msg_A03_r04_speech_29",
+      "flags": 0,
+      "text": "Kelilingi dirimu dengan hal-hal yang disukai\nbiar hidupmu indah, meski agak membosankan."
+    },
+    {
+      "index": 479,
+      "label": "msg_A03_r04_speech_30",
+      "flags": 4,
+      "text": "Aku dulu pemain sepatu roda,\ntapi ternyata berat banget!"
+    },
+    {
+      "index": 480,
+      "label": "msg_A03_r04_speech_31",
+      "flags": 0,
+      "text": "Apa aku ajak pacarku kencan\nke Parfum Palace saja, ya?"
+    },
+    {
+      "index": 481,
+      "label": "msg_A03_r04_speech_32",
+      "flags": 0,
+      "text": "Bukannya Mega Evolution pertama kali\nmuncul jauh di region Hoenn, ya?"
+    },
+    {
+      "index": 482,
+      "label": "msg_A03_r04_speech_33",
+      "flags": 0,
+      "text": "Hmm... Poké Ball mana ya yang harus kubeli\ndi Poké Ball Boutique...?"
+    }
+  ]
+}

@@ -1,0 +1,1087 @@
+{
+  "category": "common",
+  "stem": "main_menu",
+  "rel_dat_path": "ik_message/dat/English/common/main_menu.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "main_menu_01_01",
+      "flags": 0,
+      "text": "Box"
+    },
+    {
+      "index": 1,
+      "label": "main_menu_01_02",
+      "flags": 0,
+      "text": "Tas"
+    },
+    {
+      "index": 2,
+      "label": "main_menu_01_03",
+      "flags": 0,
+      "text": "Pokédex"
+    },
+    {
+      "index": 3,
+      "label": "main_menu_01_04",
+      "flags": 0,
+      "text": "Riset Mable"
+    },
+    {
+      "index": 4,
+      "label": "main_menu_01_05",
+      "flags": 0,
+      "text": "Z-A Royale"
+    },
+    {
+      "index": 5,
+      "label": "main_menu_01_06",
+      "flags": 0,
+      "text": "Link Play"
+    },
+    {
+      "index": 6,
+      "label": "main_menu_01_07",
+      "flags": 4,
+      "text": "Infinite Z-A Royale"
+    },
+    {
+      "index": 7,
+      "label": "main_menu_02_01",
+      "flags": 0,
+      "text": "Tutup"
+    },
+    {
+      "index": 8,
+      "label": "main_menu_02_02",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 9,
+      "label": "main_menu_02_03",
+      "flags": 0,
+      "text": "Tukar"
+    },
+    {
+      "index": 10,
+      "label": "main_menu_02_04",
+      "flags": 0,
+      "text": "Bantuan & Pengaturan"
+    },
+    {
+      "index": 11,
+      "label": "main_menu_02_05",
+      "flags": 0,
+      "text": "Simpan Game"
+    },
+    {
+      "index": 12,
+      "label": "main_menu_02_07",
+      "flags": 0,
+      "text": "Ganti Jurus"
+    },
+    {
+      "index": 13,
+      "label": "main_menu_02_06",
+      "flags": 4,
+      "text": "Evolusi"
+    },
+    {
+      "index": 14,
+      "label": "main_menu_02_08",
+      "flags": 4,
+      "text": "Pulihkan Otomatis"
+    },
+    {
+      "index": 15,
+      "label": "main_menu_02_09",
+      "flags": 0,
+      "text": "Tukar Item Dipegang"
+    },
+    {
+      "index": 16,
+      "label": "main_menu_02_10",
+      "flags": 4,
+      "text": "Pakaian & Penampilan"
+    },
+    {
+      "index": 17,
+      "label": "main_menu_02_11",
+      "flags": 0,
+      "text": "Daftar Hadiah"
+    },
+    {
+      "index": 18,
+      "label": "main_menu_02_12",
+      "flags": 0,
+      "text": "Peta"
+    },
+    {
+      "index": 19,
+      "label": "main_menu_03_01",
+      "flags": 0,
+      "text": "Lihat ringkasan"
+    },
+    {
+      "index": 20,
+      "label": "main_menu_03_02",
+      "flags": 0,
+      "text": "Tukar Pokémon"
+    },
+    {
+      "index": 21,
+      "label": "main_menu_03_03",
+      "flags": 0,
+      "text": "Ganti jurus"
+    },
+    {
+      "index": 22,
+      "label": "main_menu_03_04",
+      "flags": 0,
+      "text": "Pulihkan HP"
+    },
+    {
+      "index": 23,
+      "label": "main_menu_03_05",
+      "flags": 4,
+      "text": "Evolusi"
+    },
+    {
+      "index": 24,
+      "label": "main_menu_03_06",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 25,
+      "label": "main_menu_03_07",
+      "flags": 0,
+      "text": "Berikan item untuk dipegang"
+    },
+    {
+      "index": 26,
+      "label": "main_menu_03_08",
+      "flags": 0,
+      "text": "Ganti item dipegang"
+    },
+    {
+      "index": 27,
+      "label": "main_menu_03_09",
+      "flags": 0,
+      "text": "Tukar item dipegang"
+    },
+    {
+      "index": 28,
+      "label": "main_menu_03_10",
+      "flags": 4,
+      "text": "Buka Tas"
+    },
+    {
+      "index": 29,
+      "label": "main_menu_03_11",
+      "flags": 0,
+      "text": "Simpan item dipegang"
+    },
+    {
+      "index": 30,
+      "label": "main_menu_03_12",
+      "flags": 0,
+      "text": "Biarkan berevolusi"
+    },
+    {
+      "index": 31,
+      "label": "main_menu_03_13",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 32,
+      "label": "main_menu_04_01",
+      "flags": 0,
+      "text": "{VAR:0201:0000}:{VAR:0201:0001}"
+    },
+    {
+      "index": 33,
+      "label": "main_menu_04_02",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 34,
+      "label": "main_menu_06_01",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 35,
+      "label": "main_menu_06_02",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 36,
+      "label": "main_menu_06_03",
+      "flags": 0,
+      "text": "{VAR:0202:0000}/{VAR:0202:0001}"
+    },
+    {
+      "index": 37,
+      "label": "main_menu_06_06",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 38,
+      "label": "main_menu_06_07",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 39,
+      "label": "main_menu_06_04",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 40,
+      "label": "main_menu_06_05",
+      "flags": 0,
+      "text": "{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 41,
+      "label": "main_menu_07_01",
+      "flags": 0,
+      "text": "Tujuan & Misi"
+    },
+    {
+      "index": 42,
+      "label": "main_menu_07_02",
+      "flags": 0,
+      "text": "Detail Misi"
+    },
+    {
+      "index": 43,
+      "label": "main_menu_07_03",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 44,
+      "label": "main_menu_07_04",
+      "flags": 0,
+      "text": "{VAR:0101:0000}"
+    },
+    {
+      "index": 45,
+      "label": "main_menu_07_05",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}/{VAR:0204:0001,002C}"
+    },
+    {
+      "index": 46,
+      "label": "main_menu_07_06",
+      "flags": 0,
+      "text": "—"
+    },
+    {
+      "index": 47,
+      "label": "main_menu_07_07",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 48,
+      "label": "main_menu_07_08",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 49,
+      "label": "main_menu_07_09",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 50,
+      "label": "main_menu_10_01",
+      "flags": 0,
+      "text": "HP"
+    },
+    {
+      "index": 51,
+      "label": "msg_a734fec0aac92ead3ec7e1f3d5a52479",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_0d4d2f68b18f8d28d4466a875c4d0ce9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "main_menu_20_01",
+      "flags": 4,
+      "text": "Tidak akan ada efeknya.{VAR:BE01}"
+    },
+    {
+      "index": 54,
+      "label": "main_menu_20_02",
+      "flags": 0,
+      "text": "Kamu tidak punya item yang bisa dipakai\nuntuk Pulihkan Otomatis Pokémon-mu!{VAR:BE01}"
+    },
+    {
+      "index": 55,
+      "label": "main_menu_20_03",
+      "flags": 4,
+      "text": "Telur tidak perlu dipulihkan.{VAR:BE01}"
+    },
+    {
+      "index": 56,
+      "label": "main_menu_20_04",
+      "flags": 0,
+      "text": "Item yang bisa dipakai untuk Pulihkan\nOtomatis Pokémon-mu sudah habis!{VAR:BE01}"
+    },
+    {
+      "index": 57,
+      "label": "main_menu_21_01",
+      "flags": 0,
+      "text": "Item mana yang mau kamu pakai?"
+    },
+    {
+      "index": 58,
+      "label": "main_menu_21_02",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 59,
+      "label": "main_menu_21_03",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 60,
+      "label": "main_menu_21_04",
+      "flags": 0,
+      "text": "Biarkan berevolusi"
+    },
+    {
+      "index": 61,
+      "label": "main_menu_21_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Wah! Sepertinya {VAR:0102:0000}\nakan segera berevolusi!"
+    },
+    {
+      "index": 62,
+      "label": "main_menu_21_06",
+      "flags": 4,
+      "text": "Pokémon ini tidak bisa berevolusi di sini!"
+    },
+    {
+      "index": 63,
+      "label": "main_menu_23_01",
+      "flags": 0,
+      "text": "Kamu tidak bisa mengambil Mega Stone-nya sekarang!{VAR:BE01}"
+    },
+    {
+      "index": 64,
+      "label": "main_menu_23_02",
+      "flags": 0,
+      "text": "Kamu tidak bisa mengambil {VAR:0109:0000}-nya sekarang!{VAR:BE01}"
+    },
+    {
+      "index": 65,
+      "label": "msg_ee8ae506b9245c5ea79c58f181bc83d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_25d8217b5a4da5baba1d6a81e63adf76",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "main_menu_30_01",
+      "flags": 0,
+      "text": "Waktu Sekarang"
+    },
+    {
+      "index": 68,
+      "label": "main_menu_30_02",
+      "flags": 0,
+      "text": "Lokasi Sekarang"
+    },
+    {
+      "index": 69,
+      "label": "main_menu_30_03",
+      "flags": 0,
+      "text": "{VAR:0105:0000}"
+    },
+    {
+      "index": 70,
+      "label": "main_menu_30_04",
+      "flags": 0,
+      "text": "Waktu Bermain"
+    },
+    {
+      "index": 71,
+      "label": "main_menu_30_05",
+      "flags": 0,
+      "text": "Pokédex"
+    },
+    {
+      "index": 72,
+      "label": "main_menu_30_06",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 73,
+      "label": "main_menu_30_07",
+      "flags": 0,
+      "text": "Terakhir Disimpan"
+    },
+    {
+      "index": 74,
+      "label": "main_menu_30_08",
+      "flags": 0,
+      "text": "Peringkat Royale"
+    },
+    {
+      "index": 75,
+      "label": "main_menu_31_01",
+      "flags": 0,
+      "text": "{VAR:0201:0001}/{VAR:0201:0002}/{VAR:0203:0000,0000}"
+    },
+    {
+      "index": 76,
+      "label": "main_menu_32_02",
+      "flags": 0,
+      "text": "{VAR:0202:0000}:{VAR:0201:0001}"
+    },
+    {
+      "index": 77,
+      "label": "main_menu_32_01",
+      "flags": 0,
+      "text": "Simpan Game"
+    },
+    {
+      "index": 78,
+      "label": "main_menu_33_01",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 79,
+      "label": "main_menu_34_01",
+      "flags": 0,
+      "text": "Sedang menyimpan petualanganmu...\nJangan matikan daya konsol."
+    },
+    {
+      "index": 80,
+      "label": "main_menu_34_02",
+      "flags": 0,
+      "text": "Game berhasil disimpan!{VAR:BE01}"
+    },
+    {
+      "index": 81,
+      "label": "main_menu_34_03",
+      "flags": 0,
+      "text": "Game tidak dapat disimpan.{VAR:BE01}"
+    },
+    {
+      "index": 82,
+      "label": "main_menu_35_01",
+      "flags": 0,
+      "text": "Pokémon yang ditangkap pada Lv. {VAR:0201:0000} ke bawah akan mematuhi perintahmu"
+    },
+    {
+      "index": 83,
+      "label": "main_menu_35_02",
+      "flags": 4,
+      "text": "Semua Pokémon akan mematuhi perintahmu"
+    },
+    {
+      "index": 84,
+      "label": "main_menu_36_01",
+      "flags": 0,
+      "text": "Mulai dari data cadangan"
+    },
+    {
+      "index": 85,
+      "label": "msg_2c2bfa3c8bd080fd759fc87354ae739e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0055}"
+    },
+    {
+      "index": 86,
+      "label": "main_menu_37_01",
+      "flags": 0,
+      "text": "Data cadangan berhasil dimuat.{VAR:BE01}\nPerlu diingat, data ini akan menimpa\ndata simpanan lain saat kamu menyimpan\ngame berikutnya.{VAR:BE01}"
+    },
+    {
+      "index": 87,
+      "label": "main_menu_37_02",
+      "flags": 0,
+      "text": "Gagal memuat karena data cadangan\ntidak ditemukan.{VAR:BE01}"
+    },
+    {
+      "index": 88,
+      "label": "main_menu_38_00",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menyimpan {VAR:010A:0000}\nke dalam saku {VAR:0112:0001}!{VAR:BE01}"
+    },
+    {
+      "index": 89,
+      "label": "main_menu_38_01",
+      "flags": 0,
+      "text": "Kamu tidak bisa mengambil item ini karena\nTas kamu sudah penuh!{VAR:BE01}"
+    },
+    {
+      "index": 90,
+      "label": "main_menu_39_01",
+      "flags": 0,
+      "text": "Game tidak bisa disimpan sekarang."
+    },
+    {
+      "index": 91,
+      "label": "main_menu_39_02",
+      "flags": 0,
+      "text": "Kamu tidak bisa memakai fitur ini sekarang."
+    },
+    {
+      "index": 92,
+      "label": "main_menu_39_03",
+      "flags": 0,
+      "text": "Pokémon-mu sedang dicegah untuk pulih,\njadi HP-nya tidak bisa dipulihkan!"
+    },
+    {
+      "index": 93,
+      "label": "main_menu_39_04",
+      "flags": 0,
+      "text": "Kamu tidak bisa memakai item dari Tas sekarang!"
+    },
+    {
+      "index": 94,
+      "label": "main_mt_01_01",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 95,
+      "label": "main_mt_01_02",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}/{VAR:0204:0000,002C} poin"
+    },
+    {
+      "index": 96,
+      "label": "main_mt_01_03",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}"
+    },
+    {
+      "index": 97,
+      "label": "main_mt_01_04",
+      "flags": 0,
+      "text": "poin"
+    },
+    {
+      "index": 98,
+      "label": "main_mt_01_05",
+      "flags": 0,
+      "text": "+"
+    },
+    {
+      "index": 99,
+      "label": "main_mt_02_01",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 100,
+      "label": "main_mt_02_02",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 101,
+      "label": "main_mt_02_03",
+      "flags": 0,
+      "text": "No. {VAR:0202:0000}"
+    },
+    {
+      "index": 102,
+      "label": "main_mt_03_01",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 103,
+      "label": "main_mt_03_02",
+      "flags": 0,
+      "text": "Kategori"
+    },
+    {
+      "index": 104,
+      "label": "main_mt_03_03",
+      "flags": 0,
+      "text": "Kekuatan"
+    },
+    {
+      "index": 105,
+      "label": "main_mt_03_04",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 106,
+      "label": "main_mt_03_05",
+      "flags": 0,
+      "text": "Waktu Cooldown"
+    },
+    {
+      "index": 107,
+      "label": "main_mt_03_06",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 108,
+      "label": "main_mt_03_07",
+      "flags": 0,
+      "text": "—"
+    },
+    {
+      "index": 109,
+      "label": "main_mt_05_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Hadiahmu berikutnya adalah\n{VAR:010A:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 110,
+      "label": "main_mt_06_01",
+      "flags": 0,
+      "text": "Progres Survei"
+    },
+    {
+      "index": 111,
+      "label": "main_mt_06_02",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C}/{VAR:0203:0001,002C}"
+    },
+    {
+      "index": 112,
+      "label": "main_mt_07_01",
+      "flags": 0,
+      "text": "Poin Diperoleh"
+    },
+    {
+      "index": 113,
+      "label": "main_mt_07_02",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C} poin"
+    },
+    {
+      "index": 114,
+      "label": "main_mt_08_01",
+      "flags": 0,
+      "text": "Tugas Tersisa"
+    },
+    {
+      "index": 115,
+      "label": "main_mt_08_02",
+      "flags": 4,
+      "text": "Semua Tugas"
+    },
+    {
+      "index": 116,
+      "label": "main_mt_10_01",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 117,
+      "label": "main_mt_20_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapatkan TM\n{VAR:FF00:0005}{VAR:0107:0002}{VAR:FF00:0000} karena sudah\nmencapai level riset {VAR:FF00:0005}{VAR:0201:0000}{VAR:FF00:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 118,
+      "label": "main_mt_20_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sesuai janji—ini {VAR:FF00:0005}{VAR:010A:0001}{VAR:FF00:0000}\nuntukmu! Kerja bagus sudah mencapai\nlevel riset {VAR:FF00:0005}{VAR:0201:0000}{VAR:FF00:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 119,
+      "label": "main_mt_20_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Aku kasih {VAR:0201:0001} hadiah spesial karena kamu\nsudah mencapai level riset {VAR:FF00:0005}{VAR:0201:0000}{VAR:FF00:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 120,
+      "label": "main_mt_30_01",
+      "flags": 0,
+      "text": "Kamu mendapatkan TM {VAR:0107:0001}!{VAR:BE01}"
+    },
+    {
+      "index": 121,
+      "label": "main_mt_30_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapatkan {VAR:0202:0000}\n{VAR:010A:0000}!{VAR:BE01}"
+    },
+    {
+      "index": 122,
+      "label": "main_mt_next_02",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, dan aku akan\nkasih kamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus fisik tipe Fighting buat menghajar\nlawan—batu besar juga bisa dihancurkan!"
+    },
+    {
+      "index": 123,
+      "label": "main_mt_next_03",
+      "flags": 0,
+      "text": "Hadiahmu saat mencapai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus spesial tipe Ground buat menyiram\nlawan dengan lumpur agar gerakannya melambat."
+    },
+    {
+      "index": 124,
+      "label": "main_mt_next_04",
+      "flags": 0,
+      "text": "Kalau kamu mencapai level riset berikutnya,\naku punya TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nYang ini keren banget. Jurus ini bisa melindungi\nPokémon-mu sepenuhnya dari serangan sesaat."
+    },
+    {
+      "index": 125,
+      "label": "main_mt_next_05",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, dan aku akan\nhadiahi kamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus fisik tipe Electric yang bikin\nPokémon-mu menggigit lawan dengan sengatan."
+    },
+    {
+      "index": 126,
+      "label": "main_mt_next_06",
+      "flags": 0,
+      "text": "Saat kamu mencapai level riset berikutnya,\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} sudah menunggumu.{VAR:BE01}\nIni jurus fisik tipe Fire di mana kamu bisa\nmenggigit lawan dengan gigitan panas membara."
+    },
+    {
+      "index": 127,
+      "label": "main_mt_next_07",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, dan aku akan\nkasih kamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nKali ini jurus fisik tipe Ice. Bikin kamu\nbisa menggigit lawan dengan dingin menusuk."
+    },
+    {
+      "index": 128,
+      "label": "main_mt_next_08",
+      "flags": 0,
+      "text": "Hadiahmu saat mencapai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus spesial tipe Water yang terus\nmemberi damage ke lawan tanpa henti."
+    },
+    {
+      "index": 129,
+      "label": "main_mt_next_09",
+      "flags": 0,
+      "text": "Kalau kamu mencapai level riset berikutnya,\naku punya TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus fisik tipe Ghost yang mengincar\nserangan kritis lewat tebasan tajam!"
+    },
+    {
+      "index": 130,
+      "label": "main_mt_next_10",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, dan aku akan\nkasih {VAR:0202:0001} buah {VAR:FF00:0005}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nItu pasti bakal sangat membantu kamu\ndalam melatih Pokémon-mu."
+    },
+    {
+      "index": 131,
+      "label": "main_mt_next_11",
+      "flags": 0,
+      "text": "Saat kamu mencapai level riset berikutnya,\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} sudah menunggumu.{VAR:BE01}\nJurus ini memperkuat pertahanan Pokémon-mu\nsupaya damage dari jurus spesial berkurang."
+    },
+    {
+      "index": 132,
+      "label": "main_mt_next_12",
+      "flags": 0,
+      "text": "Hadiahmu saat mencapai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus spesial tipe Grass yang bikin\nPokémon-mu menyerang sambil memulihkan HP."
+    },
+    {
+      "index": 133,
+      "label": "main_mt_next_13",
+      "flags": 0,
+      "text": "Kalau kamu mencapai level riset berikutnya,\naku punya TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus fisik tipe Ice. Bikin kamu bisa\nmeninju target dan mungkin membuatnya membeku."
+    },
+    {
+      "index": 134,
+      "label": "main_mt_next_14",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus spesial tipe Psychic yang oke banget.\nKekuatannya juga cukup mengesankan."
+    },
+    {
+      "index": 135,
+      "label": "main_mt_next_15",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, ada\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} yang menantimu.{VAR:BE01}\nIni jurus fisik tipe Electric dengan pukulan\nkeras, plus peluang bikin lawan jadi lumpuh."
+    },
+    {
+      "index": 136,
+      "label": "main_mt_next_16",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus status untuk bergerak super cepat\nsampai bayanganmu berlipat dan serangan luput."
+    },
+    {
+      "index": 137,
+      "label": "main_mt_next_17",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, kamu\nbakal dapat TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nYang ini jurus fisik tipe Fire dengan tinju\nganas yang berpeluang bikin lawan terbakar."
+    },
+    {
+      "index": 138,
+      "label": "main_mt_next_18",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus fisik tipe Ground yang melepaskan\ngelombang serangan ke segala arah di sekitarmu."
+    },
+    {
+      "index": 139,
+      "label": "main_mt_next_19",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, ada\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} yang menantimu.{VAR:BE01}\nIni jurus fisik tipe Bug yang bikin kamu bisa\nmempermainkan lawan lewat taktik tabrak-lari."
+    },
+    {
+      "index": 140,
+      "label": "main_mt_next_20",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku hadiahkan\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus fisik tipe Psychic yang bisa bikin\nlawan gentar di hadapan kekuatan mentalmu!"
+    },
+    {
+      "index": 141,
+      "label": "main_mt_next_21",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nPokémon-mu bisa menari untuk naikkan stat\nAttack. Cocok banget buat penyerang fisik."
+    },
+    {
+      "index": 142,
+      "label": "main_mt_next_22",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, kamu\nbakal dapat TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus spesial tipe Steel yang mengumpulkan\ncahaya lalu meledakkannya dengan dahsyat!"
+    },
+    {
+      "index": 143,
+      "label": "main_mt_next_23",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus fisik tipe Rock yang menjatuhkan\nhujan batu dan bisa bikin lawan gentar."
+    },
+    {
+      "index": 144,
+      "label": "main_mt_next_24",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus spesial tipe Electric yang mudah\ndipakai dan kekuatannya juga tinggi."
+    },
+    {
+      "index": 145,
+      "label": "main_mt_next_25",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nlangsung {VAR:0202:0001} {VAR:FF00:0005}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nItu pasti bakal bantu kamu buat melatih lebih\nbanyak Pokémon milikmu."
+    },
+    {
+      "index": 146,
+      "label": "main_mt_next_26",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nJurus status ini untung banget buat dipakai.\nNaikkan stat Sp. Atk dan Sp. Def sekaligus!"
+    },
+    {
+      "index": 147,
+      "label": "main_mt_next_27",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, ada\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} yang menantimu.{VAR:BE01}\nIni jurus fisik tipe Poison yang bisa bikin\nlawan keracunan dalam satu serangan ngeri."
+    },
+    {
+      "index": 148,
+      "label": "main_mt_next_28",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nJurus spesial tipe Fire ini bikin kamu bisa\nmenyerang tepat di pijakan tempat lawan berdiri!"
+    },
+    {
+      "index": 149,
+      "label": "main_mt_next_29",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, kamu\nbakal dapat TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nJurus spesial tipe Water ini bisa menyapu area\nluas dengan gelombang air yang menyakitkan."
+    },
+    {
+      "index": 150,
+      "label": "main_mt_next_30",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus fisik tipe Steel untuk menghantam\nlawan dengan serangan yang penuh tenaga."
+    },
+    {
+      "index": 151,
+      "label": "main_mt_next_31",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, ada\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} yang menantimu.{VAR:BE01}\nJurus ini wajib kamu simpan sebagai andalan.\nBisa cegah Pokémon pulihkan HP lewat jurus,{VAR:BE00}\nitem, atau cara lainnya."
+    },
+    {
+      "index": 152,
+      "label": "main_mt_next_32",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku hadiahkan\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus spesial tipe Poison yang menyiram\nlawan dengan lumpur dan bisa bikin keracunan."
+    },
+    {
+      "index": 153,
+      "label": "main_mt_next_33",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nJurus spesial tipe Electric ini bisa memberi\ndamage besar ke lawan dalam satu hantaman!"
+    },
+    {
+      "index": 154,
+      "label": "main_mt_next_34",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, kamu\nbakal dapat TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nJurus fisik tipe Ground ini bikin kamu bisa\nmemberi damage serius di area yang sangat luas."
+    },
+    {
+      "index": 155,
+      "label": "main_mt_next_35",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus fisik tipe Normal berdaya tinggi—\nwalau penggunanya juga bakal ikut terkuras."
+    },
+    {
+      "index": 156,
+      "label": "main_mt_next_36",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nhadiah manis {VAR:0202:0001} {VAR:FF00:0005}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nItu pasti sangat membantu buat memperkuat\nPokémon-mu sebelum bertarung."
+    },
+    {
+      "index": 157,
+      "label": "main_mt_next_37",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus fisik tipe Fighting untuk mendekati\nlawan secara langsung demi damage besar."
+    },
+    {
+      "index": 158,
+      "label": "main_mt_next_38",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, kamu\nbakal dapat TM lagi: {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni menaikkan stat Sp. Atk Pokémon cukup lama.\nPas banget dipakai sebelum jurus spesial."
+    },
+    {
+      "index": 159,
+      "label": "main_mt_next_39",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nJurus spesial tipe Grass ini perlu waktu buat\ndilepas, tapi wah, pukulannya nendang banget!"
+    },
+    {
+      "index": 160,
+      "label": "main_mt_next_40",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, ada\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} yang menantimu.{VAR:BE01}\nIni jurus spesial tipe Water yang memakai\ntekanan air luar biasa untuk damage besar."
+    },
+    {
+      "index": 161,
+      "label": "main_mt_next_41",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku hadiahkan\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus spesial tipe Fire yang bisa hanguskan\nlawan dalam ledakan api raksasa!"
+    },
+    {
+      "index": 162,
+      "label": "main_mt_next_42",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus spesial tipe Ice yang bikin lawan\nmenggigil di tengah badai salju yang dahsyat."
+    },
+    {
+      "index": 163,
+      "label": "main_mt_next_43",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nlangsung {VAR:0202:0001} {VAR:FF00:0005}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nItu pasti bakal bantu kamu buat melatih lebih\nbanyak Pokémon lagi!"
+    },
+    {
+      "index": 164,
+      "label": "main_mt_next_44",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nkamu TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}!{VAR:BE01}\nIni jurus spesial tipe Fighting yang bikin kamu\nbisa menghajar lawan dengan kekuatan serius!"
+    },
+    {
+      "index": 165,
+      "label": "main_mt_next_45",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, ada\nTM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000} yang menantimu.{VAR:BE01}\nIni jurus spesial tipe Fire yang memang berat\nbagi pengguna, tapi apinya itu lho, gila banget!"
+    },
+    {
+      "index": 166,
+      "label": "main_mt_next_46",
+      "flags": 0,
+      "text": "Hadiahmu setelah capai level riset berikutnya\nadalah TM {VAR:FF00:0005}{VAR:0107:0000}{VAR:FF00:0000}.{VAR:BE01}\nIni jurus fisik tipe Dragon yang super kuat,\nwalau akan membuat penggunanya jadi bingung."
+    },
+    {
+      "index": 167,
+      "label": "main_mt_next_47",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nlangsung {VAR:0202:0001} {VAR:FF00:0005}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nJangan bilang aku nggak bantu kamu melatih\nPokémon-mu supaya jadi kuat ya!"
+    },
+    {
+      "index": 168,
+      "label": "main_mt_next_48",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku kasih\nhadiah mewah berupa {VAR:0202:0001} {VAR:FF00:0005}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nNah, itu dia tiket emas biar Pokémon-mu jadi\nmakin kuat!"
+    },
+    {
+      "index": 169,
+      "label": "main_mt_next_49",
+      "flags": 0,
+      "text": "Capai level riset berikutnya, nanti aku beri\nkamu {VAR:FF00:0005}{VAR:0109:0000}{VAR:FF00:0000}!{VAR:BE01}\nSerius! Memang susah dipercaya, tapi bola ini\nbisa tangkap Pokémon apa pun—pasti berhasil!"
+    },
+    {
+      "index": 170,
+      "label": "main_mt_next_50",
+      "flags": 0,
+      "text": "Kalau kamu capai level riset berikutnya, aku\nakan hadiahkan kamu {VAR:FF00:0005}{VAR:010A:0000}{VAR:FF00:0000}!{VAR:BE01}\nMembawa jimat misterius ini membuatmu lebih\nberpeluang bertemu Shiny Pokémon!"
+    },
+    {
+      "index": 171,
+      "label": "main_mt_next_51",
+      "flags": 4,
+      "text": "Jujur ya, Nak: kamu sudah ambil habis semua\nhadiah yang aku siapkan.{VAR:BE01}\nJadi sekarang aku cuma bisa bilang... mantap!\nKamu sangat membantu, dan aku menghargainya!"
+    },
+    {
+      "index": 172,
+      "label": "msg_coordination_talk_13",
+      "flags": 0,
+      "text": "Kamu tidak bisa ganti pakaian atau penampilan\nsebelum mengembalikan pakaian yang kamu pinjam!"
+    },
+    {
+      "index": 173,
+      "label": "main_menu_d01_01",
+      "flags": 0,
+      "text": "Flavor Power"
+    },
+    {
+      "index": 174,
+      "label": "main_menu_d02_01",
+      "flags": 0,
+      "text": "{VAR:0102:0000} berubah wujud!"
+    },
+    {
+      "index": 175,
+      "label": "main_menu_d02_02",
+      "flags": 0,
+      "text": "Banyak Pokémon bertransformasi!"
+    },
+    {
+      "index": 176,
+      "label": "main_menu_d03_01",
+      "flags": 0,
+      "text": "Poin Survei Hyperspace"
+    },
+    {
+      "index": 177,
+      "label": "main_menu_d03_02",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}"
+    },
+    {
+      "index": 178,
+      "label": "main_menu_d03_03",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 179,
+      "label": "main_menu_d03_04",
+      "flags": 0,
+      "text": "{VAR:0204:0001,002C}"
+    }
+  ]
+}

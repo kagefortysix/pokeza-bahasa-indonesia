@@ -1,0 +1,1927 @@
+{
+  "category": "common",
+  "stem": "mystery",
+  "rel_dat_path": "ik_message/dat/English/common/mystery.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_9e538e1867feb67bfce9d7965a2f9403",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_o_mystery_win_02",
+      "flags": 0,
+      "text": "Tidak ada ruang untuk Pokémon lagi.\nKamu tetap mau coba mengambil hadiah?"
+    },
+    {
+      "index": 2,
+      "label": "msg_o_mystery_win_03",
+      "flags": 4,
+      "text": "Perhatian!\nJika baterai konsolmu habis atau koneksi\nterputus saat menerima hadiah lewat kode\natau kata sandi, kamu mungkin gagal\nmenerima hadiah tersebut.\n\nJika gagal, tunggu sebentar lalu coba\nklaim hadiahnya lagi."
+    },
+    {
+      "index": 3,
+      "label": "msg_09df1f52121401ccb3b3f9ba24c8f33d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_o_mystery_win_04",
+      "flags": 4,
+      "text": "Perhatian!\nKamu salah memasukkan kode atau kata sandi\nbeberapa kali, jadi kamu belum bisa\nmemasukkan kode lagi untuk sementara.\nSilakan coba lagi nanti."
+    },
+    {
+      "index": 5,
+      "label": "msg_f8ad46aa1dd53934e4eb219ffe5d59fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_fb16d39773483290fe5f8bf682b3fe47",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_6ddf31ec3d386260475b7ba21e98e2aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_o_mystery_win_06",
+      "flags": 0,
+      "text": "Mau coba memasukkan kode atau\nkata sandi lagi?"
+    },
+    {
+      "index": 9,
+      "label": "msg_o_mystery_win_07",
+      "flags": 0,
+      "text": "Mencari hadiah..."
+    },
+    {
+      "index": 10,
+      "label": "msg_o_mystery_win_08",
+      "flags": 0,
+      "text": "Terjadi kesalahan.\nHadiah tersebut belum bisa diambil saat ini."
+    },
+    {
+      "index": 11,
+      "label": "msg_o_mystery_win_09",
+      "flags": 0,
+      "text": "Tidak ada yang ditemukan."
+    },
+    {
+      "index": 12,
+      "label": "msg_o_mystery_win_41",
+      "flags": 0,
+      "text": "Kamu belum pernah mengklaim hadiah apa pun."
+    },
+    {
+      "index": 13,
+      "label": "msg_o_mystery_win_10",
+      "flags": 4,
+      "text": "Mengakhiri komunikasi...\nMohon tunggu."
+    },
+    {
+      "index": 14,
+      "label": "msg_o_mystery_win_11",
+      "flags": 0,
+      "text": "Silakan pilih hadiah yang ingin kamu terima."
+    },
+    {
+      "index": 15,
+      "label": "msg_o_mystery_win_12",
+      "flags": 0,
+      "text": "Mau berhenti dulu sekarang?"
+    },
+    {
+      "index": 16,
+      "label": "msg_o_mystery_win_13",
+      "flags": 0,
+      "text": "Kamu tidak bisa mengambil hadiah itu karena\nkamu sudah pernah menerimanya sebelumnya."
+    },
+    {
+      "index": 17,
+      "label": "msg_o_mystery_win_14",
+      "flags": 0,
+      "text": "Tidak ada ruang untuk Pokémon lagi.\nBeri ruang di party atau Box, lalu coba lagi."
+    },
+    {
+      "index": 18,
+      "label": "msg_o_mystery_win_15",
+      "flags": 0,
+      "text": "Sedang menerima hadiah...\nJangan matikan daya konsol."
+    },
+    {
+      "index": 19,
+      "label": "msg_o_mystery_win_16",
+      "flags": 4,
+      "text": "Hadiah ditemukan, tapi tidak bisa diterima\ndengan versi game ini."
+    },
+    {
+      "index": 20,
+      "label": "msg_037e04996daaa0454824dfe402328fb5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_395cddcef9b286d4b4f0566d6feeaab5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_b4cb7907fa4fa9c91e263466b44b463b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_1d4cacfd74ca7120e5bda3d9edc025e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_o_mystery_win_21",
+      "flags": 0,
+      "text": "Coba cek Box kamu!"
+    },
+    {
+      "index": 25,
+      "label": "msg_o_mystery_win_22",
+      "flags": 0,
+      "text": "Coba cek party kamu!"
+    },
+    {
+      "index": 26,
+      "label": "msg_3a9c3c4069e2da0919398239df10c060",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_c122f98df824f193cbeeb83c9c5789fa",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_08e3b237add6daf899de6a32c7a777c9",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_9533a0122aa2c06b5cd82744bee5a5c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_3edaff2653967dff6acc65fd323902b6",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_2e32a647e610f250897cd6bd93ffcfef",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_o_mystery_win_29",
+      "flags": 0,
+      "text": "Koneksi internet kamu akan diputus.\nMau lanjut?"
+    },
+    {
+      "index": 33,
+      "label": "msg_o_mystery_win_30",
+      "flags": 0,
+      "text": "Memutus koneksi internet..."
+    },
+    {
+      "index": 34,
+      "label": "msg_22fa745c9f38e6ac6c55a9208b2237df",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_15a86700840fa7c165b764a60bb9d36c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "msg_6c7f23c7e3ee35a12c64d8cddd584739",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_o_mystery_win_34",
+      "flags": 0,
+      "text": "Hadiah ini hanya bisa diterima sekali sehari.\nSetelah menerimanya, kamu baru bisa mengklaimnya\nlagi di hari berikutnya."
+    },
+    {
+      "index": 38,
+      "label": "msg_o_mystery_win_35",
+      "flags": 0,
+      "text": "Hadiah ini hanya bisa diterima sekali sehari.\nKamu sudah mengklaim jatah hari ini,\njadi cek lagi besok untuk kesempatan berikutnya."
+    },
+    {
+      "index": 39,
+      "label": "msg_o_mystery_win_36",
+      "flags": 0,
+      "text": "Kamu hanya bisa menerima 10 hadiah per hari.\nKamu sudah mengklaim 10 hadiah hari ini,\njadi cek lagi besok untuk mengklaim lagi."
+    },
+    {
+      "index": 40,
+      "label": "msg_o_mystery_win_37",
+      "flags": 0,
+      "text": "Kamu sudah terhubung ke internet."
+    },
+    {
+      "index": 41,
+      "label": "msg_o_mystery_win_38",
+      "flags": 0,
+      "text": "Kode atau kata sandi salah.\n\nPerhatian!\nKamu salah memasukkan kode atau kata sandi\nbeberapa kali, sehingga aksesmu dikunci\nsementara. Tunggu sebentar, lalu coba masukkan\nlagi kodemu nanti."
+    },
+    {
+      "index": 42,
+      "label": "msg_28e6efdc590619127fc6b2fff59a5d2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_o_mystery_win_39",
+      "flags": 0,
+      "text": "Koneksi internet kamu sudah terputus."
+    },
+    {
+      "index": 44,
+      "label": "msg_37cb9a5be546028b201480607598830d",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_o_mystery_serial_error_11",
+      "flags": 0,
+      "text": "Kode atau kata sandi salah.\nSilakan periksa kembali kode atau kata sandimu.\n\nJika kamu salah memasukkan kode atau kata\nsandi beberapa kali, aksesmu akan dikunci\nsementara hingga waktu tertentu.\nHarap berhati-hati saat mengetik!"
+    },
+    {
+      "index": 46,
+      "label": "msg_9bf624165c19f428d02478c1145bed40",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_o_mystery_serial_error_12",
+      "flags": 0,
+      "text": "Kode ini sudah dipakai di save data lain."
+    },
+    {
+      "index": 48,
+      "label": "msg_53ca04b9cbba9119bce3f784cff091ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_o_mystery_serial_error_13",
+      "flags": 0,
+      "text": "Kamu belum bisa menerima hadiah dari kode\natau kata sandi ini sekarang."
+    },
+    {
+      "index": 50,
+      "label": "msg_1a2a0c88292efd8cc17ebba959ac9572",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_o_mystery_serial_error_14",
+      "flags": 0,
+      "text": "Kode atau kata sandi ini sudah kedaluwarsa.\nKamu tidak bisa menerima hadiahnya."
+    },
+    {
+      "index": 52,
+      "label": "msg_f0e81ddd8e73f78d1488e824dd3cf780",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_o_mystery_serial_error_15",
+      "flags": 0,
+      "text": "Hadiah dari kode atau kata sandi ini tidak\nbisa diterima di game ini."
+    },
+    {
+      "index": 54,
+      "label": "msg_082d86ef8ac02177cf5d9c7d623d1e2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_o_mystery_serial_error_16",
+      "flags": 0,
+      "text": "Pembaruan kode atau kata sandi gagal...\nKamu tidak bisa menerima hadiah dari kode\natau kata sandi ini."
+    },
+    {
+      "index": 56,
+      "label": "msg_acfe27dbe1826fe4d699f3d0a4e6764f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0038}"
+    },
+    {
+      "index": 57,
+      "label": "msg_o_mystery_serial_error_17",
+      "flags": 0,
+      "text": "Kamu sudah menerima hadiah dari kode atau\nkata sandi ini."
+    },
+    {
+      "index": 58,
+      "label": "msg_44782e0cfff81baac161c004174842f9",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_o_mystery_serial_error_18",
+      "flags": 0,
+      "text": "Kode ini sudah pernah dipakai.\nKode yang sudah terpakai tidak bisa digunakan\ndi save data lain."
+    },
+    {
+      "index": 60,
+      "label": "msg_180bdcd7d4bc27998c05a1e2778d740c",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_63556f34e11f054a6db01423001281ca",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "msg_22da99a864be3e48de3abad993165613",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_o_mystery_sel_01",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 64,
+      "label": "msg_o_mystery_sel_02",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 65,
+      "label": "msg_o_mystery_sel_03",
+      "flags": 0,
+      "text": "Terima lewat Internet"
+    },
+    {
+      "index": 66,
+      "label": "msg_o_mystery_sel_04",
+      "flags": 0,
+      "text": "Terima dengan Kode/Kata Sandi"
+    },
+    {
+      "index": 67,
+      "label": "msg_o_mystery_sel_05",
+      "flags": 0,
+      "text": "Cek Mystery Gift"
+    },
+    {
+      "index": 68,
+      "label": "msg_3c39e46b9bbed65922d3cb40378e86dc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0044}"
+    },
+    {
+      "index": 69,
+      "label": "msg_o_mystery_sel_07",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 70,
+      "label": "msg_db468fb81cfad8198b0c5cab387f9a3d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0046}"
+    },
+    {
+      "index": 71,
+      "label": "msg_0cccf1b9d8417771e080d0b3fd4c5956",
+      "flags": 0,
+      "text": "{VAR:BDFF:0047}"
+    },
+    {
+      "index": 72,
+      "label": "msg_debdbaf7ddbda910ec408a6aad44a042",
+      "flags": 0,
+      "text": "{VAR:BDFF:0048}"
+    },
+    {
+      "index": 73,
+      "label": "msg_17c86e6fd70503c1c9d418a50f6e39fc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0049}"
+    },
+    {
+      "index": 74,
+      "label": "msg_d687b76b85add50fa72f7f3bafc5c049",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "msg_58c7b9f23fc4664a0fde381359b8f090",
+      "flags": 0,
+      "text": "{VAR:BDFF:004B}"
+    },
+    {
+      "index": 76,
+      "label": "msg_6cc64274d9904604ee6aebc35cb046a7",
+      "flags": 0,
+      "text": "{VAR:BDFF:004C}"
+    },
+    {
+      "index": 77,
+      "label": "msg_347ca098368790f2ff115cd831ebc9cb",
+      "flags": 0,
+      "text": "{VAR:BDFF:004D}"
+    },
+    {
+      "index": 78,
+      "label": "msg_cb662bd2d2df53c0fec2e62e3db8881d",
+      "flags": 0,
+      "text": "{VAR:BDFF:004E}"
+    },
+    {
+      "index": 79,
+      "label": "msg_o_mystery_cap_01",
+      "flags": 0,
+      "text": "{VAR:0200:0000}"
+    },
+    {
+      "index": 80,
+      "label": "msg_o_mystery_cap_02",
+      "flags": 0,
+      "text": "“{VAR:012E:0000}”"
+    },
+    {
+      "index": 81,
+      "label": "msg_o_mystery_cap_03",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 82,
+      "label": "msg_o_mystery_cap_04",
+      "flags": 0,
+      "text": "Kamu mendapatkan {VAR:0101:0005}!"
+    },
+    {
+      "index": 83,
+      "label": "msg_o_mystery_cap_05",
+      "flags": 0,
+      "text": "Kamu mendapatkan {VAR:010A:0005}!"
+    },
+    {
+      "index": 84,
+      "label": "msg_o_mystery_cap_05_s",
+      "flags": 0,
+      "text": "Kamu mendapatkan {VAR:0202:0006} {VAR:010A:0005}!"
+    },
+    {
+      "index": 85,
+      "label": "msg_o_mystery_cap_06",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}"
+    },
+    {
+      "index": 86,
+      "label": "msg_o_mystery_cap_07",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}\n ･ {VAR:1000}{VAR:0109:0009} ×{VAR:0202:000A}"
+    },
+    {
+      "index": 87,
+      "label": "msg_o_mystery_cap_08",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}\n ･ {VAR:1000}{VAR:0109:0009} ×{VAR:0202:000A}\n ･ {VAR:1000}{VAR:0109:000B} ×{VAR:0202:000C}"
+    },
+    {
+      "index": 88,
+      "label": "msg_o_mystery_cap_09",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}\n ･ {VAR:1000}{VAR:0109:0009} ×{VAR:0202:000A}\n ･ {VAR:1000}{VAR:0109:000B} ×{VAR:0202:000C}\n ･ {VAR:1000}{VAR:0109:000D} ×{VAR:0202:000E}"
+    },
+    {
+      "index": 89,
+      "label": "msg_o_mystery_cap_10",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}\n ･ {VAR:1000}{VAR:0109:0009} ×{VAR:0202:000A}\n ･ {VAR:1000}{VAR:0109:000B} ×{VAR:0202:000C}\n ･ {VAR:1000}{VAR:0109:000D} ×{VAR:0202:000E}\n ･ {VAR:1000}{VAR:0109:000F} ×{VAR:0202:0010}"
+    },
+    {
+      "index": 90,
+      "label": "msg_o_mystery_cap_11",
+      "flags": 0,
+      "text": "{VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000} {VAR:0201:0003}:{VAR:0201:0004}"
+    },
+    {
+      "index": 91,
+      "label": "msg_o_mystery_cap_12",
+      "flags": 0,
+      "text": "{VAR:0202:0000}%"
+    },
+    {
+      "index": 92,
+      "label": "msg_o_mystery_cap_13",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 93,
+      "label": "msg_o_mystery_cap_14",
+      "flags": 0,
+      "text": "{VAR:0201:0002}/{VAR:0201:0001}/20{VAR:0201:0000} {VAR:0201:0003}:{VAR:0201:0004} (UTC+{VAR:0201:0005}:{VAR:0201:0006})"
+    },
+    {
+      "index": 94,
+      "label": "msg_o_mystery_cap_15",
+      "flags": 0,
+      "text": "{VAR:0201:0002}/{VAR:0201:0001}/20{VAR:0201:0000} {VAR:0201:0003}:{VAR:0201:0004} (UTC-{VAR:0201:0005}:{VAR:0201:0006})"
+    },
+    {
+      "index": 95,
+      "label": "msg_o_mystery_cap_16",
+      "flags": 0,
+      "text": "{VAR:0201:0002}/{VAR:0201:0001}/20{VAR:0201:0000} {VAR:0201:0003}:{VAR:0201:0004} (UTC±{VAR:0201:0005})"
+    },
+    {
+      "index": 96,
+      "label": "msg_o_mystery_cap_17",
+      "flags": 0,
+      "text": "{VAR:0201:0002}/{VAR:0201:0001}/20{VAR:0201:0000} {VAR:0201:0003}:{VAR:0201:0004} (UTC+{VAR:0201:0005})"
+    },
+    {
+      "index": 97,
+      "label": "msg_o_mystery_cap_18",
+      "flags": 0,
+      "text": "{VAR:0201:0002}/{VAR:0201:0001}/20{VAR:0201:0000} {VAR:0201:0003}:{VAR:0201:0004} (UTC-{VAR:0201:0005})"
+    },
+    {
+      "index": 98,
+      "label": "msg_o_mystery_cap_19",
+      "flags": 0,
+      "text": "MYSTERY GIFT"
+    },
+    {
+      "index": 99,
+      "label": "msg_4e820bcff51e4ffe08674aa038b50130",
+      "flags": 0,
+      "text": "{VAR:BDFF:0063}"
+    },
+    {
+      "index": 100,
+      "label": "msg_73b213a694c381131f36165430446d4e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0064}"
+    },
+    {
+      "index": 101,
+      "label": "msg_2b9458059a36f1b254f32c0beccda395",
+      "flags": 0,
+      "text": "{VAR:BDFF:0065}"
+    },
+    {
+      "index": 102,
+      "label": "msg_255e1c7f02e0f747ae89df1c1e7d4d20",
+      "flags": 0,
+      "text": "{VAR:BDFF:0066}"
+    },
+    {
+      "index": 103,
+      "label": "msg_dbff3b85fe6d493c4266fc8d6bd86f0d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0067}"
+    },
+    {
+      "index": 104,
+      "label": "msg_90c6f071ad4514a8f5b4dadabd45da64",
+      "flags": 0,
+      "text": "{VAR:BDFF:0068}"
+    },
+    {
+      "index": 105,
+      "label": "msg_c68e60909f7d2007ff835516d634d2e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0069}"
+    },
+    {
+      "index": 106,
+      "label": "msg_8d5671f775cdccdd07fb5d5c8e16b0a2",
+      "flags": 0,
+      "text": "{VAR:BDFF:006A}"
+    },
+    {
+      "index": 107,
+      "label": "msg_ed938753098df70c7abe3e6f024ecb12",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "msg_276998cb8c1d881545108549e6ca5b16",
+      "flags": 0,
+      "text": "{VAR:BDFF:006C}"
+    },
+    {
+      "index": 109,
+      "label": "msg_o_mystery_cap_29",
+      "flags": 0,
+      "text": "Kamu mendapatkan {VAR:01C1:0005}!"
+    },
+    {
+      "index": 110,
+      "label": "msg_o_mystery_cap_30",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:01C1:0005}\n ･ {VAR:01C1:0006}"
+    },
+    {
+      "index": 111,
+      "label": "msg_o_mystery_cap_31",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:01C1:0005}\n ･ {VAR:01C1:0006}\n ･ {VAR:01C1:0007}"
+    },
+    {
+      "index": 112,
+      "label": "msg_o_mystery_cap_32",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:01C1:0005}\n ･ {VAR:01C1:0006}\n ･ {VAR:01C1:0007}\n ･ {VAR:01C1:0008}"
+    },
+    {
+      "index": 113,
+      "label": "msg_o_mystery_cap_33",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:01C1:0005}\n ･ {VAR:01C1:0006}\n ･ {VAR:01C1:0007}\n ･ {VAR:01C1:0008}\n ･ {VAR:01C1:0009}"
+    },
+    {
+      "index": 114,
+      "label": "msg_o_mystery_cap_34",
+      "flags": 0,
+      "text": "Kamu mendapatkan item berikut:\n ･ {VAR:01C1:0005}\n ･ {VAR:01C1:0006}\n ･ {VAR:01C1:0007}\n ･ {VAR:01C1:0008}\n ･ {VAR:01C1:0009}\n ･ {VAR:01C1:000A}"
+    },
+    {
+      "index": 115,
+      "label": "msg_00ff3958281ca126e9476408c078df2f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0073}"
+    },
+    {
+      "index": 116,
+      "label": "msg_o_mystery_cap_36",
+      "flags": 0,
+      "text": "Kamu mendapatkan {SYM:E300}{VAR:0206:0005,002C}!"
+    },
+    {
+      "index": 117,
+      "label": "msg_3673ba0493189f4a65228c9327577f0d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0075}"
+    },
+    {
+      "index": 118,
+      "label": "msg_983dbd3b7683d6cacae500d2ba3c221f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0076}"
+    },
+    {
+      "index": 119,
+      "label": "msg_o_mystery_cap_39",
+      "flags": 4,
+      "text": "Side mission ekstra tersedia! Penuhi syaratnya\nuntuk memulai “{VAR:012F:0011}”!"
+    },
+    {
+      "index": 120,
+      "label": "msg_o_mystery_cap_40",
+      "flags": 4,
+      "text": "Side mission ekstra tersedia! Penuhi syaratnya\nuntuk memulai “{VAR:012F:0011}”!\n\nKamu juga mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}"
+    },
+    {
+      "index": 121,
+      "label": "msg_o_mystery_cap_41",
+      "flags": 4,
+      "text": "Side mission ekstra tersedia! Penuhi syaratnya\nuntuk memulai “{VAR:012F:0011}”!\n\nKamu juga mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}"
+    },
+    {
+      "index": 122,
+      "label": "msg_o_mystery_cap_42",
+      "flags": 4,
+      "text": "Side mission ekstra tersedia! Penuhi syaratnya\nuntuk memulai “{VAR:012F:0011}”!\n\nKamu juga mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}\n ･ {VAR:1000}{VAR:0109:0009} ×{VAR:0202:000A}"
+    },
+    {
+      "index": 123,
+      "label": "msg_o_mystery_cap_43",
+      "flags": 0,
+      "text": "Penuhi syaratnya agar bisa menemukan ruang\nhyperspace untuk mendapat batu Garchompite Z!"
+    },
+    {
+      "index": 124,
+      "label": "msg_o_mystery_cap_44",
+      "flags": 0,
+      "text": "Penuhi syaratnya agar bisa menemukan ruang\nhyperspace untuk mendapat batu Garchompite Z!\n\nKamu juga mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}"
+    },
+    {
+      "index": 125,
+      "label": "msg_o_mystery_cap_45",
+      "flags": 0,
+      "text": "Penuhi syaratnya agar bisa menemukan ruang\nhyperspace untuk mendapat batu Garchompite Z!\n\nKamu juga mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}"
+    },
+    {
+      "index": 126,
+      "label": "msg_o_mystery_cap_46",
+      "flags": 0,
+      "text": "Penuhi syaratnya agar bisa menemukan ruang\nhyperspace untuk mendapat batu Garchompite Z!\n\nKamu juga mendapatkan item berikut:\n ･ {VAR:1000}{VAR:0109:0005} ×{VAR:0202:0006}\n ･ {VAR:1000}{VAR:0109:0007} ×{VAR:0202:0008}\n ･ {VAR:1000}{VAR:0109:0009} ×{VAR:0202:000A}"
+    },
+    {
+      "index": 127,
+      "label": "msg_92f86a072d9d76a55ccc83f90a103abd",
+      "flags": 0,
+      "text": "{VAR:BDFF:007F}"
+    },
+    {
+      "index": 128,
+      "label": "msg_2718252235a9ba1c3efd750265aee375",
+      "flags": 0,
+      "text": "{VAR:BDFF:0080}"
+    },
+    {
+      "index": 129,
+      "label": "msg_ff252bfc3d2bc56ca169df301974c24e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0081}"
+    },
+    {
+      "index": 130,
+      "label": "msg_bc46d928539b85044063a67ac8739244",
+      "flags": 0,
+      "text": "{VAR:BDFF:0082}"
+    },
+    {
+      "index": 131,
+      "label": "msg_e5395f3e5265a8f647363da092efb7c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0083}"
+    },
+    {
+      "index": 132,
+      "label": "msg_858c9b237bbd82d1f33905717b11d909",
+      "flags": 0,
+      "text": "{VAR:BDFF:0084}"
+    },
+    {
+      "index": 133,
+      "label": "msg_ef468fce247ecf87d5c8fd15d00cdf52",
+      "flags": 0,
+      "text": "{VAR:BDFF:0085}"
+    },
+    {
+      "index": 134,
+      "label": "msg_97d21468b36228d9cc540b0e1b1002a1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0086}"
+    },
+    {
+      "index": 135,
+      "label": "msg_6e436c27bd4126ba9ddff6a887bc70ca",
+      "flags": 0,
+      "text": "{VAR:BDFF:0087}"
+    },
+    {
+      "index": 136,
+      "label": "msg_fbc82a56bb9e9c8e79bb833345cb839e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0088}"
+    },
+    {
+      "index": 137,
+      "label": "msg_ffd7cee787d0cb291ad271e39b770c45",
+      "flags": 0,
+      "text": "{VAR:BDFF:0089}"
+    },
+    {
+      "index": 138,
+      "label": "msg_5dc97018762d621eb950f1a7cf83a404",
+      "flags": 0,
+      "text": "{VAR:BDFF:008A}"
+    },
+    {
+      "index": 139,
+      "label": "msg_6b3a6d0324363d3bae77be39090c7c6a",
+      "flags": 0,
+      "text": "{VAR:BDFF:008B}"
+    },
+    {
+      "index": 140,
+      "label": "msg_70e2f07cad14aeb7605b37d68a39c65d",
+      "flags": 0,
+      "text": "{VAR:BDFF:008C}"
+    },
+    {
+      "index": 141,
+      "label": "msg_26a2a2ada0fbfc65eb7c02756f2956c2",
+      "flags": 0,
+      "text": "{VAR:BDFF:008D}"
+    },
+    {
+      "index": 142,
+      "label": "msg_451d9b1caaa634caa034cec97f7c67c3",
+      "flags": 0,
+      "text": "{VAR:BDFF:008E}"
+    },
+    {
+      "index": 143,
+      "label": "msg_745c3a3770ab2da5c83e71c44791fc95",
+      "flags": 0,
+      "text": "{VAR:BDFF:008F}"
+    },
+    {
+      "index": 144,
+      "label": "msg_ee9e70101247e045c7251efa3defab1e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0090}"
+    },
+    {
+      "index": 145,
+      "label": "msg_f5ad2760e4f3a810e80d6c2c7f87f6a3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0091}"
+    },
+    {
+      "index": 146,
+      "label": "msg_c31acc0051750d3a7e17c1ccdb0cf6a1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0092}"
+    },
+    {
+      "index": 147,
+      "label": "msg_b07b92f0f5a0e562dd960ee7e19c9c58",
+      "flags": 0,
+      "text": "{VAR:BDFF:0093}"
+    },
+    {
+      "index": 148,
+      "label": "msg_cb21c077e1744f90bccd7c1bf2f33aa4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0094}"
+    },
+    {
+      "index": 149,
+      "label": "msg_14e7b02324c4dba60d6f10b9806faf4c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0095}"
+    },
+    {
+      "index": 150,
+      "label": "msg_4e6401d3e65017b13d892c6fc0b271ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0096}"
+    },
+    {
+      "index": 151,
+      "label": "msg_b4554de6464024011893552f8f95953a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0097}"
+    },
+    {
+      "index": 152,
+      "label": "msg_210a373174ee990b17da51be87b0eb67",
+      "flags": 0,
+      "text": "{VAR:BDFF:0098}"
+    },
+    {
+      "index": 153,
+      "label": "msg_43eba3ad1ebd9735092487d14436187d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0099}"
+    },
+    {
+      "index": 154,
+      "label": "msg_0a6558aa8ba454044149ab22a926f815",
+      "flags": 0,
+      "text": "{VAR:BDFF:009A}"
+    },
+    {
+      "index": 155,
+      "label": "msg_ca3acf0e128099c9ee65d70be00f81e6",
+      "flags": 0,
+      "text": "{VAR:BDFF:009B}"
+    },
+    {
+      "index": 156,
+      "label": "msg_32991d5b653f922c93fdac4d44f051e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:009C}"
+    },
+    {
+      "index": 157,
+      "label": "msg_6e0a459139a034cf4603e6c026bba903",
+      "flags": 0,
+      "text": "{VAR:BDFF:009D}"
+    },
+    {
+      "index": 158,
+      "label": "msg_d20657669dbbbc53ff4de27232e7f7c1",
+      "flags": 0,
+      "text": "{VAR:BDFF:009E}"
+    },
+    {
+      "index": 159,
+      "label": "msg_6cbab2e4b3795ace4365fc7a87a022cb",
+      "flags": 0,
+      "text": "{VAR:BDFF:009F}"
+    },
+    {
+      "index": 160,
+      "label": "msg_11d74464ca0004ff0b90c090988547fd",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A0}"
+    },
+    {
+      "index": 161,
+      "label": "msg_837a23a1b47b2d1c5a7547143867c167",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A1}"
+    },
+    {
+      "index": 162,
+      "label": "msg_2619fbf971c6cf77aab67ff605d2d02f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A2}"
+    },
+    {
+      "index": 163,
+      "label": "msg_bdb6121f3171ed934a998c7ae8c3e1f9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A3}"
+    },
+    {
+      "index": 164,
+      "label": "msg_1b0e334b69529b563be18c776dde9da8",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A4}"
+    },
+    {
+      "index": 165,
+      "label": "msg_8edf27842f3327097b67097124a606b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A5}"
+    },
+    {
+      "index": 166,
+      "label": "msg_95519f19085313d72240d88954e46857",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A6}"
+    },
+    {
+      "index": 167,
+      "label": "msg_07a0edc04687ee9706796e7dd0edf255",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A7}"
+    },
+    {
+      "index": 168,
+      "label": "msg_caef0d5c29c9151b62e1b5dd7fd62851",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A8}"
+    },
+    {
+      "index": 169,
+      "label": "msg_4ff89faa0f7480288209431ce2a91d8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A9}"
+    },
+    {
+      "index": 170,
+      "label": "msg_8fc158c17800959fbbb395e60ca01694",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AA}"
+    },
+    {
+      "index": 171,
+      "label": "msg_c32cbf36f3860a0c76614f2613413671",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AB}"
+    },
+    {
+      "index": 172,
+      "label": "msg_236aaba3226a54799ddea43d1ea9e980",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AC}"
+    },
+    {
+      "index": 173,
+      "label": "msg_3c481373fbefc1d8cb7a901c2b466211",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AD}"
+    },
+    {
+      "index": 174,
+      "label": "msg_e40acf77bb3c91431e5b57aa0eab46da",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AE}"
+    },
+    {
+      "index": 175,
+      "label": "msg_f0736871b1f0afe6d0633390b9a0e3ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AF}"
+    },
+    {
+      "index": 176,
+      "label": "msg_4f463823b5a93a9801254469392a1de9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B0}"
+    },
+    {
+      "index": 177,
+      "label": "msg_ec733ead18ffcd4606dfe825fe47cdb4",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B1}"
+    },
+    {
+      "index": 178,
+      "label": "msg_7b3b94733635f70f7b150d8bcf6e7b27",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B2}"
+    },
+    {
+      "index": 179,
+      "label": "msg_0376bc3aae1dffcfd52d4ba812d60794",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B3}"
+    },
+    {
+      "index": 180,
+      "label": "msg_3d77d074e9e4bfdbf3ab36717b37396b",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B4}"
+    },
+    {
+      "index": 181,
+      "label": "msg_72b1909a3a63dd92c3e4da2f424909b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B5}"
+    },
+    {
+      "index": 182,
+      "label": "msg_923e002426da4e96ff5ffe64833e6ef9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B6}"
+    },
+    {
+      "index": 183,
+      "label": "msg_ade329851c6773bdd03c04de6508ea00",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B7}"
+    },
+    {
+      "index": 184,
+      "label": "msg_a01a42165843d3b39afe4d47d9b04626",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B8}"
+    },
+    {
+      "index": 185,
+      "label": "msg_ca145bc6a317c1876e257625c789b5ce",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B9}"
+    },
+    {
+      "index": 186,
+      "label": "msg_501100a623d44671745596444e7820e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BA}"
+    },
+    {
+      "index": 187,
+      "label": "msg_4377411d44d1b8e7810ef24d381a336e",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BB}"
+    },
+    {
+      "index": 188,
+      "label": "msg_ce99a6920adf789c5a040701dfb16e79",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BC}"
+    },
+    {
+      "index": 189,
+      "label": "msg_8331434aeeccd37fab47d6a7fa008afc",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BD}"
+    },
+    {
+      "index": 190,
+      "label": "msg_3e0493c800163eac6d6763b85decde8a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BE}"
+    },
+    {
+      "index": 191,
+      "label": "msg_835f26f9d075ab5f958e8ea66af03a27",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BF}"
+    },
+    {
+      "index": 192,
+      "label": "msg_ca1a1f59bc801f1f4e7364f1e4d71915",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C0}"
+    },
+    {
+      "index": 193,
+      "label": "msg_8ba35cc8a5d6cce5c64167b305ea57cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C1}"
+    },
+    {
+      "index": 194,
+      "label": "msg_7e8d4053454df6b6cf1375169b06ab21",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C2}"
+    },
+    {
+      "index": 195,
+      "label": "msg_bfc99c99b0170ec231886dd3925ebb28",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C3}"
+    },
+    {
+      "index": 196,
+      "label": "msg_8ff92ddf1325b4e96ab830e5f3909c85",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C4}"
+    },
+    {
+      "index": 197,
+      "label": "msg_9c3f4d55b54ace261ac87cbb88b3915a",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C5}"
+    },
+    {
+      "index": 198,
+      "label": "msg_2ec91a12a590470bd175c1538b9c39dc",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C6}"
+    },
+    {
+      "index": 199,
+      "label": "msg_6eae614e1c64aef7f060aeae13b85b14",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C7}"
+    },
+    {
+      "index": 200,
+      "label": "msg_6e14792be467fe88bd8f3cd5e3019737",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C8}"
+    },
+    {
+      "index": 201,
+      "label": "msg_5778b1e8c453222697d4ce10626381aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C9}"
+    },
+    {
+      "index": 202,
+      "label": "msg_d5e791f37305690ec1af99ae29b19b82",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CA}"
+    },
+    {
+      "index": 203,
+      "label": "msg_8cbc8b9a01464a6699145a85e0561143",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CB}"
+    },
+    {
+      "index": 204,
+      "label": "msg_4dd6e6d91670051d8b1825264e7b3f19",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CC}"
+    },
+    {
+      "index": 205,
+      "label": "msg_ca87cf14b2a1254a6bf9039281511499",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CD}"
+    },
+    {
+      "index": 206,
+      "label": "msg_e0e0119aebaf742f427ac74807b86143",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CE}"
+    },
+    {
+      "index": 207,
+      "label": "msg_daeb6260ac221d8d729b6ca9baa92394",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CF}"
+    },
+    {
+      "index": 208,
+      "label": "msg_0997396fdd771e9c85b4874e7ff49b87",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D0}"
+    },
+    {
+      "index": 209,
+      "label": "msg_a90c8e7734929a27e08e7d9035ab1235",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D1}"
+    },
+    {
+      "index": 210,
+      "label": "msg_85276f4ab14c03a9b2abb19cf9af66ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D2}"
+    },
+    {
+      "index": 211,
+      "label": "msg_80dbdda0213a3ba717f45b4e85e83bfd",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D3}"
+    },
+    {
+      "index": 212,
+      "label": "msg_27263b17f219da98f20e863511af0505",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D4}"
+    },
+    {
+      "index": 213,
+      "label": "msg_f1259d4545284cf79007823dea540eb8",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D5}"
+    },
+    {
+      "index": 214,
+      "label": "msg_e4b48e957ca2c293b08c2b3e95d6182f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D6}"
+    },
+    {
+      "index": 215,
+      "label": "msg_e7c75f2ce5e622073675705948ef3495",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D7}"
+    },
+    {
+      "index": 216,
+      "label": "msg_06452f5b72833781bc5bd978aac8c4f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D8}"
+    },
+    {
+      "index": 217,
+      "label": "msg_54728e17ed60b53ef03734ec23205bcb",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D9}"
+    },
+    {
+      "index": 218,
+      "label": "msg_5181ebd1e108938bef74d4a59b04f1cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DA}"
+    },
+    {
+      "index": 219,
+      "label": "msg_f8c877077b0c72dbe4e0c5cd9ffa0242",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DB}"
+    },
+    {
+      "index": 220,
+      "label": "msg_eacec7eb71e35fb47e26b0b3176f6904",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DC}"
+    },
+    {
+      "index": 221,
+      "label": "msg_921a4a0f16119dfba919fdeedfd9b53e",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DD}"
+    },
+    {
+      "index": 222,
+      "label": "msg_53696de0d8e317bddb9b63bf27f9eedc",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DE}"
+    },
+    {
+      "index": 223,
+      "label": "msg_a320537103bfa42a669e2dfe483c6c0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DF}"
+    },
+    {
+      "index": 224,
+      "label": "msg_990ba14f35121ec31a800bf8798b0ae6",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E0}"
+    },
+    {
+      "index": 225,
+      "label": "msg_0ad2e4bffe74bc84737dc6cc9ae26dc2",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E1}"
+    },
+    {
+      "index": 226,
+      "label": "msg_dc3479e7b5670e99f28cc27d5db61a55",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E2}"
+    },
+    {
+      "index": 227,
+      "label": "msg_4cad0573ca6571f471795ea6b7d18227",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E3}"
+    },
+    {
+      "index": 228,
+      "label": "msg_919bf5f757852313c315e9c680d5fbb0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E4}"
+    },
+    {
+      "index": 229,
+      "label": "msg_8a39f72f7767ed225f5a03b0e3a6bb39",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E5}"
+    },
+    {
+      "index": 230,
+      "label": "msg_e8d86f8cc3540110aabb1659c50aff9d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E6}"
+    },
+    {
+      "index": 231,
+      "label": "msg_92ebcdd23ee0961781cfb5b52f23c00e",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E7}"
+    },
+    {
+      "index": 232,
+      "label": "msg_13dc6fab8b508c66faaa2c825a23bf50",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E8}"
+    },
+    {
+      "index": 233,
+      "label": "msg_0b3de680cffa53fce81f89e6497691e1",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E9}"
+    },
+    {
+      "index": 234,
+      "label": "msg_95d4cfe36ffe0dc7757fa34650c4bf45",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EA}"
+    },
+    {
+      "index": 235,
+      "label": "msg_89e22a91f37524a411aec72318722f7c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EB}"
+    },
+    {
+      "index": 236,
+      "label": "msg_d93abfcd35bd2aaab82dc52f7bcd81b1",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EC}"
+    },
+    {
+      "index": 237,
+      "label": "msg_deace8e58caada86a5a340edaf748f09",
+      "flags": 0,
+      "text": "{VAR:BDFF:00ED}"
+    },
+    {
+      "index": 238,
+      "label": "msg_927b019268d77c33ada72a6ccd38702c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EE}"
+    },
+    {
+      "index": 239,
+      "label": "msg_99fb549fbbe5b4e52ce1d7629a3724c2",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EF}"
+    },
+    {
+      "index": 240,
+      "label": "msg_9f33d1041f072d66e29e9572ea9035e2",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F0}"
+    },
+    {
+      "index": 241,
+      "label": "msg_f0c07b95a995733accbfcc44e966c249",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F1}"
+    },
+    {
+      "index": 242,
+      "label": "msg_0094f54cd8e43a1406463e84454816d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F2}"
+    },
+    {
+      "index": 243,
+      "label": "msg_ef93e2a16ea76eeca37fe3e67ccc1074",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F3}"
+    },
+    {
+      "index": 244,
+      "label": "msg_20728dbe1049e64639d02219190d2e4e",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F4}"
+    },
+    {
+      "index": 245,
+      "label": "msg_b38a5005ea846d931bce83269ef044ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F5}"
+    },
+    {
+      "index": 246,
+      "label": "msg_1e1410968ca70adc1804a030c1b69442",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F6}"
+    },
+    {
+      "index": 247,
+      "label": "msg_1bca47367afdb2b31ea8e45ae2506345",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F7}"
+    },
+    {
+      "index": 248,
+      "label": "msg_20ef62ab6b09b37137200afc4df700a8",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F8}"
+    },
+    {
+      "index": 249,
+      "label": "msg_46efc8c2db1444258841fdcae4f1d398",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F9}"
+    },
+    {
+      "index": 250,
+      "label": "msg_013fdeb415569ac0673135bae6b7e7ab",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FA}"
+    },
+    {
+      "index": 251,
+      "label": "msg_15c140028c4e8720e1c8a10ff3ef1fc5",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FB}"
+    },
+    {
+      "index": 252,
+      "label": "msg_5ae68f2aac5fbb72413936cfd7902618",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FC}"
+    },
+    {
+      "index": 253,
+      "label": "msg_744b2effa4190ea494ec6b4ffc77d633",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FD}"
+    },
+    {
+      "index": 254,
+      "label": "msg_98ceb348e3757c7f4f340f27fd79be56",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FE}"
+    },
+    {
+      "index": 255,
+      "label": "msg_2f7ac602c0a430c4a4662d7c6b7c1eb6",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FF}"
+    },
+    {
+      "index": 256,
+      "label": "msg_d27c54ee79c13ff6a9c8dd5b7288a3d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0100}"
+    },
+    {
+      "index": 257,
+      "label": "msg_34c4d43286a97fde12dbf34fe265a39e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0101}"
+    },
+    {
+      "index": 258,
+      "label": "msg_b1247fe7941defde0c7b47f2aeb4b7d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0102}"
+    },
+    {
+      "index": 259,
+      "label": "msg_398b06af13b004b71845bbb6e65c1c3e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0103}"
+    },
+    {
+      "index": 260,
+      "label": "msg_856a2b09a6f72eab4dd3cc38a5e61657",
+      "flags": 0,
+      "text": "{VAR:BDFF:0104}"
+    },
+    {
+      "index": 261,
+      "label": "msg_fed78b7d2a4ff844ec60313be2eceb32",
+      "flags": 0,
+      "text": "{VAR:BDFF:0105}"
+    },
+    {
+      "index": 262,
+      "label": "msg_a6762fcf9a55eae443eb4a241549f728",
+      "flags": 0,
+      "text": "{VAR:BDFF:0106}"
+    },
+    {
+      "index": 263,
+      "label": "msg_12ae0edd5dda53a918ebf253320b84f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0107}"
+    },
+    {
+      "index": 264,
+      "label": "msg_96aebbf50cd954d4a16033c66e63e28c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0108}"
+    },
+    {
+      "index": 265,
+      "label": "msg_5c08b780aa7ffa3b6afbee7eb6dcfc74",
+      "flags": 0,
+      "text": "{VAR:BDFF:0109}"
+    },
+    {
+      "index": 266,
+      "label": "msg_5026c8c48296c137d1223594686c6add",
+      "flags": 0,
+      "text": "{VAR:BDFF:010A}"
+    },
+    {
+      "index": 267,
+      "label": "msg_e734ddab4ab379ffb60811cccd61aac4",
+      "flags": 0,
+      "text": "{VAR:BDFF:010B}"
+    },
+    {
+      "index": 268,
+      "label": "msg_d5c0300fe9b5b553f8283706f025e98e",
+      "flags": 0,
+      "text": "{VAR:BDFF:010C}"
+    },
+    {
+      "index": 269,
+      "label": "msg_17b75b7c8cecac32ddfed7c633d1cbe4",
+      "flags": 0,
+      "text": "{VAR:BDFF:010D}"
+    },
+    {
+      "index": 270,
+      "label": "msg_966c42eccebff2583b7732e975dbec66",
+      "flags": 0,
+      "text": "{VAR:BDFF:010E}"
+    },
+    {
+      "index": 271,
+      "label": "msg_5987a0da8f09d0ca7aa520c96ba42fc1",
+      "flags": 0,
+      "text": "{VAR:BDFF:010F}"
+    },
+    {
+      "index": 272,
+      "label": "msg_cebdf90d36fd5b5a5c5c7ca04497130e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0110}"
+    },
+    {
+      "index": 273,
+      "label": "msg_77d4380902c5098646a5157b812d9cea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0111}"
+    },
+    {
+      "index": 274,
+      "label": "msg_bbc199b3e7e3fd59a7f78438d84ff074",
+      "flags": 0,
+      "text": "{VAR:BDFF:0112}"
+    },
+    {
+      "index": 275,
+      "label": "msg_63a86f74bd1e1a14baaef33a0a53be15",
+      "flags": 0,
+      "text": "{VAR:BDFF:0113}"
+    },
+    {
+      "index": 276,
+      "label": "msg_96ced8c45adad178a8f263dfa1e6c660",
+      "flags": 0,
+      "text": "{VAR:BDFF:0114}"
+    },
+    {
+      "index": 277,
+      "label": "msg_1392d2b1d860ff08b4dd364770f38b19",
+      "flags": 0,
+      "text": "{VAR:BDFF:0115}"
+    },
+    {
+      "index": 278,
+      "label": "msg_31dd4a0aafb2847ced805a8e4fa2542d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0116}"
+    },
+    {
+      "index": 279,
+      "label": "msg_de98ccfeaf4cd8d684a30ebd1ac32392",
+      "flags": 0,
+      "text": "{VAR:BDFF:0117}"
+    },
+    {
+      "index": 280,
+      "label": "msg_60be83a50775b455eb591e6667828a49",
+      "flags": 0,
+      "text": "{VAR:BDFF:0118}"
+    },
+    {
+      "index": 281,
+      "label": "msg_f345b94303cf102ae8c2c6a3a2eacadb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0119}"
+    },
+    {
+      "index": 282,
+      "label": "msg_f8bf061bb32a4825703791e090807f24",
+      "flags": 0,
+      "text": "{VAR:BDFF:011A}"
+    },
+    {
+      "index": 283,
+      "label": "msg_e3420ab2b5fc2f51abf44e99a23e7169",
+      "flags": 0,
+      "text": "{VAR:BDFF:011B}"
+    },
+    {
+      "index": 284,
+      "label": "msg_5f0b24853a923a04b34563f70f46d4b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:011C}"
+    },
+    {
+      "index": 285,
+      "label": "msg_3c137c0878caad24c027b7d18895641f",
+      "flags": 0,
+      "text": "{VAR:BDFF:011D}"
+    },
+    {
+      "index": 286,
+      "label": "msg_5adaa2548583b12e644b10d8ba6bbc11",
+      "flags": 0,
+      "text": "{VAR:BDFF:011E}"
+    },
+    {
+      "index": 287,
+      "label": "msg_e641f3b975204527777a9867dffa23b5",
+      "flags": 0,
+      "text": "{VAR:BDFF:011F}"
+    },
+    {
+      "index": 288,
+      "label": "msg_1095cc6fb378acafb24619b7b4cef74d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0120}"
+    },
+    {
+      "index": 289,
+      "label": "msg_604c64d7b0072dd6046ae0002b506f36",
+      "flags": 0,
+      "text": "{VAR:BDFF:0121}"
+    },
+    {
+      "index": 290,
+      "label": "msg_ac9319fb49de9c156846dbe6fac5a94c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0122}"
+    },
+    {
+      "index": 291,
+      "label": "msg_df0c6f9c23227bba545673c50ebae2c4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0123}"
+    },
+    {
+      "index": 292,
+      "label": "msg_5a534bad3883572c237e4c18d274f651",
+      "flags": 0,
+      "text": "{VAR:BDFF:0124}"
+    },
+    {
+      "index": 293,
+      "label": "msg_64faf579f64b6be058003912ae9a8cd1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0125}"
+    },
+    {
+      "index": 294,
+      "label": "msg_2fe7410479cd471657a52dcac81cfe87",
+      "flags": 0,
+      "text": "{VAR:BDFF:0126}"
+    },
+    {
+      "index": 295,
+      "label": "msg_3b0dfc89f761c76b8b09830d90c5cc28",
+      "flags": 0,
+      "text": "{VAR:BDFF:0127}"
+    },
+    {
+      "index": 296,
+      "label": "msg_c3f7861566c313b86f170632d35278ec",
+      "flags": 0,
+      "text": "{VAR:BDFF:0128}"
+    },
+    {
+      "index": 297,
+      "label": "msg_406b030ecd59649f7269c915d6235874",
+      "flags": 0,
+      "text": "{VAR:BDFF:0129}"
+    },
+    {
+      "index": 298,
+      "label": "msg_8428d44eae935fe45e2e30fc8769a54c",
+      "flags": 0,
+      "text": "{VAR:BDFF:012A}"
+    },
+    {
+      "index": 299,
+      "label": "msg_dd57a6aefd5ec5c549c4311a5074699b",
+      "flags": 0,
+      "text": "{VAR:BDFF:012B}"
+    },
+    {
+      "index": 300,
+      "label": "msg_4b19c41115468c26642a62a804ebd11b",
+      "flags": 0,
+      "text": "{VAR:BDFF:012C}"
+    },
+    {
+      "index": 301,
+      "label": "msg_7c29f0ef747106751fab2132c76f982c",
+      "flags": 0,
+      "text": "{VAR:BDFF:012D}"
+    },
+    {
+      "index": 302,
+      "label": "msg_ba289fbe946012bc60734019f8077b52",
+      "flags": 0,
+      "text": "{VAR:BDFF:012E}"
+    },
+    {
+      "index": 303,
+      "label": "msg_46e6ec8e1cb1938a8a75fdc5a31cb750",
+      "flags": 0,
+      "text": "{VAR:BDFF:012F}"
+    },
+    {
+      "index": 304,
+      "label": "msg_fc7e2a5b2fb3dd3e41a3e7e70de7cef7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0130}"
+    },
+    {
+      "index": 305,
+      "label": "msg_47b341eee58c00191854237b3914e02e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0131}"
+    },
+    {
+      "index": 306,
+      "label": "msg_540493e94f4288e1e947e74f287966d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0132}"
+    },
+    {
+      "index": 307,
+      "label": "msg_5d8be2332a4207a845ef91268f28e8d6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0133}"
+    },
+    {
+      "index": 308,
+      "label": "msg_c89c09bdd4dcbe0220483131e9d652b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0134}"
+    },
+    {
+      "index": 309,
+      "label": "msg_97f7b8e06df57fb177d137a8e45803db",
+      "flags": 0,
+      "text": "{VAR:BDFF:0135}"
+    },
+    {
+      "index": 310,
+      "label": "msg_84b016e389a25ad2b530b31e13f6be9e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0136}"
+    },
+    {
+      "index": 311,
+      "label": "msg_73b5e93f1bdd744a627e019fabdab829",
+      "flags": 0,
+      "text": "{VAR:BDFF:0137}"
+    },
+    {
+      "index": 312,
+      "label": "msg_fc0292622639b5af8eb56f630f1982e2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0138}"
+    },
+    {
+      "index": 313,
+      "label": "msg_c24aed5664945ea076b09a39ffe4e606",
+      "flags": 0,
+      "text": "{VAR:BDFF:0139}"
+    },
+    {
+      "index": 314,
+      "label": "msg_99c13e253300484954d513dbfb79e796",
+      "flags": 0,
+      "text": "{VAR:BDFF:013A}"
+    },
+    {
+      "index": 315,
+      "label": "msg_fb7a5c5449a350539851d0ca620824e2",
+      "flags": 0,
+      "text": "{VAR:BDFF:013B}"
+    },
+    {
+      "index": 316,
+      "label": "msg_o_mystery_title_01",
+      "flags": 0,
+      "text": "Riwayat"
+    },
+    {
+      "index": 317,
+      "label": "msg_o_mystery_title_02",
+      "flags": 0,
+      "text": "Isi Hadiah"
+    },
+    {
+      "index": 318,
+      "label": "mystery_02_01",
+      "flags": 0,
+      "text": "Memeriksa keabsahan kode atau kata sandi\nyang kamu masukkan..."
+    },
+    {
+      "index": 319,
+      "label": "mystery_02_02",
+      "flags": 4,
+      "text": "Hadiah ditemukan!"
+    }
+  ]
+}

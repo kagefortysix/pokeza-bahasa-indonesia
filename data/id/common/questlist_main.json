@@ -1,0 +1,2131 @@
+{
+  "category": "common",
+  "stem": "questlist_main",
+  "rel_dat_path": "ik_message/dat/English/common/questlist_main.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_mainquest_title_01000000",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 1,
+      "label": "msg_mainquest_outline_01000000",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 2,
+      "label": "msg_mainquest_purpose_01000000_01",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 3,
+      "label": "msg_mainquest_purpose_01000000_02",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 4,
+      "label": "msg_92b8840be59375848171af9948a15b40",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_mainquest_title_1_0",
+      "flags": 0,
+      "text": "Selamat Datang di Lumiose City!"
+    },
+    {
+      "index": 6,
+      "label": "msg_mainquest_title_1_1",
+      "flags": 0,
+      "text": "Rebut Kembali Tas Perjalananmu!"
+    },
+    {
+      "index": 7,
+      "label": "msg_mainquest_title_1_2",
+      "flags": 4,
+      "text": "Kabur dari Battle Zone!"
+    },
+    {
+      "index": 8,
+      "label": "msg_mainquest_title_2_1",
+      "flags": 4,
+      "text": "Hidup Baru di Lumiose City"
+    },
+    {
+      "index": 9,
+      "label": "msg_mainquest_title_2_2",
+      "flags": 0,
+      "text": "Bertarung di Z-A Royale"
+    },
+    {
+      "index": 10,
+      "label": "msg_mainquest_title_3_1",
+      "flags": 0,
+      "text": "Kota di Balik Bayangan Prism Tower"
+    },
+    {
+      "index": 11,
+      "label": "msg_mainquest_title_3_2",
+      "flags": 0,
+      "text": "Menuju Rank X"
+    },
+    {
+      "index": 12,
+      "label": "msg_mainquest_title_3_3",
+      "flags": 0,
+      "text": "Menuju Rank W"
+    },
+    {
+      "index": 13,
+      "label": "msg_mainquest_title_3_4",
+      "flags": 0,
+      "text": "Menuju Rank V"
+    },
+    {
+      "index": 14,
+      "label": "msg_mainquest_title_3_5",
+      "flags": 0,
+      "text": "Kejar Pokémon Misterius Itu!"
+    },
+    {
+      "index": 15,
+      "label": "msg_mainquest_title_4_1",
+      "flags": 0,
+      "text": "Rahasia Mega Evolution"
+    },
+    {
+      "index": 16,
+      "label": "msg_mainquest_title_4_2",
+      "flags": 4,
+      "text": "Rogue Mega Slowbro"
+    },
+    {
+      "index": 17,
+      "label": "msg_mainquest_title_4_3",
+      "flags": 4,
+      "text": "Rogue Mega Camerupt"
+    },
+    {
+      "index": 18,
+      "label": "msg_mainquest_title_4_4",
+      "flags": 4,
+      "text": "Rogue Mega Victreebel"
+    },
+    {
+      "index": 19,
+      "label": "msg_mainquest_title_4_5",
+      "flags": 0,
+      "text": "Menuju Rank E"
+    },
+    {
+      "index": 20,
+      "label": "msg_mainquest_title_5_0",
+      "flags": 4,
+      "text": "Tugas untuk Team MZ!"
+    },
+    {
+      "index": 21,
+      "label": "msg_mainquest_title_5_1",
+      "flags": 0,
+      "text": "Menuju Rank D"
+    },
+    {
+      "index": 22,
+      "label": "msg_mainquest_title_5_2",
+      "flags": 4,
+      "text": "Rogue Mega Beedrill"
+    },
+    {
+      "index": 23,
+      "label": "msg_mainquest_title_5_3",
+      "flags": 4,
+      "text": "Rogue Mega Hawlucha"
+    },
+    {
+      "index": 24,
+      "label": "msg_mainquest_title_5_4",
+      "flags": 4,
+      "text": "Rogue Mega Banette"
+    },
+    {
+      "index": 25,
+      "label": "msg_mainquest_title_6_1",
+      "flags": 4,
+      "text": "Permintaan dari Rust Syndicate"
+    },
+    {
+      "index": 26,
+      "label": "msg_mainquest_title_6_2",
+      "flags": 4,
+      "text": "Rogue Mega Mawile"
+    },
+    {
+      "index": 27,
+      "label": "msg_mainquest_title_6_3",
+      "flags": 4,
+      "text": "Rogue Mega Barbaracle"
+    },
+    {
+      "index": 28,
+      "label": "msg_mainquest_title_6_4",
+      "flags": 4,
+      "text": "Rogue Mega Ampharos"
+    },
+    {
+      "index": 29,
+      "label": "msg_mainquest_title_6_5",
+      "flags": 0,
+      "text": "Menuju Rank C"
+    },
+    {
+      "index": 30,
+      "label": "msg_mainquest_title_7_0",
+      "flags": 4,
+      "text": "Duel di Battle Court"
+    },
+    {
+      "index": 31,
+      "label": "msg_mainquest_title_7_1",
+      "flags": 4,
+      "text": "Undangan dari SBC"
+    },
+    {
+      "index": 32,
+      "label": "msg_mainquest_title_7_2",
+      "flags": 4,
+      "text": "Rogue Mega Froslass"
+    },
+    {
+      "index": 33,
+      "label": "msg_mainquest_title_7_3",
+      "flags": 4,
+      "text": "Rogue Mega Altaria"
+    },
+    {
+      "index": 34,
+      "label": "msg_mainquest_title_7_4",
+      "flags": 4,
+      "text": "Rogue Mega Venusaur"
+    },
+    {
+      "index": 35,
+      "label": "msg_mainquest_title_7_5",
+      "flags": 0,
+      "text": "Menuju Rank B"
+    },
+    {
+      "index": 36,
+      "label": "msg_mainquest_title_8_1",
+      "flags": 4,
+      "text": "Panggilan dari Vinnie"
+    },
+    {
+      "index": 37,
+      "label": "msg_mainquest_title_8_2",
+      "flags": 4,
+      "text": "Rogue Mega Dragonite"
+    },
+    {
+      "index": 38,
+      "label": "msg_mainquest_title_8_3",
+      "flags": 4,
+      "text": "Rogue Mega Tyranitar"
+    },
+    {
+      "index": 39,
+      "label": "msg_mainquest_title_8_4",
+      "flags": 4,
+      "text": "Rogue Mega Starmie"
+    },
+    {
+      "index": 40,
+      "label": "msg_mainquest_title_8_5",
+      "flags": 0,
+      "text": "Menuju Rank A"
+    },
+    {
+      "index": 41,
+      "label": "msg_mainquest_title_9_1",
+      "flags": 0,
+      "text": "Perubahan Kelam Prism Tower"
+    },
+    {
+      "index": 42,
+      "label": "msg_mainquest_title_9_2",
+      "flags": 4,
+      "text": "Operasi Lindungi Lumiose"
+    },
+    {
+      "index": 43,
+      "label": "msg_mainquest_title_10_1",
+      "flags": 0,
+      "text": "Masa Depan Lumiose City"
+    },
+    {
+      "index": 44,
+      "label": "msg_mainquest_title_10_2",
+      "flags": 0,
+      "text": "Infinite Z-A Royale"
+    },
+    {
+      "index": 45,
+      "label": "msg_mainquest_title_10_3",
+      "flags": 0,
+      "text": "Sang Pemberi"
+    },
+    {
+      "index": 46,
+      "label": "msg_mainquest_title_10_4",
+      "flags": 0,
+      "text": "Sang Pengambil"
+    },
+    {
+      "index": 47,
+      "label": "msg_mainquest_title_10_5",
+      "flags": 0,
+      "text": "Menjaga Keseimbangan Dunia"
+    },
+    {
+      "index": 48,
+      "label": "msg_mainquest_title_10_99",
+      "flags": 0,
+      "text": "Infinite Z-A Royale"
+    },
+    {
+      "index": 49,
+      "label": "msg_d92e522062cca151377f7e45eedf24b0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_mainquest_outline_1_1",
+      "flags": 4,
+      "text": "Setelah perjalanan panjang, akhirnya kamu tiba\ndi Lumiose City! Tapi seekor Pancham malah\nkabur membawa tasmu...\nKejar dia dan ambil kembali barang-barangmu!"
+    },
+    {
+      "index": 51,
+      "label": "msg_mainquest_outline_1_2",
+      "flags": 0,
+      "text": "Kota ini berubah drastis saat malam tiba.\nCari jalan keluar dari “Battle Zone” ini dan\nmundur ke Hotel Z yang aman bersama teman\nbarumu, {VAR:018B:0001}."
+    },
+    {
+      "index": 52,
+      "label": "msg_mainquest_outline_2_1",
+      "flags": 4,
+      "text": "Kejadian tak terduga datang silih berganti,\ntapi hidup barumu di Lumiose dimulai dengan\nseru. Minta teman barumu, {VAR:018B:0001},\nmenunjukkan seluk-beluknya."
+    },
+    {
+      "index": 53,
+      "label": "msg_mainquest_outline_2_2",
+      "flags": 0,
+      "text": "Untuk ikut promotion match, kamu harus\nmelawan Trainer lain di Battle Zone dan\nmeraih tiket dulu. Lewati rintangan awal\nini, lalu capai Rank Y!"
+    },
+    {
+      "index": 54,
+      "label": "msg_mainquest_outline_3_1",
+      "flags": 0,
+      "text": "{VAR:018B:0001} siap mengajakmu melihat sisi lain\nLumiose City. Pengalaman seru apa lagi\nyang menantimu di kota metropolitan ini?"
+    },
+    {
+      "index": 55,
+      "label": "msg_mainquest_outline_3_2",
+      "flags": 0,
+      "text": "Lawanmu di promotion match berikutnya\nsudah ditentukan: pekerja kantoran bernama\nYvon. Kumpulkan poin dan raih tiket untuk\nmengincar Rank X!"
+    },
+    {
+      "index": 56,
+      "label": "msg_mainquest_outline_3_3_add1",
+      "flags": 0,
+      "text": "Targetmu berikutnya adalah mencapai Rank W.\nUntuk sekarang, tunggu dulu kabar siapa\nyang akan menjadi lawanmu di promotion\nmatch selanjutnya."
+    },
+    {
+      "index": 57,
+      "label": "msg_mainquest_outline_3_3",
+      "flags": 0,
+      "text": "Lawanmu di promotion match berikutnya\nsudah ditentukan: anak SD bernama Xavi.\nKumpulkan poin dan raih tiket untuk\nmengincar Rank W!"
+    },
+    {
+      "index": 58,
+      "label": "msg_mainquest_outline_3_4_add1",
+      "flags": 0,
+      "text": "Targetmu berikutnya adalah mencapai Rank V.\nUntuk sekarang, tunggu dulu kabar siapa\nyang akan menjadi lawanmu di promotion\nmatch selanjutnya."
+    },
+    {
+      "index": 59,
+      "label": "msg_mainquest_outline_3_4",
+      "flags": 0,
+      "text": "Lawanmu di promotion match berikutnya\nsudah ditentukan: seorang pelayan bernama\nRintaro. Kumpulkan poin dan raih tiket\nuntuk mengincar Rank V!"
+    },
+    {
+      "index": 60,
+      "label": "msg_mainquest_outline_3_5",
+      "flags": 4,
+      "text": "Seekor Pokémon misterius muncul di depanmu,\ndan sepertinya ia ingin kamu mengikutinya..."
+    },
+    {
+      "index": 61,
+      "label": "msg_mainquest_outline_4_1",
+      "flags": 0,
+      "text": "Mega Ring, Mega Stone, dan ikatan dengan\nPokémon-mu... Sepertinya masih banyak\nyang harus kamu pelajari agar benar-benar\nmemahami Mega Evolution."
+    },
+    {
+      "index": 62,
+      "label": "msg_mainquest_outline_4_1_add1",
+      "flags": 0,
+      "text": "Vinnie menugaskanmu menangani tiga kasus\nRogue Mega Evolution. Kamu harus atasi\nsemuanya demi menjaga keamanan Lumiose!"
+    },
+    {
+      "index": 63,
+      "label": "msg_mainquest_outline_4_2",
+      "flags": 4,
+      "text": "Konsentrasi Mega Power tinggi terdeteksi\ndi sekitar Slowbro di Bleu District. Pakai\nMega Ring barumu dan hadapi Slowbro ini\ndalam pertarungan!"
+    },
+    {
+      "index": 64,
+      "label": "msg_mainquest_outline_4_3",
+      "flags": 4,
+      "text": "Konsentrasi Mega Power tinggi terdeteksi\ndi sekitar Camerupt di Jaune District. Pakai\nMega Ring barumu dan hadapi Camerupt ini\ndalam pertarungan!"
+    },
+    {
+      "index": 65,
+      "label": "msg_mainquest_outline_4_4",
+      "flags": 4,
+      "text": "Konsentrasi Mega Power tinggi terdeteksi\ndi sekitar Victreebel di Magenta District.\nPakai Mega Ring barumu dan hadapi\nVictreebel ini dalam pertarungan!"
+    },
+    {
+      "index": 66,
+      "label": "msg_mainquest_outline_4_5",
+      "flags": 0,
+      "text": "Lawanmu di promotion match berikutnya\nsudah ditentukan: streamer super populer,\nCanari. Kamu harus melacak dan mengalahkan\ndia demi naik rank!"
+    },
+    {
+      "index": 67,
+      "label": "msg_mainquest_outline_5_0",
+      "flags": 0,
+      "text": "Vinnie mengabarkan ada tiga kasus Rogue\nMega Evolution lagi. Atasi semuanya demi\nmenjaga keamanan Lumiose City!"
+    },
+    {
+      "index": 68,
+      "label": "msg_mainquest_outline_5_1",
+      "flags": 0,
+      "text": "Lawanmu di promotion match berikutnya\nsudah ditentukan: Ivor, pemimpin Fist of\nJustice. Dapatkan Challenger’s Ticket untuk\nmenantangnya!"
+    },
+    {
+      "index": 69,
+      "label": "msg_mainquest_outline_5_1_add1",
+      "flags": 0,
+      "text": "Sekarang bukan waktunya promotion match—\nadik perempuan Ivor, Gwynn, menghilang!\nKamu harus fokus membantu mencarinya\nterlebih dahulu."
+    },
+    {
+      "index": 70,
+      "label": "msg_mainquest_outline_5_1_add2",
+      "flags": 0,
+      "text": "Karena Gwynn sudah ditemukan, saatnya\nkembali ke tujuan utamamu: mengalahkan\nIvor dalam promotion match!"
+    },
+    {
+      "index": 71,
+      "label": "msg_mainquest_outline_5_2",
+      "flags": 4,
+      "text": "Konsentrasi Mega Power tinggi terdeteksi\ndi sekitar Beedrill di Vert District.\nHadapi dalam pertarungan memakai Mega Ring\nyang diberikan padamu!"
+    },
+    {
+      "index": 72,
+      "label": "msg_mainquest_outline_5_3",
+      "flags": 4,
+      "text": "Konsentrasi Mega Power tinggi terdeteksi\ndi sekitar Hawlucha di Magenta District.\nHadapi dalam pertarungan memakai Mega Ring\nyang diberikan padamu!"
+    },
+    {
+      "index": 73,
+      "label": "msg_mainquest_outline_5_4",
+      "flags": 4,
+      "text": "Konsentrasi Mega Power tinggi terdeteksi\ndi sekitar Banette di Jaune District.\nHadapi dalam pertarungan memakai Mega Ring\nyang diberikan padamu!"
+    },
+    {
+      "index": 74,
+      "label": "msg_mainquest_outline_6_1",
+      "flags": 4,
+      "text": "Terungkap bahwa {VAR:018B:0001} terlilit utang\nbesar dengan Rust Syndicate. Team MZ\nharus membereskan masalah besar ini—lebih\ncepat, lebih baik!"
+    },
+    {
+      "index": 75,
+      "label": "msg_mainquest_outline_6_1_add1",
+      "flags": 0,
+      "text": "Vinnie mengabarkan ada tiga kasus baru\nRogue Mega Evolution. Mumpung masih\nmenunggu kabar dari Rust Syndicate, sekalian\nsaja bereskan ini dulu!"
+    },
+    {
+      "index": 76,
+      "label": "msg_mainquest_outline_6_1_add2",
+      "flags": 0,
+      "text": "Permintaan dari Rust Syndicate mulai\nberdatangan, membuatmu tak punya pilihan\nselain menurutinya. Sebaiknya bereskan tugas\nmereka baik-baik biar utang itu lunas!"
+    },
+    {
+      "index": 77,
+      "label": "msg_mainquest_outline_6_2",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Mawile di Magenta District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 78,
+      "label": "msg_mainquest_outline_6_3",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Barbaracle di Bleu District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 79,
+      "label": "msg_mainquest_outline_6_4",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Ampharos di Rouge District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 80,
+      "label": "msg_mainquest_outline_6_5",
+      "flags": 0,
+      "text": "Lawanmu untuk promotion match berikutnya\nsudah ditentukan: Corbeau, bos dari\nRust Syndicate. Dapatkan Challenger’s Ticket,\nlalu kalahkan dia untuk naik peringkat!"
+    },
+    {
+      "index": 81,
+      "label": "msg_mainquest_outline_7_0",
+      "flags": 0,
+      "text": "Setelah masalah utang {VAR:018B:0001} beres,\nkamu dan anggota tim lainnya akhirnya bisa\nbernapas lega. Yuk rehat sejenak dan nikmati\npertarungan Pokémon di battle court sungguhan!"
+    },
+    {
+      "index": 82,
+      "label": "msg_mainquest_outline_7_1",
+      "flags": 0,
+      "text": "Kamu mendapat undangan dari Jacinthe,\nketua Lumiose Society of Battle Connoisseurs\natau yang dikenal sebagai SBC. Kira-kira\napa ya yang menantimu di sana?"
+    },
+    {
+      "index": 83,
+      "label": "msg_mainquest_outline_7_1_add1",
+      "flags": 0,
+      "text": "Vinnie mengabarkan ada tiga kasus baru\nRogue Mega Evolution. Menjaga keamanan kota\nharus diutamakan sebelum turnamen Jacinthe.\nAyo bereskan ketiganya!"
+    },
+    {
+      "index": 84,
+      "label": "msg_mainquest_outline_7_2",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Froslass di Bleu District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 85,
+      "label": "msg_mainquest_outline_7_3",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Altaria di Magenta District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 86,
+      "label": "msg_mainquest_outline_7_4",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Venusaur di Jaune District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 87,
+      "label": "msg_mainquest_outline_7_5",
+      "flags": 0,
+      "text": "Lawanmu untuk promotion match berikutnya\nsudah ditentukan: Jacinthe sendiri dari SBC.\nDapatkan Challenger’s Ticket, lalu hadapi\ndia untuk naik peringkat!"
+    },
+    {
+      "index": 88,
+      "label": "msg_mainquest_outline_8_1",
+      "flags": 4,
+      "text": "Sepertinya Vinnie punya hal penting yang\nperlu dia bicarakan denganmu..."
+    },
+    {
+      "index": 89,
+      "label": "msg_mainquest_outline_8_1_add1",
+      "flags": 0,
+      "text": "Vinnie menugaskanmu menangani tiga kasus\nbaru Rogue Mega Evolution. Bereskan semuanya\ndemi menjaga keamanan Lumiose City!"
+    },
+    {
+      "index": 90,
+      "label": "msg_mainquest_outline_8_2",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Dragonite di Vert District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 91,
+      "label": "msg_mainquest_outline_8_3",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Tyranitar di Jaune District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 92,
+      "label": "msg_mainquest_outline_8_4",
+      "flags": 4,
+      "text": "Konsentrasi tinggi Mega Power terdeteksi\ndi sekitar Starmie di Bleu District.\nHadapi dalam pertarungan dengan memakai\nMega Ring yang sudah diberikan padamu!"
+    },
+    {
+      "index": 93,
+      "label": "msg_mainquest_outline_8_5",
+      "flags": 0,
+      "text": "Lawanmu untuk promotion match berikutnya\nsudah ditentukan, dan dia... bernama Grisham?\nFotonya tidak memberi banyak petunjuk—\nmencarinya pasti bakal sulit!"
+    },
+    {
+      "index": 94,
+      "label": "msg_mainquest_outline_8_5_add1",
+      "flags": 0,
+      "text": "Kamu baru tahu kalau Grisham adalah pemilik\nNouveau Café! Tapi sekarang kamu perlu\nmeluangkan waktu untuk mencari tahu rahasia\nyang selama ini dia simpan..."
+    },
+    {
+      "index": 95,
+      "label": "msg_mainquest_outline_8_5_add2",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu hadapi\nGrisham dari Team Flare Nouveau untuk\nnaik peringkat!"
+    },
+    {
+      "index": 96,
+      "label": "msg_mainquest_outline_9_1_1",
+      "flags": 4,
+      "text": "Suara menggelegar dan getaran hebat\nmengguncang seluruh Lumiose City.\nApa yang sebenarnya terjadi?"
+    },
+    {
+      "index": 97,
+      "label": "msg_mainquest_outline_9_1_2",
+      "flags": 4,
+      "text": "Cahaya aneh memancar dari Prism Tower.\nWaktunya bertindak telah tiba, lebih cepat\ndari dugaanmu. Apa yang bisa kamu dan\nteman-temanmu lakukan demi Lumiose City?"
+    },
+    {
+      "index": 98,
+      "label": "msg_mainquest_outline_9_2",
+      "flags": 0,
+      "text": "Kesampingkan rivalitas lama dan bekerja\nsamalah demi menyelamatkan kota serta teman!\nKamu sudah tahu tujuanmu—sekarang temui\nZygarde yang menunggumu di sana!"
+    },
+    {
+      "index": 99,
+      "label": "msg_mainquest_outline_10_1",
+      "flags": 0,
+      "text": "Situasi di Lumiose mulai kembali normal\nusai insiden di menara itu. Kira-kira apa\nyang kamu dan {VAR:018B:0001} pilih untuk\nhadiah harapan karena mencapai Rank A?"
+    },
+    {
+      "index": 100,
+      "label": "msg_mainquest_outline_10_2",
+      "flags": 0,
+      "text": "Tirai Infinite Z-A Royale telah dibuka!\nKumpulkan Challenger’s Ticket supaya bisa\nikut reward match dan meraih berbagai\nhadiah fantastis!"
+    },
+    {
+      "index": 101,
+      "label": "msg_mainquest_outline_10_3",
+      "flags": 0,
+      "text": "Bekerja samalah dengan Mable, mantan\nanggota Team Flare, untuk melindungi\nLumiose City dari ancaman “sang pemberi”."
+    },
+    {
+      "index": 102,
+      "label": "msg_mainquest_outline_10_4",
+      "flags": 0,
+      "text": "Bekerja samalah dengan Grisham dan Vinnie\nuntuk melindungi Lumiose City dari ancaman\n“sang pengambil”."
+    },
+    {
+      "index": 103,
+      "label": "msg_mainquest_outline_10_5",
+      "flags": 0,
+      "text": "Apa yang harus dilakukan manusia dan Pokémon\nuntuk menjaga keindahan dunia? Apa pendapat\nZygarde? Dan apa yang kamu yakini?"
+    },
+    {
+      "index": 104,
+      "label": "msg_31be435d5fb03acbf58d8c06d40e8bb8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0068}"
+    },
+    {
+      "index": 105,
+      "label": "msg_mainquest_purpose_1_0_10",
+      "flags": 0,
+      "text": "Lewati gerbang tiket untuk keluar dari\nstasiun kereta."
+    },
+    {
+      "index": 106,
+      "label": "msg_b7eaa3bf2365e7aed3fc158b7b710478",
+      "flags": 0,
+      "text": "{VAR:BDFF:006A}"
+    },
+    {
+      "index": 107,
+      "label": "msg_mainquest_purpose_1_1_10",
+      "flags": 0,
+      "text": "Kejar Pancham, Pokémon yang kabur\nmembawa tas perjalananmu."
+    },
+    {
+      "index": 108,
+      "label": "msg_mainquest_purpose_1_1_20",
+      "flags": 0,
+      "text": "Pilih Pokémon untuk membantumu!"
+    },
+    {
+      "index": 109,
+      "label": "msg_mainquest_purpose_1_1_30",
+      "flags": 4,
+      "text": "Perintahkan Pokémon-mu memakai jurusnya\npada Pancham untuk mengalahkannya!"
+    },
+    {
+      "index": 110,
+      "label": "msg_b6c6e2d24bcb12cdc3c4c8a99707d06f",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "msg_mainquest_purpose_1_2_10",
+      "flags": 0,
+      "text": "Pergi ke tempat aman yang\n{VAR:018B:0001} bilang dia tahu."
+    },
+    {
+      "index": 112,
+      "label": "msg_mainquest_purpose_1_2_12",
+      "flags": 0,
+      "text": "Masuk ke dalam Hotel Z."
+    },
+    {
+      "index": 113,
+      "label": "msg_mainquest_purpose_1_2_14",
+      "flags": 0,
+      "text": "Lakukan check-in Hotel Z di meja resepsionis."
+    },
+    {
+      "index": 114,
+      "label": "msg_mainquest_purpose_1_2_20",
+      "flags": 0,
+      "text": "Naik lift dan temukan kamar 202."
+    },
+    {
+      "index": 115,
+      "label": "msg_mainquest_purpose_1_2_30",
+      "flags": 0,
+      "text": "Berbaring di kasur dan akhirnya tidur\ndengan nyenyak."
+    },
+    {
+      "index": 116,
+      "label": "msg_mainquest_purpose_1_2_40",
+      "flags": 4,
+      "text": "Buka pintu untuk melihat keperluan {VAR:018B:0001}."
+    },
+    {
+      "index": 117,
+      "label": "msg_6a6dc08821b1aa62c09affceafb10df1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0075}"
+    },
+    {
+      "index": 118,
+      "label": "msg_mainquest_purpose_2_1_10",
+      "flags": 0,
+      "text": "Temui teman barumu di lobi."
+    },
+    {
+      "index": 119,
+      "label": "msg_mainquest_purpose_2_1_20",
+      "flags": 0,
+      "text": "Bertarung Pokémon dengan {VAR:018B:0001}\ndi depan hotel."
+    },
+    {
+      "index": 120,
+      "label": "msg_mainquest_purpose_2_1_30",
+      "flags": 0,
+      "text": "Kunjungi Pokémon Center di depan\nGare de Lumiose."
+    },
+    {
+      "index": 121,
+      "label": "msg_mainquest_purpose_2_1_40",
+      "flags": 0,
+      "text": "Pelajari semua hal tentang Pokémon Center."
+    },
+    {
+      "index": 122,
+      "label": "msg_mainquest_purpose_2_1_41",
+      "flags": 0,
+      "text": "Kunjungi Wild Zone untuk menangkap Pokémon."
+    },
+    {
+      "index": 123,
+      "label": "msg_mainquest_purpose_2_1_42",
+      "flags": 0,
+      "text": "Lempar Poké Ball untuk menangkap Fletchling!"
+    },
+    {
+      "index": 124,
+      "label": "msg_mainquest_purpose_2_1_43",
+      "flags": 4,
+      "text": "Pakai jurus Pokémon-mu untuk mengurangi\nHP Bunnelby, lalu lempar Poké Ball untuk\nmencoba menangkapnya."
+    },
+    {
+      "index": 125,
+      "label": "msg_96e051b9fec980ff9094135f016f8da8",
+      "flags": 0,
+      "text": "{VAR:BDFF:007D}"
+    },
+    {
+      "index": 126,
+      "label": "msg_mainquest_purpose_2_1_50",
+      "flags": 0,
+      "text": "Daftarkan minimal lima spesies Pokémon ke\nPokédex-mu, lalu pergi ke Pokémon Research\nLab untuk mengambil hadiahmu."
+    },
+    {
+      "index": 127,
+      "label": "msg_mainquest_purpose_2_1_60",
+      "flags": 0,
+      "text": "Laporkan pencapaianmu mengisi Pokédex\ndi Pokémon Research Lab."
+    },
+    {
+      "index": 128,
+      "label": "msg_mainquest_purpose_2_1_65",
+      "flags": 4,
+      "text": "Buka menu utama untuk mengecek permintaan\nriset dari Mable."
+    },
+    {
+      "index": 129,
+      "label": "msg_mainquest_purpose_2_1_70",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z untuk menemui {VAR:018B:0001}."
+    },
+    {
+      "index": 130,
+      "label": "msg_92518e83a7ffa12bba429bd98b3b519d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0082}"
+    },
+    {
+      "index": 131,
+      "label": "msg_mainquest_purpose_2_2_10",
+      "flags": 0,
+      "text": "Pelajari tentang Z-A Royale dari {VAR:018B:0001}."
+    },
+    {
+      "index": 132,
+      "label": "msg_mainquest_purpose_2_2_20",
+      "flags": 4,
+      "text": "Kumpulkan Ticket Points dengan melawan\nTrainer di Battle Zone.\n\n{VAR:FF00:0005}Butuh kemenangan: 3 Trainer lagi{VAR:FF00:0000}"
+    },
+    {
+      "index": 133,
+      "label": "msg_mainquest_purpose_2_2_21",
+      "flags": 4,
+      "text": "Kumpulkan Ticket Points dengan melawan\nTrainer di Battle Zone.\n\n{VAR:FF00:0005}Butuh kemenangan: 2 Trainer lagi{VAR:FF00:0000}"
+    },
+    {
+      "index": 134,
+      "label": "msg_mainquest_purpose_2_2_22",
+      "flags": 4,
+      "text": "Kumpulkan Ticket Points dengan melawan\nTrainer di Battle Zone.\n\n{VAR:FF00:0005}Butuh kemenangan: 1 Trainer lagi{VAR:FF00:0000}"
+    },
+    {
+      "index": 135,
+      "label": "msg_mainquest_purpose_2_2_30",
+      "flags": 0,
+      "text": "Temui {VAR:018B:0001} di Pokémon Center\nterdekat."
+    },
+    {
+      "index": 136,
+      "label": "msg_mainquest_purpose_2_2_40",
+      "flags": 0,
+      "text": "Temui Zach di area taksi untuk\npromotion match-mu."
+    },
+    {
+      "index": 137,
+      "label": "msg_e40f095964ecdb710938dbe584ef10ab",
+      "flags": 0,
+      "text": "{VAR:BDFF:0089}"
+    },
+    {
+      "index": 138,
+      "label": "msg_mainquest_purpose_3_1_10",
+      "flags": 0,
+      "text": "Turun ke lobi di lantai 1."
+    },
+    {
+      "index": 139,
+      "label": "msg_mainquest_purpose_3_1_12",
+      "flags": 0,
+      "text": "Pergi keluar."
+    },
+    {
+      "index": 140,
+      "label": "msg_mainquest_purpose_3_1_14",
+      "flags": 0,
+      "text": "Pelajari “jalan pintas rahasia” dari {VAR:018B:0001}."
+    },
+    {
+      "index": 141,
+      "label": "msg_mainquest_purpose_3_1_16",
+      "flags": 0,
+      "text": "Hancurkan Mega Crystal memakai salah satu\njurus Pokémon-mu."
+    },
+    {
+      "index": 142,
+      "label": "msg_mainquest_purpose_3_1_20",
+      "flags": 0,
+      "text": "Lewati rute rahasia di atas atap bersama\n{VAR:018B:0001}."
+    },
+    {
+      "index": 143,
+      "label": "msg_mainquest_purpose_3_1_22",
+      "flags": 0,
+      "text": "Lompat turun dengan berani ke arah {VAR:018B:0001}."
+    },
+    {
+      "index": 144,
+      "label": "msg_mainquest_purpose_3_1_24",
+      "flags": 0,
+      "text": "Temui {VAR:018B:0001} di truk Nouveau Café\ndekat Centrico Plaza."
+    },
+    {
+      "index": 145,
+      "label": "msg_mainquest_purpose_3_1_30",
+      "flags": 0,
+      "text": "Pergi ke kantor detektif Emma bersama\n{VAR:018B:0001}."
+    },
+    {
+      "index": 146,
+      "label": "msg_mainquest_purpose_3_1_40",
+      "flags": 0,
+      "text": "Selesaikan tiga side mission dengan\nmengikuti ikon di petamu sebagai panduan."
+    },
+    {
+      "index": 147,
+      "label": "msg_mainquest_purpose_3_1_50",
+      "flags": 0,
+      "text": "Laporkan ke Emma bahwa kamu sudah\nmenyelesaikan ketiga side mission itu."
+    },
+    {
+      "index": 148,
+      "label": "msg_mainquest_purpose_3_1_60",
+      "flags": 0,
+      "text": "Pelajari tentang Mega Evolution dari Emma."
+    },
+    {
+      "index": 149,
+      "label": "msg_4f6d1a202d679024b7e9d9c85ab88f8e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0095}"
+    },
+    {
+      "index": 150,
+      "label": "msg_mainquest_purpose_3_2_10",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu temui\nYvon untuk promotion match-mu."
+    },
+    {
+      "index": 151,
+      "label": "msg_b5a83ee88b246131e1a92bbb3893f308",
+      "flags": 0,
+      "text": "{VAR:BDFF:0097}"
+    },
+    {
+      "index": 152,
+      "label": "msg_mainquest_purpose_3_3_05",
+      "flags": 0,
+      "text": "Bertarung melawan Naveen di depan Hotel Z."
+    },
+    {
+      "index": 153,
+      "label": "msg_mainquest_purpose_3_3_10",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu temui\nXavi untuk promotion match-mu."
+    },
+    {
+      "index": 154,
+      "label": "msg_393b86b5adb09eee470f83f172e99a6d",
+      "flags": 0,
+      "text": "{VAR:BDFF:009A}"
+    },
+    {
+      "index": 155,
+      "label": "msg_mainquest_purpose_3_4_02",
+      "flags": 0,
+      "text": "Temui Lida untuk mengembalikan barangnya\nyang tertinggal di hotel."
+    },
+    {
+      "index": 156,
+      "label": "msg_mainquest_purpose_3_4_04",
+      "flags": 0,
+      "text": "Bertarung melawan Lida di lahan kosong\ntempatnya berlatih di gang belakang."
+    },
+    {
+      "index": 157,
+      "label": "msg_mainquest_purpose_3_4_10",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu temui\nRintaro untuk promotion match-mu."
+    },
+    {
+      "index": 158,
+      "label": "msg_becdea626b9feb5fb1fafcfb5b354e07",
+      "flags": 0,
+      "text": "{VAR:BDFF:009E}"
+    },
+    {
+      "index": 159,
+      "label": "msg_mainquest_purpose_3_5_10",
+      "flags": 0,
+      "text": "Kejar Zygarde! Jangan sampai kehilangan jejaknya!"
+    },
+    {
+      "index": 160,
+      "label": "msg_cc37fc6f45cb2da66432d36274b19aaa",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A0}"
+    },
+    {
+      "index": 161,
+      "label": "msg_mainquest_purpose_4_1_05",
+      "flags": 0,
+      "text": "Bicara dengan {VAR:018B:0001}, lalu pergi ke\nkantor Quasartico Inc."
+    },
+    {
+      "index": 162,
+      "label": "msg_mainquest_purpose_4_1_10",
+      "flags": 0,
+      "text": "Berikan Mega Stone untuk dipegang Absol,\nlalu bertarung melawan {VAR:018B:0001}!"
+    },
+    {
+      "index": 163,
+      "label": "msg_mainquest_purpose_4_1_20",
+      "flags": 0,
+      "text": "Pergi ke Quasartico Inc. untuk menemui Vinnie."
+    },
+    {
+      "index": 164,
+      "label": "msg_mainquest_purpose_4_1_30",
+      "flags": 0,
+      "text": "Pergi ke lapangan tanding untuk mendengar\npenjelasan Vinnie."
+    },
+    {
+      "index": 165,
+      "label": "msg_mainquest_purpose_4_1_35",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu temui\nVinnie untuk pertandingan promosimu."
+    },
+    {
+      "index": 166,
+      "label": "msg_mainquest_purpose_4_1_40",
+      "flags": 0,
+      "text": "Masuk ke gedung kantor Quasartico Inc.\nuntuk mendengar cerita lengkap dari Vinnie."
+    },
+    {
+      "index": 167,
+      "label": "msg_mainquest_purpose_4_1_50",
+      "flags": 0,
+      "text": "Keluar dari gedung Quasartico Inc. dulu."
+    },
+    {
+      "index": 168,
+      "label": "msg_mainquest_purpose_4_1_60",
+      "flags": 0,
+      "text": "Mampir ke Nouveau Café untuk beristirahat sejenak."
+    },
+    {
+      "index": 169,
+      "label": "msg_mainquest_purpose_4_1_70",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z untuk rapat strategi."
+    },
+    {
+      "index": 170,
+      "label": "msg_mainquest_purpose_4_1_80",
+      "flags": 0,
+      "text": "Tangani ketiga kasus Rogue Mega\nEvolution."
+    },
+    {
+      "index": 171,
+      "label": "msg_mainquest_purpose_4_1_90",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 172,
+      "label": "msg_99a7ac25bbd4fd88723692e43867d123",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AC}"
+    },
+    {
+      "index": 173,
+      "label": "msg_mainquest_purpose_4_2_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Slowbro yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 174,
+      "label": "msg_8074ac2d214f867a15b77f0db2d3bbf0",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AE}"
+    },
+    {
+      "index": 175,
+      "label": "msg_mainquest_purpose_4_3_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Camerupt yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 176,
+      "label": "msg_mainquest_purpose_4_3_20",
+      "flags": 0,
+      "text": "Bertarung melawan pekerja Racine Construction."
+    },
+    {
+      "index": 177,
+      "label": "msg_mainquest_purpose_4_3_30",
+      "flags": 0,
+      "text": "Pergi ke lokasi Camerupt yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 178,
+      "label": "msg_95530ba81c40f862f21e157f51efc506",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B2}"
+    },
+    {
+      "index": 179,
+      "label": "msg_mainquest_purpose_4_4_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Victreebel yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 180,
+      "label": "msg_6db76d67e083d554c4acb0884e5f58a1",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B4}"
+    },
+    {
+      "index": 181,
+      "label": "msg_mainquest_purpose_4_5_10",
+      "flags": 0,
+      "text": "Bertarung melawan Naveen untuk mendapat\ninfo yang kamu butuhkan soal Canari."
+    },
+    {
+      "index": 182,
+      "label": "msg_mainquest_purpose_4_5_20",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu bicara\ndengan Naveen untuk langkah selanjutnya."
+    },
+    {
+      "index": 183,
+      "label": "msg_mainquest_purpose_4_5_30",
+      "flags": 0,
+      "text": "Temui Naveen di lokasi diadakannya\nCanari Quiz Whiz Contest."
+    },
+    {
+      "index": 184,
+      "label": "msg_mainquest_purpose_4_5_40",
+      "flags": 4,
+      "text": "Ikuti Canari Quiz Whiz Contest!"
+    },
+    {
+      "index": 185,
+      "label": "msg_mainquest_purpose_4_5_50",
+      "flags": 0,
+      "text": "Pernyataan: Canari jago banget main game\npuzzle balok jatuh. Pergi ke area ✓ kalau\nbenar, atau area × kalau salah!"
+    },
+    {
+      "index": 186,
+      "label": "msg_mainquest_purpose_4_5_51",
+      "flags": 0,
+      "text": "Pernyataan: Macaron adalah makanan favorit\nCanari. Pergi ke area ✓ kalau benar, atau\narea × kalau salah!"
+    },
+    {
+      "index": 187,
+      "label": "msg_mainquest_purpose_4_5_52",
+      "flags": 0,
+      "text": "Pernyataan: Tipe favorit Canari adalah\ntipe Electric. Pergi ke area ✓ kalau benar,\natau area × kalau salah!"
+    },
+    {
+      "index": 188,
+      "label": "msg_mainquest_purpose_4_5_60",
+      "flags": 0,
+      "text": "Lanjut ke ronde kedua Canari Quiz\nWhiz Contest!"
+    },
+    {
+      "index": 189,
+      "label": "msg_mainquest_purpose_4_5_70",
+      "flags": 0,
+      "text": "Beli Lumiose Galette yang sangat spesial\ndi Café Gallant."
+    },
+    {
+      "index": 190,
+      "label": "msg_mainquest_purpose_4_5_80",
+      "flags": 0,
+      "text": "Kembali ke lokasi kontes untuk menjawab\npertanyaan kuis."
+    },
+    {
+      "index": 191,
+      "label": "msg_mainquest_purpose_4_5_90",
+      "flags": 0,
+      "text": "Menangkan pertarungan Pokémon demi meraih\nhak untuk menjawab pertanyaan kuis."
+    },
+    {
+      "index": 192,
+      "label": "msg_mainquest_purpose_4_5_100",
+      "flags": 0,
+      "text": "Pergi ke Racine Construction sesuai\npetunjuk yang kamu dapat dari Canari."
+    },
+    {
+      "index": 193,
+      "label": "msg_mainquest_purpose_4_5_120",
+      "flags": 4,
+      "text": "Periksa ruangan kecil di garasi markas\nRacine Construction."
+    },
+    {
+      "index": 194,
+      "label": "msg_mainquest_purpose_4_5_130",
+      "flags": 0,
+      "text": "Hadapi Canari dalam pertandingan\npromosimu."
+    },
+    {
+      "index": 195,
+      "label": "msg_c5af793048f3b26bf4e68de02287e8b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C3}"
+    },
+    {
+      "index": 196,
+      "label": "msg_mainquest_purpose_5_0_10",
+      "flags": 0,
+      "text": "Mulai rapat strategi Team MZ berikutnya."
+    },
+    {
+      "index": 197,
+      "label": "msg_mainquest_purpose_5_0_20",
+      "flags": 0,
+      "text": "Tangani ketiga kasus Rogue Mega\nEvolution."
+    },
+    {
+      "index": 198,
+      "label": "msg_mainquest_purpose_5_0_30",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 199,
+      "label": "msg_ae6a61c706813e1cc19437afdd0ac868",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C7}"
+    },
+    {
+      "index": 200,
+      "label": "msg_mainquest_purpose_5_1_30",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu temui\nIvor untuk pertandingan promosimu."
+    },
+    {
+      "index": 201,
+      "label": "msg_mainquest_purpose_5_1_40",
+      "flags": 0,
+      "text": "Ikuti Ivor ke Looker Bureau."
+    },
+    {
+      "index": 202,
+      "label": "msg_mainquest_purpose_5_1_50",
+      "flags": 0,
+      "text": "Pergi ke balai kota untuk mencari adik\nperempuan Ivor, Gwynn."
+    },
+    {
+      "index": 203,
+      "label": "msg_mainquest_purpose_5_1_60",
+      "flags": 0,
+      "text": "Tanyai orang-orang di sekitar balai kota\nuntuk mencari tahu ke mana Gwynn pergi."
+    },
+    {
+      "index": 204,
+      "label": "msg_mainquest_purpose_5_1_70",
+      "flags": 0,
+      "text": "Pergi ke Nouveau Café, siapa tahu kamu\nbisa menemui Gwynn di sana."
+    },
+    {
+      "index": 205,
+      "label": "msg_mainquest_purpose_5_1_80",
+      "flags": 0,
+      "text": "Bicara dengan Canari untuk mencari tahu\nke mana kira-kira Gwynn pergi."
+    },
+    {
+      "index": 206,
+      "label": "msg_mainquest_purpose_5_1_90",
+      "flags": 0,
+      "text": "Pergi ke halaman yang ada {VAR:FF00:0005}air mancur\nClawitzer{VAR:FF00:0000}-nya untuk mencari Gwynn."
+    },
+    {
+      "index": 207,
+      "label": "msg_mainquest_purpose_5_1_100",
+      "flags": 0,
+      "text": "Tembakkan jurus tipe Ice, {VAR:FF00:0005}Ice Beam{VAR:FF00:0000}, ke\narah air mancur Clawitzer."
+    },
+    {
+      "index": 208,
+      "label": "msg_mainquest_purpose_5_1_110",
+      "flags": 4,
+      "text": "Masuk ke saluran air lewat pintu di dekat\nair mancur Clawitzer."
+    },
+    {
+      "index": 209,
+      "label": "msg_mainquest_purpose_5_1_120",
+      "flags": 0,
+      "text": "Masuk lebih jauh ke dalam saluran air\nuntuk mencari Gwynn."
+    },
+    {
+      "index": 210,
+      "label": "msg_mainquest_purpose_5_1_130",
+      "flags": 4,
+      "text": "Periksa kunci yang menghalangi jalanmu\ndi dalam saluran air."
+    },
+    {
+      "index": 211,
+      "label": "msg_mainquest_purpose_5_1_140",
+      "flags": 0,
+      "text": "Kejar Pokémon Klefki yang membawa banyak\nkunci itu!"
+    },
+    {
+      "index": 212,
+      "label": "msg_mainquest_purpose_5_1_150",
+      "flags": 0,
+      "text": "Tangkap Klefki yang sepertinya memegang\nkunci yang kamu butuhkan."
+    },
+    {
+      "index": 213,
+      "label": "msg_mainquest_purpose_5_1_160",
+      "flags": 0,
+      "text": "Masuk lebih jauh ke dalam saluran air\nuntuk mencari Gwynn."
+    },
+    {
+      "index": 214,
+      "label": "msg_mainquest_purpose_5_1_170",
+      "flags": 0,
+      "text": "Ikuti Chandelure masuk lebih dalam ke\nsaluran air."
+    },
+    {
+      "index": 215,
+      "label": "msg_mainquest_purpose_5_1_180",
+      "flags": 4,
+      "text": "Periksa semua titik yang mencurigakan\nuntuk mencari jalan keluar dari jalan buntu."
+    },
+    {
+      "index": 216,
+      "label": "msg_mainquest_purpose_5_1_190",
+      "flags": 0,
+      "text": "Lewati dinding ilusi untuk masuk lebih\ndalam ke saluran air."
+    },
+    {
+      "index": 217,
+      "label": "msg_mainquest_purpose_5_1_200",
+      "flags": 0,
+      "text": "Ikuti Chandelure masuk lebih dalam ke\nsaluran air."
+    },
+    {
+      "index": 218,
+      "label": "msg_mainquest_purpose_5_1_210",
+      "flags": 0,
+      "text": "Bertarung melawan Gwynn di bagian terdalam\nsaluran air."
+    },
+    {
+      "index": 219,
+      "label": "msg_mainquest_purpose_5_1_220",
+      "flags": 0,
+      "text": "Hadapi Ivor dalam pertandingan promosimu."
+    },
+    {
+      "index": 220,
+      "label": "msg_34e0ff212ce7edfdc1933974e1e790ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DC}"
+    },
+    {
+      "index": 221,
+      "label": "msg_mainquest_purpose_5_2_02",
+      "flags": 0,
+      "text": "Temui {VAR:018B:0001} di atap bangunan di belakang\nHotel Z."
+    },
+    {
+      "index": 222,
+      "label": "msg_mainquest_purpose_5_2_04",
+      "flags": 4,
+      "text": "Gunakan Roto-Glide untuk menyeberangi\natap-atap bangunan."
+    },
+    {
+      "index": 223,
+      "label": "msg_mainquest_purpose_5_2_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Beedrill yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 224,
+      "label": "msg_5e8630fffb9cee763a28e0525d5cf8b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E0}"
+    },
+    {
+      "index": 225,
+      "label": "msg_mainquest_purpose_5_3_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Hawlucha yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 226,
+      "label": "msg_277348ee341e25dc56822e5b2fce422b",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E2}"
+    },
+    {
+      "index": 227,
+      "label": "msg_mainquest_purpose_5_4_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Banette yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 228,
+      "label": "msg_26e8388c7205586238373cb6c0537510",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E4}"
+    },
+    {
+      "index": 229,
+      "label": "msg_mainquest_purpose_6_1_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate."
+    },
+    {
+      "index": 230,
+      "label": "msg_mainquest_purpose_6_1_20",
+      "flags": 0,
+      "text": "Bertarung melawan Philippe dari Rust Syndicate."
+    },
+    {
+      "index": 231,
+      "label": "msg_mainquest_purpose_6_1_30",
+      "flags": 0,
+      "text": "Berbicara baik-baik dan tenang di markas\nRust Syndicate."
+    },
+    {
+      "index": 232,
+      "label": "msg_mainquest_purpose_6_1_40",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z dan ceritakan pada yang\nlain soal kejadian dengan Rust Syndicate."
+    },
+    {
+      "index": 233,
+      "label": "msg_mainquest_purpose_6_1_50",
+      "flags": 0,
+      "text": "Mulai rapat strategi Team MZ berikutnya."
+    },
+    {
+      "index": 234,
+      "label": "msg_mainquest_purpose_6_1_60",
+      "flags": 0,
+      "text": "Tangani ketiga kasus Rogue Mega\nEvolution."
+    },
+    {
+      "index": 235,
+      "label": "msg_mainquest_purpose_6_1_70",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 236,
+      "label": "msg_mainquest_purpose_6_1_80",
+      "flags": 0,
+      "text": "Urus para “pembuat onar” yang bersembunyi\ndi gedung tua yang mencurigakan."
+    },
+    {
+      "index": 237,
+      "label": "msg_mainquest_purpose_6_1_90",
+      "flags": 0,
+      "text": "Usir semua Pokémon dari gedung tua reot\nitu lalu lapor ke pemberi tugas."
+    },
+    {
+      "index": 238,
+      "label": "msg_mainquest_purpose_6_1_100",
+      "flags": 0,
+      "text": "Bereskan “unsur pengganggu” yang berkumpul\ndi sudut-sudut gelap kota."
+    },
+    {
+      "index": 239,
+      "label": "msg_mainquest_purpose_6_1_110",
+      "flags": 0,
+      "text": "Hancurkan semua Mega Crystal di bawah tanah,\nlalu lapor ke anggota Rust Syndicate."
+    },
+    {
+      "index": 240,
+      "label": "msg_mainquest_purpose_6_1_120",
+      "flags": 0,
+      "text": "Bereskan masalah dengan “orang luar” yang\ndiminta Rust Syndicate untuk kamu tangani."
+    },
+    {
+      "index": 241,
+      "label": "msg_mainquest_purpose_6_1_130",
+      "flags": 0,
+      "text": "Bertarung melawan para Trainer dari Lumiose\nSociety of Battle Connoisseurs."
+    },
+    {
+      "index": 242,
+      "label": "msg_mainquest_purpose_6_1_140",
+      "flags": 0,
+      "text": "Ikut Corbeau memeriksa keributan yang\nterjadi di depan bank."
+    },
+    {
+      "index": 243,
+      "label": "msg_mainquest_purpose_6_1_150",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 244,
+      "label": "msg_mainquest_purpose_6_1_160",
+      "flags": 0,
+      "text": "Temui Corbeau di markas Rust Syndicate."
+    },
+    {
+      "index": 245,
+      "label": "msg_1fcb8a8f7840dc2c3153aa368a69c253",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F5}"
+    },
+    {
+      "index": 246,
+      "label": "msg_mainquest_purpose_6_2_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Mawile yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 247,
+      "label": "msg_60d32e47b6104f3314d08969f0195e78",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F7}"
+    },
+    {
+      "index": 248,
+      "label": "msg_mainquest_purpose_6_3_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Barbaracle yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 249,
+      "label": "msg_475b738f7847d28c8949e5617db3e0bf",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F9}"
+    },
+    {
+      "index": 250,
+      "label": "msg_mainquest_purpose_6_4_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Ampharos yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 251,
+      "label": "msg_mainquest_purpose_6_4_20",
+      "flags": 0,
+      "text": "Bicara dengan Gwynn untuk tahu kenapa dia\nmengawasimu."
+    },
+    {
+      "index": 252,
+      "label": "msg_mainquest_purpose_6_4_30",
+      "flags": 0,
+      "text": "Pergi ke lokasi Ampharos yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 253,
+      "label": "msg_cdbd1c6241b009831d1620cda2c218aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FD}"
+    },
+    {
+      "index": 254,
+      "label": "msg_mainquest_purpose_6_5_10",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu temui\nCorbeau untuk pertandingan promosimu."
+    },
+    {
+      "index": 255,
+      "label": "msg_42a9c43bcf2ac311599edd20a0eaf708",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FF}"
+    },
+    {
+      "index": 256,
+      "label": "msg_mainquest_purpose_7_0_10",
+      "flags": 0,
+      "text": "Temui semuanya di lapangan tanding di\nVert Sector 4."
+    },
+    {
+      "index": 257,
+      "label": "msg_mainquest_purpose_7_0_20",
+      "flags": 0,
+      "text": "Bertarung melawan Lida."
+    },
+    {
+      "index": 258,
+      "label": "msg_mainquest_purpose_7_0_30",
+      "flags": 0,
+      "text": "Bertarung melawan Naveen."
+    },
+    {
+      "index": 259,
+      "label": "msg_a70d80c78c2cdffc4d6114ce30ba4dc9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0103}"
+    },
+    {
+      "index": 260,
+      "label": "msg_mainquest_purpose_7_1_10",
+      "flags": 0,
+      "text": "Kunjungi Boutique Couture yang super eksklusif."
+    },
+    {
+      "index": 261,
+      "label": "msg_mainquest_purpose_7_1_20",
+      "flags": 0,
+      "text": "Kalahkan sang desainer dalam pertarungan\nsaat Pokémon-mu sedang Mega Evolve."
+    },
+    {
+      "index": 262,
+      "label": "msg_mainquest_purpose_7_1_30",
+      "flags": 0,
+      "text": "Pergi ke Hotel Richissime, tempat pesta\nakan diadakan."
+    },
+    {
+      "index": 263,
+      "label": "msg_mainquest_purpose_7_1_40",
+      "flags": 0,
+      "text": "Bicara dengan Lebanne yang bertugas di\nresepsionis pesta di Hotel Richissime."
+    },
+    {
+      "index": 264,
+      "label": "msg_mainquest_purpose_7_1_50",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z untuk rapat strategi."
+    },
+    {
+      "index": 265,
+      "label": "msg_mainquest_purpose_7_1_60",
+      "flags": 0,
+      "text": "Mulai rapat strategi Team MZ berikutnya."
+    },
+    {
+      "index": 266,
+      "label": "msg_mainquest_purpose_7_1_70",
+      "flags": 0,
+      "text": "Tangani ketiga kasus Rogue Mega\nEvolution."
+    },
+    {
+      "index": 267,
+      "label": "msg_mainquest_purpose_7_1_80",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 268,
+      "label": "msg_5cec9b18a37b8c987d33bba42b1a2801",
+      "flags": 0,
+      "text": "{VAR:BDFF:010C}"
+    },
+    {
+      "index": 269,
+      "label": "msg_mainquest_purpose_7_2_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Froslass yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 270,
+      "label": "msg_105c4b8e791ecbec9c1895e8d6872e30",
+      "flags": 0,
+      "text": "{VAR:BDFF:010E}"
+    },
+    {
+      "index": 271,
+      "label": "msg_mainquest_purpose_7_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Altaria yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 272,
+      "label": "msg_28f6b240442a4d830f5ebd1eb3c7b8aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0110}"
+    },
+    {
+      "index": 273,
+      "label": "msg_mainquest_purpose_7_4_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Venusaur yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 274,
+      "label": "msg_cc727d21c13c3d9ea2dfdc4a9898d474",
+      "flags": 0,
+      "text": "{VAR:BDFF:0112}"
+    },
+    {
+      "index": 275,
+      "label": "msg_mainquest_purpose_7_5_10",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu ikuti\nturnamen Jacinthe."
+    },
+    {
+      "index": 276,
+      "label": "msg_mainquest_purpose_7_5_20",
+      "flags": 0,
+      "text": "Bertarung melawan Canari di ronde pertama\nturnamen."
+    },
+    {
+      "index": 277,
+      "label": "msg_mainquest_purpose_7_5_30",
+      "flags": 0,
+      "text": "Bertarung melawan Ivor di ronde kedua\nturnamen."
+    },
+    {
+      "index": 278,
+      "label": "msg_mainquest_purpose_7_5_40",
+      "flags": 0,
+      "text": "Bertarung melawan Corbeau di semifinal\nturnamen."
+    },
+    {
+      "index": 279,
+      "label": "msg_mainquest_purpose_7_5_50",
+      "flags": 0,
+      "text": "Hadapi Jacinthe dalam pertandingan promosi\nsebagai babak final turnamennya."
+    },
+    {
+      "index": 280,
+      "label": "msg_mainquest_purpose_7_5_60",
+      "flags": 0,
+      "text": "Bertarung melawan Zygarde, lawan tak terduga\nyang mengacaukan turnamen!"
+    },
+    {
+      "index": 281,
+      "label": "msg_mainquest_purpose_7_5_70",
+      "flags": 0,
+      "text": "Hadapi Jacinthe dalam pertandingan promosi\nsebagai babak final turnamennya."
+    },
+    {
+      "index": 282,
+      "label": "msg_39989de38dd09b2f5c18b3df0f2ecf2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:011A}"
+    },
+    {
+      "index": 283,
+      "label": "msg_mainquest_purpose_8_1_10",
+      "flags": 0,
+      "text": "Pergi ke Quasartico Inc. untuk menemui Vinnie."
+    },
+    {
+      "index": 284,
+      "label": "msg_mainquest_purpose_8_1_20",
+      "flags": 0,
+      "text": "Bicara dengan Presiden Jett di kantor\nQuasartico Inc."
+    },
+    {
+      "index": 285,
+      "label": "msg_mainquest_purpose_8_1_30",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 286,
+      "label": "msg_mainquest_purpose_8_1_40",
+      "flags": 0,
+      "text": "Mulai rapat strategi Team MZ berikutnya."
+    },
+    {
+      "index": 287,
+      "label": "msg_mainquest_purpose_8_1_50",
+      "flags": 0,
+      "text": "Tangani ketiga kasus Rogue Mega\nEvolution."
+    },
+    {
+      "index": 288,
+      "label": "msg_mainquest_purpose_8_1_60",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 289,
+      "label": "msg_c58d18f0187a820889c9f219f552aea3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0121}"
+    },
+    {
+      "index": 290,
+      "label": "msg_mainquest_purpose_8_2_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Dragonite yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 291,
+      "label": "msg_afeafb4fb8047cfc70d4a8a10369e14b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0123}"
+    },
+    {
+      "index": 292,
+      "label": "msg_mainquest_purpose_8_3_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Tyranitar yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 293,
+      "label": "msg_20cff823dbe25d13f3ff43e0c4522589",
+      "flags": 0,
+      "text": "{VAR:BDFF:0125}"
+    },
+    {
+      "index": 294,
+      "label": "msg_mainquest_purpose_8_4_10",
+      "flags": 0,
+      "text": "Pergi ke lokasi Starmie yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 295,
+      "label": "msg_mainquest_purpose_8_4_20",
+      "flags": 0,
+      "text": "Pergi ke lokasi Starmie yang terancam\nmengalami Rogue Mega Evolution."
+    },
+    {
+      "index": 296,
+      "label": "msg_47730459a1590cdef39a1fcc7462ffe2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0128}"
+    },
+    {
+      "index": 297,
+      "label": "msg_mainquest_purpose_8_5_10",
+      "flags": 0,
+      "text": "Diskusikan soal lawan misteriusmu,\nGrisham, dengan Emma."
+    },
+    {
+      "index": 298,
+      "label": "msg_mainquest_purpose_8_5_15",
+      "flags": 0,
+      "text": "Lawan Emma untuk mendapatkan info\nyang kamu butuhkan soal Grisham."
+    },
+    {
+      "index": 299,
+      "label": "msg_mainquest_purpose_8_5_20",
+      "flags": 0,
+      "text": "Pergi ke Lab Riset Pokémon untuk\nbertanya pada Mable soal Grisham."
+    },
+    {
+      "index": 300,
+      "label": "msg_mainquest_purpose_8_5_30",
+      "flags": 4,
+      "text": "Pesan pertandingan promosi di truk\nNouveau Café."
+    },
+    {
+      "index": 301,
+      "label": "msg_mainquest_purpose_8_5_40",
+      "flags": 0,
+      "text": "Temui Grisham di lokasi yang sudah\ndikirimkan padamu."
+    },
+    {
+      "index": 302,
+      "label": "msg_mainquest_purpose_8_5_50",
+      "flags": 0,
+      "text": "Lawan Griselle."
+    },
+    {
+      "index": 303,
+      "label": "msg_mainquest_purpose_8_5_60",
+      "flags": 4,
+      "text": "Masuki kafe terbengkalai itu."
+    },
+    {
+      "index": 304,
+      "label": "msg_mainquest_purpose_8_5_70",
+      "flags": 0,
+      "text": "Lewati jalan rahasia untuk masuk ke\nLysandre Labs."
+    },
+    {
+      "index": 305,
+      "label": "msg_mainquest_purpose_8_5_80",
+      "flags": 0,
+      "text": "Geledah Lysandre Labs untuk mencari\nElevator Key yang kamu butuhkan."
+    },
+    {
+      "index": 306,
+      "label": "msg_mainquest_purpose_8_5_90",
+      "flags": 4,
+      "text": "Gunakan lift untuk menuju B3F Lysandre Labs."
+    },
+    {
+      "index": 307,
+      "label": "msg_mainquest_purpose_8_5_100",
+      "flags": 0,
+      "text": "Pergi ke lab riset di B3F Lysandre Labs."
+    },
+    {
+      "index": 308,
+      "label": "msg_mainquest_purpose_8_5_200",
+      "flags": 0,
+      "text": "Bicara lagi dengan Grisham di Lysandre Café."
+    },
+    {
+      "index": 309,
+      "label": "msg_mainquest_purpose_8_5_210",
+      "flags": 0,
+      "text": "Dengarkan ucapan AZ, lalu tentukan\nlangkahmu selanjutnya."
+    },
+    {
+      "index": 310,
+      "label": "msg_mainquest_purpose_8_5_220",
+      "flags": 0,
+      "text": "Dapatkan Challenger’s Ticket, lalu temui\nGrisham untuk pertandingan promosimu."
+    },
+    {
+      "index": 311,
+      "label": "msg_4cf9e09c219a98ade7a55b12819a6aab",
+      "flags": 0,
+      "text": "{VAR:BDFF:0137}"
+    },
+    {
+      "index": 312,
+      "label": "msg_mainquest_purpose_9_1_02",
+      "flags": 0,
+      "text": "Keluarlah dan lihat apa yang sebenarnya\nsedang terjadi!"
+    },
+    {
+      "index": 313,
+      "label": "msg_mainquest_purpose_9_1_04",
+      "flags": 0,
+      "text": "Temui yang lain di depan Prism Tower."
+    },
+    {
+      "index": 314,
+      "label": "msg_mainquest_purpose_9_1_10",
+      "flags": 0,
+      "text": "Jalani pertarungan terakhir melawan {VAR:018B:0001}."
+    },
+    {
+      "index": 315,
+      "label": "msg_mainquest_purpose_9_1_20",
+      "flags": 0,
+      "text": "Bicara dengan Vinnie tentang misi besar terakhir Team MZ."
+    },
+    {
+      "index": 316,
+      "label": "msg_mainquest_purpose_9_1_25",
+      "flags": 0,
+      "text": "Turun dari atap gedung dan cek\nsituasi di bawah sana."
+    },
+    {
+      "index": 317,
+      "label": "msg_0a50f97bedfe923209c77289f86db569",
+      "flags": 0,
+      "text": "{VAR:BDFF:013D}"
+    },
+    {
+      "index": 318,
+      "label": "msg_mainquest_purpose_9_2_10",
+      "flags": 0,
+      "text": "Menuju ke titik pertemuanmu dengan\nIvor dan Gwynn."
+    },
+    {
+      "index": 319,
+      "label": "msg_mainquest_purpose_9_2_20",
+      "flags": 0,
+      "text": "Terus melaju bersama Ivor."
+    },
+    {
+      "index": 320,
+      "label": "msg_mainquest_purpose_9_2_30",
+      "flags": 0,
+      "text": "Menuju ke titik pertemuanmu dengan\nCanari dan krunya."
+    },
+    {
+      "index": 321,
+      "label": "msg_mainquest_purpose_9_2_40",
+      "flags": 4,
+      "text": "Lewati labirin perancah agar bisa\nterus melaju."
+    },
+    {
+      "index": 322,
+      "label": "msg_mainquest_purpose_9_2_50",
+      "flags": 0,
+      "text": "Menuju ke titik pertemuanmu dengan\nJacinthe dan Lebanne."
+    },
+    {
+      "index": 323,
+      "label": "msg_mainquest_purpose_9_2_60",
+      "flags": 0,
+      "text": "Menuju ke titik pertemuanmu dengan\nCorbeau dan krunya."
+    },
+    {
+      "index": 324,
+      "label": "msg_mainquest_purpose_9_2_70",
+      "flags": 0,
+      "text": "Terus melaju untuk menemui Corbeau\ndan krunya."
+    },
+    {
+      "index": 325,
+      "label": "msg_mainquest_purpose_9_2_75",
+      "flags": 0,
+      "text": "Panjat tangga manusia untuk mencapai\natap gedung."
+    },
+    {
+      "index": 326,
+      "label": "msg_mainquest_purpose_9_2_80",
+      "flags": 0,
+      "text": "Lintasi atap-atap gedung untuk mencapai\ntujuan akhirmu."
+    },
+    {
+      "index": 327,
+      "label": "msg_mainquest_purpose_9_2_90",
+      "flags": 0,
+      "text": "Menuju ke tujuan akhirmu bersama\nZygarde."
+    },
+    {
+      "index": 328,
+      "label": "msg_2e1c607a50a786bee4e01e249efea27d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0148}"
+    },
+    {
+      "index": 329,
+      "label": "msg_mainquest_purpose_10_1_10",
+      "flags": 0,
+      "text": "Turun ke lobi di lantai 1."
+    },
+    {
+      "index": 330,
+      "label": "msg_mainquest_purpose_10_1_20",
+      "flags": 0,
+      "text": "Dengarkan apa yang ingin {VAR:018B:0001} katakan."
+    },
+    {
+      "index": 331,
+      "label": "msg_mainquest_purpose_10_1_30",
+      "flags": 0,
+      "text": "Temui dan bicara dengan Vinnie serta yang\nlain di Centrico Plaza."
+    },
+    {
+      "index": 332,
+      "label": "msg_98085caea4c4b0759d1085cdbb021d9a",
+      "flags": 0,
+      "text": "{VAR:BDFF:014C}"
+    },
+    {
+      "index": 333,
+      "label": "msg_mainquest_purpose_10_2_10",
+      "flags": 0,
+      "text": "Coba ikuti Infinite Z-A Royale."
+    },
+    {
+      "index": 334,
+      "label": "msg_mainquest_purpose_10_2_20",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z untuk mendengar apa\nyang Lida butuhkan darimu."
+    },
+    {
+      "index": 335,
+      "label": "msg_mainquest_purpose_10_2_30",
+      "flags": 0,
+      "text": "Teruslah bertarung di Infinite Z-A Royale!"
+    },
+    {
+      "index": 336,
+      "label": "msg_mainquest_purpose_10_2_40",
+      "flags": 0,
+      "text": "Pergi ke kantor Quasartico Inc."
+    },
+    {
+      "index": 337,
+      "label": "msg_mainquest_purpose_10_2_50",
+      "flags": 0,
+      "text": "Teruslah bertarung di Infinite Z-A Royale!"
+    },
+    {
+      "index": 338,
+      "label": "msg_aec85c45efd0fb9ac2c0b1a633e77234",
+      "flags": 0,
+      "text": "{VAR:BDFF:0152}"
+    },
+    {
+      "index": 339,
+      "label": "msg_mainquest_purpose_10_3_10",
+      "flags": 0,
+      "text": "Bicara dengan Mable untuk mencari tahu\nlebih jauh soal “sang pemberi.”"
+    },
+    {
+      "index": 340,
+      "label": "msg_mainquest_purpose_10_3_20",
+      "flags": 0,
+      "text": "Selesaikan tugas riset Mable soal Pokémon\nalpha yang janggal itu, lalu cari tahu\nhasil analisisnya."
+    },
+    {
+      "index": 341,
+      "label": "msg_mainquest_purpose_10_3_30",
+      "flags": 0,
+      "text": "Cari Xerneas di Wild Zone 11."
+    },
+    {
+      "index": 342,
+      "label": "msg_mainquest_purpose_10_3_40",
+      "flags": 0,
+      "text": "Tangkap Xerneas!"
+    },
+    {
+      "index": 343,
+      "label": "msg_50b69de3aeea6ff6b16b4dfb4cb576b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0157}"
+    },
+    {
+      "index": 344,
+      "label": "msg_mainquest_purpose_10_4_10",
+      "flags": 0,
+      "text": "Bicara dengan Grisham untuk mencari tahu\nlebih jauh soal “sang pengambil.”"
+    },
+    {
+      "index": 345,
+      "label": "msg_mainquest_purpose_10_4_20",
+      "flags": 0,
+      "text": "Temui Grisham di kantor\nQuasartico Inc."
+    },
+    {
+      "index": 346,
+      "label": "msg_mainquest_purpose_10_4_30",
+      "flags": 0,
+      "text": "Kalahkan semua Pokémon Rogue Mega-Evolved\ndi Simulator Rogue Mega Evolution 3000\nkesayangan semua orang."
+    },
+    {
+      "index": 347,
+      "label": "msg_mainquest_purpose_10_4_40",
+      "flags": 0,
+      "text": "Cari Yveltal di atap Galerie de la Lune\ndi Rouge District."
+    },
+    {
+      "index": 348,
+      "label": "msg_mainquest_purpose_10_4_50",
+      "flags": 0,
+      "text": "Tangkap Yveltal!"
+    },
+    {
+      "index": 349,
+      "label": "msg_bb517a7697b85364bc567fbb38bdb9ac",
+      "flags": 0,
+      "text": "{VAR:BDFF:015D}"
+    },
+    {
+      "index": 350,
+      "label": "msg_mainquest_purpose_10_5_10",
+      "flags": 0,
+      "text": "Lawan L."
+    },
+    {
+      "index": 351,
+      "label": "msg_mainquest_purpose_10_5_20",
+      "flags": 0,
+      "text": "Lawan Zygarde di bawah Prism Tower."
+    },
+    {
+      "index": 352,
+      "label": "msg_1985d18c7f7315f6c09c3f80cf5507dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0160}"
+    },
+    {
+      "index": 353,
+      "label": "msg_mainquest_purpose_10_99_10",
+      "flags": 0,
+      "text": "Teruslah bertarung di Infinite Z-A Royale!"
+    }
+  ]
+}

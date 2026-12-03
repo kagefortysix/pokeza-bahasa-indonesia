@@ -1,0 +1,187 @@
+{
+  "category": "script",
+  "stem": "sub_002",
+  "rel_dat_path": "ik_message/dat/English/script/sub_002.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "Ev_sub_002_001_10",
+      "flags": 0,
+      "text": "Jadi kamu detektif, ya?{VAR:0114:0126}"
+    },
+    {
+      "index": 1,
+      "label": "Ev_sub_002_001_10_select_01",
+      "flags": 0,
+      "text": "Betul sekali, Pak"
+    },
+    {
+      "index": 2,
+      "label": "Ev_sub_002_001_10_select_02",
+      "flags": 4,
+      "text": "Aku cuma menggantikan"
+    },
+    {
+      "index": 3,
+      "label": "Ev_sub_002_001_20",
+      "flags": 0,
+      "text": "Yah, kalau Emma sudah percaya padamu soal\npermintaanku, aku juga percaya saja.{VAR:0114:0126}"
+    },
+    {
+      "index": 4,
+      "label": "Ev_sub_002_001_30",
+      "flags": 0,
+      "text": "Soalnya kita lagi gawat nih!!!{VAR:BE01}\nAda ancaman berkeliaran di Lumiose!{VAR:0114:0126}"
+    },
+    {
+      "index": 5,
+      "label": "Ev_sub_002_001_40",
+      "flags": 4,
+      "text": "Dan ancaman itu tak lain adalah...{VAR:0114:0126}"
+    },
+    {
+      "index": 6,
+      "label": "Ev_sub_002_001_50",
+      "flags": 4,
+      "text": "SEEKOR... RAKSASA...{VAR:0114:0126}"
+    },
+    {
+      "index": 7,
+      "label": "Ev_sub_002_001_60",
+      "flags": 0,
+      "text": "BUNNELBY!!!{VAR:0114:0126}"
+    },
+    {
+      "index": 8,
+      "label": "Ev_sub_002_001_70",
+      "flags": 4,
+      "text": "Ukurannya gede banget—dua kali lebih besar\ndari Bunnelby-ku. Matanya bersinar jahat!{VAR:0114:0126}"
+    },
+    {
+      "index": 9,
+      "label": "Ev_sub_002_001_80",
+      "flags": 0,
+      "text": "Pas makhluk itu menatapku, aku langsung\nkabur sebelum sempat mikir apa-apa.{VAR:BE01}\nAku sudah lihat macam-macam... tapi belum\npernah ketakutan setengah mati begitu!{VAR:0114:0126}"
+    },
+    {
+      "index": 10,
+      "label": "Ev_sub_002_001_90",
+      "flags": 4,
+      "text": "Dan parahnya lagi? Lokasi aku melihatnya!{VAR:BE01}\nItu di gang biasa—bukan di dalam\nWild Zone mana pun!!!{VAR:0114:0126}"
+    },
+    {
+      "index": 11,
+      "label": "Ev_sub_002_001_100",
+      "flags": 0,
+      "text": "Kita tak boleh biarkan Bunnelby itu liar!\nAku akan balik mengintai di lokasi tadi!{VAR:BE01}\nPastikan kamu {VAR:FF00:0006}nyalakan panduan{VAR:FF00:0000} permintaanku\nsupaya kamu bisa ketemu tempatnya juga!{VAR:0114:0126}"
+    },
+    {
+      "index": 12,
+      "label": "msg_73322d97dc0fd8ebaed9f26a3d010b37",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "Ev_sub_002_002_10",
+      "flags": 0,
+      "text": "Bunnelby raksasa itu ada di sekitar\nsini...{VAR:BE01}\nHaha... Berada di sini saja sudah bikin\nkakiku lemas gemetaran.{VAR:0114:0126}"
+    },
+    {
+      "index": 14,
+      "label": "Ev_sub_002_002_20",
+      "flags": 0,
+      "text": "Bunuuu?!"
+    },
+    {
+      "index": 15,
+      "label": "Ev_sub_002_002_25",
+      "flags": 0,
+      "text": "Ada apa, Sob?! Jangan-jangan...\ndia sudah di sini?!{VAR:0114:0126}"
+    },
+    {
+      "index": 16,
+      "label": "Ev_sub_002_002_30",
+      "flags": 0,
+      "text": "BUNNAAAAAA!!!"
+    },
+    {
+      "index": 17,
+      "label": "Ev_sub_002_002_40",
+      "flags": 4,
+      "text": "Dia RAKSASA!{VAR:0114:0126}"
+    },
+    {
+      "index": 18,
+      "label": "Ev_sub_002_002_41",
+      "flags": 4,
+      "text": "Dan MENYERAMKAN!{VAR:0114:0126}"
+    },
+    {
+      "index": 19,
+      "label": "Ev_sub_002_002_42",
+      "flags": 4,
+      "text": "Dan KEREN BANGET!!!{VAR:0114:0126}"
+    },
+    {
+      "index": 20,
+      "label": "Ev_sub_002_002_50",
+      "flags": 0,
+      "text": "Ini dia Bunnelby-nya! Tak salah lagi!{VAR:0114:0126}"
+    },
+    {
+      "index": 21,
+      "label": "Ev_sub_002_002_60",
+      "flags": 0,
+      "text": "BUNAAARRRGH!!!"
+    },
+    {
+      "index": 22,
+      "label": "msg_32020b7ed91b0a8035321c62055bc218",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "Ev_sub_002_003_10",
+      "flags": 4,
+      "text": "Hebat banget kamu berani melawan Bunnelby\nraksasa tadi!{VAR:0114:0126}"
+    },
+    {
+      "index": 24,
+      "label": "Ev_sub_002_003_20",
+      "flags": 0,
+      "text": "Melihat aksimu tadi mengingatkanku pada\nsesuatu, sih...{VAR:0114:0126}"
+    },
+    {
+      "index": 25,
+      "label": "Ev_sub_002_003_30",
+      "flags": 4,
+      "text": "Dulu sekali, di suatu region yang aku lupa\nnamanya, orang-orang takut sama Pokémon{VAR:BE00}\nraksasa buas bermata menyala begini...{VAR:BE01}\nKudengar Pokémon itu disebut {VAR:FF00:0006}alpha{VAR:FF00:0000}.{VAR:0114:0126}"
+    },
+    {
+      "index": 26,
+      "label": "Ev_sub_002_003_40",
+      "flags": 4,
+      "text": "Heran juga bagaimana Pokémon seperti itu\nbisa muncul di Lumiose zaman sekarang.{VAR:BE01}\nAku tak bisa menebak sama sekali...{VAR:0114:0126}"
+    },
+    {
+      "index": 27,
+      "label": "Ev_sub_002_003_50",
+      "flags": 0,
+      "text": "Gimana menurutmu, Sob? Firasat buruk ya?{VAR:0114:0126}"
+    },
+    {
+      "index": 28,
+      "label": "Ev_sub_002_003_60",
+      "flags": 0,
+      "text": "Bununuuu..."
+    },
+    {
+      "index": 29,
+      "label": "Ev_sub_002_003_70",
+      "flags": 0,
+      "text": "Yah, pokoknya kamu benar-benar andal.\nEmma memang jago memilih asisten!{VAR:BE01}\nDengan orang sepertimu yang menjaga Lumiose,\nkita bakal aman walau alpha lain muncul, ya?{VAR:0114:0126}"
+    }
+  ]
+}

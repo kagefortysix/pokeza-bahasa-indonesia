@@ -1,0 +1,145 @@
+{
+  "category": "common",
+  "stem": "pokelist",
+  "rel_dat_path": "ik_message/dat/English/common/pokelist.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_ui_pokelist_01",
+      "flags": 0,
+      "text": "Mau ditukar dengan Pokémon yang mana?"
+    },
+    {
+      "index": 1,
+      "label": "msg_ui_pokelist_08",
+      "flags": 0,
+      "text": "Mau ditukar dengan Item Dipegang yang mana?"
+    },
+    {
+      "index": 2,
+      "label": "msg_ui_pokelist_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu menerima {VAR:010A:0001}\ndari {VAR:0102:0000}.{VAR:BE01}"
+    },
+    {
+      "index": 3,
+      "label": "msg_ui_pokelist_04",
+      "flags": 0,
+      "text": "{VAR:0102:0000} sedang tidak memegang apa pun.{VAR:BE01}"
+    },
+    {
+      "index": 4,
+      "label": "msg_ui_pokelist_05",
+      "flags": 0,
+      "text": "Kamu tidak bisa menerima item ini karena\nTas kamu penuh.{VAR:BE01}"
+    },
+    {
+      "index": 5,
+      "label": "msg_ui_pokelist_13",
+      "flags": 0,
+      "text": "Mau bertarung dengan Pokémon yang mana?"
+    },
+    {
+      "index": 6,
+      "label": "msg_ui_pokelist_lv",
+      "flags": 0,
+      "text": "Lv. {VAR:0202:0000}"
+    },
+    {
+      "index": 7,
+      "label": "msg_ui_pokelist_pokename",
+      "flags": 0,
+      "text": "{VAR:0102:0000}"
+    },
+    {
+      "index": 8,
+      "label": "msg_ui_pokelist_hp_00",
+      "flags": 0,
+      "text": "HP"
+    },
+    {
+      "index": 9,
+      "label": "msg_ui_pokelist_hp_01",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 10,
+      "label": "msg_ui_pokelist_hp_02",
+      "flags": 0,
+      "text": "{VAR:0203:0000,0000}"
+    },
+    {
+      "index": 11,
+      "label": "msg_ui_pokelist_hp_03",
+      "flags": 0,
+      "text": "{VAR:0203:0000,0000}"
+    },
+    {
+      "index": 12,
+      "label": "msg_ui_pokelist_hp",
+      "flags": 0,
+      "text": "{VAR:0202:0000}/{VAR:0202:0001}"
+    },
+    {
+      "index": 13,
+      "label": "msg_ui_pokelist_Choice_00",
+      "flags": 0,
+      "text": "Lihat ringkasan"
+    },
+    {
+      "index": 14,
+      "label": "msg_ui_pokelist_Choice_01",
+      "flags": 0,
+      "text": "Pulihkan HP"
+    },
+    {
+      "index": 15,
+      "label": "msg_ui_pokelist_Choice_03",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 16,
+      "label": "msg_ui_pokelist_Choice_04",
+      "flags": 0,
+      "text": "Ubah posisi"
+    },
+    {
+      "index": 17,
+      "label": "msg_ui_pokelist_Choice_05",
+      "flags": 0,
+      "text": "Ganti item dipegang"
+    },
+    {
+      "index": 18,
+      "label": "msg_ui_pokelist_Choice_06",
+      "flags": 0,
+      "text": "Simpan item dipegang"
+    },
+    {
+      "index": 19,
+      "label": "msg_ui_pokelist_Choice_07",
+      "flags": 0,
+      "text": "Berikan item untuk dipegang"
+    },
+    {
+      "index": 20,
+      "label": "msg_ui_pokelist_item",
+      "flags": 0,
+      "text": "{VAR:0109:0000}"
+    },
+    {
+      "index": 21,
+      "label": "msg_ui_pokelist_help_04",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 22,
+      "label": "msg_ui_pokelist_help_06",
+      "flags": 0,
+      "text": "Pilih"
+    }
+  ]
+}

@@ -1,0 +1,517 @@
+{
+  "category": "sk",
+  "stem": "sub_172",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_172.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_172_001_talk_01",
+      "flags": 4,
+      "text": "Hidup tanpa rival sejati itu nggak ada\nartinya!{VAR:0114:01CA}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_172_001_select_01",
+      "flags": 0,
+      "text": "Bener banget tuh!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_172_001_select_02",
+      "flags": 0,
+      "text": "Kamu nggak apa-apa, kan?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_172_001_talk_02",
+      "flags": 4,
+      "text": "Tuh kan, aku tahu kamu pasti ngerti!{VAR:0114:01CA}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_172_001_talk_03",
+      "flags": 4,
+      "text": "Ya nggak lah!{VAR:0114:01CA}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_172_001_talk_04",
+      "flags": 0,
+      "text": "Makanya aku butuh kamu jadi rivalku!{VAR:0114:01CA}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_172_001_talk_05",
+      "flags": 4,
+      "text": "Aku tahu, aku tahu—ini permintaan aneh dari\norang asing. Tapi dengerin dulu ceritaku!{VAR:0114:01CA}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_172_001_talk_06",
+      "flags": 0,
+      "text": "Kita lahir di hari yang sama. Waktu kecil,\nkita pilih rawat Pokémon sama: Charcadet.{VAR:0114:01CA}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_172_001_talk_07",
+      "flags": 0,
+      "text": "Tapi tergantung item yang dipakai Trainer,\nPokémon ini bisa berevolusi jadi dua spesies!{VAR:0114:01CA}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_172_001_talk_08",
+      "flags": 4,
+      "text": "Kita tak bisa membiarkan Charcadet kita\nterus menjadi Charcadet selamanya...{VAR:BE01}\nTidak, rival takdir seperti kita tak bisa\nberjalan di jalur yang sama selamanya.{VAR:0114:01CA}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_172_001_talk_09",
+      "flags": 0,
+      "text": "Jadi kita berpisah, satu memilih evolusi\nke Armarouge—yang lain ke Ceruledge!{VAR:0114:01CA}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_172_001_talk_10",
+      "flags": 0,
+      "text": "Begitulah... sampai takdir memanggil, dan\njalan kita bersimpangan kembali.{VAR:0114:01CA}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_172_001_talk_11",
+      "flags": 4,
+      "text": "Di hari penuh takdir itu, kita adu Ceruledge\nmelawan Armarouge—pertarungan untuk{VAR:BE00}\nmenentukan siapa Trainer terhebat!{VAR:0114:01CA}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_172_001_talk_12",
+      "flags": 0,
+      "text": "...Bukankah itu cerita yang keren banget?\nAku selalu pengin hidup begitu, tapi aku nggak{VAR:BE00}\npunya rival sekelahiran—teman saja nggak.{VAR:BE01}\nMakanya aku butuh kamu jadi rivalku. Tolong!{VAR:0114:01CA}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_172_001_talk_13",
+      "flags": 4,
+      "text": "Aku sudah siapin Auspicious Armor dan\nMalicious Armor buat evolusiin Charcadet!{VAR:0114:01CA}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_172_001_talk_14",
+      "flags": 4,
+      "text": "Aku kasih mana pun yang kamu mau, jadi tolong\nevolusikan Charcadet dan wujudkan{VAR:BE00}\npertarungan takdir impianku!{VAR:0114:01CA}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_172_001_talk_15",
+      "flags": 0,
+      "text": "Kabari saja kalau kamu sudah mutusin\narmor mana yang kamu mau!{VAR:0114:01CA}"
+    },
+    {
+      "index": 17,
+      "label": "msg_257c9f653b772816b504c3fdd68dd120",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_172_010_talk_01",
+      "flags": 0,
+      "text": "Sudah mutusin, kan? Kamu sudah pilih\narmor-nya?!{VAR:0114:01CA}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_172_010_select_01",
+      "flags": 4,
+      "text": "Aku pilih Auspicious Armor"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_172_010_select_02",
+      "flags": 4,
+      "text": "Aku pilih Malicious Armor"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_172_010_select_03",
+      "flags": 4,
+      "text": "Aku masih belum yakin..."
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_172_010_talk_02",
+      "flags": 0,
+      "text": "Pikirkan saja selama yang kamu mau!\nPertarungan impianku layak ditunggu kok!{VAR:0114:01CA}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_172_010_talk_03",
+      "flags": 0,
+      "text": "Auspicious Armor... Jadi kamu mau evolusiin\nCharcadet milikmu jadi Armarouge!{VAR:0114:01CA}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_172_010_talk_04",
+      "flags": 0,
+      "text": "Kalau gitu aku pakai Malicious Armor buat\nevolusiin Charcadet-ku jadi Ceruledge!{VAR:0114:01CA}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_172_010_talk_06",
+      "flags": 0,
+      "text": "Ayo, Charcadet! Harinya sudah tiba bagimu\nuntuk menggenggam kekuatan api biru kelam!{VAR:0114:01CA}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_172_010_talk_05",
+      "flags": 0,
+      "text": "Sekarang kita bertarung sampai tuntas—kamu\ncuma bawa Armarouge, aku cuma Ceruledge!{VAR:0114:01CA}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_172_010_wait_01",
+      "flags": 0,
+      "text": "Ruuue!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_172_010_talk_13",
+      "flags": 0,
+      "text": "Malicious Armor... Jadi kamu mau evolusiin\nCharcadet milikmu jadi Ceruledge!{VAR:0114:01CA}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_172_010_talk_14",
+      "flags": 0,
+      "text": "Kalau gitu aku pakai Auspicious Armor buat\nevolusiin Charcadet-ku jadi Armarouge!{VAR:0114:01CA}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_172_010_talk_16",
+      "flags": 0,
+      "text": "Ayo, Charcadet! Harinya sudah tiba bagimu\nuntuk menggenggam kekuatan merah membara!{VAR:0114:01CA}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_172_010_talk_15",
+      "flags": 0,
+      "text": "Sekarang kita bertarung sampai tuntas—kamu\ncuma bawa Ceruledge, aku cuma Armarouge!{VAR:0114:01CA}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_172_010_wait_11",
+      "flags": 4,
+      "text": "Armaaa!"
+    },
+    {
+      "index": 33,
+      "label": "msg_1449dfef6925a2635e9a1be01e88d8f0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_172_020_talk_01",
+      "flags": 0,
+      "text": "Mari kita mulai duel takdir sampai akhir—\nCeruledge melawan Armarouge?{VAR:0114:01CA}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_172_020_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_172_020_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu..."
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_172_020_talk_13",
+      "flags": 0,
+      "text": "Bukan, bukan! Harus Armarouge vs Ceruledge!\nMasa Ceruledge lawan Ceruledge juga sih?!{VAR:0114:01CA}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_172_020_talk_02",
+      "flags": 4,
+      "text": "Tentu saja. Takdir tak bisa diburu-buru.\nAku tunggu sampai kamu siap untuk laga ini.{VAR:0114:01CA}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_172_020_talk_03",
+      "flags": 4,
+      "text": "Akhirnya aku bisa merasakan duel takdir\nCeruledge vs Armarouge yang selalu kuimpikan!{VAR:BE01}\nBiarkan ceritanya mengalir. Sudah kusiapin...{VAR:0114:01CA}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_172_020_talk_05",
+      "flags": 4,
+      "text": "Tak pernah kubayangkan jalan kita akan\nbersimpangan lagi... Bukan seperti ini."
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_172_020_talk_06",
+      "flags": 4,
+      "text": "Kulihat akhirnya kamu sudah mengevolusikan\nCharcadet lamamu menjadi Armarouge..."
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_172_020_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}... Masih ingatkah\npertarungan pertama kita—Charcadet melawan\nCharcadet?"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_172_020_select_03",
+      "flags": 4,
+      "text": "Waktu itu aku mengalahkanmu"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_172_020_select_04",
+      "flags": 0,
+      "text": "Waktu itu kamu mengalahkanku"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_172_020_talk_09",
+      "flags": 0,
+      "text": "Hah. Begitu ya ingatanmu? Pokoknya,\naku bukan Trainer yang sama seperti dulu."
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_172_020_talk_10",
+      "flags": 0,
+      "text": "Benar. Tapi coba kutebak—kamu merasa\nsekarang jauh lebih kuat dari dulu?"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_172_020_talk_11",
+      "flags": 0,
+      "text": "Semua berakhir di sini—dalam satu duel\npenentuan. Aku dan Ceruledge pasti menang."
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_172_020_talk_12",
+      "flags": 0,
+      "text": "Sekarang, Ceruledge... lepaskan kobaran api\nbiru kelammu!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_172_020_talk_04",
+      "flags": 0,
+      "text": "Harus duel satu lawan satu! Cuma Armarouge\nmilikmu melawan Ceruledge milikku saja!{VAR:0114:01CA}"
+    },
+    {
+      "index": 50,
+      "label": "msg_39e281310133382e329ecc18703636fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_172_021_talk_01",
+      "flags": 0,
+      "text": "Pedang api biru kelam telah tumbang...{VAR:BE01}\nBisa mengalahkan Ceruledge-ku... kamu memang\nsatu-satunya Trainer yang pantas jadi rivalku.{VAR:0114:01CA}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_172_021_talk_02",
+      "flags": 0,
+      "text": "Pedang api biru kelam menebas dengan tepat.\nKemenangan ini milik Ceruledge.{VAR:0114:01CA}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_172_021_talk_03",
+      "flags": 0,
+      "text": "...Itu keren banget!{VAR:BE01}\nAkhirnya aku merasakan duel takdir impianku.\nRasanya hampir kayak kamu beneran rivalku!{VAR:0114:01CA}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_172_021_select_01",
+      "flags": 4,
+      "text": "Aku memang rival sejatimu"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_172_021_select_02",
+      "flags": 0,
+      "text": "Mungkin ini memang takdir"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_172_021_talk_04",
+      "flags": 0,
+      "text": "Wih—dasar rival andalanku! Selalu saja\nbisa ngomong hal paling keren!{VAR:0114:01CA}"
+    },
+    {
+      "index": 57,
+      "label": "msg_a00d8f3df78f7f4499331ece072ad807",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_172_120_talk_01",
+      "flags": 0,
+      "text": "Mari kita mulai duel takdir sampai akhir—\nArmarouge melawan Ceruledge?{VAR:0114:01CA}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_172_120_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_172_120_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu..."
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_172_120_talk_13",
+      "flags": 0,
+      "text": "Bukan, bukan! Harus Armarouge vs Ceruledge!\nMasa Armarouge lawan Armarouge juga sih?!{VAR:0114:01CA}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_172_120_talk_02",
+      "flags": 4,
+      "text": "Tentu saja. Takdir tak bisa diburu-buru.\nAku tunggu sampai kamu siap untuk laga ini.{VAR:0114:01CA}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_172_120_talk_03",
+      "flags": 4,
+      "text": "Akhirnya aku bisa merasakan duel takdir\nArmarouge vs Ceruledge yang selalu kuimpikan!{VAR:BE01}\nBiarkan ceritanya mengalir. Sudah kusiapin...{VAR:0114:01CA}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_172_120_talk_05",
+      "flags": 4,
+      "text": "Tak pernah kubayangkan jalan kita akan\nbersimpangan lagi... Bukan seperti ini."
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_172_120_talk_06",
+      "flags": 4,
+      "text": "Kulihat akhirnya kamu sudah mengevolusikan\nCharcadet lamamu menjadi Ceruledge..."
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_172_120_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}... Masih ingatkah\npertarungan pertama kita—Charcadet melawan\nCharcadet?"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_172_120_select_03",
+      "flags": 4,
+      "text": "Waktu itu aku mengalahkanmu"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_172_120_select_04",
+      "flags": 0,
+      "text": "Waktu itu kamu mengalahkanku"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_172_120_talk_09",
+      "flags": 0,
+      "text": "B-benarkah...? Yah, aku bukan lagi Trainer\nyang sama seperti dulu."
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_172_120_talk_10",
+      "flags": 0,
+      "text": "Benar... Tapi aku nggak bodoh. Aku tahu\nkamu pasti sudah jauh lebih kuat sekarang!"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_172_120_talk_11",
+      "flags": 0,
+      "text": "Ini akan jadi duel terakhir yang menentukan\nsegalanya! Aku dan Armarouge pasti menang—{VAR:BE00}\nsekali dan untuk selamanya!"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_172_120_talk_12",
+      "flags": 0,
+      "text": "Sekarang, Armarouge... lepaskan kobaran api\nmerah membaramu!"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_172_120_talk_04",
+      "flags": 0,
+      "text": "Harus duel satu lawan satu! Cuma Ceruledge\nmilikmu melawan Armarouge milikku saja!{VAR:0114:01CA}"
+    },
+    {
+      "index": 74,
+      "label": "msg_c7e714e46b0a404cc4f20bdc07ec9e7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_172_121_talk_01",
+      "flags": 0,
+      "text": "Kobaran api merah membara pun meredup...{VAR:BE01}\nBisa mengalahkan Armarouge-ku... kamu memang\nsatu-satunya Trainer yang pantas jadi rivalku.{VAR:0114:01CA}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_sub_172_121_talk_02",
+      "flags": 0,
+      "text": "Kobaran api merah membara membakar habis\nsegalanya. Kemenangan ini milik Armarouge.{VAR:0114:01CA}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_172_121_talk_03",
+      "flags": 0,
+      "text": "...Itu keren banget!{VAR:BE01}\nAkhirnya aku merasakan duel takdir impianku.\nRasanya jujur kayak kita beneran rival!{VAR:0114:01CA}"
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_sub_172_121_select_01",
+      "flags": 4,
+      "text": "Aku memang rival sejatimu"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_sub_172_121_select_02",
+      "flags": 0,
+      "text": "Mungkin ini memang takdir"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_sub_172_121_talk_04",
+      "flags": 0,
+      "text": "Wih—dasar rival andalanku! Selalu saja\nbisa ngomong hal paling keren!{VAR:0114:01CA}"
+    },
+    {
+      "index": 81,
+      "label": "msg_79d6cecbbab932184a14f215e4f698bd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0051}"
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_sub_172_255_talk_01",
+      "flags": 4,
+      "text": "Duel takdir melawan rival sejatiku... Itu\nmomen terbaik sepanjang hidupku!{VAR:0114:01CA}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_sub_172_255_talk_02",
+      "flags": 0,
+      "text": "Rue!"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_sub_172_255_talk_03",
+      "flags": 4,
+      "text": "Arma!"
+    }
+  ]
+}

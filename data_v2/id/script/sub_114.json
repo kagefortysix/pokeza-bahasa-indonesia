@@ -1,0 +1,265 @@
+{
+  "category": "script",
+  "stem": "sub_114",
+  "rel_dat_path": "ik_message/dat/English/script/sub_114.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_9d04eb89d9d0f6415f33258d1a992f0c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_114_001_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu mencari Ivor-sensei, beliau sedang\ntidak ada di dojo. Tapi mumpung kamu di sini...{VAR:0114:0033}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_114_001_talk_02",
+      "flags": 0,
+      "text": "{VAR:0100:0000}! Aku menantangmu bertarung!{VAR:0114:0033}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_114_001_talk_03",
+      "flags": 0,
+      "text": "Sensei memang tidak ada untuk melatihku, tapi\nlewat kamu aku bisa mengukur kemampuanku!{VAR:0114:0033}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_114_001_talk_04",
+      "flags": 0,
+      "text": "Kabari aku begitu kamu siap bertanding!{VAR:0114:0033}"
+    },
+    {
+      "index": 5,
+      "label": "msg_0ee7873cd39a1d35611a40b80b70c11b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_114_010_talk_01",
+      "flags": 0,
+      "text": "Kamu sudah siap melawanku? Atau kamu mau\naku bantu soal Plus Move milikmu?{VAR:0114:0033}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_114_010_select_01",
+      "flags": 4,
+      "text": "Aku siap bertarung!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_114_010_select_02",
+      "flags": 0,
+      "text": "Soal Plus Move, ya..."
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_114_010_select_03",
+      "flags": 4,
+      "text": "Maaf, aku pergi dulu"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_114_010_talk_02",
+      "flags": 0,
+      "text": "Wajar sih. Aku yakin kamu masih punya banyak\nurusan lain yang harus diselesaikan...{VAR:0114:0033}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_114_010_talk_03",
+      "flags": 0,
+      "text": "Tolong tunjukkan padaku kekuatan untuk\nmencapai Rank A di Z-A Royale!{VAR:0114:0033}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_114_010_talk_05",
+      "flags": 0,
+      "text": "Kamu sudah siap menghadapiku?{VAR:0114:0033}"
+    },
+    {
+      "index": 13,
+      "label": "msg_ec2ec1ad9b852b330ddd85e1c2b0568c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_114_020_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}... Kamu memang layak\ndisebut sebagai Trainer terkuat di Lumiose.{VAR:0114:0033}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_114_020_talk_02",
+      "flags": 0,
+      "text": "Sedangkan aku...{VAR:0114:0033}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_114_020_talk_03",
+      "flags": 4,
+      "text": "Rasanya aku tidak bertambah kuat sama sekali.{VAR:0114:0033}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_114_020_talk_04",
+      "flags": 4,
+      "text": "Aku benar-benar memalukan Fist of Justice...\ndan juga Ivor-sensei sendiri!{VAR:0114:0033}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_114_020_talk_05",
+      "flags": 0,
+      "text": "Mungkin aku memang tak pantas berada\ndi Fist of Justice...{VAR:0114:0033}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_114_020_talk_06",
+      "flags": 0,
+      "text": "GRUOOOHHH!!!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_114_020_talk_07",
+      "flags": 0,
+      "text": "GRUHAAAH!!!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_114_020_talk_08",
+      "flags": 0,
+      "text": "Duo Pangoro itu! Jangan lagi!{VAR:0114:0033}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_114_020_talk_09",
+      "flags": 0,
+      "text": "Dua ekor ini selalu bikin ulah—seolah sengaja\nmenghindari Wild Zone!{VAR:0114:0033}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_114_020_talk_10",
+      "flags": 0,
+      "text": "Mereka lawan yang tangguh. Ivor-sensei saja\nsusah mengusir mereka tanpa luka.{VAR:0114:0033}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_114_020_talk_11",
+      "flags": 0,
+      "text": "Tapi kalau Sensei tak ada untuk menjaga dojo,\ntugas itu jatuh ke tanganku.{VAR:0114:0033}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_114_020_talk_12",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}! Tolong bertarunglah\ndi sisiku!{VAR:0114:0033}"
+    },
+    {
+      "index": 26,
+      "label": "msg_878ad613c5ab54da99c735b48d2efc0c",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_114_030_talk_01",
+      "flags": 0,
+      "text": "Kerja bagus, {VAR:0100:0000}!{VAR:0114:0033}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_114_030_talk_02",
+      "flags": 0,
+      "text": "Growr?"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_114_030_talk_03",
+      "flags": 0,
+      "text": "Sana pergi, kalian berdua. Pintu keluar di situ.{VAR:0114:0033}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_114_030_talk_04",
+      "flags": 4,
+      "text": "Ivor-sensei!{VAR:0114:0033}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_114_030_talk_05",
+      "flags": 0,
+      "text": "{VAR:0100:0000}, Josée...{VAR:BE01}\nKalian berdua yang membuat para Pangoro itu\npergi meninggalkan dojo?{VAR:0114:0011}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_114_030_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Benar, Sensei! Berkat\n{VAR:0100:0000}, kami berhasil mengusir para\npengacau itu!{VAR:0114:0033}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_114_030_talk_07",
+      "flags": 4,
+      "text": "Tak heran dia sanggup menyelamatkan Lumiose.\nHari ini aku melihat sekilas potensi sejatinya.{VAR:0114:0033}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_114_030_talk_08",
+      "flags": 0,
+      "text": "Sedangkan aku...{VAR:0114:0033}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_114_030_talk_09",
+      "flags": 0,
+      "text": "Josée.{VAR:0114:0011}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_114_030_talk_10",
+      "flags": 0,
+      "text": "Ya, Sensei?{VAR:0114:0033}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_114_030_talk_11",
+      "flags": 4,
+      "text": "Kalau kamu sendiri tak punya potensi yang sama\nbesarnya, kamu takkan sanggup mengimbangi{VAR:BE00}\n{VAR:0100:0000}. Lagipula...{VAR:0114:0011}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_114_030_talk_12",
+      "flags": 0,
+      "text": "Satu-satunya alasan aku meninggalkan dojo itu\nkarena aku tahu kamu bisa menjaganya untukku.{VAR:0114:0011}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_114_030_talk_13",
+      "flags": 0,
+      "text": "Kamu menyadari jarak antara kemampuanmu dan\nseorang guru, dan kesadaran itu sendiri adalah{VAR:BE00}\nbukti kematangan dirimu—bukan kekurangan.{VAR:0114:0011}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_114_030_talk_14",
+      "flags": 4,
+      "text": "Aku yakin kamu akan terus berkembang, Josée.{VAR:BE01}\nLain kali aku butuh bantuanmu saat aku sendiri\nharus mengusir para Pangoro itu.{VAR:0114:0011}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_114_030_talk_15",
+      "flags": 0,
+      "text": "Baik, Sensei! Terima kasih, Sensei!{VAR:0114:0033}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_114_030_talk_16",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}! Terima kasih atas\nsemua bantuanmu hari ini!{VAR:0114:0033}"
+    }
+  ]
+}

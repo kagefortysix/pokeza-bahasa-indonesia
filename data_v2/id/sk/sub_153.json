@@ -1,0 +1,235 @@
+{
+  "category": "sk",
+  "stem": "sub_153",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_153.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_153_01_speech_01",
+      "flags": 4,
+      "text": "Ahhh, Introversion Blend...\nRasanya berkelas sekali."
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_153_01_talk_09",
+      "flags": 0,
+      "text": "Selamat datang di Introversion, kafe bagi\nyang suka mengobrol... tapi tidak tatap muka.{VAR:0114:01C0}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_153_01_talk_01",
+      "flags": 0,
+      "text": "HOEEKKK!!!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_153_01_talk_02",
+      "flags": 0,
+      "text": "Kopi ini... Rasanya seperti dicampur garam!\nGaram yang BANYAK banget!"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_153_01_talk_03",
+      "flags": 0,
+      "text": "Apa? Introversion Blend kami terkenal akan\nrasa manis lembut dan aromanya yang kaya...{VAR:0114:01C0}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_153_01_talk_04",
+      "flags": 0,
+      "text": "Mana mungkin rasanya bisa asin begitu!{VAR:0114:01C0}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_153_01_talk_05",
+      "flags": 0,
+      "text": "Saaal."
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_153_01_talk_06",
+      "flags": 0,
+      "text": "Itu Nacli, Pokémon Garam Batu!{VAR:0114:01C0}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_153_01_talk_07",
+      "flags": 0,
+      "text": "Hei, kamu! Trainer! Tolong bantu aku!{VAR:0114:01C0}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_153_01_talk_08",
+      "flags": 0,
+      "text": "Tolong tangkap Nacli itu! Aku harus tahu\napa dia penyebab kopi kami jadi asin!{VAR:0114:01C0}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_153_01_wait_01",
+      "flags": 0,
+      "text": "Tolong tangkap Nacli itu untuk kami!{VAR:0114:01C0}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_153_01_wait_02",
+      "flags": 0,
+      "text": "IH, ANEH! ASIN semua!"
+    },
+    {
+      "index": 12,
+      "label": "msg_c2fc31b9daee4f72ee8c6c603fc48419",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_153_10_talk_01",
+      "flags": 0,
+      "text": "Itu dia Nacli yang kamu cari! Mau lawan\ndan coba menangkapnya?"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_153_10_talk_02",
+      "flags": 0,
+      "text": "Ayo kita mulai!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_153_10_talk_03",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_153_10_talk_04",
+      "flags": 0,
+      "text": "Saaal!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_153_10_talk_05",
+      "flags": 0,
+      "text": "Tolong tangkap Nacli itu! Aku harus tahu\napa dia biang keladi kopi kami jadi asin!{VAR:0114:01C0}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_153_10_speech_01",
+      "flags": 0,
+      "text": "Siapa yang menaruh GARAM di kopiku?!"
+    },
+    {
+      "index": 19,
+      "label": "msg_695f98d293672c1099ca756702b6fb43",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_153_11_talk_01",
+      "flags": 0,
+      "text": "Kamu gagal menangkap Nacli itu..."
+    },
+    {
+      "index": 21,
+      "label": "msg_4a3a774e9d393458cc48489c25d0e7b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_153_12_talk_01",
+      "flags": 0,
+      "text": "Kamu berhasil menangkap Nacli!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_153_12_talk_02",
+      "flags": 0,
+      "text": "Sudah dapat Nacli-nya? Kalau sudah, tolong\nbawa ke kafe, ya!{VAR:0114:01C0}"
+    },
+    {
+      "index": 24,
+      "label": "msg_e76cdfcb4e6de0089df015fefb22fe6d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_153_13_talk_01",
+      "flags": 0,
+      "text": "Pelanggan terhormat, soal kopi asin tadi.\nPerkenalkan, ini... Nacli.{VAR:0114:01C0}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_153_13_talk_02",
+      "flags": 4,
+      "text": "Tubuhnya terbuat dari garam batu yang\nserpihannya rontok saat ia bergerak.{VAR:0114:01C0}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_153_13_talk_03",
+      "flags": 4,
+      "text": "Tentu saja kami akan mengganti minumanmu—{VAR:0114:01C0}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_153_13_talk_04",
+      "flags": 0,
+      "text": "Eh, jangan. Setelah beberapa teguk, rasanya\nmalah cocok di lidahku. Aku jadi ketagihan!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_153_13_talk_05",
+      "flags": 0,
+      "text": "Memang ada kan orang yang bikin kopi\ndengan tambahan sedikit garam?"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_153_13_talk_06",
+      "flags": 0,
+      "text": "Kalian harus jadikan kopi asin ini\nmenu tetap di sini!"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_153_13_talk_07",
+      "flags": 0,
+      "text": "A-apa?! Maksudku... um... ya, ide bagus.\nAkan kami pertimbangkan.{VAR:0114:01C0}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_153_13_talk_08",
+      "flags": 4,
+      "text": "Kopi harum dengan taburan garam Nacli...{VAR:0114:01C0}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_153_13_talk_09",
+      "flags": 4,
+      "text": "Sudah kucoba racik, tapi kayaknya masih\nterlalu asin untuk kebanyakan orang.{VAR:BE01}\nKujadikan menu rahasia saja khusus buat\nyang tahu rasanya.{VAR:0114:01C0}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_153_13_talk_10",
+      "flags": 4,
+      "text": "Lagipula, selera orang memang beda-beda.{VAR:0114:01C0}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_153_13_talk_11",
+      "flags": 4,
+      "text": "Yang penting, misteri kopi asin itu sudah\nterpecahkan. Makasih banyak, ya!{VAR:0114:01C0}"
+    },
+    {
+      "index": 36,
+      "label": "msg_9fa60d7598565c76132121c18deaf87e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_153_255_talk_01",
+      "flags": 4,
+      "text": "Selera orang memang beda, tapi aku akan\nterus meracik kopi sempurna untuk semua!{VAR:0114:01C0}"
+    }
+  ]
+}

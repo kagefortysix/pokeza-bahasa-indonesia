@@ -1,0 +1,145 @@
+{
+  "category": "script",
+  "stem": "sub_054",
+  "rel_dat_path": "ik_message/dat/English/script/sub_054.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_d6fcb2ba8771b99a6ffa154e70d5f48a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_054_000_talk_01",
+      "flags": 0,
+      "text": "Mau apa kamu? Holovator ini belum bisa dipakai."
+    },
+    {
+      "index": 2,
+      "label": "msg_e0f5b14363bd48b266f53ed665fb6be1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_054_000_talk_02",
+      "flags": 0,
+      "text": "Apa, kamu mau pakai Holovator punyaku gitu?{VAR:0114:001D}"
+    },
+    {
+      "index": 4,
+      "label": "msg_e0f5b14363bd48b266f53ed665fb6be1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_054_001_talk_01",
+      "flags": 0,
+      "text": "Apa lihat-lihat?{VAR:0114:001D}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_054_001_talk_02",
+      "flags": 0,
+      "text": "Biar kutebak. Kamu mau pakai Holovator ini?{VAR:0114:001D}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_054_001_talk_03",
+      "flags": 0,
+      "text": "Sayang sekali—ini Holovator favoritku!\nKalau kamu maksa mau pakai juga...{VAR:0114:001D}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_054_001_talk_04",
+      "flags": 4,
+      "text": "Mau nggak mau aku harus menantangmu bertarung!{VAR:0114:001D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_054_001_talk_05",
+      "flags": 0,
+      "text": "Ngomong sama aku kalau sudah siap. Itu pun\nkalau kamu punya nyali buat melawanku!{VAR:0114:001D}"
+    },
+    {
+      "index": 10,
+      "label": "msg_69027b5d985514234502c0cec04283ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_054_010_talk_01",
+      "flags": 4,
+      "text": "Kalau kamu ngotot mau pakai Holovator-ku,\nberarti kita harus bertarung Pokémon dulu!{VAR:0114:001D}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_054_010_select_01",
+      "flags": 4,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_054_010_select_02",
+      "flags": 4,
+      "text": "Nggak dulu"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_054_010_talk_02",
+      "flags": 0,
+      "text": "Pilihan tepat. Ini kan Holovator favoritKU.{VAR:0114:001D}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_054_010_talk_03",
+      "flags": 0,
+      "text": "Siap-siap saja kalah!{VAR:0114:001D}"
+    },
+    {
+      "index": 16,
+      "label": "msg_cd4c50df33f01a56ec55becb996c75f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_054_020_talk_01",
+      "flags": 4,
+      "text": "Saya benar-benar, SANGAT minta maaf atas\nsikap saya tadi!{VAR:0114:001D}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_054_020_talk_02",
+      "flags": 4,
+      "text": "Saya tidak menyangka kamu sekuat ini. Saya\nsungguh minta maaf atas ketidaksopanan saya!{VAR:0114:001D}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_054_020_talk_03",
+      "flags": 0,
+      "text": "Seperti yang saya bilang, saya memang suka\nsekali Holovator ini, tapi silakan pakai saja!{VAR:BE00}\nSejuta kali juga boleh!{VAR:0114:001D}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_054_020_talk_04",
+      "flags": 0,
+      "text": "Tenang saja—saya akan menjaga tempat ini agar\nkamu bisa naik turun sesuka hati.{VAR:0114:001D}"
+    },
+    {
+      "index": 21,
+      "label": "msg_f681bb1a3781f4289fcb1fcf661529d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_054_255_talk_01",
+      "flags": 0,
+      "text": "Holovator ini untuk semua orang! Silakan\npakai saja, jangan sungkan!{VAR:0114:001D}"
+    }
+  ]
+}

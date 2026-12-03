@@ -1,0 +1,169 @@
+{
+  "category": "sk",
+  "stem": "sub_144",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_144.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_144_01_talk_01",
+      "flags": 0,
+      "text": "Hei, {VAR:0100:0000}?{VAR:BE01}\nBoleh aku minta tolong, sesama\nPokémon Trainer?{VAR:0114:0192}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_144_01_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_144_01_select_02",
+      "flags": 0,
+      "text": "Lain kali saja..."
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_144_01_talk_02",
+      "flags": 4,
+      "text": "Oke, paham! Kabari aku kalau kamu sudah\nada waktu, ya!{VAR:0114:0192}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_144_01_talk_03",
+      "flags": 0,
+      "text": "Makasih, rekan!{VAR:0114:0192}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_144_01_talk_04",
+      "flags": 0,
+      "text": "Jadi, hal yang mau kuminta itu...{VAR:0114:0192}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_144_01_talk_05",
+      "flags": 0,
+      "text": "Lawan aku di pertarungan Pokémon sejati—\n1v1, Lucario vs Lucario, tanpa menahan diri!{VAR:0114:0192}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_144_01_talk_06",
+      "flags": 0,
+      "text": "Bicaralah padaku kalau timmu cuma berisi\nsatu Lucario yang siap bertarung dahsyat!{VAR:0114:0192}"
+    },
+    {
+      "index": 8,
+      "label": "msg_3f3fa58374b0c4decb4568b6e177ebec",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_144_10_talk_01",
+      "flags": 4,
+      "text": "Akhirnya!{VAR:0114:0192}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_144_10_talk_02",
+      "flags": 0,
+      "text": "Tunggu, kamu belum siap! Kamu hanya\nboleh membawa satu Lucario!{VAR:0114:0192}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_144_10_talk_03",
+      "flags": 0,
+      "text": "Sepertinya kita berdua sudah siap.\nAyo mulai pertarungannya!{VAR:0114:0192}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_144_10_select_01",
+      "flags": 0,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_144_10_select_02",
+      "flags": 0,
+      "text": "Sebentar..."
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_144_10_talk_04",
+      "flags": 0,
+      "text": "Ayolah! Siapkan dulu mental bertarungmu\nyang super serius sebelum menemuiku!{VAR:0114:0192}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_144_10_talk_05",
+      "flags": 0,
+      "text": "Siap, Lucario?{VAR:0114:0192}"
+    },
+    {
+      "index": 16,
+      "label": "msg_d2769b32bf42bc5fc6c34a49a6804faa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_144_10_btl_01",
+      "flags": 0,
+      "text": "Ayo kerahkan seluruh kekuatan kita!"
+    },
+    {
+      "index": 18,
+      "label": "msg_a8e7a5e11d0883f01919854a39a6e45c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_144_20_talk_01",
+      "flags": 0,
+      "text": "Pertarungan yang dahsyat! Terlihat jelas\nkedua Lucario sama-sama habis-habisan!{VAR:BE01}\nDengan ikatan sekuat itu, kamu pasti bisa\nmemakai Mega Stone ini dengan baik!{VAR:0114:0192}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_144_20_talk_02",
+      "flags": 4,
+      "text": "Selama Pokémon dan Trainer saling berbaik\nhati serta saling memberi keberanian,{VAR:BE00}\ndunia akan penuh dengan senyuman!{VAR:0114:0192}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_144_20_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Makasih, {VAR:0100:0000}! Itu tadi\nkeren banget!{VAR:0114:0192}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_144_20_talk_04",
+      "flags": 0,
+      "text": "Melawanmu juga membangkitkan kenangan\nindah—duel beberapa tahun lalu di hatiku.{VAR:0114:0192}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_144_20_talk_05",
+      "flags": 4,
+      "text": "Aku senang sekali datang ke Lumiose dan\nbisa bertemu kamu serta seluruh tim!{VAR:0114:0192}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_144_20_talk_06",
+      "flags": 0,
+      "text": "Ayo bertarung lagi kapan-kapan! Lucario-ku\njuga pasti mau tanding ulang!{VAR:0114:0192}"
+    },
+    {
+      "index": 25,
+      "label": "msg_6cc0eb3304fd9f73b2ac68d51c14ae58",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_144_255_talk_01",
+      "flags": 0,
+      "text": "Saat saling percaya tanpa ragu, kalian bisa\nberjuang habis-habisan dan menang!{VAR:BE01}\nItulah masa depan Mega Evolution—masa depan\nyang dibutuhkan Pokémon dan Trainer!{VAR:0114:0192}"
+    }
+  ]
+}

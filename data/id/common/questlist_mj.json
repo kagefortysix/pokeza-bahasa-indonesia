@@ -1,0 +1,1627 @@
+{
+  "category": "common",
+  "stem": "questlist_mj",
+  "rel_dat_path": "ik_message/dat/English/common/questlist_mj.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_31ac6cba41b3a922ba62681f96002e1e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_mjquest_title_0001",
+      "flags": 0,
+      "text": "Mengisi Pokédex (01)"
+    },
+    {
+      "index": 2,
+      "label": "msg_mjquest_title_0002",
+      "flags": 0,
+      "text": "Mengisi Pokédex (02)"
+    },
+    {
+      "index": 3,
+      "label": "msg_mjquest_title_0003",
+      "flags": 0,
+      "text": "Mengisi Pokédex (03)"
+    },
+    {
+      "index": 4,
+      "label": "msg_mjquest_title_0004",
+      "flags": 0,
+      "text": "Mengisi Pokédex (04)"
+    },
+    {
+      "index": 5,
+      "label": "msg_mjquest_title_0005",
+      "flags": 0,
+      "text": "Mengisi Pokédex (05)"
+    },
+    {
+      "index": 6,
+      "label": "msg_mjquest_title_0006",
+      "flags": 0,
+      "text": "Mengisi Pokédex (06)"
+    },
+    {
+      "index": 7,
+      "label": "msg_mjquest_title_0007",
+      "flags": 0,
+      "text": "Mengisi Pokédex (07)"
+    },
+    {
+      "index": 8,
+      "label": "msg_mjquest_title_0008",
+      "flags": 0,
+      "text": "Mengisi Pokédex (08)"
+    },
+    {
+      "index": 9,
+      "label": "msg_mjquest_title_0009",
+      "flags": 0,
+      "text": "Mengisi Pokédex (09)"
+    },
+    {
+      "index": 10,
+      "label": "msg_mjquest_title_0010",
+      "flags": 0,
+      "text": "Mengisi Pokédex (10)"
+    },
+    {
+      "index": 11,
+      "label": "msg_mjquest_title_0011",
+      "flags": 0,
+      "text": "Mengisi Pokédex (11)"
+    },
+    {
+      "index": 12,
+      "label": "msg_mjquest_title_0012",
+      "flags": 0,
+      "text": "Mengisi Pokédex (12)"
+    },
+    {
+      "index": 13,
+      "label": "msg_mjquest_title_0013",
+      "flags": 0,
+      "text": "Mengisi Pokédex (13)"
+    },
+    {
+      "index": 14,
+      "label": "msg_mjquest_title_0014",
+      "flags": 0,
+      "text": "Mengisi Pokédex (14)"
+    },
+    {
+      "index": 15,
+      "label": "msg_mjquest_title_0015",
+      "flags": 0,
+      "text": "Mengisi Pokédex (15)"
+    },
+    {
+      "index": 16,
+      "label": "msg_mjquest_title_0016",
+      "flags": 0,
+      "text": "Mengisi Pokédex (16)"
+    },
+    {
+      "index": 17,
+      "label": "msg_mjquest_title_0017",
+      "flags": 0,
+      "text": "Mengisi Pokédex (17)"
+    },
+    {
+      "index": 18,
+      "label": "msg_mjquest_title_0018",
+      "flags": 0,
+      "text": "Mengisi Pokédex (18)"
+    },
+    {
+      "index": 19,
+      "label": "msg_mjquest_title_0019",
+      "flags": 0,
+      "text": "Mengisi Pokédex (19)"
+    },
+    {
+      "index": 20,
+      "label": "msg_mjquest_title_0020",
+      "flags": 0,
+      "text": "Mengisi Pokédex (20)"
+    },
+    {
+      "index": 21,
+      "label": "msg_mjquest_title_0021",
+      "flags": 0,
+      "text": "Mengisi Pokédex (21)"
+    },
+    {
+      "index": 22,
+      "label": "msg_mjquest_title_0022",
+      "flags": 0,
+      "text": "Mengisi Pokédex (22)"
+    },
+    {
+      "index": 23,
+      "label": "msg_mjquest_title_0023",
+      "flags": 0,
+      "text": "Mengisi Pokédex (23)"
+    },
+    {
+      "index": 24,
+      "label": "msg_mjquest_title_0024",
+      "flags": 0,
+      "text": "Mengisi Pokédex (24)"
+    },
+    {
+      "index": 25,
+      "label": "msg_mjquest_title_0025",
+      "flags": 0,
+      "text": "Mengisi Pokédex (25)"
+    },
+    {
+      "index": 26,
+      "label": "msg_mjquest_title_0026",
+      "flags": 0,
+      "text": "Mengisi Pokédex (26)"
+    },
+    {
+      "index": 27,
+      "label": "msg_mjquest_title_0027",
+      "flags": 0,
+      "text": "Mengisi Pokédex (27)"
+    },
+    {
+      "index": 28,
+      "label": "msg_mjquest_title_0028",
+      "flags": 0,
+      "text": "Mengisi Pokédex (28)"
+    },
+    {
+      "index": 29,
+      "label": "msg_mjquest_title_0029",
+      "flags": 0,
+      "text": "Mengisi Pokédex (29)"
+    },
+    {
+      "index": 30,
+      "label": "msg_mjquest_title_0030",
+      "flags": 0,
+      "text": "Mengisi Pokédex (30)"
+    },
+    {
+      "index": 31,
+      "label": "msg_mjquest_title_0031",
+      "flags": 0,
+      "text": "Mengisi Pokédex (31)"
+    },
+    {
+      "index": 32,
+      "label": "msg_mjquest_title_0032",
+      "flags": 0,
+      "text": "Mengisi Pokédex (32)"
+    },
+    {
+      "index": 33,
+      "label": "msg_mjquest_title_0033",
+      "flags": 0,
+      "text": "Mengisi Pokédex (33)"
+    },
+    {
+      "index": 34,
+      "label": "msg_mjquest_title_0034",
+      "flags": 0,
+      "text": "Mengisi Pokédex (34)"
+    },
+    {
+      "index": 35,
+      "label": "msg_mjquest_title_0035",
+      "flags": 0,
+      "text": "Mengisi Pokédex (35)"
+    },
+    {
+      "index": 36,
+      "label": "msg_mjquest_title_0036",
+      "flags": 0,
+      "text": "Mengisi Pokédex (36)"
+    },
+    {
+      "index": 37,
+      "label": "msg_mjquest_title_0037",
+      "flags": 0,
+      "text": "Mengisi Pokédex (37)"
+    },
+    {
+      "index": 38,
+      "label": "msg_mjquest_title_0038",
+      "flags": 0,
+      "text": "Mengisi Pokédex (38)"
+    },
+    {
+      "index": 39,
+      "label": "msg_mjquest_title_0039",
+      "flags": 0,
+      "text": "Mengisi Pokédex (39)"
+    },
+    {
+      "index": 40,
+      "label": "msg_mjquest_title_0040",
+      "flags": 0,
+      "text": "Mengisi Pokédex (40)"
+    },
+    {
+      "index": 41,
+      "label": "msg_mjquest_title_0041",
+      "flags": 0,
+      "text": "Mengisi Pokédex (41)"
+    },
+    {
+      "index": 42,
+      "label": "msg_mjquest_title_0042",
+      "flags": 0,
+      "text": "Mengisi Pokédex (42)"
+    },
+    {
+      "index": 43,
+      "label": "msg_mjquest_title_0043",
+      "flags": 0,
+      "text": "Mengisi Pokédex (43)"
+    },
+    {
+      "index": 44,
+      "label": "msg_mjquest_title_0044",
+      "flags": 0,
+      "text": "Mengisi Pokédex (44)"
+    },
+    {
+      "index": 45,
+      "label": "msg_mjquest_title_0045",
+      "flags": 0,
+      "text": "Mengisi Pokédex (45)"
+    },
+    {
+      "index": 46,
+      "label": "msg_mjquest_title_0046",
+      "flags": 0,
+      "text": "Mengisi Pokédex (46)"
+    },
+    {
+      "index": 47,
+      "label": "msg_mjquest_title_0047",
+      "flags": 0,
+      "text": "Mengisi Pokédex (47)"
+    },
+    {
+      "index": 48,
+      "label": "msg_mjquest_title_0048",
+      "flags": 0,
+      "text": "Mengisi Pokédex (48)"
+    },
+    {
+      "index": 49,
+      "label": "msg_mjquest_title_0101",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (01)"
+    },
+    {
+      "index": 50,
+      "label": "msg_mjquest_title_0102",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (02)"
+    },
+    {
+      "index": 51,
+      "label": "msg_mjquest_title_0103",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (03)"
+    },
+    {
+      "index": 52,
+      "label": "msg_mjquest_title_0104",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (04)"
+    },
+    {
+      "index": 53,
+      "label": "msg_mjquest_title_0105",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (05)"
+    },
+    {
+      "index": 54,
+      "label": "msg_mjquest_title_0106",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (06)"
+    },
+    {
+      "index": 55,
+      "label": "msg_mjquest_title_0107",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (07)"
+    },
+    {
+      "index": 56,
+      "label": "msg_mjquest_title_0108",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (08)"
+    },
+    {
+      "index": 57,
+      "label": "msg_mjquest_title_0109",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (09)"
+    },
+    {
+      "index": 58,
+      "label": "msg_mjquest_title_0110",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (10)"
+    },
+    {
+      "index": 59,
+      "label": "msg_mjquest_title_0111",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (11)"
+    },
+    {
+      "index": 60,
+      "label": "msg_mjquest_title_0112",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (12)"
+    },
+    {
+      "index": 61,
+      "label": "msg_mjquest_title_0113",
+      "flags": 0,
+      "text": "Mengisi Pokédex Mega Evolution (13)"
+    },
+    {
+      "index": 62,
+      "label": "msg_mjquest_title_1001",
+      "flags": 0,
+      "text": "Menangkap Tipe Normal (01)"
+    },
+    {
+      "index": 63,
+      "label": "msg_mjquest_title_1002",
+      "flags": 0,
+      "text": "Menangkap Tipe Normal (02)"
+    },
+    {
+      "index": 64,
+      "label": "msg_mjquest_title_1003",
+      "flags": 0,
+      "text": "Menangkap Tipe Normal (03)"
+    },
+    {
+      "index": 65,
+      "label": "msg_mjquest_title_1004",
+      "flags": 0,
+      "text": "Menangkap Tipe Normal (04)"
+    },
+    {
+      "index": 66,
+      "label": "msg_mjquest_title_1005",
+      "flags": 0,
+      "text": "Menangkap Tipe Normal (05)"
+    },
+    {
+      "index": 67,
+      "label": "msg_mjquest_title_1011",
+      "flags": 0,
+      "text": "Menangkap Tipe Fire (01)"
+    },
+    {
+      "index": 68,
+      "label": "msg_mjquest_title_1012",
+      "flags": 0,
+      "text": "Menangkap Tipe Fire (02)"
+    },
+    {
+      "index": 69,
+      "label": "msg_mjquest_title_1013",
+      "flags": 0,
+      "text": "Menangkap Tipe Fire (03)"
+    },
+    {
+      "index": 70,
+      "label": "msg_mjquest_title_1014",
+      "flags": 0,
+      "text": "Menangkap Tipe Fire (04)"
+    },
+    {
+      "index": 71,
+      "label": "msg_mjquest_title_1015",
+      "flags": 0,
+      "text": "Menangkap Tipe Fire (05)"
+    },
+    {
+      "index": 72,
+      "label": "msg_mjquest_title_1021",
+      "flags": 0,
+      "text": "Menangkap Tipe Water (01)"
+    },
+    {
+      "index": 73,
+      "label": "msg_mjquest_title_1022",
+      "flags": 0,
+      "text": "Menangkap Tipe Water (02)"
+    },
+    {
+      "index": 74,
+      "label": "msg_mjquest_title_1023",
+      "flags": 0,
+      "text": "Menangkap Tipe Water (03)"
+    },
+    {
+      "index": 75,
+      "label": "msg_mjquest_title_1024",
+      "flags": 0,
+      "text": "Menangkap Tipe Water (04)"
+    },
+    {
+      "index": 76,
+      "label": "msg_mjquest_title_1025",
+      "flags": 0,
+      "text": "Menangkap Tipe Water (05)"
+    },
+    {
+      "index": 77,
+      "label": "msg_mjquest_title_1031",
+      "flags": 0,
+      "text": "Menangkap Tipe Electric (01)"
+    },
+    {
+      "index": 78,
+      "label": "msg_mjquest_title_1032",
+      "flags": 0,
+      "text": "Menangkap Tipe Electric (02)"
+    },
+    {
+      "index": 79,
+      "label": "msg_mjquest_title_1033",
+      "flags": 0,
+      "text": "Menangkap Tipe Electric (03)"
+    },
+    {
+      "index": 80,
+      "label": "msg_mjquest_title_1034",
+      "flags": 0,
+      "text": "Menangkap Tipe Electric (04)"
+    },
+    {
+      "index": 81,
+      "label": "msg_mjquest_title_1035",
+      "flags": 0,
+      "text": "Menangkap Tipe Electric (05)"
+    },
+    {
+      "index": 82,
+      "label": "msg_mjquest_title_1041",
+      "flags": 0,
+      "text": "Menangkap Tipe Grass (01)"
+    },
+    {
+      "index": 83,
+      "label": "msg_mjquest_title_1042",
+      "flags": 0,
+      "text": "Menangkap Tipe Grass (02)"
+    },
+    {
+      "index": 84,
+      "label": "msg_mjquest_title_1043",
+      "flags": 0,
+      "text": "Menangkap Tipe Grass (03)"
+    },
+    {
+      "index": 85,
+      "label": "msg_mjquest_title_1044",
+      "flags": 0,
+      "text": "Menangkap Tipe Grass (04)"
+    },
+    {
+      "index": 86,
+      "label": "msg_mjquest_title_1045",
+      "flags": 0,
+      "text": "Menangkap Tipe Grass (05)"
+    },
+    {
+      "index": 87,
+      "label": "msg_mjquest_title_1051",
+      "flags": 0,
+      "text": "Menangkap Tipe Ice (01)"
+    },
+    {
+      "index": 88,
+      "label": "msg_mjquest_title_1052",
+      "flags": 0,
+      "text": "Menangkap Tipe Ice (02)"
+    },
+    {
+      "index": 89,
+      "label": "msg_mjquest_title_1053",
+      "flags": 0,
+      "text": "Menangkap Tipe Ice (03)"
+    },
+    {
+      "index": 90,
+      "label": "msg_mjquest_title_1054",
+      "flags": 0,
+      "text": "Menangkap Tipe Ice (04)"
+    },
+    {
+      "index": 91,
+      "label": "msg_mjquest_title_1055",
+      "flags": 0,
+      "text": "Menangkap Tipe Ice (05)"
+    },
+    {
+      "index": 92,
+      "label": "msg_mjquest_title_1061",
+      "flags": 0,
+      "text": "Menangkap Tipe Fighting (01)"
+    },
+    {
+      "index": 93,
+      "label": "msg_mjquest_title_1062",
+      "flags": 0,
+      "text": "Menangkap Tipe Fighting (02)"
+    },
+    {
+      "index": 94,
+      "label": "msg_mjquest_title_1063",
+      "flags": 0,
+      "text": "Menangkap Tipe Fighting (03)"
+    },
+    {
+      "index": 95,
+      "label": "msg_mjquest_title_1064",
+      "flags": 0,
+      "text": "Menangkap Tipe Fighting (04)"
+    },
+    {
+      "index": 96,
+      "label": "msg_mjquest_title_1065",
+      "flags": 0,
+      "text": "Menangkap Tipe Fighting (05)"
+    },
+    {
+      "index": 97,
+      "label": "msg_mjquest_title_1071",
+      "flags": 0,
+      "text": "Menangkap Tipe Poison (01)"
+    },
+    {
+      "index": 98,
+      "label": "msg_mjquest_title_1072",
+      "flags": 0,
+      "text": "Menangkap Tipe Poison (02)"
+    },
+    {
+      "index": 99,
+      "label": "msg_mjquest_title_1073",
+      "flags": 0,
+      "text": "Menangkap Tipe Poison (03)"
+    },
+    {
+      "index": 100,
+      "label": "msg_mjquest_title_1074",
+      "flags": 0,
+      "text": "Menangkap Tipe Poison (04)"
+    },
+    {
+      "index": 101,
+      "label": "msg_mjquest_title_1075",
+      "flags": 0,
+      "text": "Menangkap Tipe Poison (05)"
+    },
+    {
+      "index": 102,
+      "label": "msg_mjquest_title_1081",
+      "flags": 0,
+      "text": "Menangkap Tipe Ground (01)"
+    },
+    {
+      "index": 103,
+      "label": "msg_mjquest_title_1082",
+      "flags": 0,
+      "text": "Menangkap Tipe Ground (02)"
+    },
+    {
+      "index": 104,
+      "label": "msg_mjquest_title_1083",
+      "flags": 0,
+      "text": "Menangkap Tipe Ground (03)"
+    },
+    {
+      "index": 105,
+      "label": "msg_mjquest_title_1084",
+      "flags": 0,
+      "text": "Menangkap Tipe Ground (04)"
+    },
+    {
+      "index": 106,
+      "label": "msg_mjquest_title_1085",
+      "flags": 0,
+      "text": "Menangkap Tipe Ground (05)"
+    },
+    {
+      "index": 107,
+      "label": "msg_mjquest_title_1091",
+      "flags": 0,
+      "text": "Menangkap Tipe Flying (01)"
+    },
+    {
+      "index": 108,
+      "label": "msg_mjquest_title_1092",
+      "flags": 0,
+      "text": "Menangkap Tipe Flying (02)"
+    },
+    {
+      "index": 109,
+      "label": "msg_mjquest_title_1093",
+      "flags": 0,
+      "text": "Menangkap Tipe Flying (03)"
+    },
+    {
+      "index": 110,
+      "label": "msg_mjquest_title_1094",
+      "flags": 0,
+      "text": "Menangkap Tipe Flying (04)"
+    },
+    {
+      "index": 111,
+      "label": "msg_mjquest_title_1095",
+      "flags": 0,
+      "text": "Menangkap Tipe Flying (05)"
+    },
+    {
+      "index": 112,
+      "label": "msg_mjquest_title_1101",
+      "flags": 0,
+      "text": "Menangkap Tipe Psychic (01)"
+    },
+    {
+      "index": 113,
+      "label": "msg_mjquest_title_1102",
+      "flags": 0,
+      "text": "Menangkap Tipe Psychic (02)"
+    },
+    {
+      "index": 114,
+      "label": "msg_mjquest_title_1103",
+      "flags": 0,
+      "text": "Menangkap Tipe Psychic (03)"
+    },
+    {
+      "index": 115,
+      "label": "msg_mjquest_title_1104",
+      "flags": 0,
+      "text": "Menangkap Tipe Psychic (04)"
+    },
+    {
+      "index": 116,
+      "label": "msg_mjquest_title_1105",
+      "flags": 0,
+      "text": "Menangkap Tipe Psychic (05)"
+    },
+    {
+      "index": 117,
+      "label": "msg_mjquest_title_1111",
+      "flags": 0,
+      "text": "Menangkap Tipe Bug (01)"
+    },
+    {
+      "index": 118,
+      "label": "msg_mjquest_title_1112",
+      "flags": 0,
+      "text": "Menangkap Tipe Bug (02)"
+    },
+    {
+      "index": 119,
+      "label": "msg_mjquest_title_1113",
+      "flags": 0,
+      "text": "Menangkap Tipe Bug (03)"
+    },
+    {
+      "index": 120,
+      "label": "msg_mjquest_title_1114",
+      "flags": 0,
+      "text": "Menangkap Tipe Bug (04)"
+    },
+    {
+      "index": 121,
+      "label": "msg_mjquest_title_1115",
+      "flags": 0,
+      "text": "Menangkap Tipe Bug (05)"
+    },
+    {
+      "index": 122,
+      "label": "msg_mjquest_title_1121",
+      "flags": 0,
+      "text": "Menangkap Tipe Rock (01)"
+    },
+    {
+      "index": 123,
+      "label": "msg_mjquest_title_1122",
+      "flags": 0,
+      "text": "Menangkap Tipe Rock (02)"
+    },
+    {
+      "index": 124,
+      "label": "msg_mjquest_title_1123",
+      "flags": 0,
+      "text": "Menangkap Tipe Rock (03)"
+    },
+    {
+      "index": 125,
+      "label": "msg_mjquest_title_1124",
+      "flags": 0,
+      "text": "Menangkap Tipe Rock (04)"
+    },
+    {
+      "index": 126,
+      "label": "msg_mjquest_title_1125",
+      "flags": 0,
+      "text": "Menangkap Tipe Rock (05)"
+    },
+    {
+      "index": 127,
+      "label": "msg_mjquest_title_1131",
+      "flags": 0,
+      "text": "Menangkap Tipe Ghost (01)"
+    },
+    {
+      "index": 128,
+      "label": "msg_mjquest_title_1132",
+      "flags": 0,
+      "text": "Menangkap Tipe Ghost (02)"
+    },
+    {
+      "index": 129,
+      "label": "msg_mjquest_title_1133",
+      "flags": 0,
+      "text": "Menangkap Tipe Ghost (03)"
+    },
+    {
+      "index": 130,
+      "label": "msg_mjquest_title_1134",
+      "flags": 0,
+      "text": "Menangkap Tipe Ghost (04)"
+    },
+    {
+      "index": 131,
+      "label": "msg_mjquest_title_1135",
+      "flags": 0,
+      "text": "Menangkap Tipe Ghost (05)"
+    },
+    {
+      "index": 132,
+      "label": "msg_mjquest_title_1141",
+      "flags": 0,
+      "text": "Menangkap Tipe Dragon (01)"
+    },
+    {
+      "index": 133,
+      "label": "msg_mjquest_title_1142",
+      "flags": 0,
+      "text": "Menangkap Tipe Dragon (02)"
+    },
+    {
+      "index": 134,
+      "label": "msg_mjquest_title_1143",
+      "flags": 0,
+      "text": "Menangkap Tipe Dragon (03)"
+    },
+    {
+      "index": 135,
+      "label": "msg_mjquest_title_1144",
+      "flags": 0,
+      "text": "Menangkap Tipe Dragon (04)"
+    },
+    {
+      "index": 136,
+      "label": "msg_mjquest_title_1145",
+      "flags": 0,
+      "text": "Menangkap Tipe Dragon (05)"
+    },
+    {
+      "index": 137,
+      "label": "msg_mjquest_title_1151",
+      "flags": 0,
+      "text": "Menangkap Tipe Dark (01)"
+    },
+    {
+      "index": 138,
+      "label": "msg_mjquest_title_1152",
+      "flags": 0,
+      "text": "Menangkap Tipe Dark (02)"
+    },
+    {
+      "index": 139,
+      "label": "msg_mjquest_title_1153",
+      "flags": 0,
+      "text": "Menangkap Tipe Dark (03)"
+    },
+    {
+      "index": 140,
+      "label": "msg_mjquest_title_1154",
+      "flags": 0,
+      "text": "Menangkap Tipe Dark (04)"
+    },
+    {
+      "index": 141,
+      "label": "msg_mjquest_title_1155",
+      "flags": 0,
+      "text": "Menangkap Tipe Dark (05)"
+    },
+    {
+      "index": 142,
+      "label": "msg_mjquest_title_1161",
+      "flags": 0,
+      "text": "Menangkap Tipe Steel (01)"
+    },
+    {
+      "index": 143,
+      "label": "msg_mjquest_title_1162",
+      "flags": 0,
+      "text": "Menangkap Tipe Steel (02)"
+    },
+    {
+      "index": 144,
+      "label": "msg_mjquest_title_1163",
+      "flags": 0,
+      "text": "Menangkap Tipe Steel (03)"
+    },
+    {
+      "index": 145,
+      "label": "msg_mjquest_title_1164",
+      "flags": 0,
+      "text": "Menangkap Tipe Steel (04)"
+    },
+    {
+      "index": 146,
+      "label": "msg_mjquest_title_1165",
+      "flags": 0,
+      "text": "Menangkap Tipe Steel (05)"
+    },
+    {
+      "index": 147,
+      "label": "msg_mjquest_title_1171",
+      "flags": 0,
+      "text": "Menangkap Tipe Fairy (01)"
+    },
+    {
+      "index": 148,
+      "label": "msg_mjquest_title_1172",
+      "flags": 0,
+      "text": "Menangkap Tipe Fairy (02)"
+    },
+    {
+      "index": 149,
+      "label": "msg_mjquest_title_1173",
+      "flags": 0,
+      "text": "Menangkap Tipe Fairy (03)"
+    },
+    {
+      "index": 150,
+      "label": "msg_mjquest_title_1174",
+      "flags": 0,
+      "text": "Menangkap Tipe Fairy (04)"
+    },
+    {
+      "index": 151,
+      "label": "msg_mjquest_title_1175",
+      "flags": 0,
+      "text": "Menangkap Tipe Fairy (05)"
+    },
+    {
+      "index": 152,
+      "label": "msg_mjquest_title_1201",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 1"
+    },
+    {
+      "index": 153,
+      "label": "msg_mjquest_title_1202",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 2"
+    },
+    {
+      "index": 154,
+      "label": "msg_mjquest_title_1203",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 3"
+    },
+    {
+      "index": 155,
+      "label": "msg_mjquest_title_1204",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 4"
+    },
+    {
+      "index": 156,
+      "label": "msg_mjquest_title_1205",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 5"
+    },
+    {
+      "index": 157,
+      "label": "msg_mjquest_title_1206",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 6"
+    },
+    {
+      "index": 158,
+      "label": "msg_mjquest_title_1207",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 7"
+    },
+    {
+      "index": 159,
+      "label": "msg_mjquest_title_1208",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 8"
+    },
+    {
+      "index": 160,
+      "label": "msg_mjquest_title_1209",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 9"
+    },
+    {
+      "index": 161,
+      "label": "msg_mjquest_title_1210",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 10"
+    },
+    {
+      "index": 162,
+      "label": "msg_mjquest_title_1211",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 11"
+    },
+    {
+      "index": 163,
+      "label": "msg_mjquest_title_1212",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 12"
+    },
+    {
+      "index": 164,
+      "label": "msg_mjquest_title_1213",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 13"
+    },
+    {
+      "index": 165,
+      "label": "msg_mjquest_title_1214",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 14"
+    },
+    {
+      "index": 166,
+      "label": "msg_mjquest_title_1215",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 15"
+    },
+    {
+      "index": 167,
+      "label": "msg_mjquest_title_1216",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 16"
+    },
+    {
+      "index": 168,
+      "label": "msg_mjquest_title_1217",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 17"
+    },
+    {
+      "index": 169,
+      "label": "msg_mjquest_title_1218",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 18"
+    },
+    {
+      "index": 170,
+      "label": "msg_mjquest_title_1219",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 19"
+    },
+    {
+      "index": 171,
+      "label": "msg_mjquest_title_1220",
+      "flags": 0,
+      "text": "Menyurvei Wild Zone 20"
+    },
+    {
+      "index": 172,
+      "label": "msg_mjquest_title_1301",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (01)"
+    },
+    {
+      "index": 173,
+      "label": "msg_mjquest_title_1302",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (02)"
+    },
+    {
+      "index": 174,
+      "label": "msg_mjquest_title_1303",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (03)"
+    },
+    {
+      "index": 175,
+      "label": "msg_mjquest_title_1304",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (04)"
+    },
+    {
+      "index": 176,
+      "label": "msg_mjquest_title_1305",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (05)"
+    },
+    {
+      "index": 177,
+      "label": "msg_mjquest_title_1306",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (06)"
+    },
+    {
+      "index": 178,
+      "label": "msg_mjquest_title_1307",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (07)"
+    },
+    {
+      "index": 179,
+      "label": "msg_mjquest_title_1308",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (08)"
+    },
+    {
+      "index": 180,
+      "label": "msg_mjquest_title_1309",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (09)"
+    },
+    {
+      "index": 181,
+      "label": "msg_mjquest_title_1310",
+      "flags": 4,
+      "text": "Mengevolusikan Pokémon (10)"
+    },
+    {
+      "index": 182,
+      "label": "msg_mjquest_title_1401",
+      "flags": 4,
+      "text": "Mengevolusikan dengan Item (01)"
+    },
+    {
+      "index": 183,
+      "label": "msg_mjquest_title_1402",
+      "flags": 4,
+      "text": "Mengevolusikan dengan Item (02)"
+    },
+    {
+      "index": 184,
+      "label": "msg_mjquest_title_1403",
+      "flags": 4,
+      "text": "Mengevolusikan dengan Item (03)"
+    },
+    {
+      "index": 185,
+      "label": "msg_mjquest_title_1411",
+      "flags": 4,
+      "text": "Mengevolusikan via Link Trade (01)"
+    },
+    {
+      "index": 186,
+      "label": "msg_mjquest_title_1412",
+      "flags": 4,
+      "text": "Mengevolusikan via Link Trade (02)"
+    },
+    {
+      "index": 187,
+      "label": "msg_mjquest_title_1413",
+      "flags": 4,
+      "text": "Mengevolusikan via Link Trade (03)"
+    },
+    {
+      "index": 188,
+      "label": "msg_mjquest_title_1501",
+      "flags": 0,
+      "text": "Memulihkan Fosil"
+    },
+    {
+      "index": 189,
+      "label": "msg_mjquest_title_1511",
+      "flags": 0,
+      "text": "Bersantai di Kafe"
+    },
+    {
+      "index": 190,
+      "label": "msg_mjquest_title_1522",
+      "flags": 0,
+      "text": "Bersantai di Bangku"
+    },
+    {
+      "index": 191,
+      "label": "msg_mjquest_title_1601",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (01)"
+    },
+    {
+      "index": 192,
+      "label": "msg_mjquest_title_1602",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (02)"
+    },
+    {
+      "index": 193,
+      "label": "msg_mjquest_title_1603",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (03)"
+    },
+    {
+      "index": 194,
+      "label": "msg_mjquest_title_1604",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (04)"
+    },
+    {
+      "index": 195,
+      "label": "msg_mjquest_title_1605",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (05)"
+    },
+    {
+      "index": 196,
+      "label": "msg_mjquest_title_1606",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (06)"
+    },
+    {
+      "index": 197,
+      "label": "msg_mjquest_title_1607",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (07)"
+    },
+    {
+      "index": 198,
+      "label": "msg_mjquest_title_1608",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (08)"
+    },
+    {
+      "index": 199,
+      "label": "msg_mjquest_title_1609",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (09)"
+    },
+    {
+      "index": 200,
+      "label": "msg_mjquest_title_1610",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (10)"
+    },
+    {
+      "index": 201,
+      "label": "msg_mjquest_title_1611",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (11)"
+    },
+    {
+      "index": 202,
+      "label": "msg_mjquest_title_1612",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (12)"
+    },
+    {
+      "index": 203,
+      "label": "msg_mjquest_title_1613",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (13)"
+    },
+    {
+      "index": 204,
+      "label": "msg_mjquest_title_1614",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (14)"
+    },
+    {
+      "index": 205,
+      "label": "msg_mjquest_title_1615",
+      "flags": 0,
+      "text": "Memenangkan Pertarungan Pokémon (15)"
+    },
+    {
+      "index": 206,
+      "label": "msg_mjquest_title_1701",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (01)"
+    },
+    {
+      "index": 207,
+      "label": "msg_mjquest_title_1702",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (02)"
+    },
+    {
+      "index": 208,
+      "label": "msg_mjquest_title_1703",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (03)"
+    },
+    {
+      "index": 209,
+      "label": "msg_mjquest_title_1704",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (04)"
+    },
+    {
+      "index": 210,
+      "label": "msg_mjquest_title_1705",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (05)"
+    },
+    {
+      "index": 211,
+      "label": "msg_mjquest_title_1706",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (06)"
+    },
+    {
+      "index": 212,
+      "label": "msg_mjquest_title_1707",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (07)"
+    },
+    {
+      "index": 213,
+      "label": "msg_mjquest_title_1708",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (08)"
+    },
+    {
+      "index": 214,
+      "label": "msg_mjquest_title_1709",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (09)"
+    },
+    {
+      "index": 215,
+      "label": "msg_mjquest_title_1710",
+      "flags": 0,
+      "text": "Menghancurkan Mega Crystal (10)"
+    },
+    {
+      "index": 216,
+      "label": "msg_mjquest_title_1711",
+      "flags": 4,
+      "text": "Menyelidiki Alpha Anomali"
+    },
+    {
+      "index": 217,
+      "label": "msg_015f639791862838e9c245d24eddd780",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D9}"
+    },
+    {
+      "index": 218,
+      "label": "msg_mjquest_outline_dummy",
+      "flags": 0,
+      "text": "ダミー用"
+    },
+    {
+      "index": 219,
+      "label": "msg_mjquest_outline_zkn",
+      "flags": 0,
+      "text": "Daftarkan berbagai Pokémon ke Pokédex-mu.\nMau ditangkap atau dievolusikan—caranya\nbebas, semuanya dihitung!"
+    },
+    {
+      "index": 220,
+      "label": "msg_mjquest_outline_mgzkn",
+      "flags": 4,
+      "text": "Dapatkan Mega Stone dan daftarkan Mega\nEvolution ke Mega Evolution Pokédex-mu."
+    },
+    {
+      "index": 221,
+      "label": "msg_mjquest_outline_type_01",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Normal. Pokémon\nyang diterima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 222,
+      "label": "msg_mjquest_outline_type_02",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Fire. Pokémon yang\nditerima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 223,
+      "label": "msg_mjquest_outline_type_03",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Water. Pokémon\nyang diterima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 224,
+      "label": "msg_mjquest_outline_type_04",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Electric. Pokémon\nyang diterima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 225,
+      "label": "msg_mjquest_outline_type_05",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Grass. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 226,
+      "label": "msg_mjquest_outline_type_06",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Ice. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 227,
+      "label": "msg_mjquest_outline_type_07",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Fighting. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 228,
+      "label": "msg_mjquest_outline_type_08",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Poison. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 229,
+      "label": "msg_mjquest_outline_type_09",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Ground. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 230,
+      "label": "msg_mjquest_outline_type_10",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Flying. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 231,
+      "label": "msg_mjquest_outline_type_11",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Psychic. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 232,
+      "label": "msg_mjquest_outline_type_12",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Bug. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 233,
+      "label": "msg_mjquest_outline_type_13",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Rock. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 234,
+      "label": "msg_mjquest_outline_type_14",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Ghost. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 235,
+      "label": "msg_mjquest_outline_type_15",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Dragon. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 236,
+      "label": "msg_mjquest_outline_type_16",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Dark. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 237,
+      "label": "msg_mjquest_outline_type_17",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Steel. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 238,
+      "label": "msg_mjquest_outline_type_18",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar tipe Fairy. Pokémon\nyang kamu terima dari orang lain tidak dihitung."
+    },
+    {
+      "index": 239,
+      "label": "msg_mjquest_outline_wzone_01",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 1 ke Pokédex-mu."
+    },
+    {
+      "index": 240,
+      "label": "msg_mjquest_outline_wzone_02",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 2 ke Pokédex-mu."
+    },
+    {
+      "index": 241,
+      "label": "msg_mjquest_outline_wzone_03",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 3 ke Pokédex-mu."
+    },
+    {
+      "index": 242,
+      "label": "msg_mjquest_outline_wzone_04",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 4 ke Pokédex-mu."
+    },
+    {
+      "index": 243,
+      "label": "msg_mjquest_outline_wzone_05",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 5 ke Pokédex-mu."
+    },
+    {
+      "index": 244,
+      "label": "msg_mjquest_outline_wzone_06",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 6 ke Pokédex-mu."
+    },
+    {
+      "index": 245,
+      "label": "msg_mjquest_outline_wzone_07",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 7 ke Pokédex-mu."
+    },
+    {
+      "index": 246,
+      "label": "msg_mjquest_outline_wzone_08",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 8 ke Pokédex-mu."
+    },
+    {
+      "index": 247,
+      "label": "msg_mjquest_outline_wzone_09",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 9 ke Pokédex-mu."
+    },
+    {
+      "index": 248,
+      "label": "msg_mjquest_outline_wzone_10",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 10 ke Pokédex-mu."
+    },
+    {
+      "index": 249,
+      "label": "msg_mjquest_outline_wzone_11",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 11 ke Pokédex-mu."
+    },
+    {
+      "index": 250,
+      "label": "msg_mjquest_outline_wzone_12",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 12 ke Pokédex-mu."
+    },
+    {
+      "index": 251,
+      "label": "msg_mjquest_outline_wzone_13",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 13 ke Pokédex-mu."
+    },
+    {
+      "index": 252,
+      "label": "msg_mjquest_outline_wzone_14",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 14 ke Pokédex-mu."
+    },
+    {
+      "index": 253,
+      "label": "msg_mjquest_outline_wzone_15",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 15 ke Pokédex-mu."
+    },
+    {
+      "index": 254,
+      "label": "msg_mjquest_outline_wzone_16",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 16 ke Pokédex-mu."
+    },
+    {
+      "index": 255,
+      "label": "msg_mjquest_outline_wzone_17",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 17 ke Pokédex-mu."
+    },
+    {
+      "index": 256,
+      "label": "msg_mjquest_outline_wzone_18",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 18 ke Pokédex-mu."
+    },
+    {
+      "index": 257,
+      "label": "msg_mjquest_outline_wzone_19",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 19 ke Pokédex-mu."
+    },
+    {
+      "index": 258,
+      "label": "msg_mjquest_outline_wzone_20",
+      "flags": 0,
+      "text": "Daftarkan semua Pokémon yang bisa ditemukan\nhidup di Wild Zone 20 ke Pokédex-mu."
+    },
+    {
+      "index": 259,
+      "label": "msg_mjquest_outline_snk_01",
+      "flags": 0,
+      "text": "Picu Evolusi Pokémon. Spesies atau cara\napa pun boleh."
+    },
+    {
+      "index": 260,
+      "label": "msg_mjquest_outline_snk_02",
+      "flags": 4,
+      "text": "Pakai Evolution stone atau item lain untuk\nmemicu Evolusi Pokémon. Spesies apa pun\nboleh."
+    },
+    {
+      "index": 261,
+      "label": "msg_mjquest_outline_snk_03",
+      "flags": 0,
+      "text": "Picu Evolusi Pokémon lewat Link Trade.\nSpesies apa pun boleh, tapi hanya dihitung\nkalau kamu yang menerima Pokémon yang\nberevolusi setelah ditukar."
+    },
+    {
+      "index": 262,
+      "label": "msg_mjquest_outline_kaseki",
+      "flags": 0,
+      "text": "Pulihkan Pokémon dari Fossil atau Amber.\nSpesies apa pun boleh."
+    },
+    {
+      "index": 263,
+      "label": "msg_mjquest_outline_cafe",
+      "flags": 0,
+      "text": "Santai dan nikmati waktu di kafe bersama\nPokémon-mu. Kafe mana saja boleh."
+    },
+    {
+      "index": 264,
+      "label": "msg_mjquest_outline_bench",
+      "flags": 0,
+      "text": "Duduk santai di bangku bersama Pokémon-mu.\nKamu bebas pilih bangku mana saja."
+    },
+    {
+      "index": 265,
+      "label": "msg_mjquest_outline_btl",
+      "flags": 0,
+      "text": "Raih kemenangan dalam pertarungan Pokémon\nmelawan Trainer lain. Aturan pertarungan\nmana saja bebas dipakai."
+    },
+    {
+      "index": 266,
+      "label": "msg_mjquest_outline_mgks",
+      "flags": 0,
+      "text": "Suruh Pokémon-mu memakai jurus mereka untuk\nmenghancurkan Mega Crystal."
+    },
+    {
+      "index": 267,
+      "label": "msg_mjquest_outline_irregular",
+      "flags": 0,
+      "text": "Kalahkan alpha Pokémon anomali yang muncul\ndi Wild Zone 3, 5, dan 9. Atau tangkap saja.\nDua-duanya boleh."
+    },
+    {
+      "index": 268,
+      "label": "msg_bcf6f67711a2b562e8874fb1808c122f",
+      "flags": 0,
+      "text": "{VAR:BDFF:010C}"
+    },
+    {
+      "index": 269,
+      "label": "msg_mjquest_purpose",
+      "flags": 0,
+      "text": "Progres survei"
+    }
+  ]
+}

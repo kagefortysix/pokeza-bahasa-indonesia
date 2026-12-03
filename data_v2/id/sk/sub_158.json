@@ -1,0 +1,163 @@
+{
+  "category": "sk",
+  "stem": "sub_158",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_158.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_158_01_talk_01",
+      "flags": 0,
+      "text": "Wah, hari keberuntunganku nih! Kamu persis\nTrainer yang lagi kucari!{VAR:0114:01C5}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_158_01_talk_02",
+      "flags": 0,
+      "text": "...Eh, nggak beruntung juga sih. Aku lagi\nkerepotan berat.{VAR:0114:01C5}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_158_01_talk_03",
+      "flags": 0,
+      "text": "Katanya ada Pokémon gede banget yang\nnyumbat pipa di bawah sini...{VAR:0114:01C5}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_158_01_talk_04",
+      "flags": 4,
+      "text": "Kabarnya sih bukan main gedenya, jadi bakal\nsusah ditangani. Nah, di situ peran kamu!{VAR:0114:01C5}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_158_01_talk_05",
+      "flags": 4,
+      "text": "Kukirim lokasi perkiraan Pokémon itu\nnyangkut, ya. Pakai fitur panduan peta kamu{VAR:BE00}\ndan cek ke sana!{VAR:0114:01C5}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_158_01_talk_06",
+      "flags": 4,
+      "text": "Koordinatnya udah kukirim ke petamu.\nTolong cek masalahnya buatku, ya!{VAR:0114:01C5}"
+    },
+    {
+      "index": 6,
+      "label": "msg_9a088ccd52ff11f4983a3f37206adf8a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_158_10_talk_01",
+      "flags": 4,
+      "text": "Ada Dondozo nyangkut di dalam pipa!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_158_10_talk_02",
+      "flags": 0,
+      "text": "Kamu mungkin bisa membebaskannya dengan\nmenyuruh Pokémon-mu melancarkan Move padanya!"
+    },
+    {
+      "index": 9,
+      "label": "msg_ad8dea908a5916ef9378f33c1b1a85e7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_158_20_talk_01",
+      "flags": 0,
+      "text": "Kamu bikin Dondozo kaget sampai meronta-ronta!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_158_20_talk_02",
+      "flags": 0,
+      "text": "Doh zoh!"
+    },
+    {
+      "index": 12,
+      "label": "msg_81d256a56c4ad42112650bb52953a78f",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_158_21_talk_01",
+      "flags": 0,
+      "text": "Ponselku berhenti mendeteksi Pokémon yang\nnyangkut, jadi aku ke sini. Makhluk APA ini?!{VAR:0114:01C5}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_158_21_talk_02",
+      "flags": 4,
+      "text": "Dondozo, ya? Pantesan aja orang-orang bilang\nukurannya GEDE BANGET!{VAR:0114:01C5}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_158_21_talk_03",
+      "flags": 0,
+      "text": "Dozo..."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_158_21_talk_04",
+      "flags": 4,
+      "text": "Yah, nggak usah minta maaf! Kamu cuma mau\nmeluncur lewat pipa kan! Aku ngerti banget!{VAR:0114:01C5}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_158_21_talk_05",
+      "flags": 4,
+      "text": "Kalau kamu mau, gimana kalau jadi partnerku?{VAR:0114:01C5}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_158_21_talk_06",
+      "flags": 0,
+      "text": "Banyak Pokémon tinggal di gorong-gorong ini,\njadi aku lebih tenang kalau ada kamu!{VAR:0114:01C5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_158_21_talk_07",
+      "flags": 0,
+      "text": "Doh zoh!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_158_21_talk_08",
+      "flags": 0,
+      "text": "Sepertinya sudah beres!{VAR:0114:01C5}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_158_21_talk_09",
+      "flags": 0,
+      "text": "Jangan kira aku lupa sama kamu! Makasih udah\nnyelamatin Dondozo yang luar biasa ini!{VAR:0114:01C5}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_158_21_talk_10",
+      "flags": 4,
+      "text": "Oke, Dondozo. Waktunya mulai kerja!{VAR:0114:01C5}"
+    },
+    {
+      "index": 23,
+      "label": "msg_90500358a53c90f92493b52bcab0c435",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_158_255_talk_01",
+      "flags": 0,
+      "text": "Kerja di gorong-gorong bakal enteng banget\nsekarang, berkat Dondozo hebatku ini!{VAR:0114:01C5}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_158_255_talk_02",
+      "flags": 0,
+      "text": "Doh zoh!"
+    }
+  ]
+}

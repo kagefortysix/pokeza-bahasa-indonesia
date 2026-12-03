@@ -1,0 +1,205 @@
+{
+  "category": "sk",
+  "stem": "sub_199",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_199.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_199_01_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ah, {VAR:0100:0000}. Kudengar kamu selalu\nbekerja keras demi Lumiose, seperti biasa.{VAR:0114:000D}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_199_01_talk_02",
+      "flags": 0,
+      "text": "Mumpung kamu di sini, mau lihat sesuatu\nsebentar?{VAR:0114:000D}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_199_01_select_01",
+      "flags": 0,
+      "text": "Apa itu?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_199_01_select_02",
+      "flags": 4,
+      "text": "Sebuah...Poké Ball?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_199_01_talk_03",
+      "flags": 4,
+      "text": "Ini adalah Pokémon buatan tangan manusia\nsekitar 500 tahun lalu. Namanya Magearna.{VAR:0114:000D}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_199_01_talk_04",
+      "flags": 0,
+      "text": "Kami menemukannya saat proyek pembangunan,\ntapi sepertinya ia sedang dalam kondisi nonaktif.{VAR:0114:000E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_199_01_talk_05",
+      "flags": 4,
+      "text": "Jika ingin membangunkannya, kita harus\nmencari cara menyalakan mekanisme dalamnya.{VAR:0114:000E}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_199_01_talk_06",
+      "flags": 0,
+      "text": "Untuk itu, kita butuh Mega Stone khusus\nmilik Magearna.{VAR:0114:000D}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_199_01_talk_07",
+      "flags": 0,
+      "text": "Tadinya kami meminta AZ membuatnya, tapi\nkarena hal itu tidak mungkin lagi...{VAR:BE01}\nTim kami di Quasartico Inc. yang akan\nmemproduksi batu tersebut.{VAR:0114:000D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_199_01_talk_08",
+      "flags": 0,
+      "text": "Boleh kami minta bantuanmu mengumpulkan\nbahan yang diperlukan, {VAR:0100:0000}?{VAR:BE01}\nKami butuh {VAR:FF00:0006}999 Mega Shard{VAR:FF00:0000} untuk membuat\nMega Stone khusus ini.{VAR:0114:000D}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_199_01_talk_09",
+      "flags": 0,
+      "text": "Magearna sedang dalam kondisi nonaktif."
+    },
+    {
+      "index": 11,
+      "label": "msg_af502d962029927847bffd2f0e1e8026",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_199_10_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kami butuh {VAR:FF00:0006}999 Mega Shard{VAR:FF00:0000},\n{VAR:0100:0000}.{VAR:BE01}\nKami sangat menghargai bantuanmu.{VAR:0114:000D}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_199_10_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Bagus sekali kamu datang,\n{VAR:0100:0000}. Apa kamu sudah membawa\nMega Shard yang dibutuhkan?{VAR:0114:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_199_10_select_01",
+      "flags": 0,
+      "text": "Sudah kubawa kok"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_199_10_select_02",
+      "flags": 0,
+      "text": "Belum lengkap..."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_199_10_talk_03",
+      "flags": 4,
+      "text": "Oh? Kalau begitu, ada perlu apa kamu\ndatang kemari, ya?{VAR:0114:000D}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_199_10_talk_16",
+      "flags": 0,
+      "text": "Kamu menyerahkan 999 Mega Shard!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_199_10_talk_04",
+      "flags": 0,
+      "text": "Terima kasih sudah mengumpulkan semua ini.{VAR:0114:000D}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_199_10_talk_05",
+      "flags": 0,
+      "text": "Tim kami akan langsung mulai memproduksi\nMega Stone untuk Magearna.{VAR:0114:000E}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_199_10_talk_06",
+      "flags": 0,
+      "text": "Mega Stone milik Magearna sudah siap.\nIni dia—Magearnite.{VAR:0114:000E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_199_10_talk_07",
+      "flags": 0,
+      "text": "Coba salurkan energi ke Magearna memakai\nKey Stone di Mega Ring milikmu.{VAR:0114:000D}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_199_10_talk_08",
+      "flags": 0,
+      "text": "*wuuush*"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_199_10_talk_09",
+      "flags": 4,
+      "text": "Ah! Selamat pagi, Magearna. Senang sekali\nakhirnya melihatmu bangun.{VAR:0114:000D}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_199_10_talk_10",
+      "flags": 0,
+      "text": "Benar-benar luar biasa...{VAR:0114:000D}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_199_10_talk_11",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0100:0000}. Kuharap kami bisa\nmengandalkanmu untuk mengenalkan dunia luas\npada Magearna, setelah sekian lama tertidur.{VAR:0114:000D}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_199_10_talk_17",
+      "flags": 0,
+      "text": "Kamu menerima Magearna!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_199_10_talk_12",
+      "flags": 4,
+      "text": "Wah, sayang sekali. Apa semua Box milikmu\nsudah penuh?{VAR:0114:000D}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_199_10_talk_13",
+      "flags": 0,
+      "text": "Tolong jaga Magearna baik-baik, ya.{VAR:0114:000D}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_199_10_talk_14",
+      "flags": 4,
+      "text": "Dan ambil juga Mega Stone ini.{VAR:0114:000D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_199_10_talk_15",
+      "flags": 4,
+      "text": "Aku sangat menghargai semua usahamu menjaga\nkota ini—dan juga {VAR:018B:0001}.{VAR:0114:000D}"
+    },
+    {
+      "index": 31,
+      "label": "msg_9f1062de0b0317ac7938ec41f34bd539",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_199_255_talk_01",
+      "flags": 0,
+      "text": "Saat kamu merasa terhubung dengan orang\ndi sekitarmu, kamu pun akan mencintai tempat\nkamu berada.{VAR:0114:000D}"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "category": "script",
+  "stem": "t1_i006_3",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i006_3.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "t1_i006_3_talk_01",
+      "flags": 0,
+      "text": "Rasa ingin tahu itu bumbu kehidupan!{VAR:BE01}\nMaksudku, cepat selesaikan tugas riset itu,\nNak. Aku nggak tambah muda di sini.{VAR:0114:0007}"
+    },
+    {
+      "index": 1,
+      "label": "t1_i006_3_talk_02",
+      "flags": 0,
+      "text": "Lihat dirimu, si jenius riset! Kamu sudah\nmenyelesaikan semua tugas dariku!{VAR:BE01}\nTerus ikuti rasa ingin tahumu, Nak. Firasatku\nbilang itu akan membawamu ke hidup yang seru.{VAR:0114:0007}"
+    },
+    {
+      "index": 2,
+      "label": "t1_i006_3_bg_01",
+      "flags": 0,
+      "text": "Ada foto-foto Profesor Sycamore, mantan\ndirektur Pokémon Research Lab.{VAR:BE01}\nMeski cuma foto, seakan-akan tercium samar\naroma parfum darinya..."
+    }
+  ]
+}

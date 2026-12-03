@@ -1,0 +1,1873 @@
+{
+  "category": "common",
+  "stem": "tokuseiinfo",
+  "rel_dat_path": "ik_message/dat/English/common/tokuseiinfo.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "TOKUSEIINFO_000",
+      "flags": 0,
+      "text": "-"
+    },
+    {
+      "index": 1,
+      "label": "TOKUSEIINFO_001",
+      "flags": 0,
+      "text": "Dengan mengeluarkan bau busuk saat menyerang,\nPokémon ini bisa membuat target gentar."
+    },
+    {
+      "index": 2,
+      "label": "TOKUSEIINFO_002",
+      "flags": 0,
+      "text": "Pokémon ini menurunkan hujan saat masuk ke\npertarungan."
+    },
+    {
+      "index": 3,
+      "label": "TOKUSEIINFO_003",
+      "flags": 0,
+      "text": "Stat Speed Pokémon ini naik setiap giliran."
+    },
+    {
+      "index": 4,
+      "label": "TOKUSEIINFO_004",
+      "flags": 0,
+      "text": "Zirah keras melindungi Pokémon ini dari\nserangan kritis."
+    },
+    {
+      "index": 5,
+      "label": "TOKUSEIINFO_005",
+      "flags": 0,
+      "text": "Pokémon ini tak bisa tumbang oleh satu serangan\nselama HP-nya penuh. Jurus one-hit KO juga tidak\nakan bisa menumbangkannya."
+    },
+    {
+      "index": 6,
+      "label": "TOKUSEIINFO_006",
+      "flags": 0,
+      "text": "Pokémon ini melembapkan sekitarnya, mencegah\nsemua Pokémon memakai jurus peledak seperti\nSelf-Destruct."
+    },
+    {
+      "index": 7,
+      "label": "TOKUSEIINFO_007",
+      "flags": 0,
+      "text": "Tubuh lentur Pokémon ini mencegahnya terkena\nlumpuh."
+    },
+    {
+      "index": 8,
+      "label": "TOKUSEIINFO_008",
+      "flags": 0,
+      "text": "Meningkatkan daya hindar Pokémon ini saat\nbadai pasir."
+    },
+    {
+      "index": 9,
+      "label": "TOKUSEIINFO_009",
+      "flags": 0,
+      "text": "Tubuh Pokémon ini bermuatan listrik statis dan\nbisa melumpuhkan penyerang yang menyentuhnya."
+    },
+    {
+      "index": 10,
+      "label": "TOKUSEIINFO_010",
+      "flags": 4,
+      "text": "Jika terkena jurus tipe Electric, HP Pokémon\nini justru pulih alih-alih menerima damage."
+    },
+    {
+      "index": 11,
+      "label": "TOKUSEIINFO_011",
+      "flags": 4,
+      "text": "Jika terkena jurus tipe Water, HP Pokémon ini\njustru pulih alih-alih menerima damage."
+    },
+    {
+      "index": 12,
+      "label": "TOKUSEIINFO_012",
+      "flags": 0,
+      "text": "Pokémon ini masa bodoh, sehingga kebal dari\nrasa terpikat, provokasi, atau efek Intimidate."
+    },
+    {
+      "index": 13,
+      "label": "TOKUSEIINFO_013",
+      "flags": 4,
+      "text": "Menghilangkan semua efek cuaca."
+    },
+    {
+      "index": 14,
+      "label": "TOKUSEIINFO_014",
+      "flags": 0,
+      "text": "Mata majemuk Pokémon ini meningkatkan akurasinya."
+    },
+    {
+      "index": 15,
+      "label": "TOKUSEIINFO_015",
+      "flags": 0,
+      "text": "Insomnia membuat Pokémon ini tidak bisa tertidur."
+    },
+    {
+      "index": 16,
+      "label": "TOKUSEIINFO_016",
+      "flags": 0,
+      "text": "Tipe Pokémon ini berubah mengikuti tipe jurus\nyang menyerangnya."
+    },
+    {
+      "index": 17,
+      "label": "TOKUSEIINFO_017",
+      "flags": 0,
+      "text": "Sistem imun Pokémon ini mencegahnya keracunan."
+    },
+    {
+      "index": 18,
+      "label": "TOKUSEIINFO_018",
+      "flags": 4,
+      "text": "Jika terkena jurus tipe Fire, Pokémon ini\nmenyerap apinya untuk memperkuat jurus tipe\nFire miliknya sendiri."
+    },
+    {
+      "index": 19,
+      "label": "TOKUSEIINFO_019",
+      "flags": 0,
+      "text": "Serbuk pelindung menjaga Pokémon ini dari efek\ntambahan jurus."
+    },
+    {
+      "index": 20,
+      "label": "TOKUSEIINFO_020",
+      "flags": 0,
+      "text": "Pokémon ini berpegang pada temponya sendiri,\nmencegahnya menjadi bingung atau terkena\nIntimidate."
+    },
+    {
+      "index": 21,
+      "label": "TOKUSEIINFO_021",
+      "flags": 0,
+      "text": "Pokémon ini memakai pengisap agar tak bergeser.\nIni melindunginya dari jurus dan item yang\nmemaksanya bertukar."
+    },
+    {
+      "index": 22,
+      "label": "TOKUSEIINFO_022",
+      "flags": 0,
+      "text": "Saat masuk ke pertarungan, Pokémon ini\nmengintimidasi Pokémon lawan hingga ciut,\nmenurunkan stat Attack mereka."
+    },
+    {
+      "index": 23,
+      "label": "TOKUSEIINFO_023",
+      "flags": 0,
+      "text": "Pokémon ini menginjak bayangan Pokémon lawan\nagar mereka tidak bisa kabur atau bertukar."
+    },
+    {
+      "index": 24,
+      "label": "TOKUSEIINFO_024",
+      "flags": 0,
+      "text": "Kulit kasar Pokémon ini melukai penyerang yang\nmenyentuhnya secara langsung."
+    },
+    {
+      "index": 25,
+      "label": "TOKUSEIINFO_025",
+      "flags": 4,
+      "text": "Kekuatan misteriusnya membuat hanya jurus yang\nsangat efektif yang bisa mengenainya."
+    },
+    {
+      "index": 26,
+      "label": "TOKUSEIINFO_026",
+      "flags": 0,
+      "text": "Dengan melayang di udara, Pokémon ini kebal\nsepenuhnya terhadap semua jurus tipe Ground."
+    },
+    {
+      "index": 27,
+      "label": "TOKUSEIINFO_027",
+      "flags": 0,
+      "text": "Menyentuh Pokémon ini bisa membuat penyerang\nkeracunan, tertidur, atau lumpuh."
+    },
+    {
+      "index": 28,
+      "label": "TOKUSEIINFO_028",
+      "flags": 4,
+      "text": "Jika dibuat terbakar, lumpuh, atau keracunan\noleh Pokémon lain, Pokémon tersebut akan\nterkena status yang sama."
+    },
+    {
+      "index": 29,
+      "label": "TOKUSEIINFO_029",
+      "flags": 0,
+      "text": "Mencegah jurus atau Ability Pokémon lain\nmenurunkan stat Pokémon ini."
+    },
+    {
+      "index": 30,
+      "label": "TOKUSEIINFO_030",
+      "flags": 0,
+      "text": "Kondisi status Pokémon ini langsung sembuh saat\nditarik keluar."
+    },
+    {
+      "index": 31,
+      "label": "TOKUSEIINFO_031",
+      "flags": 0,
+      "text": "Pokémon ini menarik semua jurus tipe Electric.\nAlih-alih menerima damage, stat Sp. Atk-nya\njustru naik."
+    },
+    {
+      "index": 32,
+      "label": "TOKUSEIINFO_032",
+      "flags": 0,
+      "text": "Meningkatkan peluang munculnya efek tambahan\nsaat Pokémon ini memakai jurusnya."
+    },
+    {
+      "index": 33,
+      "label": "TOKUSEIINFO_033",
+      "flags": 0,
+      "text": "Meningkatkan stat Speed Pokémon ini saat hujan."
+    },
+    {
+      "index": 34,
+      "label": "TOKUSEIINFO_034",
+      "flags": 0,
+      "text": "Meningkatkan stat Speed Pokémon ini saat terik\nmatahari."
+    },
+    {
+      "index": 35,
+      "label": "TOKUSEIINFO_035",
+      "flags": 0,
+      "text": "Dengan menerangi sekitar, Pokémon ini mencegah\nakurasinya diturunkan."
+    },
+    {
+      "index": 36,
+      "label": "TOKUSEIINFO_036",
+      "flags": 0,
+      "text": "Saat masuk ke pertarungan, Pokémon ini menyalin\nAbility milik Pokémon lawan."
+    },
+    {
+      "index": 37,
+      "label": "TOKUSEIINFO_037",
+      "flags": 0,
+      "text": "Menggandakan stat Attack Pokémon ini."
+    },
+    {
+      "index": 38,
+      "label": "TOKUSEIINFO_038",
+      "flags": 0,
+      "text": "Menyentuh Pokémon ini bisa membuat penyerang\nkeracunan."
+    },
+    {
+      "index": 39,
+      "label": "TOKUSEIINFO_039",
+      "flags": 0,
+      "text": "Fokus tajam Pokémon ini mencegahnya gentar\natau terkena efek Intimidate."
+    },
+    {
+      "index": 40,
+      "label": "TOKUSEIINFO_040",
+      "flags": 0,
+      "text": "Lapisan magma panas Pokémon ini mencegahnya\nmembeku."
+    },
+    {
+      "index": 41,
+      "label": "TOKUSEIINFO_041",
+      "flags": 0,
+      "text": "Selubung air Pokémon ini mencegahnya terbakar."
+    },
+    {
+      "index": 42,
+      "label": "TOKUSEIINFO_042",
+      "flags": 0,
+      "text": "Mencegah Pokémon tipe Steel kabur dengan menarik\nmereka memakai gaya magnet."
+    },
+    {
+      "index": 43,
+      "label": "TOKUSEIINFO_043",
+      "flags": 0,
+      "text": "Kedap suara membuat Pokémon ini kebal penuh\nterhadap semua jurus berbasis suara."
+    },
+    {
+      "index": 44,
+      "label": "TOKUSEIINFO_044",
+      "flags": 0,
+      "text": "Pokémon ini perlahan memulihkan HP saat hujan."
+    },
+    {
+      "index": 45,
+      "label": "TOKUSEIINFO_045",
+      "flags": 0,
+      "text": "Pokémon ini memicu badai pasir saat masuk\nke pertarungan."
+    },
+    {
+      "index": 46,
+      "label": "TOKUSEIINFO_046",
+      "flags": 0,
+      "text": "Menekan Pokémon lain sehingga mereka memakai\nlebih banyak PP saat menggunakan jurus."
+    },
+    {
+      "index": 47,
+      "label": "TOKUSEIINFO_047",
+      "flags": 0,
+      "text": "Dilindungi lapisan lemak tebal yang mengurangi\nsetengah damage dari jurus tipe Fire dan Ice."
+    },
+    {
+      "index": 48,
+      "label": "TOKUSEIINFO_048",
+      "flags": 0,
+      "text": "Pokémon ini terbangun dari tidur dua kali\nlebih cepat dari Pokémon lain."
+    },
+    {
+      "index": 49,
+      "label": "TOKUSEIINFO_049",
+      "flags": 0,
+      "text": "Kontak dengan Pokémon ini bisa membakar penyerang."
+    },
+    {
+      "index": 50,
+      "label": "TOKUSEIINFO_050",
+      "flags": 4,
+      "text": "Memastikan bisa kabur dari Pokémon liar."
+    },
+    {
+      "index": 51,
+      "label": "TOKUSEIINFO_051",
+      "flags": 0,
+      "text": "Mata tajam Pokémon ini mencegah akurasinya\nditurunkan."
+    },
+    {
+      "index": 52,
+      "label": "TOKUSEIINFO_052",
+      "flags": 0,
+      "text": "Capit kuat kebanggaannya mencegah Pokémon lain\nmenurunkan stat Attack miliknya."
+    },
+    {
+      "index": 53,
+      "label": "TOKUSEIINFO_053",
+      "flags": 0,
+      "text": "Bisa memungut item yang dipakai Pokémon lain\nsaat bertarung, serta memungut item di luar\npertarungan."
+    },
+    {
+      "index": 54,
+      "label": "TOKUSEIINFO_054",
+      "flags": 4,
+      "text": "Setiap kali memakai jurus, Pokémon ini akan\nbermalas-malasan di giliran berikutnya."
+    },
+    {
+      "index": 55,
+      "label": "TOKUSEIINFO_055",
+      "flags": 0,
+      "text": "Meningkatkan stat Attack, tapi menurunkan akurasinya."
+    },
+    {
+      "index": 56,
+      "label": "TOKUSEIINFO_056",
+      "flags": 0,
+      "text": "Bisa membuat penyerang yang melakukan kontak\nlangsung jatuh hati padanya."
+    },
+    {
+      "index": 57,
+      "label": "TOKUSEIINFO_057",
+      "flags": 0,
+      "text": "Meningkatkan stat Sp. Atk jika rekan dengan\nAbility Plus atau Minus juga bertarung."
+    },
+    {
+      "index": 58,
+      "label": "TOKUSEIINFO_058",
+      "flags": 0,
+      "text": "Meningkatkan stat Sp. Atk jika rekan dengan\nAbility Plus atau Minus juga bertarung."
+    },
+    {
+      "index": 59,
+      "label": "TOKUSEIINFO_059",
+      "flags": 0,
+      "text": "Berubah wujud mengikuti cuaca untuk berganti\ntipe menjadi Water, Fire, atau Ice."
+    },
+    {
+      "index": 60,
+      "label": "TOKUSEIINFO_060",
+      "flags": 0,
+      "text": "Item yang dipegang menempel di tubuh lengketnya\ndan tak bisa dilepas oleh Pokémon lain."
+    },
+    {
+      "index": 61,
+      "label": "TOKUSEIINFO_061",
+      "flags": 0,
+      "text": "Bisa menyembuhkan kondisi statusnya sendiri\ndengan berganti kulit."
+    },
+    {
+      "index": 62,
+      "label": "TOKUSEIINFO_062",
+      "flags": 4,
+      "text": "Saking bernyalinya, kondisi status justru\nmeningkatkan stat Attack Pokémon ini."
+    },
+    {
+      "index": 63,
+      "label": "TOKUSEIINFO_063",
+      "flags": 0,
+      "text": "Sisik indahnya meningkatkan stat Defense\njika Pokémon ini terkena kondisi status."
+    },
+    {
+      "index": 64,
+      "label": "TOKUSEIINFO_064",
+      "flags": 0,
+      "text": "Bau menyengat cairan yang dikeluarkannya\nmelukai penyerang yang memakai jurus isap HP."
+    },
+    {
+      "index": 65,
+      "label": "TOKUSEIINFO_065",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Grass saat HP\nPokémon ini menipis."
+    },
+    {
+      "index": 66,
+      "label": "TOKUSEIINFO_066",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Fire saat HP\nPokémon ini menipis."
+    },
+    {
+      "index": 67,
+      "label": "TOKUSEIINFO_067",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Water saat HP\nPokémon ini menipis."
+    },
+    {
+      "index": 68,
+      "label": "TOKUSEIINFO_068",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Bug saat HP\nPokémon ini menipis."
+    },
+    {
+      "index": 69,
+      "label": "TOKUSEIINFO_069",
+      "flags": 0,
+      "text": "Melindungi Pokémon ini dari damage pantulan."
+    },
+    {
+      "index": 70,
+      "label": "TOKUSEIINFO_070",
+      "flags": 0,
+      "text": "Membuat cahaya matahari terik saat Pokémon ini\nmasuk ke pertarungan."
+    },
+    {
+      "index": 71,
+      "label": "TOKUSEIINFO_071",
+      "flags": 0,
+      "text": "Mencegah Pokémon lawan kabur dari pertarungan."
+    },
+    {
+      "index": 72,
+      "label": "TOKUSEIINFO_072",
+      "flags": 0,
+      "text": "Pokémon ini penuh semangat sehingga tidak\nbisa tertidur."
+    },
+    {
+      "index": 73,
+      "label": "TOKUSEIINFO_073",
+      "flags": 0,
+      "text": "Dilindungi asap putih yang mencegah Pokémon\nlain menurunkan stat miliknya."
+    },
+    {
+      "index": 74,
+      "label": "TOKUSEIINFO_074",
+      "flags": 4,
+      "text": "Dengan kekuatan murninya, Pokémon ini\nmenggandakan stat Attack miliknya."
+    },
+    {
+      "index": 75,
+      "label": "TOKUSEIINFO_075",
+      "flags": 4,
+      "text": "Cangkang keras melindunginya dari serangan kritis."
+    },
+    {
+      "index": 76,
+      "label": "TOKUSEIINFO_076",
+      "flags": 4,
+      "text": "Menghilangkan semua efek cuaca."
+    },
+    {
+      "index": 77,
+      "label": "TOKUSEIINFO_077",
+      "flags": 0,
+      "text": "Meningkatkan penghindaran saat Pokémon ini bingung."
+    },
+    {
+      "index": 78,
+      "label": "TOKUSEIINFO_078",
+      "flags": 0,
+      "text": "Tak terkena damage dari jurus tipe Electric,\nmalahan stat Speed-nya yang meningkat."
+    },
+    {
+      "index": 79,
+      "label": "TOKUSEIINFO_079",
+      "flags": 0,
+      "text": "Jiwa kompetitifnya memberi damage lebih besar\nke Pokémon sesama jenis, tapi lebih kecil ke\nlawan jenis."
+    },
+    {
+      "index": 80,
+      "label": "TOKUSEIINFO_080",
+      "flags": 0,
+      "text": "Tekadnya meningkatkan stat Speed setiap kali\nPokémon ini gentar."
+    },
+    {
+      "index": 81,
+      "label": "TOKUSEIINFO_081",
+      "flags": 0,
+      "text": "Meningkatkan penghindaran Pokémon ini saat bersalju."
+    },
+    {
+      "index": 82,
+      "label": "TOKUSEIINFO_082",
+      "flags": 4,
+      "text": "Jika memegang Berry yang dimakan saat HP tipis,\nBerry itu akan dimakan saat HP tersisa setengah\natau kurang."
+    },
+    {
+      "index": 83,
+      "label": "TOKUSEIINFO_083",
+      "flags": 0,
+      "text": "Pokémon ini murka saat kena serangan kritis,\ndan langsung memaksimalkan stat Attack-nya."
+    },
+    {
+      "index": 84,
+      "label": "TOKUSEIINFO_084",
+      "flags": 0,
+      "text": "Meningkatkan stat Speed jika item yang dipegang\nterpakai atau hilang."
+    },
+    {
+      "index": 85,
+      "label": "TOKUSEIINFO_085",
+      "flags": 0,
+      "text": "Tubuh tahan panasnya mengurangi setengah\ndamage dari jurus tipe Fire."
+    },
+    {
+      "index": 86,
+      "label": "TOKUSEIINFO_086",
+      "flags": 0,
+      "text": "Menggandakan efek perubahan stat Pokémon ini."
+    },
+    {
+      "index": 87,
+      "label": "TOKUSEIINFO_087",
+      "flags": 0,
+      "text": "Memulihkan HP saat hujan atau kena jurus tipe\nWater. Mengurangi HP di terik matahari dan\nmenambah damage dari jurus tipe Fire."
+    },
+    {
+      "index": 88,
+      "label": "TOKUSEIINFO_088",
+      "flags": 0,
+      "text": "Membandingkan Defense dan Sp. Def Pokémon\nlawan, lalu menaikkan Attack atau Sp. Atk\nyang lebih efektif."
+    },
+    {
+      "index": 89,
+      "label": "TOKUSEIINFO_089",
+      "flags": 0,
+      "text": "Memperkuat jurus pukulan."
+    },
+    {
+      "index": 90,
+      "label": "TOKUSEIINFO_090",
+      "flags": 4,
+      "text": "Jika keracunan, HP-nya malah pulih alih-alih\nmenerima damage."
+    },
+    {
+      "index": 91,
+      "label": "TOKUSEIINFO_091",
+      "flags": 0,
+      "text": "Memperkuat jurus yang tipenya sama dengan Pokémon ini."
+    },
+    {
+      "index": 92,
+      "label": "TOKUSEIINFO_092",
+      "flags": 0,
+      "text": "Memaksimalkan jumlah serangan pada jurus bertubi-tubi."
+    },
+    {
+      "index": 93,
+      "label": "TOKUSEIINFO_093",
+      "flags": 0,
+      "text": "Menyembuhkan kondisi status Pokémon ini saat hujan."
+    },
+    {
+      "index": 94,
+      "label": "TOKUSEIINFO_094",
+      "flags": 4,
+      "text": "Saat terik matahari, stat Sp. Atk meningkat,\ntapi HP berkurang setiap giliran."
+    },
+    {
+      "index": 95,
+      "label": "TOKUSEIINFO_095",
+      "flags": 0,
+      "text": "Meningkatkan stat Speed jika Pokémon ini terkena\nkondisi status."
+    },
+    {
+      "index": 96,
+      "label": "TOKUSEIINFO_096",
+      "flags": 4,
+      "text": "Semua jurusnya berubah menjadi tipe Normal.\nKekuatan jurus tersebut sedikit meningkat."
+    },
+    {
+      "index": 97,
+      "label": "TOKUSEIINFO_097",
+      "flags": 4,
+      "text": "Jika serangannya menghasilkan serangan kritis,\ndamage-nya meningkat jauh lebih besar."
+    },
+    {
+      "index": 98,
+      "label": "TOKUSEIINFO_098",
+      "flags": 0,
+      "text": "Pokémon ini hanya menerima damage dari serangan."
+    },
+    {
+      "index": 99,
+      "label": "TOKUSEIINFO_099",
+      "flags": 0,
+      "text": "Memakai taktik tanpa pertahanan agar serangan\nmasuk maupun keluar selalu mengenai sasaran."
+    },
+    {
+      "index": 100,
+      "label": "TOKUSEIINFO_100",
+      "flags": 0,
+      "text": "Pokémon ini selalu memakai jurusnya paling akhir."
+    },
+    {
+      "index": 101,
+      "label": "TOKUSEIINFO_101",
+      "flags": 0,
+      "text": "Memperkuat jurus lemah agar Pokémon ini bisa\nmenghasilkan damage lebih besar."
+    },
+    {
+      "index": 102,
+      "label": "TOKUSEIINFO_102",
+      "flags": 0,
+      "text": "Mencegah kondisi status saat matahari terik."
+    },
+    {
+      "index": 103,
+      "label": "TOKUSEIINFO_103",
+      "flags": 0,
+      "text": "Pokémon ini tidak bisa memakai item yang dipegang."
+    },
+    {
+      "index": 104,
+      "label": "TOKUSEIINFO_104",
+      "flags": 0,
+      "text": "Jurus Pokémon ini tidak terhalang oleh Ability\nmilik target."
+    },
+    {
+      "index": 105,
+      "label": "TOKUSEIINFO_105",
+      "flags": 0,
+      "text": "Sangat beruntung hingga peluang serangan\nkritis jurusnya meningkat."
+    },
+    {
+      "index": 106,
+      "label": "TOKUSEIINFO_106",
+      "flags": 0,
+      "text": "Melukai penyerang jika berhasil menumbangkannya\ndengan jurus kontak langsung."
+    },
+    {
+      "index": 107,
+      "label": "TOKUSEIINFO_107",
+      "flags": 0,
+      "text": "Pokémon ini bisa merasakan jurus berbahaya\nmilik Pokémon lawan."
+    },
+    {
+      "index": 108,
+      "label": "TOKUSEIINFO_108",
+      "flags": 0,
+      "text": "Saat masuk ke pertarungan, bisa mengetahui\nsalah satu jurus yang dimiliki Pokémon lawan."
+    },
+    {
+      "index": 109,
+      "label": "TOKUSEIINFO_109",
+      "flags": 0,
+      "text": "Saat menyerang, Pokémon ini mengabaikan\nperubahan stat milik target."
+    },
+    {
+      "index": 110,
+      "label": "TOKUSEIINFO_110",
+      "flags": 0,
+      "text": "Jurus yang “kurang efektif” bisa digunakan\nuntuk memberi damage normal."
+    },
+    {
+      "index": 111,
+      "label": "TOKUSEIINFO_111",
+      "flags": 0,
+      "text": "Mengurangi kekuatan serangan sangat efektif\nyang mengenai Pokémon ini."
+    },
+    {
+      "index": 112,
+      "label": "TOKUSEIINFO_112",
+      "flags": 0,
+      "text": "Selama lima giliran, stat Attack dan Speed\nPokémon ini berkurang setengahnya."
+    },
+    {
+      "index": 113,
+      "label": "TOKUSEIINFO_113",
+      "flags": 0,
+      "text": "Bisa mengenai Pokémon tipe Ghost dengan jurus\ntipe Normal dan Fighting. Juga kebal terhadap\nIntimidate."
+    },
+    {
+      "index": 114,
+      "label": "TOKUSEIINFO_114",
+      "flags": 0,
+      "text": "Menarik semua jurus tipe Water. Alih-alih kena\ndamage, stat Sp. Atk-nya yang meningkat."
+    },
+    {
+      "index": 115,
+      "label": "TOKUSEIINFO_115",
+      "flags": 0,
+      "text": "Pokémon ini perlahan memulihkan HP saat bersalju."
+    },
+    {
+      "index": 116,
+      "label": "TOKUSEIINFO_116",
+      "flags": 0,
+      "text": "Mengurangi kekuatan serangan sangat efektif\nyang mengenai Pokémon ini."
+    },
+    {
+      "index": 117,
+      "label": "TOKUSEIINFO_117",
+      "flags": 0,
+      "text": "Pokémon ini menurunkan salju saat masuk pertarungan."
+    },
+    {
+      "index": 118,
+      "label": "TOKUSEIINFO_118",
+      "flags": 0,
+      "text": "Pokémon ini mungkin mengumpulkan Honey setelah bertarung."
+    },
+    {
+      "index": 119,
+      "label": "TOKUSEIINFO_119",
+      "flags": 0,
+      "text": "Saat masuk ke pertarungan, bisa memeriksa\nitem yang dipegang Pokémon lawan."
+    },
+    {
+      "index": 120,
+      "label": "TOKUSEIINFO_120",
+      "flags": 0,
+      "text": "Memperkuat jurus yang memiliki damage pantulan."
+    },
+    {
+      "index": 121,
+      "label": "TOKUSEIINFO_121",
+      "flags": 0,
+      "text": "Mengubah tipe Pokémon ini sesuai Plate yang dipegang."
+    },
+    {
+      "index": 122,
+      "label": "TOKUSEIINFO_122",
+      "flags": 0,
+      "text": "Meningkatkan stat Attack dan Sp. Def diri dan\nrekan saat matahari terik."
+    },
+    {
+      "index": 123,
+      "label": "TOKUSEIINFO_123",
+      "flags": 0,
+      "text": "Melukai Pokémon lawan yang sedang tertidur."
+    },
+    {
+      "index": 124,
+      "label": "TOKUSEIINFO_124",
+      "flags": 0,
+      "text": "Mencuri item yang dipegang penyerang yang\nmelakukan kontak langsung dengannya."
+    },
+    {
+      "index": 125,
+      "label": "TOKUSEIINFO_125",
+      "flags": 0,
+      "text": "Menghilangkan efek tambahan dari jurusnya,\ntapi meningkatkan kekuatan jurus tersebut."
+    },
+    {
+      "index": 126,
+      "label": "TOKUSEIINFO_126",
+      "flags": 0,
+      "text": "Membalikkan semua perubahan stat Pokémon ini,\njadi upaya menaikkan stat malah menurunkannya—\ndan sebaliknya."
+    },
+    {
+      "index": 127,
+      "label": "TOKUSEIINFO_127",
+      "flags": 4,
+      "text": "Membuat Pokémon lawan gugup hingga tak bisa\nmemakan Berry."
+    },
+    {
+      "index": 128,
+      "label": "TOKUSEIINFO_128",
+      "flags": 4,
+      "text": "Jika ada stat-nya yang diturunkan Pokémon\nlawan, stat Attack-nya naik drastis."
+    },
+    {
+      "index": 129,
+      "label": "TOKUSEIINFO_129",
+      "flags": 0,
+      "text": "Mengurangi setengah stat Attack dan Sp. Atk\nsaat HP-nya tersisa setengah atau kurang."
+    },
+    {
+      "index": 130,
+      "label": "TOKUSEIINFO_130",
+      "flags": 0,
+      "text": "Bisa menonaktifkan jurus yang baru saja\nmemberi damage pada Pokémon ini."
+    },
+    {
+      "index": 131,
+      "label": "TOKUSEIINFO_131",
+      "flags": 0,
+      "text": "Terkadang menyembuhkan kondisi status milik\nrekan Pokémon ini."
+    },
+    {
+      "index": 132,
+      "label": "TOKUSEIINFO_132",
+      "flags": 0,
+      "text": "Mengurangi damage yang diterima rekan."
+    },
+    {
+      "index": 133,
+      "label": "TOKUSEIINFO_133",
+      "flags": 0,
+      "text": "Stat Defense turun saat menerima damage dari\njurus fisik, tapi stat Speed-nya meningkat\ndrastis."
+    },
+    {
+      "index": 134,
+      "label": "TOKUSEIINFO_134",
+      "flags": 0,
+      "text": "Menggandakan berat badan Pokémon ini."
+    },
+    {
+      "index": 135,
+      "label": "TOKUSEIINFO_135",
+      "flags": 0,
+      "text": "Membagi dua berat Pokémon ini."
+    },
+    {
+      "index": 136,
+      "label": "TOKUSEIINFO_136",
+      "flags": 0,
+      "text": "Mengurangi damage yang diterima Pokémon ini\nsaat HP-nya penuh."
+    },
+    {
+      "index": 137,
+      "label": "TOKUSEIINFO_137",
+      "flags": 0,
+      "text": "Memperkuat jurus fisik saat Pokémon ini\nkeracunan."
+    },
+    {
+      "index": 138,
+      "label": "TOKUSEIINFO_138",
+      "flags": 0,
+      "text": "Memperkuat jurus spesial saat Pokémon ini terbakar."
+    },
+    {
+      "index": 139,
+      "label": "TOKUSEIINFO_139",
+      "flags": 0,
+      "text": "Mungkin memunculkan Berry lagi setelah dipakai."
+    },
+    {
+      "index": 140,
+      "label": "TOKUSEIINFO_140",
+      "flags": 0,
+      "text": "Pokémon ini membaca dan menghindari serangan\ndari sekutunya."
+    },
+    {
+      "index": 141,
+      "label": "TOKUSEIINFO_141",
+      "flags": 4,
+      "text": "Tiap giliran, satu stat Pokémon ini naik tajam\ntapi stat lainnya akan turun."
+    },
+    {
+      "index": 142,
+      "label": "TOKUSEIINFO_142",
+      "flags": 0,
+      "text": "Pokémon ini tak terkena damage badai pasir,\ndan terlindungi dari efek serbuk atau spora."
+    },
+    {
+      "index": 143,
+      "label": "TOKUSEIINFO_143",
+      "flags": 0,
+      "text": "Mungkin meracuni target saat bersentuhan."
+    },
+    {
+      "index": 144,
+      "label": "TOKUSEIINFO_144",
+      "flags": 0,
+      "text": "HP Pokémon ini pulih sedikit saat ditarik\ndari pertarungan."
+    },
+    {
+      "index": 145,
+      "label": "TOKUSEIINFO_145",
+      "flags": 0,
+      "text": "Mencegah stat Defense Pokémon ini\nditurunkan."
+    },
+    {
+      "index": 146,
+      "label": "TOKUSEIINFO_146",
+      "flags": 0,
+      "text": "Meningkatkan stat Speed Pokémon ini saat badai pasir."
+    },
+    {
+      "index": 147,
+      "label": "TOKUSEIINFO_147",
+      "flags": 0,
+      "text": "Membuat jurus status lebih sering meleset ke Pokémon ini."
+    },
+    {
+      "index": 148,
+      "label": "TOKUSEIINFO_148",
+      "flags": 0,
+      "text": "Memperkuat jurus Pokémon ini jika bertindak\npaling akhir di giliran tersebut."
+    },
+    {
+      "index": 149,
+      "label": "TOKUSEIINFO_149",
+      "flags": 0,
+      "text": "Mengelabui lawan dengan menyamar menjadi\nPokémon terakhir di tim Trainer saat masuk."
+    },
+    {
+      "index": 150,
+      "label": "TOKUSEIINFO_150",
+      "flags": 0,
+      "text": "Pokémon ini mengubah dirinya menjadi Pokémon\nyang sedang dihadapinya."
+    },
+    {
+      "index": 151,
+      "label": "TOKUSEIINFO_151",
+      "flags": 0,
+      "text": "Jurus Pokémon ini menembus pelindung,\nsubstitute, dan efek serupa milik target."
+    },
+    {
+      "index": 152,
+      "label": "TOKUSEIINFO_152",
+      "flags": 0,
+      "text": "Sentuhan dengan Pokémon ini mengubah Ability\npenyerang menjadi Mummy."
+    },
+    {
+      "index": 153,
+      "label": "TOKUSEIINFO_153",
+      "flags": 0,
+      "text": "Saat menumbangkan target, rasa percaya dirinya\nmeningkatkan stat Attack."
+    },
+    {
+      "index": 154,
+      "label": "TOKUSEIINFO_154",
+      "flags": 0,
+      "text": "Saat terkena serangan tipe Dark, rasa\nkeadilannya meningkatkan stat Attack."
+    },
+    {
+      "index": 155,
+      "label": "TOKUSEIINFO_155",
+      "flags": 0,
+      "text": "Saat terkena serangan tipe Dark, Ghost, atau\nBug maupun diintimidasi, rasa takutnya\nmeningkatkan stat Speed."
+    },
+    {
+      "index": 156,
+      "label": "TOKUSEIINFO_156",
+      "flags": 0,
+      "text": "Pokémon ini memantulkan jurus status alih-alih\nterkena efeknya."
+    },
+    {
+      "index": 157,
+      "label": "TOKUSEIINFO_157",
+      "flags": 0,
+      "text": "Tak menerima damage dari jurus tipe Grass.\nSebagai gantinya, stat Attack-nya meningkat."
+    },
+    {
+      "index": 158,
+      "label": "TOKUSEIINFO_158",
+      "flags": 0,
+      "text": "Memberikan prioritas pada jurus status Pokémon ini."
+    },
+    {
+      "index": 159,
+      "label": "TOKUSEIINFO_159",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Rock, Ground, dan Steel\nsaat badai pasir."
+    },
+    {
+      "index": 160,
+      "label": "TOKUSEIINFO_160",
+      "flags": 0,
+      "text": "Duri besinya melukai penyerang jika melakukan\nkontak langsung."
+    },
+    {
+      "index": 161,
+      "label": "TOKUSEIINFO_161",
+      "flags": 0,
+      "text": "Mengubah wujud Pokémon ini saat HP-nya turun\nmenjadi setengah atau kurang."
+    },
+    {
+      "index": 162,
+      "label": "TOKUSEIINFO_162",
+      "flags": 0,
+      "text": "Meningkatkan akurasi Pokémon ini dan sekutunya."
+    },
+    {
+      "index": 163,
+      "label": "TOKUSEIINFO_163",
+      "flags": 0,
+      "text": "Jurus Pokémon ini tidak terhalang oleh Ability\nmilik target."
+    },
+    {
+      "index": 164,
+      "label": "TOKUSEIINFO_164",
+      "flags": 0,
+      "text": "Jurus Pokémon ini tidak terhalang oleh Ability\nmilik target."
+    },
+    {
+      "index": 165,
+      "label": "TOKUSEIINFO_165",
+      "flags": 0,
+      "text": "Melindungi Pokémon ini dan sekutunya dari efek\nyang menghalangi pemakaian jurus."
+    },
+    {
+      "index": 166,
+      "label": "TOKUSEIINFO_166",
+      "flags": 4,
+      "text": "Sekutu tipe Grass terlindungi dari kondisi\nstatus dan penurunan stat."
+    },
+    {
+      "index": 167,
+      "label": "TOKUSEIINFO_167",
+      "flags": 0,
+      "text": "HP Pokémon ini ikut pulih saat memakan Berry\napa pun, selain efek asli Berry tersebut."
+    },
+    {
+      "index": 168,
+      "label": "TOKUSEIINFO_168",
+      "flags": 0,
+      "text": "Mengubah tipe Pokémon ini sesuai tipe jurus\nyang akan dipakai. Hanya berlaku sekali tiap\nmasuk ke pertarungan."
+    },
+    {
+      "index": 169,
+      "label": "TOKUSEIINFO_169",
+      "flags": 0,
+      "text": "Membagi dua damage dari jurus fisik."
+    },
+    {
+      "index": 170,
+      "label": "TOKUSEIINFO_170",
+      "flags": 0,
+      "text": "Pokémon ini mencuri Item Dipegang dari target\nyang terkena jurusnya."
+    },
+    {
+      "index": 171,
+      "label": "TOKUSEIINFO_171",
+      "flags": 0,
+      "text": "Melindungi Pokémon ini dari jurus bola dan bom."
+    },
+    {
+      "index": 172,
+      "label": "TOKUSEIINFO_172",
+      "flags": 0,
+      "text": "Meningkatkan stat Sp. Atk dengan tajam saat\nstat-nya diturunkan Pokémon lawan."
+    },
+    {
+      "index": 173,
+      "label": "TOKUSEIINFO_173",
+      "flags": 0,
+      "text": "Rahangnya yang kuat memperkuat daya serangan\njurus gigitan."
+    },
+    {
+      "index": 174,
+      "label": "TOKUSEIINFO_174",
+      "flags": 0,
+      "text": "Jurus tipe Normal berubah menjadi tipe Ice.\nKekuatan jurus tersebut sedikit meningkat."
+    },
+    {
+      "index": 175,
+      "label": "TOKUSEIINFO_175",
+      "flags": 0,
+      "text": "Mencegah Pokémon ini dan sekutunya tertidur."
+    },
+    {
+      "index": 176,
+      "label": "TOKUSEIINFO_176",
+      "flags": 0,
+      "text": "Berubah ke Blade Forme saat memakai jurus\nserangan dan ke Shield Forme saat memakai\nKing’s Shield."
+    },
+    {
+      "index": 177,
+      "label": "TOKUSEIINFO_177",
+      "flags": 0,
+      "text": "Memberi prioritas pada jurus tipe Flying saat\nHP Pokémon ini penuh."
+    },
+    {
+      "index": 178,
+      "label": "TOKUSEIINFO_178",
+      "flags": 0,
+      "text": "Memperkuat jurus pulse."
+    },
+    {
+      "index": 179,
+      "label": "TOKUSEIINFO_179",
+      "flags": 0,
+      "text": "Meningkatkan stat Defense di atas Grassy Terrain."
+    },
+    {
+      "index": 180,
+      "label": "TOKUSEIINFO_180",
+      "flags": 0,
+      "text": "Memberikan Item Dipegang milik Pokémon ini ke\nsekutu yang item-nya sudah habis terpakai."
+    },
+    {
+      "index": 181,
+      "label": "TOKUSEIINFO_181",
+      "flags": 0,
+      "text": "Memperkuat jurus yang melakukan kontak langsung."
+    },
+    {
+      "index": 182,
+      "label": "TOKUSEIINFO_182",
+      "flags": 0,
+      "text": "Jurus tipe Normal berubah menjadi tipe Fairy.\nKekuatan jurus tersebut sedikit meningkat."
+    },
+    {
+      "index": 183,
+      "label": "TOKUSEIINFO_183",
+      "flags": 0,
+      "text": "Sentuhan dengan Pokémon ini menurunkan stat\nSpeed penyerang."
+    },
+    {
+      "index": 184,
+      "label": "TOKUSEIINFO_184",
+      "flags": 0,
+      "text": "Jurus tipe Normal berubah menjadi tipe Flying.\nKekuatan jurus tersebut sedikit meningkat."
+    },
+    {
+      "index": 185,
+      "label": "TOKUSEIINFO_185",
+      "flags": 0,
+      "text": "Induk dan anaknya menyerang secara bergantian."
+    },
+    {
+      "index": 186,
+      "label": "TOKUSEIINFO_186",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Dark semua Pokémon\ndi medan pertarungan."
+    },
+    {
+      "index": 187,
+      "label": "TOKUSEIINFO_187",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Fairy semua Pokémon\ndi medan pertarungan."
+    },
+    {
+      "index": 188,
+      "label": "TOKUSEIINFO_188",
+      "flags": 0,
+      "text": "Membalikkan efek Ability “Aura” sehingga\nmenurunkan kekuatan jurus yang terpengaruh."
+    },
+    {
+      "index": 189,
+      "label": "TOKUSEIINFO_189",
+      "flags": 0,
+      "text": "Mengubah cuaca untuk menangkal serangan\ntipe Fire."
+    },
+    {
+      "index": 190,
+      "label": "TOKUSEIINFO_190",
+      "flags": 0,
+      "text": "Mengubah cuaca untuk menangkal serangan\ntipe Water."
+    },
+    {
+      "index": 191,
+      "label": "TOKUSEIINFO_191",
+      "flags": 0,
+      "text": "Mengubah cuaca sehingga tak ada jurus yang\nsangat efektif terhadap tipe Flying."
+    },
+    {
+      "index": 192,
+      "label": "TOKUSEIINFO_192",
+      "flags": 0,
+      "text": "Meningkatkan stat Defense saat Pokémon ini\nterkena serangan."
+    },
+    {
+      "index": 193,
+      "label": "TOKUSEIINFO_193",
+      "flags": 0,
+      "text": "Pokémon ini kabur berganti saat HP-nya turun\nmenjadi setengah atau kurang."
+    },
+    {
+      "index": 194,
+      "label": "TOKUSEIINFO_194",
+      "flags": 0,
+      "text": "Merasakan bahaya, Pokémon ini berganti saat\nHP-nya turun menjadi setengah atau kurang."
+    },
+    {
+      "index": 195,
+      "label": "TOKUSEIINFO_195",
+      "flags": 0,
+      "text": "Meningkatkan stat Defense dengan tajam saat\nterkena jurus tipe Water."
+    },
+    {
+      "index": 196,
+      "label": "TOKUSEIINFO_196",
+      "flags": 0,
+      "text": "Serangan Pokémon ini menjadi serangan kritis\njika targetnya keracunan."
+    },
+    {
+      "index": 197,
+      "label": "TOKUSEIINFO_197",
+      "flags": 0,
+      "text": "Saat HP turun menjadi setengah atau kurang,\ncangkangnya pecah dan ia menjadi agresif."
+    },
+    {
+      "index": 198,
+      "label": "TOKUSEIINFO_198",
+      "flags": 0,
+      "text": "Menggandakan damage ke target yang baru saja\nmasuk ke pertarungan."
+    },
+    {
+      "index": 199,
+      "label": "TOKUSEIINFO_199",
+      "flags": 0,
+      "text": "Melemahkan jurus tipe Fire yang mengenainya\ndan mencegah Pokémon ini terbakar."
+    },
+    {
+      "index": 200,
+      "label": "TOKUSEIINFO_200",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Steel."
+    },
+    {
+      "index": 201,
+      "label": "TOKUSEIINFO_201",
+      "flags": 0,
+      "text": "Meningkatkan stat Sp. Atk saat terkena serangan\nyang membuat HP-nya turun setengah atau kurang."
+    },
+    {
+      "index": 202,
+      "label": "TOKUSEIINFO_202",
+      "flags": 0,
+      "text": "Meningkatkan stat Speed Pokémon ini saat bersalju."
+    },
+    {
+      "index": 203,
+      "label": "TOKUSEIINFO_203",
+      "flags": 0,
+      "text": "Pokémon ini memakai jurusnya tanpa melakukan\nkontak dengan target."
+    },
+    {
+      "index": 204,
+      "label": "TOKUSEIINFO_204",
+      "flags": 0,
+      "text": "Jurus berbasis suara berubah menjadi tipe Water."
+    },
+    {
+      "index": 205,
+      "label": "TOKUSEIINFO_205",
+      "flags": 0,
+      "text": "Memberikan prioritas pada jurus pemulihan."
+    },
+    {
+      "index": 206,
+      "label": "TOKUSEIINFO_206",
+      "flags": 0,
+      "text": "Jurus tipe Normal berubah menjadi tipe Electric.\nKekuatan jurus tersebut sedikit meningkat."
+    },
+    {
+      "index": 207,
+      "label": "TOKUSEIINFO_207",
+      "flags": 0,
+      "text": "Menggandakan stat Speed di atas Electric Terrain."
+    },
+    {
+      "index": 208,
+      "label": "TOKUSEIINFO_208",
+      "flags": 0,
+      "text": "Saat HP-nya banyak, Pokémon ini membentuk\ngerombolan kuat dan bubar saat HP-nya tipis."
+    },
+    {
+      "index": 209,
+      "label": "TOKUSEIINFO_209",
+      "flags": 4,
+      "text": "Sekali tiap pertarungan, selubung tubuhnya\ndapat melindunginya dari satu serangan."
+    },
+    {
+      "index": 210,
+      "label": "TOKUSEIINFO_210",
+      "flags": 0,
+      "text": "Saat menumbangkan target, ikatan dengan\nTrainer-nya menguat, lalu stat Attack,\nSp. Atk, dan Speed-nya meningkat."
+    },
+    {
+      "index": 211,
+      "label": "TOKUSEIINFO_211",
+      "flags": 0,
+      "text": "Sel berkumpul membantunya saat HP turun\nsetengah atau kurang, lalu ia berubah menjadi\nComplete Forme."
+    },
+    {
+      "index": 212,
+      "label": "TOKUSEIINFO_212",
+      "flags": 0,
+      "text": "Dapat meracuni target meskipun bertipe\nSteel atau Poison."
+    },
+    {
+      "index": 213,
+      "label": "TOKUSEIINFO_213",
+      "flags": 0,
+      "text": "Selalu mengantuk dan tak pernah bangun.\nTetap bisa menyerang dalam kondisi tertidur."
+    },
+    {
+      "index": 214,
+      "label": "TOKUSEIINFO_214",
+      "flags": 0,
+      "text": "Wibawanya menekan lawan sehingga mereka tak\nbisa memakai jurus prioritas ke Pokémon ini\natau sekutunya."
+    },
+    {
+      "index": 215,
+      "label": "TOKUSEIINFO_215",
+      "flags": 0,
+      "text": "Saat tumbang, ia memberi damage ke penyerang\nsebesar sisa HP yang dimilikinya sebelum\nterkena serangan."
+    },
+    {
+      "index": 216,
+      "label": "TOKUSEIINFO_216",
+      "flags": 0,
+      "text": "Tiap ada jurus tarian dipakai di pertarungan,\nPokémon ini langsung meniru dan ikut memakai\njurus tarian tersebut."
+    },
+    {
+      "index": 217,
+      "label": "TOKUSEIINFO_217",
+      "flags": 0,
+      "text": "Memperkuat jurus spesial Pokémon sekutu."
+    },
+    {
+      "index": 218,
+      "label": "TOKUSEIINFO_218",
+      "flags": 0,
+      "text": "Membagi dua damage dari jurus kontak langsung,\ntapi menggandakan damage jurus tipe Fire."
+    },
+    {
+      "index": 219,
+      "label": "TOKUSEIINFO_219",
+      "flags": 0,
+      "text": "Membuat lawan terpukau sehingga mereka tak bisa\nmemakai jurus prioritas ke Pokémon ini atau\nsekutunya."
+    },
+    {
+      "index": 220,
+      "label": "TOKUSEIINFO_220",
+      "flags": 0,
+      "text": "Meningkatkan stat Sp. Atk setiap kali ada\nPokémon lain yang pingsan."
+    },
+    {
+      "index": 221,
+      "label": "TOKUSEIINFO_221",
+      "flags": 0,
+      "text": "Sentuhan dengan Pokémon ini menurunkan stat\nSpeed penyerang."
+    },
+    {
+      "index": 222,
+      "label": "TOKUSEIINFO_222",
+      "flags": 0,
+      "text": "Pokémon ini menyalin Ability sekutu yang tumbang."
+    },
+    {
+      "index": 223,
+      "label": "TOKUSEIINFO_223",
+      "flags": 0,
+      "text": "Pokémon ini menyalin Ability sekutu yang tumbang."
+    },
+    {
+      "index": 224,
+      "label": "TOKUSEIINFO_224",
+      "flags": 0,
+      "text": "Meningkatkan stat terbaiknya setiap kali\nmenumbangkan target."
+    },
+    {
+      "index": 225,
+      "label": "TOKUSEIINFO_225",
+      "flags": 0,
+      "text": "Mengubah tipe Pokémon ini sesuai disk memori\nyang dipegangnya."
+    },
+    {
+      "index": 226,
+      "label": "TOKUSEIINFO_226",
+      "flags": 0,
+      "text": "Mengubah medan menjadi Electric Terrain saat\nPokémon ini masuk ke pertarungan."
+    },
+    {
+      "index": 227,
+      "label": "TOKUSEIINFO_227",
+      "flags": 0,
+      "text": "Mengubah medan menjadi Psychic Terrain saat\nPokémon ini masuk ke pertarungan."
+    },
+    {
+      "index": 228,
+      "label": "TOKUSEIINFO_228",
+      "flags": 0,
+      "text": "Mengubah medan menjadi Misty Terrain saat\nPokémon ini masuk ke pertarungan."
+    },
+    {
+      "index": 229,
+      "label": "TOKUSEIINFO_229",
+      "flags": 0,
+      "text": "Mengubah medan menjadi Grassy Terrain saat\nPokémon ini memasuki pertarungan."
+    },
+    {
+      "index": 230,
+      "label": "TOKUSEIINFO_230",
+      "flags": 0,
+      "text": "Mencegah jurus atau Ability Pokémon lain\nmenurunkan stat Pokémon ini."
+    },
+    {
+      "index": 231,
+      "label": "TOKUSEIINFO_231",
+      "flags": 0,
+      "text": "Mengurangi damage yang diterima Pokémon ini\nsaat HP-nya penuh."
+    },
+    {
+      "index": 232,
+      "label": "TOKUSEIINFO_232",
+      "flags": 0,
+      "text": "Mengurangi kekuatan serangan sangat efektif\nyang mengenai Pokémon ini."
+    },
+    {
+      "index": 233,
+      "label": "TOKUSEIINFO_233",
+      "flags": 0,
+      "text": "Meningkatkan kekuatan serangan Pokémon ini\nyang sangat efektif lebih jauh lagi."
+    },
+    {
+      "index": 234,
+      "label": "TOKUSEIINFO_234",
+      "flags": 0,
+      "text": "Meningkatkan stat Attack Pokémon ini saat\npertama kali memasuki pertarungan."
+    },
+    {
+      "index": 235,
+      "label": "TOKUSEIINFO_235",
+      "flags": 0,
+      "text": "Meningkatkan stat Defense Pokémon ini saat\npertama kali memasuki pertarungan."
+    },
+    {
+      "index": 236,
+      "label": "TOKUSEIINFO_236",
+      "flags": 0,
+      "text": "Mengubah tipe Pokémon ini sesuai tipe jurus\nyang akan dipakai. Hanya berlaku sekali tiap\nmasuk ke pertarungan."
+    },
+    {
+      "index": 237,
+      "label": "TOKUSEIINFO_237",
+      "flags": 4,
+      "text": "Jika sedang tidak memegang item, Pokémon ini\nakan mengambil Poké Ball dari lemparan\npertama yang gagal di pertarungan."
+    },
+    {
+      "index": 238,
+      "label": "TOKUSEIINFO_238",
+      "flags": 0,
+      "text": "Saat terkena serangan, Pokémon ini menebar\nserat kapas dan menurunkan stat Speed semua\nPokémon kecuali dirinya sendiri."
+    },
+    {
+      "index": 239,
+      "label": "TOKUSEIINFO_239",
+      "flags": 4,
+      "text": "Mengabaikan efek Ability dan jurus Pokémon\nlawan yang menarik arah serangan."
+    },
+    {
+      "index": 240,
+      "label": "TOKUSEIINFO_240",
+      "flags": 0,
+      "text": "Memantulkan kembali efek penurunan stat saja\nyang diterima oleh Pokémon ini."
+    },
+    {
+      "index": 241,
+      "label": "TOKUSEIINFO_241",
+      "flags": 0,
+      "text": "Saat memakai Surf atau Dive, Pokémon ini akan\nkembali membawa mangsa, lalu memuntahkannya\nuntuk menyerang balik saat terkena damage."
+    },
+    {
+      "index": 242,
+      "label": "TOKUSEIINFO_242",
+      "flags": 4,
+      "text": "Mengabaikan efek Ability dan jurus Pokémon\nlawan yang menarik arah serangan."
+    },
+    {
+      "index": 243,
+      "label": "TOKUSEIINFO_243",
+      "flags": 0,
+      "text": "Meningkatkan stat Speed secara drastis saat\nterkena jurus tipe Fire atau tipe Water."
+    },
+    {
+      "index": 244,
+      "label": "TOKUSEIINFO_244",
+      "flags": 0,
+      "text": "Memperkuat jurus berbasis suara, sekaligus\nmengurangi setengah damage dari jurus sejenis."
+    },
+    {
+      "index": 245,
+      "label": "TOKUSEIINFO_245",
+      "flags": 0,
+      "text": "Pokémon ini memicu badai pasir\nsaat terkena serangan."
+    },
+    {
+      "index": 246,
+      "label": "TOKUSEIINFO_246",
+      "flags": 0,
+      "text": "Dilindungi oleh sisik es yang mengurangi\nsetengah damage dari jurus special."
+    },
+    {
+      "index": 247,
+      "label": "TOKUSEIINFO_247",
+      "flags": 0,
+      "text": "Mematangkan Berry dan menggandakan efeknya."
+    },
+    {
+      "index": 248,
+      "label": "TOKUSEIINFO_248",
+      "flags": 0,
+      "text": "Kepala esnya bisa menahan satu serangan\nfisik sebagai pengganti, tapi wujudnya akan\nberubah. Esnya akan pulih saat turun salju."
+    },
+    {
+      "index": 249,
+      "label": "TOKUSEIINFO_249",
+      "flags": 0,
+      "text": "Hanya dengan berada di dekat Pokémon ini,\nkekuatan jurus akan meningkat."
+    },
+    {
+      "index": 250,
+      "label": "TOKUSEIINFO_250",
+      "flags": 0,
+      "text": "Mengubah tipe Pokémon ini sesuai medan yang aktif."
+    },
+    {
+      "index": 251,
+      "label": "TOKUSEIINFO_251",
+      "flags": 0,
+      "text": "Saat memasuki pertarungan, efek Light Screen,\nReflect, dan Aurora Veil dihapus untuk\nPokémon lawan maupun rekan."
+    },
+    {
+      "index": 252,
+      "label": "TOKUSEIINFO_252",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Steel milik Pokémon ini\ndan rekan-rekannya."
+    },
+    {
+      "index": 253,
+      "label": "TOKUSEIINFO_253",
+      "flags": 0,
+      "text": "Saat terkena jurus kontak langsung, Pokémon\nini dan penyerangnya akan pingsan dalam tiga\ngiliran kecuali mereka berganti keluar."
+    },
+    {
+      "index": 254,
+      "label": "TOKUSEIINFO_254",
+      "flags": 0,
+      "text": "Menukar Ability dengan Pokémon yang\nmenyerangnya memakai jurus kontak langsung."
+    },
+    {
+      "index": 255,
+      "label": "TOKUSEIINFO_255",
+      "flags": 0,
+      "text": "Meningkatkan stat Attack, tapi hanya boleh\nmemakai jurus yang dipilih pertama kali."
+    },
+    {
+      "index": 256,
+      "label": "TOKUSEIINFO_256",
+      "flags": 0,
+      "text": "Selama Pokémon ini berada di pertarungan,\nefek Ability semua Pokémon lain ditiadakan\natau tidak akan aktif."
+    },
+    {
+      "index": 257,
+      "label": "TOKUSEIINFO_257",
+      "flags": 0,
+      "text": "Mencegah Pokémon ini dan rekan-rekannya\ndari keracunan."
+    },
+    {
+      "index": 258,
+      "label": "TOKUSEIINFO_258",
+      "flags": 0,
+      "text": "Mengubah wujudnya bergantian antara\nFull Belly Mode dan Hangry Mode di akhir\nsetiap giliran."
+    },
+    {
+      "index": 259,
+      "label": "TOKUSEIINFO_259",
+      "flags": 4,
+      "text": "Terkadang membuat Pokémon ini bergerak lebih dulu."
+    },
+    {
+      "index": 260,
+      "label": "TOKUSEIINFO_260",
+      "flags": 4,
+      "text": "Saat memakai jurus kontak langsung, Pokémon\nini tetap bisa menyerang meski target\nmelindungi diri."
+    },
+    {
+      "index": 261,
+      "label": "TOKUSEIINFO_261",
+      "flags": 0,
+      "text": "Saat memasuki pertarungan, ia menebar obat\ndari cangkangnya untuk menghapus semua\nperubahan stat rekan."
+    },
+    {
+      "index": 262,
+      "label": "TOKUSEIINFO_262",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Electric."
+    },
+    {
+      "index": 263,
+      "label": "TOKUSEIINFO_263",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Dragon."
+    },
+    {
+      "index": 264,
+      "label": "TOKUSEIINFO_264",
+      "flags": 0,
+      "text": "Saat menumbangkan target, Pokémon ini\nmeringkik dingin dan menaikkan stat Attack."
+    },
+    {
+      "index": 265,
+      "label": "TOKUSEIINFO_265",
+      "flags": 0,
+      "text": "Saat menumbangkan target, Pokémon ini\nmeringkik seram dan menaikkan stat Sp. Atk."
+    },
+    {
+      "index": 266,
+      "label": "TOKUSEIINFO_266",
+      "flags": 0,
+      "text": "Ability ini menggabungkan efek Unnerve milik\nCalyrex dan Chilling Neigh milik Glastrier."
+    },
+    {
+      "index": 267,
+      "label": "TOKUSEIINFO_267",
+      "flags": 0,
+      "text": "Ability ini menggabungkan efek Unnerve milik\nCalyrex dan Grim Neigh milik Spectrier."
+    },
+    {
+      "index": 268,
+      "label": "TOKUSEIINFO_268",
+      "flags": 0,
+      "text": "Kontak langsung dengan Pokémon ini mengubah\nAbility penyerang menjadi Lingering Aroma."
+    },
+    {
+      "index": 269,
+      "label": "TOKUSEIINFO_269",
+      "flags": 0,
+      "text": "Mengubah medan menjadi Grassy Terrain saat\nPokémon ini terkena serangan."
+    },
+    {
+      "index": 270,
+      "label": "TOKUSEIINFO_270",
+      "flags": 0,
+      "text": "Meningkatkan stat Attack saat terkena jurus\ntipe Fire. Pokémon ini juga kebal terbakar."
+    },
+    {
+      "index": 271,
+      "label": "TOKUSEIINFO_271",
+      "flags": 0,
+      "text": "Saat HP turun setengah atau kurang karena\nserangan, ia murka: Defense dan Sp. Def\nturun, tapi Attack, Sp. Atk, dan Speed naik."
+    },
+    {
+      "index": 272,
+      "label": "TOKUSEIINFO_272",
+      "flags": 0,
+      "text": "Garam murni melindunginya dari kondisi\nstatus dan mengurangi setengah damage dari\njurus tipe Ghost."
+    },
+    {
+      "index": 273,
+      "label": "TOKUSEIINFO_273",
+      "flags": 0,
+      "text": "Kebal dari damage jurus tipe Fire, dan stat\nDefense-nya justru meningkat tajam."
+    },
+    {
+      "index": 274,
+      "label": "TOKUSEIINFO_274",
+      "flags": 0,
+      "text": "Meningkatkan Attack jika Tailwind aktif atau\nterkena jurus angin. Pokémon ini juga tidak\nmenerima damage dari jurus angin."
+    },
+    {
+      "index": 275,
+      "label": "TOKUSEIINFO_275",
+      "flags": 0,
+      "text": "Meningkatkan stat Attack jika diintimidasi.\nJurus dan item yang memaksa Pokémon ini\nberganti keluar juga akan gagal."
+    },
+    {
+      "index": 276,
+      "label": "TOKUSEIINFO_276",
+      "flags": 0,
+      "text": "Memperkuat jurus tipe Rock."
+    },
+    {
+      "index": 277,
+      "label": "TOKUSEIINFO_277",
+      "flags": 0,
+      "text": "Pokémon ini terisi daya saat terkena jurus\nangin, memperkuat jurus tipe Electric\nberikutnya yang digunakan."
+    },
+    {
+      "index": 278,
+      "label": "TOKUSEIINFO_278",
+      "flags": 0,
+      "text": "Pokémon ini berubah menjadi Hero Form saat\nberganti keluar."
+    },
+    {
+      "index": 279,
+      "label": "TOKUSEIINFO_279",
+      "flags": 0,
+      "text": "Saat memasuki pertarungan, Pokémon ini masuk\nke mulut rekan Dondozo jika ada di arena,\nlalu memberi perintah dari dalam sana."
+    },
+    {
+      "index": 280,
+      "label": "TOKUSEIINFO_280",
+      "flags": 0,
+      "text": "Pokémon ini terisi daya saat terkena damage,\nmemperkuat jurus tipe Electric berikutnya\nyang digunakan."
+    },
+    {
+      "index": 281,
+      "label": "TOKUSEIINFO_281",
+      "flags": 0,
+      "text": "Meningkatkan stat tertingginya saat cahaya\nmatahari terik atau memegang Booster Energy."
+    },
+    {
+      "index": 282,
+      "label": "TOKUSEIINFO_282",
+      "flags": 0,
+      "text": "Meningkatkan stat tertingginya di Electric\nTerrain atau saat memegang Booster Energy."
+    },
+    {
+      "index": 283,
+      "label": "TOKUSEIINFO_283",
+      "flags": 4,
+      "text": "Tubuh emas murni padat membuatnya kebal\nsepenuhnya dari jurus status Pokémon lain."
+    },
+    {
+      "index": 284,
+      "label": "TOKUSEIINFO_284",
+      "flags": 0,
+      "text": "Kekuatan bejana kehancuran menurunkan stat\nSp. Atk semua Pokémon kecuali dirinya."
+    },
+    {
+      "index": 285,
+      "label": "TOKUSEIINFO_285",
+      "flags": 0,
+      "text": "Kekuatan pedang kehancuran menurunkan stat\nDefense semua Pokémon kecuali dirinya."
+    },
+    {
+      "index": 286,
+      "label": "TOKUSEIINFO_286",
+      "flags": 0,
+      "text": "Kekuatan prasasti kayu kehancuran menurunkan\nstat Attack semua Pokémon kecuali dirinya."
+    },
+    {
+      "index": 287,
+      "label": "TOKUSEIINFO_287",
+      "flags": 0,
+      "text": "Kekuatan manik kehancuran menurunkan stat\nSp. Def semua Pokémon kecuali dirinya."
+    },
+    {
+      "index": 288,
+      "label": "TOKUSEIINFO_288",
+      "flags": 0,
+      "text": "Membuat cahaya matahari terik saat masuk ke\npertarungan. Denyut purba dalam tubuhnya\njuga meningkatkan Attack saat terik."
+    },
+    {
+      "index": 289,
+      "label": "TOKUSEIINFO_289",
+      "flags": 0,
+      "text": "Mengubah medan menjadi Electric Terrain saat\nmasuk ke pertarungan. Mesin futuristiknya\njuga menaikkan Sp. Atk di Electric Terrain."
+    },
+    {
+      "index": 290,
+      "label": "TOKUSEIINFO_290",
+      "flags": 4,
+      "text": "Jika stat lawan meningkat, Pokémon ini ikut\nmemanfaatkan momen untuk menaikkan stat itu."
+    },
+    {
+      "index": 291,
+      "label": "TOKUSEIINFO_291",
+      "flags": 0,
+      "text": "Saat memakan Berry, Pokémon ini akan\nmemuntahkannya kembali di akhir giliran\nberikutnya dan memakannya sekali lagi."
+    },
+    {
+      "index": 292,
+      "label": "TOKUSEIINFO_292",
+      "flags": 0,
+      "text": "Memperkuat jurus tebasan."
+    },
+    {
+      "index": 293,
+      "label": "TOKUSEIINFO_293",
+      "flags": 0,
+      "text": "Saat memasuki pertarungan, Attack dan\nSp. Atk sedikit meningkat untuk setiap rekan\ndi party yang sudah tumbang."
+    },
+    {
+      "index": 294,
+      "label": "TOKUSEIINFO_294",
+      "flags": 0,
+      "text": "Saat memasuki pertarungan, Pokémon ini\nmenyalin perubahan stat milik rekannya."
+    },
+    {
+      "index": 295,
+      "label": "TOKUSEIINFO_295",
+      "flags": 0,
+      "text": "Menebar duri racun di bawah kaki tim lawan\nsaat terkena damage dari jurus fisik."
+    },
+    {
+      "index": 296,
+      "label": "TOKUSEIINFO_296",
+      "flags": 0,
+      "text": "Ekor misterius di kepalanya membuat lawan\ntak bisa memakai jurus prioritas kepada\nPokémon ini atau rekannya."
+    },
+    {
+      "index": 297,
+      "label": "TOKUSEIINFO_297",
+      "flags": 4,
+      "text": "Jika terkena jurus tipe Ground, HP Pokémon ini\njustru pulih alih-alih menerima damage."
+    },
+    {
+      "index": 298,
+      "label": "TOKUSEIINFO_298",
+      "flags": 0,
+      "text": "Pokémon ini selalu bergerak lebih lambat\nsaat memakai jurus status, tapi jurus itu\ntak terhalang oleh Ability target."
+    },
+    {
+      "index": 299,
+      "label": "TOKUSEIINFO_299",
+      "flags": 0,
+      "text": "Saat memasuki pertarungan, ia menjamu\nrekannya dengan ramah dan memulihkan\nsedikit HP rekan tersebut."
+    },
+    {
+      "index": 300,
+      "label": "TOKUSEIINFO_300",
+      "flags": 0,
+      "text": "Mengabaikan evasiveness lawan, akurasinya\ntak bisa turun, serta jurus tipe Normal dan\nFighting bisa mengenai tipe Ghost."
+    },
+    {
+      "index": 301,
+      "label": "TOKUSEIINFO_301",
+      "flags": 0,
+      "text": "Hatinya dipenuhi kenangan hingga Teal Mask\nbersinar dan stat Speed-nya meningkat."
+    },
+    {
+      "index": 302,
+      "label": "TOKUSEIINFO_302",
+      "flags": 0,
+      "text": "Hatinya dipenuhi kenangan hingga Hearthflame\nMask bersinar dan stat Attack-nya meningkat."
+    },
+    {
+      "index": 303,
+      "label": "TOKUSEIINFO_303",
+      "flags": 0,
+      "text": "Hatinya dipenuhi kenangan hingga Wellspring\nMask bersinar dan stat Sp. Def-nya meningkat."
+    },
+    {
+      "index": 304,
+      "label": "TOKUSEIINFO_304",
+      "flags": 0,
+      "text": "Hatinya dipenuhi kenangan hingga Cornerstone\nMask bersinar dan stat Defense-nya meningkat."
+    },
+    {
+      "index": 305,
+      "label": "TOKUSEIINFO_305",
+      "flags": 0,
+      "text": "Kekuatan rantai racunnya dapat membuat\ntarget yang terkena jurus keracunan parah."
+    },
+    {
+      "index": 306,
+      "label": "TOKUSEIINFO_306",
+      "flags": 4,
+      "text": "Aroma manis memabukkan menyebar saat pertama\nkali masuk pertarungan, menurunkan\nevasiveness Pokémon lawan."
+    },
+    {
+      "index": 307,
+      "label": "TOKUSEIINFO_308",
+      "flags": 0,
+      "text": "Saat memasuki pertarungan, ia menyerap energi\ndi sekitarnya lalu berubah ke Terastal Form."
+    },
+    {
+      "index": 308,
+      "label": "TOKUSEIINFO_309",
+      "flags": 0,
+      "text": "Cangkangnya menyimpan kekuatan semua tipe.\nSemua jurus serangan yang mengenainya saat\nHP penuh menjadi kurang efektif."
+    },
+    {
+      "index": 309,
+      "label": "TOKUSEIINFO_310",
+      "flags": 0,
+      "text": "Saat berubah ke Stellar Form, Terapagos\nmemakai kekuatan tersembunyinya untuk\nmenghapus semua efek cuaca dan medan."
+    },
+    {
+      "index": 310,
+      "label": "TOKUSEIINFO_311",
+      "flags": 0,
+      "text": "Pokémon yang keracunan oleh jurus Pecharunt\njuga akan menjadi bingung."
+    }
+  ]
+}

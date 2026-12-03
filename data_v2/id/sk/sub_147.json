@@ -1,0 +1,145 @@
+{
+  "category": "sk",
+  "stem": "sub_147",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_147.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_147_01_talk_01",
+      "flags": 4,
+      "text": "Eh, kamu rupanya.{VAR:0114:000F}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_147_01_talk_02",
+      "flags": 0,
+      "text": "Tahu gak, aku punya ide tantangan latihan\nsuper ekstrem baru. Mau coba?{VAR:0114:000F}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_147_01_talk_03",
+      "flags": 0,
+      "text": "Tenang aja, aturannya gampang banget kok.{VAR:0114:000F}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_147_01_talk_04",
+      "flags": 0,
+      "text": "Kamu dikurung bareng beberapa Pokémon liar\ndan harus hindari serangannya. Gitu doang!{VAR:0114:000F}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_147_01_talk_05",
+      "flags": 4,
+      "text": "Gampang, kan? Tinggal keluarin Pokémon-mu,\natau lempar Poké Ball buat nangkap, iya kan?{VAR:BE00}\nTeeet. Salah. Semua itu dilarang keras.{VAR:0114:000F}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_147_01_talk_06",
+      "flags": 4,
+      "text": "Cuma ada kamu dan refleksmu. Namanya...\ntantangan {VAR:FF00:0006}Defenseless Dodger{VAR:FF00:0000}!{VAR:BE01}\nBilang aja kalau nyalimu udah siap.{VAR:0114:000F}"
+    },
+    {
+      "index": 6,
+      "label": "msg_57be4affc0d2da56e68c70eb16bf8217",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_147_10_talk_01",
+      "flags": 0,
+      "text": "Siap ninggalin Pokémon dan Poké Ball-mu...\ndan jadi Defenseless Dodger?{VAR:0114:000F}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_147_10_select_01",
+      "flags": 4,
+      "text": "Siap BANGET!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_147_10_select_02",
+      "flags": 4,
+      "text": "Belum siap sama sekali"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_147_10_talk_02",
+      "flags": 0,
+      "text": "Huuu, gak seru ah. Ya udah, balik kapan-kapan.{VAR:0114:000F}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_147_10_talk_03",
+      "flags": 0,
+      "text": "Kalau gitu, coba tahan {VAR:FF00:0006}30 detik{VAR:FF00:0000}!{VAR:BE01}\nSiap-siap kejut seru bertegangan tinggi—\nwaktunya Defenseless Dodger!{VAR:0114:000F}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_147_10_talk_04",
+      "flags": 0,
+      "text": "Siaaap...{VAR:0114:000F}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_147_10_talk_05",
+      "flags": 0,
+      "text": "MULAI!!!{VAR:0114:000F}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_147_10_talk_09",
+      "flags": 0,
+      "text": "Game over!{VAR:0114:000F}"
+    },
+    {
+      "index": 15,
+      "label": "msg_1b9da7310adc5c17423671f1e2705209",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_147_12_talk_02",
+      "flags": 0,
+      "text": "Wih, gila sih! Kamu selamat!{VAR:BE01}\nChat sampai heboh tuh! Balik lagi ya\nbuat pecahin rekormu sendiri!{VAR:0114:000F}"
+    },
+    {
+      "index": 17,
+      "label": "msg_236a3f2cc29e5ae04f94a63c28a2f32d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_survivo_stop_talk_01",
+      "flags": 0,
+      "text": "Barusan pencet {ICON:Sp_1}, ya? Mau nyerah nih?{VAR:0114:000F}"
+    },
+    {
+      "index": 19,
+      "label": "msg_06fd660085d0ff67a7aeb9311da5ed9b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_survivo_stop_select_01",
+      "flags": 4,
+      "text": "Aku nyerah! Nyerah deh!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_survivo_stop_select_02",
+      "flags": 4,
+      "text": "Aku GAK BAKAL nyerah"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_survivo_stop_talk_03",
+      "flags": 0,
+      "text": "Huuu. Chat lagi pengen lihat kamu bertahan\n30 detik, nih!{VAR:0114:000F}"
+    }
+  ]
+}

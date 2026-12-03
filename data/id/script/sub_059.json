@@ -1,0 +1,133 @@
+{
+  "category": "script",
+  "stem": "sub_059",
+  "rel_dat_path": "ik_message/dat/English/script/sub_059.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_fb293961263f517a016b23ba22bfb6a7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_059_000_talk_01",
+      "flags": 0,
+      "text": "Lagi-lagi... Mesin ini nggak mau nyala..."
+    },
+    {
+      "index": 2,
+      "label": "msg_86605b6f9aaf36d3b2c9558308052b60",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_059_001_talk_01",
+      "flags": 0,
+      "text": "Holovator ini belakangan sering error...{VAR:0114:015A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_059_001_talk_02",
+      "flags": 4,
+      "text": "Biasanya kupukul pas di titiknya sekali dua kali\nsudah nyala lagi... tapi kali ini gagal.{VAR:BE00}\nMungkin butuh hantaman lebih keras dariku.{VAR:0114:015A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_059_001_talk_03",
+      "flags": 0,
+      "text": "Sepertinya kita butuh bantuan Pokémon buat\nmenggerakkan mesin ini lagi!{VAR:0114:015A}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_059_001_talk_05",
+      "flags": 0,
+      "text": "Pokémon punya dua kategori move serang, lho:\nPhysical dan Special.{VAR:BE01}\nKamu bisa cek kategori move di layar yang sama\nsaat mengganti move Pokémon.{VAR:BE01}\nIkon untuk move Physical bentuknya seperti\nledakan duri—itu yang kita cari!{VAR:0114:015A}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_059_001_talk_04",
+      "flags": 4,
+      "text": "Kalau Pokémon menghantam Holovator ini dengan\nmove Physical tipe Fighting, pasti beres!{VAR:0114:015A}"
+    },
+    {
+      "index": 8,
+      "label": "msg_c1f86097d896d72432b3c5635344d6f7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_059_002_talk_01",
+      "flags": 4,
+      "text": "Kalau Pokémon memukul Holovator ini dengan\nmove Physical tipe Fighting, harusnya nyala!{VAR:0114:015A}"
+    },
+    {
+      "index": 10,
+      "label": "msg_4d8d0c18ce3cfda70071e6bcaa1b8ba5",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_059_010_talk_01",
+      "flags": 0,
+      "text": "Bukan, tidak mempan. Kita harus memukulnya\ndengan move Physical tipe Fighting!{VAR:0114:015A}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_059_010_talk_02",
+      "flags": 4,
+      "text": "Oh! Sudah nyala lagi!{VAR:0114:015A}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_059_010_talk_03",
+      "flags": 4,
+      "text": "Tuh kan, move Physical tipe Fighting mempan!\nMemang paling ampuh digebuk biar beres!{VAR:0114:015A}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_059_010_select_01",
+      "flags": 0,
+      "text": "Yakin mesinnya nggak apa-apa?"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_059_010_select_02",
+      "flags": 0,
+      "text": "Agak... kasar ya caranya"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_059_010_talk_04",
+      "flags": 4,
+      "text": "Aman kok! Percaya sama aku!{VAR:0114:015A}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_059_010_talk_05",
+      "flags": 0,
+      "text": "Begini cara kami memperbaiki semua alat listrik\ndi dojo!{VAR:0114:015A}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_059_010_talk_06",
+      "flags": 4,
+      "text": "Pokoknya, makasih banyak! Holovator ini pasti\nmasih macet kalau nggak ada kamu!{VAR:0114:015A}"
+    },
+    {
+      "index": 19,
+      "label": "msg_c5840861bd17b140416fd7b2fe037437",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_059_255_talk_01",
+      "flags": 0,
+      "text": "Tahu nggak, Ivor-sensei pasti bakal langsung\nmelemparku ke atap.{VAR:0114:015A}"
+    }
+  ]
+}

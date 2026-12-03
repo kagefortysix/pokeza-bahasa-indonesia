@@ -1,0 +1,313 @@
+{
+  "category": "sk",
+  "stem": "sub_182",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_182.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_182_001_talk_01",
+      "flags": 0,
+      "text": "Duh, bagaimana ini? Aku cuma lengah\nsebentar saja...{VAR:0114:01DA}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_182_001_talk_02",
+      "flags": 0,
+      "text": "Rosebud kesayanganku yang mungil masuk ke\nWild Zone!{VAR:0114:01DA}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_182_001_talk_03",
+      "flags": 4,
+      "text": "Aku terlalu takut masuk ke sana sendirian...{VAR:0114:01DA}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_182_001_talk_04",
+      "flags": 0,
+      "text": "Maaf merepotkanmu, Trainer, tapi bisakah\nkamu tolong carikan Rosebud-ku?{VAR:0114:01DA}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_182_001_talk_05",
+      "flags": 0,
+      "text": "Panggil saja “Rosebud” dan Pokémon-ku pasti\nlangsung berlari menghampiri!{VAR:0114:01DA}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_182_001_select_01",
+      "flags": 0,
+      "text": "Siapa sebenarnya “Rosebud” itu?"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_182_001_select_02",
+      "flags": 0,
+      "text": "Pokémon seperti apa itu?"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_182_001_talk_06",
+      "flags": 0,
+      "text": "Tidak mungkin salah mengenali Rosebud—sekali\nlihat saja kamu pasti langsung tahu!{VAR:0114:01DA}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_182_001_talk_07",
+      "flags": 4,
+      "text": "Semoga Rosebud tidak ketakutan sendirian\ndi dalam sana...{VAR:0114:01DA}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_182_001_talk_08",
+      "flags": 0,
+      "text": "Tolong cari Pokémon-ku di Wild Zone 6.{VAR:BE01}\nPanggil saja “Rosebud” dan Pokémon-ku pasti\nlangsung berlari menghampiri!{VAR:0114:01DA}"
+    },
+    {
+      "index": 10,
+      "label": "msg_a02c6e0dfd9b4873e6c4c0a89673c92d",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_182_010_speech_01",
+      "flags": 0,
+      "text": "Ro-rose!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_182_010_talk_01",
+      "flags": 0,
+      "text": "Pokémon ini mungkin Rosebud. Apakah kamu\ningin memanggilnya?"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_182_010_select_01",
+      "flags": 0,
+      "text": "“Rosebud!”"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_182_010_select_02",
+      "flags": 4,
+      "text": "Kayaknya nggak deh"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_182_010_talk_02",
+      "flags": 0,
+      "text": "Wild Zone itu berbahaya, Roselia. Ayo pulang."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_182_010_talk_03",
+      "flags": 4,
+      "text": "Sepertinya Roselia itu bukan Rosebud."
+    },
+    {
+      "index": 17,
+      "label": "msg_3e66394687946ede158e98870dbc9842",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_182_011_speech_01",
+      "flags": 0,
+      "text": "Buuuhd..."
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_182_011_talk_01",
+      "flags": 0,
+      "text": "Pokémon ini mungkin Rosebud. Apakah kamu\ningin memanggilnya?"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_182_011_select_01",
+      "flags": 0,
+      "text": "“Rosebud!”"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_182_011_select_02",
+      "flags": 4,
+      "text": "Kayaknya nggak deh"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_182_011_talk_02",
+      "flags": 0,
+      "text": "Maaf, Florges. Kamu tidak boleh bikin taman\nbunga di Wild Zone. Ayo pulang sekarang, ya?"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_182_011_talk_03",
+      "flags": 4,
+      "text": "Sepertinya Florges itu bukan Rosebud."
+    },
+    {
+      "index": 24,
+      "label": "msg_1e8309068358ef99c15b74a04f8e91e9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_182_012_speech_01",
+      "flags": 0,
+      "text": "Gli! Mor!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_182_012_talk_01",
+      "flags": 0,
+      "text": "Pokémon ini mungkin Rosebud. Apakah kamu\ningin mencoba memanggilnya?"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_182_012_select_01",
+      "flags": 0,
+      "text": "“Rosebud!”"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_182_012_select_02",
+      "flags": 4,
+      "text": "Kayaknya nggak deh"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_182_012_talk_02",
+      "flags": 0,
+      "text": "Glimmy, jangan sebar racun di sini! Nanti\nbikin repot orang. Ayo, kita pulang."
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_182_012_talk_03",
+      "flags": 4,
+      "text": "Sepertinya Glimmora itu bukan Rosebud."
+    },
+    {
+      "index": 31,
+      "label": "msg_4ce39081a03ca89bc868b5b5b97f63e9",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_182_013_speech_01",
+      "flags": 0,
+      "text": "Yohhh... GYAH! ♪"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_182_013_talk_01",
+      "flags": 0,
+      "text": "Pokémon ini mungkin Rosebud... barangkali.{VAR:BE01}\nApakah kamu ingin mencoba memanggilnya?"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_182_013_select_01",
+      "flags": 0,
+      "text": "“R-Rosebud”...?"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_182_013_select_02",
+      "flags": 4,
+      "text": "Aku lanjut jalan saja"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_182_013_talk_02",
+      "flags": 0,
+      "text": "Yohhh... GYAH! ♪"
+    },
+    {
+      "index": 37,
+      "label": "msg_8b440615393e8cabebef98cd6c71759c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_182_014_talk_01",
+      "flags": 0,
+      "text": "Rosebud!{VAR:0114:01DA}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_182_014_select_01",
+      "flags": 0,
+      "text": "Tunggu... INI Rosebud?!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_182_014_select_02",
+      "flags": 0,
+      "text": "Bu, ini kan Annihilape"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_182_014_talk_02",
+      "flags": 0,
+      "text": "Tuh, kan? Sudah kubilang—tidak mungkin salah\nmengenali Rosebud!{VAR:0114:01DA}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_182_014_talk_03",
+      "flags": 4,
+      "text": "Melihat hidung mungil semerah kuncup itu, aku\nlangsung tahu Annihilape-ku ini pasti Rosebud!{VAR:0114:01DA}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_182_014_talk_04",
+      "flags": 0,
+      "text": "Rosebud... Jangan keluyuran sendirian.\nNanti orang-orang ketakutan!{VAR:0114:01DA}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_182_014_talk_05",
+      "flags": 0,
+      "text": "Yoh gyah!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_182_014_talk_06",
+      "flags": 0,
+      "text": "Terima kasih banyak sudah menemukan Rosebud!{VAR:0114:01DA}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_182_014_talk_07",
+      "flags": 4,
+      "text": "Uuuh... Sepertinya hidung mungilmu agak kotor,\nRosebud. Ayo kita bersihkan dulu!{VAR:0114:01DA}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_182_014_talk_08",
+      "flags": 0,
+      "text": "Yoh gyah!"
+    },
+    {
+      "index": 48,
+      "label": "msg_acc4d00c99ad9b91d5b0f86487407638",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_182_255_talk_01",
+      "flags": 0,
+      "text": "Rosebud kesayanganku punya hidung mungil yang\nsemerah kuncup mawar!{VAR:0114:01DA}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_182_255_talk_02",
+      "flags": 0,
+      "text": "Yoh gyah!"
+    }
+  ]
+}

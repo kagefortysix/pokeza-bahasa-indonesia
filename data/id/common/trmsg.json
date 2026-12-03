@@ -1,0 +1,3793 @@
+{
+  "category": "common",
+  "stem": "trmsg",
+  "rel_dat_path": "ik_message/dat/English/common/trmsg.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "TRID_EV_M01_0000_LOSE",
+      "flags": 0,
+      "text": "Pesan kekalahan umum. Jika ini muncul,\nstring teks belum diatur dengan benar."
+    },
+    {
+      "index": 1,
+      "label": "TRID_EV_M01_0070_LOSE",
+      "flags": 0,
+      "text": "Kamu hebat juga bertahan... tapi ini kan harusnya\nbikin KAMI yang senang, bukan kamu!"
+    },
+    {
+      "index": 2,
+      "label": "TRID_EV_M01_0110_LOSE",
+      "flags": 4,
+      "text": "Satu malam lagi bertarung di Z-A Royale\ntanpa dapat poin sama sekali..."
+    },
+    {
+      "index": 3,
+      "label": "TRID_EV_M02_2090_LOSE",
+      "flags": 0,
+      "text": "Ini sudah keseratus kalinya aku cuma nonton\nlawanku naik peringkat duluan daripada aku..."
+    },
+    {
+      "index": 4,
+      "label": "TRID_EV_M03_0500_LOSE",
+      "flags": 4,
+      "text": "Aku nggak menang?! Bagus deh, sekarang hatiku nggak enak!"
+    },
+    {
+      "index": 5,
+      "label": "TRID_EV_M03_1500_LOSE",
+      "flags": 0,
+      "text": "Dengan seranganmu yang setepat itu ke Pokémon-ku,\nhampir nggak ada peluang bagiku untuk menang."
+    },
+    {
+      "index": 6,
+      "label": "TRID_EV_M03_2500_LOSE",
+      "flags": 0,
+      "text": "Padahal perpaduan rasa trio milikku sudah\nbegitu sempurna, tapi tetap saja..."
+    },
+    {
+      "index": 7,
+      "label": "TRID_TRAINER_0001_LOSE",
+      "flags": 0,
+      "text": "N/A"
+    },
+    {
+      "index": 8,
+      "label": "TRID_EV_M05_1100_LOSE",
+      "flags": 0,
+      "text": "Jadi, kekuatanmu melampaui kekuatanku lagi..."
+    },
+    {
+      "index": 9,
+      "label": "TRID_EV_M05_3000_LOSE",
+      "flags": 0,
+      "text": "Kekalahan... Sungguh tidak adil!"
+    },
+    {
+      "index": 10,
+      "label": "TRID_EV_SUB_003_001_LOSE",
+      "flags": 0,
+      "text": "Kok bisa begini?! Padahal Pokémon-ku sudah\nkukasih pegang Oran Berry!"
+    },
+    {
+      "index": 11,
+      "label": "TRID_EV_M02_0030_KUSA_LOSE_f",
+      "flags": 0,
+      "text": "Kamu memang berbakat, nggak salah lagi..."
+    },
+    {
+      "index": 12,
+      "label": "TRID_EV_M02_0030_HONO_LOSE_f",
+      "flags": 0,
+      "text": "Kamu memang berbakat, nggak salah lagi..."
+    },
+    {
+      "index": 13,
+      "label": "TRID_EV_M02_0030_MIZU_LOSE_f",
+      "flags": 0,
+      "text": "Kamu memang berbakat, nggak salah lagi..."
+    },
+    {
+      "index": 14,
+      "label": "TRID_EV_M02_0030_KUSA_LOSE_m",
+      "flags": 0,
+      "text": "Kamu jauh lebih hebat dari dugaanku!"
+    },
+    {
+      "index": 15,
+      "label": "TRID_EV_M02_0030_HONO_LOSE_m",
+      "flags": 0,
+      "text": "Kamu jauh lebih hebat dari dugaanku!"
+    },
+    {
+      "index": 16,
+      "label": "TRID_EV_M02_0030_MIZU_LOSE_m",
+      "flags": 0,
+      "text": "Kamu jauh lebih hebat dari dugaanku!"
+    },
+    {
+      "index": 17,
+      "label": "TRID_EV_M04_0030_KUSA_LOSE_f",
+      "flags": 0,
+      "text": "Aku pakai Mega Evolution pun masih kalah?\nKamu benar-benar luar biasa!"
+    },
+    {
+      "index": 18,
+      "label": "TRID_EV_M04_0030_HONO_LOSE_f",
+      "flags": 0,
+      "text": "Aku pakai Mega Evolution pun masih kalah?\nKamu benar-benar luar biasa!"
+    },
+    {
+      "index": 19,
+      "label": "TRID_EV_M04_0030_MIZU_LOSE_f",
+      "flags": 0,
+      "text": "Aku pakai Mega Evolution pun masih kalah?\nKamu benar-benar luar biasa!"
+    },
+    {
+      "index": 20,
+      "label": "TRID_EV_M04_0030_KUSA_LOSE_m",
+      "flags": 0,
+      "text": "Kamu bahkan bisa mengalahkanku saat aku pakai\nMega Evolution? Hebat sekali!"
+    },
+    {
+      "index": 21,
+      "label": "TRID_EV_M04_0030_HONO_LOSE_m",
+      "flags": 0,
+      "text": "Kamu bahkan bisa mengalahkanku saat aku pakai\nMega Evolution? Hebat sekali!"
+    },
+    {
+      "index": 22,
+      "label": "TRID_EV_M04_0030_MIZU_LOSE_m",
+      "flags": 0,
+      "text": "Kamu bahkan bisa mengalahkanku saat aku pakai\nMega Evolution? Hebat sekali!"
+    },
+    {
+      "index": 23,
+      "label": "TRID_EV_M05_1500_LOSE",
+      "flags": 0,
+      "text": "Kamu menghajar habis timku—bahkan Eelektross?!\nLagi?!"
+    },
+    {
+      "index": 24,
+      "label": "TRID_EV_M09_1000_KUSA_LOSE_f",
+      "flags": 4,
+      "text": "Aku ingin jadi orang yang menyelamatkan kota...\ntapi kurasa wajar kalau aku kalah darimu."
+    },
+    {
+      "index": 25,
+      "label": "TRID_EV_M09_1000_HONO_LOSE_f",
+      "flags": 4,
+      "text": "Aku ingin jadi orang yang menyelamatkan kota...\ntapi kurasa wajar kalau aku kalah darimu."
+    },
+    {
+      "index": 26,
+      "label": "TRID_EV_M09_1000_MIZU_LOSE_f",
+      "flags": 4,
+      "text": "Aku ingin jadi orang yang menyelamatkan kota...\ntapi kurasa wajar kalau aku kalah darimu."
+    },
+    {
+      "index": 27,
+      "label": "TRID_EV_M09_1000_KUSA_LOSE_m",
+      "flags": 4,
+      "text": "Aku ingin sekali jadi yang menyelamatkan semua...\nTapi aku tahu kamu juga bisa menjaga mereka."
+    },
+    {
+      "index": 28,
+      "label": "TRID_EV_M09_1000_HONO_LOSE_m",
+      "flags": 4,
+      "text": "Aku ingin sekali jadi yang menyelamatkan semua...\nTapi aku tahu kamu juga bisa menjaga mereka."
+    },
+    {
+      "index": 29,
+      "label": "TRID_EV_M09_1000_MIZU_LOSE_m",
+      "flags": 4,
+      "text": "Aku ingin sekali jadi yang menyelamatkan semua...\nTapi aku tahu kamu juga bisa menjaga mereka."
+    },
+    {
+      "index": 30,
+      "label": "TRID_EV_M03_2300_LOSE",
+      "flags": 0,
+      "text": "Timku memang kalah, tapi gerakan Staryu dan\nyang lainnya tadi mantap banget!"
+    },
+    {
+      "index": 31,
+      "label": "TRID_EV_M04_3620_LOSE",
+      "flags": 0,
+      "text": "Kamu memang lawan yang nggak bisa dianggap remeh..."
+    },
+    {
+      "index": 32,
+      "label": "TRID_EV_M03_1300_LOSE",
+      "flags": 0,
+      "text": "Kamu... memang jago banget ya."
+    },
+    {
+      "index": 33,
+      "label": "TRID_EV_M04_5040_LOSE",
+      "flags": 0,
+      "text": "Kamu menghajar habis timku—bahkan Eelektross?!"
+    },
+    {
+      "index": 34,
+      "label": "TRID_EV_M03_0090_LOSE",
+      "flags": 0,
+      "text": "Jadi dalam adu kekuatan, aku kalah..."
+    },
+    {
+      "index": 35,
+      "label": "TRID_EV_M04_2000_LOSE",
+      "flags": 0,
+      "text": "Pantesan aja semua orang ngomongin kamu..."
+    },
+    {
+      "index": 36,
+      "label": "TRID_EV_M04_0070_LOSE",
+      "flags": 0,
+      "text": "Sungguh tangguh! Mungkin aku terlalu membebani\nBuneary—padahal ia baru saja masuk timku!"
+    },
+    {
+      "index": 37,
+      "label": "TRID_EV_M04_4200_LOSE",
+      "flags": 4,
+      "text": "Tak masuk akal!"
+    },
+    {
+      "index": 38,
+      "label": "TRID_EV_M04_5010_LOSE",
+      "flags": 4,
+      "text": "Bahkan Excadrill pun nggak tembus pertahananmu, ya?"
+    },
+    {
+      "index": 39,
+      "label": "TRID_EV_M05_2610_LOSE",
+      "flags": 0,
+      "text": "Pokémon-mu bersinar dengan keadilan..."
+    },
+    {
+      "index": 40,
+      "label": "TRID_EV_M06_1100_LOSE",
+      "flags": 4,
+      "text": "Begitu ya! Pokémon-mu ternyata sedikit lebih\nkuat dari perkiraanku."
+    },
+    {
+      "index": 41,
+      "label": "TRID_EV_M06_4000_LOSE",
+      "flags": 0,
+      "text": "Yah, sayang sekali. Aku belum sempat membuat\nScolipede bersinar sepenuhnya."
+    },
+    {
+      "index": 42,
+      "label": "TRID_EV_M06_1000_LOSE",
+      "flags": 0,
+      "text": "Bener-bener bikin malu nih..."
+    },
+    {
+      "index": 43,
+      "label": "TRID_EV_M06_2955_01_LOSE",
+      "flags": 4,
+      "text": "Aku harus tetap berkelas, meski ditaklukkan..."
+    },
+    {
+      "index": 44,
+      "label": "TRID_EV_M06_2955_02_LOSE",
+      "flags": 4,
+      "text": "Aku harus tetap tampak anggun berkilau, meski kalah..."
+    },
+    {
+      "index": 45,
+      "label": "TRID_EV_M06_2970_LOSE",
+      "flags": 0,
+      "text": "Waduh! Nggak ada alasan lagi kalau sudah kalah\ntelak begitu!"
+    },
+    {
+      "index": 46,
+      "label": "TRID_EV_M07_5400_LOSE",
+      "flags": 4,
+      "text": "Oke, baiklah, aku kalah!"
+    },
+    {
+      "index": 47,
+      "label": "TRID_EV_M07_5510_LOSE",
+      "flags": 0,
+      "text": "Magnifique! Pertunjukan yang luar biasa dari\nkamu dan Pokémon-mu!"
+    },
+    {
+      "index": 48,
+      "label": "TRID_EV_M07_5100_LOSE",
+      "flags": 0,
+      "text": "Kamu menghajar habis timku—bahkan Eelektross?!\nLAGI?!"
+    },
+    {
+      "index": 49,
+      "label": "TRID_EV_M07_5200_LOSE",
+      "flags": 0,
+      "text": "Kekalahan... Sungguh tidak adil!"
+    },
+    {
+      "index": 50,
+      "label": "TRID_EV_M07_5300_LOSE",
+      "flags": 0,
+      "text": "Kamu dan Pokémon-mu memang menghibur,\nharus kuakui itu!"
+    },
+    {
+      "index": 51,
+      "label": "TRID_EV_M07_4810_LOSE",
+      "flags": 0,
+      "text": "Boleh saja kamu mengalahkanku, tapi kamu tetap\nnggak akan lolos dari zona Jacinthe ini!"
+    },
+    {
+      "index": 52,
+      "label": "TRID_EV_M07_4820_LOSE",
+      "flags": 4,
+      "text": "Aku memang kalah kali ini, tapi selanjutnya\nkamu bakal melawan Lebanne yang menyeramkan!"
+    },
+    {
+      "index": 53,
+      "label": "TRID_EV_M07_4830_LOSE",
+      "flags": 0,
+      "text": "Nah, ITU baru pertarungan panas! Jangan besar\nkepala dulu, Nak—lain kali aku yang menang!"
+    },
+    {
+      "index": 54,
+      "label": "TRID_EV_M08_4310_LOSE",
+      "flags": 0,
+      "text": "Ini konyol banget..."
+    },
+    {
+      "index": 55,
+      "label": "TRID_EV_M08_7000_LOSE",
+      "flags": 0,
+      "text": "Kamu memang mengarahkan Pokémon-mu dengan\nahli. Tidak bisa dimungkiri lagi."
+    },
+    {
+      "index": 56,
+      "label": "TRID_EV_M07_0023_LOSE",
+      "flags": 0,
+      "text": "Mungkin Staryu kecilku memang pengin\nMega Evolve juga ya..."
+    },
+    {
+      "index": 57,
+      "label": "TRID_EV_M07_0026_LOSE",
+      "flags": 0,
+      "text": "Kami memang kalah, tapi bagiku Mega Scrafty\ntetap tiada tandingannya."
+    },
+    {
+      "index": 58,
+      "label": "TRID_EV_M06_2510_LOSE",
+      "flags": 0,
+      "text": "Pokémon-mu meluap dengan semangat keadilan..."
+    },
+    {
+      "index": 59,
+      "label": "TRID_EV_M08_3500_LOSE",
+      "flags": 0,
+      "text": "Kekuatan sejatimu itu ada pada caramu memaksimalkan\nseluruh potensi Pokémon-mu, ya?"
+    },
+    {
+      "index": 60,
+      "label": "TRID_EV_M07_1100_LOSE",
+      "flags": 0,
+      "text": "Gaya bertarungmu unik sekali!"
+    },
+    {
+      "index": 61,
+      "label": "TRID_EV_M03_0125_LOSE",
+      "flags": 4,
+      "text": "Bukannya aku meremehkanmu... Hanya saja\nkamu jauh lebih kuat dari yang kubayangkan."
+    },
+    {
+      "index": 62,
+      "label": "TRID_EV_M08_4010_LOSE",
+      "flags": 0,
+      "text": "Untung saja orang-orang tua itu nggak lihat ini!"
+    },
+    {
+      "index": 63,
+      "label": "TRID_EV_M10_9710_LOSE",
+      "flags": 4,
+      "text": "Luar biasa! Aku bisa merasakan api tekadmu\nmembara di lubuk hatimu!"
+    },
+    {
+      "index": 64,
+      "label": "TRID_EV_M10_2000_KUSA_LOSE_f",
+      "flags": 0,
+      "text": "Kamu benar-benar yang terkuat!"
+    },
+    {
+      "index": 65,
+      "label": "TRID_EV_M10_2000_HONO_LOSE_f",
+      "flags": 0,
+      "text": "Kamu benar-benar yang terkuat!"
+    },
+    {
+      "index": 66,
+      "label": "TRID_EV_M10_2000_MIZU_LOSE_f",
+      "flags": 0,
+      "text": "Kamu benar-benar yang terkuat!"
+    },
+    {
+      "index": 67,
+      "label": "TRID_EV_M10_2000_KUSA_LOSE_m",
+      "flags": 0,
+      "text": "Pantas saja kamu yang paling kuat di antara kita!"
+    },
+    {
+      "index": 68,
+      "label": "TRID_EV_M10_2000_HONO_LOSE_m",
+      "flags": 0,
+      "text": "Pantas saja kamu yang paling kuat di antara kita!"
+    },
+    {
+      "index": 69,
+      "label": "TRID_EV_M10_2000_MIZU_LOSE_m",
+      "flags": 0,
+      "text": "Pantas saja kamu yang paling kuat di antara kita!"
+    },
+    {
+      "index": 70,
+      "label": "TRID_EV_SUB_004_010_LOSE",
+      "flags": 0,
+      "text": "Kok bisa kalah sih, padahal aku bertarung\ndengan keren dari jarak jauh?!"
+    },
+    {
+      "index": 71,
+      "label": "TRID_EV_SUB_005_010_LOSE",
+      "flags": 0,
+      "text": "Kalah rasanya makin nyesek pas pakai tipe\npaling favoritku..."
+    },
+    {
+      "index": 72,
+      "label": "TRID_EV_SUB_007_010_LOSE",
+      "flags": 0,
+      "text": "Tidaaak! Aku sudah pamer Kakuna milikku...\ntapi tetap kalah!"
+    },
+    {
+      "index": 73,
+      "label": "TRID_EV_SUB_008_010_LOSE",
+      "flags": 0,
+      "text": "n/a"
+    },
+    {
+      "index": 74,
+      "label": "TRID_EV_SUB_009_020_LOSE",
+      "flags": 0,
+      "text": "Huh... Kamu kuat banget, ya!"
+    },
+    {
+      "index": 75,
+      "label": "TRID_EV_SUB_010_010_LOSE",
+      "flags": 0,
+      "text": "Tunggu, strategi racunku beneran gagal?!"
+    },
+    {
+      "index": 76,
+      "label": "TRID_EV_SUB_010_030_LOSE",
+      "flags": 0,
+      "text": "Kelumpuhan pun enggak bikin kamu berhenti?!"
+    },
+    {
+      "index": 77,
+      "label": "TRID_EV_SUB_017_020_LOSE",
+      "flags": 4,
+      "text": "Setidaknya aku enggak ragu lagi sama\nkemampuanmu dalam bertarung!"
+    },
+    {
+      "index": 78,
+      "label": "TRID_EV_SUB_019_010_LOSE",
+      "flags": 0,
+      "text": "Tidaaak! Rekor kemenangan beruntun kami—!"
+    },
+    {
+      "index": 79,
+      "label": "TRID_EV_SUB_019_020_LOSE",
+      "flags": 0,
+      "text": "Tidaaak! Move statusku pun enggak bisa\nmengubah hasil ini?!"
+    },
+    {
+      "index": 80,
+      "label": "TRID_EV_SUB_020_010_LOSE",
+      "flags": 0,
+      "text": "Jelas kamu juga akrab banget sama\nPokémon milikmu sendiri..."
+    },
+    {
+      "index": 81,
+      "label": "TRID_EV_SUB_021_010_LOSE",
+      "flags": 0,
+      "text": "T-tapi aku sudah mengurangi damage serangan\nyang diterima timku!"
+    },
+    {
+      "index": 82,
+      "label": "TRID_EV_SUB_022_010_LOSE",
+      "flags": 0,
+      "text": "Daya serang yang gila! Panasnya enggak ketahan!"
+    },
+    {
+      "index": 83,
+      "label": "TRID_EV_SUB_025_010_LOSE",
+      "flags": 0,
+      "text": "Bo-AAAH!"
+    },
+    {
+      "index": 84,
+      "label": "TRID_EV_SUB_025_030_LOSE",
+      "flags": 0,
+      "text": "Enggak MUNGKIN!"
+    },
+    {
+      "index": 85,
+      "label": "TRID_EV_SUB_034_010_LOSE",
+      "flags": 0,
+      "text": "Wah, ini pasti mencoreng reputasiku sebagai\nspesialis Move jebakan."
+    },
+    {
+      "index": 86,
+      "label": "TRID_EV_SUB_035_010_LOSE",
+      "flags": 0,
+      "text": "Kasar sekali caramu menjatuhkanku ke bumi!"
+    },
+    {
+      "index": 87,
+      "label": "TRID_EV_SUB_036_010_LOSE",
+      "flags": 0,
+      "text": "Kekuatanmu sebagai Jagoan Kuis Canari memang\nyang paling menyetrum!"
+    },
+    {
+      "index": 88,
+      "label": "TRID_EV_SUB_037_010_LOSE",
+      "flags": 0,
+      "text": "Ternyata mengandalkan ENERGI SUPER-ku buat\nmenang itu kesalahan BESAR..."
+    },
+    {
+      "index": 89,
+      "label": "TRID_EV_SUB_050_010_LOSE",
+      "flags": 0,
+      "text": "Apa mereka enggak cukup cepat menyerap HP\nuntuk bertahan?"
+    },
+    {
+      "index": 90,
+      "label": "TRID_EV_SUB_038_010_LOSE",
+      "flags": 0,
+      "text": "Kok kami enggak bisa mendeteksi hasil ini?!"
+    },
+    {
+      "index": 91,
+      "label": "TRID_EV_SUB_039_010_LOSE",
+      "flags": 4,
+      "text": "Ahhh, kekuatanmu setinggi langit..."
+    },
+    {
+      "index": 92,
+      "label": "TRID_EV_SUB_040_010_LOSE",
+      "flags": 0,
+      "text": "T-tapi hujan ada di pihakku! Yah, setidaknya\nsekarang hujan bisa menutupi air mataku..."
+    },
+    {
+      "index": 93,
+      "label": "TRID_EV_SUB_041_010_LOSE",
+      "flags": 0,
+      "text": "Du-aaaar!"
+    },
+    {
+      "index": 94,
+      "label": "TRID_EV_SUB_042_010_LOSE",
+      "flags": 0,
+      "text": "Kami sudah kehabisan daya! Tamat sudah!"
+    },
+    {
+      "index": 95,
+      "label": "TRID_EV_SUB_046_010_LOSE",
+      "flags": 0,
+      "text": "Bagus... Gimana caraku nunjukin kalau aku\npunya keahlian kalau kalah begini?"
+    },
+    {
+      "index": 96,
+      "label": "TRID_EV_SUB_047_010_LOSE",
+      "flags": 0,
+      "text": "Sepertinya aku yang ciut duluan menghadapi\nkekuatan dan semangat Pokémon-mu."
+    },
+    {
+      "index": 97,
+      "label": "TRID_EV_SUB_048_010_LOSE",
+      "flags": 0,
+      "text": "Kamu lihat enggak berapa banyak Move berbeda\nyang bisa kami keluarkan cuma dengan goyang jari?"
+    },
+    {
+      "index": 98,
+      "label": "TRID_EV_SUB_049_010_LOSE",
+      "flags": 0,
+      "text": "Tidaaak, kamu sudah meracuni kenangan indah\nperjalananku ke Galar!"
+    },
+    {
+      "index": 99,
+      "label": "TRID_EV_SUB_062_010_LOSE",
+      "flags": 0,
+      "text": "Tipe Dragon memang kuat, tapi kelemahanku\nsebagai Trainer bikin kami kalah di pertarungan ini..."
+    },
+    {
+      "index": 100,
+      "label": "TRID_EV_SUB_063_010_LOSE",
+      "flags": 0,
+      "text": "“Berani-beraninya kamu!”"
+    },
+    {
+      "index": 101,
+      "label": "TRID_EV_SUB_064_010_LOSE",
+      "flags": 4,
+      "text": "Aku kalah meski sudah mengeluarkan Mega Pinsir...\nKenapa cintaku pada tipe Bug masih belum cukup?!"
+    },
+    {
+      "index": 102,
+      "label": "TRID_EV_SUB_065_010_LOSE",
+      "flags": 0,
+      "text": "Iya sih... Tipe Normal memang biasanya enggak\ndikenal jago memastikan kemenangan, ya?"
+    },
+    {
+      "index": 103,
+      "label": "TRID_EV_SUB_066_010_LOSE",
+      "flags": 0,
+      "text": "Jangan-jangan aku kena kutukan atau apa?!"
+    },
+    {
+      "index": 104,
+      "label": "TRID_EV_SUB_067_010_LOSE",
+      "flags": 0,
+      "text": "Ada hal yang cuma bisa dipelajari lewat\npertarungan. Kini aku tahu Trainer sekuat baja..."
+    },
+    {
+      "index": 105,
+      "label": "TRID_EV_SUB_069_010_LOSE",
+      "flags": 4,
+      "text": "Kalau kamu nyerang secepat itu, ya jelas timku\nenggak sempat memulihkan HP!"
+    },
+    {
+      "index": 106,
+      "label": "TRID_EV_SUB_070_010_LOSE",
+      "flags": 0,
+      "text": "La-di-da-di-da... ♪"
+    },
+    {
+      "index": 107,
+      "label": "TRID_EV_SUB_071_010_LOSE",
+      "flags": 4,
+      "text": "Biarpun kita kalah, aku tahu kamu tetap\nyang paling hebat, Pikachu!"
+    },
+    {
+      "index": 108,
+      "label": "TRID_EV_SUB_072_010_LOSE",
+      "flags": 4,
+      "text": "Kayaknya Bentuk Alola enggak bisa mengeluarkan\nkekuatan aslinya tanpa bensin panekuk Alola..."
+    },
+    {
+      "index": 109,
+      "label": "TRID_EV_SUB_073_010_LOSE",
+      "flags": 4,
+      "text": "Bukan penampilan yang terpenting di pertarungan...\nKekuatan di dalam dirilah yang paling utama!"
+    },
+    {
+      "index": 110,
+      "label": "TRID_EV_SUB_053_010_LOSE",
+      "flags": 4,
+      "text": "Aku kalahnya cepat banget, ya!"
+    },
+    {
+      "index": 111,
+      "label": "TRID_EV_SUB_054_010_LOSE",
+      "flags": 0,
+      "text": "Pertarungan tadi—nah, itu baru bikin semangat!"
+    },
+    {
+      "index": 112,
+      "label": "TRID_EV_SUB_061_010_LOSE",
+      "flags": 4,
+      "text": "Aku yang terhebat di Furfrou Elite Four—tapi\nkamu berhasil menundukkanku!"
+    },
+    {
+      "index": 113,
+      "label": "TRID_EV_SUB_061_110_LOSE",
+      "flags": 0,
+      "text": "Bisa mengalahkan Trainer puncak Furfrou Elite\nFour... Kamu memang bersinar sangat terang!"
+    },
+    {
+      "index": 114,
+      "label": "TRID_EV_SUB_061_210_LOSE",
+      "flags": 0,
+      "text": "Kamu menumbangkan aku—Diamant, pemimpin\nFurfrou Elite Four... Unjuk kekuatan yang hebat."
+    },
+    {
+      "index": 115,
+      "label": "TRID_EV_SUB_061_310_LOSE",
+      "flags": 4,
+      "text": "Sebagai wajah Furfrou Elite Four, aku tak punya\npilihan selain mengakui kemenanganmu dengan lapang!"
+    },
+    {
+      "index": 116,
+      "label": "TRID_EV_SUB_061_410_LOSE",
+      "flags": 0,
+      "text": "Sempurna."
+    },
+    {
+      "index": 117,
+      "label": "TRID_EV_SUB_060_020_LOSE",
+      "flags": 0,
+      "text": "Bodo amat kalau kalah! Yang penting kita sudah\npanas bersemangat, itu saja sudah cukup buatku!"
+    },
+    {
+      "index": 118,
+      "label": "TRID_EV_SUB_068_010_LOSE",
+      "flags": 4,
+      "text": "Semoga Honedge merasa lebih baikan habis ini!"
+    },
+    {
+      "index": 119,
+      "label": "TRID_EV_SUB_085_010_LOSE",
+      "flags": 0,
+      "text": "Kekalahan yang mega telak! Harus kuakui, dihajar\nseparah ini enggak bikin terinspirasi sama sekali..."
+    },
+    {
+      "index": 120,
+      "label": "TRID_EV_SUB_086_010_LOSE",
+      "flags": 4,
+      "text": "Kekalahan mega lagi! Ini beneran enggak bikin\naku terinspirasi sebagai Trainer..."
+    },
+    {
+      "index": 121,
+      "label": "TRID_EV_SUB_087_010_LOSE",
+      "flags": 0,
+      "text": "Tiga kali kalah mega! Untung aku masih punya\nseni, soalnya bertarung beneran bikin suram!"
+    },
+    {
+      "index": 122,
+      "label": "TRID_EV_SUB_103_010_LOSE",
+      "flags": 0,
+      "text": "Aduh, Trainer di Lumiose sini kuat-kuat banget\nsih!"
+    },
+    {
+      "index": 123,
+      "label": "TRID_EV_SUB_106_010_LOSE",
+      "flags": 0,
+      "text": "Wah. Aurorus milikmu itu... kuat banget untuk\nukuran Aurorus, tahu enggak?"
+    },
+    {
+      "index": 124,
+      "label": "TRID_EV_SUB_114_010_LOSE",
+      "flags": 4,
+      "text": "Kalah lagi... Rasanya makin sering kita tarung,\nmakin lebar jarak di antara kita."
+    },
+    {
+      "index": 125,
+      "label": "TRID_HERO_TRMSG_FIGHT_POPUP",
+      "flags": 0,
+      "text": "Trainer Tanpa ID"
+    },
+    {
+      "index": 126,
+      "label": "TRID_HERO_TRMSG_FIGHT_START",
+      "flags": 0,
+      "text": "Trainer Tanpa ID"
+    },
+    {
+      "index": 127,
+      "label": "TRID_HERO_TRMSG_FIGHT_LOSE",
+      "flags": 0,
+      "text": "Trainer Tanpa ID"
+    },
+    {
+      "index": 128,
+      "label": "TRID_HERO_TRMSG_FIGHT_AFTER",
+      "flags": 0,
+      "text": "Trainer Tanpa ID"
+    },
+    {
+      "index": 129,
+      "label": "msg_84d906799fc31fc10b67be6a41c28cc6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0081}"
+    },
+    {
+      "index": 130,
+      "label": "TRID_ZA_RANK_Z_01_LOSE",
+      "flags": 4,
+      "text": "Pokémon-mu pasti kaget banget kalau\nada yang menyergap diam-diam!"
+    },
+    {
+      "index": 131,
+      "label": "TRID_ZA_RANK_Z_02_LOSE",
+      "flags": 4,
+      "text": "Di Z-A Royale, menghindari penglihatan\nlawan itu kuncinya!"
+    },
+    {
+      "index": 132,
+      "label": "TRID_ZA_RANK_Z_03_LOSE",
+      "flags": 0,
+      "text": "Duh, Ticket Points-ku\nenggak nambah-nambah!"
+    },
+    {
+      "index": 133,
+      "label": "TRID_ZA_RANK_Z_STRONG_01_LOSE",
+      "flags": 0,
+      "text": "Tunggu, kamu ngalahin AKU?\nKamu beneran Rank Z?"
+    },
+    {
+      "index": 134,
+      "label": "TRID_ZA_RANK_Y_01_LOSE",
+      "flags": 4,
+      "text": "Aku cuma pengin membesarkan\nbeberapa Pokémon serangga..."
+    },
+    {
+      "index": 135,
+      "label": "TRID_ZA_RANK_Y_02_LOSE",
+      "flags": 4,
+      "text": "Yah, padahal aku masih mau pamer\ntimku yang menggemaskan!"
+    },
+    {
+      "index": 136,
+      "label": "TRID_ZA_RANK_Y_03_LOSE",
+      "flags": 0,
+      "text": "Terbanglah tinggi... tapi akhirnya\nharus turun juga..."
+    },
+    {
+      "index": 137,
+      "label": "TRID_ZA_RANK_Y_04_LOSE",
+      "flags": 4,
+      "text": "Kayaknya kamu pantas dapat sedikit\nhadiah atas kemenangan bagus tadi."
+    },
+    {
+      "index": 138,
+      "label": "TRID_ZA_RANK_Y_05_LOSE",
+      "flags": 0,
+      "text": "Yah, strateginya enggak berhasil...\nTapi mencoba kan bagian dari serunya!"
+    },
+    {
+      "index": 139,
+      "label": "TRID_ZA_RANK_Y_06_LOSE",
+      "flags": 4,
+      "text": "Oh, Espurr, kamu memang suka\nikut tempomu sendiri, ya..."
+    },
+    {
+      "index": 140,
+      "label": "TRID_ZA_RANK_Y_07_LOSE",
+      "flags": 4,
+      "text": "Aku enggak bakal ninggalin Lumiose\nsebelum tembus Rank A!"
+    },
+    {
+      "index": 141,
+      "label": "TRID_ZA_RANK_Y_08_LOSE",
+      "flags": 4,
+      "text": "Ups, begadang semalaman lagi.\nBesok pagi pasti bakal berat nih."
+    },
+    {
+      "index": 142,
+      "label": "TRID_ZA_RANK_Y_09_LOSE",
+      "flags": 4,
+      "text": "Bahkan tipe Grass-ku yang menenangkan\nenggak bisa ngilangin rasa perih ini..."
+    },
+    {
+      "index": 143,
+      "label": "TRID_ZA_RANK_Y_10_LOSE",
+      "flags": 4,
+      "text": "Oh begitu! Jadi hiburan konyol model\nbegini yang lagi ngetren belakangan?"
+    },
+    {
+      "index": 144,
+      "label": "TRID_ZA_RANK_X_01_LOSE",
+      "flags": 0,
+      "text": "Kayaknya nyoba mengintimidasi biar\nkamu kalah enggak mempan, ya?"
+    },
+    {
+      "index": 145,
+      "label": "TRID_ZA_RANK_X_02_LOSE",
+      "flags": 4,
+      "text": "Boleh aja aku kalah tarung, tapi timku\ntetap menang karena lebih imut!"
+    },
+    {
+      "index": 146,
+      "label": "TRID_ZA_RANK_X_03_LOSE",
+      "flags": 4,
+      "text": "Bahkan Speed Electrike-ku pun enggak\ncukup membawa kami ke kemenangan, ya?"
+    },
+    {
+      "index": 147,
+      "label": "TRID_ZA_RANK_X_04_LOSE",
+      "flags": 0,
+      "text": "Mimpiku buat ngadain balapan setiap\nhari makin menjauh aja..."
+    },
+    {
+      "index": 148,
+      "label": "TRID_ZA_RANK_X_05_LOSE",
+      "flags": 4,
+      "text": "Aku cuma mau tembus Rank A biar\nbisa hidup santai!"
+    },
+    {
+      "index": 149,
+      "label": "TRID_ZA_RANK_X_06_LOSE",
+      "flags": 0,
+      "text": "Tapi Speed lebih tinggi kan harusnya\nbikin kami pakai Move duluan!"
+    },
+    {
+      "index": 150,
+      "label": "TRID_ZA_RANK_X_07_LOSE",
+      "flags": 4,
+      "text": "Kalau main kejar-kejaran aku enggak\nbakal kalah! Coba aja tadi kejar-kejaran..."
+    },
+    {
+      "index": 151,
+      "label": "TRID_ZA_RANK_X_08_LOSE",
+      "flags": 0,
+      "text": "Mengingat timku belum berevolusi,\nperforma kami lumayan oke juga!"
+    },
+    {
+      "index": 152,
+      "label": "TRID_ZA_RANK_X_09_LOSE",
+      "flags": 0,
+      "text": "T-tapi aku sudah ngumpulin\nbanyak banget medali..."
+    },
+    {
+      "index": 153,
+      "label": "TRID_ZA_RANK_X_10_LOSE",
+      "flags": 4,
+      "text": "Tadinya aku mau minta menaranya jadi\nmilikku kalau menang seluruh Royale!"
+    },
+    {
+      "index": 154,
+      "label": "TRID_ZA_RANK_X_11_LOSE",
+      "flags": 0,
+      "text": "Sekarang aku mau mengevolusikan Pokémon-ku\ndan menuntut tanding ulang sama kamu!"
+    },
+    {
+      "index": 155,
+      "label": "TRID_ZA_RANK_X_12_LOSE",
+      "flags": 0,
+      "text": "Partner andalanku sudah ikut ke mana-mana\ndan melewati segalanya bersamaku!"
+    },
+    {
+      "index": 156,
+      "label": "TRID_ZA_RANK_X_13_LOSE",
+      "flags": 4,
+      "text": "Aku ikutan beginian cuma karena\nsedikit penasaran doang, ih..."
+    },
+    {
+      "index": 157,
+      "label": "TRID_ZA_RANK_X_14_LOSE",
+      "flags": 4,
+      "text": "Aduh, aku harus nulis laporan\nkejadian gara-gara kekalahan ini..."
+    },
+    {
+      "index": 158,
+      "label": "TRID_ZA_RANK_X_15_LOSE",
+      "flags": 4,
+      "text": "Padahal aku mau menang bareng Pokémon\nyang nemenin aku pas kerja!"
+    },
+    {
+      "index": 159,
+      "label": "TRID_ZA_RANK_X_16_LOSE",
+      "flags": 4,
+      "text": "Aku cuma pengin bikin\nheboh sedikit!"
+    },
+    {
+      "index": 160,
+      "label": "TRID_ZA_RANK_X_17_LOSE",
+      "flags": 0,
+      "text": "Tunggu sebentar. Aku perlu ngitung\ndata soal kekalahanku barusan..."
+    },
+    {
+      "index": 161,
+      "label": "TRID_ZA_RANK_X_18_LOSE",
+      "flags": 4,
+      "text": "Aku udah kecapekan survei zona\nsebelum pertarungannya mulai."
+    },
+    {
+      "index": 162,
+      "label": "TRID_ZA_RANK_X_19_LOSE",
+      "flags": 0,
+      "text": "Kalah bikin aku pengin kabur dari\nsini secepat kilat!"
+    },
+    {
+      "index": 163,
+      "label": "TRID_ZA_RANK_X_20_LOSE",
+      "flags": 0,
+      "text": "Ini dia! Satu kemenangan,\ndikirim langsung dariku untukmu."
+    },
+    {
+      "index": 164,
+      "label": "TRID_ZA_RANK_X_21_LOSE",
+      "flags": 0,
+      "text": "Ikut Z-A Royale di Lumiose pasti\nbakal nambahin banyak like buatku!"
+    },
+    {
+      "index": 165,
+      "label": "TRID_ZA_RANK_X_22_LOSE",
+      "flags": 0,
+      "text": "Kok aku bisa sampai begini sih...\nBerebut medali recehan..."
+    },
+    {
+      "index": 166,
+      "label": "TRID_ZA_RANK_X_23_LOSE",
+      "flags": 4,
+      "text": "Aku bisa keliling dunia, tapi cuma\ndi sini aku bisa menaikkan Rank-ku!"
+    },
+    {
+      "index": 167,
+      "label": "TRID_ZA_RANK_W_01_LOSE",
+      "flags": 4,
+      "text": "Padahal aku cuma lagi lari santai\ntengah malam!"
+    },
+    {
+      "index": 168,
+      "label": "TRID_ZA_RANK_W_02_LOSE",
+      "flags": 4,
+      "text": "Aku mau lari buat buang stres\ngara-gara kalah ini!"
+    },
+    {
+      "index": 169,
+      "label": "TRID_ZA_RANK_W_03_LOSE",
+      "flags": 4,
+      "text": "Kayaknya aku bisa beneran ketagihan\nsama kompetisi Z-A Royale ini..."
+    },
+    {
+      "index": 170,
+      "label": "TRID_ZA_RANK_W_04_LOSE",
+      "flags": 0,
+      "text": "Ya, kayaknya aku mending fokus\nkerja konstruksi aja deh..."
+    },
+    {
+      "index": 171,
+      "label": "TRID_ZA_RANK_W_05_LOSE",
+      "flags": 4,
+      "text": "Yah, padahal aku harap pengetahuanku\nsoal jalanan bisa lebih membantu!"
+    },
+    {
+      "index": 172,
+      "label": "TRID_ZA_RANK_W_06_LOSE",
+      "flags": 0,
+      "text": "Mampir ke Café Introversion ya!\nAku ke sini cuma buat promosi..."
+    },
+    {
+      "index": 173,
+      "label": "TRID_ZA_RANK_W_07_LOSE",
+      "flags": 0,
+      "text": "T-tapi aku bawa tiga Pokémon\nsekalian lho! Tiga!"
+    },
+    {
+      "index": 174,
+      "label": "TRID_ZA_RANK_W_08_LOSE",
+      "flags": 0,
+      "text": "Binacle, kayaknya aku butuh\nsegelas air segar nih..."
+    },
+    {
+      "index": 175,
+      "label": "TRID_ZA_RANK_W_09_LOSE",
+      "flags": 4,
+      "text": "Semua ini masih baru buatku!\nAku beneran kacau ya tadi!"
+    },
+    {
+      "index": 176,
+      "label": "TRID_ZA_RANK_W_10_LOSE",
+      "flags": 0,
+      "text": "Tapi... impianku ngumpulin\nsemua kartu bonus..."
+    },
+    {
+      "index": 177,
+      "label": "TRID_ZA_RANK_W_11_LOSE",
+      "flags": 4,
+      "text": "Mending aku kabur aja!\nSatu, dua, dan—!"
+    },
+    {
+      "index": 178,
+      "label": "TRID_ZA_RANK_W_12_LOSE",
+      "flags": 4,
+      "text": "Aku bukan tipe Trainer yang bakal\nmentok di Rank W!"
+    },
+    {
+      "index": 179,
+      "label": "TRID_ZA_RANK_G_01_LOSE",
+      "flags": 4,
+      "text": "Begitu masuk Rank G, gak ada lagi\nlawan enteng. Gak ada menang gampang!"
+    },
+    {
+      "index": 180,
+      "label": "TRID_ZA_RANK_G_02_LOSE",
+      "flags": 4,
+      "text": "Aku belum selesai! Aku harus capai\nRank A buat ambil alih perusahaanku!"
+    },
+    {
+      "index": 181,
+      "label": "TRID_ZA_RANK_G_03_LOSE",
+      "flags": 4,
+      "text": "Aku gak bisa lanjut jalan kalau masih\nkepikiran kekalahan kayak gini..."
+    },
+    {
+      "index": 182,
+      "label": "TRID_ZA_RANK_G_04_LOSE",
+      "flags": 0,
+      "text": "Kayaknya aku mending langsung jalan\naja deh, habis kalah telak gitu..."
+    },
+    {
+      "index": 183,
+      "label": "TRID_ZA_RANK_G_05_LOSE",
+      "flags": 4,
+      "text": "Susah banget mengendap-endap\ntanpa ketahuan..."
+    },
+    {
+      "index": 184,
+      "label": "TRID_ZA_RANK_G_06_LOSE",
+      "flags": 4,
+      "text": "Aku emang suka Machoke, titik!\nDia lebih keren dari apa pun!"
+    },
+    {
+      "index": 185,
+      "label": "TRID_ZA_RANK_G_07_LOSE",
+      "flags": 4,
+      "text": "Aku sampai ketagihan Royale, jadinya\nketiduran melulu pas lagi kerja!"
+    },
+    {
+      "index": 186,
+      "label": "TRID_ZA_RANK_G_08_LOSE",
+      "flags": 4,
+      "text": "Aku bakal terus lari sampai ngelewatin\ngaris finis bertuliskan “Rank A”!"
+    },
+    {
+      "index": 187,
+      "label": "TRID_ZA_RANK_G_09_LOSE",
+      "flags": 0,
+      "text": "Atur napas yang bener itu penting\nbuat lari santai maupun bertarung."
+    },
+    {
+      "index": 188,
+      "label": "TRID_ZA_RANK_G_10_LOSE",
+      "flags": 0,
+      "text": "Suatu hari nanti, taksi pun mungkin\nbakal lenyap dari Lumiose..."
+    },
+    {
+      "index": 189,
+      "label": "TRID_ZA_RANK_G_11_LOSE",
+      "flags": 4,
+      "text": "Biarpun aku hafal semua jalanan,\ntetap gak nemu jalan menuju kemenangan."
+    },
+    {
+      "index": 190,
+      "label": "TRID_ZA_RANK_G_12_LOSE",
+      "flags": 4,
+      "text": "Andai semua orang mau pakai\nAriados di tim mereka."
+    },
+    {
+      "index": 191,
+      "label": "TRID_ZA_RANK_G_13_LOSE",
+      "flags": 0,
+      "text": "Yah, aku gak sempat dapetin\nkartu bonus yang bagus."
+    },
+    {
+      "index": 192,
+      "label": "TRID_ZA_RANK_G_14_LOSE",
+      "flags": 4,
+      "text": "Padahal aku bangga bisa mendeteksi\nserangan diam-diam, eh malah..."
+    },
+    {
+      "index": 193,
+      "label": "TRID_ZA_RANK_G_15_LOSE",
+      "flags": 0,
+      "text": "M-mengerikan!"
+    },
+    {
+      "index": 194,
+      "label": "TRID_ZA_RANK_G_16_LOSE",
+      "flags": 4,
+      "text": "Aku berhasil sampai ke Rank G,\ntapi kayaknya mentok di sini deh."
+    },
+    {
+      "index": 195,
+      "label": "TRID_ZA_RANK_G_17_LOSE",
+      "flags": 0,
+      "text": "Jadi pembiakan bagus aja belum tentu\nbikin menang di pertarungan Pokémon..."
+    },
+    {
+      "index": 196,
+      "label": "TRID_ZA_RANK_G_18_LOSE",
+      "flags": 0,
+      "text": "Di Rank G barulah kamu mulai bisa\nnikmatin pertarungan yang beneran sengit!"
+    },
+    {
+      "index": 197,
+      "label": "TRID_ZA_RANK_G_19_LOSE",
+      "flags": 4,
+      "text": "Boleh aja aku kalah, tapi ini belum\nberakhir. Aku bakal tetap naik Rank!"
+    },
+    {
+      "index": 198,
+      "label": "TRID_ZA_RANK_G_20_LOSE",
+      "flags": 0,
+      "text": "Ternyata, Ivysaur-ku pun masih\nbelum cukup buat bikin aku menang!"
+    },
+    {
+      "index": 199,
+      "label": "TRID_ZA_RANK_G_21_LOSE",
+      "flags": 4,
+      "text": "Mungkin Absol datang kepadaku\nbuat kasih peringatan kekalahan ini..."
+    },
+    {
+      "index": 200,
+      "label": "TRID_ZA_RANK_G_22_LOSE",
+      "flags": 0,
+      "text": "Jadi jagoan artinya tetap tenang di\nsegala situasi—bahkan saat kalah."
+    },
+    {
+      "index": 201,
+      "label": "TRID_ZA_RANK_G_23_LOSE",
+      "flags": 4,
+      "text": "Aku harus buru-buru obatin timku.\nMereka udah berjuang keras buatku."
+    },
+    {
+      "index": 202,
+      "label": "TRID_ZA_RANK_G_24_LOSE",
+      "flags": 4,
+      "text": "Kalah pun aku tetap belajar sesuatu!\nAku bakal terus jadi makin kuat!"
+    },
+    {
+      "index": 203,
+      "label": "TRID_ZA_RANK_G_25_LOSE",
+      "flags": 0,
+      "text": "Hm, aku boleh bawa timku sendiri\nke Pokémon Center gak ya?"
+    },
+    {
+      "index": 204,
+      "label": "TRID_ZA_RANK_G_26_LOSE",
+      "flags": 0,
+      "text": "Bajumu mungkin beda dari kami, tapi\nkamu jelas seorang Ace Trainer!"
+    },
+    {
+      "index": 205,
+      "label": "TRID_ZA_RANK_G_27_LOSE",
+      "flags": 0,
+      "text": "Kamu pantas dapet hormatku atas\nkemenangan itu, dan kuakui itu."
+    },
+    {
+      "index": 206,
+      "label": "TRID_ZA_RANK_F_01_LOSE",
+      "flags": 0,
+      "text": "Makin tinggi Rank-nya, berarti semua\nlawanku juga kuat-kuat banget!"
+    },
+    {
+      "index": 207,
+      "label": "TRID_ZA_RANK_F_02_LOSE",
+      "flags": 4,
+      "text": "Aku memang kalah, tapi aku dapet\nbeberapa ide buat dipakai lain kali!"
+    },
+    {
+      "index": 208,
+      "label": "TRID_ZA_RANK_F_03_LOSE",
+      "flags": 4,
+      "text": "Aku terima deh paket kekalahan berat\nini dan langsung pulang aja..."
+    },
+    {
+      "index": 209,
+      "label": "TRID_ZA_RANK_F_04_LOSE",
+      "flags": 0,
+      "text": "Sekalian aja nikmatin kopi habis makan,\nkalau kamu emang masih melek!"
+    },
+    {
+      "index": 210,
+      "label": "TRID_ZA_RANK_F_05_LOSE",
+      "flags": 4,
+      "text": "Nikmatin kopi habis makan malamnya!\nMau panas atau dingin sama enaknya."
+    },
+    {
+      "index": 211,
+      "label": "TRID_ZA_RANK_F_06_LOSE",
+      "flags": 4,
+      "text": "Aku kalah darimu, tapi kayaknya aku\ncukup kuat buat ngalahin rival bisnisku!"
+    },
+    {
+      "index": 212,
+      "label": "TRID_ZA_RANK_F_07_LOSE",
+      "flags": 4,
+      "text": "Bakal kuubah Lumiose City dari\nKota Cahaya jadi Kota Bayangan!"
+    },
+    {
+      "index": 213,
+      "label": "TRID_ZA_RANK_F_08_LOSE",
+      "flags": 4,
+      "text": "Aku tetap siap bertarung kapan saja!\nRaga dan pikiranku selalu fokus!"
+    },
+    {
+      "index": 214,
+      "label": "TRID_ZA_RANK_F_09_LOSE",
+      "flags": 0,
+      "text": "Seharian pasang perancah, semalaman\nbertarung—capek banget aku!"
+    },
+    {
+      "index": 215,
+      "label": "TRID_ZA_RANK_F_10_LOSE",
+      "flags": 0,
+      "text": "Padahal mereka berdua itu\nkebanggaanku banget!"
+    },
+    {
+      "index": 216,
+      "label": "TRID_ZA_RANK_F_11_LOSE",
+      "flags": 0,
+      "text": "Dingin banget rasanya dunia ini...\npas gak kunjung menang..."
+    },
+    {
+      "index": 217,
+      "label": "TRID_ZA_RANK_F_12_LOSE",
+      "flags": 4,
+      "text": "Aku harus naik Rank, kalau enggak\ngak bakal pernah dapet Mega Ring!"
+    },
+    {
+      "index": 218,
+      "label": "TRID_ZA_RANK_F_13_LOSE",
+      "flags": 0,
+      "text": "Menurutmu ada berapa banyak jenis\nkartu bonus yang bisa dikumpulin?"
+    },
+    {
+      "index": 219,
+      "label": "TRID_ZA_RANK_F_14_LOSE",
+      "flags": 0,
+      "text": "Jadi orang kaya memang kasih banyak\nkeuntungan—tapi bukan kemenangan."
+    },
+    {
+      "index": 220,
+      "label": "TRID_ZA_RANK_F_15_LOSE",
+      "flags": 0,
+      "text": "Wih. Trainer di Lumiose tuh\nkuatnya gak masuk akal!"
+    },
+    {
+      "index": 221,
+      "label": "TRID_ZA_RANK_E_01_LOSE",
+      "flags": 0,
+      "text": "Pas aku jadi Rank A nanti, aku bakal\nangkat diriku sendiri jadi CEO!"
+    },
+    {
+      "index": 222,
+      "label": "TRID_ZA_RANK_E_02_LOSE",
+      "flags": 0,
+      "text": "Jalanan gelap ini... hehehe...\nbikin aku senang... walau kalah..."
+    },
+    {
+      "index": 223,
+      "label": "TRID_ZA_RANK_E_03_LOSE",
+      "flags": 0,
+      "text": "Yah, mau gimana lagi.\nKayaknya aku mau lari-lari aja deh."
+    },
+    {
+      "index": 224,
+      "label": "TRID_ZA_RANK_E_04_LOSE",
+      "flags": 4,
+      "text": "Kupikir aku udah nemu rute yang\nbakal bawa aku ke kemenangan..."
+    },
+    {
+      "index": 225,
+      "label": "TRID_ZA_RANK_E_05_LOSE",
+      "flags": 0,
+      "text": "Padahal aku udah kumpulin banyak medali!\nAku gak mau ngulang dari awal lagi..."
+    },
+    {
+      "index": 226,
+      "label": "TRID_ZA_RANK_E_06_LOSE",
+      "flags": 0,
+      "text": "Kayaknya aku mending ambil shift\nmalam aja deh..."
+    },
+    {
+      "index": 227,
+      "label": "TRID_ZA_RANK_E_07_LOSE",
+      "flags": 4,
+      "text": "Aku cuma mau nyajiin kopi!\nBeneran enak kok—tolong diminum ya!"
+    },
+    {
+      "index": 228,
+      "label": "TRID_ZA_RANK_E_08_LOSE",
+      "flags": 0,
+      "text": "Bertarung Pokémon malam-malam...\nAgak mendebarkan juga, ya kan?"
+    },
+    {
+      "index": 229,
+      "label": "TRID_ZA_RANK_E_09_LOSE",
+      "flags": 0,
+      "text": "Z-A Royale itu sisi lain dari\njati diri Lumiose, tahu."
+    },
+    {
+      "index": 230,
+      "label": "TRID_ZA_RANK_E_10_LOSE",
+      "flags": 0,
+      "text": "Antaranku udah numpuk, sekarang kamu\ntumpuk juga kekalahan ini ke aku?"
+    },
+    {
+      "index": 231,
+      "label": "TRID_ZA_RANK_E_11_LOSE",
+      "flags": 4,
+      "text": "Bakal kukumpulin semua Rank\nyang bisa kucapai!"
+    },
+    {
+      "index": 232,
+      "label": "TRID_ZA_RANK_E_12_LOSE",
+      "flags": 0,
+      "text": "Z-A Royale jadi alasan baru yang\nseru buat main ke Lumiose!"
+    },
+    {
+      "index": 233,
+      "label": "TRID_ZA_RANK_E_13_LOSE",
+      "flags": 0,
+      "text": "Tipe Grass... dan Ghost...\nsemuanya habis, habis, habis..."
+    },
+    {
+      "index": 234,
+      "label": "TRID_ZA_RANK_E_14_LOSE",
+      "flags": 4,
+      "text": "Kalau Rank-ku gak naik, Klefki-ku gak\nbakal mau bagi kuncinya sama aku!"
+    },
+    {
+      "index": 235,
+      "label": "TRID_ZA_RANK_E_15_LOSE",
+      "flags": 4,
+      "text": "Rasanya kamu udah bener-bener nyatu\nsama Pokémon-mu—tahu gak sih?!"
+    },
+    {
+      "index": 236,
+      "label": "TRID_ZA_RANK_D_01_LOSE",
+      "flags": 0,
+      "text": "Padahal aku yang terbaik di kelasku!"
+    },
+    {
+      "index": 237,
+      "label": "TRID_ZA_RANK_D_02_LOSE",
+      "flags": 0,
+      "text": "Malam ini kita mungkin lawan, tapi\nsiang nanti bisa aja aku seduhin kopimu."
+    },
+    {
+      "index": 238,
+      "label": "TRID_ZA_RANK_D_03_LOSE",
+      "flags": 0,
+      "text": "Menang atau kalah, ini tetep jadi\nkenangan seru dari perjalananku!"
+    },
+    {
+      "index": 239,
+      "label": "TRID_ZA_RANK_D_04_LOSE",
+      "flags": 0,
+      "text": "Malam di Lumiose ternyata terang\njuga ya, gak disangka?"
+    },
+    {
+      "index": 240,
+      "label": "TRID_ZA_RANK_D_05_LOSE",
+      "flags": 0,
+      "text": "Huh. Tenaga yang kulatih selama\nnganter barang masih belum cukup."
+    },
+    {
+      "index": 241,
+      "label": "TRID_ZA_RANK_D_06_LOSE",
+      "flags": 0,
+      "text": "Kayaknya Battle Zone ini beneran\nsuper efektif melawanku."
+    },
+    {
+      "index": 242,
+      "label": "TRID_ZA_RANK_D_07_LOSE",
+      "flags": 0,
+      "text": "Garbodor oh Garbodor?\nDuhai Garbodor pujaan hatiku!"
+    },
+    {
+      "index": 243,
+      "label": "TRID_ZA_RANK_D_08_LOSE",
+      "flags": 0,
+      "text": "Seriusan? Padahal kupikir Noibat\ncocok banget buat malam hari!"
+    },
+    {
+      "index": 244,
+      "label": "TRID_ZA_RANK_D_09_LOSE",
+      "flags": 0,
+      "text": "Jadi tangguh itu harusnya keahlianku!\nTapi kamu ngalahin aku telak!"
+    },
+    {
+      "index": 245,
+      "label": "TRID_ZA_RANK_D_10_LOSE",
+      "flags": 4,
+      "text": "Aku di sini buat nyelidiki apakah\nZ-A Royale beneran jujur dan bersih."
+    },
+    {
+      "index": 246,
+      "label": "TRID_ZA_RANK_D_11_LOSE",
+      "flags": 0,
+      "text": "Takkan lagi Lampent menerangi\nmalam gelap gulita untukku..."
+    },
+    {
+      "index": 247,
+      "label": "TRID_ZA_RANK_D_12_LOSE",
+      "flags": 4,
+      "text": "Di Rank D sini, ngumpulin poin\nitu tantangannya berat banget."
+    },
+    {
+      "index": 248,
+      "label": "TRID_ZA_RANK_D_13_LOSE",
+      "flags": 0,
+      "text": "Gak masalah. Aku cuma cari alasan\nbuat pamerin Florges-ku kok."
+    },
+    {
+      "index": 249,
+      "label": "TRID_ZA_RANK_D_14_LOSE",
+      "flags": 4,
+      "text": "Aku udah diajarin tutor terbaik soal\ncara menang, eh tetap aja begini..."
+    },
+    {
+      "index": 250,
+      "label": "TRID_ZA_RANK_D_15_LOSE",
+      "flags": 0,
+      "text": "Kamu Trainer yang hebat juga, bisa\nnemu jalan buat menang kayak gitu."
+    },
+    {
+      "index": 251,
+      "label": "TRID_ZA_RANK_C_01_LOSE",
+      "flags": 4,
+      "text": "Aku mau naik Rank terus biar dikenal\nsebagai anak ajaib!"
+    },
+    {
+      "index": 252,
+      "label": "TRID_ZA_RANK_C_02_LOSE",
+      "flags": 0,
+      "text": "Naik peringkat di sini jauh lebih\nseru daripada naik jabatan di kantor!"
+    },
+    {
+      "index": 253,
+      "label": "TRID_ZA_RANK_C_03_LOSE",
+      "flags": 0,
+      "text": "Kamu lihat kan betapa bedanya wujud\nMeowstic jantan dan betina?"
+    },
+    {
+      "index": 254,
+      "label": "TRID_ZA_RANK_C_04_LOSE",
+      "flags": 4,
+      "text": "Aku udah SEDEKAT ini buat menang.\nGak ada yang lebih sadar dari aku."
+    },
+    {
+      "index": 255,
+      "label": "TRID_ZA_RANK_C_05_LOSE",
+      "flags": 0,
+      "text": "Kali ini boleh aja kamu unggul dariku,\nLumiose, tapi aku bakal balik lagi!"
+    },
+    {
+      "index": 256,
+      "label": "TRID_ZA_RANK_C_06_LOSE",
+      "flags": 0,
+      "text": "Itu baru dua strike! Aku belum\nkena strike out!"
+    },
+    {
+      "index": 257,
+      "label": "TRID_ZA_RANK_C_07_LOSE",
+      "flags": 0,
+      "text": "Kemenangan pasti jadi milikku, coba\nkita tandingnya adu cepat jadi kurir!"
+    },
+    {
+      "index": 258,
+      "label": "TRID_ZA_RANK_C_08_LOSE",
+      "flags": 4,
+      "text": "Aku bakal capai Rank A, terus bikin\nlayanan antar udara buat kota ini!"
+    },
+    {
+      "index": 259,
+      "label": "TRID_ZA_RANK_C_09_LOSE",
+      "flags": 4,
+      "text": "Setidaknya racikan kopi buatanku\nsudah pasti kelas Rank A!"
+    },
+    {
+      "index": 260,
+      "label": "TRID_ZA_RANK_C_10_LOSE",
+      "flags": 4,
+      "text": "Aku pengen capai Rank A... biar aku\nbisa bikin semuanya di sini gratis!"
+    },
+    {
+      "index": 261,
+      "label": "TRID_ZA_RANK_C_11_LOSE",
+      "flags": 4,
+      "text": "Aku lagi menyamar untuk menyelidiki,\ntapi sejauh ini semuanya aman."
+    },
+    {
+      "index": 262,
+      "label": "TRID_ZA_RANK_C_12_LOSE",
+      "flags": 4,
+      "text": "Aku kalah meski pakai Machamp hasil\nLink Trade dengan guruku..."
+    },
+    {
+      "index": 263,
+      "label": "TRID_ZA_RANK_C_13_LOSE",
+      "flags": 4,
+      "text": "Pertarungan kita barusan\nadalah seni sejati!"
+    },
+    {
+      "index": 264,
+      "label": "TRID_ZA_RANK_C_14_LOSE",
+      "flags": 4,
+      "text": "Aku ingin membuka setiap sudut\nLumiose untuk para Pokémon."
+    },
+    {
+      "index": 265,
+      "label": "TRID_ZA_RANK_C_15_LOSE",
+      "flags": 0,
+      "text": "Memang khas Team MZ!"
+    },
+    {
+      "index": 266,
+      "label": "TRID_ZA_RANK_B_01_LOSE",
+      "flags": 4,
+      "text": "Aku akan mencapai Rank A, lalu\nmeneruskan bisnis keluarga."
+    },
+    {
+      "index": 267,
+      "label": "TRID_ZA_RANK_B_02_LOSE",
+      "flags": 4,
+      "text": "Aku akan jadi nomor satu, lalu\nkudapatkan semua Mega Stone!"
+    },
+    {
+      "index": 268,
+      "label": "TRID_ZA_RANK_B_03_LOSE",
+      "flags": 4,
+      "text": "Aku kerja pasang perancah karena\nsuka menggapai tempat tinggi!"
+    },
+    {
+      "index": 269,
+      "label": "TRID_ZA_RANK_B_04_LOSE",
+      "flags": 4,
+      "text": "Rencana besarku mewajibkan furisode\ndi Lumiose PASTI akan berhasil!"
+    },
+    {
+      "index": 270,
+      "label": "TRID_ZA_RANK_B_05_LOSE",
+      "flags": 4,
+      "text": "Akan kupastikan seluruh dunia tahu\nkeajaiban Pokémon tipe Ghost!"
+    },
+    {
+      "index": 271,
+      "label": "TRID_ZA_RANK_B_06_LOSE",
+      "flags": 0,
+      "text": "Mimpiku adalah berdiri di puncak\nsemua Trainer!"
+    },
+    {
+      "index": 272,
+      "label": "TRID_ZA_RANK_B_07_LOSE",
+      "flags": 4,
+      "text": "Aku mau semua orang yakin tanpa ragu\nbahwa akulah yang terkuat!"
+    },
+    {
+      "index": 273,
+      "label": "TRID_ZA_RANK_B_08_LOSE",
+      "flags": 0,
+      "text": "Duh, kukira aku bakal tak terkalahkan\nasal terus menyembuhkan timku!"
+    },
+    {
+      "index": 274,
+      "label": "TRID_ZA_RANK_B_09_LOSE",
+      "flags": 4,
+      "text": "Aku kalah, padahal sudah pakai\nMega Evolution... Kekalahan mega!"
+    },
+    {
+      "index": 275,
+      "label": "TRID_ZA_RANK_B_10_LOSE",
+      "flags": 0,
+      "text": "Padahal itu Mega Pidgeot!\nME-GA PI-DGE-OT!"
+    },
+    {
+      "index": 276,
+      "label": "TRID_ZA_RANK_Z_04_LOSE",
+      "flags": 4,
+      "text": "Kupikir mending kucoba dulu Royale ini\nbiar tahu cocok atau enggak."
+    },
+    {
+      "index": 277,
+      "label": "TRID_ZA_RANK_Z_05_LOSE",
+      "flags": 4,
+      "text": "Tadinya cuma iseng mau bertarung\nsambil lari sore."
+    },
+    {
+      "index": 278,
+      "label": "TRID_ZA_RANK_V_01_LOSE",
+      "flags": 0,
+      "text": "Pokémon tipe Bug itu\ncepat berevolusi, lho!"
+    },
+    {
+      "index": 279,
+      "label": "TRID_ZA_RANK_V_02_LOSE",
+      "flags": 4,
+      "text": "Kalau kamu cari ekor Slowpoke,\nmaaf, kami tidak menyediakannya."
+    },
+    {
+      "index": 280,
+      "label": "TRID_ZA_RANK_V_03_LOSE",
+      "flags": 4,
+      "text": "Sebaiknya kubawa pulang timku dan\nkutraktir sesuatu yang enak..."
+    },
+    {
+      "index": 281,
+      "label": "TRID_ZA_RANK_V_04_LOSE",
+      "flags": 4,
+      "text": "Aku ini turis! Harusnya kamu\nmenyambutku dengan ramah dong?!"
+    },
+    {
+      "index": 282,
+      "label": "TRID_ZA_RANK_V_05_LOSE",
+      "flags": 0,
+      "text": "Antara pembangunan ulang dan Royale,\nLumiose benar-benar berubah!"
+    },
+    {
+      "index": 283,
+      "label": "TRID_ZA_RANK_V_06_LOSE",
+      "flags": 4,
+      "text": "Aku capek banget gara-gara terus\nwaspada mengawasi bahaya!"
+    },
+    {
+      "index": 284,
+      "label": "TRID_ZA_RANK_V_07_LOSE",
+      "flags": 0,
+      "text": "Hmm. Lewat gang belakang kayaknya\nlebih baik, meski di Battle Zone..."
+    },
+    {
+      "index": 285,
+      "label": "TRID_ZA_RANK_V_08_LOSE",
+      "flags": 4,
+      "text": "Aku melatih semua Pokémon-ku.\nMereka sangat kuat."
+    },
+    {
+      "index": 286,
+      "label": "TRID_ZA_RANK_V_09_LOSE",
+      "flags": 0,
+      "text": "Kelihatan banget ya kalau aku\npenggemar berat tipe Dragon?"
+    },
+    {
+      "index": 287,
+      "label": "TRID_ZA_RANK_V_10_LOSE",
+      "flags": 4,
+      "text": "Sudah selesai aja? Padahal aku\nmasih mau bersenang-senang!"
+    },
+    {
+      "index": 288,
+      "label": "TRID_ZA_RANK_U_01_LOSE",
+      "flags": 0,
+      "text": "Cih! Kubuat kamu kembung minum kopi\nenak karena berani mengalahkanku!"
+    },
+    {
+      "index": 289,
+      "label": "TRID_ZA_RANK_U_02_LOSE",
+      "flags": 4,
+      "text": "Kalau begini terus, rasanya aku\ncuma mengoleksi kekalahan..."
+    },
+    {
+      "index": 290,
+      "label": "TRID_ZA_RANK_U_03_LOSE",
+      "flags": 0,
+      "text": "Menurutmu aku harus lebih khawatir\nsoal ketahuan orang?"
+    },
+    {
+      "index": 291,
+      "label": "TRID_ZA_RANK_U_04_LOSE",
+      "flags": 4,
+      "text": "Aku jago banget soal kerjaanku!\nTapi kalau bertarung... kurang deh."
+    },
+    {
+      "index": 292,
+      "label": "TRID_ZA_RANK_U_05_LOSE",
+      "flags": 0,
+      "text": "Kira-kira bisa hindari pertarungan\nkalau aku terus lari keliling?"
+    },
+    {
+      "index": 293,
+      "label": "TRID_ZA_RANK_U_06_LOSE",
+      "flags": 4,
+      "text": "Setidaknya semua pengalamanku berkelana\nberhasil membawaku ke Rank U!"
+    },
+    {
+      "index": 294,
+      "label": "TRID_ZA_RANK_U_07_LOSE",
+      "flags": 4,
+      "text": "Andai teman-temanku di kampung halaman\nbisa ikut Z-A Royale juga!"
+    },
+    {
+      "index": 295,
+      "label": "TRID_ZA_RANK_U_08_LOSE",
+      "flags": 0,
+      "text": "Kalian semua kelihatan senang sekali\nmengejar medali-medali kecil itu."
+    },
+    {
+      "index": 296,
+      "label": "TRID_ZA_RANK_U_09_LOSE",
+      "flags": 0,
+      "text": "Kami adalah warna yang terbentang\ndi atas kanvas Z-A Royale."
+    },
+    {
+      "index": 297,
+      "label": "TRID_ZA_RANK_U_10_LOSE",
+      "flags": 4,
+      "text": "Kalau kalah, tinggal coba lagi.\nTak ada yang bisa keluar dari Z-A Royale."
+    },
+    {
+      "index": 298,
+      "label": "TRID_ZA_RANK_B_11_LOSE",
+      "flags": 4,
+      "text": "Sudah kupikir matang-matang sebelum\nevolusi Scyther-ku, tetap saja kalah..."
+    },
+    {
+      "index": 299,
+      "label": "TRID_ZA_RANK_B_12_LOSE",
+      "flags": 4,
+      "text": "Kalau aku tembus Rank A, aku bakal\nmerombak total sekolahku!"
+    },
+    {
+      "index": 300,
+      "label": "TRID_ZA_RANK_B_13_LOSE",
+      "flags": 4,
+      "text": "Bertarung begini jadi bikin ingin\nngumpulin geng lamaku lagi."
+    },
+    {
+      "index": 301,
+      "label": "TRID_ZA_RANK_B_14_LOSE",
+      "flags": 0,
+      "text": "Sepertinya semua latihanku di Gym\ncuma bisa membawaku sejauh ini."
+    },
+    {
+      "index": 302,
+      "label": "TRID_ZA_RANK_B_15_LOSE",
+      "flags": 4,
+      "text": "Aku akan jadi kurir terkuat!\nItulah satu-satunya mimpiku!"
+    },
+    {
+      "index": 303,
+      "label": "TRID_ZA_RANK_B_16_LOSE",
+      "flags": 4,
+      "text": "Sudah kulawan jagoan di tiap region,\ntapi tetap belum bisa sampai puncak!"
+    },
+    {
+      "index": 304,
+      "label": "TRID_ZA_RANK_B_17_LOSE",
+      "flags": 4,
+      "text": "Aku harus menang biar tahu apa arti\n“Bukan, bukan kamu orangnya” itu!"
+    },
+    {
+      "index": 305,
+      "label": "TRID_ZA_RANK_B_18_LOSE",
+      "flags": 4,
+      "text": "Aku benar-benar ingin mengalahkanmu\nbiar bisa membantu Ivor-sensei!"
+    },
+    {
+      "index": 306,
+      "label": "TRID_ZA_RANK_B_19_LOSE",
+      "flags": 4,
+      "text": "Ups, harus pura-pura lemah biar orang\ntidak tahu aku International Police..."
+    },
+    {
+      "index": 307,
+      "label": "TRID_ZA_RANK_B_20_LOSE",
+      "flags": 0,
+      "text": "Harus kuat dulu biar orang mau\nminum kopimu, paham kan!"
+    },
+    {
+      "index": 308,
+      "label": "TRID_ZA_RANK_B_21_LOSE",
+      "flags": 0,
+      "text": "Ampun, tolong! Tuan Philippe bisa\nmenghabisiku kalau aku kalah!"
+    },
+    {
+      "index": 309,
+      "label": "TRID_ZA_RANK_B_22_LOSE",
+      "flags": 4,
+      "text": "Rupanya pekerja kantoran terkuat itu\njagonya di bisnis, bukan bertarung..."
+    },
+    {
+      "index": 310,
+      "label": "TRID_ZA_RANK_B_23_LOSE",
+      "flags": 4,
+      "text": "Aku akan memenangkan ini dan minta\njatah cutiku digandakan!"
+    },
+    {
+      "index": 311,
+      "label": "TRID_ZA_RANK_B_24_LOSE",
+      "flags": 4,
+      "text": "Oh, betapa inginnya aku ikut\ndalam Jacinthe Royale!"
+    },
+    {
+      "index": 312,
+      "label": "TRID_ZA_RANK_B_25_LOSE",
+      "flags": 4,
+      "text": "Akan kuhapus Wild Zone biar aku bisa\nngebut di jalanan lagi!"
+    },
+    {
+      "index": 313,
+      "label": "TRID_ZA_RANK_B_26_LOSE",
+      "flags": 4,
+      "text": "Akan kuraih Rank A di Lumiose\nCafé Grand Prix, sekali dan selamanya!"
+    },
+    {
+      "index": 314,
+      "label": "TRID_ZA_RANK_B_27_LOSE",
+      "flags": 0,
+      "text": "Sudah mengalahkan banyak rival tangguh\ndi seluruh dunia, malah kalah di sini?"
+    },
+    {
+      "index": 315,
+      "label": "TRID_ZA_RANK_B_28_LOSE",
+      "flags": 0,
+      "text": "Hei, aku tetap tembus Rank B cuma\ndengan dua Delibird! Keren, kan?"
+    },
+    {
+      "index": 316,
+      "label": "TRID_ZA_RANK_B_29_LOSE",
+      "flags": 4,
+      "text": "Kapan-kapan kutraktir kamu secangkir\nkopi kemenangan!"
+    },
+    {
+      "index": 317,
+      "label": "TRID_ZA_RANK_B_30_LOSE",
+      "flags": 0,
+      "text": "Apa aku bisa jadi sekuat kamu\nkalau ikut gabung Team MZ juga?"
+    },
+    {
+      "index": 318,
+      "label": "TRID_ZA_RANK_B_31_LOSE",
+      "flags": 4,
+      "text": "Aku tak punya keinginan khusus.\nAku cuma ingin kekuatanku diakui."
+    },
+    {
+      "index": 319,
+      "label": "TRID_ZA_RANK_B_32_LOSE",
+      "flags": 4,
+      "text": "Keteraturan lahir dari kekacauan!\nKemenangan lahir dari kekalahan!"
+    },
+    {
+      "index": 320,
+      "label": "TRID_ZA_RANK_B_33_LOSE",
+      "flags": 4,
+      "text": "Aku bertarung di sini agar cukup\nkuat untuk melindungi orang-orang..."
+    },
+    {
+      "index": 321,
+      "label": "TRID_ZA_RANK_B_34_LOSE",
+      "flags": 0,
+      "text": "Kekuatan macam apa yang kaumiliki—\nsampai bisa menepis Mega Medicham!"
+    },
+    {
+      "index": 322,
+      "label": "TRID_ZA_RANK_B_35_LOSE",
+      "flags": 0,
+      "text": "Kekalahan ini bukan akhir bagi kami!\nKami akan terus menapaki jalan panjang ini!"
+    },
+    {
+      "index": 323,
+      "label": "TRID_ZA_RANK_F_16_LOSE",
+      "flags": 4,
+      "text": "Yah, ayolah! Kamu nggak terkejut?\nHarusnya Stunfisk bikin kamu terkejut."
+    },
+    {
+      "index": 324,
+      "label": "TRID_ZA_RANK_F_17_LOSE",
+      "flags": 0,
+      "text": "AYO, DYN4MO!!!"
+    },
+    {
+      "index": 325,
+      "label": "TRID_ZA_RANK_E_16_LOSE",
+      "flags": 0,
+      "text": "Rekan-rekan tersayangku! Mereka\nsangat membantu pekerjaanku!"
+    },
+    {
+      "index": 326,
+      "label": "TRID_ZA_RANK_E_17_LOSE",
+      "flags": 0,
+      "text": "Di mana lagi aku bisa mencari\nMega Stone untuk Ampharos...?"
+    },
+    {
+      "index": 327,
+      "label": "TRID_ZA_RANK_E_18_LOSE",
+      "flags": 4,
+      "text": "Aku tak boleh menyerah kalau mau\nberhasil menghapus Wild Zone!"
+    },
+    {
+      "index": 328,
+      "label": "TRID_ZA_RANK_E_19_LOSE",
+      "flags": 4,
+      "text": "Ivor-sensei bukan guruku.\nAku hanya berguru pada Gwynn!"
+    },
+    {
+      "index": 329,
+      "label": "TRID_ZA_RANK_D_16_LOSE",
+      "flags": 0,
+      "text": "Dedenne selalu jadi andalanku!\nKunyatakan dengan bangga, sekarang pun!"
+    },
+    {
+      "index": 330,
+      "label": "TRID_ZA_RANK_D_17_LOSE",
+      "flags": 4,
+      "text": "Kucoba menggabungkan otak dan otot,\ntapi sepertinya aku gagal..."
+    },
+    {
+      "index": 331,
+      "label": "TRID_ZA_RANK_D_18_LOSE",
+      "flags": 0,
+      "text": "Menurutmu Pumpkaboo milikku ini\ntermasuk Pumpkaboo Varian Kecil?"
+    },
+    {
+      "index": 332,
+      "label": "TRID_ZA_RANK_D_19_LOSE",
+      "flags": 0,
+      "text": "Jadi ini kekuatan yang bahkan\nmengejutkan Tuan Philippe..."
+    },
+    {
+      "index": 333,
+      "label": "TRID_ZA_RANK_D_20_LOSE",
+      "flags": 0,
+      "text": "Tipe Poison itu benar-benar beracun...\nSerius, beracun banget. Hati-hati."
+    },
+    {
+      "index": 334,
+      "label": "TRID_ZA_RANK_C_16_LOSE",
+      "flags": 4,
+      "text": "Andai saja aku bisa menahanmu di sini,\nmungkin Canari yang bakal menang!"
+    },
+    {
+      "index": 335,
+      "label": "TRID_ZA_RANK_C_17_LOSE",
+      "flags": 0,
+      "text": "Dengar, ini simpel. Kekuatan itu\nartinya ya harus kuat."
+    },
+    {
+      "index": 336,
+      "label": "TRID_ZA_RANK_C_18_LOSE",
+      "flags": 4,
+      "text": "Pakai tipe Steel itu bukti betapa\nkeras dan teguhnya semangatmu."
+    },
+    {
+      "index": 337,
+      "label": "TRID_ZA_RANK_C_19_LOSE",
+      "flags": 0,
+      "text": "Hmph. Aku paham apa yang\nbos lihat darimu."
+    },
+    {
+      "index": 338,
+      "label": "TRID_ZA_RANK_C_20_LOSE",
+      "flags": 4,
+      "text": "Gawat. Aku kalah... Hukumannya pasti\ndikurung di dalam Jacinthe Zone."
+    },
+    {
+      "index": 339,
+      "label": "TRID_ZA_RANK_C_21_LOSE",
+      "flags": 0,
+      "text": "Padahal aku sampai sejauh ini dengan\ntim Pokémon eksklusifku!"
+    },
+    {
+      "index": 340,
+      "label": "TRID_ZA_RANK_B_36_LOSE",
+      "flags": 4,
+      "text": "Aku tak boleh mengecewakan kru DYN4MO!\nAtau kru konstruksi juga!"
+    },
+    {
+      "index": 341,
+      "label": "TRID_ZA_RANK_B_37_LOSE",
+      "flags": 4,
+      "text": "Sudah kuduga dari Team MZ... Kamu\nrival yang pantas buat Ivor-sensei!"
+    },
+    {
+      "index": 342,
+      "label": "TRID_ZA_RANK_B_38_LOSE",
+      "flags": 0,
+      "text": "Tipe Dragon memang susah dilatih,\ntapi kekuatannya tak tertandingi!"
+    },
+    {
+      "index": 343,
+      "label": "msg_91ac50832bbd0e29d51b26fdeb043002",
+      "flags": 0,
+      "text": "{VAR:BDFF:0157}"
+    },
+    {
+      "index": 344,
+      "label": "TRID_ZA_RANK_INF1_01_LOSE",
+      "flags": 0,
+      "text": "Kalah bikin aku pengin kabur dari\nsini secepat kilat!"
+    },
+    {
+      "index": 345,
+      "label": "TRID_ZA_RANK_INF1_02_LOSE",
+      "flags": 0,
+      "text": "Sepertinya semua latihanku di Gym\ncuma bisa membawaku sejauh ini."
+    },
+    {
+      "index": 346,
+      "label": "TRID_ZA_RANK_INF1_03_LOSE",
+      "flags": 0,
+      "text": "Kalau sudah sampai level ini,\nkemenangan tak mudah diraih."
+    },
+    {
+      "index": 347,
+      "label": "TRID_ZA_RANK_INF1_04_LOSE",
+      "flags": 0,
+      "text": "Kali ini aku pasti mengabulkan\nkeinginanku menggandakan jatah cuti!"
+    },
+    {
+      "index": 348,
+      "label": "TRID_ZA_RANK_INF1_05_LOSE",
+      "flags": 0,
+      "text": "Sudah mengalahkan banyak rival tangguh\ndi seluruh dunia, malah kalah di sini?"
+    },
+    {
+      "index": 349,
+      "label": "TRID_ZA_RANK_INF1_06_LOSE",
+      "flags": 4,
+      "text": "Setidaknya semua pengalamanku berkelana\nberhasil membawaku sejauh ini!"
+    },
+    {
+      "index": 350,
+      "label": "TRID_ZA_RANK_INF1_07_LOSE",
+      "flags": 0,
+      "text": "Kayaknya aku mending ambil shift\nmalam aja deh..."
+    },
+    {
+      "index": 351,
+      "label": "TRID_ZA_RANK_INF1_08_LOSE",
+      "flags": 0,
+      "text": "Antara pembangunan ulang dan Royale,\nLumiose benar-benar berubah!"
+    },
+    {
+      "index": 352,
+      "label": "TRID_ZA_RANK_INF1_09_LOSE",
+      "flags": 4,
+      "text": "Ups, begadang semalaman lagi.\nBesok pagi pasti bakal berat nih."
+    },
+    {
+      "index": 353,
+      "label": "TRID_ZA_RANK_INF1_10_LOSE",
+      "flags": 4,
+      "text": "Aku jago banget soal kerjaanku!\nTapi kalau bertarung... kurang deh."
+    },
+    {
+      "index": 354,
+      "label": "TRID_ZA_RANK_INF1_11_LOSE",
+      "flags": 0,
+      "text": "M-mengerikan!"
+    },
+    {
+      "index": 355,
+      "label": "TRID_ZA_RANK_INF1_12_LOSE",
+      "flags": 0,
+      "text": "Dingin banget rasanya dunia ini...\npas gak kunjung menang..."
+    },
+    {
+      "index": 356,
+      "label": "TRID_ZA_RANK_INF1_13_LOSE",
+      "flags": 4,
+      "text": "Padahal aku cuma lagi lari santai\ntengah malam!"
+    },
+    {
+      "index": 357,
+      "label": "TRID_ZA_RANK_INF1_14_LOSE",
+      "flags": 4,
+      "text": "Kalau main kejar-kejaran aku enggak\nbakal kalah! Coba aja tadi kejar-kejaran..."
+    },
+    {
+      "index": 358,
+      "label": "TRID_ZA_RANK_INF1_15_LOSE",
+      "flags": 4,
+      "text": "Bertarung begini jadi bikin ingin\nngumpulin geng lamaku lagi."
+    },
+    {
+      "index": 359,
+      "label": "TRID_ZA_RANK_INF1_16_LOSE",
+      "flags": 4,
+      "text": "Rencana besarku mewajibkan furisode\ndi Lumiose PASTI akan berhasil!"
+    },
+    {
+      "index": 360,
+      "label": "TRID_ZA_RANK_INF1_17_LOSE",
+      "flags": 0,
+      "text": "Suatu hari nanti, taksi pun mungkin\nbakal lenyap dari Lumiose..."
+    },
+    {
+      "index": 361,
+      "label": "TRID_ZA_RANK_INF1_18_LOSE",
+      "flags": 4,
+      "text": "Kupikir aku udah nemu rute yang\nbakal bawa aku ke kemenangan..."
+    },
+    {
+      "index": 362,
+      "label": "TRID_ZA_RANK_INF1_19_LOSE",
+      "flags": 4,
+      "text": "Aku sudah berusaha melatih\nPokémon tipe Bug-ku dengan baik..."
+    },
+    {
+      "index": 363,
+      "label": "TRID_ZA_RANK_INF1_20_LOSE",
+      "flags": 4,
+      "text": "Aku memang kalah lagi darimu, tapi\ntimku tetap menang soal keimutan!"
+    },
+    {
+      "index": 364,
+      "label": "TRID_ZA_RANK_INF1_21_LOSE",
+      "flags": 4,
+      "text": "Sampai sekarang pun, aku masih kaget\nkalau ada yang mengendap di belakangku!"
+    },
+    {
+      "index": 365,
+      "label": "TRID_ZA_RANK_INF1_22_LOSE",
+      "flags": 0,
+      "text": "Padahal mereka berdua itu\nkebanggaanku banget!"
+    },
+    {
+      "index": 366,
+      "label": "TRID_ZA_RANK_INF1_23_LOSE",
+      "flags": 0,
+      "text": "Z-A Royale itu sisi lain dari\njati diri Lumiose, tahu."
+    },
+    {
+      "index": 367,
+      "label": "TRID_ZA_RANK_INF1_24_LOSE",
+      "flags": 0,
+      "text": "Yah, kukira Noivern bakal jauh\nlebih cocok bertarung di malam hari!"
+    },
+    {
+      "index": 368,
+      "label": "TRID_ZA_RANK_INF1_25_LOSE",
+      "flags": 4,
+      "text": "Aku harus kumpulkan lebih banyak\nkemenangan biar dapat Mega Ring!"
+    },
+    {
+      "index": 369,
+      "label": "TRID_ZA_RANK_INF1_26_LOSE",
+      "flags": 4,
+      "text": "Di Z-A Royale, menghindari penglihatan\nlawan itu kuncinya!"
+    },
+    {
+      "index": 370,
+      "label": "TRID_ZA_RANK_INF1_27_LOSE",
+      "flags": 0,
+      "text": "Gak masalah. Aku cuma cari alasan\nbuat pamerin Florges-ku kok."
+    },
+    {
+      "index": 371,
+      "label": "TRID_ZA_RANK_INF1_28_LOSE",
+      "flags": 4,
+      "text": "Aku kalah, padahal sudah pakai\nMega Evolution... Kekalahan mega!"
+    },
+    {
+      "index": 372,
+      "label": "TRID_ZA_RANK_INF1_29_LOSE",
+      "flags": 4,
+      "text": "Tadinya aku mau menara itu sebagai\nhadiah Royale, tapi lihat kondisinya!"
+    },
+    {
+      "index": 373,
+      "label": "TRID_ZA_RANK_INF1_30_LOSE",
+      "flags": 0,
+      "text": "Garbodor oh Garbodor?\nDuhai Garbodor pujaan hatiku!"
+    },
+    {
+      "index": 374,
+      "label": "TRID_ZA_RANK_INF1_31_LOSE",
+      "flags": 0,
+      "text": "Kekalahan ini bukan akhir bagi kami!\nKami akan terus menapaki jalan panjang ini!"
+    },
+    {
+      "index": 375,
+      "label": "TRID_ZA_RANK_INF1_32_LOSE",
+      "flags": 0,
+      "text": "Hei, aku masih bisa bersaing cuma\ndengan dua Delibird! Keren, kan?"
+    },
+    {
+      "index": 376,
+      "label": "TRID_ZA_RANK_INF1_33_LOSE",
+      "flags": 0,
+      "text": "Hmm. Lewat gang belakang kayaknya\nlebih baik, meski di Battle Zone..."
+    },
+    {
+      "index": 377,
+      "label": "TRID_ZA_RANK_INF1_34_LOSE",
+      "flags": 4,
+      "text": "Biarpun aku hafal semua jalanan,\ntetap gak nemu jalan menuju kemenangan."
+    },
+    {
+      "index": 378,
+      "label": "TRID_ZA_RANK_INF1_35_LOSE",
+      "flags": 0,
+      "text": "Hm, aku boleh bawa timku sendiri\nke Pokémon Center gak ya?"
+    },
+    {
+      "index": 379,
+      "label": "TRID_ZA_RANK_INF1_36_LOSE",
+      "flags": 4,
+      "text": "Aku takkan punya poin sama sekali\nkalau terus-terusan kalah begini..."
+    },
+    {
+      "index": 380,
+      "label": "TRID_ZA_RANK_INF1_37_LOSE",
+      "flags": 0,
+      "text": "Apa aku harus bersaing langsung untuk\nmenang Lumiose Café Grand Prix?"
+    },
+    {
+      "index": 381,
+      "label": "TRID_ZA_RANK_INF1_38_LOSE",
+      "flags": 4,
+      "text": "Mungkin Absol datang kepadaku\nbuat kasih peringatan kekalahan ini..."
+    },
+    {
+      "index": 382,
+      "label": "TRID_ZA_RANK_INF1_39_LOSE",
+      "flags": 4,
+      "text": "Sudah kupanggil tutor terbaik untuk\nmelatihku menang, tapi begini hasilnya..."
+    },
+    {
+      "index": 383,
+      "label": "TRID_ZA_RANK_INF1_40_LOSE",
+      "flags": 4,
+      "text": "Aku ingin membuka setiap sudut\nLumiose untuk para Pokémon."
+    },
+    {
+      "index": 384,
+      "label": "TRID_ZA_RANK_INF2_01_LOSE",
+      "flags": 4,
+      "text": "Kalau kalah, tinggal coba lagi.\nTak ada yang bisa keluar dari Z-A Royale."
+    },
+    {
+      "index": 385,
+      "label": "TRID_ZA_RANK_INF2_02_LOSE",
+      "flags": 4,
+      "text": "Aku harus buru-buru obatin timku.\nMereka udah berjuang keras buatku."
+    },
+    {
+      "index": 386,
+      "label": "TRID_ZA_RANK_INF2_03_LOSE",
+      "flags": 4,
+      "text": "Aku sedang menyelidiki hubungan antara\nZ-A Royale dan Quasartico."
+    },
+    {
+      "index": 387,
+      "label": "TRID_ZA_RANK_INF2_04_LOSE",
+      "flags": 0,
+      "text": "Menurutmu, Gourgeist milikku ini\ntermasuk Varietas Sedang yang sederhana?"
+    },
+    {
+      "index": 388,
+      "label": "TRID_ZA_RANK_INF2_05_LOSE",
+      "flags": 4,
+      "text": "Keteraturan lahir dari kekacauan!\nKemenangan lahir dari kekalahan!"
+    },
+    {
+      "index": 389,
+      "label": "TRID_ZA_RANK_INF2_06_LOSE",
+      "flags": 0,
+      "text": "Jadi ini kekuatan yang bahkan\nmengejutkan Tuan Philippe..."
+    },
+    {
+      "index": 390,
+      "label": "TRID_ZA_RANK_INF2_07_LOSE",
+      "flags": 0,
+      "text": "Hmph. Aku paham kenapa bos bisa\ntertarik padamu, Nak."
+    },
+    {
+      "index": 391,
+      "label": "TRID_ZA_RANK_INF2_08_LOSE",
+      "flags": 0,
+      "text": "Dengar, ini simpel. Kekuatan itu\nartinya ya harus kuat."
+    },
+    {
+      "index": 392,
+      "label": "TRID_ZA_RANK_INF2_09_LOSE",
+      "flags": 4,
+      "text": "Yah, payah. Baru juga kubuat berevolusi\njadi Scizor, buat apa coba?"
+    },
+    {
+      "index": 393,
+      "label": "TRID_ZA_RANK_INF2_10_LOSE",
+      "flags": 4,
+      "text": "Aku tak boleh mengecewakan kru DYN4MO!\nAtau kru konstruksi juga!"
+    },
+    {
+      "index": 394,
+      "label": "TRID_ZA_RANK_INF2_11_LOSE",
+      "flags": 4,
+      "text": "Akan kuhapus Wild Zone biar aku bisa\nngebut di jalanan lagi!"
+    },
+    {
+      "index": 395,
+      "label": "TRID_ZA_RANK_INF2_12_LOSE",
+      "flags": 0,
+      "text": "Pantas saja semua orang membicarakanmu,\nbahkan sampai di Royale..."
+    },
+    {
+      "index": 396,
+      "label": "TRID_ZA_RANK_INF2_13_LOSE",
+      "flags": 4,
+      "text": "Aku memang mengeluarkan Haunter dari\ntimku, tapi jangan dipikirkan!"
+    },
+    {
+      "index": 397,
+      "label": "TRID_ZA_RANK_INF2_14_LOSE",
+      "flags": 4,
+      "text": "Rasanya kamu udah bener-bener nyatu\nsama Pokémon-mu—tahu gak sih?!"
+    },
+    {
+      "index": 398,
+      "label": "TRID_ZA_RANK_INF2_15_LOSE",
+      "flags": 0,
+      "text": "Wih. Trainer di Lumiose tuh\nkuatnya gak masuk akal!"
+    },
+    {
+      "index": 399,
+      "label": "TRID_ZA_RANK_INF2_16_LOSE",
+      "flags": 4,
+      "text": "Ups, harus pura-pura lemah biar orang\ntidak tahu aku International Police..."
+    },
+    {
+      "index": 400,
+      "label": "TRID_ZA_RANK_INF2_17_LOSE",
+      "flags": 4,
+      "text": "Entah ada atau tidak peringkat yang\nbenar-benar setara dengan kekuatanmu."
+    },
+    {
+      "index": 401,
+      "label": "TRID_ZA_RANK_INF2_18_LOSE",
+      "flags": 4,
+      "text": "Aku tak punya keinginan khusus.\nAku cuma ingin kekuatanku diakui."
+    },
+    {
+      "index": 402,
+      "label": "TRID_ZA_RANK_INF2_19_LOSE",
+      "flags": 4,
+      "text": "Bakal kuubah Lumiose City dari\nKota Cahaya jadi Kota Bayangan!"
+    },
+    {
+      "index": 403,
+      "label": "TRID_ZA_RANK_INF2_20_LOSE",
+      "flags": 4,
+      "text": "Aku memang kalah, tapi aku dapet\nbeberapa ide buat dipakai lain kali!"
+    },
+    {
+      "index": 404,
+      "label": "TRID_ZA_RANK_INF2_21_LOSE",
+      "flags": 4,
+      "text": "Aku ingin semua tahu akulah yang terkuat!\nAku ingin membuktikan bahwa aku pernah hidup!"
+    },
+    {
+      "index": 405,
+      "label": "TRID_ZA_RANK_INF2_22_LOSE",
+      "flags": 4,
+      "text": "Pakai tipe Steel itu bukti betapa\nkeras dan teguhnya semangatmu."
+    },
+    {
+      "index": 406,
+      "label": "TRID_ZA_RANK_INF2_23_LOSE",
+      "flags": 0,
+      "text": "Tipe Poison itu benar-benar beracun...\nSerius, beracun banget. Hati-hati."
+    },
+    {
+      "index": 407,
+      "label": "TRID_ZA_RANK_INF2_24_LOSE",
+      "flags": 0,
+      "text": "Serius deh! Harusnya kamu syok\ndibuat oleh Stunfisk milikku!"
+    },
+    {
+      "index": 408,
+      "label": "TRID_ZA_RANK_INF2_25_LOSE",
+      "flags": 4,
+      "text": "Aku tak boleh menyerah kalau mau\nberhasil menghapus Wild Zone!"
+    },
+    {
+      "index": 409,
+      "label": "TRID_ZA_RANK_INF2_26_LOSE",
+      "flags": 4,
+      "text": "Sudah kuduga dari Team MZ... Kamu\nrival yang pantas buat Ivor-sensei!"
+    },
+    {
+      "index": 410,
+      "label": "TRID_ZA_RANK_INF2_27_LOSE",
+      "flags": 0,
+      "text": "Padahal itu Mega Pidgeot!\nME-GA PI-DGE-OT!"
+    },
+    {
+      "index": 411,
+      "label": "TRID_ZA_RANK_INF2_28_LOSE",
+      "flags": 0,
+      "text": "Kekuatan macam apa yang kaumiliki—\nsampai bisa menepis Mega Medicham!"
+    },
+    {
+      "index": 412,
+      "label": "TRID_ZA_RANK_INF2_29_LOSE",
+      "flags": 0,
+      "text": "Kamu lihat kan betapa bedanya wujud\nMeowstic jantan dan betina?"
+    },
+    {
+      "index": 413,
+      "label": "TRID_ZA_RANK_INF2_30_LOSE",
+      "flags": 0,
+      "text": "Tapi... impianku ngumpulin\nsemua kartu bonus..."
+    },
+    {
+      "index": 414,
+      "label": "TRID_ZA_RANK_INF2_31_LOSE",
+      "flags": 4,
+      "text": "Yah, padahal aku masih mau pamer\ntimku yang menggemaskan!"
+    },
+    {
+      "index": 415,
+      "label": "TRID_ZA_RANK_INF2_32_LOSE",
+      "flags": 0,
+      "text": "Huh. Tenaga yang kulatih selama\nnganter barang masih belum cukup."
+    },
+    {
+      "index": 416,
+      "label": "TRID_ZA_RANK_INF2_33_LOSE",
+      "flags": 4,
+      "text": "Aku terima deh paket kekalahan berat\nini dan langsung pulang aja..."
+    },
+    {
+      "index": 417,
+      "label": "TRID_ZA_RANK_INF2_34_LOSE",
+      "flags": 0,
+      "text": "Ini dia! Satu kemenangan,\ndikirim langsung dariku untukmu."
+    },
+    {
+      "index": 418,
+      "label": "TRID_ZA_RANK_INF2_35_LOSE",
+      "flags": 0,
+      "text": "Duh, kukira aku bakal tak terkalahkan\nasal terus menyembuhkan timku!"
+    },
+    {
+      "index": 419,
+      "label": "TRID_ZA_RANK_INF2_36_LOSE",
+      "flags": 4,
+      "text": "Aku tahu betul pahitnya kekalahan...\nItulah mengapa aku mendambakan kemenangan."
+    },
+    {
+      "index": 420,
+      "label": "TRID_ZA_RANK_INF2_37_LOSE",
+      "flags": 0,
+      "text": "Cahaya Mega Evolution telah\nmembawa harapan baru bagi kami."
+    },
+    {
+      "index": 421,
+      "label": "TRID_ZA_RANK_INF2_38_LOSE",
+      "flags": 4,
+      "text": "Aku harus tetap tampak bersinar,\nbahkan saat kalah sekalipun..."
+    },
+    {
+      "index": 422,
+      "label": "TRID_ZA_RANK_INF2_39_LOSE",
+      "flags": 4,
+      "text": "Andai saja kita ada di Jacinthe Zone,\npasti aku bisa tampil habis-habisan!"
+    },
+    {
+      "index": 423,
+      "label": "TRID_ZA_RANK_INF2_40_LOSE",
+      "flags": 4,
+      "text": "Aku jauh lebih suka Jacinthe Zone\ndaripada Battle Zone yang norak begini!"
+    },
+    {
+      "index": 424,
+      "label": "TRID_ZA_RANK_INF3_01_LOSE",
+      "flags": 0,
+      "text": "Kalah bikin aku pengin kabur dari\nsini secepat kilat!"
+    },
+    {
+      "index": 425,
+      "label": "TRID_ZA_RANK_INF3_02_LOSE",
+      "flags": 0,
+      "text": "Sepertinya semua latihanku di Gym\ncuma bisa membawaku sejauh ini."
+    },
+    {
+      "index": 426,
+      "label": "TRID_ZA_RANK_INF3_03_LOSE",
+      "flags": 0,
+      "text": "Kalau sudah sampai level ini,\nkemenangan tak mudah diraih."
+    },
+    {
+      "index": 427,
+      "label": "TRID_ZA_RANK_INF3_04_LOSE",
+      "flags": 0,
+      "text": "Kali ini aku pasti mengabulkan\nkeinginanku menggandakan jatah cuti!"
+    },
+    {
+      "index": 428,
+      "label": "TRID_ZA_RANK_INF3_05_LOSE",
+      "flags": 0,
+      "text": "Sudah mengalahkan banyak rival tangguh\ndi seluruh dunia, malah kalah di sini?"
+    },
+    {
+      "index": 429,
+      "label": "TRID_ZA_RANK_INF3_06_LOSE",
+      "flags": 4,
+      "text": "Setidaknya semua pengalamanku berkelana\nberhasil membawaku sejauh ini!"
+    },
+    {
+      "index": 430,
+      "label": "TRID_ZA_RANK_INF3_07_LOSE",
+      "flags": 0,
+      "text": "Kayaknya aku mending ambil shift\nmalam aja deh..."
+    },
+    {
+      "index": 431,
+      "label": "TRID_ZA_RANK_INF3_08_LOSE",
+      "flags": 0,
+      "text": "Antara pembangunan ulang dan Royale,\nLumiose benar-benar berubah!"
+    },
+    {
+      "index": 432,
+      "label": "TRID_ZA_RANK_INF3_09_LOSE",
+      "flags": 4,
+      "text": "Ups, begadang semalaman lagi.\nBesok pagi pasti bakal berat nih."
+    },
+    {
+      "index": 433,
+      "label": "TRID_ZA_RANK_INF3_10_LOSE",
+      "flags": 4,
+      "text": "Aku jago banget soal kerjaanku!\nTapi kalau bertarung... kurang deh."
+    },
+    {
+      "index": 434,
+      "label": "TRID_ZA_RANK_INF3_11_LOSE",
+      "flags": 0,
+      "text": "M-mengerikan!"
+    },
+    {
+      "index": 435,
+      "label": "TRID_ZA_RANK_INF3_12_LOSE",
+      "flags": 0,
+      "text": "Dingin banget rasanya dunia ini...\npas gak kunjung menang..."
+    },
+    {
+      "index": 436,
+      "label": "TRID_ZA_RANK_INF3_13_LOSE",
+      "flags": 4,
+      "text": "Padahal aku cuma lagi lari santai\ntengah malam!"
+    },
+    {
+      "index": 437,
+      "label": "TRID_ZA_RANK_INF3_14_LOSE",
+      "flags": 4,
+      "text": "Kalau main kejar-kejaran aku enggak\nbakal kalah! Coba aja tadi kejar-kejaran..."
+    },
+    {
+      "index": 438,
+      "label": "TRID_ZA_RANK_INF3_15_LOSE",
+      "flags": 4,
+      "text": "Bertarung begini jadi bikin ingin\nngumpulin geng lamaku lagi."
+    },
+    {
+      "index": 439,
+      "label": "TRID_ZA_RANK_INF3_16_LOSE",
+      "flags": 4,
+      "text": "Rencana besarku mewajibkan furisode\ndi Lumiose PASTI akan berhasil!"
+    },
+    {
+      "index": 440,
+      "label": "TRID_ZA_RANK_INF3_17_LOSE",
+      "flags": 0,
+      "text": "Suatu hari nanti, taksi pun mungkin\nbakal lenyap dari Lumiose..."
+    },
+    {
+      "index": 441,
+      "label": "TRID_ZA_RANK_INF3_18_LOSE",
+      "flags": 4,
+      "text": "Kupikir aku udah nemu rute yang\nbakal bawa aku ke kemenangan..."
+    },
+    {
+      "index": 442,
+      "label": "TRID_ZA_RANK_INF3_19_LOSE",
+      "flags": 4,
+      "text": "Aku sudah berusaha melatih\nPokémon tipe Bug-ku dengan baik..."
+    },
+    {
+      "index": 443,
+      "label": "TRID_ZA_RANK_INF3_20_LOSE",
+      "flags": 4,
+      "text": "Aku memang kalah lagi darimu, tapi\ntimku tetap menang soal keimutan!"
+    },
+    {
+      "index": 444,
+      "label": "TRID_ZA_RANK_INF3_21_LOSE",
+      "flags": 4,
+      "text": "Sampai sekarang pun, aku masih kaget\nkalau ada yang mengendap di belakangku!"
+    },
+    {
+      "index": 445,
+      "label": "TRID_ZA_RANK_INF3_22_LOSE",
+      "flags": 0,
+      "text": "Padahal mereka berdua itu\nkebanggaanku banget!"
+    },
+    {
+      "index": 446,
+      "label": "TRID_ZA_RANK_INF3_23_LOSE",
+      "flags": 0,
+      "text": "Z-A Royale itu sisi lain dari\njati diri Lumiose, tahu."
+    },
+    {
+      "index": 447,
+      "label": "TRID_ZA_RANK_INF3_24_LOSE",
+      "flags": 0,
+      "text": "Yah, kukira Noivern bakal jauh\nlebih cocok bertarung di malam hari!"
+    },
+    {
+      "index": 448,
+      "label": "TRID_ZA_RANK_INF3_25_LOSE",
+      "flags": 4,
+      "text": "Aku harus kumpulkan lebih banyak\nkemenangan biar dapat Mega Ring!"
+    },
+    {
+      "index": 449,
+      "label": "TRID_ZA_RANK_INF3_26_LOSE",
+      "flags": 4,
+      "text": "Di Z-A Royale, menghindari penglihatan\nlawan itu kuncinya!"
+    },
+    {
+      "index": 450,
+      "label": "TRID_ZA_RANK_INF3_27_LOSE",
+      "flags": 0,
+      "text": "Gak masalah. Aku cuma cari alasan\nbuat pamerin Florges-ku kok."
+    },
+    {
+      "index": 451,
+      "label": "TRID_ZA_RANK_INF3_28_LOSE",
+      "flags": 4,
+      "text": "Aku kalah, padahal sudah pakai\nMega Evolution... Kekalahan mega!"
+    },
+    {
+      "index": 452,
+      "label": "TRID_ZA_RANK_INF3_29_LOSE",
+      "flags": 4,
+      "text": "Tadinya aku mau menara itu sebagai\nhadiah Royale, tapi lihat kondisinya!"
+    },
+    {
+      "index": 453,
+      "label": "TRID_ZA_RANK_INF3_30_LOSE",
+      "flags": 0,
+      "text": "Garbodor oh Garbodor?\nDuhai Garbodor pujaan hatiku!"
+    },
+    {
+      "index": 454,
+      "label": "TRID_ZA_RANK_INF3_31_LOSE",
+      "flags": 0,
+      "text": "Kekalahan ini bukan akhir bagi kami!\nKami akan terus menapaki jalan panjang ini!"
+    },
+    {
+      "index": 455,
+      "label": "TRID_ZA_RANK_INF3_32_LOSE",
+      "flags": 0,
+      "text": "Hei, aku masih bisa bersaing cuma\ndengan dua Delibird! Keren, kan?"
+    },
+    {
+      "index": 456,
+      "label": "TRID_ZA_RANK_INF3_33_LOSE",
+      "flags": 0,
+      "text": "Hmm. Lewat gang belakang kayaknya\nlebih baik, meski di Battle Zone..."
+    },
+    {
+      "index": 457,
+      "label": "TRID_ZA_RANK_INF3_34_LOSE",
+      "flags": 4,
+      "text": "Biarpun aku hafal semua jalanan,\ntetap gak nemu jalan menuju kemenangan."
+    },
+    {
+      "index": 458,
+      "label": "TRID_ZA_RANK_INF3_35_LOSE",
+      "flags": 0,
+      "text": "Hm, aku boleh bawa timku sendiri\nke Pokémon Center gak ya?"
+    },
+    {
+      "index": 459,
+      "label": "TRID_ZA_RANK_INF3_36_LOSE",
+      "flags": 4,
+      "text": "Aku takkan punya poin sama sekali\nkalau terus-terusan kalah begini..."
+    },
+    {
+      "index": 460,
+      "label": "TRID_ZA_RANK_INF3_37_LOSE",
+      "flags": 0,
+      "text": "Apa aku harus bersaing langsung untuk\nmenang Lumiose Café Grand Prix?"
+    },
+    {
+      "index": 461,
+      "label": "TRID_ZA_RANK_INF3_38_LOSE",
+      "flags": 4,
+      "text": "Mungkin Absol datang kepadaku\nbuat kasih peringatan kekalahan ini..."
+    },
+    {
+      "index": 462,
+      "label": "TRID_ZA_RANK_INF3_39_LOSE",
+      "flags": 4,
+      "text": "Sudah kupanggil tutor terbaik untuk\nmelatihku menang, tapi begini hasilnya..."
+    },
+    {
+      "index": 463,
+      "label": "TRID_ZA_RANK_INF3_40_LOSE",
+      "flags": 4,
+      "text": "Aku ingin membuka setiap sudut\nLumiose untuk para Pokémon."
+    },
+    {
+      "index": 464,
+      "label": "TRID_ZA_RANK_INF4_01_LOSE",
+      "flags": 4,
+      "text": "Kalau kalah, tinggal coba lagi.\nTak ada yang bisa keluar dari Z-A Royale."
+    },
+    {
+      "index": 465,
+      "label": "TRID_ZA_RANK_INF4_02_LOSE",
+      "flags": 4,
+      "text": "Aku harus buru-buru obatin timku.\nMereka udah berjuang keras buatku."
+    },
+    {
+      "index": 466,
+      "label": "TRID_ZA_RANK_INF4_03_LOSE",
+      "flags": 4,
+      "text": "Aku sedang menyelidiki hubungan antara\nZ-A Royale dan Quasartico."
+    },
+    {
+      "index": 467,
+      "label": "TRID_ZA_RANK_INF4_04_LOSE",
+      "flags": 0,
+      "text": "Menurutmu, Gourgeist milikku sudah cukup\nbesar untuk jadi Varietas Besar?"
+    },
+    {
+      "index": 468,
+      "label": "TRID_ZA_RANK_INF4_05_LOSE",
+      "flags": 4,
+      "text": "Keteraturan lahir dari kekacauan!\nKemenangan lahir dari kekalahan!"
+    },
+    {
+      "index": 469,
+      "label": "TRID_ZA_RANK_INF4_06_LOSE",
+      "flags": 0,
+      "text": "Jadi ini kekuatan yang bahkan\nmengejutkan Tuan Philippe..."
+    },
+    {
+      "index": 470,
+      "label": "TRID_ZA_RANK_INF4_07_LOSE",
+      "flags": 0,
+      "text": "Hmph. Aku paham kenapa bos bisa\ntertarik padamu, Nak."
+    },
+    {
+      "index": 471,
+      "label": "TRID_ZA_RANK_INF4_08_LOSE",
+      "flags": 0,
+      "text": "Dengar, ini simpel. Kekuatan itu\nartinya ya harus kuat."
+    },
+    {
+      "index": 472,
+      "label": "TRID_ZA_RANK_INF4_09_LOSE",
+      "flags": 4,
+      "text": "Yah, payah. Baru juga kubuat berevolusi\njadi Scizor, buat apa coba?"
+    },
+    {
+      "index": 473,
+      "label": "TRID_ZA_RANK_INF4_10_LOSE",
+      "flags": 4,
+      "text": "Aku tak boleh mengecewakan kru DYN4MO!\nAtau kru konstruksi juga!"
+    },
+    {
+      "index": 474,
+      "label": "TRID_ZA_RANK_INF4_11_LOSE",
+      "flags": 4,
+      "text": "Akan kuhapus Wild Zone biar aku bisa\nngebut di jalanan lagi!"
+    },
+    {
+      "index": 475,
+      "label": "TRID_ZA_RANK_INF4_12_LOSE",
+      "flags": 0,
+      "text": "Pantas saja semua orang membicarakanmu,\nbahkan sampai di Royale..."
+    },
+    {
+      "index": 476,
+      "label": "TRID_ZA_RANK_INF4_13_LOSE",
+      "flags": 4,
+      "text": "Aku memang mengeluarkan Haunter dari\ntimku, tapi jangan dipikirkan!"
+    },
+    {
+      "index": 477,
+      "label": "TRID_ZA_RANK_INF4_14_LOSE",
+      "flags": 4,
+      "text": "Rasanya kamu udah bener-bener nyatu\nsama Pokémon-mu—tahu gak sih?!"
+    },
+    {
+      "index": 478,
+      "label": "TRID_ZA_RANK_INF4_15_LOSE",
+      "flags": 0,
+      "text": "Wih. Trainer di Lumiose tuh\nkuatnya gak masuk akal!"
+    },
+    {
+      "index": 479,
+      "label": "TRID_ZA_RANK_INF4_16_LOSE",
+      "flags": 4,
+      "text": "Ups, harus pura-pura lemah biar orang\ntidak tahu aku International Police..."
+    },
+    {
+      "index": 480,
+      "label": "TRID_ZA_RANK_INF4_17_LOSE",
+      "flags": 4,
+      "text": "Entah ada atau tidak peringkat yang\nbenar-benar setara dengan kekuatanmu."
+    },
+    {
+      "index": 481,
+      "label": "TRID_ZA_RANK_INF4_18_LOSE",
+      "flags": 4,
+      "text": "Aku tak punya keinginan khusus.\nAku cuma ingin kekuatanku diakui."
+    },
+    {
+      "index": 482,
+      "label": "TRID_ZA_RANK_INF4_19_LOSE",
+      "flags": 4,
+      "text": "Bakal kuubah Lumiose City dari\nKota Cahaya jadi Kota Bayangan!"
+    },
+    {
+      "index": 483,
+      "label": "TRID_ZA_RANK_INF4_20_LOSE",
+      "flags": 4,
+      "text": "Aku memang kalah, tapi aku dapet\nbeberapa ide buat dipakai lain kali!"
+    },
+    {
+      "index": 484,
+      "label": "TRID_ZA_RANK_INF4_21_LOSE",
+      "flags": 4,
+      "text": "Aku ingin semua tahu akulah yang terkuat!\nAku ingin membuktikan bahwa aku pernah hidup!"
+    },
+    {
+      "index": 485,
+      "label": "TRID_ZA_RANK_INF4_22_LOSE",
+      "flags": 4,
+      "text": "Pakai tipe Steel itu bukti betapa\nkeras dan teguhnya semangatmu."
+    },
+    {
+      "index": 486,
+      "label": "TRID_ZA_RANK_INF4_23_LOSE",
+      "flags": 0,
+      "text": "Tipe Poison itu benar-benar beracun...\nSerius, beracun banget. Hati-hati."
+    },
+    {
+      "index": 487,
+      "label": "TRID_ZA_RANK_INF4_24_LOSE",
+      "flags": 0,
+      "text": "Serius deh! Harusnya kamu syok\ndibuat oleh Stunfisk milikku!"
+    },
+    {
+      "index": 488,
+      "label": "TRID_ZA_RANK_INF4_25_LOSE",
+      "flags": 4,
+      "text": "Aku tak boleh menyerah kalau mau\nberhasil menghapus Wild Zone!"
+    },
+    {
+      "index": 489,
+      "label": "TRID_ZA_RANK_INF4_26_LOSE",
+      "flags": 4,
+      "text": "Sudah kuduga dari Team MZ... Kamu\nrival yang pantas buat Ivor-sensei!"
+    },
+    {
+      "index": 490,
+      "label": "TRID_ZA_RANK_INF4_27_LOSE",
+      "flags": 0,
+      "text": "Padahal itu Mega Pidgeot!\nME-GA PI-DGE-OT!"
+    },
+    {
+      "index": 491,
+      "label": "TRID_ZA_RANK_INF4_28_LOSE",
+      "flags": 0,
+      "text": "Kekuatan macam apa yang kaumiliki—\nsampai bisa menepis Mega Medicham!"
+    },
+    {
+      "index": 492,
+      "label": "TRID_ZA_RANK_INF4_29_LOSE",
+      "flags": 0,
+      "text": "Kamu lihat kan betapa bedanya wujud\nMeowstic jantan dan betina?"
+    },
+    {
+      "index": 493,
+      "label": "TRID_ZA_RANK_INF4_30_LOSE",
+      "flags": 0,
+      "text": "Tapi... impianku ngumpulin\nsemua kartu bonus..."
+    },
+    {
+      "index": 494,
+      "label": "TRID_ZA_RANK_INF4_31_LOSE",
+      "flags": 4,
+      "text": "Yah, padahal aku masih mau pamer\ntimku yang menggemaskan!"
+    },
+    {
+      "index": 495,
+      "label": "TRID_ZA_RANK_INF4_32_LOSE",
+      "flags": 0,
+      "text": "Huh. Tenaga yang kulatih selama\nnganter barang masih belum cukup."
+    },
+    {
+      "index": 496,
+      "label": "TRID_ZA_RANK_INF4_33_LOSE",
+      "flags": 4,
+      "text": "Aku terima deh paket kekalahan berat\nini dan langsung pulang aja..."
+    },
+    {
+      "index": 497,
+      "label": "TRID_ZA_RANK_INF4_34_LOSE",
+      "flags": 0,
+      "text": "Ini dia! Satu kemenangan,\ndikirim langsung dariku untukmu."
+    },
+    {
+      "index": 498,
+      "label": "TRID_ZA_RANK_INF4_35_LOSE",
+      "flags": 0,
+      "text": "Duh, kukira aku bakal tak terkalahkan\nasal terus menyembuhkan timku!"
+    },
+    {
+      "index": 499,
+      "label": "TRID_ZA_RANK_INF4_36_LOSE",
+      "flags": 4,
+      "text": "Aku tahu betul pahitnya kekalahan...\nItulah mengapa aku mendambakan kemenangan."
+    },
+    {
+      "index": 500,
+      "label": "TRID_ZA_RANK_INF4_37_LOSE",
+      "flags": 0,
+      "text": "Cahaya Mega Evolution telah\nmembawa harapan baru bagi kami."
+    },
+    {
+      "index": 501,
+      "label": "TRID_ZA_RANK_INF4_38_LOSE",
+      "flags": 4,
+      "text": "Aku harus tetap tampak bersinar,\nbahkan saat kalah sekalipun..."
+    },
+    {
+      "index": 502,
+      "label": "TRID_ZA_RANK_INF4_39_LOSE",
+      "flags": 4,
+      "text": "Andai saja kita ada di Jacinthe Zone,\npasti aku bisa tampil habis-habisan!"
+    },
+    {
+      "index": 503,
+      "label": "TRID_ZA_RANK_INF4_40_LOSE",
+      "flags": 4,
+      "text": "Aku jauh lebih suka Jacinthe Zone\ndaripada Battle Zone yang norak begini!"
+    },
+    {
+      "index": 504,
+      "label": "msg_c87abf88055591fdc88cd111591b1df3",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F8}"
+    },
+    {
+      "index": 505,
+      "label": "TRID_ZA_INF_001_KUSA_LOSE_f",
+      "flags": 4,
+      "text": "Senang sekali punya rival sepertimu...\napalagi aku bisa habis-habisan melawanmu!"
+    },
+    {
+      "index": 506,
+      "label": "TRID_ZA_INF_001_HONO_LOSE_f",
+      "flags": 4,
+      "text": "Senang sekali punya rival sepertimu...\napalagi aku bisa habis-habisan melawanmu!"
+    },
+    {
+      "index": 507,
+      "label": "TRID_ZA_INF_001_MIZU_LOSE_f",
+      "flags": 4,
+      "text": "Senang sekali punya rival sepertimu...\napalagi aku bisa habis-habisan melawanmu!"
+    },
+    {
+      "index": 508,
+      "label": "TRID_ZA_INF_001_KUSA_LOSE_m",
+      "flags": 4,
+      "text": "Aku suka pertarungan seperti ini, semua\nberkat Pokémon—dan juga kamu!"
+    },
+    {
+      "index": 509,
+      "label": "TRID_ZA_INF_001_HONO_LOSE_m",
+      "flags": 4,
+      "text": "Aku suka pertarungan seperti ini, semua\nberkat Pokémon—dan juga kamu!"
+    },
+    {
+      "index": 510,
+      "label": "TRID_ZA_INF_001_MIZU_LOSE_m",
+      "flags": 4,
+      "text": "Aku suka pertarungan seperti ini, semua\nberkat Pokémon—dan juga kamu!"
+    },
+    {
+      "index": 511,
+      "label": "TRID_ZA_INF_002_LOSE",
+      "flags": 4,
+      "text": "Oh tidak... Sepertinya aku kalah..."
+    },
+    {
+      "index": 512,
+      "label": "TRID_ZA_INF_003_LOSE",
+      "flags": 0,
+      "text": "Karena kamu menang, aku akui deh... Aku senang\nsekali kita berdua sama-sama di Team MZ."
+    },
+    {
+      "index": 513,
+      "label": "TRID_ZA_INF_004_LOSE",
+      "flags": 4,
+      "text": "Aku tahu aku kalah... tapi seru juga kan\nmelawanku, {VAR:0100:0000}? Hebat juga aku ya!"
+    },
+    {
+      "index": 514,
+      "label": "TRID_ZA_INF_005_LOSE",
+      "flags": 4,
+      "text": "Aduh, kalau pulang dalam keadaan kalah,\nputriku pasti cemberut melihatku..."
+    },
+    {
+      "index": 515,
+      "label": "TRID_ZA_INF_006_LOSE",
+      "flags": 4,
+      "text": "Aku kalah?! Sial..."
+    },
+    {
+      "index": 516,
+      "label": "TRID_ZA_INF_007_LOSE",
+      "flags": 4,
+      "text": "Oke deh, aku ngaku kalah! Gini aja—nanti\nkubenerin hotelmu gratis tanpa biaya."
+    },
+    {
+      "index": 517,
+      "label": "TRID_ZA_INF_008_LOSE",
+      "flags": 0,
+      "text": "Kekalahan... Sungguh tidak adil!"
+    },
+    {
+      "index": 518,
+      "label": "TRID_ZA_INF_009_LOSE",
+      "flags": 0,
+      "text": "...Serius nih?"
+    },
+    {
+      "index": 519,
+      "label": "TRID_ZA_INF_010_LOSE",
+      "flags": 4,
+      "text": "Biarpun dikalahkan olehmu, aku tetap senang.\nMungkin karena aku bisa apa adanya bersamamu."
+    },
+    {
+      "index": 520,
+      "label": "TRID_ZA_INF_011_LOSE",
+      "flags": 0,
+      "text": "Bakatmu setara dengan Tuan Corbeau... Rasanya\nhampir cukup untuk menggoyahkan kesetiaanku."
+    },
+    {
+      "index": 521,
+      "label": "TRID_ZA_INF_012_LOSE",
+      "flags": 0,
+      "text": "Pedihnya kekalahan tak ada apa-apanya dibanding\nsukacita menyaksikan kekuatan yang luar biasa!"
+    },
+    {
+      "index": 522,
+      "label": "TRID_ZA_INF_013_LOSE",
+      "flags": 0,
+      "text": "Bertarung denganmu mengingatkanku betapa\ntajamnya kemampuanku sebelum bertemu Jacinthe."
+    },
+    {
+      "index": 523,
+      "label": "TRID_ZA_INF_014_LOSE",
+      "flags": 4,
+      "text": "Semua ini berkat kamu, aku jadi sadar betapa\nmenyenangkannya pertarungan Pokémon itu."
+    },
+    {
+      "index": 524,
+      "label": "TRID_ZA_INF_015_LOSE",
+      "flags": 0,
+      "text": "Konyol sekali! Aku kalah? Berkali-kali?!\nMana mungkin hal seperti ini terjadi..."
+    },
+    {
+      "index": 525,
+      "label": "TRID_ZA_INF_016_LOSE",
+      "flags": 4,
+      "text": "Setidaknya pertarungan Pokémon memberi daya\ntarik saat terus mencoba, meski tahu akan kalah."
+    },
+    {
+      "index": 526,
+      "label": "TRID_ZA_INF_017_LOSE",
+      "flags": 4,
+      "text": "Kayaknya aku mau lari keliling Lumiose dulu\nbuat buang stres habis kalah ini!"
+    },
+    {
+      "index": 527,
+      "label": "TRID_ZA_INF_018_LOSE",
+      "flags": 4,
+      "text": "Sudah berusaha jago di Z-A Royale, aku tetap\ntidak menonjol di kelas. Apes terus deh..."
+    },
+    {
+      "index": 528,
+      "label": "TRID_ZA_INF_019_LOSE",
+      "flags": 0,
+      "text": "Padahal harmoni rasa dari para Pokémonku\nsudah begitu sempurna, namun..."
+    },
+    {
+      "index": 529,
+      "label": "TRID_ZA_INF_020_LOSE",
+      "flags": 0,
+      "text": "Mungkin aku belum bisa mengalahkanmu, tapi\naku tahu diriku tetap makin kuat!"
+    },
+    {
+      "index": 530,
+      "label": "TRID_ZA_INF_021_LOSE",
+      "flags": 0,
+      "text": "Mungkinkah aku bisa mengalahkan Pokémonmu?\nMembayangkannya saja rasanya... mustahil!"
+    },
+    {
+      "index": 531,
+      "label": "TRID_ZA_INF_022_LOSE",
+      "flags": 0,
+      "text": "Mega Evolution milikku memang yang paling\nmemukau dari semuanya, bukankah begitu?"
+    },
+    {
+      "index": 532,
+      "label": "TRID_ZA_INF_023_LOSE",
+      "flags": 0,
+      "text": "Pokémon yang bertarung untukku sungguh modis.\nSangat penuh gaya. Bahkan saat kalah sekalipun!"
+    },
+    {
+      "index": 533,
+      "label": "TRID_ZA_INF_024_LOSE",
+      "flags": 0,
+      "text": "Eh, sebagai lawan pertamamu di sini, wajar kan\nkalau kubilang akulah pembuka jalan suksesmu?"
+    },
+    {
+      "index": 534,
+      "label": "TRID_ZA_INF_STRONG_01_KUSA_LOSE_f",
+      "flags": 4,
+      "text": "Senang sekali punya rival sepertimu...\napalagi aku bisa habis-habisan melawanmu!"
+    },
+    {
+      "index": 535,
+      "label": "TRID_ZA_INF_STRONG_01_HONO_LOSE_f",
+      "flags": 4,
+      "text": "Senang sekali punya rival sepertimu...\napalagi aku bisa habis-habisan melawanmu!"
+    },
+    {
+      "index": 536,
+      "label": "TRID_ZA_INF_STRONG_01_MIZU_LOSE_f",
+      "flags": 4,
+      "text": "Senang sekali punya rival sepertimu...\napalagi aku bisa habis-habisan melawanmu!"
+    },
+    {
+      "index": 537,
+      "label": "TRID_ZA_INF_STRONG_01_KUSA_LOSE_m",
+      "flags": 4,
+      "text": "Aku suka pertarungan seperti ini, semua\nberkat Pokémon... dan juga kamu!"
+    },
+    {
+      "index": 538,
+      "label": "TRID_ZA_INF_STRONG_01_HONO_LOSE_m",
+      "flags": 4,
+      "text": "Aku suka pertarungan seperti ini, semua\nberkat Pokémon... dan juga kamu!"
+    },
+    {
+      "index": 539,
+      "label": "TRID_ZA_INF_STRONG_01_MIZU_LOSE_m",
+      "flags": 4,
+      "text": "Aku suka pertarungan seperti ini, semua\nberkat Pokémon... dan juga kamu!"
+    },
+    {
+      "index": 540,
+      "label": "TRID_ZA_INF_STRONG_02_LOSE",
+      "flags": 4,
+      "text": "Oh tidak... Sepertinya aku kalah..."
+    },
+    {
+      "index": 541,
+      "label": "TRID_ZA_INF_STRONG_03_LOSE",
+      "flags": 0,
+      "text": "Karena kamu menang, aku akui deh... Aku senang\nsekali kita berdua sama-sama di Team MZ."
+    },
+    {
+      "index": 542,
+      "label": "TRID_ZA_INF_STRONG_04_LOSE",
+      "flags": 4,
+      "text": "Aku tahu aku kalah... tapi seru kan lawanku,\n{VAR:0100:0000}? Aku masih hebat juga kan..."
+    },
+    {
+      "index": 543,
+      "label": "TRID_ZA_INF_STRONG_05_LOSE",
+      "flags": 4,
+      "text": "Aduh, kalau pulang dalam keadaan kalah,\nputriku pasti cemberut melihatku..."
+    },
+    {
+      "index": 544,
+      "label": "TRID_ZA_INF_STRONG_06_LOSE",
+      "flags": 4,
+      "text": "Aku kalah?! Sial... Oke deh—nanti aku puji\nsedikit soal Hotel Z pas lagi siaran."
+    },
+    {
+      "index": 545,
+      "label": "TRID_ZA_INF_STRONG_07_LOSE",
+      "flags": 4,
+      "text": "Oke deh, aku ngaku kalah! Gini aja—nanti\nkubenerin hotelmu gratis tanpa biaya."
+    },
+    {
+      "index": 546,
+      "label": "TRID_ZA_INF_STRONG_08_LOSE",
+      "flags": 0,
+      "text": "Kekalahan... Sungguh tidak adil!"
+    },
+    {
+      "index": 547,
+      "label": "TRID_ZA_INF_STRONG_09_LOSE",
+      "flags": 4,
+      "text": "Aku akan pergi ke tempat lain... untuk\nmenyembuhkan kesedihan ini."
+    },
+    {
+      "index": 548,
+      "label": "TRID_ZA_INF_STRONG_10_LOSE",
+      "flags": 4,
+      "text": "Biarpun dikalahkan olehmu, aku tetap senang.\nMungkin karena aku bisa apa adanya bersamamu."
+    },
+    {
+      "index": 549,
+      "label": "TRID_ZA_INF_STRONG_11_LOSE",
+      "flags": 0,
+      "text": "Bakatmu setara dengan Tuan Corbeau... Rasanya\nhampir cukup untuk menggoyahkan kesetiaanku."
+    },
+    {
+      "index": 550,
+      "label": "TRID_ZA_INF_STRONG_12_LOSE",
+      "flags": 0,
+      "text": "Pedihnya kekalahan tak ada apa-apanya dibanding\nsukacita menyaksikan kekuatan yang luar biasa!"
+    },
+    {
+      "index": 551,
+      "label": "TRID_ZA_INF_STRONG_13_LOSE",
+      "flags": 0,
+      "text": "Bertarung denganmu mengingatkanku betapa\ntajamnya kemampuanku sebelum bertemu Jacinthe."
+    },
+    {
+      "index": 552,
+      "label": "TRID_ZA_INF_STRONG_14_LOSE",
+      "flags": 4,
+      "text": "Semua ini berkat kamu, aku jadi sadar betapa\nmenyenangkannya pertarungan Pokémon itu."
+    },
+    {
+      "index": 553,
+      "label": "TRID_ZA_INF_STRONG_15_LOSE",
+      "flags": 0,
+      "text": "Konyol sekali! Aku kalah? Berkali-kali?!\nMana mungkin hal seperti ini terjadi..."
+    },
+    {
+      "index": 554,
+      "label": "TRID_ZA_INF_STRONG_16_LOSE",
+      "flags": 4,
+      "text": "Setidaknya pertarungan Pokémon memberi daya\ntarik saat terus mencoba, meski tahu akan kalah."
+    },
+    {
+      "index": 555,
+      "label": "TRID_ZA_INF_STRONG_17_LOSE",
+      "flags": 4,
+      "text": "Kayaknya aku mau lari keliling Lumiose dulu\nbuat buang stres habis kalah ini!"
+    },
+    {
+      "index": 556,
+      "label": "TRID_ZA_INF_STRONG_18_LOSE",
+      "flags": 4,
+      "text": "Sudah berusaha jago di Z-A Royale, aku tetap\ntidak menonjol di kelas. Apes terus deh..."
+    },
+    {
+      "index": 557,
+      "label": "TRID_ZA_INF_STRONG_19_LOSE",
+      "flags": 0,
+      "text": "Padahal harmoni rasa dari para Pokémonku\nsudah begitu sempurna, namun..."
+    },
+    {
+      "index": 558,
+      "label": "TRID_ZA_INF_STRONG_20_LOSE",
+      "flags": 0,
+      "text": "Mungkin aku belum bisa mengalahkanmu, tapi\naku tahu diriku tetap makin kuat!"
+    },
+    {
+      "index": 559,
+      "label": "TRID_ZA_INF_STRONG_21_LOSE",
+      "flags": 0,
+      "text": "Mungkin sebaiknya aku mulai bikin klub\npenggemar untuk timmu..."
+    },
+    {
+      "index": 560,
+      "label": "TRID_ZA_INF_STRONG_24_LOSE",
+      "flags": 0,
+      "text": "Serius? Lagi?!"
+    },
+    {
+      "index": 561,
+      "label": "msg_a644d112dd9a122647efe22db35a9945",
+      "flags": 0,
+      "text": "{VAR:BDFF:0231}"
+    },
+    {
+      "index": 562,
+      "label": "TRID_EV_SYS_REST1_01_LOSE",
+      "flags": 0,
+      "text": "Kamu memang orang yang tahu cara\nmenikmati saladnya!"
+    },
+    {
+      "index": 563,
+      "label": "TRID_EV_SYS_REST1_02_LOSE",
+      "flags": 0,
+      "text": "Kamu harus melatih lidahmu supaya bisa\nmenghargai hidangan yang benar-benar lezat!"
+    },
+    {
+      "index": 564,
+      "label": "TRID_EV_SYS_REST1_03_LOSE",
+      "flags": 4,
+      "text": "Aku kalah oleh rasa laparku yang tak terpuaskan\nakan pertarungan yang bisa kunikmati!"
+    },
+    {
+      "index": 565,
+      "label": "TRID_EV_SYS_REST2_01_LOSE",
+      "flags": 0,
+      "text": "Teknikmu sungguh luar biasa!"
+    },
+    {
+      "index": 566,
+      "label": "TRID_EV_SYS_REST2_02_LOSE",
+      "flags": 0,
+      "text": "Kemenangan yang begitu gemilang... Selamat..."
+    },
+    {
+      "index": 567,
+      "label": "TRID_EV_SYS_REST2_03_LOSE",
+      "flags": 4,
+      "text": "Hebat! Sungguh luar biasa! Kamu memperlihatkan\ndunia baru dalam pertarungan Pokémon!"
+    },
+    {
+      "index": 568,
+      "label": "TRID_EV_SYS_REST2_04_LOSE",
+      "flags": 4,
+      "text": "Sudah diputuskan! Kamu memang yang terbaik!\nTidak ada kata lain yang lebih pantas lagi..."
+    },
+    {
+      "index": 569,
+      "label": "TRID_EV_SYS_REST2_05_LOSE",
+      "flags": 0,
+      "text": "Melalap habis sajian lengkap pertarungan\nbintang dua, kamu pasti pencicip sejati di sini!"
+    },
+    {
+      "index": 570,
+      "label": "TRID_EV_SYS_REST3_01_LOSE",
+      "flags": 0,
+      "text": "Nah, begitu dong caranya bertarung di restoran..."
+    },
+    {
+      "index": 571,
+      "label": "TRID_EV_SYS_REST3_02_LOSE",
+      "flags": 0,
+      "text": "Mungkin tak seharusnya kukatakan, tapi jangan\nbesar kepala! Mulai sini bakal jauh lebih sulit!"
+    },
+    {
+      "index": 572,
+      "label": "TRID_EV_SYS_REST3_03_LOSE",
+      "flags": 4,
+      "text": "Pertarungan Pokémon yang sempurna! Persis\nseperti paduan bumbu istimewa yang sempurna!"
+    },
+    {
+      "index": 573,
+      "label": "TRID_EV_SYS_REST3_04_LOSE",
+      "flags": 0,
+      "text": "Jadi ini tujuan pertarungan di restoran...\nMembangkitkan selera makan lewat kekalahan telak."
+    },
+    {
+      "index": 574,
+      "label": "TRID_EV_SYS_REST3_05_LOSE",
+      "flags": 0,
+      "text": "Teknik bertarungku yang sudah dimarinasi lama\ntidak sanggup menandingi seleramu yang berkelas!"
+    },
+    {
+      "index": 575,
+      "label": "TRID_EV_SYS_REST3_06_LOSE",
+      "flags": 4,
+      "text": "A-aku gugup sekali dilihat semua orang di sini,\nsampai-sampai rasanya tidak bisa kukecap..."
+    },
+    {
+      "index": 576,
+      "label": "TRID_EV_SYS_REST3_07_LOSE",
+      "flags": 4,
+      "text": "Begitu merasakan pertarungan terbaik, kamu akan\nsadar betapa kurangnya sajian yang lain."
+    },
+    {
+      "index": 577,
+      "label": "TRID_EV_SYS_REST3_08_LOSE",
+      "flags": 4,
+      "text": "Tak kusangka aku kacau begini! Rasanya seperti\nsudah disiangi habis layaknya ikan!"
+    },
+    {
+      "index": 578,
+      "label": "TRID_EV_SYS_REST3_09_LOSE",
+      "flags": 0,
+      "text": "Tinggal satu kemenangan lagi menuju hidangan\nlengkapmu—tapi kuatkah kamu menahan lapar?"
+    },
+    {
+      "index": 579,
+      "label": "TRID_EV_SYS_REST3_10_LOSE",
+      "flags": 0,
+      "text": "Wow! Sungguh Le Wow! Benar-benar Trainer\nbintang tiga! Jenius bertarung—penikmat sejati!"
+    },
+    {
+      "index": 580,
+      "label": "msg_a8fe38a51060411f3f8acb6cecc3cfca",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 581,
+      "label": "msg_2ab5d67842c3a51fe0a1eb5c1dd4775c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 582,
+      "label": "msg_91b9af38e3d49385e26666982a11f2b3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 583,
+      "label": "msg_3776bba7c75ae1eb5ee19e30a31ffc61",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 584,
+      "label": "msg_0f7bef3846e736263b31ba84ef470f9f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 585,
+      "label": "msg_b4053ff11707327778ab112ba41182fb",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 586,
+      "label": "msg_4d1e8c66b80c249aa1b2783badf6f4cf",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 587,
+      "label": "msg_5badc4e85ee8afbd0b6c2ab7dae30edf",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 588,
+      "label": "msg_cc9b43397f36f3a2b1c982d744bd7787",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 589,
+      "label": "msg_b2ad63144714bf032ca5b016b16166eb",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 590,
+      "label": "msg_383846be1334bd6eece6cfe445137fc2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 591,
+      "label": "msg_64dc8f484ddcb69213fab35ae7483e82",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 592,
+      "label": "msg_3d7f47417a3ddb046674c50117ba5a55",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 593,
+      "label": "msg_6bfb09e8a128dfd1e5e9a66806057e67",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 594,
+      "label": "msg_2a969c0f7ad7ea51a17acee312d7aeb4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 595,
+      "label": "msg_9cff41e7bedf21b84e76096f70fdb193",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 596,
+      "label": "msg_2b3f202053511b927cfc59042feaa3f6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 597,
+      "label": "msg_b498244c8a2f5997facd74625ed2c036",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 598,
+      "label": "msg_4c9d0a595577001bd7b2c709313c07db",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 599,
+      "label": "msg_264c38f8308b746e38db96631cefc398",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 600,
+      "label": "msg_08e77c6067af4668c4cb1623f108383d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 601,
+      "label": "msg_7dfe652e6a5cf755d7d55f443eab1649",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 602,
+      "label": "msg_412d8a67f5caa07ecaadcb2b0c8c135e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 603,
+      "label": "msg_f6ff857dd14476e31eb2933c0ae02ac7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 604,
+      "label": "msg_324b6f11c1d34aaca8796aa419af39f4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 605,
+      "label": "msg_f875a72b4c6fa02e0f0d7a5385dad866",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 606,
+      "label": "msg_e93c19fe8a8c38967ef00e249f354755",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 607,
+      "label": "msg_67372ccd10b6b4a8338655fb92aec45b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 608,
+      "label": "msg_f474f7a3790593775c6aa9c4d56345f1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 609,
+      "label": "msg_1c35e086783242c6eb10411467e82131",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 610,
+      "label": "msg_a1c12f63359d5d4295dc28f0aca0b872",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 611,
+      "label": "msg_fa55f324944613aa07cfe0fa88b77d71",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 612,
+      "label": "msg_03e36e3a7898bb3ec4e79d059852babf",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 613,
+      "label": "msg_69aa479e21563a595aed852c11f4c062",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 614,
+      "label": "msg_1bdef45ce91035dad89a7f95dd085e9d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 615,
+      "label": "msg_b1c7dcd38859783a9ab2cf5852e2a657",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 616,
+      "label": "msg_174a81ce43709af3c1b06190f00da895",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 617,
+      "label": "msg_a665383899924ca8bd94335628c40c0b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 618,
+      "label": "msg_d12cd70d51a79964625312647aa9b857",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 619,
+      "label": "msg_8aea1149c96dbdcabde970833231e633",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 620,
+      "label": "msg_f53deb4b5fb832f8c1cda8ee5427e63f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 621,
+      "label": "msg_3f20726d6605e98e0fe8a844b938d488",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 622,
+      "label": "msg_b638e9829ad41146d4d9dfeb6780d1af",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 623,
+      "label": "msg_44f18b1f85d6c17bba3954b66ba8bcfc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 624,
+      "label": "msg_7da6adc899afd8a5a806407ea72662d7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 625,
+      "label": "msg_57b21b53c1a978e290ab557bf15ae41b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 626,
+      "label": "msg_1a50507891110cb21122b3001572241a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 627,
+      "label": "msg_46682b85f59ba93f9d01dcd48a4f7e70",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 628,
+      "label": "msg_d2f0b2968077b316ce386a0c89accdcb",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 629,
+      "label": "msg_07e40d71f4ced228a00cd3cf095d3b4a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 630,
+      "label": "msg_f8a83b4637d094a2217993599abff949",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

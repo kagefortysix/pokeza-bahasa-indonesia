@@ -1,0 +1,217 @@
+{
+  "category": "script",
+  "stem": "sub_106",
+  "rel_dat_path": "ik_message/dat/English/script/sub_106.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_5dba54cb0f323d3861ff3e2c61c75647",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_106_001_talk_01",
+      "flags": 0,
+      "text": "Kita pilih Tyrantrum saja! Julukannya Pokémon\nTiran—kerennya nggak ada lawan!{VAR:0114:0182}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_106_001_talk_02",
+      "flags": 0,
+      "text": "Katamu begitu, tapi menurutku Aurorus juga\ncukup kuat kok.{VAR:0114:0181}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_106_001_talk_03",
+      "flags": 0,
+      "text": "Hei, kamu Trainer, kan? Mungkin kamu bisa\nbantu kami. Kamu pilih Tyrantrum atau Aurorus?{VAR:0114:0181}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_106_001_talk_05",
+      "flags": 0,
+      "text": "Hei, jangan bawa-bawa orang asing! Kita sudah\ntahu mau ambil apa—Jaw Fossil!{VAR:0114:0182}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_106_001_talk_07",
+      "flags": 0,
+      "text": "Lagipula, aku yang berhak menentukan Pokémon\nmana yang masuk ke tim kita.{VAR:BE01}\nNggak peduli apa kata adik perempuanku!{VAR:0114:0182}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_106_001_talk_08",
+      "flags": 0,
+      "text": "Kakak jahat banget!{VAR:0114:0181}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_106_001_talk_09",
+      "flags": 0,
+      "text": "Tolong, bisakah kamu tunjukkan ke kakakku\nsekuat apa Aurorus itu?{VAR:0114:0181}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_106_001_talk_10",
+      "flags": 4,
+      "text": "Pasti dia berubah pikiran kalau kamu kalahkan\nPokémon-nya hanya dengan satu Aurorus!{VAR:0114:0181}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_106_001_talk_11",
+      "flags": 4,
+      "text": "Aku juga tahu cara dapatnya! Cari saja Sail\nFossil lalu pulihkan menjadi Amaura.{VAR:BE01}\nSetelah itu, naikkan levelnya supaya Amaura\nberevolusi menjadi Aurorus!{VAR:0114:0181}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_106_001_talk_12",
+      "flags": 0,
+      "text": "Beri tahu aku kalau kamu sudah siap melawan\nkakakku hanya dengan Aurorus.{VAR:0114:0181}"
+    },
+    {
+      "index": 11,
+      "label": "msg_3c619c4e25097577d446e3b9df4c1955",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_106_002_talk_01",
+      "flags": 4,
+      "text": "Aku tahu semua tentang Aurorus! Cari Sail\nFossil dan pulihkan jadi Amaura, lalu naikkan{VAR:BE00}\nlevel Amaura untuk evolusi jadi Aurorus.{VAR:BE01}\nTolong kalahkan kakakku cuma pakai satu Aurorus!{VAR:0114:0181}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_106_002_talk_02",
+      "flags": 0,
+      "text": "Pastikan timmu cuma berisi satu Aurorus kalau\nmau bertarung. Itu mau adikku soalnya.{VAR:0114:0182}"
+    },
+    {
+      "index": 14,
+      "label": "msg_24587badc0d4c68165c799f5c54a574a",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_106_010_talk_01",
+      "flags": 4,
+      "text": "Oh, kamu bawa Aurorus! Makasih banyak!\nSudah siap bertarung?{VAR:0114:0181}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_106_010_select_01",
+      "flags": 0,
+      "text": "Ayo kita mulai!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_106_010_select_02",
+      "flags": 4,
+      "text": "Aku butuh waktu lagi"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_106_010_talk_02",
+      "flags": 4,
+      "text": "Oh ya, tentu... Kamu memang perlu persiapan\nmatang untuk unjuk kekuatan Aurorus.{VAR:0114:0181}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_106_010_talk_03",
+      "flags": 0,
+      "text": "Tolong jangan mengalah—kamu harus bertarung\nhabis-habisan demi buktikan kekuatan Aurorus!{VAR:0114:0181}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_106_010_talk_05",
+      "flags": 4,
+      "text": "Nggak peduli kamu Trainer macam apa atau\nsekuat apa Aurorus. Pokémon-ku lebih kuat!{VAR:0114:0182}"
+    },
+    {
+      "index": 21,
+      "label": "msg_af1cc557e2ea2d1325563c60cf2693a4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_106_020_talk_01",
+      "flags": 0,
+      "text": "Keren banget! Sudah kuduga Aurorus itu\nPokémon yang kuat!{VAR:0114:0181}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_106_020_talk_02",
+      "flags": 0,
+      "text": "Tuh kan! Sudah kubilang—kita ambil Sail\nFossil saja!{VAR:0114:0181}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_106_020_talk_03",
+      "flags": 0,
+      "text": "Itu nggak membuktikan apa-apa soal Aurorus—\ncuma nunjukin Trainer ini memang kuat, gitu aja!{VAR:0114:0182}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_106_020_talk_04",
+      "flags": 0,
+      "text": "M-mungkin sih, tapi tetap saja...{VAR:0114:0181}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_106_020_talk_09",
+      "flags": 0,
+      "text": "Jadi lain kali, Nage, ayo lawan aku pakai\nAurorus punyamu sendiri.{VAR:0114:0182}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_106_020_talk_10",
+      "flags": 0,
+      "text": "Gimana lagi cara kita membuktikan seberapa\nkuat Aurorus itu?{VAR:0114:0182}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_106_020_talk_11",
+      "flags": 0,
+      "text": "J-jadi maksudnya...?{VAR:0114:0181}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_106_020_talk_14",
+      "flags": 0,
+      "text": "Yap. Aku bakal cariin Sail Fossil itu buatmu.\nTapi pastikan kamu rawat Amaura baik-baik!{VAR:0114:0182}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_106_020_talk_12",
+      "flags": 0,
+      "text": "Makasih banyak sudah bertarung sama kakakku!{VAR:0114:0181}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_106_020_talk_13",
+      "flags": 4,
+      "text": "Aku janji bakal membesarkan Aurorus terkuat\ndi dunia!{VAR:0114:0181}"
+    },
+    {
+      "index": 32,
+      "label": "msg_b4ce1eba57643146520822400abb2fa4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_106_255_talk_01",
+      "flags": 0,
+      "text": "Kita bakal akrab banget nih, Amaura.{VAR:0114:0181}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_106_255_talk_02",
+      "flags": 4,
+      "text": "Aku bakal lawan Nage saat Amaura miliknya\nberevolusi. Duel akbar Tyrantrum vs Aurorus!{VAR:0114:0182}"
+    }
+  ]
+}

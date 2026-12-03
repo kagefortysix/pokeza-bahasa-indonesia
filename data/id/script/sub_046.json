@@ -1,0 +1,289 @@
+{
+  "category": "script",
+  "stem": "sub_046",
+  "rel_dat_path": "ik_message/dat/English/script/sub_046.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_70dfd3cc02958d0e069a56ef5c0d418e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_046_001_talk_01",
+      "flags": 0,
+      "text": "H-halo, Kak! Mau naik taksi ke suatu\ntempat?{VAR:0114:014E}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_046_001_talk_03",
+      "flags": 4,
+      "text": "Sebenarnya ini hari pertamaku bekerja, dan\naku belum dapat satu penumpang pun.{VAR:0114:014E}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_046_001_talk_04",
+      "flags": 4,
+      "text": "Aku sudah banyak latihan, kok! Aku bisa!\nTapi aku masih gugup sampai terbiasa...{VAR:0114:014E}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_046_001_talk_05",
+      "flags": 0,
+      "text": "Jadi tolong! Bantu aku kali ini!{VAR:BE01}\nBiar kuantar kamu—janji deh, gratis\ntanpa bayaran sepeser pun!{VAR:0114:014E}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_046_001_talk_08",
+      "flags": 0,
+      "text": "Bilang saja kapan kamu siap tancap gas!{VAR:0114:014E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_edd54ac915065d98eb55e608b8a59cd5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_046_001_talk_10",
+      "flags": 0,
+      "text": "Kamu mau kuantar ke mana naik taksiku?{VAR:0114:014E}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_046_001_select_01",
+      "flags": 0,
+      "text": "Boleh saja"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_046_001_select_02",
+      "flags": 0,
+      "text": "Tidak, makasih"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_046_001_talk_06",
+      "flags": 0,
+      "text": "Tapi... tapi itu sangat membantuku!\nAyolah, tolong izinkan aku mengantarmu!{VAR:0114:014E}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_046_001_talk_07",
+      "flags": 0,
+      "text": "Terima kasih banyak! Wah, penumpang\npertamaku—meski aku tidak tarik ongkos!{VAR:0114:014E}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_046_001_select_03",
+      "flags": 0,
+      "text": "Magenta Pokémon Center"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_046_001_talk_11",
+      "flags": 4,
+      "text": "Oh... aku tidak yakin bisa nemu tempat itu...\nBisa pilih tujuan lain saja tidak?{VAR:0114:014E}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_046_001_talk_09",
+      "flags": 4,
+      "text": "B-baiklah! Kalau begitu ayo berangkat!{VAR:0114:014E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_ff68e0b200d47a81acbf81e44572327a",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_046_010_talk_01",
+      "flags": 4,
+      "text": "Kurasa punya satu tujuan saja bikin taksi ini\njadi taksi unik tiada duanya, ya kan?{VAR:0114:014E}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_046_010_talk_02",
+      "flags": 0,
+      "text": "Maaf kalau kesannya santai banget. Harusnya\naku hafal banyak tempat tanpa nyasar sih...{VAR:0114:014E}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_046_010_talk_03",
+      "flags": 4,
+      "text": "Um... Oh! Kamu tahu tart stroberi di Café\nPokémon-Amie? Aku suka banget itu. Enak!{VAR:0114:014E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_046_010_talk_04",
+      "flags": 4,
+      "text": "Oh. Maaf... Harusnya aku tidak cuma ngomongin\ndiriku dan kesukaanku saja, ya...{VAR:0114:014E}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_046_010_talk_05",
+      "flags": 4,
+      "text": "Menyetir keliling kota memang jadi susah\ndengan Pokémon liar di mana-mana, ya?{VAR:0114:014E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_046_010_talk_06",
+      "flags": 4,
+      "text": "Pasti kamu jadi ingin tanya kenapa aku\nrepot-repot jadi sopir taksi, kan?{VAR:0114:014E}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_046_010_talk_07",
+      "flags": 0,
+      "text": "GAH!!!{VAR:0114:014E}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_046_010_talk_08",
+      "flags": 0,
+      "text": "M-maaf. Aku kelewatan belokan. Kita harus\nputar balik sekarang...{VAR:0114:014E}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_046_010_talk_09",
+      "flags": 4,
+      "text": "Um, oke, tadi aku lagi cerita kenapa aku\njadi sopir taksi.{VAR:0114:014E}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_046_010_talk_10",
+      "flags": 4,
+      "text": "AH!!!{VAR:0114:014E}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_046_010_talk_11",
+      "flags": 0,
+      "text": "Itu dia! Nah! Kita sudah sampai tujuan,\nKak: Magenta Pokémon Center!{VAR:BE01}\nSesuai janji, kamu tidak perlu bayar apa-apa.{VAR:0114:014E}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_046_010_select_03",
+      "flags": 0,
+      "text": "Makasih tumpangannya"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_046_010_select_04",
+      "flags": 0,
+      "text": "Tidak, aku bayar normal saja"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_046_010_talk_12",
+      "flags": 0,
+      "text": "Eh, tidak, justru aku yang berterima kasih!\nMakasih sudah mau percaya sama aku!{VAR:0114:014E}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_046_010_talk_13",
+      "flags": 0,
+      "text": "S-serius...? Padahal tidak perlu lho...{VAR:BE01}\nYah, kalau memaksa, ongkosnya {SYM:E300}710 ya.{VAR:0114:014E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_046_010_talk_14",
+      "flags": 0,
+      "text": "S-serius...? Padahal tidak perlu lho...{VAR:BE01}\nYah, kalau memaksa, ongkosnya {SYM:E300}710 ya.{VAR:BE01}\nEh, uangmu bahkan tidak sampai segitu...{VAR:0114:014E}"
+    },
+    {
+      "index": 32,
+      "label": "msg_c530745cc07189cef60723f40a9457a7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_046_020_talk_01",
+      "flags": 0,
+      "text": "Yah, penumpang pertamaku ngajarin banyak hal.\nMasih jauh jalanku buat jadi profesional...{VAR:0114:014E}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_046_020_talk_02",
+      "flags": 4,
+      "text": "Aku nyasar di jalan, ngelantur pas ngobrol,\ndan kayanya hilang kepercayaanmu juga...{VAR:0114:014E}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_046_020_talk_03",
+      "flags": 0,
+      "text": "Tapi ada satu hal yang kuyakin bisa bikin\nkamu terkesan: pertarungan Pokémon! Mau coba?{VAR:0114:014E}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_046_020_talk_09",
+      "flags": 0,
+      "text": "Ayolah! Kamu kan penumpang pertamaku.\nBiar kubalas dengan pertarungan yang seru!{VAR:0114:014E}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_046_020_select_01",
+      "flags": 0,
+      "text": "Boleh, ayo saja!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_046_020_select_02",
+      "flags": 4,
+      "text": "Lain kali saja deh..."
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_046_020_talk_04",
+      "flags": 0,
+      "text": "Sip! Bakal kutunjukkan kalau aku tidak\nseburuk itu di segala hal!{VAR:0114:014E}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_046_020_talk_05",
+      "flags": 4,
+      "text": "Oh, pikirkan lagi dong! Aku benar-benar\ningin pamer keahlianku!{VAR:0114:014E}"
+    },
+    {
+      "index": 41,
+      "label": "msg_2eb485fbb26943ab7e11dac1e337cd50",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_046_030_talk_01",
+      "flags": 4,
+      "text": "Oke, ternyata pertarungan tadi nunjukin aku\njuga masih harus banyak belajar jadi Trainer...{VAR:0114:014E}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_046_030_talk_02",
+      "flags": 0,
+      "text": "Tapi bukan berarti tidak seru, lho! Aku\nsenang banget bertarung lawan kamu!{VAR:0114:014E}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_046_030_talk_03",
+      "flags": 4,
+      "text": "Untung aku tak pernah menyerah bertarung.\nMemang bukan yang terbaik, tapi bikin pede.{VAR:0114:014E}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_046_030_talk_04",
+      "flags": 4,
+      "text": "Kalau aku tak menyerah jadi sopir taksi juga,\nlama-lama pasti pede juga di sana.{VAR:BE01}\nAsalkan, um, aku tidak keburu dipecat sih.{VAR:0114:014E}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_046_030_talk_05",
+      "flags": 0,
+      "text": "Sekali lagi makasih sudah jadi penumpang\npertamaku—dan buat pertarungan serunya!{VAR:0114:014E}"
+    }
+  ]
+}

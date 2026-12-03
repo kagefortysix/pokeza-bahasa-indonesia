@@ -1,0 +1,85 @@
+{
+  "category": "sk",
+  "stem": "hud_dim",
+  "rel_dat_path": "ik_message/dat/English/sk/hud_dim.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_dim_01_01",
+      "flags": 0,
+      "text": "Lv. "
+    },
+    {
+      "index": 1,
+      "label": "hud_dim_01_02",
+      "flags": 0,
+      "text": "+{VAR:0202:0000}"
+    },
+    {
+      "index": 2,
+      "label": "hud_dim_02_01",
+      "flags": 0,
+      "text": " Kal."
+    },
+    {
+      "index": 3,
+      "label": "hud_dim_02_02",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C}"
+    },
+    {
+      "index": 4,
+      "label": "hud_dim_03_01",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}"
+    },
+    {
+      "index": 5,
+      "label": "hud_dim_03_02",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 6,
+      "label": "hud_dim_03_03",
+      "flags": 0,
+      "text": "{VAR:0204:0001,002C}"
+    },
+    {
+      "index": 7,
+      "label": "hud_dim_03_04",
+      "flags": 0,
+      "text": "poin"
+    },
+    {
+      "index": 8,
+      "label": "hud_dim_04_01",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 9,
+      "label": "hud_dim_04_02",
+      "flags": 0,
+      "text": "/"
+    },
+    {
+      "index": 10,
+      "label": "hud_dim_04_03",
+      "flags": 0,
+      "text": "{VAR:0201:0001}"
+    },
+    {
+      "index": 11,
+      "label": "hud_dim_04_04",
+      "flags": 0,
+      "text": "{VAR:0204:0002,002C}"
+    },
+    {
+      "index": 12,
+      "label": "hud_dim_04_05",
+      "flags": 0,
+      "text": "Tugas Hyperspace"
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "category": "script",
+  "stem": "t1_last_battle",
+  "rel_dat_path": "ik_message/dat/English/script/t1_last_battle.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t1_last_battle_01",
+      "flags": 4,
+      "text": "Kalau jatuh, tinggal bangun lagi!\nIngat—kuncinya adalah keseimbangan."
+    },
+    {
+      "index": 1,
+      "label": "msg_t1_last_battle_02",
+      "flags": 0,
+      "text": "Keseimbangan yang mantap, Nak!"
+    },
+    {
+      "index": 2,
+      "label": "msg_t1_last_battle_03",
+      "flags": 0,
+      "text": "Wah, bagian itu agak sulit!\nMending kamu lompat saja."
+    },
+    {
+      "index": 3,
+      "label": "msg_t1_last_battle_04",
+      "flags": 0,
+      "text": "Pendaratan mulus, Nak! Pasti keren\nbanget kalau masuk stream."
+    },
+    {
+      "index": 4,
+      "label": "msg_t1_last_battle_05",
+      "flags": 0,
+      "text": "Nak, gaya mainmu kayak pro saja!\nAku kagum. SANGAT kagum!"
+    },
+    {
+      "index": 5,
+      "label": "msg_t1_last_battle_06",
+      "flags": 0,
+      "text": "Tunjukkan kemampuanmu,\n{VAR:0100:0000}!"
+    },
+    {
+      "index": 6,
+      "label": "msg_t1_last_battle_07",
+      "flags": 0,
+      "text": "Hati-hati di sini, Nak."
+    },
+    {
+      "index": 7,
+      "label": "msg_t1_last_battle_08",
+      "flags": 0,
+      "text": "Waduh! Sepertinya jalan buntu."
+    },
+    {
+      "index": 8,
+      "label": "msg_t1_last_battle_09",
+      "flags": 0,
+      "text": "Waduh! Mending putar balik di sini."
+    },
+    {
+      "index": 9,
+      "label": "msg_t1_last_battle_10",
+      "flags": 0,
+      "text": "Tetap fokus sampai akhir!\nLumiose mengandalkanmu!"
+    },
+    {
+      "index": 10,
+      "label": "msg_t1_last_battle_11",
+      "flags": 0,
+      "text": "Mantap, Nak. Hampir sampai!\nTerus maju saja!"
+    },
+    {
+      "index": 11,
+      "label": "msg_t1_last_battle_12",
+      "flags": 0,
+      "text": "Ayo lompat, Nak!"
+    },
+    {
+      "index": 12,
+      "label": "msg_t1_last_battle_13",
+      "flags": 0,
+      "text": "Penutup yang keren! Tepuk tangan\nuntuk {VAR:0100:0000}!"
+    },
+    {
+      "index": 13,
+      "label": "msg_t1_last_battle_14",
+      "flags": 4,
+      "text": "Oke, tinggal naik terus ke atas!\nArahkan pandanganmu ke langit, Nak!"
+    },
+    {
+      "index": 14,
+      "label": "msg_t1_last_battle_20",
+      "flags": 0,
+      "text": "Lewat sini! Ikuti aku."
+    },
+    {
+      "index": 15,
+      "label": "msg_t1_last_battle_21",
+      "flags": 0,
+      "text": "Ayo seberangi jembatan di depan."
+    },
+    {
+      "index": 16,
+      "label": "msg_t1_last_battle_22_f",
+      "flags": 4,
+      "text": "Ange mulai mengamuk! Waktu kita\nmungkin tidak banyak..."
+    },
+    {
+      "index": 17,
+      "label": "msg_t1_last_battle_22_m",
+      "flags": 0,
+      "text": "Ada yang tak beres dengan Ange!\nWaktu kita mungkin tidak banyak..."
+    },
+    {
+      "index": 18,
+      "label": "msg_t1_last_battle_23_f",
+      "flags": 0,
+      "text": "Jangan khawatirkan aku. Aku masih\npunya Floette di atas sini."
+    },
+    {
+      "index": 19,
+      "label": "msg_t1_last_battle_23_m",
+      "flags": 0,
+      "text": "Jangan khawatirkan aku. Aku masih\npunya Floette di atas sini."
+    },
+    {
+      "index": 20,
+      "label": "msg_t1_last_battle_24_f",
+      "flags": 0,
+      "text": "Kamu makin dekat dengan Zygarde!\nLebih jelas kelihatan dari atas sini."
+    },
+    {
+      "index": 21,
+      "label": "msg_t1_last_battle_24_m",
+      "flags": 0,
+      "text": "Kamu makin dekat dengan Zygarde!\nLebih jelas kelihatan dari atas sini."
+    },
+    {
+      "index": 22,
+      "label": "msg_t1_last_battle_speech_25",
+      "flags": 0,
+      "text": "Ngg..."
+    },
+    {
+      "index": 23,
+      "label": "msg_t1_last_battle_speech_26",
+      "flags": 4,
+      "text": "Aduh..."
+    },
+    {
+      "index": 24,
+      "label": "msg_t1_last_battle_speech_27",
+      "flags": 4,
+      "text": "Au!"
+    },
+    {
+      "index": 25,
+      "label": "msg_t1_last_battle_speech_28",
+      "flags": 0,
+      "text": "Guh..."
+    },
+    {
+      "index": 26,
+      "label": "msg_t1_last_battle_speech_29",
+      "flags": 0,
+      "text": "Hajar mereka!"
+    },
+    {
+      "index": 27,
+      "label": "msg_t1_last_battle_speech_30",
+      "flags": 0,
+      "text": "Ngg..."
+    },
+    {
+      "index": 28,
+      "label": "msg_t1_last_battle_speech_31",
+      "flags": 4,
+      "text": "Aduh..."
+    },
+    {
+      "index": 29,
+      "label": "msg_t1_last_battle_speech_32",
+      "flags": 4,
+      "text": "Au! Au!"
+    },
+    {
+      "index": 30,
+      "label": "msg_t1_last_battle_speech_33",
+      "flags": 4,
+      "text": "Ugh..."
+    },
+    {
+      "index": 31,
+      "label": "msg_t1_last_battle_speech_34",
+      "flags": 4,
+      "text": "Aduh... Hajar mereka!"
+    },
+    {
+      "index": 32,
+      "label": "msg_t1_last_battle_speech_40",
+      "flags": 0,
+      "text": "Ngg!"
+    },
+    {
+      "index": 33,
+      "label": "msg_t1_last_battle_speech_41",
+      "flags": 4,
+      "text": "Lagi? Serius nih?"
+    },
+    {
+      "index": 34,
+      "label": "msg_t1_last_battle_speech_42",
+      "flags": 4,
+      "text": "Au! Au! Au!"
+    },
+    {
+      "index": 35,
+      "label": "msg_t1_last_battle_speech_43",
+      "flags": 4,
+      "text": "Uh..."
+    },
+    {
+      "index": 36,
+      "label": "msg_t1_last_battle_speech_44",
+      "flags": 0,
+      "text": "Hajar!"
+    },
+    {
+      "index": 37,
+      "label": "msg_t1_last_battle_speech_50",
+      "flags": 0,
+      "text": "Hati-hati melangkah, Kawan."
+    },
+    {
+      "index": 38,
+      "label": "msg_t1_last_battle_speech_51",
+      "flags": 0,
+      "text": "Ingat ini baik-baik, Nak!"
+    },
+    {
+      "index": 39,
+      "label": "msg_t1_last_battle_speech_52",
+      "flags": 4,
+      "text": "Au! Au! Au! Au!"
+    },
+    {
+      "index": 40,
+      "label": "msg_t1_last_battle_speech_53",
+      "flags": 0,
+      "text": "Kok rasanya... lumayan enak?"
+    },
+    {
+      "index": 41,
+      "label": "msg_t1_last_battle_speech_54",
+      "flags": 0,
+      "text": "Cepat HAJAR mereka!"
+    },
+    {
+      "index": 42,
+      "label": "msg_t1_last_battle_25",
+      "flags": 0,
+      "text": "Kita pasti bisa mengatasi kesulitan apa pun\njika kita bekerja sama dengan kompak.{VAR:0114:000E}"
+    }
+  ]
+}

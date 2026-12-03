@@ -1,0 +1,25 @@
+{
+  "category": "common",
+  "stem": "tamago_demo",
+  "rel_dat_path": "ik_message/dat/English/common/tamago_demo.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_egg_event_01_01",
+      "flags": 4,
+      "text": "Oh?"
+    },
+    {
+      "index": 1,
+      "label": "msg_egg_event_02_01",
+      "flags": 0,
+      "text": "{VAR:0101:0000} menetas dari Telur!"
+    },
+    {
+      "index": 2,
+      "label": "msg_egg_event_03_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Mau kasih nama panggilan\nuntuk {VAR:0101:0000} kamu?"
+    }
+  ]
+}

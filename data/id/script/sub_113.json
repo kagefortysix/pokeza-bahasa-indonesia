@@ -1,0 +1,409 @@
+{
+  "category": "script",
+  "stem": "sub_113",
+  "rel_dat_path": "ik_message/dat/English/script/sub_113.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_9e0b1085d79009bd2e9f21eb6a5a6ae4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_113_001_talk_01",
+      "flags": 0,
+      "text": "Lihat nih! Ini mahakarya kami!\nLintasan perancah terhebat dan tersulit kami!{VAR:0114:0189}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_113_001_talk_03",
+      "flags": 4,
+      "text": "Dan pemegang rekor tercepat untuk menuntaskan\nlintasan ini sekarang adalah...{VAR:0114:0189}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_113_001_talk_04",
+      "flags": 0,
+      "text": "Froakie liar di sebelah sana itu!{VAR:0114:0189}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_113_001_talk_05",
+      "flags": 0,
+      "text": "Froak!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_113_001_talk_06",
+      "flags": 0,
+      "text": "Lihat tampang sombongnya itu. Kayak lagi bilang,\n“Aku lebih cepat dari kalian yang lamban!”{VAR:0114:0189}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_113_001_talk_07",
+      "flags": 0,
+      "text": "Kita harus tunjukin ke Froakie itu kemampuan\nmanusia! Bantu aku kasih dia pelajaran!{VAR:0114:0189}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_113_001_talk_08",
+      "flags": 4,
+      "text": "Kalau kamu bisa lewati lintasan ini dalam {VAR:FF00:0006}30 detik{VAR:FF00:0000}\natau kurang, Froakie itu pasti ngakuin hebatmu!{VAR:0114:0189}"
+    },
+    {
+      "index": 8,
+      "label": "msg_6b6a3eebe748f65925e77d7b45607c8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_113_010_talk_01",
+      "flags": 0,
+      "text": "Siap coba lintasannya? Kamu harus coba\nmenyelesaikannya dalam {VAR:FF00:0006}30 detik{VAR:FF00:0000} atau kurang!{VAR:0114:0189}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_113_010_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_113_010_select_02",
+      "flags": 0,
+      "text": "Enggak, makasih..."
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_113_010_talk_02",
+      "flags": 0,
+      "text": "Memangnya kamu enggak mau nunjukin kemampuanmu\nke Froakie itu?!{VAR:0114:0189}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_113_010_talk_03",
+      "flags": 0,
+      "text": "Mantaaap! Kalau gitu bersiap di garis start!{VAR:0114:0189}"
+    },
+    {
+      "index": 14,
+      "label": "msg_21402c735fad290d29ff54d58baf1705",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_113_100_talk_01",
+      "flags": 0,
+      "text": "Siap, sedia...{VAR:0114:0189}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_113_100_talk_02",
+      "flags": 4,
+      "text": "DAN MULAI!!!{VAR:0114:0189}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_113_100_talk_10",
+      "flags": 0,
+      "text": "Sisa waktumu {VAR:FF00:0006}10 detik{VAR:FF00:0000} lagi."
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_113_100_talk_20",
+      "flags": 0,
+      "text": "Sisa waktumu {VAR:FF00:0006}20 detik{VAR:FF00:0000} lagi."
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_113_100_talk_30",
+      "flags": 0,
+      "text": "Sisa waktumu {VAR:FF00:0006}30 detik{VAR:FF00:0000} lagi."
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_113_100_talk_40",
+      "flags": 0,
+      "text": "Sisa waktumu {VAR:FF00:0006}40 detik{VAR:FF00:0000} lagi."
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_113_100_talk_50",
+      "flags": 0,
+      "text": "Waktumu tersisa {VAR:FF00:0006}50 detik{VAR:FF00:0000}."
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_113_100_talk_06",
+      "flags": 0,
+      "text": "WAKTU HABIS!!!{VAR:0114:0189}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_113_100_talk_03",
+      "flags": 4,
+      "text": "Wah, sayang sekali! Kamu belum sampai atas\nsebelum waktunya habis!{VAR:0114:0189}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_113_100_talk_04",
+      "flags": 0,
+      "text": "KAMU BERHASIL!!!{VAR:0114:0189}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_113_100_talk_05",
+      "flags": 0,
+      "text": "Kamu menaklukkan lintasan tepat waktu!{VAR:0114:0189}"
+    },
+    {
+      "index": 26,
+      "label": "msg_7ef691e60be042cc227e2605cfa7c500",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_113_011_talk_01",
+      "flags": 0,
+      "text": "Hebat, Nak! Kamu tunjukkan ke Froakie itu\nbetapa tangguhnya manusia!{VAR:0114:0189}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_113_011_talk_02",
+      "flags": 4,
+      "text": "Atau... benarkah?! Kita belum selesai, nih!\nTantangan berat masih menantimu!{VAR:0114:0189}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_113_011_talk_03",
+      "flags": 0,
+      "text": "Froak froak!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_113_011_talk_04",
+      "flags": 0,
+      "text": "Froakie pasti sudah duluan ke tahap berikutnya\ndari lintasan perancah tersulit kami!{VAR:0114:0189}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_113_011_talk_05",
+      "flags": 4,
+      "text": "Aku tunggu kamu di sana!{VAR:0114:0189}"
+    },
+    {
+      "index": 32,
+      "label": "msg_ab216bb6b2ec72b2d0e987c1f03c8432",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_113_020_talk_01",
+      "flags": 0,
+      "text": "Siap coba tahap dua lintasan perancah terkeren\nmilik Surv? Targetnya {VAR:FF00:0006}40 detik{VAR:FF00:0000}!{VAR:0114:0189}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_113_020_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_113_020_select_02",
+      "flags": 0,
+      "text": "Enggak, makasih..."
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_113_020_talk_02",
+      "flags": 4,
+      "text": "Ayolah! Tunjukkan ke Froakie kalau manusia...\natau lebih tepatnya, KAMU lawan yang tangguh!{VAR:0114:0189}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_113_020_talk_03",
+      "flags": 0,
+      "text": "Nah, gitu dong! Saatnya pamerkan keahlianmu\nsekali lagi!{VAR:0114:0189}"
+    },
+    {
+      "index": 38,
+      "label": "msg_e83e917538b76e92822566ed9aefd4bd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0026}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_113_021_talk_01",
+      "flags": 4,
+      "text": "Keren! Kamu bintangnya lintasan perancah!{VAR:0114:0189}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_113_021_talk_02",
+      "flags": 4,
+      "text": "Atau... benarkah?! Ujianmu belum berakhir!\nSatu tantangan lagi menanti di depan!{VAR:0114:0189}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_113_021_talk_03",
+      "flags": 0,
+      "text": "Fro!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_113_021_talk_04",
+      "flags": 0,
+      "text": "Froakie pasti sudah duluan ke tahap terakhir\ndari lintasan perancah tersulit kami!{VAR:0114:0189}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_113_021_talk_05",
+      "flags": 0,
+      "text": "Jadi aku tunggu kamu di sana, Bintang!{VAR:0114:0189}"
+    },
+    {
+      "index": 44,
+      "label": "msg_aef275d7e2f13d0401ec2c53c017b5d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_113_040_talk_01",
+      "flags": 0,
+      "text": "Siap coba tahap tiga lintasan perancah terkeren\nmilik Surv? Targetnya {VAR:FF00:0006}50 detik{VAR:FF00:0000}!{VAR:0114:0189}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_113_040_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_113_040_select_02",
+      "flags": 0,
+      "text": "Enggak, makasih..."
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_113_040_talk_02",
+      "flags": 4,
+      "text": "Ayolah! Tunjukkan ke Froakie kalau manusia...\natau lebih tepatnya, KAMU bintang sejati!{VAR:0114:0189}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_113_040_talk_03",
+      "flags": 0,
+      "text": "Nah, gitu dong! Saatnya pamerkan keahlianmu\nsekali lagi!{VAR:0114:0189}"
+    },
+    {
+      "index": 50,
+      "label": "msg_d8011c4e335810d2c2e3bdb4399f2c1b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_113_041_talk_01",
+      "flags": 0,
+      "text": "Lihat dirimu, Nak! Kamu melesat di perancah\nitu persis seperti seorang master ninja!{VAR:0114:0189}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_113_041_talk_06",
+      "flags": 0,
+      "text": "Rrroak!"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_113_041_talk_07",
+      "flags": 0,
+      "text": "Berkat keajaiban lintasan perancah, kamu dan\nFroakie jadi punya ikatan yang spesial.{VAR:BE00}\nAjak saja dia bergabung ke timmu!{VAR:0114:0189}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_113_041_talk_08",
+      "flags": 0,
+      "text": "Froooak."
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_113_041_sys_01",
+      "flags": 0,
+      "text": "Kamu mendapatkan Froakie!"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_113_041_talk_09",
+      "flags": 4,
+      "text": "Kamu juga berhak dapat hadiah dariku atas\naksi kecepatanmu yang luar biasa tadi!{VAR:0114:0189}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_113_041_talk_10",
+      "flags": 0,
+      "text": "Kamu memang hebat, selincah Pokémon cepat\nseperti Froakie!{VAR:BE01}\nSemoga kamu bisa mencapai puncak semua lintasan\nperancah kami bersama rekan barumu itu!{VAR:0114:0189}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_113_041_talk_11",
+      "flags": 4,
+      "text": "Kalau mau membawa Froakie, kosongkan dulu\nsedikit ruang di Box milikmu!"
+    },
+    {
+      "index": 59,
+      "label": "msg_19829db6d9486ab0d04780a727812e6e",
+      "flags": 0,
+      "text": "{VAR:BDFF:003B}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_113_255_talk_02",
+      "flags": 0,
+      "text": "Kejar juga rekor waktu tercepat di semua\nlintasan perancah kami yang lainnya, ya!{VAR:0114:0189}"
+    },
+    {
+      "index": 61,
+      "label": "msg_19829db6d9486ab0d04780a727812e6e",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_113_000_talk_01",
+      "flags": 0,
+      "text": "Kamu menekan {ICON:Sp_1}—apa itu artinya kamu\nmenyerah menaklukkan lintasan terkerenku?{VAR:0114:0189}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_113_000_talk_03",
+      "flags": 0,
+      "text": "Tunggu, kamu bicara denganku begini apa\nartinya menyerah di lintasan terkerenku?{VAR:0114:0189}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_113_000_select_01",
+      "flags": 4,
+      "text": "Aku menyerah"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_113_000_select_02",
+      "flags": 4,
+      "text": "Aku lanjut terus!"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_113_000_talk_02",
+      "flags": 0,
+      "text": "Jangan pernah menyerah! Jangan selamanya!\nPuncak tertinggi masih menantimu di luar sana!{VAR:0114:0189}"
+    }
+  ]
+}

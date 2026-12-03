@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "sub_021",
+  "rel_dat_path": "ik_message/dat/English/script/sub_021.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_07ea3438e2c5934591dad0cc323fe7f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_021_001_talk_01",
+      "flags": 0,
+      "text": "Pertarungan Pokémon itu penuh taktik. Tak bisa\nmenang cuma andalkan jurus kuat terus!{VAR:0114:013A}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_021_001_talk_02",
+      "flags": 0,
+      "text": "Aku bertarung untuk menyebarkan pesan itu.{VAR:0114:013A}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_021_001_talk_06",
+      "flags": 4,
+      "text": "Kalau memang mau makin kuat, biar kuajari\nsoal pelindung—jurus yang mengurangi{VAR:BE00}\ndamage yang diterima Pokémon-mu.{VAR:0114:013A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_021_001_talk_07",
+      "flags": 0,
+      "text": "Bicara denganku kalau kamu mau bertarung.{VAR:0114:013A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_e2f3e48fa6fa61917f268b1c4610be2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_021_010_talk_01",
+      "flags": 4,
+      "text": "Kutunjukkan kehebatan pelindung. Kamu siap\nmenghadapiku?{VAR:0114:013A}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_021_010_select_01",
+      "flags": 4,
+      "text": "Aku siap!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_021_010_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_021_010_talk_02",
+      "flags": 4,
+      "text": "Paham sih kenapa kamu ragu. Memang tidak ada\nyang suka kalah, ya kan.{VAR:0114:013A}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_021_010_talk_03",
+      "flags": 0,
+      "text": "Pokémon-ku memakai jurus yang mengurangi\ndamage serangan lawan yang masuk.{VAR:BE01}\nSebagian dari kami menyebutnya “pelindung”!{VAR:0114:013A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_64601c1dd44be811605849410c6e0279",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_021_020_talk_01",
+      "flags": 0,
+      "text": "Kamu jauh lebih kuat dari dugaanku! Kayaknya\nkamu tak perlu kuajari soal pelindung lagi...{VAR:0114:013A}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_021_020_talk_02",
+      "flags": 0,
+      "text": "Tapi janji tetap janji. Biar kujelaskan\njurus yang tadi dipakai Pokémon-ku.{VAR:0114:013A}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_021_020_talk_03",
+      "flags": 0,
+      "text": "Jurus Reflect mengurangi damage serangan\nfisik ke tim pengguna untuk beberapa saat.{VAR:0114:013A}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_021_020_talk_04",
+      "flags": 0,
+      "text": "Light Screen juga mirip, tapi mengurangi\ndamage dari serangan spesial.{VAR:0114:013A}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_021_020_talk_06",
+      "flags": 0,
+      "text": "Peluangmu di pertarungan bakal jauh lebih besar\nkalau Pokémon-mu terima lebih sedikit damage.{VAR:0114:013A}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_021_020_talk_07",
+      "flags": 4,
+      "text": "Jujur, agak malu juga menggurui orang yang\nsudah mengalahkanku.{VAR:BE01}\nAku yakin kamu pasti jago menggabungkan jurus\nuntuk menghasilkan berbagai efek.{VAR:0114:013A}"
+    },
+    {
+      "index": 18,
+      "label": "msg_b2c722d436c764fbf0f64b46a9ce1f3c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_021_255_talk_01",
+      "flags": 4,
+      "text": "Menggabungkan efek berbagai jurus itu penting\nbanget kalau kamu mau menang!{VAR:0114:013A}"
+    }
+  ]
+}

@@ -1,0 +1,1219 @@
+{
+  "category": "common",
+  "stem": "load_tips",
+  "rel_dat_path": "ik_message/dat/English/common/load_tips.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "load_tips_title_0010",
+      "flags": 0,
+      "text": "Rotom Phone"
+    },
+    {
+      "index": 1,
+      "label": "load_tips_0010",
+      "flags": 0,
+      "text": "Ponsel pintar ini dihuni Pokémon bernama {VAR:FF00:0006}Rotom{VAR:FF00:0000}.\nPonsel ini bisa melayang di udara dengan tenaganya\nsendiri, jadi tanganmu bebas melakukan hal lain."
+    },
+    {
+      "index": 2,
+      "label": "load_tips_title_0020",
+      "flags": 0,
+      "text": "Lumiose City"
+    },
+    {
+      "index": 3,
+      "label": "load_tips_0020",
+      "flags": 0,
+      "text": "Kota metropolis ini adalah permata wilayah Kalos.\nSeluruh kotanya tertata membentuk lingkaran besar,\ndengan {VAR:FF00:0006}Prism Tower{VAR:FF00:0000} menjulang megah di pusatnya."
+    },
+    {
+      "index": 4,
+      "label": "load_tips_title_0030",
+      "flags": 0,
+      "text": "Mencapai Puncak Z-A Royale"
+    },
+    {
+      "index": 5,
+      "label": "load_tips_0030",
+      "flags": 0,
+      "text": "Trainer yang mencapai {VAR:FF00:0006}Rank A {VAR:FF00:0000}di Z-A Royale akan\ndiakui sebagai Trainer terkuat di kota dan berhak\nmendapat satu permintaan dari penyelenggara turnamen."
+    },
+    {
+      "index": 6,
+      "label": "load_tips_title_0040",
+      "flags": 0,
+      "text": "Quasartico Inc."
+    },
+    {
+      "index": 7,
+      "label": "load_tips_0040",
+      "flags": 4,
+      "text": "Perusahaan besar yang menjalankan {VAR:FF00:0006}rencana tata ulang kota{VAR:FF00:0000}\nLumiose City bersama pemerintah setempat.\nGedung raksasa mereka berada di Magenta District."
+    },
+    {
+      "index": 8,
+      "label": "load_tips_title_0050",
+      "flags": 0,
+      "text": "Prism Tower"
+    },
+    {
+      "index": 9,
+      "label": "load_tips_0050",
+      "flags": 0,
+      "text": "Dikenal luas sebagai simbol Lumiose City. Dek\nobservasinya dulu terbuka untuk umum, tapi kini\nditutup sementara karena sedang dalam {VAR:FF00:0006}renovasi{VAR:FF00:0000}."
+    },
+    {
+      "index": 10,
+      "label": "load_tips_title_0060",
+      "flags": 0,
+      "text": "Mega Crystal"
+    },
+    {
+      "index": 11,
+      "label": "load_tips_0060",
+      "flags": 0,
+      "text": "Gugus kristal ini diduga terbentuk saat banyak\n{VAR:FF00:0006}Mega Power{VAR:FF00:0000} menumpuk. Pihak berwenang mengimbau agar\nkristal ini dihancurkan demi menjaga kota tetap rapi."
+    },
+    {
+      "index": 12,
+      "label": "load_tips_title_0070",
+      "flags": 0,
+      "text": "Rogue Mega Evolution"
+    },
+    {
+      "index": 13,
+      "label": "load_tips_0070",
+      "flags": 0,
+      "text": "Fenomena ini dapat terjadi saat Pokémon menyerap\n{VAR:FF00:0006}Mega Power dalam jumlah berlebih{VAR:FF00:0000}. Kondisi ini memberi\ntekanan yang berbahaya bagi tubuh Pokémon tersebut."
+    },
+    {
+      "index": 14,
+      "label": "load_tips_title_0080",
+      "flags": 0,
+      "text": "Mega Ring-mu"
+    },
+    {
+      "index": 15,
+      "label": "load_tips_0080",
+      "flags": 0,
+      "text": "Mega Ring-mu tertanam {VAR:FF00:0006}Key Stone{VAR:FF00:0000} yang menyalurkan\nkekuatan Mega Evolution dengan memperkuat ikatan\nantara kamu dan Pokémon-mu."
+    },
+    {
+      "index": 16,
+      "label": "load_tips_title_0090",
+      "flags": 0,
+      "text": "Team MZ"
+    },
+    {
+      "index": 17,
+      "label": "load_tips_0090",
+      "flags": 4,
+      "text": "Sekelompok anak muda yang dipercaya AZ,\npemilik pertama Hotel Z, untuk menjaga Lumiose.\nMeski kecil, tim ini berisi {VAR:FF00:0006}Trainer hebat{VAR:FF00:0000}."
+    },
+    {
+      "index": 18,
+      "label": "load_tips_title_0100",
+      "flags": 0,
+      "text": "DYN4MO"
+    },
+    {
+      "index": 19,
+      "label": "load_tips_0100",
+      "flags": 0,
+      "text": "Klub penggemar streamer populer Canari yang\ndikelola oleh kakeknya, Tarragon. Katanya, para\npenggemar Canari menyebut diri mereka {VAR:FF00:0006}Canatics{VAR:FF00:0000}."
+    },
+    {
+      "index": 20,
+      "label": "load_tips_title_0110",
+      "flags": 0,
+      "text": "Gaya Fist of Justice"
+    },
+    {
+      "index": 21,
+      "label": "load_tips_0110",
+      "flags": 4,
+      "text": "Kelompok yang melatih dan membekali warga\nagar bisa melindungi diri sebagai sukarelawan.\nBanyak yang bergabung karena {VAR:FF00:0006}mengagumi Ivor{VAR:FF00:0000}."
+    },
+    {
+      "index": 22,
+      "label": "load_tips_title_0120",
+      "flags": 0,
+      "text": "Gaya Rust Syndicate"
+    },
+    {
+      "index": 23,
+      "label": "load_tips_0120",
+      "flags": 4,
+      "text": "Kelompok yang ingin membantu Lumiose maju.\nAda yang menudingnya memaksa {VAR:FF00:0006}kerja tanpa upah{VAR:FF00:0000},\ntapi ada yang menganggapnya bakti sosial saja."
+    },
+    {
+      "index": 24,
+      "label": "load_tips_title_0130",
+      "flags": 0,
+      "text": "Society of Battle Connoisseurs (SBC)"
+    },
+    {
+      "index": 25,
+      "label": "load_tips_0130",
+      "flags": 4,
+      "text": "Kelompok elit kaya yang ingin memakai pengaruhnya\ndemi kebaikan dunia. Mereka tak hanya mengejar\nkemenangan, tapi juga {VAR:FF00:0006}keindahan bertarung{VAR:FF00:0000}."
+    },
+    {
+      "index": 26,
+      "label": "load_tips_title_0140",
+      "flags": 0,
+      "text": "Team Flare Nouveau"
+    },
+    {
+      "index": 27,
+      "label": "load_tips_0140",
+      "flags": 4,
+      "text": "Kelompok yang dibentuk orang-orang terkait bekas\n{VAR:FF00:0006}Team Flare{VAR:FF00:0000}. Mereka menolong warga yang butuh,\nseperti berbagi makanan dari food truck mereka."
+    },
+    {
+      "index": 28,
+      "label": "load_tips_title_0150",
+      "flags": 0,
+      "text": "Biro Looker"
+    },
+    {
+      "index": 29,
+      "label": "load_tips_0150",
+      "flags": 4,
+      "text": "Agensi detektif yang didirikan oleh pria bernama\nLooker—tentu {VAR:FF00:0006}itu cuma nama sandi{VAR:FF00:0000}. Kini,\nbiro ini dijalankan oleh penerusnya, Emma."
+    },
+    {
+      "index": 30,
+      "label": "load_tips_title_0160",
+      "flags": 0,
+      "text": "Prism Tower"
+    },
+    {
+      "index": 31,
+      "label": "load_tips_0160",
+      "flags": 0,
+      "text": "Menara ini terlihat beda tanpa lapisannya. Hari\nsaat {VAR:FF00:0006}kejayaannya kembali{VAR:FF00:0000} mungkin menjadi penanda\nselesainya satu tahap rencana tata kota Lumiose."
+    },
+    {
+      "index": 32,
+      "label": "load_tips_title_1010",
+      "flags": 0,
+      "text": "Berlari Cepat"
+    },
+    {
+      "index": 33,
+      "label": "load_tips_1010",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Cancel}{VAR:FF00:0000} untuk {VAR:FF00:0006}berlari cepat{VAR:FF00:0000}. Tak perlu menahan\ntombolnya—kamu akan terus berlari cepat selama\nkamu tetap bergerak."
+    },
+    {
+      "index": 34,
+      "label": "load_tips_title_1020",
+      "flags": 0,
+      "text": "Peluang Tangkap"
+    },
+    {
+      "index": 35,
+      "label": "load_tips_1020",
+      "flags": 0,
+      "text": "Saat membidik Pokémon liar dengan {VAR:FF00:0008}{ICON:ZL}{VAR:FF00:0000}, perhatikan\n{VAR:FF00:0006}ikon ∧{VAR:FF00:0000} yang muncul. Makin banyak ikon tersebut,\nmakin mudah kamu menangkap Pokémon itu."
+    },
+    {
+      "index": 36,
+      "label": "load_tips_title_1030",
+      "flags": 0,
+      "text": "Berjongkok"
+    },
+    {
+      "index": 37,
+      "label": "load_tips_1030",
+      "flags": 0,
+      "text": "Kamu bisa berjongkok dengan menekan {VAR:FF00:0008}{ICON:Stick_L}{VAR:FF00:0000}. Berjongkok\ndi rumput tinggi atau balik penghalang membantu\n{VAR:FF00:0006}menyembunyikan keberadaanmu{VAR:FF00:0000} agar tak mudah terlihat."
+    },
+    {
+      "index": 38,
+      "label": "load_tips_title_1040",
+      "flags": 4,
+      "text": "Memakai Aplikasi Kamera"
+    },
+    {
+      "index": 39,
+      "label": "load_tips_1040",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Minus} {VAR:FF00:0000}untuk membuka kamera Rotom Phone.\nJika kamu {VAR:FF00:0006}menahan{VAR:FF00:0000} {VAR:FF00:0008}{ICON:Minus} {VAR:FF00:0000}saat membuka aplikasi,\nkamu akan langsung masuk ke mode swafoto."
+    },
+    {
+      "index": 40,
+      "label": "load_tips_title_1050",
+      "flags": 0,
+      "text": "Mengubah Sudut Pandang Saat Membidik"
+    },
+    {
+      "index": 41,
+      "label": "load_tips_1050",
+      "flags": 0,
+      "text": "Saat membidik Pokémon dengan {VAR:FF00:0008}{ICON:ZL}{VAR:FF00:0000}, kamu bisa menahan\n{VAR:FF00:0008}{ICON:R} {VAR:FF00:0000}lalu memakai {VAR:FF00:0008}{ICON:Stick_R}{VAR:FF00:0000} untuk {VAR:FF00:0006}melihat sekitar {VAR:FF00:0000}tanpa\nkehilangan fokus pada Pokémon targetmu."
+    },
+    {
+      "index": 42,
+      "label": "load_tips_title_2010",
+      "flags": 0,
+      "text": "Menu Utama"
+    },
+    {
+      "index": 43,
+      "label": "load_tips_2010",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Sp_1}{VAR:FF00:0000} untuk membuka {VAR:FF00:0006}menu utama{VAR:FF00:0000}. Dari sini,\nkamu bisa mengecek kondisi party-mu, memakai item,\ndan lainnya."
+    },
+    {
+      "index": 44,
+      "label": "load_tips_title_2020",
+      "flags": 0,
+      "text": "Bantuan & Pengaturan"
+    },
+    {
+      "index": 45,
+      "label": "load_tips_2020",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:L} {VAR:FF00:0000}dari menu utama untuk membuka menu Bantuan\n& Pengaturan. Kamu bisa mengecek kontrol game,\nmembaca tips, serta {VAR:FF00:0006}mengubah pengaturan tertentu{VAR:FF00:0000}."
+    },
+    {
+      "index": 46,
+      "label": "load_tips_title_2030",
+      "flags": 0,
+      "text": "Nama Panggilan Pokémon"
+    },
+    {
+      "index": 47,
+      "label": "load_tips_2030",
+      "flags": 4,
+      "text": "Jika kamu memilih Pokémon di Box, kamu bisa memberinya\n{VAR:FF00:0006}nama panggilan{VAR:FF00:0000}. Kamu bisa mengubahnya sesuka hati\njika kamu adalah Trainer asli Pokémon tersebut."
+    },
+    {
+      "index": 48,
+      "label": "load_tips_title_2040",
+      "flags": 0,
+      "text": "Riset Mable"
+    },
+    {
+      "index": 49,
+      "label": "load_tips_2040",
+      "flags": 0,
+      "text": "Kamu bisa mendapat {VAR:FF00:0006}hadiah berharga{VAR:FF00:0000}, termasuk TM,\ndengan membantu Riset Mable. Permintaan riset baru\nakan terus ditambahkan dari waktu ke waktu."
+    },
+    {
+      "index": 50,
+      "label": "load_tips_title_2050",
+      "flags": 0,
+      "text": "Foto Profil Z-A Royale-mu"
+    },
+    {
+      "index": 51,
+      "label": "load_tips_2050",
+      "flags": 0,
+      "text": "Saat membuka aplikasi Z-A Royale, kamu bisa menekan\n{VAR:FF00:0008}{ICON:Sp_2}{VAR:FF00:0000} untuk {VAR:FF00:0006}mengambil ulang foto profil{VAR:FF00:0000}. Ekspresikan\ndirimu lewat foto agar lawan tahu siapa yang dihadapi!"
+    },
+    {
+      "index": 52,
+      "label": "load_tips_title_2060",
+      "flags": 0,
+      "text": "Mempelajari Jurus Baru"
+    },
+    {
+      "index": 53,
+      "label": "load_tips_2060",
+      "flags": 0,
+      "text": "Cek efek, kekuatan, dan detail lain dari jurus baru\nyang dipelajari Pokémon-mu, lalu tentukan mana yang\ningin dipasang sebagai {VAR:FF00:0006}jurus aktif{VAR:FF00:0000} mereka."
+    },
+    {
+      "index": 54,
+      "label": "load_tips_title_2070",
+      "flags": 0,
+      "text": "Tukar Pokémon"
+    },
+    {
+      "index": 55,
+      "label": "load_tips_2070",
+      "flags": 0,
+      "text": "Kamu bisa bertukar Pokémon dengan teman lewat\ninternet atau koneksi lokal. Pokémon yang kamu terima\ndari orang lain akan {VAR:FF00:0006}naik level lebih cepat{VAR:FF00:0000}."
+    },
+    {
+      "index": 56,
+      "label": "load_tips_title_2080",
+      "flags": 0,
+      "text": "Item Dipegang Pokémon"
+    },
+    {
+      "index": 57,
+      "label": "load_tips_2080",
+      "flags": 0,
+      "text": "Beberapa item memiliki efek khusus saat {VAR:FF00:0006}dipegang{VAR:FF00:0000}\n{VAR:FF00:0006}oleh Pokémon{VAR:FF00:0000}. Pilih item terbaik untuk Pokémon-mu\ndengan membaca deskripsi masing-masing item."
+    },
+    {
+      "index": 58,
+      "label": "load_tips_title_3010",
+      "flags": 0,
+      "text": "Menjual Item"
+    },
+    {
+      "index": 59,
+      "label": "load_tips_3010",
+      "flags": 0,
+      "text": "Beberapa item, seperti {VAR:FF00:0006}Pretty Feathers{VAR:FF00:0000} dan {VAR:FF00:0006}Tiny{VAR:FF00:0000}\n{VAR:FF00:0006}Mushrooms{VAR:FF00:0000}, bisa dijual dengan harga lumayan mahal.\nJual saja saat kamu sedang butuh uang."
+    },
+    {
+      "index": 60,
+      "label": "load_tips_title_3020",
+      "flags": 0,
+      "text": "Lokasi Tujuan"
+    },
+    {
+      "index": 61,
+      "label": "load_tips_3020",
+      "flags": 0,
+      "text": "Pokémon Center, kafe, dan tempat sejenis akan tercatat\nsebagai {VAR:FF00:0006}titik perjalanan {VAR:FF00:0000}di petamu setelah dikunjungi."
+    },
+    {
+      "index": 62,
+      "label": "load_tips_title_3030",
+      "flags": 4,
+      "text": "Penghalang Akibat Pokémon"
+    },
+    {
+      "index": 63,
+      "label": "load_tips_3030",
+      "flags": 0,
+      "text": "Kamu mungkin menemukan {VAR:FF00:0006}penghalang{VAR:FF00:0000} di sekitar kota,\nseperti batu besar atau semak duri, akibat aktivitas\nPokémon. Ada yang hanya bisa disingkirkan jurus tertentu."
+    },
+    {
+      "index": 64,
+      "label": "load_tips_title_3040",
+      "flags": 4,
+      "text": "Pokémon Alfa"
+    },
+    {
+      "index": 65,
+      "label": "load_tips_3040",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Alpha Pokémon{VAR:FF00:0000} berukuran jauh lebih besar dari\nspesiesnya. Selain itu, mereka selalu menguasai satu\njurus yang biasanya tak bisa dipelajari spesiesnya."
+    },
+    {
+      "index": 66,
+      "label": "load_tips_title_3050",
+      "flags": 0,
+      "text": "Canari Plush"
+    },
+    {
+      "index": 67,
+      "label": "load_tips_3050",
+      "flags": 0,
+      "text": "Sekadar memiliki {VAR:FF00:0006}Canari Plush{VAR:FF00:0000} saja sudah memberi\nkeuntungan, seperti menaikkan peluang menangkap\nPokémon liar. Dapatkan di Racine Construction."
+    },
+    {
+      "index": 68,
+      "label": "load_tips_title_3060",
+      "flags": 4,
+      "text": "Kegunaan Mega Shard"
+    },
+    {
+      "index": 69,
+      "label": "load_tips_3060",
+      "flags": 4,
+      "text": "Dapatkan {VAR:FF00:0006}Mega Shard{VAR:FF00:0000} dengan menghancurkan gugus\nMega Crystal di kota. Resepsionis di Quasartico Inc.\nakan menukarkan shard ini dengan Mega Stone."
+    },
+    {
+      "index": 70,
+      "label": "load_tips_title_3070",
+      "flags": 0,
+      "text": "Bersantai di Kafe"
+    },
+    {
+      "index": 71,
+      "label": "load_tips_3070",
+      "flags": 4,
+      "text": "Konon, meluangkan waktu bersantai dengan Pokémon-mu\ndi {VAR:FF00:0006}kafe{VAR:FF00:0000} tak hanya memulihkan HP mereka, tapi juga\nmempererat ikatan kalian."
+    },
+    {
+      "index": 72,
+      "label": "load_tips_title_3080",
+      "flags": 0,
+      "text": "Seed of Mastery"
+    },
+    {
+      "index": 73,
+      "label": "load_tips_3080",
+      "flags": 4,
+      "text": "Jika kamu memberi {VAR:FF00:0006}Seed of Mastery{VAR:FF00:0000} ke Josée di\nJustice Dojo, ia bisa meningkatkan salah satu jurus\nPokémon-mu agar bisa dipakai sebagai Plus Move."
+    },
+    {
+      "index": 74,
+      "label": "load_tips_title_3090",
+      "flags": 0,
+      "text": "Pokémon Siang dan Malam"
+    },
+    {
+      "index": 75,
+      "label": "load_tips_3090",
+      "flags": 0,
+      "text": "Pokémon yang muncul malam dan siang bisa\nberbeda. Kalau susah mencari spesies tertentu,\ncoba cari lagi di {VAR:FF00:0006}waktu yang berbeda{VAR:FF00:0000}."
+    },
+    {
+      "index": 76,
+      "label": "load_tips_title_3100",
+      "flags": 0,
+      "text": "Menaikkan Level Pokémon"
+    },
+    {
+      "index": 77,
+      "label": "load_tips_3100",
+      "flags": 4,
+      "text": "Kalau mau menaikkan level Pokémon-mu,\nmengalahkan Trainer di {VAR:FF00:0006}Battle Zone{VAR:FF00:0000} adalah\ncara yang paling efisien."
+    },
+    {
+      "index": 78,
+      "label": "load_tips_title_3110",
+      "flags": 0,
+      "text": "Poké Ball yang Hilang"
+    },
+    {
+      "index": 79,
+      "label": "load_tips_3110",
+      "flags": 4,
+      "text": "Kalau lemparan Poké Ball-mu ke Pokémon liar\nmeleset, tenang! {VAR:FF00:0006}Kolektor Poké Ball hilang{VAR:FF00:0000}\nakan memungut bola yang terbuang itu."
+    },
+    {
+      "index": 80,
+      "label": "load_tips_title_3120",
+      "flags": 0,
+      "text": "Beragam Jenis Poké Ball"
+    },
+    {
+      "index": 81,
+      "label": "load_tips_3120",
+      "flags": 0,
+      "text": "Selain jenis dasar, ada banyak {VAR:FF00:0006}jenis Poké Ball{VAR:FF00:0000}\n{VAR:FF00:0006}dengan efek berbeda{VAR:FF00:0000}. Sambil menahan {VAR:FF00:0008}{ICON:ZR}{VAR:FF00:0000} untuk\nmembidik, tekan {VAR:FF00:0008}{ICON:Button_Left}{VAR:FF00:0000} atau {VAR:FF00:0008}{ICON:Button_Right}{VAR:FF00:0000} untuk menggantinya."
+    },
+    {
+      "index": 82,
+      "label": "load_tips_title_3130",
+      "flags": 0,
+      "text": "Teknik Menangkap"
+    },
+    {
+      "index": 83,
+      "label": "load_tips_3130",
+      "flags": 4,
+      "text": "Kalau kamu {VAR:FF00:0006}melempar dari belakang Pokémon{VAR:FF00:0000} dengan\nPoké Ball, peluang tangkapmu lebih besar. Teknik\nini dikenal sebagai back strike."
+    },
+    {
+      "index": 84,
+      "label": "load_tips_title_3140",
+      "flags": 0,
+      "text": "Stone Emporium"
+    },
+    {
+      "index": 85,
+      "label": "load_tips_3140",
+      "flags": 0,
+      "text": "Stone Emporium di Vernal Avenue menjual\n{VAR:FF00:0006}Mega{VAR:FF00:0000} {VAR:FF00:0006}Stone{VAR:FF00:0000} serta berbagai batu lainnya,\nseperti Evolution Stone."
+    },
+    {
+      "index": 86,
+      "label": "load_tips_title_3150",
+      "flags": 0,
+      "text": "Lumi Cab"
+    },
+    {
+      "index": 87,
+      "label": "load_tips_3150",
+      "flags": 0,
+      "text": "Naik taksi adalah cara cepat pergi ke {VAR:FF00:0006}tempat{VAR:FF00:0000}\n{VAR:FF00:0006}yang belum pernah kamu kunjungi{VAR:FF00:0000}. Plus, kamu bisa\ndengar gosip seru dari sopir taksi Lumiose!"
+    },
+    {
+      "index": 88,
+      "label": "msg_9f68b1cfbaa9d4888f883284426bf73b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_c473140ea1d3c713c3b8b1197f63131a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "load_tips_title_3170",
+      "flags": 0,
+      "text": "Bangku"
+    },
+    {
+      "index": 91,
+      "label": "load_tips_3170",
+      "flags": 0,
+      "text": "Kamu bisa {VAR:FF00:0006}menghabiskan waktu{VAR:FF00:0000} dengan duduk di\nbangku yang tersebar di Lumiose City. Bangku selalu\nada di samping Pokémon Center dan area lain."
+    },
+    {
+      "index": 92,
+      "label": "load_tips_title_3180",
+      "flags": 0,
+      "text": "Hyper Training"
+    },
+    {
+      "index": 93,
+      "label": "load_tips_3180",
+      "flags": 0,
+      "text": "Statistik Pokémon-mu bisa dilatih intensif di\nJustice Dojo. Tapi ingat, layanan ini butuh\n{VAR:FF00:0006}Bottle Cap{VAR:FF00:0000}, item yang langka dan berharga!"
+    },
+    {
+      "index": 94,
+      "label": "load_tips_title_3190",
+      "flags": 4,
+      "text": "Pokémon Mengamuk"
+    },
+    {
+      "index": 95,
+      "label": "load_tips_3190",
+      "flags": 4,
+      "text": "Jika terus-terusan melempar Poké Ball ke Pokémon,\nia bisa mengamuk. Pokémon {VAR:FF00:0006}tak bisa ditangkap{VAR:FF00:0000}\nselama berada dalam kondisi ini."
+    },
+    {
+      "index": 96,
+      "label": "load_tips_title_3200",
+      "flags": 0,
+      "text": "Jurus yang Dipelajari dari TM"
+    },
+    {
+      "index": 97,
+      "label": "load_tips_3200",
+      "flags": 0,
+      "text": "Jurus yang dipelajari lewat TM {VAR:FF00:0006}tak bisa{VAR:FF00:0000}\n{VAR:FF00:0006}dikuasai sendiri{VAR:FF00:0000} oleh Pokémon-mu. Josée dari\nFist of Justice bisa meng-upgrade-nya jadi Plus Move."
+    },
+    {
+      "index": 98,
+      "label": "load_tips_title_4010",
+      "flags": 0,
+      "text": "Waspadai Pokémon Liar!"
+    },
+    {
+      "index": 99,
+      "label": "load_tips_4010",
+      "flags": 4,
+      "text": "Jika Trainer terlalu sering terkena serangan Pokémon\nliar, mereka akan {VAR:FF00:0006}pingsan{VAR:FF00:0000}. Kalau merasa dalam bahaya,\nlebih baik segera lari menghindar."
+    },
+    {
+      "index": 100,
+      "label": "load_tips_title_4020",
+      "flags": 0,
+      "text": "Menukar Pokémon"
+    },
+    {
+      "index": 101,
+      "label": "load_tips_4020",
+      "flags": 0,
+      "text": "Pilih Pokémon di party dengan {VAR:FF00:0008}{ICON:Button_Left} {VAR:FF00:0000}atau {VAR:FF00:0008}{ICON:Button_Right}{VAR:FF00:0000}.\nLalu tekan {VAR:FF00:0008}{ICON:Button_Up}{VAR:FF00:0000} untuk {VAR:FF00:0006}menukarnya{VAR:FF00:0000} ke pertarungan.\nMemilih Pokémon yang tepat adalah kunci kemenangan."
+    },
+    {
+      "index": 102,
+      "label": "load_tips_title_4030",
+      "flags": 0,
+      "text": "Statistik Speed"
+    },
+    {
+      "index": 103,
+      "label": "load_tips_4030",
+      "flags": 0,
+      "text": "Makin tinggi {VAR:FF00:0006}Speed {VAR:FF00:0000}Pokémon, makin cepat ia\nbisa memakai jurus—dengan kata lain, stat ini\nmemperpendek waktu cooldown antarjurus."
+    },
+    {
+      "index": 104,
+      "label": "load_tips_title_4040",
+      "flags": 0,
+      "text": "Jurus Physical"
+    },
+    {
+      "index": 105,
+      "label": "load_tips_4040",
+      "flags": 0,
+      "text": "Jurus bertipe {VAR:FF00:0006}physical{VAR:FF00:0000} menghasilkan damage lebih\nbesar jika pengguna punya Attack tinggi, tapi lebih\nkecil jika target punya Defense tinggi."
+    },
+    {
+      "index": 106,
+      "label": "load_tips_title_4050",
+      "flags": 0,
+      "text": "Jurus Special"
+    },
+    {
+      "index": 107,
+      "label": "load_tips_4050",
+      "flags": 0,
+      "text": "Jurus bertipe {VAR:FF00:0006}special{VAR:FF00:0000} menghasilkan damage lebih\nbesar jika pengguna punya Sp. Atk tinggi, tapi lebih\nkecil jika target punya Sp. Def tinggi."
+    },
+    {
+      "index": 108,
+      "label": "load_tips_title_4060",
+      "flags": 0,
+      "text": "Jurus Status"
+    },
+    {
+      "index": 109,
+      "label": "load_tips_4060",
+      "flags": 0,
+      "text": "Jurus kategori {VAR:FF00:0006}status{VAR:FF00:0000} punya beragam efek,\nseperti menaikkan stat milikmu sementara waktu\natau memberi efek merugikan pada lawan."
+    },
+    {
+      "index": 110,
+      "label": "load_tips_title_4070",
+      "flags": 0,
+      "text": "Menumpuk Jurus Status"
+    },
+    {
+      "index": 111,
+      "label": "load_tips_4070",
+      "flags": 4,
+      "text": "Memakai beberapa jurus peningkat stat yang sama\ntidak akan melipatgandakan efeknya, tapi akan\nmembuat peningkatan stat itu {VAR:FF00:0006}bertahan lebih lama{VAR:FF00:0000}."
+    },
+    {
+      "index": 112,
+      "label": "load_tips_title_4080",
+      "flags": 0,
+      "text": "Kondisi Bingung"
+    },
+    {
+      "index": 113,
+      "label": "load_tips_4080",
+      "flags": 0,
+      "text": "Pokémon yang {VAR:FF00:0006}bingung{VAR:FF00:0000} akan bertingkah aneh.\nNamun, mereka akan pulih otomatis setelah\nbeberapa saat."
+    },
+    {
+      "index": 114,
+      "label": "load_tips_title_4090",
+      "flags": 0,
+      "text": "Status Mengantuk"
+    },
+    {
+      "index": 115,
+      "label": "load_tips_4090",
+      "flags": 4,
+      "text": "Jika Pokémon {VAR:FF00:0006}mengantuk{VAR:FF00:0000}, waktu cooldown jurusnya\nakan menjadi lebih lama. Kondisi ini bisa\ndisembuhkan dengan Awakening."
+    },
+    {
+      "index": 116,
+      "label": "load_tips_title_4100",
+      "flags": 0,
+      "text": "Status Lumpuh"
+    },
+    {
+      "index": 117,
+      "label": "load_tips_4100",
+      "flags": 4,
+      "text": "Jika Pokémon {VAR:FF00:0006}lumpuh{VAR:FF00:0000}, kecepatan geraknya\nakan melambat. Kondisi ini bisa disembuhkan\ndengan memakai Paralyze Heal."
+    },
+    {
+      "index": 118,
+      "label": "load_tips_title_4110",
+      "flags": 0,
+      "text": "Status Keracunan"
+    },
+    {
+      "index": 119,
+      "label": "load_tips_4110",
+      "flags": 4,
+      "text": "Pokémon yang {VAR:FF00:0006}keracunan{VAR:FF00:0000} akan kehilangan HP perlahan.\nJika {VAR:FF00:0006}keracunan{VAR:FF00:0000} {VAR:FF00:0006}parah{VAR:FF00:0000}, HP yang berkurang makin besar.\nGunakan Antidote untuk menyembuhkan racun."
+    },
+    {
+      "index": 120,
+      "label": "load_tips_title_4120",
+      "flags": 0,
+      "text": "Status Terbakar"
+    },
+    {
+      "index": 121,
+      "label": "load_tips_4120",
+      "flags": 4,
+      "text": "Pokémon yang {VAR:FF00:0006}terbakar{VAR:FF00:0000} akan terus kehilangan HP,\ndan kekuatan jurus fisiknya melemah. Luka bakar\nbisa diobati dengan memakai Burn Heal."
+    },
+    {
+      "index": 122,
+      "label": "load_tips_title_4130",
+      "flags": 0,
+      "text": "Status Membeku"
+    },
+    {
+      "index": 123,
+      "label": "load_tips_4130",
+      "flags": 4,
+      "text": "Pokémon yang {VAR:FF00:0006}membeku{VAR:FF00:0000} tidak akan bisa bergerak\nselama beberapa waktu. Gunakan Ice Heal untuk\nmencairkannya."
+    },
+    {
+      "index": 124,
+      "label": "load_tips_title_4140",
+      "flags": 0,
+      "text": "Dasar-Dasar Plus Move"
+    },
+    {
+      "index": 125,
+      "label": "load_tips_4140",
+      "flags": 0,
+      "text": "Tekan {VAR:FF00:0008}{ICON:Plus}{VAR:FF00:0000} sebelum memilih jurus untuk memakainya\nsebagai {VAR:FF00:0006}Plus Move{VAR:FF00:0000}. Plus Move memakai sedikit Mega Power\ntapi punya daya serang dan area efek lebih besar."
+    },
+    {
+      "index": 126,
+      "label": "load_tips_title_4150",
+      "flags": 0,
+      "text": "Plus Move yang Sangat Efektif"
+    },
+    {
+      "index": 127,
+      "label": "load_tips_4150",
+      "flags": 4,
+      "text": "{VAR:FF00:0006}Plus Move{VAR:FF00:0000} yang sangat efektif menghasilkan damage\njauh lebih besar dibanding jurus biasa yang sangat efektif."
+    },
+    {
+      "index": 128,
+      "label": "load_tips_title_4160",
+      "flags": 0,
+      "text": "Plus Move Kategori Status"
+    },
+    {
+      "index": 129,
+      "label": "load_tips_4160",
+      "flags": 4,
+      "text": "Jika jurus status dipakai sebagai {VAR:FF00:0006}Plus Move{VAR:FF00:0000},\nefeknya meningkat sesuai jurus yang dipilih. Misalnya,\ndurasi efek beberapa jurus bisa bertahan lebih lama."
+    },
+    {
+      "index": 130,
+      "label": "load_tips_title_4170",
+      "flags": 0,
+      "text": "Plus Move Tidak Bisa Diblokir"
+    },
+    {
+      "index": 131,
+      "label": "load_tips_4170",
+      "flags": 0,
+      "text": "Jurus seperti {VAR:FF00:0006}Protect{VAR:FF00:0000} atau {VAR:FF00:0006}Detect{VAR:FF00:0000} bisa melindungi\nPokémon dari serangan lawan. Namun, jurus tersebut\ntidak bisa menahan Plus Move."
+    },
+    {
+      "index": 132,
+      "label": "load_tips_title_4180",
+      "flags": 0,
+      "text": "Plus Move Pokémon Mega Evolution"
+    },
+    {
+      "index": 133,
+      "label": "load_tips_4180",
+      "flags": 0,
+      "text": "Pokémon yang sedang Mega Evolve otomatis memakai\njurus sebagai Plus Move—bahkan {VAR:FF00:0006}yang belum dikuasai{VAR:FF00:0000}."
+    },
+    {
+      "index": 134,
+      "label": "load_tips_title_4190",
+      "flags": 0,
+      "text": "Kekuatan di Mega Ring-mu"
+    },
+    {
+      "index": 135,
+      "label": "load_tips_4190",
+      "flags": 0,
+      "text": "Mega Ring-mu mengisi {VAR:FF00:0006}Mega Power{VAR:FF00:0000} tiap kali kamu\nmenyuruh Pokémon memakai jurus. Makin dekat posisimu\ndengan Pokémon-mu, makin banyak Mega Power didapat."
+    },
+    {
+      "index": 136,
+      "label": "load_tips_title_4200",
+      "flags": 0,
+      "text": "Efektivitas Tipe Pokémon Rogue Mega"
+    },
+    {
+      "index": 137,
+      "label": "load_tips_4200",
+      "flags": 4,
+      "text": "Jurus Pokémon Rogue Mega Evolution sangatlah kuat.\nSerangan yang biasanya tak mempan pada tipe\nPokémon-mu pun akan {VAR:FF00:0006}tetap memberi damage{VAR:FF00:0000}."
+    },
+    {
+      "index": 138,
+      "label": "load_tips_title_4210",
+      "flags": 4,
+      "text": "Memakai Item Saat Bertarung"
+    },
+    {
+      "index": 139,
+      "label": "load_tips_4210",
+      "flags": 0,
+      "text": "Saat bertarung, tekan {VAR:FF00:0008}{ICON:Sp_1} {VAR:FF00:0000}untuk membuka menu\ndan memakai Potion atau item lain. Setelah memakai item,\n{VAR:FF00:0006}kamu harus menunggu sebentar untuk pakai lagi{VAR:FF00:0000}."
+    },
+    {
+      "index": 140,
+      "label": "load_tips_title_4220",
+      "flags": 4,
+      "text": "Catatan tentang Titik Perjalanan"
+    },
+    {
+      "index": 141,
+      "label": "load_tips_4220",
+      "flags": 0,
+      "text": "Kamu {VAR:FF00:0006}tak bisa memilih titik perjalanan{VAR:FF00:0000} di peta saat\nsedang bertarung melawan Pokémon liar. Pastikan kamu\nberada di lokasi aman sebelum menggunakannya."
+    },
+    {
+      "index": 142,
+      "label": "load_tips_title_5010",
+      "flags": 0,
+      "text": "Menyelinap"
+    },
+    {
+      "index": 143,
+      "label": "load_tips_5010",
+      "flags": 4,
+      "text": "Jika lawan {VAR:FF00:0006}menyadari keberadaanmu{VAR:FF00:0000} di Battle Zone,\nkamu akan langsung masuk ke pertarungan. Bergeraklah\npelan agar tidak ketahuan!"
+    },
+    {
+      "index": 144,
+      "label": "load_tips_title_5020",
+      "flags": 0,
+      "text": "Trainer Berperingkat Lebih Tinggi"
+    },
+    {
+      "index": 145,
+      "label": "load_tips_5020",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Trainer dengan peringkat lebih tinggi darimu{VAR:FF00:0000} di\nBattle Zone sering mencoba menyergapmu untuk bertarung."
+    },
+    {
+      "index": 146,
+      "label": "load_tips_title_5030",
+      "flags": 0,
+      "text": "Peringkat Lawanmu"
+    },
+    {
+      "index": 147,
+      "label": "load_tips_5030",
+      "flags": 4,
+      "text": "Di Battle Zone, {VAR:FF00:0006}makin tinggi peringkat lawanmu{VAR:FF00:0000},\nmakin banyak medali hadiah yang kamu dapat\nsetelah mengalahkan mereka."
+    },
+    {
+      "index": 148,
+      "label": "load_tips_title_5040",
+      "flags": 0,
+      "text": "Bonus Mengalahkan Trainer"
+    },
+    {
+      "index": 149,
+      "label": "load_tips_5040",
+      "flags": 0,
+      "text": "Saat medali hadiahmu dihitung di akhir malam,\nkamu akan mendapat bonus sesuai {VAR:FF00:0006}jumlah Trainer{VAR:FF00:0000}\nyang kamu kalahkan di Battle Zone malam itu."
+    },
+    {
+      "index": 150,
+      "label": "load_tips_title_5050",
+      "flags": 0,
+      "text": "Bonus Card"
+    },
+    {
+      "index": 151,
+      "label": "load_tips_5050",
+      "flags": 4,
+      "text": "Terkadang, ada kartu bonus {VAR:FF00:0006}spesial{VAR:FF00:0000} yang memberi\nhadiah besar dengan mudah. Cari kartu dengan angka\npoin yang bersinar."
+    },
+    {
+      "index": 152,
+      "label": "load_tips_title_5060",
+      "flags": 0,
+      "text": "Hadiah dari Trainer"
+    },
+    {
+      "index": 153,
+      "label": "load_tips_5060",
+      "flags": 0,
+      "text": "Beberapa lawan di Battle Zone akan memberimu\n{VAR:FF00:0006}hadiah{VAR:FF00:0000} atau menyembuhkan Pokémon-mu setelah\nkamu mengalahkan mereka."
+    },
+    {
+      "index": 154,
+      "label": "msg_924ed62ad20d5fec620b790d921af0bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:009A}"
+    },
+    {
+      "index": 155,
+      "label": "load_tips_title_6010",
+      "flags": 0,
+      "text": "Level Hyperspace"
+    },
+    {
+      "index": 156,
+      "label": "load_tips_6010",
+      "flags": 0,
+      "text": "Pokémon di Hyperspace Lumiose punya level\nsementara yang tinggi: level hyperspace. Jika\nditangkap, {VAR:FF00:0006}levelnya akan kembali normal{VAR:FF00:0000}."
+    },
+    {
+      "index": 157,
+      "label": "load_tips_title_6020",
+      "flags": 0,
+      "text": "Hyperspace Wild Zone"
+    },
+    {
+      "index": 158,
+      "label": "load_tips_6020",
+      "flags": 0,
+      "text": "Bagian Hyperspace Lumiose ini dihuni {VAR:FF00:0006}Pokémon{VAR:FF00:0000}\n{VAR:FF00:0006}liar{VAR:FF00:0000} yang jarang ada di Lumiose City, memberimu\npeluang bertemu beberapa Pokémon langka."
+    },
+    {
+      "index": 159,
+      "label": "load_tips_title_6030",
+      "flags": 0,
+      "text": "Hyperspace Battle Zone"
+    },
+    {
+      "index": 160,
+      "label": "load_tips_6030",
+      "flags": 0,
+      "text": "Bagian Hyperspace Lumiose ini menyerupai {VAR:FF00:0006}Battle{VAR:FF00:0000}\n{VAR:FF00:0006}Zone{VAR:FF00:0000}. Fenomena level hyperspace tampak ikut\nmenaikkan level Pokémon milik Trainer lawan."
+    },
+    {
+      "index": 161,
+      "label": "load_tips_title_6040",
+      "flags": 0,
+      "text": "Menangkap Pokémon di Hyperspace"
+    },
+    {
+      "index": 162,
+      "label": "load_tips_6040",
+      "flags": 4,
+      "text": "Jika memakai donat dengan peringkat bintang di\nbawah peringkat distorsi hyperspace tujuan,\nkamu akan {VAR:FF00:0006}lebih sulit menangkap Pokémon{VAR:FF00:0000}."
+    },
+    {
+      "index": 163,
+      "label": "load_tips_title_6050",
+      "flags": 0,
+      "text": "Konsumsi Energi Donat"
+    },
+    {
+      "index": 164,
+      "label": "load_tips_6050",
+      "flags": 0,
+      "text": "Makin tinggi peringkat ruang hyperspace, makin\ncepat Hoopa {VAR:FF00:0006}menguras Energi Donatnya{VAR:FF00:0000}. Selalu\nperhatikan sisa energi pada donat milikmu."
+    },
+    {
+      "index": 165,
+      "label": "load_tips_title_6060",
+      "flags": 0,
+      "text": "Kalah di Hyperspace Lumiose"
+    },
+    {
+      "index": 166,
+      "label": "load_tips_6060",
+      "flags": 4,
+      "text": "Jika kamu tumbang atau kalah di Hyperspace\nLumiose, kamu bakal {VAR:FF00:0006}diusir dari hyperspace{VAR:FF00:0000}.\nDonat yang dipakai tak kembali, jadi waspadalah!"
+    },
+    {
+      "index": 167,
+      "label": "load_tips_title_6070",
+      "flags": 0,
+      "text": "Poké Ball Melayang di Hyperspace"
+    },
+    {
+      "index": 168,
+      "label": "load_tips_6070",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Poké Ball raksasa {VAR:FF00:0000}melayang misterius di\nHyperspace Lumiose. Bidik pakai {VAR:FF00:0008}{ICON:ZL}{VAR:FF00:0000}, lalu serang\npakai move untuk item seperti Hyperspace Berry!"
+    },
+    {
+      "index": 169,
+      "label": "load_tips_title_6075",
+      "flags": 0,
+      "text": "Bonus Ball"
+    },
+    {
+      "index": 170,
+      "label": "load_tips_6075",
+      "flags": 0,
+      "text": "Muncul saat kamu menyelesaikan {VAR:FF00:0006}tiga tugas survei{VAR:FF00:0000}\ndi Hyperspace Wild Zone atau Hyperspace Battle\nZone. Isinya selalu berupa Hyperspace Berry."
+    },
+    {
+      "index": 171,
+      "label": "load_tips_title_6080",
+      "flags": 4,
+      "text": "EXP di Hyperspace"
+    },
+    {
+      "index": 172,
+      "label": "load_tips_6080",
+      "flags": 0,
+      "text": "Anehnya, timmu {VAR:FF00:0006}tidak akan mendapat EXP{VAR:FF00:0000} dari\nbertarung di Hyperspace Lumiose. Meski begitu,\nkamu sering bisa menemukan Exp. Candy di sana!"
+    },
+    {
+      "index": 173,
+      "label": "load_tips_title_6090",
+      "flags": 0,
+      "text": "Mencari Distorsi Hyperspace"
+    },
+    {
+      "index": 174,
+      "label": "load_tips_6090",
+      "flags": 0,
+      "text": "Saat membuka aplikasi peta, kamu bisa melihat\nlokasi distorsi hyperspace di Lumiose. Untuk ke\nsana, coba {VAR:FF00:0006}pasang pin{VAR:FF00:0000} dengan menekan {VAR:FF00:0008}{ICON:Decide}{VAR:FF00:0000}."
+    },
+    {
+      "index": 175,
+      "label": "load_tips_title_6100",
+      "flags": 0,
+      "text": "Special Scan"
+    },
+    {
+      "index": 176,
+      "label": "load_tips_6100",
+      "flags": 0,
+      "text": "Saat poin surveimu mencapai batas maksimal,\nPhilippe akan melakukan special scan untukmu,\nmengungkap {VAR:FF00:0006}distorsi spesial{VAR:FF00:0000} yang layak dicek!"
+    },
+    {
+      "index": 177,
+      "label": "load_tips_title_6110",
+      "flags": 0,
+      "text": "Peringkat Bahaya di Hyperspace"
+    },
+    {
+      "index": 178,
+      "label": "load_tips_6110",
+      "flags": 4,
+      "text": "Ruang hyperspace berperingkat tinggi memang lebih\nberbahaya, tapi lebih sering memberi {VAR:FF00:0006}Hyperspace{VAR:FF00:0000}\n{VAR:FF00:0006}Berry yang hebat{VAR:FF00:0000} serta poin survei tambahan."
+    },
+    {
+      "index": 179,
+      "label": "msg_15ec41e01f82fd2fe0edcf063207c428",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B3}"
+    },
+    {
+      "index": 180,
+      "label": "load_tips_title_7010",
+      "flags": 0,
+      "text": "Efek Level Boost"
+    },
+    {
+      "index": 181,
+      "label": "load_tips_7010",
+      "flags": 0,
+      "text": "Selama di Hyperspace Lumiose, level Pokémonmu\n{VAR:FF00:0006}bisa ditingkatkan{VAR:FF00:0000}, membuat stat mereka jauh lebih\ntinggi! Tapi efek ini cuma aktif di hyperspace."
+    },
+    {
+      "index": 182,
+      "label": "load_tips_title_7020",
+      "flags": 0,
+      "text": "Energi Donat"
+    },
+    {
+      "index": 183,
+      "label": "load_tips_7020",
+      "flags": 0,
+      "text": "Makin banyak energi di dalam donatmu, makin lama\nHoopa bisa memakai kekuatannya, memberimu waktu\nlebih untuk {VAR:FF00:0006}menyurvei Hyperspace Lumiose{VAR:FF00:0000}."
+    },
+    {
+      "index": 184,
+      "label": "load_tips_title_7030",
+      "flags": 0,
+      "text": "Skor Rasa"
+    },
+    {
+      "index": 185,
+      "label": "load_tips_7030",
+      "flags": 0,
+      "text": "Membuat donat dengan {VAR:FF00:0006}Skor Rasa{VAR:FF00:0000} tinggi memberi\nLevel Boost lebih besar dan Energi Donat ekstra.\nIni faktor kunci saat membuat donat!"
+    },
+    {
+      "index": 186,
+      "label": "load_tips_title_7040",
+      "flags": 0,
+      "text": "Donat Pedas"
+    },
+    {
+      "index": 187,
+      "label": "load_tips_7040",
+      "flags": 0,
+      "text": "Donat bercita rasa {VAR:FF00:0006}pedas{VAR:FF00:0000} lebih berpeluang\nmemberi Flavor Power yang memperkuat serangan\nPokémonmu selama di hyperspace."
+    },
+    {
+      "index": 188,
+      "label": "load_tips_title_7050",
+      "flags": 0,
+      "text": "Donat Segar"
+    },
+    {
+      "index": 189,
+      "label": "load_tips_7050",
+      "flags": 0,
+      "text": "Donat bercita rasa {VAR:FF00:0006}segar{VAR:FF00:0000} lebih berpeluang\nmemberi Flavor Power terkait penangkapan\nPokémon selama di hyperspace."
+    },
+    {
+      "index": 190,
+      "label": "load_tips_title_7060",
+      "flags": 0,
+      "text": "Donat Manis"
+    },
+    {
+      "index": 191,
+      "label": "load_tips_7060",
+      "flags": 0,
+      "text": "Donat bercita rasa {VAR:FF00:0006}manis{VAR:FF00:0000} lebih berpeluang\nmemberi Flavor Power untuk bertemu jenis\nPokémon tertentu selama di hyperspace."
+    },
+    {
+      "index": 192,
+      "label": "load_tips_title_7070",
+      "flags": 0,
+      "text": "Donat Pahit"
+    },
+    {
+      "index": 193,
+      "label": "load_tips_7070",
+      "flags": 0,
+      "text": "Donat bercita rasa {VAR:FF00:0006}pahit{VAR:FF00:0000} lebih berpeluang\nmemberi Flavor Power yang memperkuat pertahanan\nPokémonmu selama di hyperspace."
+    },
+    {
+      "index": 194,
+      "label": "load_tips_title_7080",
+      "flags": 0,
+      "text": "Donat Asam"
+    },
+    {
+      "index": 195,
+      "label": "load_tips_7080",
+      "flags": 0,
+      "text": "Donat bercita rasa {VAR:FF00:0006}asam{VAR:FF00:0000} lebih berpeluang\nmemberi Flavor Power terkait item yang bisa\nkamu peroleh selama di hyperspace."
+    },
+    {
+      "index": 196,
+      "label": "load_tips_title_7085",
+      "flags": 0,
+      "text": "Donat Pelangi"
+    },
+    {
+      "index": 197,
+      "label": "load_tips_7085",
+      "flags": 0,
+      "text": "Donat pelangi memadukan beragam rasa. Terkadang,\ndia memberi Flavor Power {VAR:FF00:0006}sedikit lebih kuat{VAR:FF00:0000}\ndibanding jenis donat lainnya."
+    },
+    {
+      "index": 198,
+      "label": "load_tips_title_7090",
+      "flags": 0,
+      "text": "Hyperspace Berry"
+    },
+    {
+      "index": 199,
+      "label": "load_tips_7090",
+      "flags": 0,
+      "text": "Berry penuh cita rasa dan nutrisi ini hanya ada\ndi Hyperspace Lumiose. Kamu bisa membuat\n{VAR:FF00:0006}donat luar biasa{VAR:FF00:0000} dengan bahan ini!"
+    },
+    {
+      "index": 200,
+      "label": "load_tips_title_7100",
+      "flags": 0,
+      "text": "Memberi Makan Gulpin"
+    },
+    {
+      "index": 201,
+      "label": "load_tips_7100",
+      "flags": 4,
+      "text": "Jika donatmu terlalu banyak, berikan saja ke\nGulpin di Hotel Z untuk dilahap. Hati-hati jangan\nmemberinya {VAR:FF00:0006}donat yang dibutuhkan untuk survei{VAR:FF00:0000}."
+    }
+  ]
+}

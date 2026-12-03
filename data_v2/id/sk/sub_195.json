@@ -1,0 +1,157 @@
+{
+  "category": "sk",
+  "stem": "sub_195",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_195.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_195_01_talk_01",
+      "flags": 0,
+      "text": "Kamu sudah dengar? Ada sedikit masalah di\nQuasartico soal Pokémon penjaga kami.{VAR:0114:01EA}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_195_01_select_01",
+      "flags": 0,
+      "text": "Ada apa?"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_195_01_select_02",
+      "flags": 0,
+      "text": "Dedenne itu?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_195_01_talk_02",
+      "flags": 0,
+      "text": "Yah, gara-gara kamu mengalahkan Dedenne\nkami, jadi muncul cukup banyak keributan...{VAR:0114:01EA}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_195_01_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Bukannya aku menyalahkanmu,\n{VAR:0100:0000}.{VAR:0114:01EA}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_195_01_talk_04",
+      "flags": 0,
+      "text": "Tapi ada beberapa orang di perusahaan\nyang malas menyelidiki siapa atau kenapa{VAR:BE00}\npenjaga kami sampai bisa dikalahkan.{VAR:BE01}\nMereka cuma mau bikin heboh soal fakta\nbahwa penjaga kami kalah begitu saja...{VAR:0114:01EA}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_195_01_talk_05",
+      "flags": 0,
+      "text": "Sempat ada perdebatan panjang soal cara\nmencegah masalah ini terulang lagi...{VAR:BE00}\ndan solusi yang dipilih adalah Morpeko.{VAR:0114:01EA}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_195_01_talk_06",
+      "flags": 4,
+      "text": "Aku mau minta tolong kamu melawan penjaga\nMorpeko kami dan menilai keandalannya.{VAR:0114:01EA}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_195_01_talk_07",
+      "flags": 0,
+      "text": "Kabari aku kalau kamu sudah siap, ya.{VAR:0114:01EA}"
+    },
+    {
+      "index": 9,
+      "label": "msg_b5584e9ef4145cc0a9e5d1d9daf40a3b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_195_10_talk_01",
+      "flags": 4,
+      "text": "Kamu bersedia melawan penjaga Morpeko kami?{VAR:0114:01EA}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_195_10_select_01",
+      "flags": 4,
+      "text": "Boleh, ayo!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_195_10_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_195_10_talk_02",
+      "flags": 4,
+      "text": "Baiklah. Aku tunggu sampai kamu siap.{VAR:0114:01EA}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_195_10_talk_03",
+      "flags": 0,
+      "text": "Terima kasih atas kerja samanya. Kita\npindah ke lapangan tarung terdekat, yuk?{VAR:0114:01EA}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_195_10_talk_04",
+      "flags": 4,
+      "text": "Kalau begitu, silakan.{VAR:0114:01EA}"
+    },
+    {
+      "index": 16,
+      "label": "msg_084d1dd29cb005fcd45763b3a20e5417",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_195_11_talk_01",
+      "flags": 0,
+      "text": "Peh!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_195_11_talk_02",
+      "flags": 0,
+      "text": "Morrr!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_195_11_talk_03",
+      "flags": 4,
+      "text": "Gawat!{VAR:0114:01EA}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_195_11_talk_04",
+      "flags": 0,
+      "text": "Para Morpeko itu kelaparan habis bertarung,\nlalu sisi gelap mereka langsung muncul!{VAR:0114:01EA}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_195_11_talk_05",
+      "flags": 0,
+      "text": "Ini nggak bisa dibiarkan! Penjaga Quasartico\nnggak boleh bertingkah seperti itu!{VAR:0114:01EA}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_195_11_talk_06",
+      "flags": 4,
+      "text": "Kurasa lebih baik kuusulkan tetap memakai\nDedenne yang imut, kuat, dan andal itu...{VAR:0114:01EA}"
+    },
+    {
+      "index": 23,
+      "label": "msg_be3c1467374f64f72b74333a57f8070c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_195_255_talk_01",
+      "flags": 4,
+      "text": "Aku akan mengusulkan agar penjaga Dedenne\nyang imut, kuat, dan andal tetap dipakai.{VAR:0114:01EA}"
+    }
+  ]
+}

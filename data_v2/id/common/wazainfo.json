@@ -1,0 +1,5539 @@
+{
+  "category": "common",
+  "stem": "wazainfo",
+  "rel_dat_path": "ik_message/dat/English/common/wazainfo.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "WAZAINFO_000",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 1,
+      "label": "msg_694bec3b186d93ad28fb9e80bc36a92e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "msg_e473b155cd00b6f2c4efd303c44e1464",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_09e83e026f6d71cd8e5b8aea616c0060",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "WAZAINFO_004",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan rentetan lima\npukulan secara bertubi-tubi."
+    },
+    {
+      "index": 5,
+      "label": "msg_c855665ac9ba80f06f8bdf48996b2c7a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "WAZAINFO_006",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melempar koin\nke target. Jika kena, kamu mendapat uang."
+    },
+    {
+      "index": 7,
+      "label": "WAZAINFO_007",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan pukulan berapi.\nSerangan ini bisa membuat target terbakar."
+    },
+    {
+      "index": 8,
+      "label": "WAZAINFO_008",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan pukulan sedingin es.\nSerangan ini bisa membuat target membeku."
+    },
+    {
+      "index": 9,
+      "label": "WAZAINFO_009",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan pukulan bermuatan\nlistrik. Ini juga bisa membuat target lumpuh."
+    },
+    {
+      "index": 10,
+      "label": "msg_69469d9d871acbf3c02b1c376cf56940",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_25156809b262ded0347764a7184d32eb",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_67c329106f89fcfa6ed73caffb90d7e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "WAZAINFO_013",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan banyak bilah angin.\nPeluang critical hit tinggi, namun butuh\nwaktu agak lama untuk dilancarkan."
+    },
+    {
+      "index": 14,
+      "label": "WAZAINFO_014",
+      "flags": 0,
+      "text": "Pengguna menari dengan penuh semangat untuk\nmeningkatkan stat Attack untuk sementara waktu."
+    },
+    {
+      "index": 15,
+      "label": "msg_a7cd45f78637d9f0684a5de9271daf8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "WAZAINFO_016",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengepakkan sayapnya\nuntuk mengirim embusan angin ke arah target."
+    },
+    {
+      "index": 17,
+      "label": "WAZAINFO_017",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan membentangkan sayapnya\nyang besar lalu menghantamkannya ke target."
+    },
+    {
+      "index": 18,
+      "label": "WAZAINFO_018",
+      "flags": 0,
+      "text": "Pengguna menciptakan angin kencang untuk\nmendorong mundur target hingga cukup jauh."
+    },
+    {
+      "index": 19,
+      "label": "WAZAINFO_019",
+      "flags": 0,
+      "text": "Pengguna menghilang ke langit tinggi sejenak,\nlalu menukik turun untuk menyerang target."
+    },
+    {
+      "index": 20,
+      "label": "msg_eb2b92ef74fd5947e19df7f03d384a87",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_d73a2b02fc28ba6984d8a544258eb092",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "WAZAINFO_022",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mencambuk target\nmenggunakan sulur ramping seperti cambuk."
+    },
+    {
+      "index": 23,
+      "label": "msg_1ddf57ffa253b67648e85c7e5a17dfd4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_cf51ff8574789841aff6179316aa8866",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_5aef47f0d90277104777e22fb33c4a12",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_60bbf4f5893f776ca9d9f30e88a931ef",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_f0bcec726821ecd1683c470c341c9659",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_11ebbcd53027f433b25fa056e96fd094",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "WAZAINFO_029",
+      "flags": 0,
+      "text": "Pengguna menunduk lalu menyeruduk target.\nSerangan ini juga bisa membuat target gentar."
+    },
+    {
+      "index": 30,
+      "label": "msg_4a2caa7657e66d01df0b90e85129d628",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_a17c3b46520e18058002b89ab02a966f",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_c5c460980e71ef12312e52a6af8e2d61",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "WAZAINFO_033",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang ke depan\ndan menabrak target memakai seluruh tubuhnya."
+    },
+    {
+      "index": 34,
+      "label": "WAZAINFO_034",
+      "flags": 0,
+      "text": "Pengguna menjatuhkan seluruh bobot tubuhnya ke\ntarget. Ini juga bisa membuat target lumpuh."
+    },
+    {
+      "index": 35,
+      "label": "msg_cc5ae2a8bc83416d3931d9670c877079",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "WAZAINFO_036",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menabrak target\nsekuat tenaga, tetapi juga menerima damage."
+    },
+    {
+      "index": 37,
+      "label": "msg_c15251c7220e3f1701742f77a3d9e817",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "WAZAINFO_038",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan terjangan nekat\nhabis-habisan, tetapi juga menerima damage."
+    },
+    {
+      "index": 39,
+      "label": "WAZAINFO_039",
+      "flags": 0,
+      "text": "Pengguna menggoyangkan ekornya dengan imut agar\ntarget lengah dan Defense turun sementara."
+    },
+    {
+      "index": 40,
+      "label": "WAZAINFO_040",
+      "flags": 0,
+      "text": "Pengguna menusuk target dengan sengat beracun.\nSerangan ini bisa membuat target keracunan."
+    },
+    {
+      "index": 41,
+      "label": "msg_9149a5ab446ca4d5c2bdd664cc2c1d43",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "WAZAINFO_042",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan lima duri\ntajam secara berturut-turut."
+    },
+    {
+      "index": 43,
+      "label": "WAZAINFO_043",
+      "flags": 0,
+      "text": "Pengguna menakuti target dengan tatapan tajam,\nmenurunkan stat Defense mereka untuk sementara."
+    },
+    {
+      "index": 44,
+      "label": "WAZAINFO_044",
+      "flags": 0,
+      "text": "Pengguna menggigit target dengan taring tajam.\nSerangan ini juga bisa membuat target gentar."
+    },
+    {
+      "index": 45,
+      "label": "WAZAINFO_045",
+      "flags": 0,
+      "text": "Pengguna menggeram imut agar target lengah,\nmenurunkan stat Attack mereka untuk sementara."
+    },
+    {
+      "index": 46,
+      "label": "WAZAINFO_046",
+      "flags": 0,
+      "text": "Pengguna mengaum dengan keras untuk mengejutkan\ntarget dan mendorongnya mundur cukup jauh."
+    },
+    {
+      "index": 47,
+      "label": "WAZAINFO_047",
+      "flags": 0,
+      "text": "Pengguna bernyanyi dengan suara indah\ndan menenangkan agar target mengantuk."
+    },
+    {
+      "index": 48,
+      "label": "WAZAINFO_048",
+      "flags": 0,
+      "text": "Pengguna menghasilkan gelombang suara aneh yang\nakan membuat target bingung."
+    },
+    {
+      "index": 49,
+      "label": "msg_0e046fa72777e489cadb1533f1fc2e02",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_2ad05f679f15576cb45966ebffefd74b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_850a1a4ae702348fb2b0d1ff1c438c43",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "WAZAINFO_052",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan api kecil.\nSerangan ini bisa membuat target terbakar."
+    },
+    {
+      "index": 53,
+      "label": "WAZAINFO_053",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan semburan api dahsyat.\nSerangan ini bisa membuat target terbakar."
+    },
+    {
+      "index": 54,
+      "label": "WAZAINFO_054",
+      "flags": 0,
+      "text": "Pengguna menyelimuti area dengan kabut putih.\nStat Pokémon di dalamnya tak bisa diturunkan."
+    },
+    {
+      "index": 55,
+      "label": "WAZAINFO_055",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan semprotan\nair yang kuat ke arah target."
+    },
+    {
+      "index": 56,
+      "label": "WAZAINFO_056",
+      "flags": 0,
+      "text": "Pengguna menembakkan air dalam jumlah besar\ndengan tekanan tinggi ke arah target."
+    },
+    {
+      "index": 57,
+      "label": "WAZAINFO_057",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang area luas\nmenggunakan gelombang air raksasa."
+    },
+    {
+      "index": 58,
+      "label": "WAZAINFO_058",
+      "flags": 0,
+      "text": "Pengguna menembakkan sinar energi sedingin es.\nSerangan ini juga bisa membuat target membeku."
+    },
+    {
+      "index": 59,
+      "label": "WAZAINFO_059",
+      "flags": 0,
+      "text": "Pengguna menerjang target dengan badai salju.\nSerangan ini juga bisa membuat target membeku."
+    },
+    {
+      "index": 60,
+      "label": "WAZAINFO_060",
+      "flags": 0,
+      "text": "Pengguna menembakkan sinar aneh ke arah target.\nSerangan ini juga bisa membuat target bingung."
+    },
+    {
+      "index": 61,
+      "label": "WAZAINFO_061",
+      "flags": 0,
+      "text": "Pengguna menembakkan semburan gelembung ke\ntarget. Ini juga bisa memperlambat gerakannya."
+    },
+    {
+      "index": 62,
+      "label": "msg_21f7e803cb8c87378084645ce9f92422",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "WAZAINFO_063",
+      "flags": 0,
+      "text": "Pengguna menembakkan sinar dahsyat ke target.\nHentakannya membuat pengguna tak bisa bergerak\nsejenak."
+    },
+    {
+      "index": 64,
+      "label": "WAZAINFO_064",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mematuk atau menusuk\ntarget memakai paruh atau tanduknya yang tajam."
+    },
+    {
+      "index": 65,
+      "label": "msg_ddc6de2e08b6f0a7d49358c49a3137bf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_09a30e165cc0fb4c59e4a626c926f1e5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0042}"
+    },
+    {
+      "index": 67,
+      "label": "msg_435f55430317bf65015f9a1f1886d931",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_5b5ea8e3d490de2999ef31bbe2927bf8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0044}"
+    },
+    {
+      "index": 69,
+      "label": "msg_f93d4369b0c03bccfee1867ac201a258",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_64a602b66c4ef9bd4d9bbe3a7ac680c9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0046}"
+    },
+    {
+      "index": 71,
+      "label": "WAZAINFO_071",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyerap nutrisi\ntarget. Sebagian dari damage yang diberikan\nakan memulihkan HP pengguna."
+    },
+    {
+      "index": 72,
+      "label": "msg_73d81258ed2f32d9b1a4e78d8b520ff2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0048}"
+    },
+    {
+      "index": 73,
+      "label": "WAZAINFO_073",
+      "flags": 0,
+      "text": "Pengguna menanam benih yang perlahan namun\nterus menyerap HP target untuk memulihkan HP."
+    },
+    {
+      "index": 74,
+      "label": "WAZAINFO_074",
+      "flags": 0,
+      "text": "Pengguna memicu tubuhnya tumbuh sekaligus untuk\nmeningkatkan Attack dan Sp. Atk sementara."
+    },
+    {
+      "index": 75,
+      "label": "WAZAINFO_075",
+      "flags": 0,
+      "text": "Pengguna melontarkan dedaunan untuk menebas\ntarget. Jurus ini punya peluang serangan kritis\nyang lebih tinggi."
+    },
+    {
+      "index": 76,
+      "label": "WAZAINFO_076",
+      "flags": 0,
+      "text": "Pengguna mengumpulkan cahaya dalam jumlah besar\nlalu menembakkannya ke target. Jurus ini butuh\nwaktu sebelum dilancarkan."
+    },
+    {
+      "index": 77,
+      "label": "WAZAINFO_077",
+      "flags": 0,
+      "text": "Pengguna menebarkan awan bubuk beracun yang\nmembuat target keracunan."
+    },
+    {
+      "index": 78,
+      "label": "WAZAINFO_078",
+      "flags": 0,
+      "text": "Pengguna menebarkan awan bubuk pelumpuh yang\nmembuat target lumpuh."
+    },
+    {
+      "index": 79,
+      "label": "WAZAINFO_079",
+      "flags": 0,
+      "text": "Pengguna menebarkan awan bubuk pembuat kantuk\nyang membuat target mengantuk."
+    },
+    {
+      "index": 80,
+      "label": "WAZAINFO_080",
+      "flags": 0,
+      "text": "Pengguna menebar kelopak bunga dalam tiga\ngelombang beruntun, lalu menjadi bingung."
+    },
+    {
+      "index": 81,
+      "label": "WAZAINFO_081",
+      "flags": 0,
+      "text": "Pengguna menyemburkan benang sutra yang melilit\ntarget, membuat gerakan mereka melambat untuk\nbeberapa saat."
+    },
+    {
+      "index": 82,
+      "label": "msg_1e843f5b8e8f2562282d45ebe97cdb2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "WAZAINFO_083",
+      "flags": 0,
+      "text": "Pengguna memanggil pusaran api ganas untuk\nmengurung target. Lawan di dalam pusaran akan terus\nmenerima damage."
+    },
+    {
+      "index": 84,
+      "label": "WAZAINFO_084",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan sengatan listrik.\nSerangan ini juga berpeluang membuat target lumpuh."
+    },
+    {
+      "index": 85,
+      "label": "WAZAINFO_085",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan ledakan listrik kuat.\nSerangan ini juga berpeluang membuat target lumpuh."
+    },
+    {
+      "index": 86,
+      "label": "WAZAINFO_086",
+      "flags": 0,
+      "text": "Pengguna melepaskan sengatan listrik lemah untuk\nmembuat target lumpuh."
+    },
+    {
+      "index": 87,
+      "label": "WAZAINFO_087",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menjatuhkan sambaran\npetir dahsyat. Ini juga berpeluang membuat target\nlumpuh."
+    },
+    {
+      "index": 88,
+      "label": "WAZAINFO_088",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengambil batu kecil lalu\nmelemparkannya ke arah target."
+    },
+    {
+      "index": 89,
+      "label": "WAZAINFO_089",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan memicu gempa bumi yang\nmenghantam area luas."
+    },
+    {
+      "index": 90,
+      "label": "WAZAINFO_090",
+      "flags": 0,
+      "text": "Pengguna membuka celah besar di tanah dan\nmenjatuhkan target ke dalamnya. Butuh\nwaktu sangat lama untuk melancarkannya."
+    },
+    {
+      "index": 91,
+      "label": "WAZAINFO_091",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menghilang ke bawah tanah\nsejenak, lalu muncul ke permukaan untuk menghantam\ntarget."
+    },
+    {
+      "index": 92,
+      "label": "WAZAINFO_092",
+      "flags": 0,
+      "text": "Pengguna membuat target keracunan parah. Damage\nracunnya makin bertambah seiring waktu."
+    },
+    {
+      "index": 93,
+      "label": "WAZAINFO_093",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengarahkan kekuatan\ntelekinesis lemah ke target. Ini juga berpeluang\nmembuat target bingung."
+    },
+    {
+      "index": 94,
+      "label": "WAZAINFO_094",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengarahkan kekuatan\ntelekinesis kuat ke target. Ini juga berpeluang\nmenurunkan Sp. Def target."
+    },
+    {
+      "index": 95,
+      "label": "WAZAINFO_095",
+      "flags": 0,
+      "text": "Pengguna memakai sugesti hipnosis untuk membuat\ntarget mengantuk."
+    },
+    {
+      "index": 96,
+      "label": "msg_3e0d02fb4d926086545ae93babc83d72",
+      "flags": 0,
+      "text": "{VAR:BDFF:0060}"
+    },
+    {
+      "index": 97,
+      "label": "WAZAINFO_097",
+      "flags": 0,
+      "text": "Pengguna merilekskan otot agar tubuh terasa lebih\nringan, meningkatkan kecepatan geraknya untuk\nbeberapa saat."
+    },
+    {
+      "index": 98,
+      "label": "WAZAINFO_098",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang ke arah target\ndengan kecepatan yang menyilaukan."
+    },
+    {
+      "index": 99,
+      "label": "msg_0d1213e10eb8b8fbcfdfefe509418403",
+      "flags": 0,
+      "text": "{VAR:BDFF:0063}"
+    },
+    {
+      "index": 100,
+      "label": "WAZAINFO_100",
+      "flags": 0,
+      "text": "Pengguna berteleportasi kembali ke Trainer-nya."
+    },
+    {
+      "index": 101,
+      "label": "msg_426c213e009c3f4f9c1c7a092b383e41",
+      "flags": 0,
+      "text": "{VAR:BDFF:0065}"
+    },
+    {
+      "index": 102,
+      "label": "WAZAINFO_102",
+      "flags": 0,
+      "text": "Pengguna meniru Move terakhir yang dipakai\ntarget dan melancarkannya kembali ke target."
+    },
+    {
+      "index": 103,
+      "label": "WAZAINFO_103",
+      "flags": 0,
+      "text": "Pengguna mengeluarkan pekikan mengerikan yang bikin\ntarget refleks menutup telinga. Ini menurunkan\nDefense mereka untuk sementara."
+    },
+    {
+      "index": 104,
+      "label": "WAZAINFO_104",
+      "flags": 0,
+      "text": "Pengguna bergerak sangat cepat hingga menciptakan\nbayangan ilusi dirinya, membuatnya bisa menghindari\nserangan yang datang."
+    },
+    {
+      "index": 105,
+      "label": "WAZAINFO_105",
+      "flags": 0,
+      "text": "Pengguna memulihkan HP-nya sendiri melalui\nregenerasi sel."
+    },
+    {
+      "index": 106,
+      "label": "WAZAINFO_106",
+      "flags": 0,
+      "text": "Pengguna meningkatkan Defense untuk beberapa saat\ndengan menegangkan otot agar tubuhnya mengeras."
+    },
+    {
+      "index": 107,
+      "label": "msg_59c9418724aca7272ffdcbef29eaf48e",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "WAZAINFO_108",
+      "flags": 0,
+      "text": "Pengguna menyelimuti area dengan awan asap atau\ntinta. Yang berada di dalam awan tidak akan terdeteksi\noleh Pokémon liar."
+    },
+    {
+      "index": 109,
+      "label": "WAZAINFO_109",
+      "flags": 0,
+      "text": "Pengguna menyorotkan sinar misterius ke target,\nmembuat mereka bingung."
+    },
+    {
+      "index": 110,
+      "label": "msg_f5f73ceec49b833e159cb1a6948405b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "msg_a5d9e6a1577acb0fbeed87976712f548",
+      "flags": 0,
+      "text": "{VAR:BDFF:006F}"
+    },
+    {
+      "index": 112,
+      "label": "msg_ec2614b04ab9f7db52ae252de9bdbc68",
+      "flags": 0,
+      "text": "{VAR:BDFF:0070}"
+    },
+    {
+      "index": 113,
+      "label": "WAZAINFO_113",
+      "flags": 0,
+      "text": "Pengguna membentuk dinding cahaya ajaib yang\nmengurangi damage dari move spesial sementara.\nEfek ini tetap berlanjut walau pengguna ditarik."
+    },
+    {
+      "index": 114,
+      "label": "WAZAINFO_114",
+      "flags": 0,
+      "text": "Pengguna menyelimuti area dengan kabut gelap. Pokémon\nyang terkena kabut akan dikembalikan perubahan\nstatnya seperti semula."
+    },
+    {
+      "index": 115,
+      "label": "WAZAINFO_115",
+      "flags": 0,
+      "text": "Pengguna membentuk dinding cahaya ajaib yang\nmengurangi damage dari move fisik sementara.\nEfek ini tetap berlanjut walau pengguna ditarik."
+    },
+    {
+      "index": 116,
+      "label": "WAZAINFO_116",
+      "flags": 0,
+      "text": "Pengguna menarik napas dalam dan fokus, menaikkan\npeluang serangannya menghasilkan serangan kritis\nuntuk sementara."
+    },
+    {
+      "index": 117,
+      "label": "msg_ff47838dc88658aa1adc533c9cca5317",
+      "flags": 0,
+      "text": "{VAR:BDFF:0075}"
+    },
+    {
+      "index": 118,
+      "label": "WAZAINFO_118",
+      "flags": 0,
+      "text": "Pengguna menggoyangkan jari dan merangsang otaknya\nuntuk mengeluarkan satu move acak dari sekian banyak\nmove yang ada."
+    },
+    {
+      "index": 119,
+      "label": "msg_c5f7af9a62a9a2ec5cc1730b561d26cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0077}"
+    },
+    {
+      "index": 120,
+      "label": "WAZAINFO_120",
+      "flags": 0,
+      "text": "Pengguna melepaskan daya ledak besar yang memberi\ndamage ke area luas. Pengguna akan pingsan setelah\nmemakai move ini."
+    },
+    {
+      "index": 121,
+      "label": "msg_1ff13b7af534db98573b4cd6e66ca794",
+      "flags": 0,
+      "text": "{VAR:BDFF:0079}"
+    },
+    {
+      "index": 122,
+      "label": "WAZAINFO_122",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menjilat target memakai\nlidah panjang. Ini juga berpeluang membuat target\nlumpuh."
+    },
+    {
+      "index": 123,
+      "label": "msg_875f1726c4ca23bfa2af5f3135dcb59e",
+      "flags": 0,
+      "text": "{VAR:BDFF:007B}"
+    },
+    {
+      "index": 124,
+      "label": "msg_83a006dbd6921356a343bc7e566ec7e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "msg_365c80151a60c7efc46b65081637b621",
+      "flags": 0,
+      "text": "{VAR:BDFF:007D}"
+    },
+    {
+      "index": 126,
+      "label": "WAZAINFO_126",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan semburan api hebat yang\nmelahap segalanya. Ini juga berpeluang membuat target\nterbakar."
+    },
+    {
+      "index": 127,
+      "label": "WAZAINFO_127",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang target penuh\nmomentum. Serangan ini juga berpeluang membuat\ntarget gentar."
+    },
+    {
+      "index": 128,
+      "label": "msg_9f3b5d4d838be9dd426a5dc265c7cc26",
+      "flags": 0,
+      "text": "{VAR:BDFF:0080}"
+    },
+    {
+      "index": 129,
+      "label": "WAZAINFO_129",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan sinar\nberbentuk bintang ke arah target."
+    },
+    {
+      "index": 130,
+      "label": "WAZAINFO_130",
+      "flags": 0,
+      "text": "Pengguna menaikkan Defense sebentar sambil\nmenundukkan kepala, lalu menyeruduk target.\nButuh waktu agak lama untuk dilancarkan."
+    },
+    {
+      "index": 131,
+      "label": "msg_c0968da4321f4c273eb802b160141a8f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0083}"
+    },
+    {
+      "index": 132,
+      "label": "msg_15af9f1d176b17cf1cb73d09b36ca8a4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0084}"
+    },
+    {
+      "index": 133,
+      "label": "WAZAINFO_133",
+      "flags": 0,
+      "text": "Pengguna menaikkan Sp. Def untuk sementara dengan\nmengosongkan pikiran sejenak dan melupakan semua\nbeban."
+    },
+    {
+      "index": 134,
+      "label": "msg_714569d29bd1b5524b604c7d719f67c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0086}"
+    },
+    {
+      "index": 135,
+      "label": "msg_79e5ce1fb59859073bf77e3be970088e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0087}"
+    },
+    {
+      "index": 136,
+      "label": "msg_7d29d326f0c8ec74bf199bd2ffa37d88",
+      "flags": 0,
+      "text": "{VAR:BDFF:0088}"
+    },
+    {
+      "index": 137,
+      "label": "WAZAINFO_137",
+      "flags": 0,
+      "text": "Pengguna mengintimidasi target dengan tatapan\nmenyeramkan yang membuat mereka lumpuh."
+    },
+    {
+      "index": 138,
+      "label": "WAZAINFO_138",
+      "flags": 0,
+      "text": "Pengguna memakan mimpi target yang mengantuk.\nSebagian kerusakan yang diberikan akan\nmemulihkan HP pengguna."
+    },
+    {
+      "index": 139,
+      "label": "msg_e78dddb17e13942de6e545f1fc56bded",
+      "flags": 0,
+      "text": "{VAR:BDFF:008B}"
+    },
+    {
+      "index": 140,
+      "label": "msg_f4ebb6aa984a7e5b44e7711bbd78148e",
+      "flags": 0,
+      "text": "{VAR:BDFF:008C}"
+    },
+    {
+      "index": 141,
+      "label": "WAZAINFO_141",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengisap darah target.\nHP pengguna akan pulih sebesar sebagian dari damage\nyang diberikan."
+    },
+    {
+      "index": 142,
+      "label": "msg_3db793a5e4232d2ecca6a35ba77ab9ca",
+      "flags": 0,
+      "text": "{VAR:BDFF:008E}"
+    },
+    {
+      "index": 143,
+      "label": "WAZAINFO_143",
+      "flags": 0,
+      "text": "Pengguna menukik kuat. Peluang critical hit\ntinggi dan bisa membuat target tersentak,\nnamun butuh waktu agak lama."
+    },
+    {
+      "index": 144,
+      "label": "msg_f74c4f048c8283ecaa821edcb00fbd5a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0090}"
+    },
+    {
+      "index": 145,
+      "label": "msg_c07ad35e6498d49284bdb6277d7d58a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0091}"
+    },
+    {
+      "index": 146,
+      "label": "msg_9d1e98c818adba1ecb54685dff9ae118",
+      "flags": 0,
+      "text": "{VAR:BDFF:0092}"
+    },
+    {
+      "index": 147,
+      "label": "WAZAINFO_147",
+      "flags": 0,
+      "text": "Pengguna menebar semburan spora penidur\ndi sekitarnya agar target mengantuk."
+    },
+    {
+      "index": 148,
+      "label": "msg_a3dcbbba7e6d1753818ff531f11e4f30",
+      "flags": 0,
+      "text": "{VAR:BDFF:0094}"
+    },
+    {
+      "index": 149,
+      "label": "msg_db06987af4eaaaf8ef1060769c0758b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0095}"
+    },
+    {
+      "index": 150,
+      "label": "WAZAINFO_150",
+      "flags": 0,
+      "text": "Pengguna hanya menggelepar alih-alih menyerang.\nMove ini tidak punya efek sama sekali..."
+    },
+    {
+      "index": 151,
+      "label": "WAZAINFO_151",
+      "flags": 0,
+      "text": "Pengguna menaikkan Defense untuk sementara dengan\nmengubah struktur selnya agar mencair."
+    },
+    {
+      "index": 152,
+      "label": "msg_3ec244b9a0a8078183ee93667a007606",
+      "flags": 0,
+      "text": "{VAR:BDFF:0098}"
+    },
+    {
+      "index": 153,
+      "label": "WAZAINFO_153",
+      "flags": 0,
+      "text": "Pengguna melepaskan daya ledak luar biasa yang\nmemberi damage ke area luas. Pengguna akan pingsan\nsetelah memakai move ini."
+    },
+    {
+      "index": 154,
+      "label": "msg_ee1c5e77bfd11d1a9895f5cc2e78c63f",
+      "flags": 0,
+      "text": "{VAR:BDFF:009A}"
+    },
+    {
+      "index": 155,
+      "label": "WAZAINFO_155",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melempar tulang\nyang dipegangnya dua kali berturut-turut."
+    },
+    {
+      "index": 156,
+      "label": "msg_e020584650ca6feda35bb8ff14ca4326",
+      "flags": 0,
+      "text": "{VAR:BDFF:009C}"
+    },
+    {
+      "index": 157,
+      "label": "WAZAINFO_157",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melemparkan batu besar.\nSerangan ini juga berpeluang membuat target gentar."
+    },
+    {
+      "index": 158,
+      "label": "msg_abc0e90cccd2a7dc015f74783f93c840",
+      "flags": 0,
+      "text": "{VAR:BDFF:009E}"
+    },
+    {
+      "index": 159,
+      "label": "msg_696217dde41ec472df1ead79c3d4f1c4",
+      "flags": 0,
+      "text": "{VAR:BDFF:009F}"
+    },
+    {
+      "index": 160,
+      "label": "WAZAINFO_160",
+      "flags": 0,
+      "text": "Pengguna mengubah tipenya agar sama dengan\ntipe Move teratas dalam daftar Move-nya."
+    },
+    {
+      "index": 161,
+      "label": "WAZAINFO_161",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan tiga sinar.\nBisa membuat target terbakar, beku,\natau lumpuh."
+    },
+    {
+      "index": 162,
+      "label": "WAZAINFO_162",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menggigit target memakai\ngigi seri atau taring depan yang tajam. Damage move\nini bergantung pada HP target."
+    },
+    {
+      "index": 163,
+      "label": "WAZAINFO_163",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menebas memakai cakar,\nsabit, atau sejenisnya. Move ini punya peluang tinggi\nmenghasilkan serangan kritis."
+    },
+    {
+      "index": 164,
+      "label": "WAZAINFO_164",
+      "flags": 0,
+      "text": "Pengguna mengorbankan sedikit HP untuk menciptakan\nboneka pengganti bagi dirinya sendiri."
+    },
+    {
+      "index": 165,
+      "label": "msg_01663ba6a842d3313e936f9dec404c4f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A5}"
+    },
+    {
+      "index": 166,
+      "label": "msg_b03f7c3f93552a236561a03864bf69f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A6}"
+    },
+    {
+      "index": 167,
+      "label": "msg_3aff6b7756106f3228171b5e167e0d96",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A7}"
+    },
+    {
+      "index": 168,
+      "label": "msg_be0d1cb90e75fff8536d2d8687ece2cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A8}"
+    },
+    {
+      "index": 169,
+      "label": "msg_dd3cd7173e77a7d08c9e5867212a06c3",
+      "flags": 0,
+      "text": "{VAR:BDFF:00A9}"
+    },
+    {
+      "index": 170,
+      "label": "msg_ccbdc93f91e65a286bf9a2890927f64c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AA}"
+    },
+    {
+      "index": 171,
+      "label": "msg_a0a4999da6b5e9e443d619ee9110d718",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AB}"
+    },
+    {
+      "index": 172,
+      "label": "WAZAINFO_172",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang maju sambil\ndiselimuti api. Ini juga berpeluang membuat target\nterbakar."
+    },
+    {
+      "index": 173,
+      "label": "msg_abbc8a39a273b5cd4e33b72b763fd812",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AD}"
+    },
+    {
+      "index": 174,
+      "label": "WAZAINFO_174",
+      "flags": 0,
+      "text": "Pengguna menaikkan Attack dan Defense dengan\nimbalan kecepatan gerak menurun sejenak. Efeknya\nberbeda jika dipakai oleh tipe Ghost."
+    },
+    {
+      "index": 175,
+      "label": "msg_3815dd5aff70ff0ff724105990de584c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00AF}"
+    },
+    {
+      "index": 176,
+      "label": "WAZAINFO_176",
+      "flags": 0,
+      "text": "Pengguna mengubah tipenya menjadi tahan\nterhadap tipe Move terakhir dari target."
+    },
+    {
+      "index": 177,
+      "label": "msg_defa366e4a7b328b0b14d62e91a084ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B1}"
+    },
+    {
+      "index": 178,
+      "label": "msg_a1417b6bd112a41d9eb5159281a58baa",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B2}"
+    },
+    {
+      "index": 179,
+      "label": "msg_9e9a97836b854b36d0b19932d35657a8",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B3}"
+    },
+    {
+      "index": 180,
+      "label": "msg_73f941a3533a8459db6f67ca12b59645",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B4}"
+    },
+    {
+      "index": 181,
+      "label": "msg_5ba76735383cccca6117109bbfa6e079",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B5}"
+    },
+    {
+      "index": 182,
+      "label": "WAZAINFO_182",
+      "flags": 0,
+      "text": "Pengguna mengambil kuda-kuda bertahan yang\nmencegah serangan masuk mengenai dirinya."
+    },
+    {
+      "index": 183,
+      "label": "WAZAINFO_183",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melayangkan pukulan\ndengan kecepatan yang menyilaukan."
+    },
+    {
+      "index": 184,
+      "label": "msg_2592e03f8255b0a9bcd5c976a8026e11",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B8}"
+    },
+    {
+      "index": 185,
+      "label": "msg_6ae1d26b93570c77fd5a9c82e27fa1bd",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B9}"
+    },
+    {
+      "index": 186,
+      "label": "msg_8bb24ed9e967ee7b928197aefaace178",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BA}"
+    },
+    {
+      "index": 187,
+      "label": "msg_60b69e070142ad182613785ecd912fee",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BB}"
+    },
+    {
+      "index": 188,
+      "label": "WAZAINFO_188",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melemparkan lumpur kotor\nke target. Ini juga berpeluang membuat target\nkeracunan."
+    },
+    {
+      "index": 189,
+      "label": "msg_0812ea376a730b82bdcb8549a6d421b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BD}"
+    },
+    {
+      "index": 190,
+      "label": "msg_2e37fbe39bf58cdf9ef257c5bc6d5a38",
+      "flags": 0,
+      "text": "{VAR:BDFF:00BE}"
+    },
+    {
+      "index": 191,
+      "label": "WAZAINFO_191",
+      "flags": 0,
+      "text": "Pengguna memasang jebakan duri tajam di depannya.\nDuri ini melukai Pokémon lawan yang rentan saat\nmenyentuhnya."
+    },
+    {
+      "index": 192,
+      "label": "WAZAINFO_192",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan ledakan\nlistrik layaknya meriam. Ini juga pasti membuat\ntarget lumpuh."
+    },
+    {
+      "index": 193,
+      "label": "msg_4cd2679a7463eb57b1126eac5ea62a1c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C1}"
+    },
+    {
+      "index": 194,
+      "label": "msg_6c5cca401a0ca545efd4d041b70a338f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C2}"
+    },
+    {
+      "index": 195,
+      "label": "WAZAINFO_195",
+      "flags": 4,
+      "text": "Pokémon mana pun yang mendengar lagu ini akan\npingsan setelah beberapa saat, kecuali mereka\nkeluar dari pertarungan."
+    },
+    {
+      "index": 196,
+      "label": "WAZAINFO_196",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan hembusan udara dingin.\nIni juga membuat gerakan target melambat untuk\nbeberapa saat."
+    },
+    {
+      "index": 197,
+      "label": "WAZAINFO_197",
+      "flags": 0,
+      "text": "Pengguna mengambil kuda-kuda bertahan yang\nmencegah serangan masuk mengenai dirinya."
+    },
+    {
+      "index": 198,
+      "label": "msg_ba2a6d859b6966f65730b873c6ba46f2",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C6}"
+    },
+    {
+      "index": 199,
+      "label": "msg_c74730113cf11149b4267fa6d5be79c6",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C7}"
+    },
+    {
+      "index": 200,
+      "label": "WAZAINFO_200",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengamuk penuh amarah,\nlalu menjadi bingung."
+    },
+    {
+      "index": 201,
+      "label": "msg_9c296527a7b0d504d43a9410f1842326",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C9}"
+    },
+    {
+      "index": 202,
+      "label": "WAZAINFO_202",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyerap nutrisi\ntarget. Sebagian dari damage yang diberikan\nakan memulihkan HP pengguna."
+    },
+    {
+      "index": 203,
+      "label": "WAZAINFO_203",
+      "flags": 0,
+      "text": "Pengguna bersiap menahan serangan apa pun. Dalam\nposisi ini, pengguna pasti mampu bertahan dengan\nminimal 1 HP saat terkena serangan."
+    },
+    {
+      "index": 204,
+      "label": "WAZAINFO_204",
+      "flags": 0,
+      "text": "Pengguna menatap target dengan memikat agar mereka\nlengah, sehingga menurunkan Attack mereka untuk\nsementara."
+    },
+    {
+      "index": 205,
+      "label": "WAZAINFO_205",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan berguling menghantam\ntarget bagaikan batu besar."
+    },
+    {
+      "index": 206,
+      "label": "WAZAINFO_206",
+      "flags": 0,
+      "text": "Pengguna menahan serangannya agar target\npasti tersisa minimal 1 HP."
+    },
+    {
+      "index": 207,
+      "label": "WAZAINFO_207",
+      "flags": 0,
+      "text": "Pengguna membuat target marah hingga\nbingung, namun menaikkan Attack-nya\nuntuk sementara waktu."
+    },
+    {
+      "index": 208,
+      "label": "msg_aba65fb62ab7bf82ab6aa6b94bafa9cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D0}"
+    },
+    {
+      "index": 209,
+      "label": "WAZAINFO_209",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang target sambil\ndiselimuti listrik. Ini juga berpeluang membuat\ntarget lumpuh."
+    },
+    {
+      "index": 210,
+      "label": "msg_1a4bae56fcf68f8fdd09ee1c28c59422",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D2}"
+    },
+    {
+      "index": 211,
+      "label": "WAZAINFO_211",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menghantam target pakai\nsayap keras. Ini juga berpeluang menaikkan Defense\npengguna."
+    },
+    {
+      "index": 212,
+      "label": "msg_1188acd465b36237dc7901de1b2c7331",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D4}"
+    },
+    {
+      "index": 213,
+      "label": "msg_d9902454286e36763d50f9bb34cde2b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D5}"
+    },
+    {
+      "index": 214,
+      "label": "msg_269746954265ef20943f75fc28e61099",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D6}"
+    },
+    {
+      "index": 215,
+      "label": "msg_534f8b85f91dc86e3e63c0f615679544",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D7}"
+    },
+    {
+      "index": 216,
+      "label": "msg_8d5e1dd4dadc9ea46968bb22a854e61f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D8}"
+    },
+    {
+      "index": 217,
+      "label": "msg_97658c03e49291b047b1ac6c1ffd5ca2",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D9}"
+    },
+    {
+      "index": 218,
+      "label": "msg_d99091ff0ecf71b58f9a24600cd0e76c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DA}"
+    },
+    {
+      "index": 219,
+      "label": "WAZAINFO_219",
+      "flags": 0,
+      "text": "Pengguna menciptakan medan unik yang mencegah\nkondisi status sementara. Efek ini tetap berlanjut\nwalau pengguna ditarik."
+    },
+    {
+      "index": 220,
+      "label": "msg_d92c5da3289d519f0fd6b743b9d8fe46",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DC}"
+    },
+    {
+      "index": 221,
+      "label": "msg_3fc1cb12f3e55230f785e082c14ccc51",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DD}"
+    },
+    {
+      "index": 222,
+      "label": "msg_e7ebb418a776d8f973ee1c709d2c074f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00DE}"
+    },
+    {
+      "index": 223,
+      "label": "WAZAINFO_223",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan meninju target memakai\nkekuatan penuh terpusat. Ini juga pasti membuat\ntarget bingung."
+    },
+    {
+      "index": 224,
+      "label": "WAZAINFO_224",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan tanduk kokoh yang gagah,\nmenyeruduk target dengan kekuatan penuh."
+    },
+    {
+      "index": 225,
+      "label": "WAZAINFO_225",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengembuskan napas\ndahsyat. Ini juga berpeluang membuat target\nlumpuh."
+    },
+    {
+      "index": 226,
+      "label": "msg_9204410ece5eece07eab94ceb224f16d",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E2}"
+    },
+    {
+      "index": 227,
+      "label": "msg_f5969de52be582448c76902c3b563e21",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E3}"
+    },
+    {
+      "index": 228,
+      "label": "msg_ba7c8a0709bb16f531ac7b82e8301447",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E4}"
+    },
+    {
+      "index": 229,
+      "label": "msg_0af38228353318603fcaec850b922bb9",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E5}"
+    },
+    {
+      "index": 230,
+      "label": "msg_b1bdbf98185d08375b92a25bf5481e7f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E6}"
+    },
+    {
+      "index": 231,
+      "label": "WAZAINFO_231",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menghentakkan ekor\nkerasnya ke target. Ini juga berpeluang menurunkan\nDefense target."
+    },
+    {
+      "index": 232,
+      "label": "WAZAINFO_232",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mencakar target memakai\ncakar baja. Ini juga berpeluang menaikkan Attack\npengguna."
+    },
+    {
+      "index": 233,
+      "label": "msg_20c2a7aee2fd039576838ae7cbb964a8",
+      "flags": 0,
+      "text": "{VAR:BDFF:00E9}"
+    },
+    {
+      "index": 234,
+      "label": "WAZAINFO_234",
+      "flags": 0,
+      "text": "Pengguna memulihkan sejumlah HP dengan bermandikan\nsinar matahari yang nyaman."
+    },
+    {
+      "index": 235,
+      "label": "WAZAINFO_235",
+      "flags": 0,
+      "text": "Pengguna memulihkan sejumlah HP dengan menghasilkan\nenergi lewat fotosintesis."
+    },
+    {
+      "index": 236,
+      "label": "WAZAINFO_236",
+      "flags": 0,
+      "text": "Pengguna memulihkan sejumlah HP dengan bermandikan\ncahaya bulan yang menenangkan."
+    },
+    {
+      "index": 237,
+      "label": "msg_1948f0b88862b90cc8aa4dd36385c2ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:00ED}"
+    },
+    {
+      "index": 238,
+      "label": "msg_2adaa23ff2eef019a4915efb165fa034",
+      "flags": 0,
+      "text": "{VAR:BDFF:00EE}"
+    },
+    {
+      "index": 239,
+      "label": "WAZAINFO_239",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan memicu tornado ganas\nuntuk mencabik target. Ini juga berpeluang membuat\ntarget gentar."
+    },
+    {
+      "index": 240,
+      "label": "msg_8993f093e0c60f2a7bed9aa44db9e7f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F0}"
+    },
+    {
+      "index": 241,
+      "label": "msg_1e9b0311db3d3cbf96078ddde8e1fc7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F1}"
+    },
+    {
+      "index": 242,
+      "label": "WAZAINFO_242",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengunyah target memakai\ntaring tajam. Ini juga berpeluang menurunkan\nDefense target."
+    },
+    {
+      "index": 243,
+      "label": "msg_f8fb7ebd581ae1ad50e6e2e033316b0c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F3}"
+    },
+    {
+      "index": 244,
+      "label": "msg_69b687c98935254fd26e36f5013c3e14",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F4}"
+    },
+    {
+      "index": 245,
+      "label": "WAZAINFO_245",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang target dalam\nkecepatan yang menyilaukan."
+    },
+    {
+      "index": 246,
+      "label": "WAZAINFO_246",
+      "flags": 0,
+      "text": "Pengguna menyerang memakai kekuatan prasejarah.\nJurus ini juga dapat menaikkan semua stat\npengguna sekaligus."
+    },
+    {
+      "index": 247,
+      "label": "WAZAINFO_247",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melemparkan gumpalan\nbayangan. Ini juga berpeluang menurunkan Sp. Def\ntarget."
+    },
+    {
+      "index": 248,
+      "label": "WAZAINFO_248",
+      "flags": 4,
+      "text": "Sesaat setelah move ini dipakai, ledakan energi\npsikis akan menghantam titik tempat target berada."
+    },
+    {
+      "index": 249,
+      "label": "WAZAINFO_249",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan pukulan. Serangan ini\njuga berpeluang menurunkan Defense target."
+    },
+    {
+      "index": 250,
+      "label": "WAZAINFO_250",
+      "flags": 0,
+      "text": "Pengguna memanggil pusaran air ganas untuk\nmengurung target. Lawan di dalam pusaran akan terus\nmenerima damage."
+    },
+    {
+      "index": 251,
+      "label": "msg_4674811cbcdf3f3d7b99043a555e741f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FB}"
+    },
+    {
+      "index": 252,
+      "label": "WAZAINFO_252",
+      "flags": 0,
+      "text": "Pengguna menyerang lebih dulu agar target gentar.\nJurus ini hanya berhasil jika langsung dipakai\nsaat pengguna memasuki pertarungan."
+    },
+    {
+      "index": 253,
+      "label": "msg_c4c93f5226a93527b896e064cdf8d97f",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FD}"
+    },
+    {
+      "index": 254,
+      "label": "msg_952d41f2cb1cee4a555d4a30928ed938",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FE}"
+    },
+    {
+      "index": 255,
+      "label": "msg_33381cb40a5b101c9a61394df31ebb44",
+      "flags": 0,
+      "text": "{VAR:BDFF:00FF}"
+    },
+    {
+      "index": 256,
+      "label": "msg_99bd83a66add44c0d8c36a1fb0435a74",
+      "flags": 0,
+      "text": "{VAR:BDFF:0100}"
+    },
+    {
+      "index": 257,
+      "label": "WAZAINFO_257",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengembuskan napas\npanas. Ini juga berpeluang membuat target terbakar."
+    },
+    {
+      "index": 258,
+      "label": "msg_b95bffb2aee1d2876008826f085b9c65",
+      "flags": 0,
+      "text": "{VAR:BDFF:0102}"
+    },
+    {
+      "index": 259,
+      "label": "WAZAINFO_259",
+      "flags": 0,
+      "text": "Pengguna menyiksa dan memancing amarah target,\nsehingga target sulit memakai jurus yang sama\nberturut-turut."
+    },
+    {
+      "index": 260,
+      "label": "msg_6d19f3d336fd4be6be5c51103a535b33",
+      "flags": 0,
+      "text": "{VAR:BDFF:0104}"
+    },
+    {
+      "index": 261,
+      "label": "WAZAINFO_261",
+      "flags": 0,
+      "text": "Pengguna menembakkan api misterius untuk membuat\ntarget terbakar."
+    },
+    {
+      "index": 262,
+      "label": "msg_9f5b9c5f411ffceab985ae0e703c1b7d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0106}"
+    },
+    {
+      "index": 263,
+      "label": "WAZAINFO_263",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan kekuatan dua kali lipat\njika sedang keracunan, lumpuh, luka bakar,\natau mengantuk."
+    },
+    {
+      "index": 264,
+      "label": "msg_21c570dcfd77ef8b02fc58ce67f0f55d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0108}"
+    },
+    {
+      "index": 265,
+      "label": "msg_d2db177133b897202c89a918daa61317",
+      "flags": 0,
+      "text": "{VAR:BDFF:0109}"
+    },
+    {
+      "index": 266,
+      "label": "msg_ff29a3acd45b7def8ac0b263805f1877",
+      "flags": 0,
+      "text": "{VAR:BDFF:010A}"
+    },
+    {
+      "index": 267,
+      "label": "msg_d15582cb534464c3602ca3ec76cc5a3e",
+      "flags": 0,
+      "text": "{VAR:BDFF:010B}"
+    },
+    {
+      "index": 268,
+      "label": "WAZAINFO_268",
+      "flags": 0,
+      "text": "Pengguna mengisi daya untuk memperkuat move tipe\nElectric berikutnya. Ini juga menaikkan Sp. Def\npengguna untuk beberapa saat."
+    },
+    {
+      "index": 269,
+      "label": "WAZAINFO_269",
+      "flags": 0,
+      "text": "Pengguna memprovokasi target hingga murka, membuat\nmereka hanya bisa memakai move penyerang untuk\nbeberapa saat."
+    },
+    {
+      "index": 270,
+      "label": "msg_9b8fec5b79ba399d19028322dbe639b6",
+      "flags": 0,
+      "text": "{VAR:BDFF:010E}"
+    },
+    {
+      "index": 271,
+      "label": "msg_9ffe2a0f700bd0503f36ac28ee2c4600",
+      "flags": 0,
+      "text": "{VAR:BDFF:010F}"
+    },
+    {
+      "index": 272,
+      "label": "msg_22a7ff8e509f2c4a6870d6dffbef759e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0110}"
+    },
+    {
+      "index": 273,
+      "label": "WAZAINFO_273",
+      "flags": 4,
+      "text": "Sesaat setelah move ini dipakai, HP pengguna atau\nPokémon yang masuk menggantikannya bertarung akan\ndipulihkan."
+    },
+    {
+      "index": 274,
+      "label": "msg_c638e19c01ca50ccf655421e6fdc7ff2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0112}"
+    },
+    {
+      "index": 275,
+      "label": "msg_fab60b98d70664cbd38adc2cb3be456e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0113}"
+    },
+    {
+      "index": 276,
+      "label": "msg_7ef1394b99c47d7befc665a08473ef1b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0114}"
+    },
+    {
+      "index": 277,
+      "label": "msg_3c79d00a061cd691d38b90396760574c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0115}"
+    },
+    {
+      "index": 278,
+      "label": "msg_4bc26d34f902f0f7f854f2695fd1bc74",
+      "flags": 0,
+      "text": "{VAR:BDFF:0116}"
+    },
+    {
+      "index": 279,
+      "label": "msg_63fee40716e59917cae076fa9c80b79c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0117}"
+    },
+    {
+      "index": 280,
+      "label": "WAZAINFO_280",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan tebasan cepat. Move ini\njuga bisa menghancurkan perisai seperti Light Screen\ndan Reflect."
+    },
+    {
+      "index": 281,
+      "label": "msg_a3bf88204cbf4e13ed9f364e4fdbf871",
+      "flags": 0,
+      "text": "{VAR:BDFF:0119}"
+    },
+    {
+      "index": 282,
+      "label": "WAZAINFO_282",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menepis Item Dipegang\ntarget agar tak bisa dipakai di sisa pertarungan.\nDamage lebih besar jika target memegang item."
+    },
+    {
+      "index": 283,
+      "label": "msg_517c2ccf09ab6b94b4f6a74dc6f0be6b",
+      "flags": 0,
+      "text": "{VAR:BDFF:011B}"
+    },
+    {
+      "index": 284,
+      "label": "msg_268ef59abb75ff67ffc220a60f84af39",
+      "flags": 0,
+      "text": "{VAR:BDFF:011C}"
+    },
+    {
+      "index": 285,
+      "label": "msg_1955281d087e77f1572b3bc2536c71df",
+      "flags": 0,
+      "text": "{VAR:BDFF:011D}"
+    },
+    {
+      "index": 286,
+      "label": "msg_7bac5a21ee32dbc557496f5097756af1",
+      "flags": 0,
+      "text": "{VAR:BDFF:011E}"
+    },
+    {
+      "index": 287,
+      "label": "msg_0f304580e45db62ac351e7ff88adf8e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:011F}"
+    },
+    {
+      "index": 288,
+      "label": "msg_54ecfee84f819d30bcc7c3080f84c37b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0120}"
+    },
+    {
+      "index": 289,
+      "label": "msg_3dba14d0f19a5c914b612493817d7817",
+      "flags": 0,
+      "text": "{VAR:BDFF:0121}"
+    },
+    {
+      "index": 290,
+      "label": "msg_ac3608836c8f5d9c0d996768035ac93b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0122}"
+    },
+    {
+      "index": 291,
+      "label": "msg_ebe43b9a45ca72f3ff46bbac1c5184b6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0123}"
+    },
+    {
+      "index": 292,
+      "label": "msg_7d2a34af4423ef8ab2c44ff0c489d6cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0124}"
+    },
+    {
+      "index": 293,
+      "label": "msg_c103c2b1dc1bf733a94bfd2e9b4676c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0125}"
+    },
+    {
+      "index": 294,
+      "label": "msg_7576265a0e7e80ad1acf64def27c4489",
+      "flags": 0,
+      "text": "{VAR:BDFF:0126}"
+    },
+    {
+      "index": 295,
+      "label": "WAZAINFO_295",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan cahaya menyilaukan.\nJurus ini juga dapat menurunkan stat Sp. Def\ntarget."
+    },
+    {
+      "index": 296,
+      "label": "WAZAINFO_296",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan bola bulu sehalus\nkabut. Ini juga dapat menurunkan stat Sp. Atk\ntarget."
+    },
+    {
+      "index": 297,
+      "label": "WAZAINFO_297",
+      "flags": 0,
+      "text": "Pengguna menimbun target dengan tumpukan bulu\nhalus, menurunkan Attack mereka untuk sementara."
+    },
+    {
+      "index": 298,
+      "label": "msg_74682288a58a924fd0809f81bbed8a8b",
+      "flags": 0,
+      "text": "{VAR:BDFF:012A}"
+    },
+    {
+      "index": 299,
+      "label": "WAZAINFO_299",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan tendangan yang dapat\nmembuat target luka bakar. Peluang critical hit\njurus ini lebih tinggi."
+    },
+    {
+      "index": 300,
+      "label": "msg_27c9e6ce72cf00514fff202cb1c89439",
+      "flags": 0,
+      "text": "{VAR:BDFF:012C}"
+    },
+    {
+      "index": 301,
+      "label": "msg_73bfa4ddba8f46664d1ba3de48ef8ebe",
+      "flags": 0,
+      "text": "{VAR:BDFF:012D}"
+    },
+    {
+      "index": 302,
+      "label": "msg_077912fef594c223b9e3b7067e8b2c9d",
+      "flags": 0,
+      "text": "{VAR:BDFF:012E}"
+    },
+    {
+      "index": 303,
+      "label": "msg_d978dc812ba472f9370449d04f3356ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:012F}"
+    },
+    {
+      "index": 304,
+      "label": "WAZAINFO_304",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan getaran suara\nyang luar biasa nyaring dan menggema."
+    },
+    {
+      "index": 305,
+      "label": "WAZAINFO_305",
+      "flags": 0,
+      "text": "Pengguna menggigit target dengan taring beracun.\nJurus ini juga dapat membuat target keracunan\nparah."
+    },
+    {
+      "index": 306,
+      "label": "msg_a18fdc32dd7ed0c52a8fa9dfb20ada38",
+      "flags": 0,
+      "text": "{VAR:BDFF:0132}"
+    },
+    {
+      "index": 307,
+      "label": "WAZAINFO_307",
+      "flags": 0,
+      "text": "Pengguna meluluhlantakkan target dengan ledakan\napi. Hentakannya membuat pengguna tidak bisa\nbergerak sesaat."
+    },
+    {
+      "index": 308,
+      "label": "WAZAINFO_308",
+      "flags": 0,
+      "text": "Pengguna menghantam target dengan tembakan\nmeriam air. Hentakannya membuat pengguna tidak\nbisa bergerak sesaat."
+    },
+    {
+      "index": 309,
+      "label": "msg_6a3c7c139fa866c5420270844ee9206b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0135}"
+    },
+    {
+      "index": 310,
+      "label": "msg_0c26a6d0c63d1c1ff0a375ac626ff6fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0136}"
+    },
+    {
+      "index": 311,
+      "label": "msg_953fb1ef9ed4f2d627b4b70ee6f64ff0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0137}"
+    },
+    {
+      "index": 312,
+      "label": "msg_1ede5c045dc7978eef9768761bfacef0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0138}"
+    },
+    {
+      "index": 313,
+      "label": "WAZAINFO_313",
+      "flags": 0,
+      "text": "Pengguna pura-pura menangis untuk mengecoh\ntarget dan menurunkan Sp. Def mereka\nuntuk sementara."
+    },
+    {
+      "index": 314,
+      "label": "msg_60715668e97008308110bf645934cb51",
+      "flags": 0,
+      "text": "{VAR:BDFF:013A}"
+    },
+    {
+      "index": 315,
+      "label": "WAZAINFO_315",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan seluruh tenaga.\nHentakannya akan menurunkan Sp. Atk\npengguna untuk sementara."
+    },
+    {
+      "index": 316,
+      "label": "msg_fdaca18708ef7ce74183c91f6067731d",
+      "flags": 0,
+      "text": "{VAR:BDFF:013C}"
+    },
+    {
+      "index": 317,
+      "label": "WAZAINFO_317",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melempar batu\nbesar. Batu yang mengenai target juga\nmembuatnya bergerak lebih lambat. Batu\nyang meleset akan tetap ada di arena."
+    },
+    {
+      "index": 318,
+      "label": "WAZAINFO_318",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menebar sisik serbuk\nke angin. Jurus ini juga dapat menaikkan semua\nstat pengguna sekaligus."
+    },
+    {
+      "index": 319,
+      "label": "WAZAINFO_319",
+      "flags": 0,
+      "text": "Pengguna mengeluarkan suara mengerikan\nseperti decitan logam yang menurunkan\nSp. Def target untuk sementara."
+    },
+    {
+      "index": 320,
+      "label": "msg_635dcb223cf6dad1701ceeb008fc1333",
+      "flags": 0,
+      "text": "{VAR:BDFF:0140}"
+    },
+    {
+      "index": 321,
+      "label": "msg_fc1c1bf4d9eb3a65fb308cfe42259172",
+      "flags": 0,
+      "text": "{VAR:BDFF:0141}"
+    },
+    {
+      "index": 322,
+      "label": "msg_e43bfef697bf6ae12ce72260856a04e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0142}"
+    },
+    {
+      "index": 323,
+      "label": "msg_731e15c775d98513067fc8df17f37bed",
+      "flags": 0,
+      "text": "{VAR:BDFF:0143}"
+    },
+    {
+      "index": 324,
+      "label": "msg_2a717795960238e5ba4af50da63785da",
+      "flags": 0,
+      "text": "{VAR:BDFF:0144}"
+    },
+    {
+      "index": 325,
+      "label": "WAZAINFO_325",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan bersembunyi di bayangan\nlalu melancarkan pukulan cepat."
+    },
+    {
+      "index": 326,
+      "label": "msg_50c2416b8403b18831563a402413903b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0146}"
+    },
+    {
+      "index": 327,
+      "label": "msg_bac9d472e7f64ba76b694ffe2189f2fc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0147}"
+    },
+    {
+      "index": 328,
+      "label": "WAZAINFO_328",
+      "flags": 0,
+      "text": "Pengguna memanggil badai pasir ganas\nuntuk mengelilingi target. Lawan di dalam\nbadai pasir akan terus menerima damage."
+    },
+    {
+      "index": 329,
+      "label": "WAZAINFO_329",
+      "flags": 0,
+      "text": "Pengguna menyerang target dengan hawa dingin nol\nmutlak. Target juga akan membeku, tetapi jurus\nini butuh waktu sangat lama untuk dilancarkan."
+    },
+    {
+      "index": 330,
+      "label": "WAZAINFO_330",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan air\nkeruh ke target. Ini juga membuat gerakan target\nmelambat sesaat."
+    },
+    {
+      "index": 331,
+      "label": "WAZAINFO_331",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan\nlima biji dengan kuat secara berturut-turut."
+    },
+    {
+      "index": 332,
+      "label": "WAZAINFO_332",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengecoh target\nlewat gerakan cepat sebelum menebas."
+    },
+    {
+      "index": 333,
+      "label": "WAZAINFO_333",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan lima\nes tajam secara beruntun ke arah target."
+    },
+    {
+      "index": 334,
+      "label": "WAZAINFO_334",
+      "flags": 0,
+      "text": "Pengguna meningkatkan Defense untuk\nsementara dengan mengeraskan permukaan\ntubuhnya hingga sekeras besi."
+    },
+    {
+      "index": 335,
+      "label": "msg_2d4377edf5344432aab21343896fc56c",
+      "flags": 0,
+      "text": "{VAR:BDFF:014F}"
+    },
+    {
+      "index": 336,
+      "label": "msg_9fdaa3ab0c4bd4aa0e921a771a3a9a55",
+      "flags": 0,
+      "text": "{VAR:BDFF:0150}"
+    },
+    {
+      "index": 337,
+      "label": "WAZAINFO_337",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyayat target\nmenggunakan cakar besar yang tajam."
+    },
+    {
+      "index": 338,
+      "label": "WAZAINFO_338",
+      "flags": 0,
+      "text": "Pengguna menghantam target dengan akar pohon\nraksasa. Hentakannya membuat pengguna tidak\nbisa bergerak sesaat."
+    },
+    {
+      "index": 339,
+      "label": "WAZAINFO_339",
+      "flags": 0,
+      "text": "Pengguna meningkatkan Attack dan Defense\nuntuk sesaat dengan menegangkan otot\nuntuk memperbesar tubuhnya."
+    },
+    {
+      "index": 340,
+      "label": "WAZAINFO_340",
+      "flags": 0,
+      "text": "Pengguna melompat tinggi hingga menghilang\nke langit sejenak, lalu menukik ke target.\nJuga dapat membuat target lumpuh."
+    },
+    {
+      "index": 341,
+      "label": "WAZAINFO_341",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melempar\ngumpalan lumpur ke target. Ini juga membuat\ntarget bergerak lebih lambat sesaat."
+    },
+    {
+      "index": 342,
+      "label": "msg_11ad598992724b8e48cfd4dcb9f5cb5c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0156}"
+    },
+    {
+      "index": 343,
+      "label": "msg_685c9bc9100b75d75fe19dc499b1a18d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0157}"
+    },
+    {
+      "index": 344,
+      "label": "WAZAINFO_344",
+      "flags": 0,
+      "text": "Pengguna menerjang sambil diselimuti\nlistrik. Dapat membuat target lumpuh.\nPengguna juga akan menerima sedikit damage."
+    },
+    {
+      "index": 345,
+      "label": "WAZAINFO_345",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyebarkan\ndedaunan aneh yang dapat mengejar target."
+    },
+    {
+      "index": 346,
+      "label": "msg_7055c0ae0e395a28f474f83da79c25b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:015A}"
+    },
+    {
+      "index": 347,
+      "label": "WAZAINFO_347",
+      "flags": 0,
+      "text": "Pengguna meningkatkan Sp. Atk dan Sp. Def\nuntuk sesaat dengan memusatkan pikiran\ndan menenangkan jiwanya."
+    },
+    {
+      "index": 348,
+      "label": "WAZAINFO_348",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menebas target\npakai daun bagai pedang. Move ini memiliki\npeluang serangan kritis lebih tinggi."
+    },
+    {
+      "index": 349,
+      "label": "msg_9203020d33cb0cd02b1cbd61b0c7299e",
+      "flags": 0,
+      "text": "{VAR:BDFF:015D}"
+    },
+    {
+      "index": 350,
+      "label": "WAZAINFO_350",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan\nlima batu keras secara berturut-turut."
+    },
+    {
+      "index": 351,
+      "label": "msg_314136756d261d9bcb8d0e7fda2d9b7c",
+      "flags": 0,
+      "text": "{VAR:BDFF:015F}"
+    },
+    {
+      "index": 352,
+      "label": "WAZAINFO_352",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan\nsemburan air berdenyut. Ini juga dapat\nmembuat target bingung."
+    },
+    {
+      "index": 353,
+      "label": "msg_f7d99f01046166557a2497988ff0c9b4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0161}"
+    },
+    {
+      "index": 354,
+      "label": "msg_963b8c001c817b8f2f08d0b83fb941af",
+      "flags": 0,
+      "text": "{VAR:BDFF:0162}"
+    },
+    {
+      "index": 355,
+      "label": "msg_5b17b1385a87736a68234d19c9bcc18f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0163}"
+    },
+    {
+      "index": 356,
+      "label": "msg_50fbc5c8f8bb8287eae72f71a7cf03a5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0164}"
+    },
+    {
+      "index": 357,
+      "label": "msg_c5dd73cbdeaaef1c6c6f6dba7a3e4072",
+      "flags": 0,
+      "text": "{VAR:BDFF:0165}"
+    },
+    {
+      "index": 358,
+      "label": "msg_417a9fc72d9a883bba85792a4c372e12",
+      "flags": 0,
+      "text": "{VAR:BDFF:0166}"
+    },
+    {
+      "index": 359,
+      "label": "msg_833fa42d9206cc81ae208fe0295ca8dc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0167}"
+    },
+    {
+      "index": 360,
+      "label": "msg_9f6616c893ac7fa28bfa15fdc91f0732",
+      "flags": 0,
+      "text": "{VAR:BDFF:0168}"
+    },
+    {
+      "index": 361,
+      "label": "msg_9d789590aba118176269f545fc1eb08b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0169}"
+    },
+    {
+      "index": 362,
+      "label": "msg_380f41b8efcc836b82cbea4c7668a781",
+      "flags": 0,
+      "text": "{VAR:BDFF:016A}"
+    },
+    {
+      "index": 363,
+      "label": "msg_66a791df4149309fcc05d0f068af0f7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:016B}"
+    },
+    {
+      "index": 364,
+      "label": "msg_319254903e3d0ac1e1ad45cee84a2377",
+      "flags": 0,
+      "text": "{VAR:BDFF:016C}"
+    },
+    {
+      "index": 365,
+      "label": "msg_0b7d041c826c8208adc1eb912d7a28ec",
+      "flags": 0,
+      "text": "{VAR:BDFF:016D}"
+    },
+    {
+      "index": 366,
+      "label": "msg_f49aa4d41c6bcd51bb5b1cf284a1f18b",
+      "flags": 0,
+      "text": "{VAR:BDFF:016E}"
+    },
+    {
+      "index": 367,
+      "label": "msg_c237291c831594b26ae7242d74409eac",
+      "flags": 0,
+      "text": "{VAR:BDFF:016F}"
+    },
+    {
+      "index": 368,
+      "label": "msg_faf0a63e0be71f2a4ba51cc6e7c9ff62",
+      "flags": 0,
+      "text": "{VAR:BDFF:0170}"
+    },
+    {
+      "index": 369,
+      "label": "WAZAINFO_369",
+      "flags": 0,
+      "text": "Pengguna melancarkan pukulan cepat, lalu\nsegera kembali ke Trainer-nya dengan\nkecepatan luar biasa."
+    },
+    {
+      "index": 370,
+      "label": "WAZAINFO_370",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengabaikan\npertahanan dan menerjang dekat ke target.\nIni menurunkan Defense dan Sp. Def\npengguna untuk sesaat."
+    },
+    {
+      "index": 371,
+      "label": "msg_8f7b89b2e8f05efcb4a988ed481b3d8d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0173}"
+    },
+    {
+      "index": 372,
+      "label": "msg_0eb0880a6eca859fea2ac67bbe846660",
+      "flags": 0,
+      "text": "{VAR:BDFF:0174}"
+    },
+    {
+      "index": 373,
+      "label": "msg_30ab1d65f3f5a21c32d0b5500b0690d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0175}"
+    },
+    {
+      "index": 374,
+      "label": "msg_8ff82bdf06199b2f4255c805e2995516",
+      "flags": 0,
+      "text": "{VAR:BDFF:0176}"
+    },
+    {
+      "index": 375,
+      "label": "msg_35d29568a61c34b4c05678c9221a684a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0177}"
+    },
+    {
+      "index": 376,
+      "label": "msg_beda39dfcd52346f650093be0bcc3c29",
+      "flags": 0,
+      "text": "{VAR:BDFF:0178}"
+    },
+    {
+      "index": 377,
+      "label": "WAZAINFO_377",
+      "flags": 0,
+      "text": "Pengguna mencegah target memulihkan HP\nlewat move atau item untuk sementara."
+    },
+    {
+      "index": 378,
+      "label": "msg_cf167f9640d4ca4a191ebcb43d348028",
+      "flags": 0,
+      "text": "{VAR:BDFF:017A}"
+    },
+    {
+      "index": 379,
+      "label": "msg_d364757f80f9ca23b03ce8b542592093",
+      "flags": 0,
+      "text": "{VAR:BDFF:017B}"
+    },
+    {
+      "index": 380,
+      "label": "msg_b39c10b40733d2e123716a14de0d2a41",
+      "flags": 0,
+      "text": "{VAR:BDFF:017C}"
+    },
+    {
+      "index": 381,
+      "label": "msg_70a4a4ea38fbf6258c14ff20b7027686",
+      "flags": 0,
+      "text": "{VAR:BDFF:017D}"
+    },
+    {
+      "index": 382,
+      "label": "msg_3432d3f510bfb02ccf18eb43aad1ab3e",
+      "flags": 0,
+      "text": "{VAR:BDFF:017E}"
+    },
+    {
+      "index": 383,
+      "label": "msg_bc94503ffb191a6845053801decfc2b0",
+      "flags": 0,
+      "text": "{VAR:BDFF:017F}"
+    },
+    {
+      "index": 384,
+      "label": "msg_02f20dae36a35182efd53201116cd5f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0180}"
+    },
+    {
+      "index": 385,
+      "label": "msg_8df909b05de9594963c6b12e4fedf131",
+      "flags": 0,
+      "text": "{VAR:BDFF:0181}"
+    },
+    {
+      "index": 386,
+      "label": "msg_a3a3f6768991006b09c623a889ea2d93",
+      "flags": 0,
+      "text": "{VAR:BDFF:0182}"
+    },
+    {
+      "index": 387,
+      "label": "msg_5a41b655fab9a107db66836fc5e3aacc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0183}"
+    },
+    {
+      "index": 388,
+      "label": "msg_72713dc2002a6ec34ca2a74a0ecf741b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0184}"
+    },
+    {
+      "index": 389,
+      "label": "msg_d009383a896cedb1edd799c2f2f85f57",
+      "flags": 0,
+      "text": "{VAR:BDFF:0185}"
+    },
+    {
+      "index": 390,
+      "label": "WAZAINFO_390",
+      "flags": 0,
+      "text": "Pengguna memasang perangkap duri racun\ndi depannya. Duri ini akan membuat\nPokémon lawan yang rentan keracunan\nsaat menyentuhnya."
+    },
+    {
+      "index": 391,
+      "label": "msg_e341b7df309e399b9054ad94daa2ddbf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0187}"
+    },
+    {
+      "index": 392,
+      "label": "WAZAINFO_392",
+      "flags": 0,
+      "text": "Pengguna memanggil cincin air yang akan\nmemulihkan HP-nya secara bertahap."
+    },
+    {
+      "index": 393,
+      "label": "msg_54bb82ad9d083c33eb65e8923233bf0f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0189}"
+    },
+    {
+      "index": 394,
+      "label": "WAZAINFO_394",
+      "flags": 0,
+      "text": "Pengguna menerjang sambil diselimuti api.\nIni dapat membuat target terbakar.\nPengguna juga akan menerima sedikit damage."
+    },
+    {
+      "index": 395,
+      "label": "msg_bbffa2d3ea51244e74240dfa26cf2933",
+      "flags": 0,
+      "text": "{VAR:BDFF:018B}"
+    },
+    {
+      "index": 396,
+      "label": "WAZAINFO_396",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan\ndenyut kekuatan aura dari dalam tubuhnya."
+    },
+    {
+      "index": 397,
+      "label": "msg_8a3c5b36b99bb6b497993218d7893d58",
+      "flags": 0,
+      "text": "{VAR:BDFF:018D}"
+    },
+    {
+      "index": 398,
+      "label": "WAZAINFO_398",
+      "flags": 0,
+      "text": "Pengguna menusuk target dengan tentakel,\nlengan, atau sejenisnya yang berlumur\nracun. Dapat membuat target keracunan."
+    },
+    {
+      "index": 399,
+      "label": "WAZAINFO_399",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan aura\nmengerikan penuh niat jahat. Ini juga dapat\nmembuat target gentar."
+    },
+    {
+      "index": 400,
+      "label": "WAZAINFO_400",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menebas begitu\nada celah. Move ini memiliki peluang\nserangan kritis lebih tinggi."
+    },
+    {
+      "index": 401,
+      "label": "msg_2f8c51b0e2658b83af6745119cb8e197",
+      "flags": 0,
+      "text": "{VAR:BDFF:0191}"
+    },
+    {
+      "index": 402,
+      "label": "WAZAINFO_402",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menghujani target\ndari atas memakai biji besar bercangkang keras."
+    },
+    {
+      "index": 403,
+      "label": "WAZAINFO_403",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan bilah angin yang\nmembelah langit sekalipun. Ini juga dapat\nmembuat target gentar."
+    },
+    {
+      "index": 404,
+      "label": "WAZAINFO_404",
+      "flags": 0,
+      "text": "Pengguna menyerang memakai sabit, cakar,\natau sejenisnya seolah-olah gunting."
+    },
+    {
+      "index": 405,
+      "label": "WAZAINFO_405",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan gelombang suara\nmematikan dari getaran. Ini juga dapat\nmenurunkan Sp. Def target."
+    },
+    {
+      "index": 406,
+      "label": "WAZAINFO_406",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan\ngelombang kejut ke arah target dari\nmulutnya yang terbuka lebar."
+    },
+    {
+      "index": 407,
+      "label": "WAZAINFO_407",
+      "flags": 0,
+      "text": "Pengguna menerjang target sambil memancarkan\naura yang sangat mengintimidasi. Ini juga\ndapat membuat target gentar."
+    },
+    {
+      "index": 408,
+      "label": "WAZAINFO_408",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan berkas cahaya\nyang berkilau bagaikan batu permata."
+    },
+    {
+      "index": 409,
+      "label": "WAZAINFO_409",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan pukulan penyerap\nenergi. Sebagian damage yang dihasilkan akan\nmemulihkan HP pengguna."
+    },
+    {
+      "index": 410,
+      "label": "WAZAINFO_410",
+      "flags": 0,
+      "text": "Pengguna memutar tinjunya dengan cepat untuk\nmenciptakan gelombang hampa udara lalu\nmenembakkannya ke target."
+    },
+    {
+      "index": 411,
+      "label": "WAZAINFO_411",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan memusatkan\nfokus mental untuk melepaskan kekuatannya.\nJuga dapat menurunkan Sp. Def target."
+    },
+    {
+      "index": 412,
+      "label": "WAZAINFO_412",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyerap energi\nalam lalu menembakkannya ke target. Ini juga\ndapat menurunkan Sp. Def target."
+    },
+    {
+      "index": 413,
+      "label": "WAZAINFO_413",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melipat sayap\ndan menerjang target dari ketinggian rendah.\nPengguna juga menerima sedikit damage."
+    },
+    {
+      "index": 414,
+      "label": "WAZAINFO_414",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan membuat tanah\ndi bawah target meledak penuh energi.\nJuga dapat menurunkan Sp. Def target."
+    },
+    {
+      "index": 415,
+      "label": "msg_0b2cc327cbf1635368492a2d4f73b00a",
+      "flags": 0,
+      "text": "{VAR:BDFF:019F}"
+    },
+    {
+      "index": 416,
+      "label": "WAZAINFO_416",
+      "flags": 0,
+      "text": "Pengguna menerjang target dengan segenap\ntenaganya. Hentakannya membuat pengguna\ntidak bisa bergerak untuk sesaat."
+    },
+    {
+      "index": 417,
+      "label": "WAZAINFO_417",
+      "flags": 0,
+      "text": "Pengguna meningkatkan Sp. Atk untuk\nsementara dengan memikirkan hal-hal jahat\nuntuk merangsang otaknya."
+    },
+    {
+      "index": 418,
+      "label": "WAZAINFO_418",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan rentetan pukulan\nkeras secepat peluru."
+    },
+    {
+      "index": 419,
+      "label": "msg_f457cfb9e9c3ee6f91d699ee5053e356",
+      "flags": 0,
+      "text": "{VAR:BDFF:01A3}"
+    },
+    {
+      "index": 420,
+      "label": "WAZAINFO_420",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan membekukan\nbongkahan es secara instan lalu\nmelemparkannya ke target."
+    },
+    {
+      "index": 421,
+      "label": "WAZAINFO_421",
+      "flags": 0,
+      "text": "Pengguna menebas dengan cakar tajam\ndari bayangan. Move ini memiliki peluang\nserangan kritis lebih tinggi."
+    },
+    {
+      "index": 422,
+      "label": "WAZAINFO_422",
+      "flags": 0,
+      "text": "Pengguna menggigit target dengan taring\nberlistrik. Ini juga dapat membuat target\ngentar atau lumpuh."
+    },
+    {
+      "index": 423,
+      "label": "WAZAINFO_423",
+      "flags": 0,
+      "text": "Pengguna menggigit target dengan taring\nberselimut dingin. Ini juga dapat membuat\ntarget gentar atau membeku."
+    },
+    {
+      "index": 424,
+      "label": "WAZAINFO_424",
+      "flags": 0,
+      "text": "Pengguna menggigit target dengan taring\nberbalut api. Ini juga dapat membuat\ntarget gentar atau terbakar."
+    },
+    {
+      "index": 425,
+      "label": "WAZAINFO_425",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan memanjangkan\nbayangan untuk menghantam target dari\nbelakang."
+    },
+    {
+      "index": 426,
+      "label": "msg_57372ca4ac0f5a0ed37d09a4e45bbfb5",
+      "flags": 0,
+      "text": "{VAR:BDFF:01AA}"
+    },
+    {
+      "index": 427,
+      "label": "WAZAINFO_427",
+      "flags": 0,
+      "text": "Pengguna mencabik target dengan bilah\ndari kekuatan psikis. Move ini memiliki\npeluang serangan kritis lebih tinggi."
+    },
+    {
+      "index": 428,
+      "label": "WAZAINFO_428",
+      "flags": 0,
+      "text": "Pengguna memusatkan seluruh tekadnya\nmenjadi sundulan ganas. Ini juga dapat\nmembuat target gentar."
+    },
+    {
+      "index": 429,
+      "label": "msg_dffd3fac492858e6bbd529bdf6ced48a",
+      "flags": 0,
+      "text": "{VAR:BDFF:01AD}"
+    },
+    {
+      "index": 430,
+      "label": "WAZAINFO_430",
+      "flags": 0,
+      "text": "Pengguna mengumpulkan energi cahaya di\ndalam tubuh lalu melepaskannya sekaligus.\nJuga dapat menurunkan Sp. Def target."
+    },
+    {
+      "index": 431,
+      "label": "msg_a57696c7bcf195ae37b89a6c0ffcf568",
+      "flags": 0,
+      "text": "{VAR:BDFF:01AF}"
+    },
+    {
+      "index": 432,
+      "label": "msg_6735656cd19507be7df80473f20688a2",
+      "flags": 0,
+      "text": "{VAR:BDFF:01B0}"
+    },
+    {
+      "index": 433,
+      "label": "msg_ac0fd2819830e234233c50e9a9999cad",
+      "flags": 0,
+      "text": "{VAR:BDFF:01B1}"
+    },
+    {
+      "index": 434,
+      "label": "WAZAINFO_434",
+      "flags": 0,
+      "text": "Pengguna memanggil hujan komet dari\nlangit untuk menyerang. Hentakannya akan\nmenurunkan Sp. Atk pengguna sementara."
+    },
+    {
+      "index": 435,
+      "label": "WAZAINFO_435",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan\nkilatan listrik ke area luas. Yang terkena\njuga dapat menjadi lumpuh."
+    },
+    {
+      "index": 436,
+      "label": "WAZAINFO_436",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan\nkobaran api merah menyala ke area luas.\nYang terkena juga dapat terbakar."
+    },
+    {
+      "index": 437,
+      "label": "WAZAINFO_437",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan memicu badai\ndaun tajam di sekitar target. Hentakannya\nmenurunkan Sp. Atk pengguna sementara."
+    },
+    {
+      "index": 438,
+      "label": "WAZAINFO_438",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mencambuk target\nsecara brutal pakai sulur, tentakel,\natau sejenisnya."
+    },
+    {
+      "index": 439,
+      "label": "msg_e010b7b1d1eeae5b9afb0871d963672d",
+      "flags": 0,
+      "text": "{VAR:BDFF:01B7}"
+    },
+    {
+      "index": 440,
+      "label": "msg_d5c91b2f910950c6bf3e03039128b05b",
+      "flags": 0,
+      "text": "{VAR:BDFF:01B8}"
+    },
+    {
+      "index": 441,
+      "label": "WAZAINFO_441",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan\nsampah menjijikkan. Ini juga dapat\nmembuat target keracunan."
+    },
+    {
+      "index": 442,
+      "label": "WAZAINFO_442",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menghantamkan\nkepalanya yang sekeras baja ke target.\nIni juga dapat membuat target gentar."
+    },
+    {
+      "index": 443,
+      "label": "WAZAINFO_443",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan bom baja\nyang menempel pada target."
+    },
+    {
+      "index": 444,
+      "label": "WAZAINFO_444",
+      "flags": 0,
+      "text": "Pengguna menusuk target dengan batu-batu\nyang diruncingkan. Move ini memiliki peluang\nserangan kritis lebih tinggi."
+    },
+    {
+      "index": 445,
+      "label": "msg_fd2c73e659f3659e58b2f71db5730f92",
+      "flags": 0,
+      "text": "{VAR:BDFF:01BD}"
+    },
+    {
+      "index": 446,
+      "label": "WAZAINFO_446",
+      "flags": 0,
+      "text": "Pengguna memasang perangkap batu melayang\ndi depannya. Batu ini akan melukai Pokémon\nlawan yang menyentuhnya."
+    },
+    {
+      "index": 447,
+      "label": "msg_820c7d00d06e160a3772adbb04680ae8",
+      "flags": 0,
+      "text": "{VAR:BDFF:01BF}"
+    },
+    {
+      "index": 448,
+      "label": "msg_41a0e7d0c9287e7a4107e1649749e1e7",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C0}"
+    },
+    {
+      "index": 449,
+      "label": "msg_444a78e299e9e529ed6e38d06b59bc0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C1}"
+    },
+    {
+      "index": 450,
+      "label": "msg_3796f33313d027db2008c263f4c38037",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C2}"
+    },
+    {
+      "index": 451,
+      "label": "WAZAINFO_451",
+      "flags": 0,
+      "text": "Pengguna menyerang target dengan muatan listrik.\nSisa listriknya juga dapat menaikkan stat\nSp. Atk pengguna."
+    },
+    {
+      "index": 452,
+      "label": "WAZAINFO_452",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menghantam\ntarget pakai tubuhnya yang keras.\nPengguna juga menerima sedikit damage."
+    },
+    {
+      "index": 453,
+      "label": "WAZAINFO_453",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menerjang ke arah target\ndengan kecepatan yang menyilaukan."
+    },
+    {
+      "index": 454,
+      "label": "msg_d85a0c6d7899293ed77ed5c3612ce1ff",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C6}"
+    },
+    {
+      "index": 455,
+      "label": "msg_98011d074f6ed31e7814575e03bbf7c4",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C7}"
+    },
+    {
+      "index": 456,
+      "label": "msg_60d00d02838ec8b022242b6515a512d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C8}"
+    },
+    {
+      "index": 457,
+      "label": "WAZAINFO_457",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan sundulan nekat\nberkekuatan penuh ke arah target.\nPengguna juga menerima sedikit damage."
+    },
+    {
+      "index": 458,
+      "label": "WAZAINFO_458",
+      "flags": 0,
+      "text": "Pengguna menyerang dua kali berturut-turut\ndengan ekor atau bagian tubuh serupa."
+    },
+    {
+      "index": 459,
+      "label": "msg_7ba19eb0743116d2769e27fc993f70cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:01CB}"
+    },
+    {
+      "index": 460,
+      "label": "msg_b474cc6f552cc816b31940d1b107a2fa",
+      "flags": 0,
+      "text": "{VAR:BDFF:01CC}"
+    },
+    {
+      "index": 461,
+      "label": "msg_d1c62626da0689b9f4c24371ca1b3040",
+      "flags": 0,
+      "text": "{VAR:BDFF:01CD}"
+    },
+    {
+      "index": 462,
+      "label": "msg_bea3d88c897f9fda2dfb1f9d6098f859",
+      "flags": 0,
+      "text": "{VAR:BDFF:01CE}"
+    },
+    {
+      "index": 463,
+      "label": "WAZAINFO_463",
+      "flags": 0,
+      "text": "Pengguna memicu badai api membara di kaki\ntarget. Lawan di dalam badai akan menerima\ndamage secara terus-menerus."
+    },
+    {
+      "index": 464,
+      "label": "WAZAINFO_464",
+      "flags": 0,
+      "text": "Pengguna menebar kantuk lewat kegelapan pekat.\nDamage ekstra pada target yang sudah mengantuk,\ndan sebagian damage memulihkan HP pengguna."
+    },
+    {
+      "index": 465,
+      "label": "msg_1b23f273f8a20666f4f5da73554badad",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D1}"
+    },
+    {
+      "index": 466,
+      "label": "WAZAINFO_466",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan embusan angin seram\nyang bikin merinding. Jurus ini juga dapat\nmenaikkan semua stat pengguna sekaligus."
+    },
+    {
+      "index": 467,
+      "label": "msg_6ba056429901a99b3960ea519f64a83c",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D3}"
+    },
+    {
+      "index": 468,
+      "label": "msg_9cac811d6f513955f749ef37117082fb",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D4}"
+    },
+    {
+      "index": 469,
+      "label": "msg_5ae5c25f77840883886b7eb6f5b23b76",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D5}"
+    },
+    {
+      "index": 470,
+      "label": "msg_4a2704c660436b83c07c5eda0b9f7d11",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D6}"
+    },
+    {
+      "index": 471,
+      "label": "msg_71feee72fcd7b55678d78f15f8eefc1c",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D7}"
+    },
+    {
+      "index": 472,
+      "label": "msg_5e9e84432224576bd76291793bdea48b",
+      "flags": 0,
+      "text": "{VAR:BDFF:01D8}"
+    },
+    {
+      "index": 473,
+      "label": "WAZAINFO_473",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan memadatkan\ngelombang psikis misterius. Move ini\nmenghasilkan damage fisik."
+    },
+    {
+      "index": 474,
+      "label": "msg_bb6f5cdc874470075f969987c80bbf13",
+      "flags": 0,
+      "text": "{VAR:BDFF:01DA}"
+    },
+    {
+      "index": 475,
+      "label": "msg_bb120d78c7a26f4d15da7b8b3b22f407",
+      "flags": 0,
+      "text": "{VAR:BDFF:01DB}"
+    },
+    {
+      "index": 476,
+      "label": "msg_c6daf36bb18c88b096f1783c596a8637",
+      "flags": 0,
+      "text": "{VAR:BDFF:01DC}"
+    },
+    {
+      "index": 477,
+      "label": "msg_6b0046c4ed2ff2c7bca5726c0caebe2d",
+      "flags": 0,
+      "text": "{VAR:BDFF:01DD}"
+    },
+    {
+      "index": 478,
+      "label": "msg_7e830535ea1b176bec0e565a8f3ffbb7",
+      "flags": 0,
+      "text": "{VAR:BDFF:01DE}"
+    },
+    {
+      "index": 479,
+      "label": "msg_607bc4b46de1f04b4e2d34af0053e6d1",
+      "flags": 0,
+      "text": "{VAR:BDFF:01DF}"
+    },
+    {
+      "index": 480,
+      "label": "WAZAINFO_480",
+      "flags": 0,
+      "text": "Pengguna menghantam target dengan pukulan kuat.\nJurus ini selalu menghasilkan critical hit."
+    },
+    {
+      "index": 481,
+      "label": "msg_284a1f33fb3f1f19b921ff9a7cb93bc6",
+      "flags": 0,
+      "text": "{VAR:BDFF:01E1}"
+    },
+    {
+      "index": 482,
+      "label": "WAZAINFO_482",
+      "flags": 0,
+      "text": "Pengguna mengirim gelombang lumpur raksasa\nke area luas. Yang terkena serangan ini\njuga dapat keracunan."
+    },
+    {
+      "index": 483,
+      "label": "msg_1a2cd44ea7099558b875167e76326c23",
+      "flags": 0,
+      "text": "{VAR:BDFF:01E3}"
+    },
+    {
+      "index": 484,
+      "label": "WAZAINFO_484",
+      "flags": 0,
+      "text": "Pengguna menghantam target dengan tubuh\nberatnya. Semakin berat pengguna dibanding\ntarget, semakin besar kekuatan move ini."
+    },
+    {
+      "index": 485,
+      "label": "msg_029680c76378f431cbe64c92be44ba97",
+      "flags": 0,
+      "text": "{VAR:BDFF:01E5}"
+    },
+    {
+      "index": 486,
+      "label": "msg_620b7cc1e34ae8a6ee09100815654d1f",
+      "flags": 0,
+      "text": "{VAR:BDFF:01E6}"
+    },
+    {
+      "index": 487,
+      "label": "msg_275426f0801470d66fe2ed4a069ea99b",
+      "flags": 0,
+      "text": "{VAR:BDFF:01E7}"
+    },
+    {
+      "index": 488,
+      "label": "WAZAINFO_488",
+      "flags": 0,
+      "text": "Pengguna menyerang setelah menyelimuti diri\ndengan api. Ini juga meningkatkan kecepatan\ngerak pengguna sesaat."
+    },
+    {
+      "index": 489,
+      "label": "msg_81f0d5ec301c317f5218fb0335094008",
+      "flags": 0,
+      "text": "{VAR:BDFF:01E9}"
+    },
+    {
+      "index": 490,
+      "label": "WAZAINFO_490",
+      "flags": 0,
+      "text": "Pengguna menyerang kaki target dengan gerakan\ncepat. Jurus ini juga membuat gerakan target\nmelambat sesaat."
+    },
+    {
+      "index": 491,
+      "label": "WAZAINFO_491",
+      "flags": 0,
+      "text": "Pengguna menyemburkan cairan asam ke target.\nJurus ini juga menurunkan stat Sp. Def target\nselama beberapa waktu."
+    },
+    {
+      "index": 492,
+      "label": "msg_395167b89133a95e8ff71d328e5eba51",
+      "flags": 0,
+      "text": "{VAR:BDFF:01EC}"
+    },
+    {
+      "index": 493,
+      "label": "msg_dd3dba8dea355efbf4a90319c8ccd1bf",
+      "flags": 0,
+      "text": "{VAR:BDFF:01ED}"
+    },
+    {
+      "index": 494,
+      "label": "msg_95c64d6408f98219cb7a7ac35549b87a",
+      "flags": 0,
+      "text": "{VAR:BDFF:01EE}"
+    },
+    {
+      "index": 495,
+      "label": "msg_d7c08b5dcb615da2e0b0f9269efffb9d",
+      "flags": 0,
+      "text": "{VAR:BDFF:01EF}"
+    },
+    {
+      "index": 496,
+      "label": "msg_579251f467f66daeef68f88ebd91d931",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F0}"
+    },
+    {
+      "index": 497,
+      "label": "msg_99b20077426f28322f3bd9cc2e5ec3ff",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F1}"
+    },
+    {
+      "index": 498,
+      "label": "msg_97b8c5b0a252baba6bdb2b628e2f874f",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F2}"
+    },
+    {
+      "index": 499,
+      "label": "msg_92e185ef7c739643e1006128955a87c0",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F3}"
+    },
+    {
+      "index": 500,
+      "label": "msg_ff2c560409e08c31dacce38e84da2a9d",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F4}"
+    },
+    {
+      "index": 501,
+      "label": "msg_71e015c5ee50cadc49407e2c458a1a37",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F5}"
+    },
+    {
+      "index": 502,
+      "label": "msg_7ea327f0dbb6c4becde88e9727dcef48",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F6}"
+    },
+    {
+      "index": 503,
+      "label": "WAZAINFO_503",
+      "flags": 0,
+      "text": "Pengguna menyemburkan air mendidih ke target.\nJurus ini juga dapat membuat target luka bakar."
+    },
+    {
+      "index": 504,
+      "label": "msg_d887c0eced670d6d6ee7bd50cfbd6410",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F8}"
+    },
+    {
+      "index": 505,
+      "label": "msg_3b6433b1dcf2162062cf823f313c929a",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F9}"
+    },
+    {
+      "index": 506,
+      "label": "msg_48a5faecbf3a7c2a59a16c7d315991ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:01FA}"
+    },
+    {
+      "index": 507,
+      "label": "msg_ea14637237ee81f5979185fbf2c0a39d",
+      "flags": 0,
+      "text": "{VAR:BDFF:01FB}"
+    },
+    {
+      "index": 508,
+      "label": "msg_569e228863c7d3b37ad6652eae811edf",
+      "flags": 0,
+      "text": "{VAR:BDFF:01FC}"
+    },
+    {
+      "index": 509,
+      "label": "WAZAINFO_509",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melempar target jauh-\njauh. Jurus ini juga dapat menurunkan stat\nDefense target."
+    },
+    {
+      "index": 510,
+      "label": "msg_bef918a7398af2b698fd1cbbe01fb8e5",
+      "flags": 0,
+      "text": "{VAR:BDFF:01FE}"
+    },
+    {
+      "index": 511,
+      "label": "msg_e12053f3c8eb0a184c7fd37a90ea62a4",
+      "flags": 0,
+      "text": "{VAR:BDFF:01FF}"
+    },
+    {
+      "index": 512,
+      "label": "msg_218195845e08e1c25a2b17ce0466fa12",
+      "flags": 0,
+      "text": "{VAR:BDFF:0200}"
+    },
+    {
+      "index": 513,
+      "label": "msg_1d41e95c39a9a52d36ffbf5dc4aa5b34",
+      "flags": 0,
+      "text": "{VAR:BDFF:0201}"
+    },
+    {
+      "index": 514,
+      "label": "msg_bc1b623d2be92f72212582df9c738fb6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0202}"
+    },
+    {
+      "index": 515,
+      "label": "msg_ee71d295fc35de9e44ac8cc83b9b0a1e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0203}"
+    },
+    {
+      "index": 516,
+      "label": "msg_50bb07a67412e3cbaead755cdd4f79e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0204}"
+    },
+    {
+      "index": 517,
+      "label": "msg_a67ba62bbc95a1fe42a46da21b2ddd58",
+      "flags": 0,
+      "text": "{VAR:BDFF:0205}"
+    },
+    {
+      "index": 518,
+      "label": "msg_0c08441caa19b4c33d3ae7bb79823400",
+      "flags": 0,
+      "text": "{VAR:BDFF:0206}"
+    },
+    {
+      "index": 519,
+      "label": "msg_609e33ff7cd0f6019a866184b30ff6fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0207}"
+    },
+    {
+      "index": 520,
+      "label": "msg_7e11b49caaa4334f17a355780dda36a1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0208}"
+    },
+    {
+      "index": 521,
+      "label": "WAZAINFO_521",
+      "flags": 0,
+      "text": "Pengguna melancarkan pukulan cepat, lalu\nsegera kembali ke Trainer-nya dengan\nkecepatan luar biasa."
+    },
+    {
+      "index": 522,
+      "label": "msg_f8a4390a100e3cee222d113e136955ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:020A}"
+    },
+    {
+      "index": 523,
+      "label": "WAZAINFO_523",
+      "flags": 0,
+      "text": "Pengguna menyerang target dengan menginjak\ntanah. Ini juga membuat target bergerak\nlebih lambat untuk sesaat."
+    },
+    {
+      "index": 524,
+      "label": "WAZAINFO_524",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan meniupkan napas dingin\nke target. Jurus ini selalu menghasilkan\ncritical hit."
+    },
+    {
+      "index": 525,
+      "label": "msg_733ff4ab12dec54849efe8e370787214",
+      "flags": 0,
+      "text": "{VAR:BDFF:020D}"
+    },
+    {
+      "index": 526,
+      "label": "WAZAINFO_526",
+      "flags": 0,
+      "text": "Pengguna meningkatkan Attack dan Sp. Atk\nuntuk sesaat dengan meluapkan emosinya."
+    },
+    {
+      "index": 527,
+      "label": "WAZAINFO_527",
+      "flags": 0,
+      "text": "Pengguna menangkap target dalam jaring\nberlistrik. Ini juga membuat target\nbergerak lebih lambat untuk sesaat."
+    },
+    {
+      "index": 528,
+      "label": "WAZAINFO_528",
+      "flags": 0,
+      "text": "Pengguna menerjang sambil diselimuti\nlistrik. Pengguna juga akan menerima\nsedikit damage."
+    },
+    {
+      "index": 529,
+      "label": "WAZAINFO_529",
+      "flags": 0,
+      "text": "Pengguna menerjang target sambil berputar\nseperti bor. Move ini memiliki peluang\nserangan kritis lebih tinggi."
+    },
+    {
+      "index": 530,
+      "label": "WAZAINFO_530",
+      "flags": 0,
+      "text": "Pengguna menyerang dua kali berturut-turut\ndengan bagian tubuhnya yang keras."
+    },
+    {
+      "index": 531,
+      "label": "msg_56ec88610bf0c53c69bda248781978fb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0213}"
+    },
+    {
+      "index": 532,
+      "label": "WAZAINFO_532",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan tanduknya untuk\nmenyerap energi target. Sebagian damage\nyang dihasilkan memulihkan HP pengguna."
+    },
+    {
+      "index": 533,
+      "label": "WAZAINFO_533",
+      "flags": 0,
+      "text": "Pengguna menebas target dengan pedang. Jurus ini\nmengabaikan perubahan stat apa pun yang ada\npada target."
+    },
+    {
+      "index": 534,
+      "label": "msg_1b76bfab40418de66e8d496458b73bf5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0216}"
+    },
+    {
+      "index": 535,
+      "label": "WAZAINFO_535",
+      "flags": 0,
+      "text": "Pengguna menghantam target dengan tubuhnya\nyang membara. Semakin berat pengguna\ndibanding target, semakin kuat move ini."
+    },
+    {
+      "index": 536,
+      "label": "msg_4f16de89a9140b6670aba4803bc49aba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0218}"
+    },
+    {
+      "index": 537,
+      "label": "msg_42e5cd2bd5ffea99b099d100e4bf938a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0219}"
+    },
+    {
+      "index": 538,
+      "label": "WAZAINFO_538",
+      "flags": 0,
+      "text": "Pengguna meningkatkan Defense untuk waktu\nyang lama dengan membungkus tubuhnya\ndalam kapas lembut."
+    },
+    {
+      "index": 539,
+      "label": "msg_996317d799c4325f4ff1553496f7c94c",
+      "flags": 0,
+      "text": "{VAR:BDFF:021B}"
+    },
+    {
+      "index": 540,
+      "label": "WAZAINFO_540",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan memadatkan\ngelombang psikis misterius. Move ini\nmenghasilkan damage fisik."
+    },
+    {
+      "index": 541,
+      "label": "msg_8c17e7308f7df26456e77e92742a2cf2",
+      "flags": 0,
+      "text": "{VAR:BDFF:021D}"
+    },
+    {
+      "index": 542,
+      "label": "WAZAINFO_542",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan membungkus\ntarget dalam angin kencang. Ini juga\ndapat membuat target bingung."
+    },
+    {
+      "index": 543,
+      "label": "msg_f5b11faf3f166d17bc776ba90b32141d",
+      "flags": 0,
+      "text": "{VAR:BDFF:021F}"
+    },
+    {
+      "index": 544,
+      "label": "msg_c9b08adbafa6b62184c327dd10fc9d70",
+      "flags": 0,
+      "text": "{VAR:BDFF:0220}"
+    },
+    {
+      "index": 545,
+      "label": "msg_57cbf466011931124928b32c9076c030",
+      "flags": 0,
+      "text": "{VAR:BDFF:0221}"
+    },
+    {
+      "index": 546,
+      "label": "WAZAINFO_546",
+      "flags": 0,
+      "text": "Pengguna menembakkan sinar cahaya ke target.\nTipe jurus ini berubah tergantung jenis Drive\nyang dibawa pengguna."
+    },
+    {
+      "index": 547,
+      "label": "WAZAINFO_547",
+      "flags": 0,
+      "text": "Pengguna menari anggun menghindari serangan\nsambil menyanyikan lagu kuno yang menggetarkan\nhati. Dapat membuat target mengantuk."
+    },
+    {
+      "index": 548,
+      "label": "WAZAINFO_548",
+      "flags": 0,
+      "text": "Pengguna menebas target dengan tanduk panjang.\nKekuatan aneh pada tanduknya memberi damage\nfisik ke target."
+    },
+    {
+      "index": 549,
+      "label": "msg_eb43a294e1b1032857c6259a43a0abee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0225}"
+    },
+    {
+      "index": 550,
+      "label": "msg_7b54c9a450a965fc6c7e803531a1f596",
+      "flags": 0,
+      "text": "{VAR:BDFF:0226}"
+    },
+    {
+      "index": 551,
+      "label": "msg_44c9cb9f011d378d41040f6c3012586f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0227}"
+    },
+    {
+      "index": 552,
+      "label": "msg_2e6c3610e884af4489a9d88915db1c23",
+      "flags": 0,
+      "text": "{VAR:BDFF:0228}"
+    },
+    {
+      "index": 553,
+      "label": "msg_d996976e1800feb468b9b4c01444d9f6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0229}"
+    },
+    {
+      "index": 554,
+      "label": "msg_284817eac5f61918b6872336499402f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:022A}"
+    },
+    {
+      "index": 555,
+      "label": "WAZAINFO_555",
+      "flags": 0,
+      "text": "Pengguna menggeram tanpa henti ke arah\ntarget untuk menurunkan Sp. Atk mereka\nuntuk sesaat."
+    },
+    {
+      "index": 556,
+      "label": "WAZAINFO_556",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menjatuhkan\nes tajam besar ke atas target. Ini juga\ndapat membuat target gentar."
+    },
+    {
+      "index": 557,
+      "label": "msg_d1758eabe02fb03aaceeb2a3b3e3a7cb",
+      "flags": 0,
+      "text": "{VAR:BDFF:022D}"
+    },
+    {
+      "index": 558,
+      "label": "msg_cc46810670d4bb2e7c5c03023d174f4c",
+      "flags": 0,
+      "text": "{VAR:BDFF:022E}"
+    },
+    {
+      "index": 559,
+      "label": "msg_3c6491b5411f21e3dd292a4127c42b93",
+      "flags": 0,
+      "text": "{VAR:BDFF:022F}"
+    },
+    {
+      "index": 560,
+      "label": "WAZAINFO_560",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menukik dari\nlangit ke target. Move ini bertipe\nFighting dan Flying sekaligus."
+    },
+    {
+      "index": 561,
+      "label": "msg_e1ed3eebe073ce6eeaaa49aac869222f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0231}"
+    },
+    {
+      "index": 562,
+      "label": "msg_ad42126f86897622d8bf8e6b51850974",
+      "flags": 0,
+      "text": "{VAR:BDFF:0232}"
+    },
+    {
+      "index": 563,
+      "label": "msg_c166b73e7755f0cac2b1f295bf4ec38a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0233}"
+    },
+    {
+      "index": 564,
+      "label": "WAZAINFO_564",
+      "flags": 0,
+      "text": "Pengguna memasang jaring lengket di kaki\ntarget. Jaring ini memperlambat gerakan\nPokémon lawan yang rentan saat menyentuhnya."
+    },
+    {
+      "index": 565,
+      "label": "msg_32a99b08a7f703bec1287fc3f87c6926",
+      "flags": 0,
+      "text": "{VAR:BDFF:0235}"
+    },
+    {
+      "index": 566,
+      "label": "WAZAINFO_566",
+      "flags": 0,
+      "text": "Pengguna menghilang ke dalam bayangan sejenak,\nlalu muncul menyerang target. Serangan ini\nbisa menembus jurus seperti Protect atau Detect."
+    },
+    {
+      "index": 567,
+      "label": "WAZAINFO_567",
+      "flags": 0,
+      "text": "Pengguna mengajak target bermain trick-or-treat.\nIni menambahkan tipe Ghost pada target."
+    },
+    {
+      "index": 568,
+      "label": "msg_045cb2cb5e961566a697a1963b49459e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0238}"
+    },
+    {
+      "index": 569,
+      "label": "msg_5763ce3c775ef434cde3201f15844821",
+      "flags": 0,
+      "text": "{VAR:BDFF:0239}"
+    },
+    {
+      "index": 570,
+      "label": "WAZAINFO_570",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan gelombang\nlistrik. Sebagian damage yang dihasilkan akan\nmemulihkan HP pengguna."
+    },
+    {
+      "index": 571,
+      "label": "WAZAINFO_571",
+      "flags": 0,
+      "text": "Pengguna menjatuhkan kutukan hutan pada target.\nIni menambahkan tipe Grass pada target."
+    },
+    {
+      "index": 572,
+      "label": "msg_6207808fb6207785c00495bcab5aed46",
+      "flags": 0,
+      "text": "{VAR:BDFF:023C}"
+    },
+    {
+      "index": 573,
+      "label": "WAZAINFO_573",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menurunkan suhu\nsecara drastis. Sangat efektif pada Pokémon\ntipe Water dan bisa membuat target membeku."
+    },
+    {
+      "index": 574,
+      "label": "WAZAINFO_574",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengeluarkan jeritan\nmanis yang melukai mental target."
+    },
+    {
+      "index": 575,
+      "label": "WAZAINFO_575",
+      "flags": 0,
+      "text": "Pengguna mengintimidasi target sebelum kembali\nke Trainer. Ini menurunkan stat Attack dan\nSp. Atk target untuk sementara."
+    },
+    {
+      "index": 576,
+      "label": "WAZAINFO_576",
+      "flags": 0,
+      "text": "Pengguna membalikkan semua perubahan stat\ntarget sehingga menjadi kebalikannya."
+    },
+    {
+      "index": 577,
+      "label": "WAZAINFO_577",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan kecupan penguras yang\nmencuri HP target untuk memulihkan HP sendiri."
+    },
+    {
+      "index": 578,
+      "label": "msg_47ad2bfede010a6f4d7ae211862faee4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0242}"
+    },
+    {
+      "index": 579,
+      "label": "msg_129de20399cde883c882c3b4efc9f568",
+      "flags": 0,
+      "text": "{VAR:BDFF:0243}"
+    },
+    {
+      "index": 580,
+      "label": "msg_a39877af09577d3c4620d8e1c98018a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0244}"
+    },
+    {
+      "index": 581,
+      "label": "msg_55b777505af327f1d671ca52e6ad28e6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0245}"
+    },
+    {
+      "index": 582,
+      "label": "msg_b28a9e4e35be1f33ab64010db9556f1d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0246}"
+    },
+    {
+      "index": 583,
+      "label": "WAZAINFO_583",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan bermain kasar.\nIni juga bisa menurunkan stat Attack target."
+    },
+    {
+      "index": 584,
+      "label": "WAZAINFO_584",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengembuskan angin\nperi untuk menghantam target."
+    },
+    {
+      "index": 585,
+      "label": "WAZAINFO_585",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan kekuatan bulan.\nIni juga bisa menurunkan stat Sp. Atk target."
+    },
+    {
+      "index": 586,
+      "label": "WAZAINFO_586",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan daya\nhancur suara ledakan dahsyat di area luas."
+    },
+    {
+      "index": 587,
+      "label": "msg_7e42eaa96d0d603e50b704d0d52bab97",
+      "flags": 0,
+      "text": "{VAR:BDFF:024B}"
+    },
+    {
+      "index": 588,
+      "label": "WAZAINFO_588",
+      "flags": 0,
+      "text": "Pengguna mengambil posisi bertahan dan melindungi\ndiri dari serangan. Perisai ini menurunkan stat\nAttack penyerang yang menyentuhnya langsung."
+    },
+    {
+      "index": 589,
+      "label": "msg_5b6f6498472f7264d46f53a0d22fc8b4",
+      "flags": 0,
+      "text": "{VAR:BDFF:024D}"
+    },
+    {
+      "index": 590,
+      "label": "msg_9c429e8c1a79b99428b2b3d9679146b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:024E}"
+    },
+    {
+      "index": 591,
+      "label": "WAZAINFO_591",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyelimuti target\ndalam badai berlian. Ini juga bisa menaikkan\nstat Defense pengguna."
+    },
+    {
+      "index": 592,
+      "label": "WAZAINFO_592",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyelimuti target\ndalam uap super panas. Ini juga bisa membuat\ntarget terbakar."
+    },
+    {
+      "index": 593,
+      "label": "WAZAINFO_593",
+      "flags": 0,
+      "text": "Pengguna memakai lubang hiperruang untuk muncul\ndi dekat target tanpa peringatan. Serangan ini\nbisa menembus jurus seperti Protect atau Detect."
+    },
+    {
+      "index": 594,
+      "label": "WAZAINFO_594",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan lima bintang lempar\ndari lendir yang diluncurkan berturut-turut."
+    },
+    {
+      "index": 595,
+      "label": "WAZAINFO_595",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menyemburkan api\nmembara khusus. Ini juga menurunkan stat\nSp. Atk target untuk sementara."
+    },
+    {
+      "index": 596,
+      "label": "WAZAINFO_596",
+      "flags": 0,
+      "text": "Pengguna menangkis serangan yang datang sambil\nmemberi damage pada penyerang yang menyentuhnya\nsecara langsung."
+    },
+    {
+      "index": 597,
+      "label": "msg_25e2b8b2b155d7f1b6ce08c0897b4d8f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0255}"
+    },
+    {
+      "index": 598,
+      "label": "WAZAINFO_598",
+      "flags": 0,
+      "text": "Pengguna memancarkan impuls aneh dari tubuhnya\nyang menurunkan stat Sp. Atk target sementara."
+    },
+    {
+      "index": 599,
+      "label": "msg_120e4f5716b8a66f6f4b5ab4f16b1723",
+      "flags": 0,
+      "text": "{VAR:BDFF:0257}"
+    },
+    {
+      "index": 600,
+      "label": "msg_af2550da30c3fc2f1e6aa3012d84ec8e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0258}"
+    },
+    {
+      "index": 601,
+      "label": "WAZAINFO_601",
+      "flags": 0,
+      "text": "Pengguna menyerap energi untuk menaikkan stat\nSp. Atk, Sp. Def, serta kecepatan gerak\nsementara. Jurus ini butuh waktu untuk dipakai."
+    },
+    {
+      "index": 602,
+      "label": "msg_e52f790147f8423c657213c2876acb64",
+      "flags": 0,
+      "text": "{VAR:BDFF:025A}"
+    },
+    {
+      "index": 603,
+      "label": "msg_8178d380b775410b844e18524dee2222",
+      "flags": 0,
+      "text": "{VAR:BDFF:025B}"
+    },
+    {
+      "index": 604,
+      "label": "msg_d89c2b02027e4c90bcacc2297d2480d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:025C}"
+    },
+    {
+      "index": 605,
+      "label": "WAZAINFO_605",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan kilatan cahaya kuat."
+    },
+    {
+      "index": 606,
+      "label": "msg_b991acf7ba202a8c5eecfef525dd6529",
+      "flags": 0,
+      "text": "{VAR:BDFF:025E}"
+    },
+    {
+      "index": 607,
+      "label": "msg_c5ec601e37039d0c619724c13ab648b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:025F}"
+    },
+    {
+      "index": 608,
+      "label": "msg_4a9385a157a18e8a3edbcb4ce91bda54",
+      "flags": 0,
+      "text": "{VAR:BDFF:0260}"
+    },
+    {
+      "index": 609,
+      "label": "WAZAINFO_609",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menggesekkan pipinya\nyang berlistrik. Ini membuat target lumpuh."
+    },
+    {
+      "index": 610,
+      "label": "msg_23ad4410752295622d27f0d9e5f62851",
+      "flags": 0,
+      "text": "{VAR:BDFF:0262}"
+    },
+    {
+      "index": 611,
+      "label": "WAZAINFO_611",
+      "flags": 0,
+      "text": "Pengguna mengerubungi target sehingga menerima\ndamage terus-menerus sementara. Target tidak\nbisa ditarik keluar dari pertarungan saat itu."
+    },
+    {
+      "index": 612,
+      "label": "WAZAINFO_612",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan pukulan yang membuat\ntinjunya makin keras. Ini menaikkan stat Attack\npengguna untuk sementara."
+    },
+    {
+      "index": 613,
+      "label": "WAZAINFO_613",
+      "flags": 0,
+      "text": "Pengguna melepaskan gelombang kehancuran untuk\nmenyerap HP target dan memulihkan HP sendiri."
+    },
+    {
+      "index": 614,
+      "label": "WAZAINFO_614",
+      "flags": 0,
+      "text": "Pengguna menciptakan banyak panah dari energi\ndalam tubuh dan menghujani target. Pokémon\ntipe Flying pun tetap bisa terkena jurus ini."
+    },
+    {
+      "index": 615,
+      "label": "WAZAINFO_615",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan melepaskan gelombang\nyang merayap di tanah. Pokémon yang terkena\ntidak bisa ditarik keluar dari pertarungan."
+    },
+    {
+      "index": 616,
+      "label": "WAZAINFO_616",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengumpulkan energi\ndari daratan dan memusatkannya pada target."
+    },
+    {
+      "index": 617,
+      "label": "WAZAINFO_617",
+      "flags": 0,
+      "text": "Pengguna menarik kekuatan dari Eternal Flower\nuntuk menembakkan sinar cahaya dahsyat.\nPengguna juga akan menerima sedikit damage."
+    },
+    {
+      "index": 618,
+      "label": "WAZAINFO_618",
+      "flags": 0,
+      "text": "Pengguna menyerang target dengan tak terhitung\nsinar cahaya yang berpendar putih kebiruan."
+    },
+    {
+      "index": 619,
+      "label": "WAZAINFO_619",
+      "flags": 0,
+      "text": "Pengguna menyerang target dengan mewujudkan\nkekuatan daratan menjadi bilah-bilah tajam."
+    },
+    {
+      "index": 620,
+      "label": "WAZAINFO_620",
+      "flags": 0,
+      "text": "Pengguna menukik dari langit berkecepatan tinggi.\nIni juga menurunkan stat Defense dan Sp. Def\npengguna sesaat."
+    },
+    {
+      "index": 621,
+      "label": "WAZAINFO_621",
+      "flags": 0,
+      "text": "Pengguna menyerang bertubi-tubi dengan banyak\nlengan. Serangan ini menembus Protect atau\nDetect, namun menurunkan stat Defense sementara."
+    },
+    {
+      "index": 622,
+      "label": "msg_ed77ee185a7fa90b1b9c1536d67ab304",
+      "flags": 0,
+      "text": "{VAR:BDFF:026E}"
+    },
+    {
+      "index": 623,
+      "label": "msg_9cf50c695a8495f38a928b3aecd7e215",
+      "flags": 0,
+      "text": "{VAR:BDFF:026F}"
+    },
+    {
+      "index": 624,
+      "label": "msg_d6292fc788f5195c49b1aae8d250139f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0270}"
+    },
+    {
+      "index": 625,
+      "label": "msg_0a2ffb0560760f6a3cf23410f4bddaca",
+      "flags": 0,
+      "text": "{VAR:BDFF:0271}"
+    },
+    {
+      "index": 626,
+      "label": "msg_0b6eccece88e8f3662a8a5988661c05f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0272}"
+    },
+    {
+      "index": 627,
+      "label": "msg_f98e891c35e0531718dc39ef999b5302",
+      "flags": 0,
+      "text": "{VAR:BDFF:0273}"
+    },
+    {
+      "index": 628,
+      "label": "msg_70e6024fb02451541c7141908f11580b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0274}"
+    },
+    {
+      "index": 629,
+      "label": "msg_77eabb8eb64155d29a7b6ef9e81919cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0275}"
+    },
+    {
+      "index": 630,
+      "label": "msg_675ab4db92112c6ccf43f920994a82d7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0276}"
+    },
+    {
+      "index": 631,
+      "label": "msg_2847dbb1dec36cb45bad720d61c6b5f2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0277}"
+    },
+    {
+      "index": 632,
+      "label": "msg_0125c9ffee6b51f2daa7eba0b53c833e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0278}"
+    },
+    {
+      "index": 633,
+      "label": "msg_5e9e021e0d33065cfb630ec141761759",
+      "flags": 0,
+      "text": "{VAR:BDFF:0279}"
+    },
+    {
+      "index": 634,
+      "label": "msg_3475018242129cb8211fc3f4c7e74d70",
+      "flags": 0,
+      "text": "{VAR:BDFF:027A}"
+    },
+    {
+      "index": 635,
+      "label": "msg_2671102c554f8ae6165382d03e635201",
+      "flags": 0,
+      "text": "{VAR:BDFF:027B}"
+    },
+    {
+      "index": 636,
+      "label": "msg_d69a7eee97d5a25de8f475f6a27dc4e6",
+      "flags": 0,
+      "text": "{VAR:BDFF:027C}"
+    },
+    {
+      "index": 637,
+      "label": "msg_8b3bc8256e9555c9de026bfdc08b3b7f",
+      "flags": 0,
+      "text": "{VAR:BDFF:027D}"
+    },
+    {
+      "index": 638,
+      "label": "msg_6027fdcbce027c6aa6c9f43020025b25",
+      "flags": 0,
+      "text": "{VAR:BDFF:027E}"
+    },
+    {
+      "index": 639,
+      "label": "msg_5e70763e231f196f8030b7232d7f51c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:027F}"
+    },
+    {
+      "index": 640,
+      "label": "msg_2b50af8b4fd4137633b0f7ffeeda2040",
+      "flags": 0,
+      "text": "{VAR:BDFF:0280}"
+    },
+    {
+      "index": 641,
+      "label": "msg_888156715e289e6be962c85dd4949fed",
+      "flags": 0,
+      "text": "{VAR:BDFF:0281}"
+    },
+    {
+      "index": 642,
+      "label": "msg_47f9903ae145050780f6fbca6effd9dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0282}"
+    },
+    {
+      "index": 643,
+      "label": "msg_a71b740ca84c5717f9f0943e3396fdf0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0283}"
+    },
+    {
+      "index": 644,
+      "label": "msg_6680cf0479f6fea66c68b923eb1d3364",
+      "flags": 0,
+      "text": "{VAR:BDFF:0284}"
+    },
+    {
+      "index": 645,
+      "label": "msg_e386fd3d50aa1cdd0a9eba5a42ee95f8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0285}"
+    },
+    {
+      "index": 646,
+      "label": "msg_a96566c17ef1f25b9399d913f0ec94c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0286}"
+    },
+    {
+      "index": 647,
+      "label": "msg_0b4d9b9714e29e03ca8a43c761d953d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0287}"
+    },
+    {
+      "index": 648,
+      "label": "msg_4595a476f629eef33b2de46ae4737406",
+      "flags": 0,
+      "text": "{VAR:BDFF:0288}"
+    },
+    {
+      "index": 649,
+      "label": "msg_db6869c99bf906806dec96e6948f17ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0289}"
+    },
+    {
+      "index": 650,
+      "label": "msg_523ce24e0d0350240fb0aecae91fc6fd",
+      "flags": 0,
+      "text": "{VAR:BDFF:028A}"
+    },
+    {
+      "index": 651,
+      "label": "msg_f473955f03f8d0775c6e51065652d688",
+      "flags": 0,
+      "text": "{VAR:BDFF:028B}"
+    },
+    {
+      "index": 652,
+      "label": "msg_be83bacd5b194f29b95e61566730bfea",
+      "flags": 0,
+      "text": "{VAR:BDFF:028C}"
+    },
+    {
+      "index": 653,
+      "label": "msg_fc95286c58f190616da9e907019557fc",
+      "flags": 0,
+      "text": "{VAR:BDFF:028D}"
+    },
+    {
+      "index": 654,
+      "label": "msg_ce19bd3e41dfc02954eb5e4ed411ee5c",
+      "flags": 0,
+      "text": "{VAR:BDFF:028E}"
+    },
+    {
+      "index": 655,
+      "label": "msg_a758e840a1d6c2c9a4f1a8e86a928c4d",
+      "flags": 0,
+      "text": "{VAR:BDFF:028F}"
+    },
+    {
+      "index": 656,
+      "label": "msg_4a4b32f589d0efc27f9f64010a025148",
+      "flags": 0,
+      "text": "{VAR:BDFF:0290}"
+    },
+    {
+      "index": 657,
+      "label": "msg_921f1aea22361d3b54d7683197af05bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0291}"
+    },
+    {
+      "index": 658,
+      "label": "msg_6f3c685b1d24c731c1f29323189fe6de",
+      "flags": 0,
+      "text": "{VAR:BDFF:0292}"
+    },
+    {
+      "index": 659,
+      "label": "WAZAINFO_659",
+      "flags": 0,
+      "text": "Pengguna memulihkan sejumlah HP dengan menyapu\npasir di sekitarnya lalu menyerap pasir itu\nke dalam tubuhnya."
+    },
+    {
+      "index": 660,
+      "label": "WAZAINFO_660",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan kekuatan dahsyat,\ntetapi jurus ini hanya berhasil jika langsung\ndipakai saat memasuki pertarungan."
+    },
+    {
+      "index": 661,
+      "label": "msg_efc30cb795b6412662ce1337c0100ece",
+      "flags": 0,
+      "text": "{VAR:BDFF:0295}"
+    },
+    {
+      "index": 662,
+      "label": "msg_acbf61b134f12ddcdb7d987f590169f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0296}"
+    },
+    {
+      "index": 663,
+      "label": "msg_b1c3b673beac3d5c3512469aa0910efe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0297}"
+    },
+    {
+      "index": 664,
+      "label": "msg_1f743555c208a605a4643c7c5b4aaf0f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0298}"
+    },
+    {
+      "index": 665,
+      "label": "WAZAINFO_665",
+      "flags": 0,
+      "text": "Pengguna mengayunkan tinju kuat nan berat ke\ntarget. Jurus ini juga menurunkan kecepatan\ngerak pengguna sesaat."
+    },
+    {
+      "index": 666,
+      "label": "msg_c15800855bace4ea18298031292ba18b",
+      "flags": 0,
+      "text": "{VAR:BDFF:029A}"
+    },
+    {
+      "index": 667,
+      "label": "msg_4c3f50c599d9109ca7401b77af18f867",
+      "flags": 0,
+      "text": "{VAR:BDFF:029B}"
+    },
+    {
+      "index": 668,
+      "label": "msg_1f1cccddcd801ccc2935f57dd1551c86",
+      "flags": 0,
+      "text": "{VAR:BDFF:029C}"
+    },
+    {
+      "index": 669,
+      "label": "WAZAINFO_669",
+      "flags": 0,
+      "text": "Pengguna menghimpun cahaya melimpah lalu\nmenyalurkannya menjadi pedang raksasa untuk\nmenebas. Jurus ini butuh waktu untuk beraksi."
+    },
+    {
+      "index": 670,
+      "label": "WAZAINFO_670",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menghujani target\nmemakai dedaunan."
+    },
+    {
+      "index": 671,
+      "label": "msg_8f42c1f1ba236b7390aeb13d0943de3b",
+      "flags": 0,
+      "text": "{VAR:BDFF:029F}"
+    },
+    {
+      "index": 672,
+      "label": "msg_b86c22252a29cb3db99cbe0999dfd898",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A0}"
+    },
+    {
+      "index": 673,
+      "label": "msg_654bc9adde458b7a09f6ffdfd9904bcd",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A1}"
+    },
+    {
+      "index": 674,
+      "label": "msg_91c280f048dc470447e1fa92029fabff",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A2}"
+    },
+    {
+      "index": 675,
+      "label": "msg_39424b3e21f2684c721cf8ac19d4a734",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A3}"
+    },
+    {
+      "index": 676,
+      "label": "msg_1b579af21f2c99f042c3be726e56c061",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A4}"
+    },
+    {
+      "index": 677,
+      "label": "msg_48c34c01ae0bc4a7dac1e16676601762",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A5}"
+    },
+    {
+      "index": 678,
+      "label": "msg_6354d829b31a9c59505e41eb306a115e",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A6}"
+    },
+    {
+      "index": 679,
+      "label": "WAZAINFO_679",
+      "flags": 0,
+      "text": "Pengguna menerjang target dengan sekuat tenaga.\nStat Attack target juga turun untuk sementara."
+    },
+    {
+      "index": 680,
+      "label": "msg_f6378265f432543789b7f6938bcbb48a",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A8}"
+    },
+    {
+      "index": 681,
+      "label": "msg_364f3952b67751bd9086f3022cf9ee56",
+      "flags": 0,
+      "text": "{VAR:BDFF:02A9}"
+    },
+    {
+      "index": 682,
+      "label": "msg_45c21535e85fcc2f38647cc0466bc893",
+      "flags": 0,
+      "text": "{VAR:BDFF:02AA}"
+    },
+    {
+      "index": 683,
+      "label": "msg_aed08d67252457a56705e3374b66c69c",
+      "flags": 0,
+      "text": "{VAR:BDFF:02AB}"
+    },
+    {
+      "index": 684,
+      "label": "msg_2ab4568c3f2dc2a6609f559d651cad7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:02AC}"
+    },
+    {
+      "index": 685,
+      "label": "msg_d6d0dff3bce7185fe295c2b875a9a7d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:02AD}"
+    },
+    {
+      "index": 686,
+      "label": "msg_378fcb20f7879409fec7550a2173cb29",
+      "flags": 0,
+      "text": "{VAR:BDFF:02AE}"
+    },
+    {
+      "index": 687,
+      "label": "WAZAINFO_687",
+      "flags": 0,
+      "text": "Pengguna menembakkan sinar dahsyat yang\nmenghanguskan arena seakan mengukir huruf Z."
+    },
+    {
+      "index": 688,
+      "label": "msg_2f56635ff66fc9a4c6396cd956e5efc4",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B0}"
+    },
+    {
+      "index": 689,
+      "label": "msg_cad244b39cbd1c4c8dae69184f0c10e4",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B1}"
+    },
+    {
+      "index": 690,
+      "label": "msg_e3ffc7eedf38e49af3355023f7b818ec",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B2}"
+    },
+    {
+      "index": 691,
+      "label": "msg_f52a322c8c73f5dc036068c4a2c8d604",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B3}"
+    },
+    {
+      "index": 692,
+      "label": "msg_9b77691c5a0fbf2f44500216d663000c",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B4}"
+    },
+    {
+      "index": 693,
+      "label": "WAZAINFO_693",
+      "flags": 0,
+      "text": "Pengguna menyerang segala sesuatu di sekitar\ndengan mengayunkan tubuh secara brutal."
+    },
+    {
+      "index": 694,
+      "label": "msg_38219a1c8cc549529f7b43b9cb83214a",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B6}"
+    },
+    {
+      "index": 695,
+      "label": "msg_c206de2197ec9da26876adee5b9cafe2",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B7}"
+    },
+    {
+      "index": 696,
+      "label": "msg_33674fdd6124b22007169f547ef96d18",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B8}"
+    },
+    {
+      "index": 697,
+      "label": "msg_e01ae458469a497a4e093119ac0c418d",
+      "flags": 0,
+      "text": "{VAR:BDFF:02B9}"
+    },
+    {
+      "index": 698,
+      "label": "msg_416684a878b2ba274230239518402c40",
+      "flags": 0,
+      "text": "{VAR:BDFF:02BA}"
+    },
+    {
+      "index": 699,
+      "label": "msg_ddec8cbcc14d6a30d6250d78c2593cb1",
+      "flags": 0,
+      "text": "{VAR:BDFF:02BB}"
+    },
+    {
+      "index": 700,
+      "label": "msg_87baaecb48543ad54c16128e93094570",
+      "flags": 0,
+      "text": "{VAR:BDFF:02BC}"
+    },
+    {
+      "index": 701,
+      "label": "msg_95beb45747b806a0a529acaa6dcd0bbe",
+      "flags": 0,
+      "text": "{VAR:BDFF:02BD}"
+    },
+    {
+      "index": 702,
+      "label": "msg_5dbd5387b57c4fa086c9fb0c52a8c657",
+      "flags": 0,
+      "text": "{VAR:BDFF:02BE}"
+    },
+    {
+      "index": 703,
+      "label": "msg_5f6aab0feb808b434dc89edde249e0d6",
+      "flags": 0,
+      "text": "{VAR:BDFF:02BF}"
+    },
+    {
+      "index": 704,
+      "label": "msg_39258317736fc2a3f6a295afa9dc39d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:02C0}"
+    },
+    {
+      "index": 705,
+      "label": "WAZAINFO_705",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan menembakkan sinar\nkuat. Hentakannya menurunkan stat Sp. Atk\npengguna selama beberapa waktu."
+    },
+    {
+      "index": 706,
+      "label": "WAZAINFO_706",
+      "flags": 0,
+      "text": "Pengguna menggigit target memakai kekuatan\npsikis. Jurus ini juga dapat menghancurkan\npelindung seperti Light Screen dan Reflect."
+    },
+    {
+      "index": 707,
+      "label": "msg_c39befe48caad52a8439c1e2976e1e8e",
+      "flags": 0,
+      "text": "{VAR:BDFF:02C3}"
+    },
+    {
+      "index": 708,
+      "label": "WAZAINFO_708",
+      "flags": 0,
+      "text": "Pengguna memukul target dengan tulang bersemayam\nroh. Jurus ini juga dapat menurunkan stat\nDefense target."
+    },
+    {
+      "index": 709,
+      "label": "msg_b634dc3d5dde04a04835b7f3ab02f2b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:02C5}"
+    },
+    {
+      "index": 710,
+      "label": "WAZAINFO_710",
+      "flags": 0,
+      "text": "Pengguna menabrak target dengan semburan air\npenuh tenaga. Ini juga bisa menurunkan stat\nDefense target."
+    },
+    {
+      "index": 711,
+      "label": "msg_6253603adfaacddf6ef97d1fcf106d96",
+      "flags": 0,
+      "text": "{VAR:BDFF:02C7}"
+    },
+    {
+      "index": 712,
+      "label": "WAZAINFO_712",
+      "flags": 0,
+      "text": "Pengguna bersembunyi di bayangan target, mencuri\nsemua peningkatan stat milik target, lalu\nmenyerangnya."
+    },
+    {
+      "index": 713,
+      "label": "msg_1b8ad11e68283146b2ea05537dfb89fb",
+      "flags": 0,
+      "text": "{VAR:BDFF:02C9}"
+    },
+    {
+      "index": 714,
+      "label": "msg_8ec707a572b6bbdff6160f42bc7a8dd7",
+      "flags": 0,
+      "text": "{VAR:BDFF:02CA}"
+    },
+    {
+      "index": 715,
+      "label": "msg_c1589892d5f2ede3ffcb10db0b958bd4",
+      "flags": 0,
+      "text": "{VAR:BDFF:02CB}"
+    },
+    {
+      "index": 716,
+      "label": "msg_2f5d0c60e39a7c5e9bf6ed3a7c984b2c",
+      "flags": 0,
+      "text": "{VAR:BDFF:02CC}"
+    },
+    {
+      "index": 717,
+      "label": "msg_f311e93a8b0023faad5dceca28d7c3cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:02CD}"
+    },
+    {
+      "index": 718,
+      "label": "msg_427e9651daa62d7b1d59a17c9aca2529",
+      "flags": 0,
+      "text": "{VAR:BDFF:02CE}"
+    },
+    {
+      "index": 719,
+      "label": "msg_f7efcc14b788ca1a457af728b58b1c52",
+      "flags": 0,
+      "text": "{VAR:BDFF:02CF}"
+    },
+    {
+      "index": 720,
+      "label": "msg_8e806f9f57802a33b30b73a06950ef26",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D0}"
+    },
+    {
+      "index": 721,
+      "label": "WAZAINFO_721",
+      "flags": 0,
+      "text": "Pengguna menyerang memakai tinju bermuatan\nlistrik. Peluang critical hit lebih tinggi dan\njurus ini dapat membuat target gentar."
+    },
+    {
+      "index": 722,
+      "label": "msg_6df9085d313ce6f7ba481922d2e55df5",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D2}"
+    },
+    {
+      "index": 723,
+      "label": "msg_a86d78b5a2848ae65caf259e9ad3f45d",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D3}"
+    },
+    {
+      "index": 724,
+      "label": "msg_c4268feab7a428365dc5e7d54ab4f1f2",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D4}"
+    },
+    {
+      "index": 725,
+      "label": "msg_c002bada69313524a1fd06b2be7f79e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D5}"
+    },
+    {
+      "index": 726,
+      "label": "msg_5bc3c47882aa7e09421942ade7737e67",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D6}"
+    },
+    {
+      "index": 727,
+      "label": "msg_d30ec4f06679f1f3cc5d2f448021cb44",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D7}"
+    },
+    {
+      "index": 728,
+      "label": "msg_e7d985f6f4a70daec0c606265abeed8d",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D8}"
+    },
+    {
+      "index": 729,
+      "label": "msg_be339648154aca819305c7032cabc065",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D9}"
+    },
+    {
+      "index": 730,
+      "label": "msg_25591179d35ac63a5bf6fc933768b467",
+      "flags": 0,
+      "text": "{VAR:BDFF:02DA}"
+    },
+    {
+      "index": 731,
+      "label": "msg_97aaddb5287650ce4df0c2031872d129",
+      "flags": 0,
+      "text": "{VAR:BDFF:02DB}"
+    },
+    {
+      "index": 732,
+      "label": "msg_c3098fcee29046a26a30bbe5cbd02917",
+      "flags": 0,
+      "text": "{VAR:BDFF:02DC}"
+    },
+    {
+      "index": 733,
+      "label": "msg_06eb7e7b329420ad0758fef984884f07",
+      "flags": 0,
+      "text": "{VAR:BDFF:02DD}"
+    },
+    {
+      "index": 734,
+      "label": "msg_c327ae9c2642f75859c0f25c8b37b1e5",
+      "flags": 0,
+      "text": "{VAR:BDFF:02DE}"
+    },
+    {
+      "index": 735,
+      "label": "msg_e7ad262ded6618eb40c8db0d4099f14a",
+      "flags": 0,
+      "text": "{VAR:BDFF:02DF}"
+    },
+    {
+      "index": 736,
+      "label": "msg_708d9c47332178b69deeed4318393886",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E0}"
+    },
+    {
+      "index": 737,
+      "label": "msg_bcf16bc2a2b3c7c3311034c9233344b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E1}"
+    },
+    {
+      "index": 738,
+      "label": "msg_608405617d091d342bb30a189abf3760",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E2}"
+    },
+    {
+      "index": 739,
+      "label": "msg_204a966a89a2499a59a59191ba86aa69",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E3}"
+    },
+    {
+      "index": 740,
+      "label": "msg_f56603bfc4df6445829bef724d4a5161",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E4}"
+    },
+    {
+      "index": 741,
+      "label": "msg_7e70a28330c65ea21c33d05c97ae73e9",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E5}"
+    },
+    {
+      "index": 742,
+      "label": "WAZAINFO_742",
+      "flags": 0,
+      "text": "Pengguna berputar pada mur segi enam di dadanya\ndan menghantam target dua kali berturut-turut.\nDapat membuat target gentar."
+    },
+    {
+      "index": 743,
+      "label": "msg_a55b001e33b7e199f7866f45264ee074",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E7}"
+    },
+    {
+      "index": 744,
+      "label": "msg_4857f3cf3ad1265ab6ef54b143a4838d",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E8}"
+    },
+    {
+      "index": 745,
+      "label": "msg_5db0f1443327fcc3c802596158057d3e",
+      "flags": 0,
+      "text": "{VAR:BDFF:02E9}"
+    },
+    {
+      "index": 746,
+      "label": "msg_f102163161ff0976b3460c9cb05359ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:02EA}"
+    },
+    {
+      "index": 747,
+      "label": "msg_827e54976e082cbf4d6ac610a10b0fa4",
+      "flags": 0,
+      "text": "{VAR:BDFF:02EB}"
+    },
+    {
+      "index": 748,
+      "label": "WAZAINFO_748",
+      "flags": 0,
+      "text": "Pengguna mempertaruhkan segalanya dan menaikkan\nsemua stat sementara. Sebagai gantinya, pengguna\ntak bisa ditarik keluar pertarungan sementara."
+    },
+    {
+      "index": 749,
+      "label": "msg_8efd348f0feb91d99c18724bd97b2118",
+      "flags": 0,
+      "text": "{VAR:BDFF:02ED}"
+    },
+    {
+      "index": 750,
+      "label": "msg_523b7a5c34df802a8ad19d479b298c33",
+      "flags": 0,
+      "text": "{VAR:BDFF:02EE}"
+    },
+    {
+      "index": 751,
+      "label": "msg_c9b0b276568751618b7106b56c64c2f7",
+      "flags": 0,
+      "text": "{VAR:BDFF:02EF}"
+    },
+    {
+      "index": 752,
+      "label": "msg_2c40d9285733b6d35b9cdf92adc11143",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F0}"
+    },
+    {
+      "index": 753,
+      "label": "WAZAINFO_753",
+      "flags": 0,
+      "text": "Pengguna mengunci target agar tidak bisa kabur.\nJurus ini juga terus menurunkan stat Defense\ndan Sp. Def target selama beberapa waktu."
+    },
+    {
+      "index": 754,
+      "label": "msg_cec745d36087cbc6ab157aac12696d71",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F2}"
+    },
+    {
+      "index": 755,
+      "label": "msg_008021a0c658248441cd829a937e961e",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F3}"
+    },
+    {
+      "index": 756,
+      "label": "msg_9ffd4c81e8c201806b94a71658118bae",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F4}"
+    },
+    {
+      "index": 757,
+      "label": "msg_d93ced31776eae8021db05daaa6919b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F5}"
+    },
+    {
+      "index": 758,
+      "label": "msg_67aed04c94fcc972a074b462b9449c2b",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F6}"
+    },
+    {
+      "index": 759,
+      "label": "msg_428b66f9baba02f37c4c1d18b7b75efb",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F7}"
+    },
+    {
+      "index": 760,
+      "label": "msg_8a71e7fc68b11553af96232e8cc6b4a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F8}"
+    },
+    {
+      "index": 761,
+      "label": "msg_046006ddf0015aeef8fa6676ac4a5346",
+      "flags": 0,
+      "text": "{VAR:BDFF:02F9}"
+    },
+    {
+      "index": 762,
+      "label": "msg_ca33220010aa299b81e7708885722490",
+      "flags": 0,
+      "text": "{VAR:BDFF:02FA}"
+    },
+    {
+      "index": 763,
+      "label": "msg_56d332531b7f37a2dba3137615d83cc3",
+      "flags": 0,
+      "text": "{VAR:BDFF:02FB}"
+    },
+    {
+      "index": 764,
+      "label": "msg_6554cb173116f368fc7f549b29b3641d",
+      "flags": 0,
+      "text": "{VAR:BDFF:02FC}"
+    },
+    {
+      "index": 765,
+      "label": "msg_873fa8675bf7abe09e0024561f65dce1",
+      "flags": 0,
+      "text": "{VAR:BDFF:02FD}"
+    },
+    {
+      "index": 766,
+      "label": "msg_c6b5a1afeda188b3d993cbc1e90afc36",
+      "flags": 0,
+      "text": "{VAR:BDFF:02FE}"
+    },
+    {
+      "index": 767,
+      "label": "msg_2cfe36c0ffbd0553774f7140a6ffea28",
+      "flags": 0,
+      "text": "{VAR:BDFF:02FF}"
+    },
+    {
+      "index": 768,
+      "label": "msg_099480f273c9a227d66a4c4a79904a2a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0300}"
+    },
+    {
+      "index": 769,
+      "label": "msg_43925ad7d1e8b3e67b82404afc1aaeab",
+      "flags": 0,
+      "text": "{VAR:BDFF:0301}"
+    },
+    {
+      "index": 770,
+      "label": "msg_4a03a86a190239e67e33ebc545d6b089",
+      "flags": 0,
+      "text": "{VAR:BDFF:0302}"
+    },
+    {
+      "index": 771,
+      "label": "msg_c8e66bf22297c8a2b0a7b147a1bf8b5d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0303}"
+    },
+    {
+      "index": 772,
+      "label": "msg_fcbc8f1b172fe4c59b8fbc05fc6f2ddb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0304}"
+    },
+    {
+      "index": 773,
+      "label": "msg_d2df1545950ca71e3765a48214faea03",
+      "flags": 0,
+      "text": "{VAR:BDFF:0305}"
+    },
+    {
+      "index": 774,
+      "label": "msg_cece73bcf8cb85851c50c2fab0e9cd86",
+      "flags": 0,
+      "text": "{VAR:BDFF:0306}"
+    },
+    {
+      "index": 775,
+      "label": "msg_8225bba78cd869a4a7fd2429af9f83bf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0307}"
+    },
+    {
+      "index": 776,
+      "label": "msg_c5e510f76686932f7061dfafeffc1db3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0308}"
+    },
+    {
+      "index": 777,
+      "label": "msg_168b37a5f7099bdbe5abb5a6fe4ddfd7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0309}"
+    },
+    {
+      "index": 778,
+      "label": "msg_9fc30ab41abe9df8db2bae55170e3c43",
+      "flags": 0,
+      "text": "{VAR:BDFF:030A}"
+    },
+    {
+      "index": 779,
+      "label": "msg_00bce810392a281f59942f41579b6847",
+      "flags": 0,
+      "text": "{VAR:BDFF:030B}"
+    },
+    {
+      "index": 780,
+      "label": "msg_381ea24bf8ce58fba16a931c582f42b9",
+      "flags": 0,
+      "text": "{VAR:BDFF:030C}"
+    },
+    {
+      "index": 781,
+      "label": "msg_b5e75b366d393aebc06718a67701f2c1",
+      "flags": 0,
+      "text": "{VAR:BDFF:030D}"
+    },
+    {
+      "index": 782,
+      "label": "msg_863e6fea1c563cae166afd169d09696e",
+      "flags": 0,
+      "text": "{VAR:BDFF:030E}"
+    },
+    {
+      "index": 783,
+      "label": "WAZAINFO_783",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan energi pipinya untuk\nmenaikkan kecepatan gerak dan Attack sesaat.\nTipe jurus berubah sesuai wujud Morpeko."
+    },
+    {
+      "index": 784,
+      "label": "WAZAINFO_784",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan mengayunkan ekornya\nyang keras secara liar. Ini juga menurunkan stat\nAttack target untuk sementara."
+    },
+    {
+      "index": 785,
+      "label": "msg_9c54f5fad29a575d071d3952af4282e1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0311}"
+    },
+    {
+      "index": 786,
+      "label": "WAZAINFO_786",
+      "flags": 0,
+      "text": "Pengguna memetik gitar atau gitar bas, memicu\ngema besar dan getaran kuat ke arah target."
+    },
+    {
+      "index": 787,
+      "label": "msg_ec6f0be4311069ebf4f095afa02e65d2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0313}"
+    },
+    {
+      "index": 788,
+      "label": "msg_9613ad1bf63560bfaeaf133fee05ce76",
+      "flags": 0,
+      "text": "{VAR:BDFF:0314}"
+    },
+    {
+      "index": 789,
+      "label": "msg_67798297f73e6d9018cc7ffccad6d7b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0315}"
+    },
+    {
+      "index": 790,
+      "label": "msg_e27aad2351015b0b668a06fd099d0889",
+      "flags": 0,
+      "text": "{VAR:BDFF:0316}"
+    },
+    {
+      "index": 791,
+      "label": "msg_eaeb5a1e8645f5a7e2fd27788286ab2b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0317}"
+    },
+    {
+      "index": 792,
+      "label": "msg_6e016595fd096525752fa00ccffad64f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0318}"
+    },
+    {
+      "index": 793,
+      "label": "msg_7aa7ca5e88e71523de19d8ebda58e5cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0319}"
+    },
+    {
+      "index": 794,
+      "label": "WAZAINFO_794",
+      "flags": 0,
+      "text": "Pengguna menyerang membabi buta dengan daun\nbawang tebalnya. Namun, pengguna terhuyung\ndan tidak bisa bergerak sesaat."
+    },
+    {
+      "index": 795,
+      "label": "msg_5644f3a2c99845ffaa7a92a6124e6a56",
+      "flags": 0,
+      "text": "{VAR:BDFF:031B}"
+    },
+    {
+      "index": 796,
+      "label": "WAZAINFO_796",
+      "flags": 0,
+      "text": "Pengguna menembakkan sinar baja dahsyat yang\ndikumpulkan dari seluruh tubuhnya. Pengguna\njuga ikut menerima sejumlah damage."
+    },
+    {
+      "index": 797,
+      "label": "msg_5cf12bb2cc62fc726e76a8cd8725243e",
+      "flags": 0,
+      "text": "{VAR:BDFF:031D}"
+    },
+    {
+      "index": 798,
+      "label": "msg_ca6f1bd947728a30d21aaad5274b2eee",
+      "flags": 0,
+      "text": "{VAR:BDFF:031E}"
+    },
+    {
+      "index": 799,
+      "label": "WAZAINFO_799",
+      "flags": 0,
+      "text": "Pengguna menembakkan lima rentetan sisik secara\nberuntun. Ini menaikkan kecepatan gerak tetapi\njuga menurunkan stat Defense sesaat."
+    },
+    {
+      "index": 800,
+      "label": "WAZAINFO_800",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan energi dari angkasa.\nIni menaikkan stat Sp. Atk beberapa waktu.\nJurus ini butuh waktu untuk dilancarkan."
+    },
+    {
+      "index": 801,
+      "label": "msg_2c13fa6ea67cabc1da1fe84026cc5f35",
+      "flags": 0,
+      "text": "{VAR:BDFF:0321}"
+    },
+    {
+      "index": 802,
+      "label": "msg_fb09d53cc988ef737e24021c06c74854",
+      "flags": 0,
+      "text": "{VAR:BDFF:0322}"
+    },
+    {
+      "index": 803,
+      "label": "msg_7fdad5f1f11dd1d301aea9669cc05235",
+      "flags": 0,
+      "text": "{VAR:BDFF:0323}"
+    },
+    {
+      "index": 804,
+      "label": "msg_47e9ad7dd673473c8081c73e10bdd23b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0324}"
+    },
+    {
+      "index": 805,
+      "label": "msg_f9aac619c203780989cf4fcb6752cac4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0325}"
+    },
+    {
+      "index": 806,
+      "label": "msg_5d6828971fce93d967453170b2d7b741",
+      "flags": 0,
+      "text": "{VAR:BDFF:0326}"
+    },
+    {
+      "index": 807,
+      "label": "msg_06c0e4e4c612213339dc2e0b9c397a36",
+      "flags": 0,
+      "text": "{VAR:BDFF:0327}"
+    },
+    {
+      "index": 808,
+      "label": "msg_bcf52f8d89823944467d413511a5121b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0328}"
+    },
+    {
+      "index": 809,
+      "label": "msg_791799af4da416d42b8a3d61b6492ec7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0329}"
+    },
+    {
+      "index": 810,
+      "label": "msg_d94944a9db8e9bd4c18fab11f4dc650c",
+      "flags": 0,
+      "text": "{VAR:BDFF:032A}"
+    },
+    {
+      "index": 811,
+      "label": "msg_53f041d4c128c39c35b98ad47b5b3d13",
+      "flags": 0,
+      "text": "{VAR:BDFF:032B}"
+    },
+    {
+      "index": 812,
+      "label": "WAZAINFO_812",
+      "flags": 0,
+      "text": "Pengguna melancarkan pukulan cepat, lalu\nsegera kembali ke Trainer-nya dengan\nkecepatan luar biasa."
+    },
+    {
+      "index": 813,
+      "label": "WAZAINFO_813",
+      "flags": 0,
+      "text": "Pengguna melancarkan tiga tendangan beruntun.\nJangkauan serangan makin lebar tiap kali\npengguna melompat untuk menendang."
+    },
+    {
+      "index": 814,
+      "label": "WAZAINFO_814",
+      "flags": 0,
+      "text": "Pengguna menghantam target dengan sayapnya\nuntuk memberi dua serangan berturut-turut."
+    },
+    {
+      "index": 815,
+      "label": "WAZAINFO_815",
+      "flags": 0,
+      "text": "Pengguna melempar pasir panas membara ke target.\nJurus ini juga dapat membuat target luka bakar."
+    },
+    {
+      "index": 816,
+      "label": "msg_46e6e53da28148e6803bebc311667aad",
+      "flags": 0,
+      "text": "{VAR:BDFF:0330}"
+    },
+    {
+      "index": 817,
+      "label": "msg_c76f278132f700c5caeb51f142afd703",
+      "flags": 0,
+      "text": "{VAR:BDFF:0331}"
+    },
+    {
+      "index": 818,
+      "label": "msg_993d202b67886a0e9b688972b5553570",
+      "flags": 0,
+      "text": "{VAR:BDFF:0332}"
+    },
+    {
+      "index": 819,
+      "label": "msg_23cc3984148d7ca47716dc3e31309063",
+      "flags": 0,
+      "text": "{VAR:BDFF:0333}"
+    },
+    {
+      "index": 820,
+      "label": "msg_4603521313d8af4b0530e01f0486f06c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0334}"
+    },
+    {
+      "index": 821,
+      "label": "msg_7842d4179bc351e4cd577ecf9c2a6d18",
+      "flags": 0,
+      "text": "{VAR:BDFF:0335}"
+    },
+    {
+      "index": 822,
+      "label": "msg_2a5a06ec03665f0076861a9f083a24ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0336}"
+    },
+    {
+      "index": 823,
+      "label": "msg_715bebdd504d32d2f2782902bdfcc1c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0337}"
+    },
+    {
+      "index": 824,
+      "label": "msg_5968ff74ac0748a99cfb1d73ca9bd2cd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0338}"
+    },
+    {
+      "index": 825,
+      "label": "msg_c1ed58145be946eb095e292e421e6dd0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0339}"
+    },
+    {
+      "index": 826,
+      "label": "msg_64a6a9d33044509f1c457c4dc32f4b00",
+      "flags": 0,
+      "text": "{VAR:BDFF:033A}"
+    },
+    {
+      "index": 827,
+      "label": "msg_ab28fd31d2455652705a36d12fa681d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:033B}"
+    },
+    {
+      "index": 828,
+      "label": "msg_429546b2c7b512cbf0b564301c939a04",
+      "flags": 0,
+      "text": "{VAR:BDFF:033C}"
+    },
+    {
+      "index": 829,
+      "label": "msg_58fa06a9b6da43532a0394a28123beec",
+      "flags": 0,
+      "text": "{VAR:BDFF:033D}"
+    },
+    {
+      "index": 830,
+      "label": "WAZAINFO_830",
+      "flags": 0,
+      "text": "Pengguna mengayunkan kapak batunya ke target.\nSerpihan batu sisa serangan akan melayang\nmengelilingi target."
+    },
+    {
+      "index": 831,
+      "label": "msg_3260bdf4a3a6c99ae0d9cfe841895cdc",
+      "flags": 0,
+      "text": "{VAR:BDFF:033F}"
+    },
+    {
+      "index": 832,
+      "label": "msg_c37eaee89082205635fc8a1a153350b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0340}"
+    },
+    {
+      "index": 833,
+      "label": "msg_f60d383725b72e63f5dc583cf398007c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0341}"
+    },
+    {
+      "index": 834,
+      "label": "msg_8833395b47df81db9ef3b76f61bd04b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0342}"
+    },
+    {
+      "index": 835,
+      "label": "msg_40bb688b2145527d92e4efbcd39e356c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0343}"
+    },
+    {
+      "index": 836,
+      "label": "msg_259433384bd1cd08ddac4ba13c93e823",
+      "flags": 0,
+      "text": "{VAR:BDFF:0344}"
+    },
+    {
+      "index": 837,
+      "label": "msg_cd06c3fca697380cfeeaeaee0b35fe19",
+      "flags": 0,
+      "text": "{VAR:BDFF:0345}"
+    },
+    {
+      "index": 838,
+      "label": "msg_842445be9d63b9a0412de84e1039336e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0346}"
+    },
+    {
+      "index": 839,
+      "label": "WAZAINFO_839",
+      "flags": 0,
+      "text": "Pengguna melontarkan duri beracun tak terhitung\nyang dapat meracuni target. Kekuatannya berlipat\ndua jika target sudah keracunan."
+    },
+    {
+      "index": 840,
+      "label": "msg_e8cef839b981ec8f8da7ee49221dd9f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0348}"
+    },
+    {
+      "index": 841,
+      "label": "msg_a89775c4183f2c785c504f744c339fee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0349}"
+    },
+    {
+      "index": 842,
+      "label": "msg_a87bc480dc1ad2d8e343f80e35bdeb33",
+      "flags": 0,
+      "text": "{VAR:BDFF:034A}"
+    },
+    {
+      "index": 843,
+      "label": "msg_02770049ae5d385146f1299f5c523d43",
+      "flags": 0,
+      "text": "{VAR:BDFF:034B}"
+    },
+    {
+      "index": 844,
+      "label": "msg_7347ecd91438d067c8813804ed1a2e0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:034C}"
+    },
+    {
+      "index": 845,
+      "label": "msg_d7966c2f75f2b93d6be93018c113cdf5",
+      "flags": 0,
+      "text": "{VAR:BDFF:034D}"
+    },
+    {
+      "index": 846,
+      "label": "msg_ceec8fe9fea98212f658ef3dca0eb5fd",
+      "flags": 0,
+      "text": "{VAR:BDFF:034E}"
+    },
+    {
+      "index": 847,
+      "label": "msg_44fc81b657037f4f6451433e8719d289",
+      "flags": 0,
+      "text": "{VAR:BDFF:034F}"
+    },
+    {
+      "index": 848,
+      "label": "msg_f64ba5bc3fb6b7aa67156d0f106cb7dd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0350}"
+    },
+    {
+      "index": 849,
+      "label": "msg_b80d093e3df22e5f2125e01c81f01a46",
+      "flags": 0,
+      "text": "{VAR:BDFF:0351}"
+    },
+    {
+      "index": 850,
+      "label": "msg_e6103dda5956f77790391761efab035e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0352}"
+    },
+    {
+      "index": 851,
+      "label": "msg_d28d7934d836defc14f04ef12684d2bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0353}"
+    },
+    {
+      "index": 852,
+      "label": "msg_b5eb995f5168b9d6345ee3564d6dfe69",
+      "flags": 0,
+      "text": "{VAR:BDFF:0354}"
+    },
+    {
+      "index": 853,
+      "label": "msg_6bcbf8eeab001eea5e04ec7dd2099d11",
+      "flags": 0,
+      "text": "{VAR:BDFF:0355}"
+    },
+    {
+      "index": 854,
+      "label": "WAZAINFO_854",
+      "flags": 0,
+      "text": "Pengguna menyerang untuk membalaskan dendam\nsekutu. Makin banyak sekutu yang pingsan di\ntim, makin besar kekuatan jurus ini."
+    },
+    {
+      "index": 855,
+      "label": "msg_89376655addb3d24c2197c84dc391297",
+      "flags": 0,
+      "text": "{VAR:BDFF:0357}"
+    },
+    {
+      "index": 856,
+      "label": "WAZAINFO_856",
+      "flags": 0,
+      "text": "Pengguna menyerang dengan gaya nakal. Jika ada\nTatsugiri di mulutnya, jurus ini menaikkan\nsatu stat sesuai wujud Tatsugiri itu."
+    },
+    {
+      "index": 857,
+      "label": "msg_608a88bbe9671670dd21b7cc4b2651a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0359}"
+    },
+    {
+      "index": 858,
+      "label": "WAZAINFO_858",
+      "flags": 0,
+      "text": "Pengguna mengeluarkan ekstrak super pedas yang\nmenaikkan stat Attack target, namun menurunkan\nstat Defense mereka beberapa waktu."
+    },
+    {
+      "index": 859,
+      "label": "msg_b9759725daf9ae52095a79e4aab54f6f",
+      "flags": 0,
+      "text": "{VAR:BDFF:035B}"
+    },
+    {
+      "index": 860,
+      "label": "msg_6e3cf3fa281e88974ac050463b17b3d4",
+      "flags": 0,
+      "text": "{VAR:BDFF:035C}"
+    },
+    {
+      "index": 861,
+      "label": "msg_4777a9e278adbd08bc9ec00de9122cee",
+      "flags": 0,
+      "text": "{VAR:BDFF:035D}"
+    },
+    {
+      "index": 862,
+      "label": "WAZAINFO_862",
+      "flags": 0,
+      "text": "Pengguna menerjang nekat dengan seluruh tubuh.\nNamun, pengguna jadi terbuka lebar dan tidak\nbisa bergerak sesaat."
+    },
+    {
+      "index": 863,
+      "label": "msg_ba93db59a8044769dd09fcb12c7ee3dc",
+      "flags": 0,
+      "text": "{VAR:BDFF:035F}"
+    },
+    {
+      "index": 864,
+      "label": "WAZAINFO_864",
+      "flags": 0,
+      "text": "Pengguna menggarami target hingga menerima\ndamage terus-menerus. Tipe Water dan Steel\nterkena dampak jauh lebih parah."
+    },
+    {
+      "index": 865,
+      "label": "msg_d36e0fcdfd3b2327fb64bfe0c8f6724e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0361}"
+    },
+    {
+      "index": 866,
+      "label": "WAZAINFO_866",
+      "flags": 0,
+      "text": "Pengguna menyerang sambil berputar. Target akan\nkeracunan dan kecepatan gerak pengguna juga\nmeningkat sesaat."
+    },
+    {
+      "index": 867,
+      "label": "msg_e4a2c21fe6071d0eaa81a82e2dc09fae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0363}"
+    },
+    {
+      "index": 868,
+      "label": "msg_6190b78edb433384e47a60d3bcd28d89",
+      "flags": 0,
+      "text": "{VAR:BDFF:0364}"
+    },
+    {
+      "index": 869,
+      "label": "msg_3c1d1f3ca43bd9535379ea26ed90b9b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0365}"
+    },
+    {
+      "index": 870,
+      "label": "msg_cf1dafd450ebefb3bf93723de9a3417c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0366}"
+    },
+    {
+      "index": 871,
+      "label": "msg_0a96fd15efcfd0bc7834087713bde26c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0367}"
+    },
+    {
+      "index": 872,
+      "label": "msg_a9bce9ad287a48722f123c5f13a35fd7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0368}"
+    },
+    {
+      "index": 873,
+      "label": "msg_05249ad9298f985dab3eb084d86b6581",
+      "flags": 0,
+      "text": "{VAR:BDFF:0369}"
+    },
+    {
+      "index": 874,
+      "label": "WAZAINFO_874",
+      "flags": 0,
+      "text": "Pengguna menghujani target dengan banyak koin.\nIni juga menurunkan stat Sp. Atk sesaat. Jika\nmengenai target, kamu akan mendapat uang."
+    },
+    {
+      "index": 875,
+      "label": "msg_a990548632cf5c3b7cd300319b4b0a5e",
+      "flags": 0,
+      "text": "{VAR:BDFF:036B}"
+    },
+    {
+      "index": 876,
+      "label": "msg_16fd7c1e2d3133e957bf8025f81f9c8e",
+      "flags": 0,
+      "text": "{VAR:BDFF:036C}"
+    },
+    {
+      "index": 877,
+      "label": "msg_90909b87d4d2cee2fe1ae0ab1deff61f",
+      "flags": 0,
+      "text": "{VAR:BDFF:036D}"
+    },
+    {
+      "index": 878,
+      "label": "msg_ed75b328c4c9fc8f31bef4568a443f39",
+      "flags": 0,
+      "text": "{VAR:BDFF:036E}"
+    },
+    {
+      "index": 879,
+      "label": "msg_ff005cdce694701f6afbb03c76d4cb52",
+      "flags": 0,
+      "text": "{VAR:BDFF:036F}"
+    },
+    {
+      "index": 880,
+      "label": "WAZAINFO_880",
+      "flags": 0,
+      "text": "Pengguna membuat boneka pengganti memakai HP\nsendiri lalu kabur ke Trainer-nya. Ini juga\nmenaikkan kecepatan gerak beberapa waktu."
+    },
+    {
+      "index": 881,
+      "label": "msg_21c0905026022daa5c033c962216d7f0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0371}"
+    },
+    {
+      "index": 882,
+      "label": "msg_dfd5a0595baf20c8c541968ef86f287f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0372}"
+    },
+    {
+      "index": 883,
+      "label": "msg_43089cbd78043f44d0aaecbb9237f3d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0373}"
+    },
+    {
+      "index": 884,
+      "label": "msg_94267b3dcf1914756947a104afd0b3ce",
+      "flags": 0,
+      "text": "{VAR:BDFF:0374}"
+    },
+    {
+      "index": 885,
+      "label": "WAZAINFO_885",
+      "flags": 0,
+      "text": "Pengguna menyerang tiba-tiba bak melompat dari\nsemak tinggi. Gerak kaki lincahnya juga\nmenaikkan kecepatan gerak sesaat."
+    },
+    {
+      "index": 886,
+      "label": "WAZAINFO_886",
+      "flags": 0,
+      "text": "Pengguna mengguyur target dengan air sedingin es\nyang menguras tenaga. Ini juga menurunkan stat\nAttack target sesaat."
+    },
+    {
+      "index": 887,
+      "label": "msg_442819776e3b7156407219cff8c26a66",
+      "flags": 0,
+      "text": "{VAR:BDFF:0377}"
+    },
+    {
+      "index": 888,
+      "label": "msg_0d985fef06c5071ac87ea0e94ad94b72",
+      "flags": 0,
+      "text": "{VAR:BDFF:0378}"
+    },
+    {
+      "index": 889,
+      "label": "WAZAINFO_889",
+      "flags": 0,
+      "text": "Pengguna mengubah amarahnya menjadi energi\nserangan. Makin sering pengguna terkena serangan,\nmakin besar kekuatan jurus ini."
+    },
+    {
+      "index": 890,
+      "label": "WAZAINFO_890",
+      "flags": 0,
+      "text": "Pengguna menembakkan zirah tubuhnya sebagai\nproyektil membara. Ini juga menurunkan stat\nDefense dan Sp. Def pengguna sesaat."
+    },
+    {
+      "index": 891,
+      "label": "WAZAINFO_891",
+      "flags": 0,
+      "text": "Pengguna memusatkan rasa getir pada dunia ke\nujung pedangnya. Sebagian damage yang masuk\nakan memulihkan HP pengguna."
+    },
+    {
+      "index": 892,
+      "label": "msg_74094f56a0948fe233d2329be14b734e",
+      "flags": 0,
+      "text": "{VAR:BDFF:037C}"
+    },
+    {
+      "index": 893,
+      "label": "WAZAINFO_893",
+      "flags": 0,
+      "text": "Pengguna memutar seluruh tubuhnya untuk memukul\ndengan palu raksasa. Jurus ini tidak bisa\ndipakai lagi sesaat setelah menghantam."
+    },
+    {
+      "index": 894,
+      "label": "msg_79c956799dcd2f705dede9c9d0eccbb4",
+      "flags": 0,
+      "text": "{VAR:BDFF:037E}"
+    },
+    {
+      "index": 895,
+      "label": "msg_ac67fdc40736ec9a9c961232938be6ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:037F}"
+    },
+    {
+      "index": 896,
+      "label": "msg_e7b3c2b7255500a69ff6f6c746a0c54d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0380}"
+    },
+    {
+      "index": 897,
+      "label": "msg_6776bc8479b7813f5ca91aaa0d7f1471",
+      "flags": 0,
+      "text": "{VAR:BDFF:0381}"
+    },
+    {
+      "index": 898,
+      "label": "msg_5cd32ac4cb4d56a660576c9fb5f37786",
+      "flags": 0,
+      "text": "{VAR:BDFF:0382}"
+    },
+    {
+      "index": 899,
+      "label": "msg_74531d0706acccff5f47b9bdb9695ea7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0383}"
+    },
+    {
+      "index": 900,
+      "label": "msg_52d8de03e933eb2966de68c404cfdcf1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0384}"
+    },
+    {
+      "index": 901,
+      "label": "msg_5b9d1724f1374c965fbc53891cd1c38a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0385}"
+    },
+    {
+      "index": 902,
+      "label": "msg_dc7feeeb68aa2d0389120363d9bb11ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0386}"
+    },
+    {
+      "index": 903,
+      "label": "msg_8f1e9ca4ac9cf47f25609de60ea7210f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0387}"
+    },
+    {
+      "index": 904,
+      "label": "msg_9ba674892d81dbd21488f2581b01f2d5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0388}"
+    },
+    {
+      "index": 905,
+      "label": "msg_4bede9a8594e115ab9b881502d8c8caf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0389}"
+    },
+    {
+      "index": 906,
+      "label": "msg_653bee4232a7799c1810acbd83300732",
+      "flags": 0,
+      "text": "{VAR:BDFF:038A}"
+    },
+    {
+      "index": 907,
+      "label": "msg_77f7d6410e0fe8ec12d514716d1b132f",
+      "flags": 0,
+      "text": "{VAR:BDFF:038B}"
+    },
+    {
+      "index": 908,
+      "label": "msg_3a302a0e5ba8dc0786aff2a36695ad27",
+      "flags": 0,
+      "text": "{VAR:BDFF:038C}"
+    },
+    {
+      "index": 909,
+      "label": "msg_455dc6f807f93d9d37af272c26483517",
+      "flags": 0,
+      "text": "{VAR:BDFF:038D}"
+    },
+    {
+      "index": 910,
+      "label": "msg_31bcbc61e07be859d2f69e3689b428db",
+      "flags": 0,
+      "text": "{VAR:BDFF:038E}"
+    },
+    {
+      "index": 911,
+      "label": "msg_9ff95122b4379a0bb80fe697ab546387",
+      "flags": 0,
+      "text": "{VAR:BDFF:038F}"
+    },
+    {
+      "index": 912,
+      "label": "msg_1335d567722b499d1cd538ac043d294c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0390}"
+    },
+    {
+      "index": 913,
+      "label": "msg_89b6f63d85d12de58145ad0a797e53d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0391}"
+    },
+    {
+      "index": 914,
+      "label": "msg_f8364194334a4030c646027341f0371e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0392}"
+    },
+    {
+      "index": 915,
+      "label": "msg_3e90b39efcc29e24ae25112c81d363aa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0393}"
+    },
+    {
+      "index": 916,
+      "label": "msg_5cd6340b578abb51262c0aeac031010e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0394}"
+    },
+    {
+      "index": 917,
+      "label": "msg_607eb25939bfa83df8c0d03bc6e75ada",
+      "flags": 0,
+      "text": "{VAR:BDFF:0395}"
+    },
+    {
+      "index": 918,
+      "label": "msg_7e04e2c9c01b67f15ccc9296af642ce3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0396}"
+    },
+    {
+      "index": 919,
+      "label": "msg_e3435737a23a4fce5e3702e36e05b60b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0397}"
+    },
+    {
+      "index": 920,
+      "label": "msg_2e11805073fc61bda0ca7f8cd33a4536",
+      "flags": 0,
+      "text": "{VAR:BDFF:0398}"
+    },
+    {
+      "index": 921,
+      "label": "WAZAINFO_920",
+      "flags": 0,
+      "text": "Pengguna melepaskan cahaya kuat yang melawan\nhukum alam, mengenai tipe Fairy sekalipun dan\nmengabaikan perubahan stat target."
+    }
+  ]
+}

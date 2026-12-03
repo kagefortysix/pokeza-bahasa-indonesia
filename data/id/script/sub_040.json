@@ -1,0 +1,181 @@
+{
+  "category": "script",
+  "stem": "sub_040",
+  "rel_dat_path": "ik_message/dat/English/script/sub_040.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_e088db79e43c69cdc7f9eafc9128cc76",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_040_001_talk_01",
+      "flags": 0,
+      "text": "Belum hujan juga, ya...{VAR:0114:0149}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_040_001_talk_02",
+      "flags": 0,
+      "text": "Tik-tik, tik-tik... Hari hujan yang sempurna!{VAR:0114:0149}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_040_001_talk_03",
+      "flags": 0,
+      "text": "Ngomong-ngomong, kamu pernah memikirkan soal\ncuaca saat pertarungan Pokémon?{VAR:0114:0149}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_040_001_talk_04",
+      "flags": 0,
+      "text": "Pokémon-ku jadi makin kuat saat hujan, lho!{VAR:0114:0149}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_040_001_talk_05",
+      "flags": 0,
+      "text": "Kita harus bertarung pas hujan! Kamu bakal\nlihat sekuat apa timku nanti!{VAR:0114:0149}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_040_001_talk_06",
+      "flags": 0,
+      "text": "Ayo, bertarung sebelum hujannya reda! Kamu\nbakal lihat sekuat apa timku!{VAR:0114:0149}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_040_001_talk_07",
+      "flags": 0,
+      "text": "Makin deras hujannya, makin bagus! Kabari aku\nkalau kamu siap melawanku!{VAR:0114:0149}"
+    },
+    {
+      "index": 8,
+      "label": "msg_0202a560bfdadb4bf7e548abda9045e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_040_010_talk_01",
+      "flags": 0,
+      "text": "Kita harus bertarung pas hujan! Kamu bakal\nlihat sekuat apa timku saat itu!{VAR:BE01}\n...Kamu mau tunggu di sini bersamaku sampai\nhujan turun?{VAR:0114:0149}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_040_010_select_01",
+      "flags": 0,
+      "text": "Ya, aku tunggu di sini{VAR:0114:0149}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_040_010_select_02",
+      "flags": 0,
+      "text": "Tidak, aku harus pergi{VAR:0114:0149}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_040_010_talk_02",
+      "flags": 0,
+      "text": "Ayo bertarung selagi masih hujan! Kutunjukkan\nkemampuan Pokémon-ku!{VAR:0114:0149}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_040_010_select_03",
+      "flags": 0,
+      "text": "Tunjukkan kemampuanmu!{VAR:0114:0149}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_040_010_select_04",
+      "flags": 4,
+      "text": "Aku tidak mau basah kuyup...{VAR:0114:0149}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_040_010_talk_03",
+      "flags": 0,
+      "text": "Oke deh... Kayaknya kamu ada urusan, ya...{VAR:0114:0149}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_040_010_talk_04",
+      "flags": 0,
+      "text": "Apa? Nanti hujannya keburu reda, lho!{VAR:0114:0149}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_040_010_talk_05",
+      "flags": 0,
+      "text": "Apa? Kamu sebegitu inginnya melawanku? Oke\ndeh, ayo kita tunggu bareng...{VAR:0114:0149}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_040_010_talk_06",
+      "flags": 0,
+      "text": "Hujan! Akhirnya turun juga!{VAR:0114:0149}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_040_010_talk_07",
+      "flags": 0,
+      "text": "Semua jurus timku jadi makin kuat sekarang!\nTipe Water dan hujan itu kombo terbaik!{VAR:0114:0149}"
+    },
+    {
+      "index": 20,
+      "label": "msg_b935448bffe423aa932b978d33fd397f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_040_020_talk_01",
+      "flags": 0,
+      "text": "Wah, aku masih kalah padahal hujan sudah\nmenguntungkan tim tipe Water-ku.{VAR:0114:0149}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_040_020_talk_02",
+      "flags": 4,
+      "text": "Kamu pasti sadar semua Pokémon-ku menguasai\njurus tipe Water, kan?{VAR:0114:0149}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_040_020_talk_03",
+      "flags": 0,
+      "text": "Soalnya jurus tipe Water jadi lebih kuat pas\nhujan! Makanya kukira aku bakal menang...{VAR:0114:0149}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_040_020_talk_04",
+      "flags": 0,
+      "text": "Tapi kamu tahu hal lainnya tidak?{VAR:0114:0149}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_040_020_talk_06",
+      "flags": 0,
+      "text": "Jurus tipe Fire jadi lebih lemah saat hujan.{VAR:0114:0149}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_040_020_talk_07",
+      "flags": 4,
+      "text": "Masuk akal sih. Hujan bikin semuanya basah,\ndan benda basah susah dibakar!{VAR:0114:0149}"
+    },
+    {
+      "index": 27,
+      "label": "msg_167e1431e37c35b342d60ae37b1b6651",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_040_255_talk_01",
+      "flags": 0,
+      "text": "Hujan memperkuat jurus tipe Water!{VAR:0114:0149}"
+    }
+  ]
+}

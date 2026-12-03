@@ -1,0 +1,313 @@
+{
+  "category": "sk",
+  "stem": "sub_124",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_124.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_124_001_talk_01",
+      "flags": 4,
+      "text": "Oh, kamu! Makasih lagi ya sudah memberiku\nPikachu waktu itu.{VAR:0114:0125}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_124_001_talk_02",
+      "flags": 0,
+      "text": "Thunder Stone memang ajaib banget, ya?\nAku sayang banget sama Raichu-ku!{VAR:0114:0125}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_124_001_talk_03",
+      "flags": 4,
+      "text": "Alola!{VAR:0114:016A}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_124_001_talk_04",
+      "flags": 4,
+      "text": "Dan makasih juga soal tukar Pokémon-nya!\nRaichu pemberianmu benar-benar menggemaskan.{VAR:0114:016A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_124_001_talk_05",
+      "flags": 0,
+      "text": "Tapi hari ini kami bukan mau minta tolong\nlagi—justru kami yang mau membalas budi.{VAR:0114:016A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_124_001_talk_06",
+      "flags": 0,
+      "text": "Karena kami ke sini mau menunjukkan...{VAR:0114:0125}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_124_001_talk_07",
+      "flags": 0,
+      "text": "Mega Evolution milik Raichu!{VAR:0114:016A}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_124_001_talk_08",
+      "flags": 0,
+      "text": "Mega Evolution nggak bisa dipamerkan tanpa\nbertarung, jadi kabari kalau kamu siap!{VAR:0114:0125}"
+    },
+    {
+      "index": 8,
+      "label": "msg_f5b3a2a91ebc2749109a76599512569d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_124_001_after_talk_01",
+      "flags": 4,
+      "text": "Sudah siap bertarung biar kami bisa pamer\nduo Raichu yang Mega Evolve?{VAR:0114:0125}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_124_001_after_talk_02",
+      "flags": 4,
+      "text": "Sudah siap bertarung biar kami bisa pamer\nduo Raichu yang Mega Evolve?{VAR:0114:016A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_124_001_after_select_01",
+      "flags": 4,
+      "text": "Aku siap!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_124_001_after_select_02",
+      "flags": 0,
+      "text": "Lain kali aja"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_124_001_after_talk_03",
+      "flags": 4,
+      "text": "Yah, serius nih? Padahal aku udah nggak sabar\nmenunjukkan Mega Evolution Raichu-ku!{VAR:0114:0125}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_124_001_after_talk_04",
+      "flags": 0,
+      "text": "Kalau begitu izinkan kami unjuk gigi dalam\npertarungan! Saksikan Mega Evolution Raichu!{VAR:0114:0125}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_124_001_after_talk_05",
+      "flags": 4,
+      "text": "Padahal aku juga pengin banget pamer Raichu\nmilikku yang Mega Evolve!{VAR:0114:016A}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_124_001_after_talk_06",
+      "flags": 0,
+      "text": "Ya, pasti kami tunjukkan bagaimana Raichu\nbisa Mega Evolve di pertarungan ini!{VAR:0114:016A}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_124_001_after_talk_07",
+      "flags": 0,
+      "text": "Lihat! Raichu kami!{VAR:0114:0125}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_124_001_after_talk_08",
+      "flags": 0,
+      "text": "Dua-duanya besar banget! Seukuran alpha!{VAR:0114:016A}"
+    },
+    {
+      "index": 19,
+      "label": "msg_58e840176c0dcb94321e47cf3dfe8a15",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_124_001_btl_01",
+      "flags": 0,
+      "text": "Berubah jadi Mega Raichu X dan lepaskan\nelektromagnetik dari kedua ekormu!{VAR:0114:0125}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_124_001_btl_02",
+      "flags": 4,
+      "text": "Izinkan aku melawanmu atas nama\nKomite Promosi Mega Raichu Y!{VAR:0114:016A}"
+    },
+    {
+      "index": 22,
+      "label": "msg_1a2ae9a2f6106b159652200af3f3e498",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_124_002_talk_01",
+      "flags": 0,
+      "text": "Pantas saja kamu menang—kamu kan\nTrainer Z-A Royale yang luar biasa!{VAR:0114:0125}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_124_002_talk_02",
+      "flags": 0,
+      "text": "Memang layak untuk Trainer yang sudah\nmenyelamatkan Lumiose City dari kehancuran.{VAR:0114:016A}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_124_002_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sepertinya kami harus berterima kasih lagi,\n{VAR:0100:0000}!{VAR:0114:0125}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_124_002_talk_04",
+      "flags": 4,
+      "text": "Berkat kamu juga duo Raichu kami bisa lahir.{VAR:0114:016A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_124_002_talk_05",
+      "flags": 4,
+      "text": "Sebagai tanda terima kasihku, aku mau\nmemberikan batu Raichunite X ini...{VAR:0114:0125}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_124_002_talk_06",
+      "flags": 4,
+      "text": "Dan terimalah batu Raichunite Y ini dariku!{VAR:0114:016A}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_124_002_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Semoga kita bertemu lagi suatu hari,\n{VAR:0100:0000}!{VAR:0114:0125}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_124_002_talk_08",
+      "flags": 4,
+      "text": "Alola!{VAR:0114:016A}"
+    },
+    {
+      "index": 31,
+      "label": "msg_461a858d57b3f399a31cc84f407d70de",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_124_010_talk_01",
+      "flags": 4,
+      "text": "Oh! Bukankah itu {VAR:0100:0000} lagi!{VAR:0114:0125}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_124_010_talk_02",
+      "flags": 0,
+      "text": "Pas sekali! Kebetulan kami baru saja\nmembicarakan kamu.{VAR:0114:016A}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_124_010_select_01",
+      "flags": 0,
+      "text": "Oh ya?"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_124_010_select_02",
+      "flags": 0,
+      "text": "Memangnya kenapa?"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_124_010_talk_03",
+      "flags": 0,
+      "text": "Kami baru mengenang betapa banyak utang budi\nkami dan para Raichu padamu!{VAR:0114:016A}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_124_010_talk_04",
+      "flags": 0,
+      "text": "Ini aku bersama Raichu manis yang berevolusi\ndari Pikachu-mu pakai Thunder Stone!{VAR:0114:0125}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_124_010_talk_05",
+      "flags": 4,
+      "text": "Dan aku bersama Raichu yang kuterima darimu\nlewat pertukaran penuh berkah itu!{VAR:0114:016A}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_124_010_talk_06",
+      "flags": 0,
+      "text": "Soalnya kami nggak sengaja berpapasan di jalan\nlalu berhenti mengagumi Raichu masing-masing.{VAR:0114:0125}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_124_010_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Begitu mengobrol, ternyata kami berdua sama-\nsama berterima kasih padamu, {VAR:0100:0000}!{VAR:0114:016A}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_124_010_talk_08",
+      "flags": 0,
+      "text": "Lalu kami keasyikan mengobrol sampai akhirnya\n...yah, begitulah lahirnya duo Raichu{VAR:BE00}\nterhebat ini!{VAR:0114:0125}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_124_010_talk_09",
+      "flags": 0,
+      "text": "Kami takkan saling bertemu kalau bukan karena\nkamu dan keajaiban kota ini!{VAR:0114:016A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_124_010_talk_10",
+      "flags": 0,
+      "text": "Biggah-biggahhh!"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_124_010_talk_12",
+      "flags": 4,
+      "text": "Aku mau pakai Thunder Stone ke setiap Pikachu\nyang kutemui!{VAR:BE01}\nBercanda kok, tentu saja! Nggak mungkin aku\nmelakukan itu.{VAR:0114:0125}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_124_010_talk_13",
+      "flags": 4,
+      "text": "Asal ada Raichu dalam hidupku, itu sudah\ncukup!{VAR:0114:016A}"
+    },
+    {
+      "index": 46,
+      "label": "msg_b8c7efa48be99151a991ea399cffc73d",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_124_255_talk_01",
+      "flags": 4,
+      "text": "Kira-kira mana yang lebih keren di antara\nkeduanya—Mega Raichu X atau Mega Raichu Y?{VAR:0114:0125}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_124_255_talk_02",
+      "flags": 4,
+      "text": "Oh, Tracie sayangku! Dunia juga tahu semua\nRaichu itu keren sempurna!{VAR:0114:016A}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_124_255_talk_03",
+      "flags": 0,
+      "text": "Biga!"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_124_255_talk_04",
+      "flags": 0,
+      "text": "Biggah!"
+    }
+  ]
+}

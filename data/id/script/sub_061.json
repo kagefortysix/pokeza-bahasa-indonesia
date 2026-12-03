@@ -1,0 +1,595 @@
+{
+  "category": "script",
+  "stem": "sub_061",
+  "rel_dat_path": "ik_message/dat/English/script/sub_061.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_5fc0baffd8bca009dfc420973f272943",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_061_001_talk_01",
+      "flags": 0,
+      "text": "Karena sudah bantu Scyther-ku menguasai teknik\nmemotongnya, kurasa kamu penantang yang layak!{VAR:0114:0142}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_061_001_talk_02",
+      "flags": 0,
+      "text": "Sama seperti wilayah Kalos yang punya Liga\nPokémon...{VAR:0114:0142}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_061_001_talk_03",
+      "flags": 0,
+      "text": "Lumiose City punya Liga Furfrou!{VAR:0114:0142}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_061_001_talk_04",
+      "flags": 0,
+      "text": "Liga Furfrou adalah ajang para penggemar\nFurfrou terhebat di kota ini adu kuat untuk{VAR:BE00}\nmembuktikan siapa pemilik Furfrou terkuat.{VAR:0114:0142}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_061_001_talk_05",
+      "flags": 0,
+      "text": "Empat Trainer hebat—yang dijuluki Elite Four—\nsedang menanti penantang yang sepadan.{VAR:0114:0142}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_061_001_talk_08",
+      "flags": 0,
+      "text": "Keempat Elite Four bisa ditemui di empat\nrestoran berbeda di sekitar Lumiose.{VAR:0114:0142}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_061_001_talk_09",
+      "flags": 4,
+      "text": "Kalau mau melawan mereka, pastikan timmu\nhanya berisi Furfrou saja.{VAR:0114:0142}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_061_001_talk_10",
+      "flags": 0,
+      "text": "Tantangan yang seru, kan? Coba kalahkan\nmereka semua kalau kamu sanggup!{VAR:0114:0142}"
+    },
+    {
+      "index": 9,
+      "label": "msg_b6d46acb1834de3479f5f2d943bdaf06",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_061_010_talk_01",
+      "flags": 4,
+      "text": "Aku Mie, anggota Elite Four Liga Furfrou.\nAku memakai Furfrou Kabuki Trim!{VAR:0114:015C}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_061_010_talk_02",
+      "flags": 4,
+      "text": "Kalau mau menghadapiku, pastikan di timmu\nhanya ada Furfrou saja.{VAR:0114:015C}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_061_010_talk_03",
+      "flags": 0,
+      "text": "Maukah kamu bertarung denganku dan merasakan\nsendiri keindahan serta pesona Kabuki Trim?{VAR:0114:015C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_061_010_select_01",
+      "flags": 4,
+      "text": "Aku siap melawanmu"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_061_010_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_061_010_talk_04",
+      "flags": 0,
+      "text": "Hmph. Kuharap kamu mau berubah pikiran agar aku\ndan Furfrou-ku bisa unjuk kebolehan.{VAR:0114:015C}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_061_010_talk_05",
+      "flags": 0,
+      "text": "Kalau begitu, biar pertarungan ini menentukan\npotongan Furfrou mana yang paling unggul!{VAR:0114:015C}"
+    },
+    {
+      "index": 17,
+      "label": "msg_b38cb825f9e310dacd83e737d38c0364",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_061_020_talk_01",
+      "flags": 0,
+      "text": "Kata “kabuki” berasal dari kata yang berarti\n“tidak biasa”.{VAR:BE01}\nDan apa lagi yang lebih tidak biasa daripada\nkekalahan Furfrou milikku?{VAR:0114:015C}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_061_020_talk_02",
+      "flags": 0,
+      "text": "Tapi ini belum berarti kekalahan bagi\nElite Four Furfrou!{VAR:0114:015C}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_061_020_talk_03",
+      "flags": 0,
+      "text": "Kamu masih harus menghadapi...\n{VAR:0200:0002} Trainer lagi!{VAR:0114:015C}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_061_020_talk_04",
+      "flags": 0,
+      "text": "Dengan ini, kamu sudah mengalahkan Elite Four\nFurfrou. Tapi Liga Furfrou belum takluk!{VAR:BE01}\nPergilah ke Café Woof. Kamu akan paham maksudku.{VAR:0114:015C}"
+    },
+    {
+      "index": 22,
+      "label": "msg_1ee33758749c46f5e8cf3a23faeb0552",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_061_021_talk_01",
+      "flags": 0,
+      "text": "Kata “kabuki” berasal dari kata yang berarti\n“tidak biasa”.{VAR:BE01}\nDan apa lagi yang lebih tidak biasa daripada\nkekalahan Furfrou milikku?{VAR:0114:015C}"
+    },
+    {
+      "index": 24,
+      "label": "msg_fbcc51856a69e3d3ae38ccc2eedd812b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_061_110_talk_01",
+      "flags": 4,
+      "text": "Aku Brill, anggota Elite Four Liga Furfrou.\nAndalanku adalah Furfrou Star Trim!{VAR:0114:015D}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_061_110_talk_02",
+      "flags": 0,
+      "text": "Pastikan timmu cuma berisi Furfrou kalau mau\nmelawanku!{VAR:0114:015D}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_061_110_talk_03",
+      "flags": 0,
+      "text": "Ayo bertarung buat lihat Furfrou siapa yang\nbersinar paling terang!{VAR:0114:015D}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_061_110_select_01",
+      "flags": 4,
+      "text": "Aku siap melawanmu"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_061_110_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_061_110_talk_04",
+      "flags": 4,
+      "text": "Bakal kutunggu selama apa pun kamu perlu\nmemoles Furfrou-mu biar makin berkilau.{VAR:0114:015D}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_061_110_talk_05",
+      "flags": 0,
+      "text": "Ayo lihat Furfrou siapa yang berkilau paling\ncemerlang!{VAR:0114:015D}"
+    },
+    {
+      "index": 32,
+      "label": "msg_0513f39c93290249dabd2e8074c4dcdd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_061_120_talk_01",
+      "flags": 0,
+      "text": "Tak bisa disangkal lagi... Furfrou milikmu\nbenar-benar cemerlang!{VAR:0114:015D}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_061_120_talk_02",
+      "flags": 0,
+      "text": "Tapi aku bukan anggota Elite Four terakhir\nyang menunggumu di Liga Furfrou.{VAR:0114:015D}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_061_120_talk_03",
+      "flags": 0,
+      "text": "Kamu masih harus menghadapi...\n{VAR:0200:0002} Trainer lagi!{VAR:0114:015D}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_061_120_talk_04",
+      "flags": 0,
+      "text": "Dengan ini, kamu menang atas Elite Four.\nTapi Liga Furfrou belum sepenuhnya takluk!{VAR:BE01}\nPergi ke Café Woof, jawabannya ada di sana.{VAR:0114:015D}"
+    },
+    {
+      "index": 37,
+      "label": "msg_d7964e805d98de92cd513b60daface4c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_061_121_talk_01",
+      "flags": 0,
+      "text": "Tak bisa disangkal lagi... Furfrou milikmu\nbenar-benar cemerlang!{VAR:0114:015D}"
+    },
+    {
+      "index": 39,
+      "label": "msg_be1e5d6292f2b9cc82634ca4e4c3b7b2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_061_210_talk_01",
+      "flags": 4,
+      "text": "Aku Diamant, pengguna Furfrou Diamond Trim\ndari Elite Four Furfrou yang terhormat.{VAR:0114:015E}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_061_210_talk_02",
+      "flags": 4,
+      "text": "Kurasa syaratnya sudah jelas, kawan mudaku.\nDi timmu hanya boleh ada Furfrou saja.{VAR:0114:015E}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_061_210_talk_03",
+      "flags": 0,
+      "text": "Kamu hanya membawa Furfrou. Bagus. Ayo lihat\nbisakah kamu menggores bulu mulia Furfrou-ku!{VAR:0114:015E}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_061_210_select_01",
+      "flags": 4,
+      "text": "Aku siap melawanmu"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_061_210_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_061_210_talk_04",
+      "flags": 4,
+      "text": "Jika ingin menghadapi keagungan Diamond Trim\nyang tak tergoyahkan, persiapkan dirimu matang.{VAR:0114:015E}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_061_210_talk_05",
+      "flags": 0,
+      "text": "Saksikanlah kemegahan Diamond Trim yang tak\ntergoyahkan!{VAR:0114:015E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_eafc94fea9b1ba50294eec8f1ac3d1d7",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_061_220_talk_01",
+      "flags": 4,
+      "text": "Sayangnya, kini kamu tahu... Diamond Trim tak\nbenar-benar menaikkan pertahanan Furfrou...{VAR:0114:015E}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_061_220_talk_02",
+      "flags": 0,
+      "text": "Namun aku tak goyah oleh kekalahan ini. Anggota\nElite Four yang tersisa pasti membalasku.{VAR:0114:015E}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_061_220_talk_03",
+      "flags": 0,
+      "text": "Kamu masih harus menghadapi...\n{VAR:0200:0002} Trainer lagi!{VAR:0114:015E}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_061_220_talk_04",
+      "flags": 0,
+      "text": "Dengan ini, semua anggota Elite Four sudah kamu\nkalahkan. Namun Liga Furfrou belum usai!{VAR:BE01}\nDatanglah ke Café Woof—di sana kamu akan\nmengetahui maksud ucapanku.{VAR:0114:015E}"
+    },
+    {
+      "index": 52,
+      "label": "msg_78f27ba3afcbf7410d4d25dee3cda275",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_061_221_talk_01",
+      "flags": 4,
+      "text": "Sayangnya, kini kamu tahu... Diamond Trim tak\nbenar-benar menaikkan pertahanan Furfrou...{VAR:0114:015E}"
+    },
+    {
+      "index": 54,
+      "label": "msg_ce738ca15b73faba0485cf8989e5c33c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_061_310_talk_01",
+      "flags": 4,
+      "text": "Aku Marta, pengguna Furfrou Matron Trim dari\nElite Four Furfrou!{VAR:0114:015F}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_061_310_talk_02",
+      "flags": 0,
+      "text": "Kamu tahu aturannya. Kalau mau melawan kami,\ndi timmu hanya boleh ada Furfrou saja.{VAR:0114:015F}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_061_310_talk_03",
+      "flags": 0,
+      "text": "Mari bertarung dengan anggun untuk menentukan\nsiapa pemilik Furfrou terbaik.{VAR:0114:015F}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_061_310_select_01",
+      "flags": 4,
+      "text": "Aku siap melawanmu"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_061_310_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_061_310_talk_04",
+      "flags": 0,
+      "text": "Sungguh mengecewakan...{VAR:0114:015F}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_061_310_talk_05",
+      "flags": 0,
+      "text": "Kalau begitu, kita bertarung secara adil!{VAR:0114:015F}"
+    },
+    {
+      "index": 62,
+      "label": "msg_984ac54d3fd87444971d90dcc4ffd83d",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_061_320_talk_01",
+      "flags": 4,
+      "text": "Kuharap kamu bisa sedikit lebih menghormati\nyang lebih tua saat bertarung.{VAR:0114:015F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_061_320_talk_02",
+      "flags": 0,
+      "text": "Tapi perjuanganmu belum selesai. Bagaimanapun,\naku hanyalah satu dari Elite Four Furfrou.{VAR:0114:015F}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_061_320_talk_03",
+      "flags": 0,
+      "text": "Masih tersisa... {VAR:0200:0002} Trainer lagi!{VAR:0114:015F}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_061_320_talk_04",
+      "flags": 0,
+      "text": "Kamu telah mengalahkan seluruh Elite Four\nFurfrou. Kini saatnya ke Café Woof.{VAR:0114:015F}"
+    },
+    {
+      "index": 67,
+      "label": "msg_5383f67fdce5bad71cf57fe14fb1f150",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_061_321_talk_01",
+      "flags": 0,
+      "text": "Kamu berhasil mengalahkanku... Maka dari itu,\nkularang kamu kalah dari siapa pun lagi!{VAR:0114:015F}"
+    },
+    {
+      "index": 69,
+      "label": "msg_c2c6ce096c7f4cf7c84edad94b840171",
+      "flags": 0,
+      "text": "{VAR:BDFF:0045}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_061_400_talk_01",
+      "flags": 0,
+      "text": "Selamat atas kemenanganmu melawan seluruh\nanggota Elite Four Furfrou.{VAR:0114:0160}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_061_400_talk_02",
+      "flags": 0,
+      "text": "Namun, Liga Furfrou belum sepenuhnya\nkamu taklukkan.{VAR:0114:0160}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_061_400_talk_03",
+      "flags": 0,
+      "text": "Karena Juara Furfrou—puncak dari Liga\nFurfrou—masih menantimu di sini!{VAR:0114:0160}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_061_400_talk_06",
+      "flags": 0,
+      "text": "Namaku Soignée. Aku Juara Furfrou saat ini.{VAR:BE01}\nKalahkan aku, dan posisi puncak Liga Furfrou\nakan menjadi milikmu.{VAR:0114:0160}"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_061_400_talk_04",
+      "flags": 4,
+      "text": "Seperti biasa, satu-satunya syarat melawanku\nadalah timmu hanya boleh berisi Furfrou.{VAR:0114:0160}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_061_400_talk_05",
+      "flags": 0,
+      "text": "Kira-kira, bisakah kamu mengalahkan aku dan\nenam Furfrou-ku yang tertata sempurna ini?{VAR:0114:0160}"
+    },
+    {
+      "index": 76,
+      "label": "msg_57195be4abcdee19a2c6a1b740b5a771",
+      "flags": 0,
+      "text": "{VAR:BDFF:004C}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_061_410_talk_01",
+      "flags": 0,
+      "text": "Ini pertarungan terakhirmu. Pemenangnya akan\nmenjadi Juara Furfrou!{VAR:0114:0160}"
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_sub_061_410_talk_02",
+      "flags": 0,
+      "text": "Tapi... puncak Liga Furfrou hanya bisa\ndiperebutkan oleh Furfrou, seperti kataku tadi.{VAR:BE01}\nKembalilah saat timmu hanya berisi Furfrou.{VAR:0114:0160}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_sub_061_410_talk_03",
+      "flags": 0,
+      "text": "Buktikan kalau cintamu pada Furfrou cukup dalam\nuntuk memimpin liga para penggemar Furfrou!{VAR:0114:0160}"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_sub_061_410_select_01",
+      "flags": 4,
+      "text": "Kubuktikan dengan mengalahkanmu!"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_sub_061_410_select_02",
+      "flags": 0,
+      "text": "Beri aku waktu sebentar"
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_sub_061_410_talk_04",
+      "flags": 0,
+      "text": "Hah... Ambil waktu sebanyak yang kamu mau.{VAR:0114:0160}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_sub_061_410_talk_05",
+      "flags": 4,
+      "text": "Cintamu pada Furfrou melawan cintaku! Hanya\ngairah sejati yang akan menang!{VAR:0114:0160}"
+    },
+    {
+      "index": 84,
+      "label": "msg_107aecead9dd6bbd019ee154591917c2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0054}"
+    },
+    {
+      "index": 85,
+      "label": "msg_Ev_sub_061_420_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Mulai sekarang... tak ada di Lumiose yang bisa\nmengaku cinta Furfrou melebihimu, {VAR:0100:0000}.{VAR:0114:0160}"
+    },
+    {
+      "index": 86,
+      "label": "msg_Ev_sub_061_420_talk_02",
+      "flags": 0,
+      "text": "Selamat untuk Juara Furfrou kita yang baru!{VAR:0114:0160}"
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_sub_061_420_talk_03",
+      "flags": 0,
+      "text": "Ya, selamat ya.{VAR:0114:0142}"
+    },
+    {
+      "index": 88,
+      "label": "msg_Ev_sub_061_420_talk_04",
+      "flags": 4,
+      "text": "Apa kamu memikirkan hal yang sama, Soignée?{VAR:BE01}\nRasanya semua akhirnya kembali seperti dulu,\nya kan?{VAR:0114:0142}"
+    },
+    {
+      "index": 89,
+      "label": "msg_Ev_sub_061_420_talk_06",
+      "flags": 4,
+      "text": "Benar... Aku ingat saat bencana lima tahun lalu\nmemaksa salon pemangkasan Furfrou di Lumiose,{VAR:BE00}\nFriseur Furfrou, harus tutup.{VAR:0114:0160}"
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_sub_061_420_talk_07",
+      "flags": 4,
+      "text": "Hati tiap penggemar Furfrou di Lumiose hancur.\nKami takut tak bisa lagi mencoba potongan{VAR:BE00}\nbaru untuk Furfrou kesayangan kami.{VAR:0114:0160}"
+    },
+    {
+      "index": 91,
+      "label": "msg_Ev_sub_061_420_talk_08",
+      "flags": 0,
+      "text": "Tapi kemudian, penyelamat datang ke kota kami.{VAR:0114:0160}"
+    },
+    {
+      "index": 92,
+      "label": "msg_Ev_sub_061_420_talk_11",
+      "flags": 0,
+      "text": "Itu kamu!{VAR:0114:0142}"
+    },
+    {
+      "index": 93,
+      "label": "msg_Ev_sub_061_420_talk_17",
+      "flags": 0,
+      "text": "Mirte dan Scyther miliknya kesulitan belajar\ncara memangkas Furfrou dengan benar.{VAR:0114:0160}"
+    },
+    {
+      "index": 94,
+      "label": "msg_Ev_sub_061_420_talk_18",
+      "flags": 0,
+      "text": "Kamu tak cuma membantu mereka, tapi kini kamu\njuga jadi juara di puncak Furfrou League!{VAR:0114:0160}"
+    },
+    {
+      "index": 95,
+      "label": "msg_Ev_sub_061_420_talk_19",
+      "flags": 0,
+      "text": "Kamu sungguh inspirasi bagi kita semua. Mungkin\nprestasimu akan memicu lahirnya liga-liga baru{VAR:BE00}\nuntuk merayakan spesies Pokémon lain.{VAR:BE01}\nSpewpa League mungkin... atau Binacle League!{VAR:0114:0160}"
+    },
+    {
+      "index": 96,
+      "label": "msg_Ev_sub_061_420_talk_15",
+      "flags": 4,
+      "text": "Kuharap kamu tunjukkan cintamu pada Pokémon\ndi setiap liga baru yang muncul nanti!{VAR:0114:0160}"
+    },
+    {
+      "index": 97,
+      "label": "msg_Ev_sub_061_420_talk_16",
+      "flags": 4,
+      "text": "Entah semua itu bakal terjadi atau tidak,\ntapi mampirlah kapan pun kamu ingin memangkas{VAR:BE00}\nFurfrou milikmu!{VAR:0114:0142}"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "category": "common",
+  "stem": "btl_bgm_select",
+  "rel_dat_path": "ik_message/dat/English/common/btl_bgm_select.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "bgm_vs_select_random",
+      "flags": 0,
+      "text": "Acak"
+    },
+    {
+      "index": 1,
+      "label": "bgm_vs_select_01",
+      "flags": 0,
+      "text": "Trainer ♪"
+    },
+    {
+      "index": 2,
+      "label": "bgm_vs_select_02",
+      "flags": 0,
+      "text": "Pokémon Liar ♪"
+    },
+    {
+      "index": 3,
+      "label": "bgm_vs_select_03",
+      "flags": 0,
+      "text": "Team MZ ♪"
+    },
+    {
+      "index": 4,
+      "label": "bgm_vs_select_04",
+      "flags": 0,
+      "text": "Trainer Kuat ♪"
+    },
+    {
+      "index": 5,
+      "label": "bgm_vs_select_06",
+      "flags": 0,
+      "text": "Rogue Mega Evolution ♪"
+    },
+    {
+      "index": 6,
+      "label": "bgm_vs_select_07",
+      "flags": 4,
+      "text": "Alpha Pokémon ♪"
+    },
+    {
+      "index": 7,
+      "label": "bgm_vs_select_08",
+      "flags": 0,
+      "text": "Zygarde (10% Forme) ♪"
+    },
+    {
+      "index": 8,
+      "label": "bgm_vs_select_09",
+      "flags": 0,
+      "text": "Canari ♪"
+    },
+    {
+      "index": 9,
+      "label": "bgm_vs_select_10",
+      "flags": 0,
+      "text": "Saluran Bawah Tanah ♪"
+    },
+    {
+      "index": 10,
+      "label": "bgm_vs_select_11",
+      "flags": 4,
+      "text": "Ivor ♪"
+    },
+    {
+      "index": 11,
+      "label": "bgm_vs_select_12",
+      "flags": 0,
+      "text": "Corbeau ♪"
+    },
+    {
+      "index": 12,
+      "label": "bgm_vs_select_13",
+      "flags": 0,
+      "text": "Zygarde (50% Forme) ♪"
+    },
+    {
+      "index": 13,
+      "label": "bgm_vs_select_14",
+      "flags": 0,
+      "text": "Jacinthe ♪"
+    },
+    {
+      "index": 14,
+      "label": "bgm_vs_select_15",
+      "flags": 0,
+      "text": "Lysandre Labs ♪"
+    },
+    {
+      "index": 15,
+      "label": "bgm_vs_select_16",
+      "flags": 0,
+      "text": "Team Flare Nouveau ♪"
+    },
+    {
+      "index": 16,
+      "label": "bgm_vs_select_17",
+      "flags": 0,
+      "text": "Pertarungan Team MZ ♪"
+    },
+    {
+      "index": 17,
+      "label": "bgm_vs_select_18",
+      "flags": 0,
+      "text": "Krisis Lumiose City ♪"
+    },
+    {
+      "index": 18,
+      "label": "bgm_vs_select_19",
+      "flags": 4,
+      "text": "Ange Floette ♪"
+    },
+    {
+      "index": 19,
+      "label": "bgm_vs_select_20",
+      "flags": 0,
+      "text": "Saluran Bawah Tanah 2 ♪"
+    },
+    {
+      "index": 20,
+      "label": "bgm_vs_select_21",
+      "flags": 0,
+      "text": "Legends ♪"
+    },
+    {
+      "index": 21,
+      "label": "bgm_vs_select_22",
+      "flags": 0,
+      "text": "Lysandre ♪"
+    },
+    {
+      "index": 22,
+      "label": "bgm_vs_select_23",
+      "flags": 0,
+      "text": "Zygarde (Complete Forme) ♪"
+    },
+    {
+      "index": 23,
+      "label": "bgm_vs_select_24",
+      "flags": 0,
+      "text": "Lysandre Labs 2 ♪"
+    },
+    {
+      "index": 24,
+      "label": "bgm_vs_select_25",
+      "flags": 0,
+      "text": "Mewtwo ♪"
+    },
+    {
+      "index": 25,
+      "label": "bgm_vs_select_26",
+      "flags": 0,
+      "text": "Pokémon Hyperspace Lumiose ♪"
+    },
+    {
+      "index": 26,
+      "label": "bgm_vs_select_27",
+      "flags": 0,
+      "text": "Alpha Pokémon Hyperspace Lumiose ♪"
+    },
+    {
+      "index": 27,
+      "label": "bgm_vs_select_28",
+      "flags": 0,
+      "text": "Penerus Korrina ♪"
+    },
+    {
+      "index": 28,
+      "label": "bgm_vs_select_29",
+      "flags": 0,
+      "text": "Darkrai ♪"
+    },
+    {
+      "index": 29,
+      "label": "bgm_vs_select_30",
+      "flags": 0,
+      "text": "Mega Darkrai ♪"
+    },
+    {
+      "index": 30,
+      "label": "bgm_vs_select_31",
+      "flags": 0,
+      "text": "Pokémon Super-Kuno ♪"
+    },
+    {
+      "index": 31,
+      "label": "bgm_vs_select_32",
+      "flags": 0,
+      "text": "Primal Reversion ♪"
+    },
+    {
+      "index": 32,
+      "label": "bgm_vs_select_33",
+      "flags": 0,
+      "text": "Mega Rayquaza ♪"
+    },
+    {
+      "index": 33,
+      "label": "bgm_vs_select_34",
+      "flags": 0,
+      "text": "Pokémon Hoenn ♪"
+    },
+    {
+      "index": 34,
+      "label": "bgm_vs_select_35",
+      "flags": 0,
+      "text": "Pokémon Legendaris Unova ♪"
+    }
+  ]
+}

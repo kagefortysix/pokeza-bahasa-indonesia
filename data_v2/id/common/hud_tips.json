@@ -1,0 +1,127 @@
+{
+  "category": "common",
+  "stem": "hud_tips",
+  "rel_dat_path": "ik_message/dat/English/common/hud_tips.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_baf972070bdce42c79906c6e853b3c04",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_e77a070bbe71bbae1eedc84977d84c6f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "msg_35bc1a307179fc0ea5f7f14d7afeaa86",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_20389a8dd8000de767fc575e3c43b71a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_bc7549a0017d2242341793c6edac5b37",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_f722204aff06da15dc8b602e4d798f44",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_1cc09dfbc22fb535e11d47bfc1cab9c1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_7ca3d7a3e3c303501ee354df14de315e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_3dd76723554d61e4be34bfcd7d597eac",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_24f1ffb19322f357ff6977c91d9d663e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "hud_tips_001",
+      "flags": 0,
+      "text": "{ICON:Stick_L}: Bergerak\n{ICON:Stick_R}: Gerakkan Kamera"
+    },
+    {
+      "index": 11,
+      "label": "hud_tips_002",
+      "flags": 0,
+      "text": "{ICON:Stick_L}: Bergerak\n{ICON:Stick_R}: Gerakkan Kamera\n{ICON:L}: Reset Kamera"
+    },
+    {
+      "index": 12,
+      "label": "hud_tips_003",
+      "flags": 0,
+      "text": "{ICON:ZL}: Fokus ke Pokémon\n{ICON:Sp_1}{ICON:Decide}: Pilih Move"
+    },
+    {
+      "index": 13,
+      "label": "hud_tips_004",
+      "flags": 0,
+      "text": "{ICON:ZL}: Fokus ke Pokémon\nTahan {ICON:ZR}: Siapkan Ball\nLepas {ICON:ZR}: Lempar Ball"
+    },
+    {
+      "index": 14,
+      "label": "hud_tips_005",
+      "flags": 0,
+      "text": "{ICON:Button_Up}: Keluarkan Pokémon\n{ICON:Button_Down}: Tarik Pokémon\n{ICON:Button_Left}/{ICON:Button_Right}: Pilih Pokémon"
+    },
+    {
+      "index": 15,
+      "label": "hud_tips_006",
+      "flags": 0,
+      "text": "{ICON:Cancel}: Lari Cepat\n{ICON:Sp_2}: Berguling\n{ICON:Stick_L_Push}: Jongkok"
+    },
+    {
+      "index": 16,
+      "label": "hud_tips_007",
+      "flags": 0,
+      "text": "{ICON:Sp_1}: Buka Menu Utama"
+    },
+    {
+      "index": 17,
+      "label": "hud_tips_008",
+      "flags": 0,
+      "text": "{ICON:Plus}: Buka Peta"
+    },
+    {
+      "index": 18,
+      "label": "hud_tips_009",
+      "flags": 0,
+      "text": "{ICON:Decide} (Saat Jatuh): Roto-Glide"
+    },
+    {
+      "index": 19,
+      "label": "hud_tips_010",
+      "flags": 0,
+      "text": "{ICON:ZL}: Fokus ke Pokémon\n{ICON:Sp_2}{ICON:Sp_1}{ICON:Decide}: Pilih Move"
+    }
+  ]
+}

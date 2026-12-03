@@ -1,0 +1,205 @@
+{
+  "category": "script",
+  "stem": "sub_102",
+  "rel_dat_path": "ik_message/dat/English/script/sub_102.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_89235f32fda99ad4f37c91bd2b8e2956",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_102_001_talk_02",
+      "flags": 0,
+      "text": "Halo. Apakah kamu bersedia membantu\nseorang ahli parfum dalam pencariannya?{VAR:0114:017E}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_102_001_talk_03",
+      "flags": 4,
+      "text": "Aku meracik wewangian menawan dari aroma\nyang dihasilkan oleh Spritzee.{VAR:0114:017E}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_102_001_talk_04",
+      "flags": 0,
+      "text": "Soalnya, aroma tiap Spritzee bisa berbeda\nsecara memikat tergantung makanan mereka.{VAR:0114:017E}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_102_001_talk_06",
+      "flags": 4,
+      "text": "Aku ingin lihat bagaimana pola makan penuh\nBerry memengaruhi aroma Spritzee milikku.{VAR:0114:017E}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_102_001_talk_07",
+      "flags": 4,
+      "text": "Idealnya aku mau coba beri Spritzee 20 Cheri\nBerry, 5 Tamato Berry, dan 5 Occa Berry.{VAR:0114:017E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_102_001_talk_14",
+      "flags": 0,
+      "text": "Zee?"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_102_001_talk_08",
+      "flags": 0,
+      "text": "Tapi tentu kamu paham dilemaku ini.{VAR:0114:017E}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_102_001_talk_09",
+      "flags": 4,
+      "text": "Aku tak bisa keluyuran lama di jalanan kota.\nBerbagai bau yang bercampur bisa merusak{VAR:BE00}\nhidungku hingga tak peka pada aroma wangi!{VAR:0114:017E}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_102_001_talk_10",
+      "flags": 0,
+      "text": "Jadi, aku mau minta tolong kamu untuk\nmencari Berry-berry itu menggantikanku!{VAR:0114:017E}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_102_001_talk_12",
+      "flags": 4,
+      "text": "Bagus sekali kalau kamu kumpulkan Berry di\nkota—kamu juga boleh membelinya langsung!{VAR:BE00}\nAku tidak pilih-pilih soal caramu dapat!{VAR:0114:017E}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_102_001_talk_13",
+      "flags": 0,
+      "text": "Pastikan saja kamu bawakan 20 Cheri Berry,\n5 Tamato Berry, dan 5 Occa Berry.{VAR:0114:017E}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_102_001_talk_15",
+      "flags": 0,
+      "text": "Zeeee?"
+    },
+    {
+      "index": 13,
+      "label": "msg_a64438ee7402c05d509599f2bcf1764b",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_102_002_talk_01",
+      "flags": 0,
+      "text": "Carikan aku 20 Cheri Berry, 5 Tamato Berry,\ndan 5 Occa Berry. Ayo berangkat.{VAR:0114:017E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_eaf808fc13870eadb8739b87a7732fb9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_102_010_talk_01",
+      "flags": 4,
+      "text": "Ah, mantap. Kamu datang bawa 20 Cheri Berry,\n5 Tamato Berry, dan 5 Occa Berry pesananku.{VAR:0114:017E}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_102_010_talk_04",
+      "flags": 0,
+      "text": "Dengan Berry sebanyak ini, aroma yang\ndihasilkan Spritzee bakal kaya dan kompleks.{VAR:0114:017E}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_102_010_talk_09",
+      "flags": 4,
+      "text": "Karena semua Berry ini bercita rasa pedas,\nparfum baru ini pasti punya sensasi tajam.{VAR:0114:017E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_102_010_talk_10",
+      "flags": 0,
+      "text": "SPRRRIIIIIIT!!!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_102_010_talk_11",
+      "flags": 0,
+      "text": "Ada apa, Spritzee? Ada yang mengganggumu?\nEntah apa kira-kira.{VAR:0114:017E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_102_010_talk_12",
+      "flags": 0,
+      "text": "Jangan bilang Berry-nya kebanyakan buatmu?{VAR:0114:017E}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_102_010_talk_22",
+      "flags": 0,
+      "text": "Sprrriiit!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_102_010_talk_13",
+      "flags": 0,
+      "text": "Tapi kamu tidak mau eksplorasi segala\naroma ajaib yang bisa tubuhmu hasilkan?{VAR:0114:017E}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_102_010_talk_23",
+      "flags": 0,
+      "text": "Spritzeeeeee!!!"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_102_010_talk_14",
+      "flags": 4,
+      "text": "Oh! Ya, aku paham betul, temanku sayang.\nKita tinggal cari cara agar kamu bisa makan{VAR:BE00}\nsemua Berry ini tanpa merasa kewalahan!{VAR:0114:017E}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_102_010_talk_15",
+      "flags": 0,
+      "text": "Tahu tidak, dulu di Lumiose ada Juice\nShoppe yang terkenal...{VAR:0114:017E}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_102_010_talk_16",
+      "flags": 4,
+      "text": "Kalau kutemu mantan pegawainya, pasti dia\nbisa olah semua Cheri Berry ini jadi{VAR:BE00}\nRed Juice lezat untuk Spritzee!{VAR:0114:017E}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_102_010_talk_20",
+      "flags": 0,
+      "text": "Zeee!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_102_010_talk_21",
+      "flags": 0,
+      "text": "Berkatmu, aku jadi tahu apa yang kubutuhkan\nuntuk bikin segudang parfum baru!{VAR:BE01}\nTerimalah balasan kecil dariku ini—beberapa\nModest Mint dan sebuah Exp. Candy.{VAR:0114:017E}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_102_010_talk_24",
+      "flags": 0,
+      "text": "Zee zee!"
+    },
+    {
+      "index": 31,
+      "label": "msg_595aaf69b34769c5ae92f3a1fe4e566b",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_102_255_talk_01",
+      "flags": 0,
+      "text": "Berkatmu, aku jadi tahu apa yang kubutuhkan\nuntuk bikin segudang parfum baru!{VAR:BE01}\nMungkin mantan muridku, Odette, bakal sadar\nbahwa keahlianku masih tak bisa diremehkan!{VAR:0114:017E}"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "category": "script",
+  "stem": "sub_095",
+  "rel_dat_path": "ik_message/dat/English/script/sub_095.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_42f8f1917d91c74822becd2896562440",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_095_000_talk_01",
+      "flags": 0,
+      "text": "Hei, kamu yang di sana! Punya waktu sebentar?{VAR:0114:0178}"
+    },
+    {
+      "index": 2,
+      "label": "msg_e86b2268140bff9a6f598f937b045c0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_095_001_talk_01",
+      "flags": 0,
+      "text": "Lihat semua Binacle itu!{VAR:0114:0178}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_095_001_talk_02",
+      "flags": 4,
+      "text": "Aku cuma mau naik perahu kesayanganku, tapi\nmereka malah menghalangi jalanku!{VAR:0114:0178}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_095_001_talk_03",
+      "flags": 4,
+      "text": "Bukannya menyombong, tapi perahuku terbaik!\nTapi... sekarang naik saja aku tak bisa...{VAR:0114:0178}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_095_001_talk_04",
+      "flags": 0,
+      "text": "Makanya aku butuh bantuanmu! Bisa tolong\nusir Binacle bandel itu untukku?{VAR:0114:0178}"
+    },
+    {
+      "index": 7,
+      "label": "msg_471426b85c031073bb370b2e6c3464c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_095_002_talk_01",
+      "flags": 0,
+      "text": "Bikin Binacle bandel itu mundur biar aku\nbisa naik ke perahu cantikku!{VAR:0114:0178}"
+    },
+    {
+      "index": 9,
+      "label": "msg_fc20752d24c51a27ae5ec318654a86cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_095_010_sys_01",
+      "flags": 0,
+      "text": "Mau lawan Binacle-Binacle ini dan mengusir\nmereka?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_095_010_select_01",
+      "flags": 4,
+      "text": "Aku akan mengusir mereka"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_095_010_select_02",
+      "flags": 4,
+      "text": "Biarkan saja"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_095_010_talk_01",
+      "flags": 0,
+      "text": "Binaaa!"
+    },
+    {
+      "index": 14,
+      "label": "msg_f138278ce3d4b974857e00111be08e3a",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_095_020_talk_01",
+      "flags": 0,
+      "text": "Makasih banyak sudah mengusir Binacle itu!{VAR:0114:0178}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_095_020_talk_02",
+      "flags": 0,
+      "text": "HAH?! Mereka balik menghalangi perahu cantikku!{VAR:0114:0178}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_095_020_talk_03",
+      "flags": 0,
+      "text": "Perahuku bukan buat mengangkut rombongan\nBinacle, tahu!{VAR:0114:0178}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_095_020_talk_05",
+      "flags": 0,
+      "text": "Tunggu... Kalian semua mau naik ke perahuku?{VAR:0114:0178}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_095_020_talk_06",
+      "flags": 0,
+      "text": "Binaaa!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_095_020_talk_08",
+      "flags": 0,
+      "text": "Yah, baiklah kalau begitu! Biar kusiapkan dulu!{VAR:0114:0178}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_095_020_talk_09",
+      "flags": 0,
+      "text": "Ayo naik, Binacle pecinta perahu!{VAR:0114:0178}"
+    },
+    {
+      "index": 22,
+      "label": "msg_d182fdf8097dbaae94f02f97ae85780b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_095_255_talk_01",
+      "flags": 0,
+      "text": "Para Binacle ini senang sekali di atas\nperahu cantikku!{VAR:0114:0178}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_095_255_talk_02",
+      "flags": 0,
+      "text": "Binaaa!"
+    }
+  ]
+}

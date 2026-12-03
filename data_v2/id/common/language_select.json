@@ -1,0 +1,175 @@
+{
+  "category": "common",
+  "stem": "language_select",
+  "rel_dat_path": "ik_message/dat/English/common/language_select.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "language_select_guide_01",
+      "flags": 0,
+      "text": "Bahasa apa yang ingin kamu gunakan?"
+    },
+    {
+      "index": 1,
+      "label": "msg_430c345936603c42e8d2332988f1e53e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "msg_0b0f92e207bd2dfa5170fa7b5f576773",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_96027c9a1af14a1e0ecbac5bd6e7b729",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_60742cd54f0ec556093641c04bbff59b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_2f404b182576dc87c8d968d8d0f75bdf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_d27e88253c1a98d0d2cd478ace1aedbb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_8a1d2acd7f0640d086056d6fdb262632",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_c7149ea038db42f0ce123bb32a48a47f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_08fcfb7651acfbae9600cd1b6fa611af",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_50f18db54154263e15d3be2ee32c12e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_d732189e59dda254001d4c38805684e9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_907cb4bc1d5138da975c8af2f2dc2d8a",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_33cfb78454a2acbe33fec93ebfba46b8",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_07efa6fb0f28e28a02e721cb7fe53eb9",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_62bf59c1596c2a36a2374698e840f6c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_81a5a0c72e7960994cd7f67fc791a14c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_c01ab3f93007b1e01e49b2867dc35f97",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_16a37c727e9b5cc205664f4b60fbbf86",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_8bf4459bef18e5b0d22206219bba05df",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_3503ca5cd742e13b1f10d35eb6fd273b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_f093d942bf85f8cfc49c4d2770ff69a5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_438995c16262669de842cea9d3efa610",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_ad1fa49b55b7f8bb8e7cbad28dc0eb15",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_0e81b0f69980c89a9b848e591d975377",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_db41bb0392d0b3f89a4328674a7ea963",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_2d449524da1daa241908a5a9f2386488",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "language_select_01_00",
+      "flags": 0,
+      "text": "Kembali"
+    }
+  ]
+}

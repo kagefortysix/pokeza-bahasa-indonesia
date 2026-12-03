@@ -1,0 +1,121 @@
+{
+  "category": "sk",
+  "stem": "sub_nyarth",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_nyarth.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_nyarth_001_talk_01",
+      "flags": 0,
+      "text": "Mau main bareng salah satu Meowth-ku?{VAR:0114:01AA}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_nyarth_001_select_01",
+      "flags": 0,
+      "text": "Mau—Meowth biasa!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_nyarth_001_select_02",
+      "flags": 0,
+      "text": "Mau—Alolan Meowth!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_nyarth_001_select_03",
+      "flags": 0,
+      "text": "Mau—Galarian Meowth!"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_nyarth_001_select_04",
+      "flags": 0,
+      "text": "Jangan sekarang meong, makasih"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_nyarth_001_talk_02",
+      "flags": 0,
+      "text": "Mau main lagi bareng Meowth lainnya?"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_nyarth_001_talk_03",
+      "flags": 0,
+      "text": "Ayo, nikmati waktu main bareng yang meong-asik!{VAR:0114:01AA}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sys_cats_main_select_01",
+      "flags": 0,
+      "text": "Meong!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sys_cats_main_select_02",
+      "flags": 4,
+      "text": "Aww, gemesnya!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sys_cats_main_select_03",
+      "flags": 0,
+      "text": "Kelihatan garang!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sys_cats_main_select_04",
+      "flags": 0,
+      "text": "Siapa Meowth yang pintar?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sys_cats_main_select_05",
+      "flags": 4,
+      "text": "Ada yang lapar nih?"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sys_cats_main_select_06",
+      "flags": 0,
+      "text": "Waktunya tidur siang"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sys_cats_main_select_07",
+      "flags": 0,
+      "text": "Sampai jumpa dulu"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sys_cats_main_talk_02",
+      "flags": 4,
+      "text": "Baiklah, kalian berdua. Mainnya cukup\nsegini dulu ya, meong!{VAR:0114:01AA}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sys_cats_main_talk_03",
+      "flags": 0,
+      "text": "Datang lagi ya untuk quality time meong\nbareng Meowth-ku!{VAR:0114:01AA}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sys_cats_main_wait_01",
+      "flags": 0,
+      "text": "Meong."
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sys_cats_main_wait_02",
+      "flags": 0,
+      "text": "Mrauw!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sys_cats_main_wait_03",
+      "flags": 0,
+      "text": "Meooong..."
+    }
+  ]
+}

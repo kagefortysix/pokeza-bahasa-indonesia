@@ -1,0 +1,157 @@
+{
+  "category": "script",
+  "stem": "sub_038",
+  "rel_dat_path": "ik_message/dat/English/script/sub_038.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_0f12f5e9c2734b66f488504a867091fb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_038_001_talk_01",
+      "flags": 0,
+      "text": "Hei, kamu!{VAR:0114:0147}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_038_001_talk_02",
+      "flags": 0,
+      "text": "Pernah nggak lawanmu memakai Move Protect\nsaat bertarung Pokémon?{VAR:0114:0147}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_038_001_talk_03",
+      "flags": 4,
+      "text": "Keren banget kan saat Pokémon memakai Protect,\nsemua damage yang masuk langsung ditangkis!{VAR:0114:0147}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_038_001_talk_04",
+      "flags": 0,
+      "text": "Tapi aku sebenarnya lebih suka Move Detect!{VAR:BE01}\nMemang sih Protect melindungi lebih lama,\ntapi Detect bisa dipakai jauh lebih sering!{VAR:0114:0147}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_038_001_talk_05",
+      "flags": 0,
+      "text": "Ayo bertarung, Trainer. Biar kutunjukkan\nbetapa kuatnya Detect!{VAR:0114:0147}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_038_001_talk_06",
+      "flags": 0,
+      "text": "Panggil saja kalau kamu sudah siap bertarung\ndenganku!{VAR:0114:0147}"
+    },
+    {
+      "index": 7,
+      "label": "msg_b118d3a188934af4544713e188ecf3ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_038_010_talk_01",
+      "flags": 0,
+      "text": "Lawan aku! Dengan begitu, kamu bakal tahu\nbetapa hebatnya Detect!{VAR:0114:0147}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_038_010_select_01",
+      "flags": 0,
+      "text": "Oke, tunjukkan!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_038_010_select_02",
+      "flags": 0,
+      "text": "Nanti saja, ya"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_038_010_talk_02",
+      "flags": 4,
+      "text": "Aha! Pasti kamu sudah mendeteksi kalau kamu\nbakal kalah melawanku!{VAR:0114:0147}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_038_010_talk_04",
+      "flags": 4,
+      "text": "Akan kubuktikan kalau Pokémon-ku bisa\nmendeteksi Move apa pun dari Pokémon-mu!{VAR:0114:0147}"
+    },
+    {
+      "index": 13,
+      "label": "msg_dfb4317e9fdebda1234b3cd166d47f22",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_038_020_talk_01",
+      "flags": 0,
+      "text": "Hah... Huft...{VAR:0114:0147}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_038_020_talk_02",
+      "flags": 0,
+      "text": "Gimana? Keren kan cara Pokémon-ku memakai\nDetect? Beda banget sama Protect, kan?{VAR:0114:0147}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_038_020_select_01",
+      "flags": 0,
+      "text": "Iya, beda banget"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_038_020_select_02",
+      "flags": 0,
+      "text": "Sama saja fungsinya"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_038_020_talk_03",
+      "flags": 0,
+      "text": "Kan?!{VAR:0114:0147}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_038_020_talk_04",
+      "flags": 0,
+      "text": "Nggak sama sekali!!!{VAR:0114:0147}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_038_020_talk_05",
+      "flags": 0,
+      "text": "Memang sih keduanya sama-sama mencegah\nPokémon menerima damage...{VAR:0114:0147}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_038_020_talk_06",
+      "flags": 0,
+      "text": "Tapi Detect itu JAUH LEBIH KEREN! Anggap saja\nitu selera pribadi kalau menurutmu begitu!{VAR:0114:0147}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_038_020_talk_07",
+      "flags": 4,
+      "text": "Pada akhirnya, menemukan gaya bertarung\nsendiri itu yang utama! Yah... atau tidak juga.{VAR:0114:0147}"
+    },
+    {
+      "index": 23,
+      "label": "msg_038fb3c7d7eda6da3873efedb168927f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_038_255_talk_01",
+      "flags": 4,
+      "text": "Pada akhirnya, menemukan gaya bertarung\nsendiri itu yang utama! Yah... atau tidak juga.{VAR:0114:0147}"
+    }
+  ]
+}

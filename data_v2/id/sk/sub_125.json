@@ -1,0 +1,367 @@
+{
+  "category": "sk",
+  "stem": "sub_125",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_125.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_125_001_talk_01",
+      "flags": 0,
+      "text": "Hei, Trainer muda. Boleh aku minta tolong\nsesuatu yang khusus padamu?{VAR:0114:01A6}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_125_001_talk_02",
+      "flags": 4,
+      "text": "Aku ingin kamu mengantarkan surat ini ke\ndirektur Académie Étoile.{VAR:0114:01A6}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_125_001_talk_03",
+      "flags": 4,
+      "text": "Inginnya aku antar sendiri, tapi ada situasi\ntertentu yang menghalangiku.{VAR:0114:01A6}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_125_001_talk_04",
+      "flags": 0,
+      "text": "Kumohon. Maukah kamu mengantarnya untukku?{VAR:0114:01A6}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_125_001_select_01",
+      "flags": 4,
+      "text": "Tentu saja"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_125_001_select_02",
+      "flags": 0,
+      "text": "Agak... mencurigakan"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_125_001_talk_05",
+      "flags": 4,
+      "text": "Kalau kamu meragukan niatku, antarkan saja\nsurat ini. Nanti kamu lihat sendiri kebenaran{VAR:BE00}\ndari semua ini.{VAR:0114:01A6}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_125_001_talk_06",
+      "flags": 0,
+      "text": "Merci! Sudah kuduga wajahmu bisa dipercaya.{VAR:0114:01A6}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_125_001_talk_07",
+      "flags": 0,
+      "text": "Ini surat yang harus kamu antarkan.{VAR:0114:01A6}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_125_001_talk_08",
+      "flags": 0,
+      "text": "Ingat, berikan hanya kepada direktur\n{VAR:FF00:0006}Académie Étoile{VAR:FF00:0000}. Jangan orang lain!{VAR:0114:01A6}"
+    },
+    {
+      "index": 10,
+      "label": "msg_0f6f4d4eb6a841c1da1fb121b1b8ac40",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_125_010_talk_01",
+      "flags": 4,
+      "text": "Oh, aku ingat kamu...{VAR:BE01}\nKamu yang dulu membantuku mencari cincin, kan?\nAku sangat berterima kasih atas bantuanmu.{VAR:0114:0127}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_125_010_talk_02",
+      "flags": 4,
+      "text": "Ada kebaikan apa lagi yang membawamu ke\nAcadémie Étoile hari ini?{VAR:0114:0127}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_125_010_select_01",
+      "flags": 4,
+      "text": "Aku mencari direktur"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_125_010_select_02",
+      "flags": 4,
+      "text": "Aku membawa surat"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_125_010_talk_03",
+      "flags": 4,
+      "text": "Surat... untuk direktur? Kebetulan sekali,\nakulah direktur sekolah ini.{VAR:0114:0127}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_125_010_talk_04",
+      "flags": 0,
+      "text": "Kamu menyerahkan Important Letter ke Moire!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_125_010_talk_05",
+      "flags": 0,
+      "text": "Dari... dari mana kamu dapat surat ini?{VAR:0114:0127}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_125_010_talk_06",
+      "flags": 0,
+      "text": "Tidak, lupakan itu—ada pertanyaan yang jauh\nlebih mendesak untuk dijawab.{VAR:0114:0127}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_125_010_talk_07",
+      "flags": 0,
+      "text": "Kumohon. Temani aku ke Vert Sector 6, ya?\nAku harus ke {VAR:FF00:0006}Racine Construction{VAR:FF00:0000} segera.{VAR:0114:0127}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_125_010_wait_01",
+      "flags": 4,
+      "text": "Oh, terima kasih sudah datang.{VAR:0114:0127}"
+    },
+    {
+      "index": 21,
+      "label": "msg_6c36c988cafc2137eb230fed39c55bbf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_125_020_talk_01",
+      "flags": 0,
+      "text": "Terima kasih sudah datang. Aku jauh lebih\ntenang karena kamu menemaniku.{VAR:0114:0127}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_125_020_talk_02",
+      "flags": 4,
+      "text": "Harusnya aku datang sendiri, tapi surat yang\nkamu berikan... memicu banyak tanda tanya.{VAR:BE01}\nKurasa aku perlu memberitahumu isinya.{VAR:0114:0127}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_125_020_talk_03",
+      "flags": 0,
+      "text": "“Maafkan aku. Aku pergi meninggalkanmu tanpa\nsempat mengatakan sesuatu.{VAR:BE01}\n“Empat belas tahun lalu, aku menitipkan cincin\nberhargaku ke seorang pria untuk diperbaiki.{VAR:BE01}\n“Namanya Tarragon—pemilik usaha bernama\nRacine Construction.”{VAR:0114:0127}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_125_020_talk_04",
+      "flags": 0,
+      "text": "Menerima surat dari mendiang suamiku...\nRasanya mustahil sekali, bukan?{VAR:BE01}\nAku takut datang sendiri untuk memastikan\napakah isi surat ini benar atau tidak.{VAR:0114:0127}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_125_020_talk_05",
+      "flags": 4,
+      "text": "Apakah Anda... Pak Tarragon?{VAR:0114:0127}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_125_020_talk_06",
+      "flags": 0,
+      "text": "Benar, itu aku. Ada yang bisa kubantu?{VAR:0114:0010}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_125_020_talk_07",
+      "flags": 0,
+      "text": "Katakan padaku...{VAR:BE01}\nApa kamu ingat seorang pria datang menemuimu\n14 tahun lalu, minta bantuan perbaiki cincin?{VAR:0114:0127}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_125_020_talk_08",
+      "flags": 0,
+      "text": "Tentu saja aku ingat!{VAR:0114:0010}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_125_020_talk_09",
+      "flags": 4,
+      "text": "Waktu itu aku mengajak Canari kecilku ke\nrestoran mewah buat merayakan ulang tahunnya.{VAR:0114:0010}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_125_020_talk_10",
+      "flags": 0,
+      "text": "Kami langsung akrab sama pria di meja sebelah.\nCanari langsung lengket bagai Ducklett dan air.{VAR:0114:0010}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_125_020_talk_11",
+      "flags": 0,
+      "text": "Pas dengar aku jago membetulkan barang,\ndia minta tolong memasangkan kembali batu{VAR:BE00}\nyang lepas dari cincinnya.{VAR:0114:0010}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_125_020_talk_12",
+      "flags": 0,
+      "text": "Katanya itu cincin spesial—sepasang cincin\nyang dia dan istrinya tukarkan.{VAR:0114:0010}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_125_020_talk_13",
+      "flags": 0,
+      "text": "Pria itu suamiku. Tapi sayangnya terjadi\nsebuah kecelakaan, dan dia... dia...{VAR:0114:0127}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_125_020_talk_14",
+      "flags": 4,
+      "text": "Aku turut berduka mendengarnya, Bu.{VAR:0114:0010}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_125_020_talk_15",
+      "flags": 0,
+      "text": "Tapi beruntung sekali ada petunjuk yang\nmembawamu ke sini setelah bertahun-tahun.{VAR:0114:0010}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_125_020_talk_16",
+      "flags": 4,
+      "text": "Aku berharap mungkin... cincin itu...{VAR:BE01}\nAh, dan aku pasti berutang bayaran atas\njerih payahmu.{VAR:0114:0127}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_125_020_talk_17",
+      "flags": 0,
+      "text": "Tak perlu repot-repot begitu, Bu.{VAR:0114:0010}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_125_020_talk_18",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}\nMana bisa aku terima uang dari ibu baik ini.{VAR:BE01}\nTapi mungkin... aku bisa bertarung lawan\n{VAR:0100:0000} sebagai gantinya. Gimana, Nak?{VAR:0114:0010}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_125_020_talk_19",
+      "flags": 4,
+      "text": "Aku tunggu di garasi kalau kamu siap!{VAR:0114:0010}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_125_020_talk_20",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kumohon, {VAR:0100:0000}, maukah kamu\nmelayani pertarungan Bapak ini?\nAku tak tega membiarkan utang budi ini\ntak terbayar.{VAR:0114:0127}"
+    },
+    {
+      "index": 42,
+      "label": "msg_a92e6df62a6dbac6f3f978cc614e923b",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_125_030_talk_01",
+      "flags": 0,
+      "text": "Si kaku Grisham itu ngajarin aku bukan cuma\nsoal memanggang kue, lho!{VAR:BE01}\nKami juga sering bertarung. Kuperlihatkan\ntrik-trik yang sudah kupelajari!{VAR:0114:0010}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_125_030_select_01",
+      "flags": 4,
+      "text": "Tetap aku yang bakal menang!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_125_030_select_02",
+      "flags": 0,
+      "text": "Tunggu dulu..."
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_125_030_talk_02",
+      "flags": 0,
+      "text": "Dengar, aku tak bisa kembalikan cincinnya\nkecuali kamu bayar—dengan pertarungan seru!{VAR:0114:0010}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_125_030_talk_03",
+      "flags": 0,
+      "text": "Ayo kita mulai pertarungan Pokémon ini!{VAR:0114:0010}"
+    },
+    {
+      "index": 48,
+      "label": "msg_7ae674c0d2edbab94020fe24eb53cb82",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_125_030_btl_01",
+      "flags": 0,
+      "text": "Ayo, Excadrill! Tunjukkan pada anak ini\napa yang bisa bor-mu lakukan!"
+    },
+    {
+      "index": 50,
+      "label": "msg_71a6c69ec0e448a3a0480fe869156106",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_125_031_talk_01",
+      "flags": 0,
+      "text": "Ha! Memang dasar kamu. Tapi akui saja—aku\ndan Excadrill bikin kamu kewalahan, kan?{VAR:BE01}\nKami berutang budi padamu, Nak. Jadi makin\nkuat buat ngasih tantangan seru adalah cara{VAR:BE00}\nkecilku berterima kasih padamu.{VAR:0114:0010}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_125_031_talk_02",
+      "flags": 0,
+      "text": "Nah, anggap saja sudah lunas, Bu. Sudah\nwaktunya cincin ini pulang ke pemiliknya.{VAR:0114:0010}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_125_031_talk_03",
+      "flags": 0,
+      "text": "{VAR:0100:0000}...{VAR:0114:0127}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_125_031_talk_04",
+      "flags": 0,
+      "text": "Kamu menyerahkan Cherished Ring!"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_125_031_talk_05",
+      "flags": 4,
+      "text": "Aku sangat terpukul saat kehilangan suamiku\ndan cincinnya tak pernah ditemukan...{VAR:BE01}\nTapi kini kedua cincin kami bersatu lagi.\nAkan kujaga cincin dan kenangan bersamanya.{VAR:0114:0127}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_125_031_talk_06",
+      "flags": 0,
+      "text": "Ya ampun—kamu menemukan cincinku yang\nhilang sekaligus cincin suamiku!{VAR:BE01}\nKamu sungguh luar biasa, {VAR:0100:0000}!{VAR:0114:0127}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_125_031_talk_07",
+      "flags": 0,
+      "text": "Harus kuakui beban di pundakku juga ikut\nlega setelah cincin itu kembali ke asalnya!{VAR:0114:0010}"
+    },
+    {
+      "index": 58,
+      "label": "msg_0b58e4e19751eba7614e6ac854441292",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_125_255_talk_01",
+      "flags": 4,
+      "text": "Semalam aku bermimpi indah sekali.{VAR:BE01}\nAku mengobrol penuh kebahagiaan dengan\nsuamiku, di masa saat kami pertama bertemu...{VAR:0114:0127}"
+    }
+  ]
+}

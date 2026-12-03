@@ -1,0 +1,79 @@
+{
+  "category": "common",
+  "stem": "quest_common",
+  "rel_dat_path": "ik_message/dat/English/common/quest_common.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_mjquest_purpose_000",
+      "flags": 0,
+      "text": "Progres Riset"
+    },
+    {
+      "index": 1,
+      "label": "msg_quest_purpose_001",
+      "flags": 0,
+      "text": "Mega Crystal Dihancurkan"
+    },
+    {
+      "index": 2,
+      "label": "msg_quest_purpose_002",
+      "flags": 0,
+      "text": "{VAR:0101:0015}"
+    },
+    {
+      "index": 3,
+      "label": "msg_quest_purpose_003",
+      "flags": 0,
+      "text": "{VAR:0107:0016}"
+    },
+    {
+      "index": 4,
+      "label": "msg_quest_purpose_004",
+      "flags": 0,
+      "text": "{VAR:0109:0017}"
+    },
+    {
+      "index": 5,
+      "label": "msg_quest_purpose_005",
+      "flags": 0,
+      "text": "Jumlah Terdaftar"
+    },
+    {
+      "index": 6,
+      "label": "msg_quest_purpose_006",
+      "flags": 0,
+      "text": "Poin Tiket"
+    },
+    {
+      "index": 7,
+      "label": "msg_f9c8048f50eb4aac8cab6d261962314d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 8,
+      "label": "msg_quest_purpose_sub_029",
+      "flags": 0,
+      "text": "Pertikaian Diselesaikan"
+    },
+    {
+      "index": 9,
+      "label": "msg_quest_purpose_sub_061",
+      "flags": 4,
+      "text": "Anggota Elite Four Dikalahkan"
+    },
+    {
+      "index": 10,
+      "label": "msg_quest_purpose_sub_089",
+      "flags": 0,
+      "text": "Form Ditunjukkan"
+    },
+    {
+      "index": 11,
+      "label": "msg_quest_purpose_sub_104",
+      "flags": 0,
+      "text": "Jumlah Ditemukan"
+    }
+  ]
+}

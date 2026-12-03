@@ -1,0 +1,4387 @@
+{
+  "category": "common",
+  "stem": "btl_bousou",
+  "rel_dat_path": "ik_message/dat/English/common/btl_bousou.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_bousou_0359_01",
+      "flags": 0,
+      "text": "Serangan bagus! Sekarang kumpulkan\nsemua Mega Power itu!"
+    },
+    {
+      "index": 1,
+      "label": "msg_bousou_0359_02",
+      "flags": 0,
+      "text": "Serangan kalian mempan! Kalian berdua\nkeren banget!"
+    },
+    {
+      "index": 2,
+      "label": "msg_bousou_0359_03",
+      "flags": 4,
+      "text": "Absol lagi goyah! Sekarang\nkesempatanmu—AYO!"
+    },
+    {
+      "index": 3,
+      "label": "msg_bousou_0359_04",
+      "flags": 0,
+      "text": "Mantap—teruskan! Kumpulkan\nMega Power itu!"
+    },
+    {
+      "index": 4,
+      "label": "msg_bousou_0359_05",
+      "flags": 0,
+      "text": "Kekuatanmu sudah cukup penuh.\nSaatnya Mega Evolve dengan {ICON:Stick_R_Push}!"
+    },
+    {
+      "index": 5,
+      "label": "msg_bousou_0359_06",
+      "flags": 0,
+      "text": "Mega Power kamu sudah penuh!\nAyo, Mega Evolve lagi dengan {ICON:Stick_R_Push}!"
+    },
+    {
+      "index": 6,
+      "label": "msg_bousou_0359_07",
+      "flags": 4,
+      "text": "Setelah Pokémon-mu Mega Evolve,\nsaatnya keluarkan semua kekuatanmu!"
+    },
+    {
+      "index": 7,
+      "label": "msg_bousou_0359_08",
+      "flags": 0,
+      "text": "Kamu bisa Mega Evolve lagi setelah\nmengumpulkan lebih banyak Mega Power."
+    },
+    {
+      "index": 8,
+      "label": "msg_bousou_0359_09",
+      "flags": 4,
+      "text": "Firasatku nggak enak... Bersiaplah\nuntuk menghindar dengan {ICON:Sp_2}!"
+    },
+    {
+      "index": 9,
+      "label": "msg_bousou_0359_10",
+      "flags": 4,
+      "text": "Aku merasakan kekuatan yang luar biasa...\nCepat! Menjauh dari Absol!"
+    },
+    {
+      "index": 10,
+      "label": "msg_bousou_0359_11",
+      "flags": 4,
+      "text": "Serangannya makin ganas...\nMenghindar dengan {ICON:Sp_2} untuk menjauh!"
+    },
+    {
+      "index": 11,
+      "label": "msg_bousou_0359_12",
+      "flags": 0,
+      "text": "Hati-hati sama jurus itu! Pakai {ICON:Sp_2}\nkalau situasinya bahaya."
+    },
+    {
+      "index": 12,
+      "label": "msg_f7f903852b0ad797c9759d740f750fbc",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_bousou_0071_01",
+      "flags": 0,
+      "text": "Kamu harus mengumpulkan\nMega Power itu!"
+    },
+    {
+      "index": 14,
+      "label": "msg_bousou_0071_02",
+      "flags": 0,
+      "text": "Ini kesempatan kita untuk menyerang."
+    },
+    {
+      "index": 15,
+      "label": "msg_bousou_0071_03",
+      "flags": 4,
+      "text": "Serangan kita berhasil.\nTerus desak dia!"
+    },
+    {
+      "index": 16,
+      "label": "msg_bousou_0071_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah cukup!\nSaatnya Mega Evolve."
+    },
+    {
+      "index": 17,
+      "label": "msg_bousou_0071_05",
+      "flags": 4,
+      "text": "Gunakan Plus Move untuk memanfaatkan\nkeunggulanmu!"
+    },
+    {
+      "index": 18,
+      "label": "msg_bousou_0071_06",
+      "flags": 4,
+      "text": "Kalau Mega Power kamu habis,\nkumpulkan saja lagi."
+    },
+    {
+      "index": 19,
+      "label": "msg_bousou_0071_07",
+      "flags": 4,
+      "text": "Dia mulai benar-benar mengamuk!\nHati-hati..."
+    },
+    {
+      "index": 20,
+      "label": "msg_bousou_0071_08",
+      "flags": 0,
+      "text": "Gawat nih. Bersiaplah untuk\nmenghindar."
+    },
+    {
+      "index": 21,
+      "label": "msg_bousou_0071_09",
+      "flags": 0,
+      "text": "Sebaiknya jauhi tumpukan lumpur\nitu!"
+    },
+    {
+      "index": 22,
+      "label": "msg_bousou_0071_10",
+      "flags": 0,
+      "text": "Lumpurnya banyak banget...\nPerhatikan langkahmu!"
+    },
+    {
+      "index": 23,
+      "label": "msg_bousou_0071_11",
+      "flags": 0,
+      "text": "Hati-hati dengan racunnya!"
+    },
+    {
+      "index": 24,
+      "label": "msg_943681b8840e58f33641a90392643c04",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_bousou_0080_01_f",
+      "flags": 0,
+      "text": "Mantap! Ini kesempatanmu untuk\nambil Mega Power!"
+    },
+    {
+      "index": 26,
+      "label": "msg_bousou_0080_01_m",
+      "flags": 0,
+      "text": "Bagus! Cepat, kumpulkan Mega Power\nselagi sempat!"
+    },
+    {
+      "index": 27,
+      "label": "msg_bousou_0080_02_f",
+      "flags": 0,
+      "text": "Kumpulkan Mega Power itu! Kita butuh\nitu untuk menenangkan Pokémon ini!"
+    },
+    {
+      "index": 28,
+      "label": "msg_bousou_0080_02_m",
+      "flags": 0,
+      "text": "Kumpulkan Mega Power itu! Kita butuh\nitu untuk menenangkan Pokémon ini!"
+    },
+    {
+      "index": 29,
+      "label": "msg_bousou_0080_03_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 30,
+      "label": "msg_bousou_0080_03_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 31,
+      "label": "msg_bousou_0080_04_f",
+      "flags": 0,
+      "text": "Kerja bagus! Terus desak dia!"
+    },
+    {
+      "index": 32,
+      "label": "msg_bousou_0080_04_m",
+      "flags": 0,
+      "text": "Bagus sekali! Ayo pertahankan!"
+    },
+    {
+      "index": 33,
+      "label": "msg_bousou_0080_05_f",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 34,
+      "label": "msg_bousou_0080_05_m",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 35,
+      "label": "msg_bousou_0080_06_f",
+      "flags": 0,
+      "text": "Mega Power kamu sudah cukup!\nCepat Mega Evolve lagi!"
+    },
+    {
+      "index": 36,
+      "label": "msg_bousou_0080_06_m",
+      "flags": 0,
+      "text": "Mega Power kamu sudah cukup!\nCepat Mega Evolve lagi!"
+    },
+    {
+      "index": 37,
+      "label": "msg_bousou_0080_07_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 38,
+      "label": "msg_bousou_0080_07_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 39,
+      "label": "msg_bousou_0080_08_f",
+      "flags": 0,
+      "text": "Wah, dia mengamuk PARAH! Tetap\nwaspada!"
+    },
+    {
+      "index": 40,
+      "label": "msg_bousou_0080_08_m",
+      "flags": 4,
+      "text": "Kayaknya Mega Slowbro makin\nmarah deh..."
+    },
+    {
+      "index": 41,
+      "label": "msg_bousou_0080_09_f",
+      "flags": 4,
+      "text": "Duh, ini gawat... Tetap waspada!"
+    },
+    {
+      "index": 42,
+      "label": "msg_bousou_0080_09_m",
+      "flags": 4,
+      "text": "Situasinya nggak bagus nih...\nTetap siaga!"
+    },
+    {
+      "index": 43,
+      "label": "msg_bousou_0080_10_f",
+      "flags": 0,
+      "text": "Jangan sampai tersedot ke pusaran\nitu!"
+    },
+    {
+      "index": 44,
+      "label": "msg_bousou_0080_10_m",
+      "flags": 0,
+      "text": "Jangan sampai tersedot ke pusaran\nitu!"
+    },
+    {
+      "index": 45,
+      "label": "msg_bousou_0080_11_f",
+      "flags": 0,
+      "text": "Awas pusaran itu! Menghindar pakai\n{ICON:Sp_2} kalau perlu."
+    },
+    {
+      "index": 46,
+      "label": "msg_bousou_0080_11_m",
+      "flags": 0,
+      "text": "Pusarannya tambah banyak! Hindari\ndengan {ICON:Sp_2} kalau mendekat."
+    },
+    {
+      "index": 47,
+      "label": "msg_323053e317a8751138b6cf1a8754b279",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_bousou_0323_01",
+      "flags": 0,
+      "text": "Mega Power! Ambil sebanyak yang\nkamu bisa!"
+    },
+    {
+      "index": 49,
+      "label": "msg_bousou_0323_02",
+      "flags": 0,
+      "text": "Mega Camerupt goyah! Sekarang\nkesempatan kita!"
+    },
+    {
+      "index": 50,
+      "label": "msg_bousou_0323_03",
+      "flags": 0,
+      "text": "Mantap! Jangan lupa ambil Mega\nPower itu juga."
+    },
+    {
+      "index": 51,
+      "label": "msg_bousou_0323_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah penuh! Ayo\ngaskan dengan Mega Evolution!"
+    },
+    {
+      "index": 52,
+      "label": "msg_bousou_0323_05",
+      "flags": 0,
+      "text": "Kamu bisa Mega Evolve Pokémon-mu\nsekarang!"
+    },
+    {
+      "index": 53,
+      "label": "msg_bousou_0323_06",
+      "flags": 0,
+      "text": "Kasih serangan Plus Move!"
+    },
+    {
+      "index": 54,
+      "label": "msg_bousou_0323_07",
+      "flags": 4,
+      "text": "Eh, kayaknya dia marah... Hati-hati!"
+    },
+    {
+      "index": 55,
+      "label": "msg_bousou_0323_08",
+      "flags": 4,
+      "text": "Aduh, ini pertanda buruk...\nAyo jaga jarak!"
+    },
+    {
+      "index": 56,
+      "label": "msg_bousou_0323_09",
+      "flags": 0,
+      "text": "Awas! Bahaya berjatuhan dari atas!"
+    },
+    {
+      "index": 57,
+      "label": "msg_bousou_0323_10",
+      "flags": 4,
+      "text": "Astaga! Banyak banget batu besar\nyang jatuh!"
+    },
+    {
+      "index": 58,
+      "label": "msg_bousou_0323_11",
+      "flags": 0,
+      "text": "Coba hancurkan batu-batu itu\nsebelum meledak!"
+    },
+    {
+      "index": 59,
+      "label": "msg_bousou_0323_12",
+      "flags": 4,
+      "text": "Duh, gawat—batu-batunya sekarang\nmeledak!"
+    },
+    {
+      "index": 60,
+      "label": "msg_bousou_0323_13",
+      "flags": 0,
+      "text": "Awas Mega Camerupt, tapi jangan\nlupa batu-batunya juga!"
+    },
+    {
+      "index": 61,
+      "label": "msg_bousou_0323_14",
+      "flags": 0,
+      "text": "Wah! Menghancurkan batu itu\nmemunculkan bola Mega Power!"
+    },
+    {
+      "index": 62,
+      "label": "msg_18b99ab39c15a3f8612e70a31aef6b29",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_bousou_0015_01_f",
+      "flags": 0,
+      "text": "Mantap! Ini kesempatanmu untuk\nambil Mega Power!"
+    },
+    {
+      "index": 64,
+      "label": "msg_bousou_0015_01_m",
+      "flags": 0,
+      "text": "Bagus! Cepat, kumpulkan Mega Power\nselagi sempat!"
+    },
+    {
+      "index": 65,
+      "label": "msg_bousou_0015_02_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 66,
+      "label": "msg_bousou_0015_02_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 67,
+      "label": "msg_bousou_0015_03_f",
+      "flags": 0,
+      "text": "Kerja bagus! Terus desak dia!"
+    },
+    {
+      "index": 68,
+      "label": "msg_bousou_0015_03_m",
+      "flags": 0,
+      "text": "Bagus sekali! Ayo pertahankan!"
+    },
+    {
+      "index": 69,
+      "label": "msg_bousou_0015_04_f",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 70,
+      "label": "msg_bousou_0015_04_m",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 71,
+      "label": "msg_bousou_0015_05_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 72,
+      "label": "msg_bousou_0015_05_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 73,
+      "label": "msg_bousou_0015_06_f",
+      "flags": 0,
+      "text": "Wah, dia mengamuk PARAH! Tetap\nwaspada!"
+    },
+    {
+      "index": 74,
+      "label": "msg_bousou_0015_06_m",
+      "flags": 0,
+      "text": "Mega Beedrill kelihatannya makin\nmarah sekarang..."
+    },
+    {
+      "index": 75,
+      "label": "msg_bousou_0015_07_f",
+      "flags": 4,
+      "text": "Duh, ini gawat... Tetap waspada!"
+    },
+    {
+      "index": 76,
+      "label": "msg_bousou_0015_07_m",
+      "flags": 4,
+      "text": "Firasatku nggak enak... Tetap siaga!"
+    },
+    {
+      "index": 77,
+      "label": "msg_bousou_0015_08_f",
+      "flags": 0,
+      "text": "Berapa banyak yang mau ditembak?!\nHindari pakai {ICON:Sp_2}!"
+    },
+    {
+      "index": 78,
+      "label": "msg_bousou_0015_08_m",
+      "flags": 0,
+      "text": "Berlebihan banget sih! Pakai {ICON:Sp_2}\nuntuk menghindar!"
+    },
+    {
+      "index": 79,
+      "label": "msg_bousou_0015_09_f",
+      "flags": 0,
+      "text": "Pin Missile lagi? Jangan mikir—\nlangsung menghindar!"
+    },
+    {
+      "index": 80,
+      "label": "msg_bousou_0015_09_m",
+      "flags": 0,
+      "text": "Pin Missile lagi? Jangan mikir—\nlangsung menghindar!"
+    },
+    {
+      "index": 81,
+      "label": "msg_bousou_0015_10_f",
+      "flags": 4,
+      "text": "Kalau benar-benar terdesak, pakai\n{ICON:Cancel} saja untuk menjauh!"
+    },
+    {
+      "index": 82,
+      "label": "msg_bousou_0015_10_m",
+      "flags": 4,
+      "text": "Kalau benar-benar terdesak, pakai\n{ICON:Cancel} saja untuk menjauh!"
+    },
+    {
+      "index": 83,
+      "label": "msg_bousou_0015_11_f",
+      "flags": 0,
+      "text": "Kakuna?! Main keroyokan rupanya!"
+    },
+    {
+      "index": 84,
+      "label": "msg_bousou_0015_11_m",
+      "flags": 4,
+      "text": "Dia bawa Kakuna juga?! Kita kalah\njumlah sekarang!"
+    },
+    {
+      "index": 85,
+      "label": "msg_bousou_0015_12_f",
+      "flags": 4,
+      "text": "Sekarang memanggil Beedrill juga?!\nPadahal ini saja sudah susah!"
+    },
+    {
+      "index": 86,
+      "label": "msg_bousou_0015_12_m",
+      "flags": 4,
+      "text": "Nggak nyangka dia panggil Beedrill!\nIni lebih parah dari Kakuna tadi."
+    },
+    {
+      "index": 87,
+      "label": "msg_bousou_0015_13_f",
+      "flags": 0,
+      "text": "Sekarang kita bisa fokus mengalahkan\nMega Beedrill!"
+    },
+    {
+      "index": 88,
+      "label": "msg_bousou_0015_13_m",
+      "flags": 0,
+      "text": "Sekarang kita bisa fokus mengalahkan\nMega Beedrill!"
+    },
+    {
+      "index": 89,
+      "label": "msg_1710a3ed9473b7dafd6917d7df2f16f2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "msg_bousou_0701_01",
+      "flags": 0,
+      "text": "Mega Power! Ambil sebanyak yang\nkamu bisa!"
+    },
+    {
+      "index": 91,
+      "label": "msg_bousou_0701_02",
+      "flags": 0,
+      "text": "Mega Hawlucha goyah! Sekarang\nkesempatan kita!"
+    },
+    {
+      "index": 92,
+      "label": "msg_bousou_0701_03",
+      "flags": 0,
+      "text": "Mantap! Jangan lupa ambil Mega\nPower itu juga."
+    },
+    {
+      "index": 93,
+      "label": "msg_bousou_0701_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah penuh! Ayo\ngaskan dengan Mega Evolution!"
+    },
+    {
+      "index": 94,
+      "label": "msg_bousou_0701_05",
+      "flags": 0,
+      "text": "Kasih serangan Plus Move!"
+    },
+    {
+      "index": 95,
+      "label": "msg_bousou_0701_06",
+      "flags": 4,
+      "text": "Eh, kayaknya dia marah... Hati-hati!"
+    },
+    {
+      "index": 96,
+      "label": "msg_bousou_0701_07",
+      "flags": 0,
+      "text": "Ini gawat... Dan beda dari yang\nsebelumnya!"
+    },
+    {
+      "index": 97,
+      "label": "msg_bousou_0701_08",
+      "flags": 0,
+      "text": "Mungkin kita harus terus menyerang\ndan coba menghentikannya!"
+    },
+    {
+      "index": 98,
+      "label": "msg_bousou_0701_09",
+      "flags": 0,
+      "text": "Jangan biarkan selesai! Pakai Plus Move!"
+    },
+    {
+      "index": 99,
+      "label": "msg_bousou_0701_10",
+      "flags": 0,
+      "text": "Waduh, gawat. Ini nggak bakal\nberakhir baik."
+    },
+    {
+      "index": 100,
+      "label": "msg_bousou_0701_11",
+      "flags": 0,
+      "text": "Aaaah! Gimana caranya kita\nmenghindari itu?"
+    },
+    {
+      "index": 101,
+      "label": "msg_bousou_0701_12",
+      "flags": 4,
+      "text": "Oh tidak! Itu datang lagi!"
+    },
+    {
+      "index": 102,
+      "label": "msg_bousou_0701_13",
+      "flags": 0,
+      "text": "Kita harus hentikan Mega Hawlucha\nmengisi tenaga!"
+    },
+    {
+      "index": 103,
+      "label": "msg_bousou_0701_14",
+      "flags": 0,
+      "text": "Hawlucha terhuyung! Serangan bagus!"
+    },
+    {
+      "index": 104,
+      "label": "msg_bousou_0701_15",
+      "flags": 4,
+      "text": "Dia berhenti! Cepat, ambil semua\nMega Power itu!"
+    },
+    {
+      "index": 105,
+      "label": "msg_bousou_0701_16",
+      "flags": 4,
+      "text": "Gerakannya melambat... Kayaknya\nkita bisa menang!"
+    },
+    {
+      "index": 106,
+      "label": "msg_bousou_0701_17",
+      "flags": 0,
+      "text": "Awas! Serangannya datang dari atas!"
+    },
+    {
+      "index": 107,
+      "label": "msg_3a9a4469ebe7237fa4f608927009d831",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "msg_bousou_0354_01",
+      "flags": 0,
+      "text": "Mega Power kamu sudah cukup!\nSaatnya Mega Evolve."
+    },
+    {
+      "index": 109,
+      "label": "msg_bousou_0354_02",
+      "flags": 4,
+      "text": "Gunakan Plus Move untuk memanfaatkan\nkeunggulanmu!"
+    },
+    {
+      "index": 110,
+      "label": "msg_bousou_0354_03",
+      "flags": 4,
+      "text": "Dia mulai benar-benar mengamuk!\nHati-hati..."
+    },
+    {
+      "index": 111,
+      "label": "msg_bousou_0354_04",
+      "flags": 0,
+      "text": "Apa-apaan—? B-Banette-nya bertambah?!"
+    },
+    {
+      "index": 112,
+      "label": "msg_bousou_0354_05",
+      "flags": 4,
+      "text": "Dan sekarang jumlahnya makin banyak\nlagi!"
+    },
+    {
+      "index": 113,
+      "label": "msg_bousou_0354_06",
+      "flags": 0,
+      "text": "Aduh—ke mana perginya yang asli?"
+    },
+    {
+      "index": 114,
+      "label": "msg_bousou_0354_07",
+      "flags": 0,
+      "text": "Mana yang asli?"
+    },
+    {
+      "index": 115,
+      "label": "msg_bousou_0354_08",
+      "flags": 0,
+      "text": "Kita harus menemukan Banette yang asli\nlagi."
+    },
+    {
+      "index": 116,
+      "label": "msg_bousou_0354_09",
+      "flags": 0,
+      "text": "Tiruan di mana-mana... Ke mana\nperginya Banette yang asli?"
+    },
+    {
+      "index": 117,
+      "label": "msg_bousou_0354_10",
+      "flags": 4,
+      "text": "Dia menghilang lagi... Ayo coba cari\nBanette yang asli."
+    },
+    {
+      "index": 118,
+      "label": "msg_bousou_0354_11",
+      "flags": 0,
+      "text": "Kayaknya yang itu palsu deh."
+    },
+    {
+      "index": 119,
+      "label": "msg_bousou_0354_12",
+      "flags": 4,
+      "text": "Palsu lagi... Kita harus serang yang\nasli."
+    },
+    {
+      "index": 120,
+      "label": "msg_bousou_0354_13",
+      "flags": 0,
+      "text": "Itu dia! Itu yang asli!\nSerang!"
+    },
+    {
+      "index": 121,
+      "label": "msg_bousou_0354_14",
+      "flags": 0,
+      "text": "Yang ini asli! Hajar dengan seluruh\nkekuatanmu!"
+    },
+    {
+      "index": 122,
+      "label": "msg_bousou_0354_15",
+      "flags": 4,
+      "text": "Dia berhenti bergerak. Firasatku\ngak enak..."
+    },
+    {
+      "index": 123,
+      "label": "msg_bousou_0354_16",
+      "flags": 0,
+      "text": "Dia datang! Menghindar pakai {ICON:Sp_2}!"
+    },
+    {
+      "index": 124,
+      "label": "msg_42fc3f4ff032255b3e60607e04477c84",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "msg_bousou_0181_01",
+      "flags": 0,
+      "text": "Kamu harus kumpulkan Mega Power itu!"
+    },
+    {
+      "index": 126,
+      "label": "msg_bousou_0181_02",
+      "flags": 0,
+      "text": "Ini kesempatan kita untuk menyerang."
+    },
+    {
+      "index": 127,
+      "label": "msg_bousou_0181_03",
+      "flags": 4,
+      "text": "Serangan kita berhasil.\nTerus desak dia!"
+    },
+    {
+      "index": 128,
+      "label": "msg_bousou_0181_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah cukup!\nSaatnya Mega Evolve."
+    },
+    {
+      "index": 129,
+      "label": "msg_bousou_0181_05",
+      "flags": 4,
+      "text": "Gunakan Plus Move untuk memanfaatkan\nkeunggulanmu!"
+    },
+    {
+      "index": 130,
+      "label": "msg_bousou_0181_06",
+      "flags": 4,
+      "text": "Dia mulai benar-benar mengamuk!\nHati-hati..."
+    },
+    {
+      "index": 131,
+      "label": "msg_bousou_0181_07",
+      "flags": 0,
+      "text": "Gawat nih. Bersiaplah untuk\nmenghindar."
+    },
+    {
+      "index": 132,
+      "label": "msg_bousou_0181_08",
+      "flags": 4,
+      "text": "Dia melistriki beberapa titik di tanah!\nLebih baik menjauh."
+    },
+    {
+      "index": 133,
+      "label": "msg_bousou_0181_09",
+      "flags": 0,
+      "text": "Listrik lagi! Perhatikan pijakanmu!"
+    },
+    {
+      "index": 134,
+      "label": "msg_bousou_0181_10",
+      "flags": 4,
+      "text": "Dia sedang menyiapkan suatu serangan!\nPercaya deh, aku gak pernah salah!"
+    },
+    {
+      "index": 135,
+      "label": "msg_bousou_0181_11",
+      "flags": 4,
+      "text": "Dia mau melepaskan Thunder! Siap-siap\nmenghindar!"
+    },
+    {
+      "index": 136,
+      "label": "msg_bousou_0181_12",
+      "flags": 0,
+      "text": "Awas di atas! Di bawah juga! Pokoknya\nhindari semuanya!"
+    },
+    {
+      "index": 137,
+      "label": "msg_bousou_0181_13",
+      "flags": 4,
+      "text": "Listrik dari segala arah... Tetap\ntenang, kamu pasti bisa!"
+    },
+    {
+      "index": 138,
+      "label": "msg_bousou_0181_14",
+      "flags": 4,
+      "text": "Dia memakai Charge! Move tipe Electric\nberikutnya bakal jauh lebih kuat."
+    },
+    {
+      "index": 139,
+      "label": "msg_56044dd7ab9fa28575af346a3cb7832b",
+      "flags": 0,
+      "text": "{VAR:BDFF:008B}"
+    },
+    {
+      "index": 140,
+      "label": "msg_bousou_0689_01",
+      "flags": 0,
+      "text": "Mega Power! Ambil sebanyak yang\nkamu bisa!"
+    },
+    {
+      "index": 141,
+      "label": "msg_bousou_0689_02",
+      "flags": 0,
+      "text": "Mega Barbaracle goyah! Ini kesempatan\nkita!"
+    },
+    {
+      "index": 142,
+      "label": "msg_bousou_0689_03",
+      "flags": 0,
+      "text": "Mantap! Jangan lupa ambil Mega\nPower itu juga."
+    },
+    {
+      "index": 143,
+      "label": "msg_bousou_0689_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah penuh! Ayo\ngaskan dengan Mega Evolution!"
+    },
+    {
+      "index": 144,
+      "label": "msg_bousou_0689_05",
+      "flags": 0,
+      "text": "Kasih serangan Plus Move!"
+    },
+    {
+      "index": 145,
+      "label": "msg_bousou_0689_06",
+      "flags": 4,
+      "text": "Eh, kayaknya dia marah... Hati-hati!"
+    },
+    {
+      "index": 146,
+      "label": "msg_bousou_0689_07",
+      "flags": 0,
+      "text": "Apa yang dia lakukan? Tunggu—kok aku\nmerasa déjà vu..."
+    },
+    {
+      "index": 147,
+      "label": "msg_bousou_0689_08",
+      "flags": 4,
+      "text": "Mirip kayak Hawlucha! Kamu harus\nmenyerangnya untuk menghentikannya!"
+    },
+    {
+      "index": 148,
+      "label": "msg_bousou_0689_09",
+      "flags": 0,
+      "text": "Mega Power kamu sudah penuh! Hajar\nhabis-habisan pakai Plus Moves!"
+    },
+    {
+      "index": 149,
+      "label": "msg_bousou_0689_10",
+      "flags": 0,
+      "text": "Serangan itu daya hancurnya ngeri!\nMending jaga jarak!"
+    },
+    {
+      "index": 150,
+      "label": "msg_bousou_0689_11",
+      "flags": 0,
+      "text": "Curang banget sih!"
+    },
+    {
+      "index": 151,
+      "label": "msg_bousou_0689_12",
+      "flags": 4,
+      "text": "Gawat! Dia melakukannya lagi!"
+    },
+    {
+      "index": 152,
+      "label": "msg_bousou_0689_13",
+      "flags": 0,
+      "text": "Guh! Jangan sampai dia mengisi daya\nlagi lain kali!"
+    },
+    {
+      "index": 153,
+      "label": "msg_bousou_0689_14",
+      "flags": 0,
+      "text": "Barbaracle terhenti! Serangan yang\nmantap!"
+    },
+    {
+      "index": 154,
+      "label": "msg_bousou_0689_15",
+      "flags": 4,
+      "text": "Dia berhenti! Cepat, ambil Mega Power\nitu!"
+    },
+    {
+      "index": 155,
+      "label": "msg_bousou_0689_16",
+      "flags": 0,
+      "text": "Ini dia datang! Coba jaga jarak!"
+    },
+    {
+      "index": 156,
+      "label": "msg_bousou_0689_17",
+      "flags": 0,
+      "text": "Fuh! Kayaknya berhasil tuh."
+    },
+    {
+      "index": 157,
+      "label": "msg_bousou_0689_18",
+      "flags": 0,
+      "text": "Wah! Binacle datang!"
+    },
+    {
+      "index": 158,
+      "label": "msg_bousou_0689_19",
+      "flags": 0,
+      "text": "Binacle lagi! Kali ini jumlahnya makin\nbanyak!"
+    },
+    {
+      "index": 159,
+      "label": "msg_dd2284bef659a54a4fc51dec335fe6e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:009F}"
+    },
+    {
+      "index": 160,
+      "label": "msg_bousou_0303_01_f",
+      "flags": 0,
+      "text": "Mantap! Ini kesempatanmu untuk\nambil Mega Power!"
+    },
+    {
+      "index": 161,
+      "label": "msg_bousou_0303_01_m",
+      "flags": 0,
+      "text": "Bagus! Cepat, kumpulkan Mega Power\nselagi sempat!"
+    },
+    {
+      "index": 162,
+      "label": "msg_bousou_0303_02_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 163,
+      "label": "msg_bousou_0303_02_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 164,
+      "label": "msg_bousou_0303_03_f",
+      "flags": 0,
+      "text": "Kerja bagus! Terus desak dia!"
+    },
+    {
+      "index": 165,
+      "label": "msg_bousou_0303_03_m",
+      "flags": 0,
+      "text": "Bagus sekali! Ayo pertahankan!"
+    },
+    {
+      "index": 166,
+      "label": "msg_bousou_0303_04_f",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 167,
+      "label": "msg_bousou_0303_04_m",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 168,
+      "label": "msg_bousou_0303_05_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 169,
+      "label": "msg_bousou_0303_05_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 170,
+      "label": "msg_bousou_0303_06_f",
+      "flags": 0,
+      "text": "Wah, dia mengamuk PARAH! Tetap\nwaspada!"
+    },
+    {
+      "index": 171,
+      "label": "msg_bousou_0303_06_m",
+      "flags": 4,
+      "text": "Kayaknya Mega Mawile makin marah\ndeh..."
+    },
+    {
+      "index": 172,
+      "label": "msg_bousou_0303_07_f",
+      "flags": 0,
+      "text": "Awas—Mawile ada di sana!\nGak beres nih..."
+    },
+    {
+      "index": 173,
+      "label": "msg_bousou_0303_07_m",
+      "flags": 0,
+      "text": "Awas—Mawile ada di sana!\nGak beres nih..."
+    },
+    {
+      "index": 174,
+      "label": "msg_bousou_0303_08_f",
+      "flags": 4,
+      "text": "Dia bergerak! Dia bakal melakukan hal\nitu lagi!"
+    },
+    {
+      "index": 175,
+      "label": "msg_bousou_0303_08_m",
+      "flags": 4,
+      "text": "Dia bergerak lagi! Siap-siap hadapi\nserangan kayak tadi!"
+    },
+    {
+      "index": 176,
+      "label": "msg_bousou_0303_09_f",
+      "flags": 0,
+      "text": "Waduh, banyak banget! Pakai {ICON:Cancel} buat\nmeluncur menjauh dari mereka!"
+    },
+    {
+      "index": 177,
+      "label": "msg_bousou_0303_09_m",
+      "flags": 0,
+      "text": "Whoa, banyak banget! Pakai {ICON:Cancel} buat\nmenghindar!"
+    },
+    {
+      "index": 178,
+      "label": "msg_bousou_0303_10_f",
+      "flags": 0,
+      "text": "Tetap tenang, awasi terus,\ndan ingat untuk menghindar!"
+    },
+    {
+      "index": 179,
+      "label": "msg_bousou_0303_10_m",
+      "flags": 0,
+      "text": "Tetap tenang, awasi terus,\ndan ingat untuk menghindar!"
+    },
+    {
+      "index": 180,
+      "label": "msg_bousou_0303_11_f",
+      "flags": 0,
+      "text": "Bola cahaya lagi? Kali ini beda!"
+    },
+    {
+      "index": 181,
+      "label": "msg_bousou_0303_11_m",
+      "flags": 0,
+      "text": "Bola cahaya lagi? Mungkin ini serangan\nyang beda dari sebelumnya..."
+    },
+    {
+      "index": 182,
+      "label": "msg_bousou_0303_12_f",
+      "flags": 4,
+      "text": "Attack-nya naik! Jangan sampai kena\npukul sekarang, bahaya!"
+    },
+    {
+      "index": 183,
+      "label": "msg_bousou_0303_12_m",
+      "flags": 4,
+      "text": "Attack-nya meningkat! Awas—serangan\nberikutnya pasti SAKIT banget!"
+    },
+    {
+      "index": 184,
+      "label": "msg_78abacf96ef40754163e5b1ffa2fe27c",
+      "flags": 0,
+      "text": "{VAR:BDFF:00B8}"
+    },
+    {
+      "index": 185,
+      "label": "msg_bousou_0478_01",
+      "flags": 0,
+      "text": "Kamu harus mengumpulkan\nMega Power itu!"
+    },
+    {
+      "index": 186,
+      "label": "msg_bousou_0478_02",
+      "flags": 0,
+      "text": "Ini kesempatan kita untuk menyerang."
+    },
+    {
+      "index": 187,
+      "label": "msg_bousou_0478_03",
+      "flags": 4,
+      "text": "Serangan kita berhasil.\nTerus desak dia!"
+    },
+    {
+      "index": 188,
+      "label": "msg_bousou_0478_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah cukup!\nSaatnya Mega Evolve."
+    },
+    {
+      "index": 189,
+      "label": "msg_bousou_0478_05",
+      "flags": 4,
+      "text": "Gunakan Plus Move untuk memanfaatkan\nkeunggulanmu!"
+    },
+    {
+      "index": 190,
+      "label": "msg_bousou_0478_06",
+      "flags": 4,
+      "text": "Dia mulai benar-benar mengamuk!\nHati-hati..."
+    },
+    {
+      "index": 191,
+      "label": "msg_bousou_0478_07",
+      "flags": 0,
+      "text": "Gawat nih. Bersiaplah untuk\nmenghindar."
+    },
+    {
+      "index": 192,
+      "label": "msg_bousou_0478_08",
+      "flags": 0,
+      "text": "Es berjatuhan! Jaga kepalamu!"
+    },
+    {
+      "index": 193,
+      "label": "msg_bousou_0478_09",
+      "flags": 0,
+      "text": "Es lagi! Usahakan jangan kena!"
+    },
+    {
+      "index": 194,
+      "label": "msg_bousou_0478_10",
+      "flags": 0,
+      "text": "Hati-hati—kayaknya dia lagi\nnyiapin sesuatu..."
+    },
+    {
+      "index": 195,
+      "label": "msg_bousou_0478_11",
+      "flags": 4,
+      "text": "Serangan dingin menusuk tulang lagi...\nAda tempat yang aman gak sih?"
+    },
+    {
+      "index": 196,
+      "label": "msg_bousou_0478_12",
+      "flags": 0,
+      "text": "G-gawat! Kita bisa membeku beneran!"
+    },
+    {
+      "index": 197,
+      "label": "msg_bousou_0478_13",
+      "flags": 0,
+      "text": "Es-es ini mungkin bisa jadi tempat\nberlindung yang berguna!"
+    },
+    {
+      "index": 198,
+      "label": "msg_bousou_0478_14",
+      "flags": 4,
+      "text": "Serangannya makin gencar.\nTetap waspada!"
+    },
+    {
+      "index": 199,
+      "label": "msg_c14f8ac4633ea2a93e8f65d7e6181ba4",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C7}"
+    },
+    {
+      "index": 200,
+      "label": "msg_bousou_0334_01",
+      "flags": 0,
+      "text": "Mega Power! Ambil sebanyak yang\nkamu bisa!"
+    },
+    {
+      "index": 201,
+      "label": "msg_bousou_0334_02",
+      "flags": 0,
+      "text": "Mega Altaria sempoyongan! Ini\nkesempatan kita!"
+    },
+    {
+      "index": 202,
+      "label": "msg_bousou_0334_03",
+      "flags": 0,
+      "text": "Mantap! Jangan lupa ambil Mega\nPower itu juga."
+    },
+    {
+      "index": 203,
+      "label": "msg_bousou_0334_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah penuh! Ayo\ngaskan dengan Mega Evolution!"
+    },
+    {
+      "index": 204,
+      "label": "msg_bousou_0334_05",
+      "flags": 0,
+      "text": "Kasih serangan Plus Move!"
+    },
+    {
+      "index": 205,
+      "label": "msg_bousou_0334_06",
+      "flags": 4,
+      "text": "Eh, kayaknya dia marah... Hati-hati!"
+    },
+    {
+      "index": 206,
+      "label": "msg_bousou_0334_07",
+      "flags": 4,
+      "text": "Aduh, ini pertanda buruk...\nAyo jaga jarak!"
+    },
+    {
+      "index": 207,
+      "label": "msg_bousou_0334_08",
+      "flags": 0,
+      "text": "Pasti angin puyuh lagi... Siap buat\nmenghindarinya?"
+    },
+    {
+      "index": 208,
+      "label": "msg_bousou_0334_09",
+      "flags": 0,
+      "text": "BESAR banget! Menjauh sebelum kamu\nkesedot masuk!"
+    },
+    {
+      "index": 209,
+      "label": "msg_bousou_0334_10",
+      "flags": 4,
+      "text": "Kalau keadaan gawat, pakai {ICON:Cancel} buat\nmeluncur menjauh!"
+    },
+    {
+      "index": 210,
+      "label": "msg_bousou_0334_11",
+      "flags": 0,
+      "text": "Angin puyuh lagi?! Jangan sampai kamu\ndikepung!"
+    },
+    {
+      "index": 211,
+      "label": "msg_bousou_0334_12",
+      "flags": 0,
+      "text": "Awas Altaria! Dia mau menerjangmu!"
+    },
+    {
+      "index": 212,
+      "label": "msg_a63423a7015fa7f09f99754be01c6067",
+      "flags": 0,
+      "text": "{VAR:BDFF:00D4}"
+    },
+    {
+      "index": 213,
+      "label": "msg_bousou_0003_01_f",
+      "flags": 0,
+      "text": "Mantap! Ini kesempatanmu untuk\nambil Mega Power!"
+    },
+    {
+      "index": 214,
+      "label": "msg_bousou_0003_01_m",
+      "flags": 0,
+      "text": "Bagus! Cepat, kumpulkan Mega Power\nselagi sempat!"
+    },
+    {
+      "index": 215,
+      "label": "msg_bousou_0003_02_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 216,
+      "label": "msg_bousou_0003_02_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 217,
+      "label": "msg_bousou_0003_03_f",
+      "flags": 0,
+      "text": "Kerja bagus! Terus desak dia!"
+    },
+    {
+      "index": 218,
+      "label": "msg_bousou_0003_03_m",
+      "flags": 0,
+      "text": "Bagus sekali! Ayo pertahankan!"
+    },
+    {
+      "index": 219,
+      "label": "msg_bousou_0003_04_f",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 220,
+      "label": "msg_bousou_0003_04_m",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 221,
+      "label": "msg_bousou_0003_05_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 222,
+      "label": "msg_bousou_0003_05_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 223,
+      "label": "msg_bousou_0003_06_f",
+      "flags": 0,
+      "text": "Wah, dia mengamuk PARAH! Tetap\nwaspada!"
+    },
+    {
+      "index": 224,
+      "label": "msg_bousou_0003_06_m",
+      "flags": 4,
+      "text": "Kayaknya Mega Venusaur makin marah\ndeh..."
+    },
+    {
+      "index": 225,
+      "label": "msg_bousou_0003_07_f",
+      "flags": 4,
+      "text": "Waduh. Apa nih yang tumbuh?"
+    },
+    {
+      "index": 226,
+      "label": "msg_bousou_0003_07_m",
+      "flags": 4,
+      "text": "Waduh. Apa nih yang tumbuh?"
+    },
+    {
+      "index": 227,
+      "label": "msg_bousou_0003_08_f",
+      "flags": 4,
+      "text": "Ih, semak berduri lagi!\nCoba hancurkan!"
+    },
+    {
+      "index": 228,
+      "label": "msg_bousou_0003_08_m",
+      "flags": 0,
+      "text": "Semak berduri lagi! Coba bersihkan\nsambil bertarung!"
+    },
+    {
+      "index": 229,
+      "label": "msg_bousou_0003_09_f",
+      "flags": 4,
+      "text": "Dia menumbuhkan semak berduri LAGI?!"
+    },
+    {
+      "index": 230,
+      "label": "msg_bousou_0003_09_m",
+      "flags": 4,
+      "text": "Dia menumbuhkan semak berduri LAGI?!"
+    },
+    {
+      "index": 231,
+      "label": "msg_bousou_0003_10_f",
+      "flags": 4,
+      "text": "Duh, ini gawat... Tetap waspada!"
+    },
+    {
+      "index": 232,
+      "label": "msg_bousou_0003_10_m",
+      "flags": 4,
+      "text": "Situasinya nggak bagus nih...\nTetap siaga!"
+    },
+    {
+      "index": 233,
+      "label": "msg_bousou_0003_11_f",
+      "flags": 0,
+      "text": "Cepat, singkirkan semak berduri itu\nsebelum dia pakai buat memulihkan diri!"
+    },
+    {
+      "index": 234,
+      "label": "msg_bousou_0003_11_m",
+      "flags": 0,
+      "text": "Cepat, singkirkan semak berduri itu\nsebelum dia pakai buat memulihkan diri!"
+    },
+    {
+      "index": 235,
+      "label": "msg_bousou_0003_12_f",
+      "flags": 0,
+      "text": "Tunggu, apa?! Dia menyerap HP dari\nsemak berduri yang dia tumbuhkan!"
+    },
+    {
+      "index": 236,
+      "label": "msg_bousou_0003_12_m",
+      "flags": 4,
+      "text": "Serius nih? Dia menyedot HP dari\nsemak berduri yang dia tumbuhkan?!"
+    },
+    {
+      "index": 237,
+      "label": "msg_bousou_0003_13_f",
+      "flags": 4,
+      "text": "Yah, payah... Venusaur memulihkan\ndiri pakai semak berduri nyebelin itu."
+    },
+    {
+      "index": 238,
+      "label": "msg_bousou_0003_13_m",
+      "flags": 0,
+      "text": "Venusaur memulihkan diri... Kita gak\nboleh biarkan dia pakai semak itu lagi!"
+    },
+    {
+      "index": 239,
+      "label": "msg_bousou_0003_14_f",
+      "flags": 0,
+      "text": "Hah, semak berdurinya mulai layu...\nApa yang bakal terjadi?"
+    },
+    {
+      "index": 240,
+      "label": "msg_bousou_0003_14_m",
+      "flags": 0,
+      "text": "Hah, semak berdurinya mulai layu...\nApa yang bakal terjadi?"
+    },
+    {
+      "index": 241,
+      "label": "msg_bousou_0003_15_f",
+      "flags": 0,
+      "text": "Ini pasti sakit banget! Cepat\nmenghindar!"
+    },
+    {
+      "index": 242,
+      "label": "msg_bousou_0003_15_m",
+      "flags": 0,
+      "text": "Ini pasti sakit banget! Cepat\nmenghindar!"
+    },
+    {
+      "index": 243,
+      "label": "msg_bousou_0003_16_f",
+      "flags": 4,
+      "text": "Dia mengincarmu!"
+    },
+    {
+      "index": 244,
+      "label": "msg_bousou_0003_16_m",
+      "flags": 4,
+      "text": "Kamu sudah diincarnya! Lari!"
+    },
+    {
+      "index": 245,
+      "label": "msg_bousou_0003_17_f",
+      "flags": 0,
+      "text": "Bagus! Terus bersihkan semak berduri\nyang mengganggu itu!"
+    },
+    {
+      "index": 246,
+      "label": "msg_bousou_0003_17_m",
+      "flags": 0,
+      "text": "Mantap! Hancurkan semak berduri itu!"
+    },
+    {
+      "index": 247,
+      "label": "msg_bousou_0003_18_f",
+      "flags": 0,
+      "text": "Move tipe Fire pasti bisa bikin api\nunggun seru dari semak berduri itu!"
+    },
+    {
+      "index": 248,
+      "label": "msg_bousou_0003_18_m",
+      "flags": 4,
+      "text": "Pasti Move tipe Fire bakal cepat\nmenjalar di semak berduri itu!"
+    },
+    {
+      "index": 249,
+      "label": "msg_db1aded16505aa4379cc4a9a7e952beb",
+      "flags": 0,
+      "text": "{VAR:BDFF:00F9}"
+    },
+    {
+      "index": 250,
+      "label": "msg_bousou_0149_01_f",
+      "flags": 0,
+      "text": "Mantap! Ini kesempatanmu untuk\nambil Mega Power!"
+    },
+    {
+      "index": 251,
+      "label": "msg_bousou_0149_01_m",
+      "flags": 0,
+      "text": "Bagus! Cepat, kumpulkan Mega Power\nselagi sempat!"
+    },
+    {
+      "index": 252,
+      "label": "msg_bousou_0149_02_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 253,
+      "label": "msg_bousou_0149_02_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 254,
+      "label": "msg_bousou_0149_03_f",
+      "flags": 0,
+      "text": "Kerja bagus! Terus desak dia!"
+    },
+    {
+      "index": 255,
+      "label": "msg_bousou_0149_03_m",
+      "flags": 0,
+      "text": "Bagus sekali! Ayo pertahankan!"
+    },
+    {
+      "index": 256,
+      "label": "msg_bousou_0149_04_f",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 257,
+      "label": "msg_bousou_0149_04_m",
+      "flags": 0,
+      "text": "Mega Power kamu sudah maksimal!\nTekan {ICON:Stick_R_Push} untuk Mega Evolve!"
+    },
+    {
+      "index": 258,
+      "label": "msg_bousou_0149_05_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 259,
+      "label": "msg_bousou_0149_05_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 260,
+      "label": "msg_bousou_0149_06_f",
+      "flags": 0,
+      "text": "Wah, dia mengamuk PARAH! Tetap\nwaspada!"
+    },
+    {
+      "index": 261,
+      "label": "msg_bousou_0149_06_m",
+      "flags": 4,
+      "text": "Kayaknya Mega Dragonite makin marah\ndeh..."
+    },
+    {
+      "index": 262,
+      "label": "msg_bousou_0149_07_f",
+      "flags": 4,
+      "text": "Dia sedang mengisi kekuatan! Kita\nharus menghentikannya, cepat!"
+    },
+    {
+      "index": 263,
+      "label": "msg_bousou_0149_07_m",
+      "flags": 4,
+      "text": "Dia sedang mengisi kekuatan! Kita\nharus menghentikannya, cepat!"
+    },
+    {
+      "index": 264,
+      "label": "msg_bousou_0149_08_f",
+      "flags": 4,
+      "text": "Serang Mega Dragonite! Jangan biarkan\ndia mengisi daya!"
+    },
+    {
+      "index": 265,
+      "label": "msg_bousou_0149_08_m",
+      "flags": 4,
+      "text": "Serang Mega Dragonite! Jangan biarkan\ndia mengisi daya!"
+    },
+    {
+      "index": 266,
+      "label": "msg_bousou_0149_09_f",
+      "flags": 0,
+      "text": "Hajar pakai move kelemahannya!\nApalagi Plus Moves!"
+    },
+    {
+      "index": 267,
+      "label": "msg_bousou_0149_09_m",
+      "flags": 0,
+      "text": "Kamu punya move yang jadi kelemahannya?\nPlus Moves juga bagus tuh!"
+    },
+    {
+      "index": 268,
+      "label": "msg_bousou_0149_10_f",
+      "flags": 0,
+      "text": "Energinya besar banget. Ini bakal\nsakit banget sih..."
+    },
+    {
+      "index": 269,
+      "label": "msg_bousou_0149_10_m",
+      "flags": 0,
+      "text": "Energinya besar banget. Ini bakal\nsakit banget sih..."
+    },
+    {
+      "index": 270,
+      "label": "msg_bousou_0149_11_f",
+      "flags": 0,
+      "text": "Gak mungkin bisa dihindari tuh!\nKamu baik-baik aja di sana?!"
+    },
+    {
+      "index": 271,
+      "label": "msg_bousou_0149_11_m",
+      "flags": 0,
+      "text": "Gak mungkin bisa dihindari tuh!\nKamu baik-baik aja di sana?!"
+    },
+    {
+      "index": 272,
+      "label": "msg_bousou_0149_12_f",
+      "flags": 0,
+      "text": "Kayaknya kita gagal menghentikannya...\nSiap-siap hadapi Hyper Beam!"
+    },
+    {
+      "index": 273,
+      "label": "msg_bousou_0149_12_m",
+      "flags": 0,
+      "text": "Kita gagal menghentikannya... Siap-siap\nkena Hyper Beam!"
+    },
+    {
+      "index": 274,
+      "label": "msg_bousou_0149_13_f",
+      "flags": 4,
+      "text": "Guh, kuat banget! Jangan sampai dia\nmengisi daya lagi!"
+    },
+    {
+      "index": 275,
+      "label": "msg_bousou_0149_13_m",
+      "flags": 4,
+      "text": "Guh, kuat banget! Jangan sampai dia\nmengisi daya lagi!"
+    },
+    {
+      "index": 276,
+      "label": "msg_bousou_0149_14_f",
+      "flags": 0,
+      "text": "Kita berhasil hentikan isian dayanya!\nKeren banget seranganmu!"
+    },
+    {
+      "index": 277,
+      "label": "msg_bousou_0149_14_m",
+      "flags": 0,
+      "text": "Kita berhasil hentikan isian dayanya!\nKeren banget seranganmu!"
+    },
+    {
+      "index": 278,
+      "label": "msg_bousou_0149_15_f",
+      "flags": 0,
+      "text": "Mantaaap! Gitu dong cara mainnya!"
+    },
+    {
+      "index": 279,
+      "label": "msg_bousou_0149_15_m",
+      "flags": 0,
+      "text": "Mantap! Serangan yang keren!"
+    },
+    {
+      "index": 280,
+      "label": "msg_bousou_0149_16_f",
+      "flags": 0,
+      "text": "Awas, bahaya datang! Bergulinglah\nkalau perlu!"
+    },
+    {
+      "index": 281,
+      "label": "msg_bousou_0149_16_m",
+      "flags": 0,
+      "text": "Ini dia datang! Ingat untuk berguling!"
+    },
+    {
+      "index": 282,
+      "label": "msg_bousou_0149_17_f",
+      "flags": 4,
+      "text": "Oke! Kita pasti bisa!"
+    },
+    {
+      "index": 283,
+      "label": "msg_bousou_0149_17_m",
+      "flags": 0,
+      "text": "Fiuh. Kita pasti bisa!"
+    },
+    {
+      "index": 284,
+      "label": "msg_bousou_0149_18_f",
+      "flags": 4,
+      "text": "Duh, ini gawat... Tetap waspada!"
+    },
+    {
+      "index": 285,
+      "label": "msg_bousou_0149_18_m",
+      "flags": 4,
+      "text": "Firasatku nggak enak... Tetap siaga!"
+    },
+    {
+      "index": 286,
+      "label": "msg_bousou_0149_19_f",
+      "flags": 0,
+      "text": "Angin puyuh DAN petir?! Duh,\nbadai ini parah banget!"
+    },
+    {
+      "index": 287,
+      "label": "msg_bousou_0149_19_m",
+      "flags": 0,
+      "text": "Angin puyuh DAN petir?! Wah,\nbadai ini berat banget!"
+    },
+    {
+      "index": 288,
+      "label": "msg_9f28935aed85ebf0a9398b0c2ef1c0d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0120}"
+    },
+    {
+      "index": 289,
+      "label": "msg_bousou_0248_01",
+      "flags": 0,
+      "text": "Kamu harus mengumpulkan\nMega Power itu!"
+    },
+    {
+      "index": 290,
+      "label": "msg_bousou_0248_02",
+      "flags": 0,
+      "text": "Ini kesempatan kita untuk menyerang."
+    },
+    {
+      "index": 291,
+      "label": "msg_bousou_0248_03",
+      "flags": 4,
+      "text": "Serangan kita berhasil.\nTerus desak dia!"
+    },
+    {
+      "index": 292,
+      "label": "msg_bousou_0248_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah cukup!\nSaatnya Mega Evolve."
+    },
+    {
+      "index": 293,
+      "label": "msg_bousou_0248_05",
+      "flags": 4,
+      "text": "Gunakan Plus Move untuk memanfaatkan\nkeunggulanmu!"
+    },
+    {
+      "index": 294,
+      "label": "msg_bousou_0248_06",
+      "flags": 4,
+      "text": "Dia mulai benar-benar mengamuk!\nHati-hati..."
+    },
+    {
+      "index": 295,
+      "label": "msg_bousou_0248_07",
+      "flags": 0,
+      "text": "Sand Tomb itu bakal merepotkan.\nAku merasakan bahaya lain..."
+    },
+    {
+      "index": 296,
+      "label": "msg_bousou_0248_08",
+      "flags": 0,
+      "text": "Pilar batu! Awas—tapi jangan\ninjak pasirnya!"
+    },
+    {
+      "index": 297,
+      "label": "msg_bousou_0248_09",
+      "flags": 0,
+      "text": "Pilar batu lagi! Cari tempat aman\nkalau bisa."
+    },
+    {
+      "index": 298,
+      "label": "msg_bousou_0248_10",
+      "flags": 0,
+      "text": "Pasir lagi yang harus dihindari.\nTetap waspada dan lihat gerak-geriknya."
+    },
+    {
+      "index": 299,
+      "label": "msg_bousou_0248_11",
+      "flags": 0,
+      "text": "G-getaran ini... Cepat, menjauh\ndari Tyranitar!"
+    },
+    {
+      "index": 300,
+      "label": "msg_bousou_0248_12",
+      "flags": 0,
+      "text": "Serangannya datang lagi! Tetap\nwaspada!"
+    },
+    {
+      "index": 301,
+      "label": "msg_bousou_0248_13",
+      "flags": 4,
+      "text": "Dia terus memakai Sand Tomb!\nMungkin kita harus nekat menerobos!"
+    },
+    {
+      "index": 302,
+      "label": "msg_bousou_0248_14",
+      "flags": 0,
+      "text": "Ada badai pasir di sekitar\nTyranitar! Jangan terlalu dekat!"
+    },
+    {
+      "index": 303,
+      "label": "msg_5c63d29f8b405d0935044d5a00944544",
+      "flags": 0,
+      "text": "{VAR:BDFF:012F}"
+    },
+    {
+      "index": 304,
+      "label": "msg_bousou_0121_01",
+      "flags": 0,
+      "text": "Mega Power! Ambil sebanyak yang\nkamu bisa!"
+    },
+    {
+      "index": 305,
+      "label": "msg_bousou_0121_02",
+      "flags": 0,
+      "text": "Mega Starmie sempoyongan!\nIni kesempatan kita!"
+    },
+    {
+      "index": 306,
+      "label": "msg_bousou_0121_03",
+      "flags": 0,
+      "text": "Mantap! Jangan lupa ambil Mega\nPower itu juga."
+    },
+    {
+      "index": 307,
+      "label": "msg_bousou_0121_04",
+      "flags": 0,
+      "text": "Mega Power kamu sudah penuh! Ayo\ngaskan dengan Mega Evolution!"
+    },
+    {
+      "index": 308,
+      "label": "msg_bousou_0121_05",
+      "flags": 0,
+      "text": "Kasih serangan Plus Move!"
+    },
+    {
+      "index": 309,
+      "label": "msg_bousou_0121_06",
+      "flags": 4,
+      "text": "Eh, kayaknya dia marah... Hati-hati!"
+    },
+    {
+      "index": 310,
+      "label": "msg_bousou_0121_07",
+      "flags": 4,
+      "text": "Aduh, ini pertanda buruk...\nAyo jaga jarak!"
+    },
+    {
+      "index": 311,
+      "label": "msg_bousou_0121_08",
+      "flags": 0,
+      "text": "Gah! Awas—dia meluncur lurus\nke arahmu!"
+    },
+    {
+      "index": 312,
+      "label": "msg_bousou_0121_09",
+      "flags": 4,
+      "text": "Astaga, dia makin cepat! Kamu\nharus menghindar!"
+    },
+    {
+      "index": 313,
+      "label": "msg_bousou_0121_10",
+      "flags": 0,
+      "text": "Waduh, gawat. Ini nggak bakal\nberakhir baik."
+    },
+    {
+      "index": 314,
+      "label": "msg_bousou_0121_11",
+      "flags": 4,
+      "text": "Dia menyerang dari segala arah!\nGimana cara mengimbanginya?!"
+    },
+    {
+      "index": 315,
+      "label": "msg_bousou_0121_12",
+      "flags": 0,
+      "text": "Datang lagi! Jangan sampai tertipu\noleh gerakannya!"
+    },
+    {
+      "index": 316,
+      "label": "msg_bousou_0121_13",
+      "flags": 0,
+      "text": "Nggak mungkin! Dia bisa lompat?!"
+    },
+    {
+      "index": 317,
+      "label": "msg_bousou_0121_14",
+      "flags": 0,
+      "text": "Dia datang! Awas!"
+    },
+    {
+      "index": 318,
+      "label": "msg_7a0411987637c3c32827544bbc9962f9",
+      "flags": 0,
+      "text": "{VAR:BDFF:013E}"
+    },
+    {
+      "index": 319,
+      "label": "msg_bousou_0718_01",
+      "flags": 0,
+      "text": "Kamu harus membuktikan kekuatanmu\ndi hadapan Zygarde!"
+    },
+    {
+      "index": 320,
+      "label": "msg_bousou_0718_02",
+      "flags": 0,
+      "text": "Zygarde kini dalam 50% Forme—\ndan kekuatannya makin besar."
+    },
+    {
+      "index": 321,
+      "label": "msg_bousou_0718_03",
+      "flags": 0,
+      "text": "Zygarde ingin mengujimu dengan\nkekuatan aslinya... dalam Complete Forme!"
+    },
+    {
+      "index": 322,
+      "label": "msg_bousou_0718_04",
+      "flags": 0,
+      "text": "Zygarde menganggapmu layak!\nLempar Poké Ball milikmu!"
+    },
+    {
+      "index": 323,
+      "label": "msg_96471b458ce2d3a32c69c08c524eef99",
+      "flags": 0,
+      "text": "{VAR:BDFF:0143}"
+    },
+    {
+      "index": 324,
+      "label": "msg_bousou_last_01",
+      "flags": 0,
+      "text": "Kamu harus bekerja sama dengan Pokémon-mu\nuntuk menyerang dan membuka celah!"
+    },
+    {
+      "index": 325,
+      "label": "msg_bousou_last_02_f",
+      "flags": 4,
+      "text": "Dia memakai Light of Ruin! Kamu\nharus menyingkir!"
+    },
+    {
+      "index": 326,
+      "label": "msg_bousou_last_02_m",
+      "flags": 4,
+      "text": "Dia memakai Light of Ruin! Hindari!"
+    },
+    {
+      "index": 327,
+      "label": "msg_bousou_last_03",
+      "flags": 0,
+      "text": "Sepertinya Zygarde bisa\nmelindungimu."
+    },
+    {
+      "index": 328,
+      "label": "msg_bousou_last_04_f",
+      "flags": 0,
+      "text": "Tetap waspada! Menaranya belum\nselesai beraksi!"
+    },
+    {
+      "index": 329,
+      "label": "msg_bousou_last_04_m",
+      "flags": 0,
+      "text": "Jangan lengah dulu! Menaranya\nkelihatan masih mau menyerang!"
+    },
+    {
+      "index": 330,
+      "label": "msg_bousou_last_05_f",
+      "flags": 4,
+      "text": "Dia memakai Light of Ruin! Bersiap\nuntuk berlindung!"
+    },
+    {
+      "index": 331,
+      "label": "msg_bousou_last_05_m",
+      "flags": 0,
+      "text": "Light of Ruin datang lagi!"
+    },
+    {
+      "index": 332,
+      "label": "msg_bousou_last_06",
+      "flags": 4,
+      "text": "Bunganya masuk kembali ke bawah\ntanah. Seranganmu pasti mempan."
+    },
+    {
+      "index": 333,
+      "label": "msg_bousou_last_07_f",
+      "flags": 0,
+      "text": "Mundur dan dekati Zygarde—dia akan\nmelindungimu!"
+    },
+    {
+      "index": 334,
+      "label": "msg_bousou_last_07_m",
+      "flags": 0,
+      "text": "Zygarde bisa membantumu! Mundur\ndan berlindunglah!"
+    },
+    {
+      "index": 335,
+      "label": "msg_aa82f087a95e61e9f16ca43b359c10e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:014F}"
+    },
+    {
+      "index": 336,
+      "label": "msg_bousou_capture_00",
+      "flags": 4,
+      "text": "Sip! Sekarang waktunya menangkap\nPokémon itu!"
+    },
+    {
+      "index": 337,
+      "label": "msg_bc79ed85d37175513fdd6d9bc88c787a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0151}"
+    },
+    {
+      "index": 338,
+      "label": "msg_bousou_0359_z_01_f",
+      "flags": 0,
+      "text": "Tunggu, bentuknya beda dari\nMega Absol yang kukenal!"
+    },
+    {
+      "index": 339,
+      "label": "msg_bousou_0359_z_01_m",
+      "flags": 0,
+      "text": "Tunggu, bentuknya beda dari\nMega Absol yang kukenal!"
+    },
+    {
+      "index": 340,
+      "label": "msg_bousou_0359_z_02",
+      "flags": 0,
+      "text": "Soalnya itu Mega Absol Z!\nTipenya Dark dan Ghost!"
+    },
+    {
+      "index": 341,
+      "label": "msg_bousou_0359_z_03_f",
+      "flags": 4,
+      "text": "Mega Evolution baru? Sepertinya kita\nharus atur ulang kecocokan tipe!"
+    },
+    {
+      "index": 342,
+      "label": "msg_bousou_0359_z_03_m",
+      "flags": 4,
+      "text": "Mega Evolution baru? Sepertinya kita\nharus atur ulang kecocokan tipe!"
+    },
+    {
+      "index": 343,
+      "label": "msg_bousou_0359_z_04",
+      "flags": 0,
+      "text": "Mega Power! Ambil sebanyak\nyang kamu bisa!"
+    },
+    {
+      "index": 344,
+      "label": "msg_bousou_0359_z_05_f",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 345,
+      "label": "msg_bousou_0359_z_05_m",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 346,
+      "label": "msg_bousou_0359_z_06",
+      "flags": 0,
+      "text": "Ini kesempatanmu!\nJangan ditahan-tahan lagi!"
+    },
+    {
+      "index": 347,
+      "label": "msg_bousou_0359_z_07_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 348,
+      "label": "msg_bousou_0359_z_07_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 349,
+      "label": "msg_bousou_0359_z_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 350,
+      "label": "msg_bousou_0359_z_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 351,
+      "label": "msg_bousou_0359_z_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution untuk\nmembuatnya terpojok!"
+    },
+    {
+      "index": 352,
+      "label": "msg_bousou_0359_z_10",
+      "flags": 0,
+      "text": "Lihat ikatan yang kalian bangun!\nMega Evolution kalian luar biasa!"
+    },
+    {
+      "index": 353,
+      "label": "msg_bousou_0359_z_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 354,
+      "label": "msg_bousou_0359_z_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 355,
+      "label": "msg_bousou_0359_z_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 356,
+      "label": "msg_bousou_0359_z_13",
+      "flags": 4,
+      "text": "Apa dia makin kuat?\nSebaiknya kita hati-hati..."
+    },
+    {
+      "index": 357,
+      "label": "msg_bousou_0359_z_14",
+      "flags": 4,
+      "text": "Dia mau keluarkan serangan bahaya!\nSiap-siap menghindar!"
+    },
+    {
+      "index": 358,
+      "label": "msg_bousou_0359_z_15",
+      "flags": 0,
+      "text": "Kekuatan yang luar biasa...\nKamu pokoknya harus menghindar!"
+    },
+    {
+      "index": 359,
+      "label": "msg_bousou_0359_z_16_f",
+      "flags": 4,
+      "text": "Serangan tebasan LAGI?!\nKita harus bertahan melewatinya!"
+    },
+    {
+      "index": 360,
+      "label": "msg_bousou_0359_z_16_m",
+      "flags": 4,
+      "text": "Serangan tebasan LAGI?!\nKita harus bertahan melewatinya!"
+    },
+    {
+      "index": 361,
+      "label": "msg_bousou_0359_z_17",
+      "flags": 0,
+      "text": "Waktunya tinggal sedikit...\nKerahkan semuanya di serangan terakhir!"
+    },
+    {
+      "index": 362,
+      "label": "msg_dc9166b3d203edd0653fb0abbfa4b6df",
+      "flags": 0,
+      "text": "{VAR:BDFF:016A}"
+    },
+    {
+      "index": 363,
+      "label": "msg_bousou_0398_01_f",
+      "flags": 0,
+      "text": "Aura yang sungguh menekan...\nPokémon ini pasti kuat sekali."
+    },
+    {
+      "index": 364,
+      "label": "msg_bousou_0398_01_m",
+      "flags": 0,
+      "text": "Aura yang sungguh menekan...\nPokémon ini pasti kuat sekali."
+    },
+    {
+      "index": 365,
+      "label": "msg_bousou_0398_02",
+      "flags": 0,
+      "text": "Mega Staraptor bertipe Flying\ndan Fighting!"
+    },
+    {
+      "index": 366,
+      "label": "msg_bousou_0398_03",
+      "flags": 4,
+      "text": "Jurusnya bisa cepat sekaligus\nmenghantam dengan keras."
+    },
+    {
+      "index": 367,
+      "label": "msg_bousou_0398_04_f",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 368,
+      "label": "msg_bousou_0398_04_m",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 369,
+      "label": "msg_bousou_0398_05",
+      "flags": 0,
+      "text": "Hantaman bagus! Teruskan begitu!"
+    },
+    {
+      "index": 370,
+      "label": "msg_bousou_0398_06",
+      "flags": 0,
+      "text": "Dia berhasil dibuat linglung!\nJangan kendurkan seranganmu!"
+    },
+    {
+      "index": 371,
+      "label": "msg_bousou_0398_07_f",
+      "flags": 4,
+      "text": "Dia benar-benar puyeng!\nIni kesempatan emas kita!"
+    },
+    {
+      "index": 372,
+      "label": "msg_bousou_0398_07_m",
+      "flags": 4,
+      "text": "Dia benar-benar puyeng!\nIni kesempatan emas kita!"
+    },
+    {
+      "index": 373,
+      "label": "msg_bousou_0398_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 374,
+      "label": "msg_bousou_0398_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 375,
+      "label": "msg_bousou_0398_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution untuk\nmembuatnya terpojok!"
+    },
+    {
+      "index": 376,
+      "label": "msg_bousou_0398_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 377,
+      "label": "msg_bousou_0398_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 378,
+      "label": "msg_bousou_0398_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 379,
+      "label": "msg_bousou_0398_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 380,
+      "label": "msg_bousou_0398_13_f",
+      "flags": 0,
+      "text": "Staraptor itu benar-benar pantang\nmenyerah!"
+    },
+    {
+      "index": 381,
+      "label": "msg_bousou_0398_13_m",
+      "flags": 0,
+      "text": "Staraptor itu benar-benar pantang\nmenyerah!"
+    },
+    {
+      "index": 382,
+      "label": "msg_bousou_0398_14",
+      "flags": 4,
+      "text": "Dia sedang mengumpulkan tenaga\nuntuk sesuatu..."
+    },
+    {
+      "index": 383,
+      "label": "msg_bousou_0398_15",
+      "flags": 0,
+      "text": "Tendangan yang mematikan!\nSebaiknya kamu menghindar!"
+    },
+    {
+      "index": 384,
+      "label": "msg_bousou_0398_16_f",
+      "flags": 4,
+      "text": "Cepat sekali! Coba menghindar\ndengan {ICON:Sp_2}!"
+    },
+    {
+      "index": 385,
+      "label": "msg_bousou_0398_16_m",
+      "flags": 4,
+      "text": "Cepat sekali! Coba menghindar\ndengan {ICON:Sp_2}!"
+    },
+    {
+      "index": 386,
+      "label": "msg_bousou_0398_17_f",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 387,
+      "label": "msg_bousou_0398_17_m",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 388,
+      "label": "msg_10d791549fc69a16f62b62e0647041dc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0184}"
+    },
+    {
+      "index": 389,
+      "label": "msg_bousou_0952_01_f",
+      "flags": 4,
+      "text": "Apa itu sushi... yang melayang?!"
+    },
+    {
+      "index": 390,
+      "label": "msg_bousou_0952_01_m",
+      "flags": 4,
+      "text": "Apa itu sushi... yang melayang?!"
+    },
+    {
+      "index": 391,
+      "label": "msg_bousou_0952_02",
+      "flags": 0,
+      "text": "Itu dia Mega Tatsugiri!\nTipenya Water dan Dragon."
+    },
+    {
+      "index": 392,
+      "label": "msg_bousou_0952_03_f",
+      "flags": 0,
+      "text": "Gawat nih... Sulit ditebak\ndari mana dia bakal menyerang!"
+    },
+    {
+      "index": 393,
+      "label": "msg_bousou_0952_03_m",
+      "flags": 0,
+      "text": "Gawat nih... Sulit ditebak\ndari mana dia bakal menyerang!"
+    },
+    {
+      "index": 394,
+      "label": "msg_bousou_0952_04",
+      "flags": 0,
+      "text": "NAH, itu baru pukulan telak! Ayo ambil\nMega Power selagi sempat!"
+    },
+    {
+      "index": 395,
+      "label": "msg_bousou_0952_05_f",
+      "flags": 0,
+      "text": "Begitu dong! Jangan kasih kendor—\ndia sudah terdesak!"
+    },
+    {
+      "index": 396,
+      "label": "msg_bousou_0952_05_m",
+      "flags": 0,
+      "text": "Begitu dong! Jangan kasih kendor—\ndia sudah terdesak!"
+    },
+    {
+      "index": 397,
+      "label": "msg_bousou_0952_06",
+      "flags": 0,
+      "text": "Sekarang! Serang! Plus Move milikmu\nsudah siap, kan?!"
+    },
+    {
+      "index": 398,
+      "label": "msg_bousou_0952_07_f",
+      "flags": 0,
+      "text": "Bagus! Sekarang saatnya kumpulkan\nsemua Mega Power itu!"
+    },
+    {
+      "index": 399,
+      "label": "msg_bousou_0952_07_m",
+      "flags": 0,
+      "text": "Bagus! Sekarang saatnya kumpulkan\nsemua Mega Power itu!"
+    },
+    {
+      "index": 400,
+      "label": "msg_bousou_0952_08_f",
+      "flags": 4,
+      "text": "Kalau Mega Power-mu sudah cukup,\npakai Mega Evolution!"
+    },
+    {
+      "index": 401,
+      "label": "msg_bousou_0952_08_m",
+      "flags": 4,
+      "text": "Kalau Mega Power-mu sudah cukup,\npakai Mega Evolution!"
+    },
+    {
+      "index": 402,
+      "label": "msg_bousou_0952_09",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 403,
+      "label": "msg_bousou_0952_10",
+      "flags": 0,
+      "text": "Ayo! Kita kerahkan seluruh\nkekuatan kita!"
+    },
+    {
+      "index": 404,
+      "label": "msg_bousou_0952_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 405,
+      "label": "msg_bousou_0952_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 406,
+      "label": "msg_bousou_0952_12",
+      "flags": 4,
+      "text": "Kalau Mega Power habis, saatnya\nserang terus dan kumpulkan lagi!"
+    },
+    {
+      "index": 407,
+      "label": "msg_bousou_0952_13_f",
+      "flags": 0,
+      "text": "Jadi, Mega Tatsugiri... belum matang\njuga, ya? Masuk akal sih."
+    },
+    {
+      "index": 408,
+      "label": "msg_bousou_0952_13_m",
+      "flags": 0,
+      "text": "Jadi, Mega Tatsugiri... belum matang\njuga, ya? Masuk akal sih."
+    },
+    {
+      "index": 409,
+      "label": "msg_bousou_0952_14_f",
+      "flags": 0,
+      "text": "Awas ikan terbang!\nAda sesuatu mengarah ke kita!"
+    },
+    {
+      "index": 410,
+      "label": "msg_bousou_0952_14_m",
+      "flags": 0,
+      "text": "Awas ikan terbang!\nAda sesuatu mengarah ke kita!"
+    },
+    {
+      "index": 411,
+      "label": "msg_bousou_0952_15_f",
+      "flags": 0,
+      "text": "Sekarang dia mengitari kita?!\nJangan sampai lepas dari pandangan!"
+    },
+    {
+      "index": 412,
+      "label": "msg_bousou_0952_15_m",
+      "flags": 0,
+      "text": "Sekarang dia mengitari kita?!\nJangan sampai lepas dari pandangan!"
+    },
+    {
+      "index": 413,
+      "label": "msg_bousou_0952_16",
+      "flags": 4,
+      "text": "Kelihatannya seperti halusinasi, tapi\nsakitnya nyata kalau kena!"
+    },
+    {
+      "index": 414,
+      "label": "msg_bousou_0952_17",
+      "flags": 4,
+      "text": "Memang bikin pusing, tapi jangan\nsampai terkecoh gerakannya!"
+    },
+    {
+      "index": 415,
+      "label": "msg_bousou_0952_18",
+      "flags": 0,
+      "text": "Waktunya hampir habis! Aku tahu ini\nberat, tapi jangan menyerah!"
+    },
+    {
+      "index": 416,
+      "label": "msg_30d0baa13d82eba4cd60200cf58d7291",
+      "flags": 0,
+      "text": "{VAR:BDFF:01A0}"
+    },
+    {
+      "index": 417,
+      "label": "msg_bousou_0678_01_f",
+      "flags": 0,
+      "text": "Tunggu, apa? Ini Mega Evolution\nyang cukup unik..."
+    },
+    {
+      "index": 418,
+      "label": "msg_bousou_0678_01_m",
+      "flags": 0,
+      "text": "Tunggu, apa? Ini Mega Evolution\nyang cukup unik..."
+    },
+    {
+      "index": 419,
+      "label": "msg_bousou_0678_02",
+      "flags": 0,
+      "text": "Mega Meowstic punya kekuatan dari\nbentuk jantan dan betinanya sekaligus!"
+    },
+    {
+      "index": 420,
+      "label": "msg_bousou_0678_03",
+      "flags": 0,
+      "text": "Waspadai kekuatan psikisnya yang\nluar biasa itu!"
+    },
+    {
+      "index": 421,
+      "label": "msg_bousou_0678_04",
+      "flags": 0,
+      "text": "Mega Power! Ambil\nsebanyak mungkin!"
+    },
+    {
+      "index": 422,
+      "label": "msg_bousou_0678_05_f",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 423,
+      "label": "msg_bousou_0678_05_m",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 424,
+      "label": "msg_bousou_0678_06",
+      "flags": 0,
+      "text": "Ini kesempatanmu!\nJangan ditahan-tahan lagi!"
+    },
+    {
+      "index": 425,
+      "label": "msg_bousou_0678_07_f",
+      "flags": 4,
+      "text": "Dia benar-benar puyeng!\nIni kesempatan emas kita!"
+    },
+    {
+      "index": 426,
+      "label": "msg_bousou_0678_07_m",
+      "flags": 4,
+      "text": "Dia benar-benar puyeng!\nIni kesempatan emas kita!"
+    },
+    {
+      "index": 427,
+      "label": "msg_bousou_0678_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 428,
+      "label": "msg_bousou_0678_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 429,
+      "label": "msg_bousou_0678_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution untuk\nmembuatnya terpojok!"
+    },
+    {
+      "index": 430,
+      "label": "msg_bousou_0678_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 431,
+      "label": "msg_bousou_0678_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 432,
+      "label": "msg_bousou_0678_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 433,
+      "label": "msg_bousou_0678_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 434,
+      "label": "msg_bousou_0678_13",
+      "flags": 0,
+      "text": "Apa dia jadi makin kuat?\nHati-hati semuanya!"
+    },
+    {
+      "index": 435,
+      "label": "msg_bousou_0678_14",
+      "flags": 0,
+      "text": "Wah. Apa yang dia lakukan sekarang?"
+    },
+    {
+      "index": 436,
+      "label": "msg_bousou_0678_15_f",
+      "flags": 4,
+      "text": "Dia bikin dinding?! Bagaimana cara\nkita menyerangnya sekarang?!"
+    },
+    {
+      "index": 437,
+      "label": "msg_bousou_0678_15_m",
+      "flags": 4,
+      "text": "Dia bikin dinding?! Bagaimana cara\nkita menyerangnya sekarang?!"
+    },
+    {
+      "index": 438,
+      "label": "msg_bousou_0678_16",
+      "flags": 0,
+      "text": "Serangan yang gila! Kamu baik-baik saja?!\nKita harus menembus dindingnya!"
+    },
+    {
+      "index": 439,
+      "label": "msg_bousou_0678_17",
+      "flags": 0,
+      "text": "Kita harus cari cara untuk\nmenembus dinding-dinding itu!"
+    },
+    {
+      "index": 440,
+      "label": "msg_bousou_0678_18_f",
+      "flags": 4,
+      "text": "Aduh... Situasinya gawat nih..."
+    },
+    {
+      "index": 441,
+      "label": "msg_bousou_0678_18_m",
+      "flags": 4,
+      "text": "Aduh... Situasinya gawat nih..."
+    },
+    {
+      "index": 442,
+      "label": "msg_bousou_0678_19",
+      "flags": 4,
+      "text": "Kurasa kekuatan psikis Meowstic\nlebih lemah di bagian belakangnya..."
+    },
+    {
+      "index": 443,
+      "label": "msg_bousou_0678_20",
+      "flags": 0,
+      "text": "Sekarang kamu tahu kelemahannya!\nTerus serang dan hancurkan dindingnya!"
+    },
+    {
+      "index": 444,
+      "label": "msg_bousou_0678_21_f",
+      "flags": 0,
+      "text": "Dindingnya hancur! Maju\ndan serang sekarang!"
+    },
+    {
+      "index": 445,
+      "label": "msg_bousou_0678_21_m",
+      "flags": 0,
+      "text": "Dindingnya hancur! Maju\ndan serang sekarang!"
+    },
+    {
+      "index": 446,
+      "label": "msg_bousou_0678_22_f",
+      "flags": 4,
+      "text": "Kekuatan psikisnya makin kuat!\nDindingnya juga jauh lebih keras!"
+    },
+    {
+      "index": 447,
+      "label": "msg_bousou_0678_22_m",
+      "flags": 4,
+      "text": "Kekuatan psikisnya makin kuat!\nDindingnya juga jauh lebih keras!"
+    },
+    {
+      "index": 448,
+      "label": "msg_bousou_0678_22",
+      "flags": 0,
+      "text": "Kita bisa hancurkan dinding apa pun,\nsekuat apa pun itu!"
+    },
+    {
+      "index": 449,
+      "label": "msg_bousou_0678_23",
+      "flags": 0,
+      "text": "Waktunya hampir habis! Aku tahu ini\nberat, tapi jangan menyerah!"
+    },
+    {
+      "index": 450,
+      "label": "msg_396aab13d3477dff02795d24cd457cb9",
+      "flags": 0,
+      "text": "{VAR:BDFF:01C2}"
+    },
+    {
+      "index": 451,
+      "label": "msg_bousou_0485_01_f",
+      "flags": 4,
+      "text": "B-besar... sekali..."
+    },
+    {
+      "index": 452,
+      "label": "msg_bousou_0485_01_m",
+      "flags": 4,
+      "text": "B-besar... sekali..."
+    },
+    {
+      "index": 453,
+      "label": "msg_bousou_0485_02",
+      "flags": 0,
+      "text": "Jadi ini Mega Heatran. Serangan DAN\npertahanannya kelihatan makin kuat."
+    },
+    {
+      "index": 454,
+      "label": "msg_bousou_0485_03",
+      "flags": 0,
+      "text": "Tapi gerakannya tidak lincah, kan?\nAyo kelilingi dan serang terus!"
+    },
+    {
+      "index": 455,
+      "label": "msg_bousou_0485_04_f",
+      "flags": 0,
+      "text": "Bagus! Sekarang ambil Mega Power itu!"
+    },
+    {
+      "index": 456,
+      "label": "msg_bousou_0485_04_m",
+      "flags": 0,
+      "text": "Mantap! Sekarang saatnya kumpulkan\nsemua Mega Power itu!"
+    },
+    {
+      "index": 457,
+      "label": "msg_bousou_0485_05",
+      "flags": 0,
+      "text": "Hantaman bagus! Teruskan begitu!"
+    },
+    {
+      "index": 458,
+      "label": "msg_bousou_0485_06",
+      "flags": 4,
+      "text": "Dia tumbang! Sekarang, serang!"
+    },
+    {
+      "index": 459,
+      "label": "msg_bousou_0485_07_f",
+      "flags": 4,
+      "text": "Dia benar-benar puyeng! Sekarang\nsaatnya menyerang!"
+    },
+    {
+      "index": 460,
+      "label": "msg_bousou_0485_07_m",
+      "flags": 4,
+      "text": "Dia benar-benar puyeng! Sekarang\nsaatnya menyerang!"
+    },
+    {
+      "index": 461,
+      "label": "msg_bousou_0485_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 462,
+      "label": "msg_bousou_0485_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 463,
+      "label": "msg_bousou_0485_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution dan tekan\ndia habis-habisan!"
+    },
+    {
+      "index": 464,
+      "label": "msg_bousou_0485_10",
+      "flags": 0,
+      "text": "Mega Evolution itu—keren sekali!\nAku suka ikatan di antara kalian berdua!"
+    },
+    {
+      "index": 465,
+      "label": "msg_bousou_0485_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 466,
+      "label": "msg_bousou_0485_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 467,
+      "label": "msg_bousou_0485_12",
+      "flags": 0,
+      "text": "Saatnya isi penuh\nMega Power lagi!"
+    },
+    {
+      "index": 468,
+      "label": "msg_bousou_0485_13_f",
+      "flags": 0,
+      "text": "Sepertinya dia belum selesai.\nJangan lengah!"
+    },
+    {
+      "index": 469,
+      "label": "msg_bousou_0485_13_m",
+      "flags": 0,
+      "text": "Sepertinya dia belum selesai.\nJangan lengah!"
+    },
+    {
+      "index": 470,
+      "label": "msg_bousou_0485_14",
+      "flags": 4,
+      "text": "Dia mengumpulkan energi...\nApa yang sedang dia siapkan?"
+    },
+    {
+      "index": 471,
+      "label": "msg_bousou_0485_15",
+      "flags": 0,
+      "text": "Panas itu bisa memanggangmu gosong!\nJangan sampai kena! Lari!"
+    },
+    {
+      "index": 472,
+      "label": "msg_bousou_0485_16_f",
+      "flags": 0,
+      "text": "Batu-batu besar ini pertanda buruk!"
+    },
+    {
+      "index": 473,
+      "label": "msg_bousou_0485_16_m",
+      "flags": 0,
+      "text": "Ada apa dengan batu-batu besar ini?!"
+    },
+    {
+      "index": 474,
+      "label": "msg_bousou_0485_17_f",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 475,
+      "label": "msg_bousou_0485_17_m",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 476,
+      "label": "msg_bousou_0485_18_f",
+      "flags": 4,
+      "text": "Aduh, batu-batunya\nmeledak! Menjauh!"
+    },
+    {
+      "index": 477,
+      "label": "msg_bousou_0485_18_m",
+      "flags": 4,
+      "text": "Aduh, batu-batunya\nmeledak! Menjauh!"
+    },
+    {
+      "index": 478,
+      "label": "msg_13192861973d58f6451a26f2c5825d4f",
+      "flags": 0,
+      "text": "{VAR:BDFF:01DE}"
+    },
+    {
+      "index": 479,
+      "label": "msg_bousou_0491_01_f",
+      "flags": 0,
+      "text": "Jadi itu Darkrai..."
+    },
+    {
+      "index": 480,
+      "label": "msg_bousou_0491_01_m",
+      "flags": 0,
+      "text": "Jadi itu Darkrai..."
+    },
+    {
+      "index": 481,
+      "label": "msg_bousou_0491_02",
+      "flags": 0,
+      "text": "Mythical Pokémon yang konon\nmembawa mimpi buruk..."
+    },
+    {
+      "index": 482,
+      "label": "msg_bousou_0491_03_f",
+      "flags": 0,
+      "text": "Pertarungan ini bisa sangat mengerikan.\nWaspadai kondisi status!"
+    },
+    {
+      "index": 483,
+      "label": "msg_bousou_0491_03_m",
+      "flags": 0,
+      "text": "Pertarungan ini bisa sangat mengerikan.\nWaspadai kondisi status!"
+    },
+    {
+      "index": 484,
+      "label": "msg_bousou_0491_04",
+      "flags": 0,
+      "text": "Mega Power!\nAmbil sebanyak mungkin!"
+    },
+    {
+      "index": 485,
+      "label": "msg_bousou_0491_05_f",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 486,
+      "label": "msg_bousou_0491_05_m",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 487,
+      "label": "msg_bousou_0491_06",
+      "flags": 0,
+      "text": "Darkrai tumbang!\nIni kesempatan kita!"
+    },
+    {
+      "index": 488,
+      "label": "msg_bousou_0491_07_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 489,
+      "label": "msg_bousou_0491_07_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Cepat, serang!"
+    },
+    {
+      "index": 490,
+      "label": "msg_bousou_0491_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 491,
+      "label": "msg_bousou_0491_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 492,
+      "label": "msg_bousou_0491_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution untuk\nmembuatnya terpojok!"
+    },
+    {
+      "index": 493,
+      "label": "msg_bousou_0491_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 494,
+      "label": "msg_bousou_0491_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 495,
+      "label": "msg_bousou_0491_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 496,
+      "label": "msg_bousou_0491_12",
+      "flags": 0,
+      "text": "Saatnya mengisi ulang\nMega Power!"
+    },
+    {
+      "index": 497,
+      "label": "msg_bousou_0491_13",
+      "flags": 0,
+      "text": "Kelihatan dia lagi menimbun tenaga!\nSemuanya, siap-siap menghindar!"
+    },
+    {
+      "index": 498,
+      "label": "msg_bousou_0491_14",
+      "flags": 4,
+      "text": "Dia mau menyerang!\nBersiaplah!"
+    },
+    {
+      "index": 499,
+      "label": "msg_bousou_0491_15",
+      "flags": 0,
+      "text": "Itu... Dark Void! Tetap fokus\ndan cepat menghindar!"
+    },
+    {
+      "index": 500,
+      "label": "msg_bousou_0491_16_f",
+      "flags": 4,
+      "text": "Apa itu suara Pokémon?! Kedengarannya\nseperti mereka sedang mimpi buruk!"
+    },
+    {
+      "index": 501,
+      "label": "msg_bousou_0491_16_m",
+      "flags": 4,
+      "text": "Apa itu suara Pokémon?! Kedengarannya\nseperti mereka sedang mimpi buruk!"
+    },
+    {
+      "index": 502,
+      "label": "msg_bousou_0491_17",
+      "flags": 0,
+      "text": "Waktunya hampir habis! Aku tahu ini\nberat, tapi jangan menyerah!"
+    },
+    {
+      "index": 503,
+      "label": "msg_bousou_0491_18",
+      "flags": 4,
+      "text": "Kalau Pokémon-mu mulai mengantuk,\nsegera bangunkan mereka!"
+    },
+    {
+      "index": 504,
+      "label": "msg_eada24ca366a96c6d8b5e8b59d0200a2",
+      "flags": 0,
+      "text": "{VAR:BDFF:01F8}"
+    },
+    {
+      "index": 505,
+      "label": "msg_bousou_0491_m_01_f",
+      "flags": 4,
+      "text": "Dan sekarang dia mengamuk?!\nIni benar-benar gawat..."
+    },
+    {
+      "index": 506,
+      "label": "msg_bousou_0491_m_01_m",
+      "flags": 4,
+      "text": "Dan sekarang dia mengamuk?!\nIni benar-benar gawat..."
+    },
+    {
+      "index": 507,
+      "label": "msg_bousou_0491_m_02",
+      "flags": 0,
+      "text": "Ini kengerian murni dari\nRogue Mega Evolution..."
+    },
+    {
+      "index": 508,
+      "label": "msg_bousou_0491_m_03",
+      "flags": 0,
+      "text": "Tapi semua akan baik-baik saja! Kita akan\nmenyelamatkan Darkrai dari siksaan ini!"
+    },
+    {
+      "index": 509,
+      "label": "msg_bousou_0491_m_04_f",
+      "flags": 0,
+      "text": "Bagus! Sekarang kumpulkan semua\nMega Power itu!"
+    },
+    {
+      "index": 510,
+      "label": "msg_bousou_0491_m_04_m",
+      "flags": 0,
+      "text": "Bagus! Sekarang kumpulkan semua\nMega Power itu!"
+    },
+    {
+      "index": 511,
+      "label": "msg_bousou_0491_m_05",
+      "flags": 0,
+      "text": "Hantaman bagus! Teruskan begitu!"
+    },
+    {
+      "index": 512,
+      "label": "msg_bousou_0491_m_06",
+      "flags": 4,
+      "text": "Dia tumbang! Semuanya,\nserbu bersama!"
+    },
+    {
+      "index": 513,
+      "label": "msg_bousou_0491_m_07_f",
+      "flags": 0,
+      "text": "Darkrai benar-benar puyeng!\nCepat, ayo serang!"
+    },
+    {
+      "index": 514,
+      "label": "msg_bousou_0491_m_07_m",
+      "flags": 0,
+      "text": "Darkrai benar-benar puyeng!\nCepat, ayo serang!"
+    },
+    {
+      "index": 515,
+      "label": "msg_bousou_0491_m_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 516,
+      "label": "msg_bousou_0491_m_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 517,
+      "label": "msg_bousou_0491_m_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution untuk\nmembuatnya terpojok!"
+    },
+    {
+      "index": 518,
+      "label": "msg_bousou_0491_m_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 519,
+      "label": "msg_bousou_0491_m_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 520,
+      "label": "msg_bousou_0491_m_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 521,
+      "label": "msg_bousou_0491_m_12",
+      "flags": 0,
+      "text": "Saatnya isi penuh\nMega Power lagi!"
+    },
+    {
+      "index": 522,
+      "label": "msg_bousou_0491_m_13_f",
+      "flags": 0,
+      "text": "Darkrai sama sekali tak terlihat\nmau menyerah, ya?"
+    },
+    {
+      "index": 523,
+      "label": "msg_bousou_0491_m_13_m",
+      "flags": 0,
+      "text": "Darkrai sama sekali tak terlihat\nmau menyerah, ya?"
+    },
+    {
+      "index": 524,
+      "label": "msg_bousou_0491_m_14",
+      "flags": 0,
+      "text": "Untuk apa dia mengumpulkan\nsemua tenaga itu?"
+    },
+    {
+      "index": 525,
+      "label": "msg_bousou_0491_m_15",
+      "flags": 0,
+      "text": "Wah, ada banyak Darkrai?!"
+    },
+    {
+      "index": 526,
+      "label": "msg_bousou_0491_m_16_f",
+      "flags": 0,
+      "text": "Ini benar-benar mimpi buruk!\nKita harus menghentikan ini!"
+    },
+    {
+      "index": 527,
+      "label": "msg_bousou_0491_m_16_m",
+      "flags": 0,
+      "text": "Ini benar-benar mimpi buruk!\nKita harus menghentikan ini!"
+    },
+    {
+      "index": 528,
+      "label": "msg_bousou_0491_m_17_f",
+      "flags": 4,
+      "text": "Serangan habis-habisan dari segala arah?!\nKita harus kalahkan bayangan-bayangannya!"
+    },
+    {
+      "index": 529,
+      "label": "msg_bousou_0491_m_17_m",
+      "flags": 4,
+      "text": "Serangan habis-habisan dari segala arah?!\nKita harus kalahkan bayangan-bayangannya!"
+    },
+    {
+      "index": 530,
+      "label": "msg_bousou_0491_m_18",
+      "flags": 0,
+      "text": "Kerja bagus mengalahkan klon Darkrai\nitu! Sekarang ambil Mega Power-nya!"
+    },
+    {
+      "index": 531,
+      "label": "msg_bousou_0491_m_19_f",
+      "flags": 4,
+      "text": "Uh, dia melakukan sesuatu lagi..."
+    },
+    {
+      "index": 532,
+      "label": "msg_bousou_0491_m_19_m",
+      "flags": 4,
+      "text": "Hm, dia melakukan sesuatu lagi..."
+    },
+    {
+      "index": 533,
+      "label": "msg_bousou_0491_m_20_f",
+      "flags": 0,
+      "text": "Dark Void! Dan kali ini\njurusnya makin kuat lagi!"
+    },
+    {
+      "index": 534,
+      "label": "msg_bousou_0491_m_20_m",
+      "flags": 0,
+      "text": "Dark Void! Dan kali ini\njurusnya makin kuat lagi!"
+    },
+    {
+      "index": 535,
+      "label": "msg_bousou_0491_m_21",
+      "flags": 0,
+      "text": "Para Pokémon tersiksa!\nIni benar-benar mimpi buruk..."
+    },
+    {
+      "index": 536,
+      "label": "msg_bousou_0491_m_22_f",
+      "flags": 4,
+      "text": "Kalau Pokémon-mu mulai mengantuk,\njangan lupa bangunkan mereka!"
+    },
+    {
+      "index": 537,
+      "label": "msg_bousou_0491_m_22_m",
+      "flags": 4,
+      "text": "Kalau Pokémon-mu mulai mengantuk,\njangan lupa bangunkan mereka!"
+    },
+    {
+      "index": 538,
+      "label": "msg_bousou_0491_m_23",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 539,
+      "label": "msg_bousou_0491_m_24",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 540,
+      "label": "msg_58aec7f9ade997305dd951937ea5bc9c",
+      "flags": 0,
+      "text": "{VAR:BDFF:021C}"
+    },
+    {
+      "index": 541,
+      "label": "msg_bousou_0383_01_f",
+      "flags": 4,
+      "text": "Auranya... megah sekali. Wajar saja\nsih untuk seekor Legendary Pokémon."
+    },
+    {
+      "index": 542,
+      "label": "msg_bousou_0383_01_m",
+      "flags": 4,
+      "text": "Auranya... megah sekali. Wajar saja\nsih untuk seekor Legendary Pokémon."
+    },
+    {
+      "index": 543,
+      "label": "msg_bousou_0383_02",
+      "flags": 4,
+      "text": "Lawan yang paling seru nih!\nAyo kita menangkan!"
+    },
+    {
+      "index": 544,
+      "label": "msg_bousou_0383_03_f",
+      "flags": 0,
+      "text": "Groudon itu tipe Ground. Serang\ndengan jurus kelemahannya!"
+    },
+    {
+      "index": 545,
+      "label": "msg_bousou_0383_03_m",
+      "flags": 0,
+      "text": "Groudon itu tipe Ground. Serang\ndengan jurus kelemahannya!"
+    },
+    {
+      "index": 546,
+      "label": "msg_bousou_0383_04",
+      "flags": 0,
+      "text": "Mega Power!\nAmbil sebanyak mungkin!"
+    },
+    {
+      "index": 547,
+      "label": "msg_bousou_0383_05_f",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 548,
+      "label": "msg_bousou_0383_05_m",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 549,
+      "label": "msg_bousou_0383_06",
+      "flags": 0,
+      "text": "Ini kesempatanmu!\nJangan ditahan-tahan lagi!"
+    },
+    {
+      "index": 550,
+      "label": "msg_bousou_0383_07_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 551,
+      "label": "msg_bousou_0383_07_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 552,
+      "label": "msg_bousou_0383_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 553,
+      "label": "msg_bousou_0383_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 554,
+      "label": "msg_bousou_0383_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution untuk\nmembuatnya terpojok!"
+    },
+    {
+      "index": 555,
+      "label": "msg_bousou_0383_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 556,
+      "label": "msg_bousou_0383_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 557,
+      "label": "msg_bousou_0383_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 558,
+      "label": "msg_bousou_0383_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 559,
+      "label": "msg_bousou_0383_13",
+      "flags": 4,
+      "text": "Semua jurusnya DAHSYAT banget!\nUsahakan hindari jangkauannya!"
+    },
+    {
+      "index": 560,
+      "label": "msg_bousou_0383_14_f",
+      "flags": 0,
+      "text": "Waduh, ini bahkan belum\nkekuatan aslinya yang penuh?!"
+    },
+    {
+      "index": 561,
+      "label": "msg_bousou_0383_14_m",
+      "flags": 0,
+      "text": "Waduh, ini bahkan belum\nkekuatan aslinya yang penuh?!"
+    },
+    {
+      "index": 562,
+      "label": "msg_bousou_0383_15",
+      "flags": 4,
+      "text": "Wah, pertarungan ini bikin\njantungku berdebar kencang!"
+    },
+    {
+      "index": 563,
+      "label": "msg_bousou_0383_16",
+      "flags": 0,
+      "text": "Waktunya hampir habis! Aku tahu ini\nberat, tapi jangan menyerah!"
+    },
+    {
+      "index": 564,
+      "label": "msg_594871ab70f1b674877fb75bd1cd80b6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0234}"
+    },
+    {
+      "index": 565,
+      "label": "msg_bousou_0383_p_01_f",
+      "flags": 0,
+      "text": "I-ini Primal Reversion?!\nTubuhnya BESAR banget!"
+    },
+    {
+      "index": 566,
+      "label": "msg_bousou_0383_p_01_m",
+      "flags": 0,
+      "text": "I-ini Primal Reversion?!\nTubuhnya BESAR banget!"
+    },
+    {
+      "index": 567,
+      "label": "msg_bousou_0383_p_02",
+      "flags": 0,
+      "text": "Wah, rasanya kayak suhu di sini\nlangsung dinaikkan drastis!"
+    },
+    {
+      "index": 568,
+      "label": "msg_bousou_0383_p_03",
+      "flags": 0,
+      "text": "Kelihatan banget dia makin kuat.\nWaktunya kita bertarung serius!"
+    },
+    {
+      "index": 569,
+      "label": "msg_bousou_0383_p_04_f",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 570,
+      "label": "msg_bousou_0383_p_04_m",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 571,
+      "label": "msg_bousou_0383_p_05",
+      "flags": 0,
+      "text": "Hantaman bagus! Teruskan begitu!"
+    },
+    {
+      "index": 572,
+      "label": "msg_bousou_0383_p_06",
+      "flags": 0,
+      "text": "Panasnya mulai mereda sedikit.\nSaatnya pakai jurus tipe Water!"
+    },
+    {
+      "index": 573,
+      "label": "msg_bousou_0383_p_07_f",
+      "flags": 4,
+      "text": "Dia pasti sudah melemah sekarang!\nSerang terus selagi lengah!"
+    },
+    {
+      "index": 574,
+      "label": "msg_bousou_0383_p_07_m",
+      "flags": 0,
+      "text": "Sip! Dia mulai melemah! Manfaatkan\nkesempatan ini untuk menyerangnya!"
+    },
+    {
+      "index": 575,
+      "label": "msg_bousou_0383_p_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 576,
+      "label": "msg_bousou_0383_p_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 577,
+      "label": "msg_bousou_0383_p_09_m",
+      "flags": 4,
+      "text": "Pakai Mega Evolution untuk\nmembuatnya terpojok!"
+    },
+    {
+      "index": 578,
+      "label": "msg_bousou_0383_p_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 579,
+      "label": "msg_bousou_0383_p_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 580,
+      "label": "msg_bousou_0383_p_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 581,
+      "label": "msg_bousou_0383_p_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 582,
+      "label": "msg_bousou_0383_p_13_f",
+      "flags": 0,
+      "text": "Tunggu, jurus tipe Water sama sekali\nnggak mempan melawannya?!"
+    },
+    {
+      "index": 583,
+      "label": "msg_bousou_0383_p_13_m",
+      "flags": 0,
+      "text": "Tunggu, jurus tipe Water sama sekali\nnggak mempan melawannya?!"
+    },
+    {
+      "index": 584,
+      "label": "msg_bousou_0383_p_14",
+      "flags": 0,
+      "text": "Kerasa nggak tekanannya? Dia pasti\nlagi nyiapin serangan besar!"
+    },
+    {
+      "index": 585,
+      "label": "msg_bousou_0383_p_15",
+      "flags": 0,
+      "text": "Gempa yang dahsyat sekali...\nDia benar-benar berbahaya!"
+    },
+    {
+      "index": 586,
+      "label": "msg_bousou_0383_p_16_f",
+      "flags": 0,
+      "text": "Kekuatannya di luar nalar.\nKamu baik-baik aja di sana?!"
+    },
+    {
+      "index": 587,
+      "label": "msg_bousou_0383_p_16_m",
+      "flags": 0,
+      "text": "Kekuatannya di luar nalar.\nKamu baik-baik aja di sana?!"
+    },
+    {
+      "index": 588,
+      "label": "msg_bousou_0383_p_17_f",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 589,
+      "label": "msg_bousou_0383_p_17_m",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 590,
+      "label": "msg_bousou_0383_p_18",
+      "flags": 0,
+      "text": "Airnya langsung menguap?!\nBerarti jurus tipe Water percuma!"
+    },
+    {
+      "index": 591,
+      "label": "msg_bousou_0383_p_19_f",
+      "flags": 0,
+      "text": "Hati-hati melangkah dan jauhi\ntitik-titik yang berbahaya!"
+    },
+    {
+      "index": 592,
+      "label": "msg_bousou_0383_p_19_m",
+      "flags": 0,
+      "text": "Hati-hati melangkah dan jauhi\ntitik-titik yang berbahaya!"
+    },
+    {
+      "index": 593,
+      "label": "msg_1d56a915e5c63886e8da79d89ff2a171",
+      "flags": 0,
+      "text": "{VAR:BDFF:0251}"
+    },
+    {
+      "index": 594,
+      "label": "msg_bousou_0382_01_f",
+      "flags": 4,
+      "text": "Pertarungan Legendary...\nTekanannya bikin deg-degan!"
+    },
+    {
+      "index": 595,
+      "label": "msg_bousou_0382_01_m",
+      "flags": 4,
+      "text": "Pertarungan Legendary...\nTekanannya bikin deg-degan!"
+    },
+    {
+      "index": 596,
+      "label": "msg_bousou_0382_02",
+      "flags": 0,
+      "text": "Ini baru namanya PERTARUNGAN!\nAku udah nggak sabar lagi!"
+    },
+    {
+      "index": 597,
+      "label": "msg_bousou_0382_03_f",
+      "flags": 0,
+      "text": "Kyogre itu Pokémon tipe Water!\nIncar kelemahannya!"
+    },
+    {
+      "index": 598,
+      "label": "msg_bousou_0382_03_m",
+      "flags": 0,
+      "text": "Kyogre itu Pokémon tipe Water!\nIncar kelemahannya!"
+    },
+    {
+      "index": 599,
+      "label": "msg_bousou_0382_04",
+      "flags": 0,
+      "text": "Mega Power!\nAmbil sebanyak mungkin!"
+    },
+    {
+      "index": 600,
+      "label": "msg_bousou_0382_05_f",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 601,
+      "label": "msg_bousou_0382_05_m",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 602,
+      "label": "msg_bousou_0382_06",
+      "flags": 0,
+      "text": "Ini kesempatanmu!\nJangan ditahan-tahan lagi!"
+    },
+    {
+      "index": 603,
+      "label": "msg_bousou_0382_07_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 604,
+      "label": "msg_bousou_0382_07_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 605,
+      "label": "msg_bousou_0382_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 606,
+      "label": "msg_bousou_0382_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 607,
+      "label": "msg_bousou_0382_09_m",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmendesaknya ke sudut!"
+    },
+    {
+      "index": 608,
+      "label": "msg_bousou_0382_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 609,
+      "label": "msg_bousou_0382_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 610,
+      "label": "msg_bousou_0382_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 611,
+      "label": "msg_bousou_0382_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 612,
+      "label": "msg_bousou_0382_13",
+      "flags": 4,
+      "text": "Jurusnya bikin kita terus waspada.\nSiap-siap berlari!"
+    },
+    {
+      "index": 613,
+      "label": "msg_bousou_0382_14_f",
+      "flags": 0,
+      "text": "Terus perhatikan\nHP Pokémon-mu!"
+    },
+    {
+      "index": 614,
+      "label": "msg_bousou_0382_14_m",
+      "flags": 0,
+      "text": "Terus perhatikan\nHP Pokémon-mu!"
+    },
+    {
+      "index": 615,
+      "label": "msg_bousou_0382_15",
+      "flags": 0,
+      "text": "Bakal seperti apa wujudnya setelah\nPrimal Reversion? Nggak sabar!"
+    },
+    {
+      "index": 616,
+      "label": "msg_bousou_0382_16",
+      "flags": 0,
+      "text": "Waktunya hampir habis! Aku tahu ini\nberat, tapi jangan menyerah!"
+    },
+    {
+      "index": 617,
+      "label": "msg_f7bd396233792b9415c95cb388b9cb20",
+      "flags": 0,
+      "text": "{VAR:BDFF:0269}"
+    },
+    {
+      "index": 618,
+      "label": "msg_bousou_0382_p_01_f",
+      "flags": 4,
+      "text": "Primal Reversion-nya bikin\nhujan langsung turun?!"
+    },
+    {
+      "index": 619,
+      "label": "msg_bousou_0382_p_01_m",
+      "flags": 4,
+      "text": "Primal Reversion-nya bikin\nhujan langsung turun?!"
+    },
+    {
+      "index": 620,
+      "label": "msg_bousou_0382_p_02",
+      "flags": 0,
+      "text": "Persis seperti di legenda saat dia\nmeluapkan laut dengan hujan deras!"
+    },
+    {
+      "index": 621,
+      "label": "msg_bousou_0382_p_03",
+      "flags": 0,
+      "text": "Kita pasti bisa!\nAyo kalahkan Kyogre!"
+    },
+    {
+      "index": 622,
+      "label": "msg_bousou_0382_p_04_f",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 623,
+      "label": "msg_bousou_0382_p_04_m",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 624,
+      "label": "msg_bousou_0382_p_05",
+      "flags": 0,
+      "text": "Hantaman bagus! Teruskan begitu!"
+    },
+    {
+      "index": 625,
+      "label": "msg_bousou_0382_p_06",
+      "flags": 0,
+      "text": "Hujannya mulai reda.\nIni kesempatan kita!"
+    },
+    {
+      "index": 626,
+      "label": "msg_bousou_0382_p_07_f",
+      "flags": 4,
+      "text": "Dia mulai melemah.\nMega Evolve dan serbu!"
+    },
+    {
+      "index": 627,
+      "label": "msg_bousou_0382_p_07_m",
+      "flags": 4,
+      "text": "Dia mulai melemah.\nMega Evolve dan serbu!"
+    },
+    {
+      "index": 628,
+      "label": "msg_bousou_0382_p_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 629,
+      "label": "msg_bousou_0382_p_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 630,
+      "label": "msg_bousou_0382_p_09_m",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmendesaknya ke sudut!"
+    },
+    {
+      "index": 631,
+      "label": "msg_bousou_0382_p_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 632,
+      "label": "msg_bousou_0382_p_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 633,
+      "label": "msg_bousou_0382_p_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 634,
+      "label": "msg_bousou_0382_p_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 635,
+      "label": "msg_bousou_0382_p_13_f",
+      "flags": 0,
+      "text": "Hujan sederas ini cukup buat\nmemadamkan api mana pun, ya?"
+    },
+    {
+      "index": 636,
+      "label": "msg_bousou_0382_p_13_m",
+      "flags": 0,
+      "text": "Hujan sederas ini cukup buat\nmemadamkan api mana pun, ya?"
+    },
+    {
+      "index": 637,
+      "label": "msg_bousou_0382_p_14",
+      "flags": 0,
+      "text": "Tekanannya gila banget...\nDia pasti lagi nyiapin serangan besar!"
+    },
+    {
+      "index": 638,
+      "label": "msg_bousou_0382_p_15_f",
+      "flags": 0,
+      "text": "Serangan yang luar biasa...\nGimana cara menghindarinya?!"
+    },
+    {
+      "index": 639,
+      "label": "msg_bousou_0382_p_15_m",
+      "flags": 0,
+      "text": "Serangan yang luar biasa...\nGimana cara menghindarinya?!"
+    },
+    {
+      "index": 640,
+      "label": "msg_bousou_0382_p_16",
+      "flags": 0,
+      "text": "Perhatikan gerakannya! Siapa tahu\nkamu bisa baca cara menghindarinya!"
+    },
+    {
+      "index": 641,
+      "label": "msg_bousou_0382_p_17_f",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 642,
+      "label": "msg_bousou_0382_p_17_m",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 643,
+      "label": "msg_bousou_0382_p_18",
+      "flags": 0,
+      "text": "Jurus tipe Fire bakal padam begitu\nsaja di tengah hujan deras ini!"
+    },
+    {
+      "index": 644,
+      "label": "msg_bousou_0382_p_19_f",
+      "flags": 0,
+      "text": "Dia datang lagi.\nKamu siap?"
+    },
+    {
+      "index": 645,
+      "label": "msg_bousou_0382_p_19_m",
+      "flags": 0,
+      "text": "Dia datang lagi.\nKamu siap?"
+    },
+    {
+      "index": 646,
+      "label": "msg_86b3aad3a1b9baba2bf33b3518ddcc8f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0286}"
+    },
+    {
+      "index": 647,
+      "label": "msg_bousou_0384_01",
+      "flags": 4,
+      "text": "Akhirnya kita bertemu... Rayquaza!!!"
+    },
+    {
+      "index": 648,
+      "label": "msg_bousou_0384_02_f",
+      "flags": 4,
+      "text": "Dia cukup kuat untuk mengalahkan Primal\nReversion... Ini bakal berat."
+    },
+    {
+      "index": 649,
+      "label": "msg_bousou_0384_02_m",
+      "flags": 4,
+      "text": "Dia cukup kuat untuk mengalahkan Primal\nReversion... Ini bakal berat."
+    },
+    {
+      "index": 650,
+      "label": "msg_bousou_0384_03",
+      "flags": 0,
+      "text": "Kita harus menang! Kita nggak boleh\nmengecewakan Ansha!"
+    },
+    {
+      "index": 651,
+      "label": "msg_bousou_0384_04",
+      "flags": 0,
+      "text": "Mega Power!\nAmbil sebanyak mungkin!"
+    },
+    {
+      "index": 652,
+      "label": "msg_bousou_0384_05_f",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 653,
+      "label": "msg_bousou_0384_05_m",
+      "flags": 0,
+      "text": "Mantap! Terus serang!"
+    },
+    {
+      "index": 654,
+      "label": "msg_bousou_0384_06",
+      "flags": 0,
+      "text": "Ini kesempatanmu!\nJangan ditahan-tahan lagi!"
+    },
+    {
+      "index": 655,
+      "label": "msg_bousou_0384_07_f",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 656,
+      "label": "msg_bousou_0384_07_m",
+      "flags": 4,
+      "text": "Dia terhuyung! Sekarang saatnya\nkasih damage besar!"
+    },
+    {
+      "index": 657,
+      "label": "msg_bousou_0384_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 658,
+      "label": "msg_bousou_0384_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 659,
+      "label": "msg_bousou_0384_09_m",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmendesaknya ke sudut!"
+    },
+    {
+      "index": 660,
+      "label": "msg_bousou_0384_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 661,
+      "label": "msg_bousou_0384_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 662,
+      "label": "msg_bousou_0384_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 663,
+      "label": "msg_bousou_0384_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 664,
+      "label": "msg_bousou_0384_13",
+      "flags": 0,
+      "text": "Kekuatan yang luar biasa...\nBersiaplah hadapi serangan besar!"
+    },
+    {
+      "index": 665,
+      "label": "msg_bousou_0384_14_f",
+      "flags": 0,
+      "text": "Angin topan! Pakai hujan meteor\njuga lagi, biar makin seru gitu?!"
+    },
+    {
+      "index": 666,
+      "label": "msg_bousou_0384_14_m",
+      "flags": 0,
+      "text": "Angin topan! Pakai hujan meteor\njuga lagi, biar makin seru gitu?!"
+    },
+    {
+      "index": 667,
+      "label": "msg_bousou_0384_15",
+      "flags": 0,
+      "text": "Kirain kita bakal kesedot masuk,\neh malah terhempas jauh!"
+    },
+    {
+      "index": 668,
+      "label": "msg_bousou_0384_16_f",
+      "flags": 0,
+      "text": "Jangan mikir, lari aja! Kita harus\nhindari meteor-meteor itu!"
+    },
+    {
+      "index": 669,
+      "label": "msg_bousou_0384_16_m",
+      "flags": 0,
+      "text": "Jangan mikir, lari aja! Kita harus\nhindari meteor-meteor itu!"
+    },
+    {
+      "index": 670,
+      "label": "msg_bousou_0384_17",
+      "flags": 0,
+      "text": "Waktunya hampir habis! Aku tahu ini\nberat, tapi jangan menyerah!"
+    },
+    {
+      "index": 671,
+      "label": "msg_e83bdfa3d22b0c429fbe1a39c62fa5d9",
+      "flags": 0,
+      "text": "{VAR:BDFF:029F}"
+    },
+    {
+      "index": 672,
+      "label": "msg_bousou_0384_m_01_f",
+      "flags": 0,
+      "text": "Bagus, dia Rogue Mega Evolve!\nPertarungannya bakal makin susah!"
+    },
+    {
+      "index": 673,
+      "label": "msg_bousou_0384_m_01_m",
+      "flags": 0,
+      "text": "Bagus, dia Rogue Mega Evolve!\nPertarungannya bakal makin susah!"
+    },
+    {
+      "index": 674,
+      "label": "msg_bousou_0384_m_02",
+      "flags": 0,
+      "text": "Mega Rayquaza... Aku beneran bisa\nbertarung melawanmu..."
+    },
+    {
+      "index": 675,
+      "label": "msg_bousou_0384_m_03",
+      "flags": 0,
+      "text": "Kita harus balas melawannya dengan\nMega Evolution kita sendiri!"
+    },
+    {
+      "index": 676,
+      "label": "msg_bousou_0384_m_04_f",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 677,
+      "label": "msg_bousou_0384_m_04_m",
+      "flags": 0,
+      "text": "Ayo ambil Mega Power itu selagi\ndia linglung!"
+    },
+    {
+      "index": 678,
+      "label": "msg_bousou_0384_m_05",
+      "flags": 0,
+      "text": "Hantaman bagus! Teruskan begitu!"
+    },
+    {
+      "index": 679,
+      "label": "msg_bousou_0384_m_06",
+      "flags": 4,
+      "text": "Angin ributnya sudah mereda!\nCepat, serang habis-habisan!"
+    },
+    {
+      "index": 680,
+      "label": "msg_bousou_0384_m_07_f",
+      "flags": 4,
+      "text": "Dia pasti sudah melemah sekarang!\nSerang terus selagi lengah!"
+    },
+    {
+      "index": 681,
+      "label": "msg_bousou_0384_m_07_m",
+      "flags": 0,
+      "text": "Sip! Dia mulai melemah! Manfaatkan\nkesempatan ini untuk menyerangnya!"
+    },
+    {
+      "index": 682,
+      "label": "msg_bousou_0384_m_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 683,
+      "label": "msg_bousou_0384_m_09_f",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmenyudutkannya!"
+    },
+    {
+      "index": 684,
+      "label": "msg_bousou_0384_m_09_m",
+      "flags": 4,
+      "text": "Gunakan Mega Evolution untuk\nmendesaknya ke sudut!"
+    },
+    {
+      "index": 685,
+      "label": "msg_bousou_0384_m_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 686,
+      "label": "msg_bousou_0384_m_11_f",
+      "flags": 0,
+      "text": "Mantap! Sekarang hajar dia pakai\nPlus Move!"
+    },
+    {
+      "index": 687,
+      "label": "msg_bousou_0384_m_11_m",
+      "flags": 0,
+      "text": "Keren! Sekarang serang bertubi-tubi\npakai Plus Move!"
+    },
+    {
+      "index": 688,
+      "label": "msg_bousou_0384_m_12",
+      "flags": 0,
+      "text": "Saatnya kumpulkan lebih banyak\nMega Power lagi."
+    },
+    {
+      "index": 689,
+      "label": "msg_bousou_0384_m_13_f",
+      "flags": 0,
+      "text": "Eh, apa? Apa anginnya menghalangi\nserangan kita?"
+    },
+    {
+      "index": 690,
+      "label": "msg_bousou_0384_m_13_m",
+      "flags": 0,
+      "text": "Eh, apa? Apa anginnya menghalangi\nserangan kita?"
+    },
+    {
+      "index": 691,
+      "label": "msg_bousou_0384_m_14",
+      "flags": 4,
+      "text": "Aku yakin serangannya bakal keras...\nSiap-siap!"
+    },
+    {
+      "index": 692,
+      "label": "msg_bousou_0384_m_15",
+      "flags": 4,
+      "text": "Dia terbang tinggi banget! Awas...\nPusaran angin ini kuat sekali!"
+    },
+    {
+      "index": 693,
+      "label": "msg_bousou_0384_m_16_f",
+      "flags": 0,
+      "text": "K-kayaknya ini bakal sakit banget.\nHarus gimana dong?!"
+    },
+    {
+      "index": 694,
+      "label": "msg_bousou_0384_m_16_m",
+      "flags": 0,
+      "text": "K-kayaknya ini bakal sakit banget.\nHarus gimana dong?!"
+    },
+    {
+      "index": 695,
+      "label": "msg_bousou_0384_m_17_f",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 696,
+      "label": "msg_bousou_0384_m_17_m",
+      "flags": 0,
+      "text": "Waktu kita di sini tidak banyak.\nKita harus cepat menyelesaikannya!"
+    },
+    {
+      "index": 697,
+      "label": "msg_bousou_0384_m_18",
+      "flags": 4,
+      "text": "Apa arus angin di sekitar Rayquaza\nyang melindunginya?"
+    },
+    {
+      "index": 698,
+      "label": "msg_bousou_0384_m_19_f",
+      "flags": 0,
+      "text": "Angin itu menghilangkan kelemahan\nyang biasa dimiliki tipe Flying!"
+    },
+    {
+      "index": 699,
+      "label": "msg_bousou_0384_m_19_m",
+      "flags": 0,
+      "text": "Angin itu menghilangkan kelemahan\nyang biasa dimiliki tipe Flying!"
+    },
+    {
+      "index": 700,
+      "label": "msg_bousou_0384_m_24_f",
+      "flags": 0,
+      "text": "Serangan mantap! Sekarang jaga jarak\nbiar kamu nggak kena serangannya!"
+    },
+    {
+      "index": 701,
+      "label": "msg_bousou_0384_m_24_m",
+      "flags": 0,
+      "text": "Serangan mantap! Sekarang jaga jarak\nbiar kamu nggak kena serangannya!"
+    },
+    {
+      "index": 702,
+      "label": "msg_bousou_0384_m_20",
+      "flags": 0,
+      "text": "Kekuatannya nggak masuk akal...\nKalian berdua baik-baik aja di sana?"
+    },
+    {
+      "index": 703,
+      "label": "msg_bousou_0384_m_21_f",
+      "flags": 4,
+      "text": "Dia berulah lagi! Pakai jurus\nuntuk hentikan angin puyuh itu!"
+    },
+    {
+      "index": 704,
+      "label": "msg_bousou_0384_m_22_m",
+      "flags": 4,
+      "text": "Dia berulah lagi! Pakai jurus\nuntuk hentikan angin puyuh itu!"
+    },
+    {
+      "index": 705,
+      "label": "msg_bousou_0384_m_23_f",
+      "flags": 0,
+      "text": "Nggak mungkin! Angin puyuhnya\nsekarang jadi MAKIN banyak?!"
+    },
+    {
+      "index": 706,
+      "label": "msg_bousou_0384_m_23_m",
+      "flags": 0,
+      "text": "Nggak mungkin! Angin puyuhnya\nsekarang jadi MAKIN banyak?!"
+    },
+    {
+      "index": 707,
+      "label": "msg_bousou_0384_m_25",
+      "flags": 0,
+      "text": "Jangan sampai kena angin itu!\nLari! Lalu menghindar dengan {ICON:Sp_2}!"
+    },
+    {
+      "index": 708,
+      "label": "msg_b30b4edcc6b8375379d12caeef216a07",
+      "flags": 0,
+      "text": "{VAR:BDFF:02C4}"
+    },
+    {
+      "index": 709,
+      "label": "msg_bousou_0807_01",
+      "flags": 0,
+      "text": "Melawan Mega Zeraora?\nBuatku pun ini pengalaman pertama!"
+    },
+    {
+      "index": 710,
+      "label": "msg_bousou_0807_02",
+      "flags": 4,
+      "text": "Dia tipe Electric, dan gerakannya\nsecepat kilat!"
+    },
+    {
+      "index": 711,
+      "label": "msg_bousou_0807_03",
+      "flags": 4,
+      "text": "Aku penasaran bakal seseru apa\npertarungan ini nanti!"
+    },
+    {
+      "index": 712,
+      "label": "msg_bousou_0807_04",
+      "flags": 0,
+      "text": "Nah, gitu! Sekarang kumpulkan\nMega Power itu!"
+    },
+    {
+      "index": 713,
+      "label": "msg_bousou_0807_05",
+      "flags": 0,
+      "text": "Hantaman bagus! Teruskan begitu!"
+    },
+    {
+      "index": 714,
+      "label": "msg_bousou_0807_06",
+      "flags": 4,
+      "text": "Dia terkapar!\nHajar habis-habisan!"
+    },
+    {
+      "index": 715,
+      "label": "msg_bousou_0807_07",
+      "flags": 0,
+      "text": "Zeraora kelihatan linglung!\nSekarang kesempatan kita!"
+    },
+    {
+      "index": 716,
+      "label": "msg_bousou_0807_08",
+      "flags": 0,
+      "text": "Mega Power-mu sudah penuh!\nKamu bisa Mega Evolve Pokémon sekarang!"
+    },
+    {
+      "index": 717,
+      "label": "msg_bousou_0807_09",
+      "flags": 4,
+      "text": "Kalau Mega Power-mu sudah cukup,\nlangsung gunakan Mega Evolution!"
+    },
+    {
+      "index": 718,
+      "label": "msg_bousou_0807_10",
+      "flags": 0,
+      "text": "Mega Evolution yang indah itu bukti\nikatan yang telah kalian bangun!"
+    },
+    {
+      "index": 719,
+      "label": "msg_bousou_0807_11",
+      "flags": 0,
+      "text": "Bagus sekali! Sekarang hajar dia\ndengan beberapa Plus Moves!"
+    },
+    {
+      "index": 720,
+      "label": "msg_bousou_0807_12",
+      "flags": 0,
+      "text": "Kamu harus kumpulkan Mega Power\nuntuk bisa Mega Evolve lagi."
+    },
+    {
+      "index": 721,
+      "label": "msg_bousou_0807_13",
+      "flags": 0,
+      "text": "Zeraora kayaknya siap menaikkan\ntempo pertarungan!"
+    },
+    {
+      "index": 722,
+      "label": "msg_bousou_0807_14",
+      "flags": 0,
+      "text": "Awas—dia jelas-jelas lagi\nmerencanakan sesuatu!"
+    },
+    {
+      "index": 723,
+      "label": "msg_bousou_0807_15",
+      "flags": 0,
+      "text": "Itu serangan Plasma Fists-nya!\nMenghindar, atau kamu bakal gawat!"
+    },
+    {
+      "index": 724,
+      "label": "msg_bousou_0807_16",
+      "flags": 0,
+      "text": "Waduh, bukannya Plasma Fists cuma\nmeluncur lurus doang?!"
+    },
+    {
+      "index": 725,
+      "label": "msg_bousou_0807_17",
+      "flags": 0,
+      "text": "Waktu kita di sini nggak banyak.\nAyo gerak cepat!"
+    },
+    {
+      "index": 726,
+      "label": "msg_bousou_0807_19",
+      "flags": 0,
+      "text": "Hati-hati jangan sampai terjerat\ndalam Electroweb itu."
+    },
+    {
+      "index": 727,
+      "label": "msg_bousou_0807_20",
+      "flags": 0,
+      "text": "Cepat banget! Jangan sampai\nkehilangan jejaknya!"
+    },
+    {
+      "index": 728,
+      "label": "msg_bousou_0807_21",
+      "flags": 0,
+      "text": "Tetap tenang! Jangan terkecoh\nsama gerakan zig-zagnya!"
+    },
+    {
+      "index": 729,
+      "label": "msg_6269fc5c17f97056e7768fe3596bbc15",
+      "flags": 0,
+      "text": "{VAR:BDFF:02D9}"
+    }
+  ]
+}

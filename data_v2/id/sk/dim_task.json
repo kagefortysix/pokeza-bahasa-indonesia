@@ -1,0 +1,331 @@
+{
+  "category": "sk",
+  "stem": "dim_task",
+  "rel_dat_path": "ik_message/dat/English/sk/dim_task.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_2644fd753a9ea5c74b50b7384c2d8f85",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "dim_t_title_01_01",
+      "flags": 0,
+      "text": "Hancurkan Poké Ball melayang"
+    },
+    {
+      "index": 2,
+      "label": "dim_t_title_01_02",
+      "flags": 0,
+      "text": "Hancurkan batu besar"
+    },
+    {
+      "index": 3,
+      "label": "dim_t_title_01_03",
+      "flags": 0,
+      "text": "Hancurkan semak berduri"
+    },
+    {
+      "index": 4,
+      "label": "dim_t_title_01_04",
+      "flags": 0,
+      "text": "Hancurkan tumpukan lumpur"
+    },
+    {
+      "index": 5,
+      "label": "dim_t_title_01_05",
+      "flags": 0,
+      "text": "Ambil item berkilau"
+    },
+    {
+      "index": 6,
+      "label": "dim_t_title_01_06",
+      "flags": 0,
+      "text": "Tangkap Pokémon liar"
+    },
+    {
+      "index": 7,
+      "label": "dim_t_title_01_07",
+      "flags": 0,
+      "text": "Tangkap {VAR:0101:0002}"
+    },
+    {
+      "index": 8,
+      "label": "dim_t_title_01_21",
+      "flags": 0,
+      "text": "Tangkap {VAR:0101:0002}"
+    },
+    {
+      "index": 9,
+      "label": "dim_t_title_01_08",
+      "flags": 0,
+      "text": "Tangkap Pokémon tipe {VAR:0103:0003}"
+    },
+    {
+      "index": 10,
+      "label": "dim_t_title_01_09",
+      "flags": 0,
+      "text": "Tangkap tiga spesies Pokémon"
+    },
+    {
+      "index": 11,
+      "label": "dim_t_title_01_10",
+      "flags": 0,
+      "text": "Tangkap enam spesies Pokémon"
+    },
+    {
+      "index": 12,
+      "label": "dim_t_title_01_11",
+      "flags": 0,
+      "text": "Tangkap sembilan spesies Pokémon"
+    },
+    {
+      "index": 13,
+      "label": "dim_t_title_01_12",
+      "flags": 0,
+      "text": "Tangkap Pokémon Alpha"
+    },
+    {
+      "index": 14,
+      "label": "dim_t_title_01_13",
+      "flags": 0,
+      "text": "Tangkap Pokémon Shiny"
+    },
+    {
+      "index": 15,
+      "label": "dim_t_title_01_14",
+      "flags": 0,
+      "text": "Tangkap Pokémon Shiny Alpha"
+    },
+    {
+      "index": 16,
+      "label": "dim_t_title_01_15",
+      "flags": 0,
+      "text": "Tangkap Pokémon tanpa ketahuan"
+    },
+    {
+      "index": 17,
+      "label": "dim_t_title_01_16",
+      "flags": 4,
+      "text": "Gunakan peluang tangkap"
+    },
+    {
+      "index": 18,
+      "label": "dim_t_title_01_17",
+      "flags": 0,
+      "text": "Daratkan serangan super efektif"
+    },
+    {
+      "index": 19,
+      "label": "dim_t_title_01_22",
+      "flags": 0,
+      "text": "Daratkan jurus tipe {VAR:0103:0003}"
+    },
+    {
+      "index": 20,
+      "label": "dim_t_title_01_18",
+      "flags": 0,
+      "text": "Kalahkan Trainer"
+    },
+    {
+      "index": 21,
+      "label": "dim_t_title_01_19",
+      "flags": 0,
+      "text": "Kalahkan lawan yang lengah dalam satu serangan"
+    },
+    {
+      "index": 22,
+      "label": "dim_t_title_01_20",
+      "flags": 0,
+      "text": "Kalahkan {VAR:0101:0002}"
+    },
+    {
+      "index": 23,
+      "label": "dim_t_title_02_01",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Absol"
+    },
+    {
+      "index": 24,
+      "label": "dim_t_title_02_02",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Slowbro"
+    },
+    {
+      "index": 25,
+      "label": "dim_t_title_02_03",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Camerupt"
+    },
+    {
+      "index": 26,
+      "label": "dim_t_title_02_04",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Victreebel"
+    },
+    {
+      "index": 27,
+      "label": "dim_t_title_02_05",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Beedrill"
+    },
+    {
+      "index": 28,
+      "label": "dim_t_title_02_06",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Hawlucha"
+    },
+    {
+      "index": 29,
+      "label": "dim_t_title_02_07",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Banette"
+    },
+    {
+      "index": 30,
+      "label": "dim_t_title_02_08",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Ampharos"
+    },
+    {
+      "index": 31,
+      "label": "dim_t_title_02_09",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Barbaracle"
+    },
+    {
+      "index": 32,
+      "label": "dim_t_title_02_10",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Mawile"
+    },
+    {
+      "index": 33,
+      "label": "dim_t_title_02_11",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Froslass"
+    },
+    {
+      "index": 34,
+      "label": "dim_t_title_02_12",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Altaria"
+    },
+    {
+      "index": 35,
+      "label": "dim_t_title_02_13",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Venusaur"
+    },
+    {
+      "index": 36,
+      "label": "dim_t_title_02_14",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Dragonite"
+    },
+    {
+      "index": 37,
+      "label": "dim_t_title_02_15",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Tyranitar"
+    },
+    {
+      "index": 38,
+      "label": "dim_t_title_02_16",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Starmie"
+    },
+    {
+      "index": 39,
+      "label": "dim_t_title_02_17",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Absol Z"
+    },
+    {
+      "index": 40,
+      "label": "dim_t_title_02_18",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Staraptor"
+    },
+    {
+      "index": 41,
+      "label": "dim_t_title_02_19",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Tatsugiri"
+    },
+    {
+      "index": 42,
+      "label": "dim_t_title_02_20",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Meowstic"
+    },
+    {
+      "index": 43,
+      "label": "dim_t_title_02_21",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Heatran"
+    },
+    {
+      "index": 44,
+      "label": "dim_t_title_02_22",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Darkrai"
+    },
+    {
+      "index": 45,
+      "label": "dim_t_title_02_23",
+      "flags": 0,
+      "text": "Kalahkan Primal Kyogre"
+    },
+    {
+      "index": 46,
+      "label": "dim_t_title_02_24",
+      "flags": 0,
+      "text": "Kalahkan Primal Groudon"
+    },
+    {
+      "index": 47,
+      "label": "dim_t_title_02_25",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Rayquaza"
+    },
+    {
+      "index": 48,
+      "label": "dim_t_title_02_26",
+      "flags": 0,
+      "text": "Kalahkan Rogue Mega Zeraora"
+    },
+    {
+      "index": 49,
+      "label": "dim_t_title_03_01",
+      "flags": 4,
+      "text": "Terima misi"
+    },
+    {
+      "index": 50,
+      "label": "dim_t_title_03_02",
+      "flags": 0,
+      "text": "Selesaikan misimu"
+    },
+    {
+      "index": 51,
+      "label": "dim_t_title_03_03",
+      "flags": 0,
+      "text": "Bicara dengan gadis kecil itu"
+    },
+    {
+      "index": 52,
+      "label": "dim_t_title_03_04",
+      "flags": 0,
+      "text": "Tahan Hoopa Unbound"
+    },
+    {
+      "index": 53,
+      "label": "dim_t_title_03_05",
+      "flags": 0,
+      "text": "Tenangkan Pokémon misterius itu!"
+    }
+  ]
+}

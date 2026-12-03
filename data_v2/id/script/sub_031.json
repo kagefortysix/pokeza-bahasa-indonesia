@@ -1,0 +1,151 @@
+{
+  "category": "script",
+  "stem": "sub_031",
+  "rel_dat_path": "ik_message/dat/English/script/sub_031.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_4698f95676a95f5bec46465b582efca2",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_031_001_talk_01",
+      "flags": 0,
+      "text": "Kamu tahu, impianku adalah membuka salon\nFurfrou bersama Scyther suatu hari nanti.{VAR:0114:0142}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_031_001_talk_02",
+      "flags": 0,
+      "text": "Kamu kenal Furfrou? Pokémon berbulu lebat\nyang bulunya bisa dipangkas jadi berbagai{VAR:BE00}\ngaya seru!{VAR:0114:0142}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_031_001_talk_03",
+      "flags": 4,
+      "text": "Pasti keren kalau Scyther milikku bisa\nbelajar teknik memangkas bulu Furfrou.{VAR:0114:0142}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_031_001_talk_04",
+      "flags": 0,
+      "text": "Untuk itu, Scyther harus menguasai Move\nbernama Slash terlebih dahulu.{VAR:0114:0142}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_031_001_talk_05",
+      "flags": 0,
+      "text": "Scyyy!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_031_001_talk_07",
+      "flags": 4,
+      "text": "Kurasa cara belajar paling ampuh adalah\nmeniru yang sudah menguasainya!{VAR:0114:0142}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_031_001_talk_08",
+      "flags": 0,
+      "text": "Mungkin kamu mau minta Pokémon-mu\nmemperlihatkan caranya ke kami?{VAR:0114:0142}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_031_001_talk_09",
+      "flags": 4,
+      "text": "Kamu tinggal gunakan {VAR:FF00:0006}Slash{VAR:FF00:0000} ke boneka\nSubstitute di sebelah sana!{VAR:0114:0142}"
+    },
+    {
+      "index": 9,
+      "label": "msg_b0807e1032c4a8b8b9ebada9f9599214",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_031_002_talk_01",
+      "flags": 0,
+      "text": "Suruh Pokémon-mu gunakan {VAR:FF00:0006}Slash{VAR:FF00:0000} ke boneka\nSubstitute di sebelah sana!{VAR:0114:0142}"
+    },
+    {
+      "index": 11,
+      "label": "msg_81b0206a8d1feab1e8d1480c62fdb318",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_031_010_talk_01",
+      "flags": 4,
+      "text": "Um. Yang perlu ditunjukkan itu {VAR:FF00:0006}Slash{VAR:FF00:0000}, ingat?{VAR:0114:0142}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_031_010_talk_02",
+      "flags": 0,
+      "text": "Wah! Tebasan Slash yang mantap sekali!{VAR:0114:0142}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_031_010_talk_04",
+      "flags": 4,
+      "text": "Oke! Karena sudah lihat caranya, ayo kita\ncoba juga, Scyther!{VAR:0114:0142}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_031_010_talk_05",
+      "flags": 0,
+      "text": "Scythaaa!!!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_031_010_talk_06",
+      "flags": 4,
+      "text": "Wah, sempurna! Aku tahu kamu pasti bisa!{VAR:0114:0142}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_031_010_sys_01",
+      "flags": 0,
+      "text": "Scyther menguasai Move Slash!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_031_010_talk_07",
+      "flags": 0,
+      "text": "Sekarang kami pasti bisa memangkas Furfrou.{VAR:0114:0142}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_031_010_talk_08",
+      "flags": 0,
+      "text": "Scytha!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_031_010_talk_09",
+      "flags": 0,
+      "text": "Kami tidak akan sampai sejauh ini tanpa\ncontoh darimu. Terima kasih ya!{VAR:0114:0142}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_031_010_talk_10",
+      "flags": 0,
+      "text": "Kalau begitu, salon kami resmi dibuka\nsekarang!{VAR:0114:0142}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_031_010_talk_11",
+      "flags": 0,
+      "text": "Mampir saja kalau mau memberi gaya pangkasan\nbaru untuk Furfrou-mu.{VAR:0114:0142}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_031_010_sys_02",
+      "flags": 0,
+      "text": "Sekarang kamu bisa memangkas Furfrou-mu di\nsalon Furfrou!"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "category": "sk",
+  "stem": "sub_itemtrade",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_itemtrade.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sys_itemtrade_talk_01",
+      "flags": 0,
+      "text": "Hei! Mau tukar barang? Kasih aku item apa\nsaja, nanti kukasih sesuatu sebagai ganti!"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sys_itemtrade_select_01",
+      "flags": 0,
+      "text": "Boleh, kedengarannya seru!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sys_itemtrade_select_02",
+      "flags": 0,
+      "text": "Maaf, lain kali saja"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sys_itemtrade_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Mantap—{VAR:010A:0002}! Nih,\nkamu bisa ambil {VAR:010A:0003}."
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sys_itemtrade_talk_03",
+      "flags": 4,
+      "text": "Kapan pun kamu punya item tak terpakai,\nbawa ke sini biar kutukar!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sys_itemtrade_talk_04",
+      "flags": 0,
+      "text": "Wah! Canari Bread?!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sys_itemtrade_talk_05",
+      "flags": 4,
+      "text": "Seriusan nih? Canari Bread ini buatku...?\nEh, nggak boleh tarik lagi! Punyaku ya!{VAR:BE01}\nAku ini Canatic sejati! Dari dulu aku\npengen banget punya roti ini!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sys_itemtrade_talk_06",
+      "flags": 0,
+      "text": "Kamu punya roti ini berarti kamu juga\nCanatic ya? Makasih banyak!{VAR:BE01}\nAku harus kasih balasan yang nyetrum abis."
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sys_itemtrade_talk_07",
+      "flags": 0,
+      "text": "Betul—Popping Candy!{VAR:BE01}\nEnak banget lho. Rasanya nyetrum di mulut—\nkayak jurus tipe Electric versi permen!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sys_itemtrade_talk_08",
+      "flags": 4,
+      "text": "Kayaknya aku nggak bisa terima itu. Tukar\npakai yang lain dong!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sys_itemtrade_talk_09",
+      "flags": 0,
+      "text": "Canari Bread LAGI? YESSS!!!{VAR:BE01}\nMemang nggak sekeren tadi, tapi ini kamu\nbisa ambil {VAR:010A:0003}!"
+    }
+  ]
+}

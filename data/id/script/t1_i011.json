@@ -1,0 +1,199 @@
+{
+  "category": "script",
+  "stem": "t1_i011",
+  "rel_dat_path": "ik_message/dat/English/script/t1_i011.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t1_i011_speech_01",
+      "flags": 0,
+      "text": "Tukarkan Colorful Screw-mu\ndengan Canari Plush di sini! {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_t1_i011_talk_01",
+      "flags": 0,
+      "text": "Hei, kalau kamu punya Colorful Screw, bisa\nkutukar sama Canari Plush, nih."
+    },
+    {
+      "index": 2,
+      "label": "msg_t1_i011_select_01",
+      "flags": 0,
+      "text": "Ayo tukar!"
+    },
+    {
+      "index": 3,
+      "label": "msg_t1_i011_select_02",
+      "flags": 0,
+      "text": "Enggak, makasih"
+    },
+    {
+      "index": 4,
+      "label": "msg_t1_i011_talk_02",
+      "flags": 4,
+      "text": "Red Canari Plush, ya? Katanya itu bisa\nbikin kamu dapat lebih banyak Exp. Point."
+    },
+    {
+      "index": 5,
+      "label": "msg_t1_i011_talk_03",
+      "flags": 4,
+      "text": "Gold Canari Plush, ya? Katanya itu bisa\nbikin kamu dapat lebih banyak uang."
+    },
+    {
+      "index": 6,
+      "label": "msg_t1_i011_talk_04",
+      "flags": 4,
+      "text": "Pink Canari Plush, ya? Katanya itu bisa\nbikin kamu dapat lebih banyak Mega Shard."
+    },
+    {
+      "index": 7,
+      "label": "msg_t1_i011_talk_05",
+      "flags": 4,
+      "text": "Green Canari Plush, ya? Katanya itu bisa\nbantu kamu menahan lebih banyak serangan Pokémon."
+    },
+    {
+      "index": 8,
+      "label": "msg_t1_i011_talk_06",
+      "flags": 4,
+      "text": "Blue Canari Plush, ya? Katanya itu bisa\nbikin kamu lebih gampang menangkap Pokémon."
+    },
+    {
+      "index": 9,
+      "label": "msg_t1_i011_talk_07",
+      "flags": 0,
+      "text": "Lho, terus buat apa kamu ngajak ngobrol aku?"
+    },
+    {
+      "index": 10,
+      "label": "msg_t1_i011_talk_08",
+      "flags": 4,
+      "text": "Nah—berarti sekarang kamu sudah punya semua\nCanari Plush yang kubuka buat ditukar!{VAR:BE01}\nKalau gitu, ada info seru buat penggemar\nplush berat kayak kamu, nih.{VAR:BE01}\nKalau kamu bawa semua sisa Colorful Screw di\nluar sana, kuberi hadiah Canari Plush raksasa!"
+    },
+    {
+      "index": 11,
+      "label": "msg_t1_i011_talk_09",
+      "flags": 0,
+      "text": "Mau tahu masih sisa berapa Colorful Screw?\nHmm... Kayaknya masih ada {VAR:0201:0004} lagi di luar sana!{VAR:BE01}\nBawakan semuanya ke sini, nanti bisa kamu\ntukar dengan Canari Plush raksasa!"
+    },
+    {
+      "index": 12,
+      "label": "msg_t1_i011_talk_10",
+      "flags": 0,
+      "text": "Astaga, Jolteon! Kamu beneran nemuin dan\nbawain semua Colorful Screw yang tersisa!{VAR:BE01}\nJelas ini pantas dapat Canari Plush raksasa.\nLangsung kukirim ke kamarmu, ya!"
+    },
+    {
+      "index": 13,
+      "label": "msg_t1_i011_talk_13",
+      "flags": 0,
+      "text": "Canari Plush raksasa telah dikirim ke kamarmu\ndi Hotel Z!"
+    },
+    {
+      "index": 14,
+      "label": "msg_t1_i011_talk_11",
+      "flags": 0,
+      "text": "Kamu kan sudah punya semua Canari Plush, jadi\nkayaknya tak ada lagi yang bisa kubantu..."
+    },
+    {
+      "index": 15,
+      "label": "msg_t1_i011_talk_12",
+      "flags": 0,
+      "text": "Temui aku lagi kalau Colorful Screw-mu\nsudah kebanyakan sampai bingung mau diapain!"
+    },
+    {
+      "index": 16,
+      "label": "t1_i011_bg_01",
+      "flags": 4,
+      "text": "Koleksi pernak-pernik Canari yang jumlahnya\nbikin melongo."
+    },
+    {
+      "index": 17,
+      "label": "t1_i011_bg_02",
+      "flags": 0,
+      "text": "Itu boneka plush Pokémon Eelektross."
+    },
+    {
+      "index": 18,
+      "label": "msg_t1_i011_talk_20",
+      "flags": 0,
+      "text": "Pertarungan Pokémon dan video game sama-sama\nseru, ya kan? Anak-anak pun bisa merasakan{VAR:BE00}\nkemenangan manis saat mengalahkan orang dewasa."
+    },
+    {
+      "index": 19,
+      "label": "msg_t1_i011_talk_21",
+      "flags": 4,
+      "text": "Memberi rincian biaya secara tertulis itu\npenting. Janji lisan aja nggak cukup!"
+    },
+    {
+      "index": 20,
+      "label": "msg_t1_i011_talk_22",
+      "flags": 0,
+      "text": "Mengubah sekrup biasa jadi Colorful Screw itu\nbutuh ketelitian lebih dari yang kamu kira!"
+    },
+    {
+      "index": 21,
+      "label": "msg_t1_i011_talk_37",
+      "flags": 0,
+      "text": "Tujuan utama lintasan perancah kami itu biar\nwarga Lumiose bisa sedikit bersenang-senang!{VAR:0114:0010}"
+    },
+    {
+      "index": 22,
+      "label": "msg_t1_i011_talk_30",
+      "flags": 0,
+      "text": "Wah, lihat siapa yang datang! Si Jagoan Kuis\nCanari! Bentar lagi kamu bisa bikin kuis sendiri!{VAR:0114:0010}"
+    },
+    {
+      "index": 23,
+      "label": "msg_t1_i011_talk_38",
+      "flags": 4,
+      "text": "Awalnya kupakai hologram Canari itu buat\nmelindunginya dari fans aneh, eh tahu-tahu...{VAR:BE00}\naku malah ketagihan meranin dia!{VAR:0114:0010}"
+    },
+    {
+      "index": 24,
+      "label": "msg_t1_i011_talk_31",
+      "flags": 0,
+      "text": "Colorful Screw itu cara kami bersenang-senang—\nsekaligus berbagi keceriaan ke orang lain!{VAR:BE01}\nBeri orang kesempatan bikin kenangan indah,\nnanti mereka makin cinta sama kota ini.{VAR:0114:0010}"
+    },
+    {
+      "index": 25,
+      "label": "msg_t1_i011_talk_39",
+      "flags": 0,
+      "text": "Sepertinya bakal ada proyek besar, nih!{VAR:0114:0010}"
+    },
+    {
+      "index": 26,
+      "label": "msg_t1_i011_talk_40",
+      "flags": 4,
+      "text": "Aku mau seluruh dunia jadi fans lintasan\nperancahku—eh, maksudku, fans berat Canari!{VAR:0114:0010}"
+    },
+    {
+      "index": 27,
+      "label": "msg_t1_i011_talk_33",
+      "flags": 0,
+      "text": "Ada fans yang heboh banget sama hologramku\nbuatan Pops. Jujur, perasaanku campur aduk...{VAR:0114:000F}"
+    },
+    {
+      "index": 28,
+      "label": "msg_t1_i011_talk_34",
+      "flags": 4,
+      "text": "Aku kasihan sama G-Volt. Dia tuh tipe yang\nselalu mikul beban sendirian, ngerti kan?{VAR:0114:000F}"
+    },
+    {
+      "index": 29,
+      "label": "msg_t1_i011_talk_32",
+      "flags": 0,
+      "text": "Hei. Kamu. Info aja nih: kebanyakan streamer\nnggak suka kalau monitornya diintip-intip.{VAR:0114:000F}"
+    },
+    {
+      "index": 30,
+      "label": "msg_t1_i011_talk_35",
+      "flags": 0,
+      "text": "Warga Lumiose nggak bakal senang kalau kamu\nterus santai aja soal urusan Prism Tower itu.{VAR:0114:000F}"
+    },
+    {
+      "index": 31,
+      "label": "msg_t1_i011_talk_36",
+      "flags": 0,
+      "text": "DYN4MO itu caraku bikin Lumiose makin seru.{VAR:0114:000F}"
+    }
+  ]
+}

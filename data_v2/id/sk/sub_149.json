@@ -1,0 +1,133 @@
+{
+  "category": "sk",
+  "stem": "sub_149",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_149.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_149_01_talk_01",
+      "flags": 0,
+      "text": "Maaf ya, kesannya mungkin kurang sopan,\ntapi maklumi aku yang bicara tanpa menoleh.{VAR:0114:01BA}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_149_01_talk_02",
+      "flags": 4,
+      "text": "Punggungku encok parah. Kayaknya sarafku\nada yang kejepit atau semacamnya...{VAR:0114:01BA}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_149_01_talk_03",
+      "flags": 4,
+      "text": "Sakit banget buat gerak. Teriak aja sakit,\njadi aku nggak bisa minta tolong...{VAR:0114:01BA}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_149_01_talk_04",
+      "flags": 0,
+      "text": "Terakhir kali begini, punggungku sembuh\nberkat suatu jurus Pokémon.{VAR:0114:01BA}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_149_01_talk_05",
+      "flags": 4,
+      "text": "Kalau nggak salah namanya... {VAR:FF00:0006}Octolock{VAR:FF00:0000}?{VAR:0114:01BA}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_149_01_talk_06",
+      "flags": 4,
+      "text": "Nggak enak sih mintanya, tapi bisakah\nkamu menghantamku pakai Octolock?{VAR:BE01}\nItu jurus yang bisa dikuasai {VAR:FF00:0006}Grapploct{VAR:FF00:0000}.{VAR:0114:01BA}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_149_01_talk_07",
+      "flags": 0,
+      "text": "Kamu... satu-satunya harapanku...{VAR:0114:01BA}"
+    },
+    {
+      "index": 7,
+      "label": "msg_e25a2dfb77274d1212390c271d90fad1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_149_10_talk_01",
+      "flags": 0,
+      "text": "Tolong... pakai jurus {VAR:FF00:0006}Octolock{VAR:FF00:0000}\ndari {VAR:FF00:0006}Grapploct{VAR:FF00:0000} ke aku...{VAR:0114:01BA}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_149_10_talk_02",
+      "flags": 4,
+      "text": "AAAHHHHHH!!!{VAR:0114:01BA}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_149_10_talk_11",
+      "flags": 0,
+      "text": "SAKITNYA! SAKITNYA!{VAR:0114:01BA}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_149_10_talk_12",
+      "flags": 0,
+      "text": "Tunggu... rasanya ada yang jadi kendur...{VAR:0114:01BA}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_149_10_talk_13",
+      "flags": 0,
+      "text": "Mungkin Octolock memijat semua titik\ndi sekitar sumber sakitnya...{VAR:0114:01BA}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_149_10_talk_03",
+      "flags": 0,
+      "text": "Punggungku yang encok makin berkurang\nsakitnya berkat Octolock tadi.{VAR:0114:01BA}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_149_10_talk_04",
+      "flags": 0,
+      "text": "Wah, benar-benar penyelamat! Kamu juga\nbaik banget mau menolong orang asing!{VAR:0114:01BA}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_149_10_talk_05",
+      "flags": 4,
+      "text": "Tapi memang sih, Octolock itu kuat banget.\nMalah lebih sakit dari sakit punggungnya.{VAR:0114:01BA}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_149_10_talk_06",
+      "flags": 0,
+      "text": "Tapi aku tetap bersyukur! Makasih, Grapploct!\nOctolock milikmu memang bertenaga banget...{VAR:0114:01BA}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_149_10_talk_07",
+      "flags": 0,
+      "text": "Tapi aku tetap bersyukur! Makasih, Grapp—\nEh, bukan. Maksudku: Makasih, Malamar!{VAR:BE01}\nOctolock milikmu memang bertenaga banget...{VAR:0114:01BA}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_149_10_talk_08",
+      "flags": 0,
+      "text": "Masalahnya sama encok tuh, kita nggak\npernah benar-benar siap menghadapinya.{VAR:0114:01BA}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_149_10_talk_09",
+      "flags": 4,
+      "text": "Tiba-tiba aja kambuh, terus langsung\nnggak bisa gerak.{VAR:0114:01BA}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_149_10_talk_10",
+      "flags": 0,
+      "text": "Nikmatilah hidupmu sebaik mungkin selagi\nmasih punya waktu dan badan yang lincah!{VAR:0114:01BA}"
+    }
+  ]
+}

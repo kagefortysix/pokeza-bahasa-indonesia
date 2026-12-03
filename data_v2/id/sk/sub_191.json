@@ -1,0 +1,217 @@
+{
+  "category": "sk",
+  "stem": "sub_191",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_191.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_191_001_talk_01",
+      "flags": 0,
+      "text": "Apa lagi yang lebih menakjubkan dan ajaib\ndaripada jurus multi-serangan?!{VAR:0114:01E6}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_191_001_talk_02",
+      "flags": 0,
+      "text": "Lincah!{VAR:0114:01E6}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_191_001_talk_09",
+      "flags": 0,
+      "text": "Bergaya!{VAR:0114:01E6}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_191_001_talk_10",
+      "flags": 0,
+      "text": "Mengalir begitu elegan!{VAR:0114:01E6}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_191_001_talk_11",
+      "flags": 0,
+      "text": "Belum lagi kamu bisa mendaratkan banyak\nserangan berturut-turut.{VAR:0114:01E6}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_191_001_talk_03",
+      "flags": 4,
+      "text": "Kalau semuanya kena, bayangkan betapa\nsakitnya yang diterima lawanmu!{VAR:0114:01E6}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_191_001_talk_04",
+      "flags": 4,
+      "text": "Dan kalau lawan pakai Protect, serangan\nberuntun bisa membantumu menembusnya!{VAR:0114:01E6}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_191_001_talk_05",
+      "flags": 0,
+      "text": "Plus, bayangkan dahsyatnya jurus beruntun\nkalau pakai item peningkat peluang kritis...{VAR:0114:01E6}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_191_001_talk_06",
+      "flags": 4,
+      "text": "Dan ini baru permulaan!{VAR:0114:01E6}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_191_001_select_01",
+      "flags": 4,
+      "text": "Anu, boleh menyela sebentar?"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_191_001_select_02",
+      "flags": 0,
+      "text": "Masih lanjut aja?!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_191_001_talk_07",
+      "flags": 4,
+      "text": "Oh, maaf! Aku malah melancarkan jurus\nmulti-kalimat.{VAR:BE01}\nTidak sopan sekali! Harusnya kutunjukkan\nkeajaiban jurus beruntun... di pertarungan!{VAR:0114:01E6}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_191_001_talk_08",
+      "flags": 0,
+      "text": "Beri tahu aku ya kalau kamu sudah siap\nterpukau berkali-kali lipat.{VAR:0114:01E6}"
+    },
+    {
+      "index": 13,
+      "label": "msg_fef8f53107dd691e08d0415cbb0c2174",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_191_010_talk_01",
+      "flags": 0,
+      "text": "Siap menguji apa kamu bisa menahan\ngempuran multi-seranganku?{VAR:0114:01E6}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_191_010_select_01",
+      "flags": 4,
+      "text": "Aku siap!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_191_010_select_02",
+      "flags": 4,
+      "text": "Aku belum siap"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_191_010_talk_02",
+      "flags": 0,
+      "text": "Sangat bisa dimaklumi. Silakan ambil waktu\nuntuk bersiap matang-matang.{VAR:0114:01E6}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_191_010_talk_03",
+      "flags": 0,
+      "text": "Bersiaplah untuk serangan yang tak henti—!{VAR:0114:01E6}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_191_010_talk_04",
+      "flags": 4,
+      "text": "Menggelegar—!{VAR:0114:01E6}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_191_010_talk_05",
+      "flags": 0,
+      "text": "Sajian menakjubkan multi-serangan!{VAR:0114:01E6}"
+    },
+    {
+      "index": 21,
+      "label": "msg_8447de9c5d1923c263f6456946f40d8f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_191_020_talk_01",
+      "flags": 0,
+      "text": "Menakjubkan.{VAR:0114:01E6}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_191_020_talk_02",
+      "flags": 0,
+      "text": "Pertarunganmu hebat sekali. Banyak yang\nperlu kurenungkan.{VAR:0114:01E6}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_191_020_talk_03",
+      "flags": 0,
+      "text": "Misalnya, nggak semua pukulan dalam jurus\nmulti-serangan selalu mengenai sasaran...{VAR:0114:01E6}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_191_020_talk_04",
+      "flags": 0,
+      "text": "belum lagi saat Pokémon-mu melancarkan\njurus, dia jadi terbuka lebar diserang...{VAR:0114:01E6}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_191_020_talk_05",
+      "flags": 0,
+      "text": "Timing, posisi—banyak yang harus dipikir!\nAku harus lebih sering tarung. Mungkin—{VAR:0114:01E6}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_191_020_talk_06",
+      "flags": 4,
+      "text": "Anu... Permisi?"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_191_020_talk_07",
+      "flags": 0,
+      "text": "Masih lanjut aja?!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_191_020_talk_08",
+      "flags": 4,
+      "text": "Oh, maaf! Aku melancarkan jurus multi-\nkalimat lagi.{VAR:BE01}\nTolong terima TM ini sebagai permintaan maaf.{VAR:0114:01E6}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_191_020_talk_09",
+      "flags": 0,
+      "text": "{VAR:FF00:0006}Triple Axel{VAR:FF00:0000} itu jurus tipe Ice dengan\ntiga pukulan lompat yang anggun.{VAR:0114:01E6}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_191_020_talk_10",
+      "flags": 0,
+      "text": "Tapi bukan cuma itu—tiap lompatan makin\ntinggi dan jangkauannya makin luas!{VAR:0114:01E6}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_191_020_talk_11",
+      "flags": 4,
+      "text": "Ah, serunya mendaratkan tiap serangan...\nAsyiknya menyusun strategi serangan beruntun...{VAR:BE01}\nSemoga kamu ikut merasakan serunya jurus\nserangan beruntun bersamaku!{VAR:0114:01E6}"
+    },
+    {
+      "index": 33,
+      "label": "msg_85fcf33e405dcfda0584a6e02ecd2a1a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_191_255_talk_01",
+      "flags": 4,
+      "text": "Ah, serunya mendaratkan tiap serangan...\nAsyiknya menyusun strategi serangan beruntun...{VAR:BE01}\nSemoga kamu ikut merasakan serunya jurus\nserangan beruntun bersamaku!{VAR:0114:01E6}"
+    }
+  ]
+}

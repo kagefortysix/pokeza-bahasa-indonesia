@@ -1,0 +1,277 @@
+{
+  "category": "script",
+  "stem": "sub_101",
+  "rel_dat_path": "ik_message/dat/English/script/sub_101.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_db16721fb6ff47a140e34413d958e130",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_101_001_talk_01",
+      "flags": 0,
+      "text": "Kamu tahu Skarmory, si Pokémon Burung\nZirah?{VAR:0114:017D}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_101_001_talk_02",
+      "flags": 4,
+      "text": "Bulu tipis tajam yang rontok darinya dulu\ndipakai bikin pedang. Kini untuk pisau.{VAR:0114:017D}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_101_001_talk_03",
+      "flags": 4,
+      "text": "Aku ingin sekali dapat salah satu bulunya\nbuat kuhadiahkan ke seorang koki top{VAR:BE00}\nyang sangat berarti di hatiku.{VAR:0114:017D}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_101_001_talk_06",
+      "flags": 4,
+      "text": "Trainer Z-A Royale sepertimu kayaknya orang\nyang paling pas buat mencarikannya untukku!{VAR:0114:017D}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_101_001_talk_09",
+      "flags": 0,
+      "text": "Masalahnya, Skarmory di Lumiose ada di Wild\nZone 17. Dan zona itu penuh sekali dengan{VAR:BE00}\nPokémon yang ganas.{VAR:0114:017D}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_101_001_talk_07",
+      "flags": 0,
+      "text": "Makanya aku serahkan pencariannya ke\nTrainer berbakat sepertimu... Makasih ya!{VAR:0114:017D}"
+    },
+    {
+      "index": 7,
+      "label": "msg_b225ada4ff288f016b64040caa0369e7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_101_002_talk_01",
+      "flags": 0,
+      "text": "Tolong carikan aku bulu Skarmory! Saranku\ncoba cari di Wild Zone 17.{VAR:0114:017D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_e83b36fa2d2d19e8beec3726015932a1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_101_010_sys_01",
+      "flags": 4,
+      "text": "Oh! Ini bulu Skarmory!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_101_010_sys_02",
+      "flags": 4,
+      "text": "Ini cakar Skarmory... Sayang sekali!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_101_010_sys_03",
+      "flags": 4,
+      "text": "Ini tumpukan bara Lampent... Sayang sekali!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_101_010_sys_04",
+      "flags": 4,
+      "text": "Ini serpihan logam kunci Klefki...\nSayang sekali!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_101_010_sys_05",
+      "flags": 4,
+      "text": "Ini segumpal bulu Diggersby... Sayang sekali!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_101_010_sys_06",
+      "flags": 4,
+      "text": "Ini potongan duri Chespin... Sayang sekali!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_101_010_sys_07",
+      "flags": 4,
+      "text": "Ini rambut surai Pyroar betina...\nSayang sekali!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_101_010_sys_08",
+      "flags": 4,
+      "text": "Ini rambut surai Pyroar jantan...\nSayang sekali!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_101_010_sys_09",
+      "flags": 4,
+      "text": "Ini kerikil mengilap... Sayang sekali!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_101_010_sys_10",
+      "flags": 4,
+      "text": "Ini manik-manik berkilau... Sayang sekali!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_101_010_sys_11",
+      "flags": 4,
+      "text": "Ini kepingan payet berkilap... Sayang sekali!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_101_010_talk_02",
+      "flags": 4,
+      "text": "Perasaanku bilang kamu mungkin sudah\ndapat bulunya, jadi aku lari lewati Pyroar!{VAR:BE01}\nItu bulunya, kan? Wah, kelihatannya bakal\njadi pisau dapur yang luar biasa!{VAR:0114:017D}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_101_010_talk_03",
+      "flags": 0,
+      "text": "SKARAAA!!!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_101_010_talk_04",
+      "flags": 0,
+      "text": "Ke-kenapa sekarang?!{VAR:0114:017D}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_101_010_talk_05",
+      "flags": 0,
+      "text": "Tolong! Kamu harus usir Skarmory ini!{VAR:0114:017D}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_101_010_talk_06",
+      "flags": 0,
+      "text": "SKARAAA!!!"
+    },
+    {
+      "index": 26,
+      "label": "msg_0f59942644e57bcf587a2eeff9a5f845",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_101_020_talk_01",
+      "flags": 0,
+      "text": "Fiuh... Kenapa pula Skarmory ini menyerang\nkita seperti itu?{VAR:0114:017D}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_101_020_talk_02",
+      "flags": 0,
+      "text": "SKARAAA!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_101_020_talk_05",
+      "flags": 4,
+      "text": "Kamu marah karena... bulu ini penting\nbuatmu? Nah, buatku juga penting, tahu!{VAR:0114:017D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_101_020_talk_06",
+      "flags": 0,
+      "text": "Ada koki yang ingin kuberi bulu ini biar\nbisa diubah jadi pisau dapur yang hebat...{VAR:0114:017D}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_101_020_talk_07",
+      "flags": 0,
+      "text": "Masakannya bikin warga Lumiose dan para\nPokémon merasa bahagia sungguhan!{VAR:BE01}\nDia koki yang sangat spesial, jadi... kumohon!\nBoleh aku minta bulu ini?{VAR:0114:017D}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_101_020_talk_08",
+      "flags": 0,
+      "text": "Skar!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_101_020_talk_09",
+      "flags": 0,
+      "text": "Kamu... kamu rela bulu ini untukku?!{VAR:0114:017D}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_101_020_talk_10",
+      "flags": 0,
+      "text": "Skar!"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_101_020_talk_11",
+      "flags": 0,
+      "text": "Makasih banyak bantuannya! Aku bakal cerita\nke koki itu tentang kebaikanmu!{VAR:0114:017D}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_101_020_talk_12",
+      "flags": 4,
+      "text": "Oh! Begitu dia mulai masak pakai pisau\nbarunya, kamu wajib banget mampir{VAR:BE00}\nke Restaurant Le Wow!{VAR:0114:017D}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_101_020_talk_19",
+      "flags": 0,
+      "text": "Skar!"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_101_020_talk_13",
+      "flags": 4,
+      "text": "Semoga perasaanku sampai ke Skarmory ini...\nMenurutmu dia beneran mengerti aku?{VAR:0114:017D}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_101_020_select_03",
+      "flags": 0,
+      "text": "Ya, kayaknya dia mengerti maksudmu"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_101_020_select_04",
+      "flags": 4,
+      "text": "Pasti dia bakal mampir ke restoranmu"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_101_020_talk_16",
+      "flags": 4,
+      "text": "Kayaknya iya! Sekarang aku sudah berteman\ndengan Pokémon liar, entah apa lagi nanti!{VAR:0114:017D}"
+    },
+    {
+      "index": 42,
+      "label": "msg_83d1f36433da1ae481627baa789770f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_101_255_talk_01",
+      "flags": 0,
+      "text": "Berkatmu, aku dapat sesuatu yang jauh lebih\nberharga dari pisau dapur. Terima kasih!{VAR:0114:017D}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_101_255_talk_02",
+      "flags": 0,
+      "text": "Skar!"
+    }
+  ]
+}

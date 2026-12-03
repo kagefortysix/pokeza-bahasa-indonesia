@@ -1,0 +1,175 @@
+{
+  "category": "common",
+  "stem": "photomode",
+  "rel_dat_path": "ik_message/dat/English/common/photomode.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "photomode_03_08",
+      "flags": 0,
+      "text": "Filter"
+    },
+    {
+      "index": 1,
+      "label": "photomode_03_14",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 2,
+      "label": "photomode_03_15",
+      "flags": 0,
+      "text": "Bergerak"
+    },
+    {
+      "index": 3,
+      "label": "photomode_03_16",
+      "flags": 0,
+      "text": "Berhenti Pose"
+    },
+    {
+      "index": 4,
+      "label": "photomode_03_17",
+      "flags": 0,
+      "text": "Musik"
+    },
+    {
+      "index": 5,
+      "label": "photomode_03_18",
+      "flags": 0,
+      "text": "Miringkan"
+    },
+    {
+      "index": 6,
+      "label": "photomode_03_19",
+      "flags": 0,
+      "text": "Putar Kamera"
+    },
+    {
+      "index": 7,
+      "label": "photomode_03_20",
+      "flags": 0,
+      "text": "Putar Kamera"
+    },
+    {
+      "index": 8,
+      "label": "photomode_03_22",
+      "flags": 0,
+      "text": "Reset Kamera"
+    },
+    {
+      "index": 9,
+      "label": "photomode_03_23",
+      "flags": 0,
+      "text": "Gerakkan Kamera"
+    },
+    {
+      "index": 10,
+      "label": "photomode_03_24",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 11,
+      "label": "photomode_03_25",
+      "flags": 0,
+      "text": "Lihat ke Rotom"
+    },
+    {
+      "index": 12,
+      "label": "photomode_03_26",
+      "flags": 0,
+      "text": "Lihat ke Depan"
+    },
+    {
+      "index": 13,
+      "label": "photomode_03_27",
+      "flags": 0,
+      "text": "Jongkok/Berdiri"
+    },
+    {
+      "index": 14,
+      "label": "photomode_04_01",
+      "flags": 0,
+      "text": "Lembut"
+    },
+    {
+      "index": 15,
+      "label": "photomode_04_02",
+      "flags": 0,
+      "text": "Cerah"
+    },
+    {
+      "index": 16,
+      "label": "photomode_04_03",
+      "flags": 0,
+      "text": "Retro"
+    },
+    {
+      "index": 17,
+      "label": "photomode_04_04",
+      "flags": 0,
+      "text": "Sejuk"
+    },
+    {
+      "index": 18,
+      "label": "photomode_04_05",
+      "flags": 0,
+      "text": "Sepia"
+    },
+    {
+      "index": 19,
+      "label": "photomode_04_06",
+      "flags": 0,
+      "text": "Monokrom"
+    },
+    {
+      "index": 20,
+      "label": "photomode_04_07",
+      "flags": 0,
+      "text": "Kamera Mainan"
+    },
+    {
+      "index": 21,
+      "label": "photomode_04_08",
+      "flags": 0,
+      "text": "Rol Film"
+    },
+    {
+      "index": 22,
+      "label": "photomode_04_09",
+      "flags": 0,
+      "text": "Starburst"
+    },
+    {
+      "index": 23,
+      "label": "photomode_04_10",
+      "flags": 0,
+      "text": "Blur"
+    },
+    {
+      "index": 24,
+      "label": "photomode_04_11",
+      "flags": 0,
+      "text": "Lensa Fish-Eye"
+    },
+    {
+      "index": 25,
+      "label": "photomode_04_12",
+      "flags": 0,
+      "text": "Tanpa Filter"
+    },
+    {
+      "index": 26,
+      "label": "photomode_05_01",
+      "flags": 0,
+      "text": "{VAR:012E:0000}"
+    },
+    {
+      "index": 27,
+      "label": "photomode_06_01",
+      "flags": 0,
+      "text": "Ruang di depanmu tidak cukup untuk melakukan\npose itu!"
+    }
+  ]
+}

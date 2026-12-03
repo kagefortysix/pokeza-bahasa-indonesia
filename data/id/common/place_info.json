@@ -1,0 +1,775 @@
+{
+  "category": "common",
+  "stem": "place_info",
+  "rel_dat_path": "ik_message/dat/English/common/place_info.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "PLACEINFO_dummy_077",
+      "flags": 4,
+      "text": "Pokémon Center di Rouge District.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 1,
+      "label": "PLACEINFO_passage_a02_z02_04",
+      "flags": 4,
+      "text": "Arkade belanja penuh butik yang menawarkan\ngaya kasual dengan harga terjangkau."
+    },
+    {
+      "index": 2,
+      "label": "PLACEINFO_passage_a04_z01_03",
+      "flags": 4,
+      "text": "Arkade belanja penuh butik dengan gaya unik\nbagi mereka yang tak terbawa arus tren\nfesyen utama."
+    },
+    {
+      "index": 3,
+      "label": "PLACEINFO_passage_a04_z02_01",
+      "flags": 4,
+      "text": "Arkade belanja ternama yang penuh butik\nyang sejak lama menjual produk mewah\nterbaik."
+    },
+    {
+      "index": 4,
+      "label": "PLACEINFO_passage_a04_z02_05",
+      "flags": 4,
+      "text": "Arkade belanja bersejarah penuh butik yang\nmenawarkan gaya kasual dengan harga\nterjangkau."
+    },
+    {
+      "index": 5,
+      "label": "PLACEINFO_R01_mainstreet",
+      "flags": 4,
+      "text": "Jalan lebar berjajar banyak butik ternama\nyang menawarkan item dan gaya unik."
+    },
+    {
+      "index": 6,
+      "label": "PLACEINFO_A04_artmuseum",
+      "flags": 4,
+      "text": "Museum seni megah kelas dunia. Sebagian\nkoleksi tetapnya juga dipinjamkan ke\nmuseum di wilayah lain."
+    },
+    {
+      "index": 7,
+      "label": "PLACEINFO_pokesen_veil",
+      "flags": 4,
+      "text": "Pokémon Center di Vert District.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 8,
+      "label": "PLACEINFO_hotelz",
+      "flags": 4,
+      "text": "Hotel di Vert District. Tamunya jarang\nada, mungkin karena lokasinya terpencil\njauh dari jalan utama."
+    },
+    {
+      "index": 9,
+      "label": "PLACEINFO_poke_labo",
+      "flags": 4,
+      "text": "Lab untuk meneliti Pokémon. Plt. direktur\nakan memberi hadiah menarik jika kamu\nmembantu risetnya."
+    },
+    {
+      "index": 10,
+      "label": "PLACEINFO_prism_tower",
+      "flags": 4,
+      "text": "Menara di jantung Lumiose City, yang\nberada di tengah wilayah Kalos. Tingginya\nhampir seribu kaki."
+    },
+    {
+      "index": 11,
+      "label": "PLACEINFO_prism_tower_2",
+      "flags": 4,
+      "text": "Menara ini sudah lama berdiri di Lumiose\nCity, di tengah wilayah Kalos. Dulu ada\nperangkat berusia dua ribu tahun di sini."
+    },
+    {
+      "index": 12,
+      "label": "PLACEINFO_handsome",
+      "flags": 4,
+      "text": "Biro detektif yang kini dikelola oleh\nperempuan bernama Emma, yang mewarisi\njabatan dari pendirinya."
+    },
+    {
+      "index": 13,
+      "label": "PLACEINFO_quasar_building",
+      "flags": 0,
+      "text": "Gedung kantor Quasartico Inc., perusahaan\nmultinasional asing yang menggerakkan\nrencana penataan ulang Lumiose City."
+    },
+    {
+      "index": 14,
+      "label": "PLACEINFO_gamedan_hideout",
+      "flags": 4,
+      "text": "Perusahaan konstruksi lokal yang menaruh\nColorful Screw di penjuru kota dan memberi\nhadiah bagi yang mengumpulkannya."
+    },
+    {
+      "index": 15,
+      "label": "PLACEINFO_veil",
+      "flags": 4,
+      "text": "Alun-alun di Vert District. Banyak Pokémon\ntipe Water berkumpul di dalam dan sekitar\nkolam-kolam airnya."
+    },
+    {
+      "index": 16,
+      "label": "PLACEINFO_veil_sg_station",
+      "flags": 0,
+      "text": "Stasiun kereta yang dibangun sebagai\nbagian rencana penataan kota. Menghubungkan\nLumiose City ke bandara."
+    },
+    {
+      "index": 17,
+      "label": "PLACEINFO_blue",
+      "flags": 4,
+      "text": "Alun-alun yang menonjolkan keindahan\nteratur. Terinspirasi amfiteater kuno dan\nmelambangkan hidup selaras dengan air."
+    },
+    {
+      "index": 18,
+      "label": "PLACEINFO_blue_gang",
+      "flags": 4,
+      "text": "Bangunan khas dengan desain yang\nterinspirasi jiwa dari suatu wilayah jauh."
+    },
+    {
+      "index": 19,
+      "label": "PLACEINFO_blue_pokecen",
+      "flags": 4,
+      "text": "Pokémon Center di Bleu District.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 20,
+      "label": "PLACEINFO_blue_pokecen2",
+      "flags": 4,
+      "text": "Pokémon Center di Vernal Avenue.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 21,
+      "label": "PLACEINFO_rose",
+      "flags": 0,
+      "text": "Obelisk di tengah alun-alun ini mencolok,\ntapi yang paling diingat orang adalah rasa\nlapang dan terbukanya. Sejarahnya panjang."
+    },
+    {
+      "index": 22,
+      "label": "PLACEINFO_rose_fleur_cafe",
+      "flags": 4,
+      "text": "Kafe yang tutup. Tak ada yang meneruskan\nkarena reputasi buruk pengelola lamanya.\nTerkenal dengan warnanya yang khas."
+    },
+    {
+      "index": 23,
+      "label": "PLACEINFO_rose_pokecen",
+      "flags": 4,
+      "text": "Pokémon Center di Magenta District.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 24,
+      "label": "PLACEINFO_rose_pokecen2",
+      "flags": 4,
+      "text": "Pokémon Center di dekat Magenta Plaza.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 25,
+      "label": "PLACEINFO_rouge",
+      "flags": 4,
+      "text": "Alun-alun yang terkenal dengan tanaman hias\nartistik di area berpagar rapi. Kamu juga\nbisa melihat pemandangan dari menara kecil."
+    },
+    {
+      "index": 26,
+      "label": "PLACEINFO_rouge_grandhotel",
+      "flags": 4,
+      "text": "Hotel mewah di North Boulevard. Nama\nlengkapnya adalah Grand Hotel Richissime."
+    },
+    {
+      "index": 27,
+      "label": "PLACEINFO_rouge_pokecen",
+      "flags": 4,
+      "text": "Pokémon Center di Rouge District.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 28,
+      "label": "PLACEINFO_rouge_pokecen2",
+      "flags": 4,
+      "text": "Pokémon Center di dekat Prism Tower.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 29,
+      "label": "PLACEINFO_jaune",
+      "flags": 4,
+      "text": "Alun-alun yang terasa seperti pasar kecil\nberkat suasana hangat bersahaja dan banyak\nkios yang berjualan di dalamnya."
+    },
+    {
+      "index": 30,
+      "label": "PLACEINFO_jaune_justice",
+      "flags": 4,
+      "text": "Dojo yang entah sejak kapan dibuka di\nsudut Jaune District. Para anggotanya\nahli dalam merawat dan melatih Pokémon."
+    },
+    {
+      "index": 31,
+      "label": "PLACEINFO_jaune_pokecen",
+      "flags": 4,
+      "text": "Pokémon Center di Jaune District.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 32,
+      "label": "PLACEINFO_jaune_pokecen2",
+      "flags": 4,
+      "text": "Pokémon Center di Hibernal Avenue.\nSelain menyembuhkan Pokémon-mu, kamu bisa\njual beli berbagai item di sini."
+    },
+    {
+      "index": 33,
+      "label": "PLACEINFO_hairsalon_01",
+      "flags": 4,
+      "text": "Salon tempat kamu bisa ganti gaya dan\nwarna rambut. Mereka juga menyediakan\nperawatan alis secara gratis."
+    },
+    {
+      "index": 34,
+      "label": "PLACEINFO_stoneshop_01",
+      "flags": 4,
+      "text": "Toko yang menjual Mega Stone dan berbagai\nbatu lain yang bisa dipakai untuk\nmengevolusikan spesies Pokémon tertentu."
+    },
+    {
+      "index": 35,
+      "label": "PLACEINFO_ballshop_01",
+      "flags": 4,
+      "text": "Toko yang menjual beragam jenis Poké Ball."
+    },
+    {
+      "index": 36,
+      "label": "PLACEINFO_A01_dressup_01",
+      "flags": 4,
+      "text": "Butik yang menjual aksesori seperti\ntopi, tas, dan anting."
+    },
+    {
+      "index": 37,
+      "label": "PLACEINFO_A01_dressup_02",
+      "flags": 4,
+      "text": "Butik kelas atas yang menyediakan hampir\nsemua busana idamanmu. Hanya orang-orang\nterpilih yang diizinkan masuk."
+    },
+    {
+      "index": 38,
+      "label": "PLACEINFO_A01_cafe_01",
+      "flags": 4,
+      "text": "Kafe yang konon katanya, keributan bisa\nmendadak pecah kapan saja bagaikan\nhembusan angin kencang."
+    },
+    {
+      "index": 39,
+      "label": "PLACEINFO_A01_cafe_02",
+      "flags": 4,
+      "text": "Kafe tempat orang-orang modis berkumpul\ndan mengikuti tren fesyen terbaru."
+    },
+    {
+      "index": 40,
+      "label": "PLACEINFO_A01_cafe_03",
+      "flags": 4,
+      "text": "Kafe favorit pelanggan kalem yang lebih\nsuka berkomunikasi lewat internet\ndaripada bertatap muka langsung."
+    },
+    {
+      "index": 41,
+      "label": "PLACEINFO_A01_restaurant_01",
+      "flags": 4,
+      "text": "Restoran bintang satu tempat kamu bisa\nbersantai menikmati hidangan Kalos dalam\nsuasana yang kasual."
+    },
+    {
+      "index": 42,
+      "label": "msg_e9c8c1fdaa618bb8df89b48abae26e89",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_260ddf29edf65d86ab23b66e37fc96f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "PLACEINFO_A02_dressup_01",
+      "flags": 4,
+      "text": "Butik dengan desain yang memancarkan\ngaya personal bagi para pemburu tren\nfesyen terdepan."
+    },
+    {
+      "index": 45,
+      "label": "PLACEINFO_A02_dressup_02",
+      "flags": 0,
+      "text": "Toko utama dari merek BRAVELY."
+    },
+    {
+      "index": 46,
+      "label": "PLACEINFO_A02_dressup_03",
+      "flags": 0,
+      "text": "Toko utama dari merek Dessert du\nMoment."
+    },
+    {
+      "index": 47,
+      "label": "PLACEINFO_A02_dressup_04",
+      "flags": 4,
+      "text": "Butik yang menawarkan berbagai merek\nfesyen mewah populer."
+    },
+    {
+      "index": 48,
+      "label": "PLACEINFO_A02_dressup_05",
+      "flags": 4,
+      "text": "Butik yang menjual pakaian populer\ndi kalangan gamer."
+    },
+    {
+      "index": 49,
+      "label": "PLACEINFO_A02_dressup_06",
+      "flags": 0,
+      "text": "Toko utama dari merek Kickspin."
+    },
+    {
+      "index": 50,
+      "label": "PLACEINFO_A02_dressup_07",
+      "flags": 4,
+      "text": "Butik yang menjual pakaian olahraga,\nsepatu, dan lainnya."
+    },
+    {
+      "index": 51,
+      "label": "PLACEINFO_A02_dressup_08",
+      "flags": 4,
+      "text": "Butik yang menjual kacamata DEFOG."
+    },
+    {
+      "index": 52,
+      "label": "PLACEINFO_A02_dressup_09",
+      "flags": 4,
+      "text": "Butik yang menjual aksesori seperti\ntopi, tas, dan anting."
+    },
+    {
+      "index": 53,
+      "label": "PLACEINFO_A02_hairsalon_01",
+      "flags": 4,
+      "text": "Salon tempat kamu bisa ganti gaya dan\nwarna rambut. Mereka juga menyediakan\nperawatan alis secara gratis."
+    },
+    {
+      "index": 54,
+      "label": "PLACEINFO_A02_cafe_01",
+      "flags": 4,
+      "text": "Kafe tempat para Trainer pencinta Furfrou\nberkumpul dan mengobrol berjam-jam soal\npesona Pokémon kesayangan mereka."
+    },
+    {
+      "index": 55,
+      "label": "PLACEINFO_A02_cafe_02",
+      "flags": 4,
+      "text": "Kafe misterius dengan konsep yang lebih\nmisterius lagi: “membawa cahaya sebanyak\nmatahari ke dalam hidupmu.”"
+    },
+    {
+      "index": 56,
+      "label": "PLACEINFO_A02_cafe_03",
+      "flags": 4,
+      "text": "Kafe tempat para pehobi berkumpul untuk\nbertukar tips memotret dan saling menilai\nhasil foto masing-masing."
+    },
+    {
+      "index": 57,
+      "label": "PLACEINFO_A03_undergroundsewer_02",
+      "flags": 4,
+      "text": "Salah satu pintu masuk ke saluran air\nbawah tanah yang membentang di Lumiose City."
+    },
+    {
+      "index": 58,
+      "label": "PLACEINFO_A03_cafe_01",
+      "flags": 4,
+      "text": "Kafe tempat para Trainer berbincang—dan\nkadang beradu—soal cara terbaik untuk\nlebih akrab dengan Pokémon."
+    },
+    {
+      "index": 59,
+      "label": "PLACEINFO_A03_cafe_02",
+      "flags": 4,
+      "text": "Kafe tempat orang suka membahas trik\nskate sekaligus memamerkannya. Pemiliknya\nbisa melakukan cosmic flip."
+    },
+    {
+      "index": 60,
+      "label": "PLACEINFO_A03_cafe_03",
+      "flags": 4,
+      "text": "Kafe tempat mereka yang ingin menjadi\nyang terbaik berlatih tanding tanpa henti\nuntuk mengasah kemampuan."
+    },
+    {
+      "index": 61,
+      "label": "PLACEINFO_A03_cafe_04",
+      "flags": 4,
+      "text": "Kafe kecil unik bersuasana tenang, cocok\nbagi pengunjungnya yang pendiam dan malah\ngelisah kalau tempatnya terlalu ramai."
+    },
+    {
+      "index": 62,
+      "label": "PLACEINFO_A04_dressup_01",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan pakaian\nkasual yang simpel."
+    },
+    {
+      "index": 63,
+      "label": "PLACEINFO_A04_dressup_02",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan pakaian\ndan aksesori luar ruangan."
+    },
+    {
+      "index": 64,
+      "label": "PLACEINFO_A04_dressup_03",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan pakaian\nmodis namun tetap terjangkau."
+    },
+    {
+      "index": 65,
+      "label": "PLACEINFO_A04_dressup_04",
+      "flags": 4,
+      "text": "Butik dengan beragam aksesori modis\nyang terjangkau. Tersedia juga sedikit\npilihan item pakaian."
+    },
+    {
+      "index": 66,
+      "label": "PLACEINFO_A04_dressup_05",
+      "flags": 0,
+      "text": "Toko utama dari merek Pinceau."
+    },
+    {
+      "index": 67,
+      "label": "PLACEINFO_A04_dressup_06",
+      "flags": 0,
+      "text": "Toko utama dari merek Naptime."
+    },
+    {
+      "index": 68,
+      "label": "PLACEINFO_A04_dressup_07",
+      "flags": 4,
+      "text": "Toko sepatu yang menyediakan beragam\nalas kaki, terutama berfokus pada sneaker."
+    },
+    {
+      "index": 69,
+      "label": "PLACEINFO_A04_dressup_08",
+      "flags": 4,
+      "text": "Butik yang menjual aksesori seperti\ntopi, tas, dan anting."
+    },
+    {
+      "index": 70,
+      "label": "PLACEINFO_A04_dressup_09",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan gaya\nfeminin dari Glammori."
+    },
+    {
+      "index": 71,
+      "label": "PLACEINFO_A04_dressup_10",
+      "flags": 4,
+      "text": "Butik yang menjual pakaian Glammori\ndengan desain dan motif yang imut."
+    },
+    {
+      "index": 72,
+      "label": "PLACEINFO_A04_dressup_11",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan gaya\nsporty dari Glammori."
+    },
+    {
+      "index": 73,
+      "label": "PLACEINFO_A04_dressup_12",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan busana\ngotik."
+    },
+    {
+      "index": 74,
+      "label": "PLACEINFO_A04_dressup_13",
+      "flags": 4,
+      "text": "Butik yang khusus menjual pakaian luar."
+    },
+    {
+      "index": 75,
+      "label": "PLACEINFO_A04_dressup_14",
+      "flags": 0,
+      "text": "Toko utama dari merek\nMidnight Rite."
+    },
+    {
+      "index": 76,
+      "label": "PLACEINFO_A04_dressup_15",
+      "flags": 4,
+      "text": "Butik yang hanya menjual pakaian Dessert\nMignon, dengan fokus khusus pada desain\ndewasa dan elegan."
+    },
+    {
+      "index": 77,
+      "label": "PLACEINFO_A04_dressup_16",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan busana\ngotik."
+    },
+    {
+      "index": 78,
+      "label": "PLACEINFO_A04_dressup_17",
+      "flags": 4,
+      "text": "Butik yang hanya menjual pakaian Dessert\nMignon, dengan fokus khusus pada desain\nberani dan mencolok."
+    },
+    {
+      "index": 79,
+      "label": "PLACEINFO_A04_dressup_18",
+      "flags": 0,
+      "text": "Toko utama dari merek FILMFAN.\nBanyak itemnya menampilkan motif yang\nterinspirasi dari Pokémon."
+    },
+    {
+      "index": 80,
+      "label": "PLACEINFO_A04_dressup_19",
+      "flags": 4,
+      "text": "Butik yang menjual pakaian olahraga,\nsepatu, dan lainnya."
+    },
+    {
+      "index": 81,
+      "label": "PLACEINFO_A04_dressup_20",
+      "flags": 4,
+      "text": "Toko sepatu yang menawarkan alas kaki\nkasual dan trendi."
+    },
+    {
+      "index": 82,
+      "label": "PLACEINFO_A04_dressup_21",
+      "flags": 4,
+      "text": "Butik yang menjual aksesori seperti\ntopi, tas, dan anting."
+    },
+    {
+      "index": 83,
+      "label": "PLACEINFO_A04_dressup_22",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan gaya imut\ndari Glammori."
+    },
+    {
+      "index": 84,
+      "label": "PLACEINFO_A04_dressup_23",
+      "flags": 4,
+      "text": "Butik yang menjual pakaian terinspirasi\ndari budaya Timur."
+    },
+    {
+      "index": 85,
+      "label": "PLACEINFO_A04_dressup_24",
+      "flags": 4,
+      "text": "Butik yang hanya menjual pakaian dari\nSUBATOMIC."
+    },
+    {
+      "index": 86,
+      "label": "PLACEINFO_A04_dressup_25",
+      "flags": 4,
+      "text": "Butik yang hanya menjual pakaian hitam,\nputih, merah, dan biru dari SUBATOMIC."
+    },
+    {
+      "index": 87,
+      "label": "PLACEINFO_A04_dressup_26",
+      "flags": 4,
+      "text": "Butik yang menjual pakaian karya Yashio Shiro."
+    },
+    {
+      "index": 88,
+      "label": "PLACEINFO_A04_dressup_27",
+      "flags": 4,
+      "text": "Butik yang menawarkan berbagai pilihan\ndesain unik dan orisinal."
+    },
+    {
+      "index": 89,
+      "label": "PLACEINFO_A04_dressup_28",
+      "flags": 4,
+      "text": "Butik yang menjual pakaian olahraga,\nsepatu, dan lainnya."
+    },
+    {
+      "index": 90,
+      "label": "PLACEINFO_A04_dressup_29",
+      "flags": 4,
+      "text": "Butik yang menawarkan pilihan sepatu dan\nkaus kaki dengan desain unik dan orisinal."
+    },
+    {
+      "index": 91,
+      "label": "PLACEINFO_A04_dressup_30",
+      "flags": 4,
+      "text": "Butik yang menjual aksesori seperti\ntopi, tas, dan anting."
+    },
+    {
+      "index": 92,
+      "label": "PLACEINFO_A04_restaurant_01",
+      "flags": 4,
+      "text": "Restoran bintang dua yang dikenal luas\nkarena berambisi menyajikan pengalaman\nbersantap kelas satu."
+    },
+    {
+      "index": 93,
+      "label": "PLACEINFO_A04_restaurant_02",
+      "flags": 0,
+      "text": "Restoran ini dulunya khusus member, tapi\nmulai terbuka untuk umum sejak berekspansi\nke region lain."
+    },
+    {
+      "index": 94,
+      "label": "PLACEINFO_A04_restaurant_03",
+      "flags": 4,
+      "text": "Restoran bintang tiga bergengsi yang\nterkenal dengan hidangan lengkapnya dan\ndisanjung sebagai tempat wajib dikunjungi."
+    },
+    {
+      "index": 95,
+      "label": "PLACEINFO_A05_undergroundsewer_01",
+      "flags": 4,
+      "text": "Salah satu pintu masuk ke saluran air\nbawah tanah yang membentang di Lumiose City."
+    },
+    {
+      "index": 96,
+      "label": "PLACEINFO_A05_cafe_01",
+      "flags": 4,
+      "text": "Kafe tempat debat panas soal ikatan antara\nPokémon dan manusia—tanpa ada rasa\nsaling menghargai di antara pelanggannya."
+    },
+    {
+      "index": 97,
+      "label": "PLACEINFO_A05_cafe_02",
+      "flags": 4,
+      "text": "Kafe dengan staf yang rela mempertaruhkan\nsegalanya demi satu sajian terbaik,\nmencurahkan segenap jiwa ke satu minuman."
+    },
+    {
+      "index": 98,
+      "label": "PLACEINFO_A05_cafe_03",
+      "flags": 4,
+      "text": "Kafe favorit penggemar Trainer PR Video.\nPelanggannya kini rajin pesan isi ulang\nserajin mereka mengulang rekaman dulu."
+    },
+    {
+      "index": 99,
+      "label": "PLACEINFO_A05_cafe_04",
+      "flags": 4,
+      "text": "Kafe tempat para fanatik pertarungan\nPokémon berkumpul untuk berdebat dan\nsaling mengadu pendapat."
+    },
+    {
+      "index": 100,
+      "label": "PLACEINFO_A01_cafe_04",
+      "flags": 4,
+      "text": "Kafe yang belakangan jadi perbincangan\nberkat racikan kopi berkualitas dan aturan\ngratis bagi yang kurang mampu."
+    },
+    {
+      "index": 101,
+      "label": "PLACEINFO_A02_cafe_04",
+      "flags": 0,
+      "text": "Cabang kedua dari Nouveau Café yang\npopuler dengan racikan kopi berkualitas dan\ntidak memungut biaya bagi yang tak mampu."
+    },
+    {
+      "index": 102,
+      "label": "PLACEINFO_A03_cafe_05",
+      "flags": 0,
+      "text": "Cabang ketiga dari Nouveau Café yang\npopuler dengan racikan kopi berkualitas dan\ntidak memungut biaya bagi yang tak mampu."
+    },
+    {
+      "index": 103,
+      "label": "PLACEINFO_dungeon_t2_01",
+      "flags": 0,
+      "text": "Pintu Masuk Lysandre Labs"
+    },
+    {
+      "index": 104,
+      "label": "PLACEINFO_dungeon_t3_01",
+      "flags": 0,
+      "text": "Pintu Masuk Lumiose Sewers"
+    },
+    {
+      "index": 105,
+      "label": "PLACEINFO_dungeon_t3_02",
+      "flags": 0,
+      "text": "Pintu Masuk Lumiose Sewers"
+    },
+    {
+      "index": 106,
+      "label": "PLACEINFO_dungeon_t3_2_01",
+      "flags": 0,
+      "text": "Pintu Masuk Lumiose Sewers"
+    },
+    {
+      "index": 107,
+      "label": "msg_5044e3030dcf47b9da0090701c26dc9d",
+      "flags": 0,
+      "text": "{VAR:BDFF:006B}"
+    },
+    {
+      "index": 108,
+      "label": "msg_c4d163250661a58c7d9ec384c5759345",
+      "flags": 0,
+      "text": "{VAR:BDFF:006C}"
+    },
+    {
+      "index": 109,
+      "label": "msg_70afbb10d19dca67c7cf73346c7e371e",
+      "flags": 0,
+      "text": "{VAR:BDFF:006D}"
+    },
+    {
+      "index": 110,
+      "label": "msg_91ef44d0066fa49e298598942e787b56",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "msg_de060dc201fecda6bc7abb187008fdef",
+      "flags": 0,
+      "text": "{VAR:BDFF:006F}"
+    },
+    {
+      "index": 112,
+      "label": "msg_a505b3474f72f7f20464e07cea4f02a8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0070}"
+    },
+    {
+      "index": 113,
+      "label": "msg_19ca4a62aa6538ead39988fae425e45c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0071}"
+    },
+    {
+      "index": 114,
+      "label": "msg_bb0d7e0c27fe7b63864cd2768b6ed9cf",
+      "flags": 0,
+      "text": "{VAR:BDFF:0072}"
+    },
+    {
+      "index": 115,
+      "label": "msg_9708d96af6248518d1f30034d2b3978d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0073}"
+    },
+    {
+      "index": 116,
+      "label": "msg_a6578b2e91d01d34ee3424b0e50feb7b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0074}"
+    },
+    {
+      "index": 117,
+      "label": "msg_baad73c49aef300526945fae98ef5e27",
+      "flags": 0,
+      "text": "{VAR:BDFF:0075}"
+    },
+    {
+      "index": 118,
+      "label": "msg_7de3f6dac5543348c64ec6c3ac7e729c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0076}"
+    },
+    {
+      "index": 119,
+      "label": "msg_38cdb8147f40d5492c5fcf3e38da7b2f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0077}"
+    },
+    {
+      "index": 120,
+      "label": "msg_3bc5cdc1bda8486483c780ff82c3a7c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0078}"
+    },
+    {
+      "index": 121,
+      "label": "msg_7e6bf4f5bef7572fecc8de49ea97ef36",
+      "flags": 0,
+      "text": "{VAR:BDFF:0079}"
+    },
+    {
+      "index": 122,
+      "label": "msg_1d0d2054fefea4b25f8c56bef6d48373",
+      "flags": 0,
+      "text": "{VAR:BDFF:007A}"
+    },
+    {
+      "index": 123,
+      "label": "msg_a8676e1120542a95a798874a98ded30a",
+      "flags": 0,
+      "text": "{VAR:BDFF:007B}"
+    },
+    {
+      "index": 124,
+      "label": "msg_c5603b1e0cd56396b6a626efbdf706a5",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "msg_193e1f01da2ebd5ef9c192fa71034289",
+      "flags": 0,
+      "text": "{VAR:BDFF:007D}"
+    },
+    {
+      "index": 126,
+      "label": "msg_1da12cc8e5f34162d2ebc541b3c7791b",
+      "flags": 0,
+      "text": "{VAR:BDFF:007E}"
+    },
+    {
+      "index": 127,
+      "label": "msg_4ca8dab5340dc24669554bfbfeaea5a2",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

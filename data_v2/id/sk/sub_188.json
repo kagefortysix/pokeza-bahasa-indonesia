@@ -1,0 +1,325 @@
+{
+  "category": "sk",
+  "stem": "sub_188",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_188.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_188_01_talk_01",
+      "flags": 4,
+      "text": "A-aku butuh bantuanmu...{VAR:0114:01E2}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_188_01_talk_02",
+      "flags": 4,
+      "text": "Aku mau kencan sama cewek yang suka\nPurrloin, tapi...{VAR:0114:01E2}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_188_01_talk_03",
+      "flags": 0,
+      "text": "Meong!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_188_01_talk_04",
+      "flags": 4,
+      "text": "Aku gugup banget, kayaknya nggak bakal\nbisa ngobrol lancar... jadi tolong bantu aku!{VAR:0114:01E2}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_188_01_talk_05",
+      "flags": 0,
+      "text": "Tolong bantu aku ngobrol sama dia ya? Ya?\nTOLONG BANGET?!{VAR:0114:01E2}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_188_01_talk_06",
+      "flags": 0,
+      "text": "Kasih tahu aku kalau kamu udah siap bantu...\nTolong ya! Aku butuh banget bantuanmu!{VAR:0114:01E2}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_188_01_talk_07",
+      "flags": 0,
+      "text": "Meong!"
+    },
+    {
+      "index": 7,
+      "label": "msg_d82eef41cd0b0177ae60a75f7ad19b2b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_188_10_talk_01",
+      "flags": 4,
+      "text": "Kamu udah siap buat bantu aku?{VAR:0114:01E2}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_188_10_select_01",
+      "flags": 0,
+      "text": "Tepat banget!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_188_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_188_10_talk_02",
+      "flags": 4,
+      "text": "Kalau mau bantu, ya BANTU dong! Jantungku\nrasanya udah mau copot nih...{VAR:0114:01E2}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_188_10_talk_03",
+      "flags": 0,
+      "text": "Ma-makasih ya...{VAR:0114:01E2}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_188_10_talk_04",
+      "flags": 0,
+      "text": "Teman kencanku suka banget sama Purrloin...{VAR:BE01}\nJadi aku tangkapin satu buat dia, tapi aku\nbelum sempat kenalan sama sifat Purrloin...{VAR:0114:01E2}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_188_10_talk_05",
+      "flags": 0,
+      "text": "Meong!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_188_10_talk_06",
+      "flags": 0,
+      "text": "Bisa tolong duduk di dekat sini dan kasih\nsaran kalau aku butuh?{VAR:0114:01E2}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_188_10_talk_07",
+      "flags": 0,
+      "text": "Dia bentar lagi datang...{VAR:BE01}\nKalau aku nggak bisa jawab pertanyaannya,\ntolong kasih tahu jawaban yang keren ya!{VAR:0114:01E2}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_188_10_talk_08",
+      "flags": 4,
+      "text": "Hidup itu cuma butuh Purrloin, kafe asyik,\ndan obrolan yang seru!{VAR:0114:01E3}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_188_10_talk_09",
+      "flags": 4,
+      "text": "Kamu pasti tahu dong Purrloin itu\nPokémon yang kayak gimana?{VAR:0114:01E3}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_188_10_select_11",
+      "flags": 0,
+      "text": "Pokémon Licik"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_188_10_select_12",
+      "flags": 0,
+      "text": "Pokémon Kejam"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_188_10_select_13",
+      "flags": 4,
+      "text": "Pokémon Intimidasi"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_188_10_talk_12",
+      "flags": 4,
+      "text": "Tepat! “Licik” itu pas banget buat\nPurrloin, kan?{VAR:0114:01E3}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_188_10_talk_24",
+      "flags": 4,
+      "text": "Masa sih? Kayaknya nggak cocok sama\nPurrloin deh...{VAR:0114:01E3}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_188_10_talk_13",
+      "flags": 0,
+      "text": "Kamu tahu kenapa Purrloin suka mencuri\nbarang orang?{VAR:0114:01E3}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_188_10_select_21",
+      "flags": 4,
+      "text": "Untuk bertahan hidup"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_188_10_select_22",
+      "flags": 4,
+      "text": "Cuma buat seru-seruan"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_188_10_select_23",
+      "flags": 4,
+      "text": "Soalnya nggak suka Trainer"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_188_10_talk_14",
+      "flags": 0,
+      "text": "Betul! Bareng Purrloin, tiap hari selalu\nbikin deg-degan!{VAR:0114:01E3}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_188_10_talk_15",
+      "flags": 0,
+      "text": "Hmm... Seingatku Purrloin itu lebih santai\ndari itu deh.{VAR:0114:01E3}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_188_10_talk_16",
+      "flags": 0,
+      "text": "Kamu pasti tahu jurus yang ternyata nggak\nbisa dipelajari Purrloin sendiri, kan?{VAR:0114:01E3}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_188_10_select_31",
+      "flags": 0,
+      "text": "Torment"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_188_10_select_32",
+      "flags": 0,
+      "text": "Nasty Plot"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_188_10_select_33",
+      "flags": 0,
+      "text": "Foul Play"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_188_10_talk_17",
+      "flags": 0,
+      "text": "Yap! Dikira Purrloin bisa mempelajari\njurus itu, eh ternyata nggak! Lucu, ya?{VAR:0114:01E3}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_188_10_talk_25",
+      "flags": 0,
+      "text": "Serius? Kayaknya Purrloin bisa mempelajari\njurus itu deh...{VAR:0114:01E3}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_188_10_talk_18",
+      "flags": 0,
+      "text": "Meooong!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_188_10_talk_19",
+      "flags": 4,
+      "text": "Seru banget ngobrol sama sesama penggemar\nPurrloin! Aku bisa lanjut berjam-jam!{VAR:0114:01E3}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_188_10_talk_30",
+      "flags": 0,
+      "text": "A-anu, Félidie... kayaknya Purrloin senang\nsama kamu...{VAR:0114:01E2}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_188_10_talk_31",
+      "flags": 0,
+      "text": "Meooong!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_188_10_talk_34",
+      "flags": 4,
+      "text": "Dan... aku juga senang jalan bareng kamu!{VAR:BE01}\nJadi, senang banget kalau kapan-kapan\nkita bisa jalan lagi...{VAR:0114:01E2}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_188_10_talk_35",
+      "flags": 0,
+      "text": "Hmm... Yah, kamu kurang tahu soal Purrloin\njadi obrolannya kurang seru.{VAR:BE01}\nYa udah deh... Jaga diri, ya!{VAR:0114:01E3}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_188_10_talk_36",
+      "flags": 0,
+      "text": "Pemberi permintaannya pingsan!"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_188_10_talk_37",
+      "flags": 0,
+      "text": "Tentu aja!{VAR:BE01}\nAku senang banget ngobrol soal Purrloin lagi!{VAR:0114:01E3}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_188_10_talk_38",
+      "flags": 0,
+      "text": "Meooong! ♪"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_188_10_talk_20",
+      "flags": 0,
+      "text": "T-terima kasih! Aku... segera kembali.{VAR:0114:01E2}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_188_10_talk_21",
+      "flags": 0,
+      "text": "Kamu benar-benar penyelamat... Aku nggak\nngerti sama sekali dia ngomong apa...{VAR:0114:01E2}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_188_10_talk_22",
+      "flags": 0,
+      "text": "Berkat kamu... aku bakal ketemuan sama dia\nlagi! Aku berterima kasih banget!{VAR:0114:01E2}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_188_10_talk_23",
+      "flags": 4,
+      "text": "Sekarang aku harus pamit ke dia. Semoga dia\nnggak bahas Purrloin lagi deh...{VAR:0114:01E2}"
+    },
+    {
+      "index": 49,
+      "label": "msg_2525b1fcf057744401d4a203dbf95eec",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_188_255_talk_01",
+      "flags": 4,
+      "text": "Aku masih gugup, tapi kalau buntu, aku\nbakal tanya hal-hal yang Félidie suka.{VAR:BE00}\nMungkin aku juga mulai terbuka ke dia...{VAR:0114:01E2}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_188_255_talk_02",
+      "flags": 0,
+      "text": "Meooong!"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_188_255_talk_03",
+      "flags": 4,
+      "text": "Kalau Frousse gugup dan kehabisan kata,\nPurrloin yang isi jedanya! Frousse dapat{VAR:BE00}\nPurrloin yang baik banget, ya kan?{VAR:0114:01E3}"
+    }
+  ]
+}

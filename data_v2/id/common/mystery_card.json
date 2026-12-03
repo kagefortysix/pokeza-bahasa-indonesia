@@ -1,0 +1,391 @@
+{
+  "category": "common",
+  "stem": "mystery_card",
+  "rel_dat_path": "ik_message/dat/English/common/mystery_card.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "mystery_card_t_01",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_9c2674b338028629c986a867e1681bfb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0001}"
+    },
+    {
+      "index": 2,
+      "label": "mystery_card_t_49",
+      "flags": 0,
+      "text": "Hadiah Pokémon"
+    },
+    {
+      "index": 3,
+      "label": "mystery_card_t_02",
+      "flags": 0,
+      "text": "Hadiah {VAR:1000}{VAR:0109:0008}"
+    },
+    {
+      "index": 4,
+      "label": "mystery_card_t_03",
+      "flags": 4,
+      "text": "Hadiah Set Item"
+    },
+    {
+      "index": 5,
+      "label": "mystery_card_t_50",
+      "flags": 4,
+      "text": "Hadiah Item"
+    },
+    {
+      "index": 6,
+      "label": "mystery_card_t_56",
+      "flags": 0,
+      "text": "Hadiah {VAR:1000}{VAR:0109:0008} dan Lainnya"
+    },
+    {
+      "index": 7,
+      "label": "msg_1eebe710898d6db0be15dd51744bb52c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_3ec49f6637ff3d18f809843e6febea16",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "mystery_card_t_04",
+      "flags": 0,
+      "text": "Hadiah {VAR:0104:0001} {VAR:0101:0000}"
+    },
+    {
+      "index": 10,
+      "label": "mystery_card_t_26",
+      "flags": 0,
+      "text": "Hadiah Pokémon Legendaris {VAR:0101:0000}"
+    },
+    {
+      "index": 11,
+      "label": "mystery_card_t_05",
+      "flags": 0,
+      "text": "Hadiah Pokémon Mitis {VAR:0101:0000}"
+    },
+    {
+      "index": 12,
+      "label": "mystery_card_t_06",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} milik {VAR:0100:0003}"
+    },
+    {
+      "index": 13,
+      "label": "mystery_card_t_07",
+      "flags": 0,
+      "text": "Hadiah Shiny {VAR:0101:0000}"
+    },
+    {
+      "index": 14,
+      "label": "mystery_card_t_08",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} ({VAR:01D4:0002})"
+    },
+    {
+      "index": 15,
+      "label": "mystery_card_t_09",
+      "flags": 0,
+      "text": "Hadiah {VAR:01D4:0002}"
+    },
+    {
+      "index": 16,
+      "label": "msg_093babd02593bf349f908667e1a11d00",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "mystery_card_t_11",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} dengan {VAR:0107:0004}"
+    },
+    {
+      "index": 18,
+      "label": "mystery_card_t_12",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} dengan {VAR:0107:0005}"
+    },
+    {
+      "index": 19,
+      "label": "mystery_card_t_13",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} dengan {VAR:0107:0006}"
+    },
+    {
+      "index": 20,
+      "label": "mystery_card_t_14",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} dengan {VAR:0107:0007}"
+    },
+    {
+      "index": 21,
+      "label": "mystery_card_t_15",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} dan {VAR:1000}{VAR:0109:0009}"
+    },
+    {
+      "index": 22,
+      "label": "msg_eafb81d930a071b49b16f3cf054927cb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_441b94d79f8a067033c7aa1672660abb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "mystery_card_t_59",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} Jumbo"
+    },
+    {
+      "index": 25,
+      "label": "mystery_card_t_60",
+      "flags": 0,
+      "text": "Hadiah {VAR:0101:0000} Mini"
+    },
+    {
+      "index": 26,
+      "label": "mystery_card_t_16",
+      "flags": 0,
+      "text": "Bonus Pembelian Versi Unduhan"
+    },
+    {
+      "index": 27,
+      "label": "msg_6f433caf2c79f895c1ecd6e9bd0d9b06",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "mystery_card_t_18",
+      "flags": 0,
+      "text": "Bonus Pembelian di Toko"
+    },
+    {
+      "index": 29,
+      "label": "mystery_card_t_19",
+      "flags": 0,
+      "text": "Bonus Pembelian Buku Panduan"
+    },
+    {
+      "index": 30,
+      "label": "mystery_card_t_20",
+      "flags": 0,
+      "text": "Bonus Pembelian"
+    },
+    {
+      "index": 31,
+      "label": "mystery_card_t_21",
+      "flags": 0,
+      "text": "Selamat Ulang Tahun!"
+    },
+    {
+      "index": 32,
+      "label": "msg_5a06da9573596ecbed556b4f05b2bc54",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "mystery_card_t_23",
+      "flags": 0,
+      "text": "Hadiah Pokémon Trainer Club"
+    },
+    {
+      "index": 34,
+      "label": "msg_0258f7d8a7676436da76f3d5a7b36c0b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_6d07cfa8e92d4832b3e82d083439d1eb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "mystery_card_t_29",
+      "flags": 0,
+      "text": "Hadiah Pokémon HOME"
+    },
+    {
+      "index": 37,
+      "label": "mystery_card_t_30",
+      "flags": 0,
+      "text": "Hadiah Uang Saku"
+    },
+    {
+      "index": 38,
+      "label": "mystery_card_t_31",
+      "flags": 0,
+      "text": "Cash Back {SYM:E300}{VAR:0206:000C,002C}"
+    },
+    {
+      "index": 39,
+      "label": "mystery_card_t_32",
+      "flags": 0,
+      "text": "Hadiah Pakaian"
+    },
+    {
+      "index": 40,
+      "label": "msg_24f55183cc891cb47070bb8748dd61fa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_10daeaa3563644038869a3c928a5005f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0029}"
+    },
+    {
+      "index": 42,
+      "label": "msg_5bd176e857b76adb192dea02a35fc017",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_a6165a02429f931eba426548e937fd30",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_6b784233ca8260ae941cfb2e463e2655",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_016b9dc8101e3160a07e06342594055a",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_5f5ccd32a9ec638857a453d4747cc838",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_4288a456ec6c95ba0cab73235bf579fb",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_138662e7e3272c0e91274bd11c637228",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_3701e870b9149b748d1bbd69b31de883",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_dd302a372095e397fc06a694141d2702",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_82b111b630acead89e589dda39aed19c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_b8b8eafa0d3349b3922a51a3a2a18b59",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_10fde125dc339e2af8b2cdf7f81b513e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0035}"
+    },
+    {
+      "index": 54,
+      "label": "msg_40a863537e32574d42cb7e4dca68eef0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "msg_f7c0241195ea85d504bf0a81b0a7ff73",
+      "flags": 0,
+      "text": "{VAR:BDFF:0037}"
+    },
+    {
+      "index": 56,
+      "label": "msg_9cb9724fc09f425c402624e239f0d10f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0038}"
+    },
+    {
+      "index": 57,
+      "label": "msg_3e042177f8c0df14cad010038e106d6a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_9b7db764f9bcf629c57113c8d2ca2f8b",
+      "flags": 0,
+      "text": "{VAR:BDFF:003A}"
+    },
+    {
+      "index": 59,
+      "label": "msg_cd760fabbf190f6b023963344a9aa09c",
+      "flags": 0,
+      "text": "{VAR:BDFF:003B}"
+    },
+    {
+      "index": 60,
+      "label": "msg_3b75f0bae5bcf7ccf51afe1898251e36",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_9fd75c7778876cbb2e345d68ff1aafe2",
+      "flags": 0,
+      "text": "{VAR:BDFF:003D}"
+    },
+    {
+      "index": 62,
+      "label": "mystery_card_t_63",
+      "flags": 0,
+      "text": "{VAR:012F:000E}"
+    },
+    {
+      "index": 63,
+      "label": "mystery_card_t_64",
+      "flags": 0,
+      "text": "Distorsi spesial terdeteksi!"
+    }
+  ]
+}

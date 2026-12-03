@@ -1,0 +1,565 @@
+{
+  "category": "common",
+  "stem": "trainermemo",
+  "rel_dat_path": "ik_message/dat/English/common/trainermemo.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_7b88f11cd85f28c8813e484d46511baa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "trmemo_01_00",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Hardy{VAR:FF00:0000}."
+    },
+    {
+      "index": 2,
+      "label": "trmemo_01_01",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Lonely{VAR:FF00:0000}."
+    },
+    {
+      "index": 3,
+      "label": "trmemo_01_02",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Brave{VAR:FF00:0000}."
+    },
+    {
+      "index": 4,
+      "label": "trmemo_01_03",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Adamant{VAR:FF00:0000}."
+    },
+    {
+      "index": 5,
+      "label": "trmemo_01_04",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Naughty{VAR:FF00:0000}."
+    },
+    {
+      "index": 6,
+      "label": "trmemo_01_05",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Bold{VAR:FF00:0000}."
+    },
+    {
+      "index": 7,
+      "label": "trmemo_01_06",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Docile{VAR:FF00:0000}."
+    },
+    {
+      "index": 8,
+      "label": "trmemo_01_07",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Relaxed{VAR:FF00:0000}."
+    },
+    {
+      "index": 9,
+      "label": "trmemo_01_08",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Impish{VAR:FF00:0000}."
+    },
+    {
+      "index": 10,
+      "label": "trmemo_01_09",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Lax{VAR:FF00:0000}."
+    },
+    {
+      "index": 11,
+      "label": "trmemo_01_10",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Timid{VAR:FF00:0000}."
+    },
+    {
+      "index": 12,
+      "label": "trmemo_01_11",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Hasty{VAR:FF00:0000}."
+    },
+    {
+      "index": 13,
+      "label": "trmemo_01_12",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Serious{VAR:FF00:0000}."
+    },
+    {
+      "index": 14,
+      "label": "trmemo_01_13",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Jolly{VAR:FF00:0000}."
+    },
+    {
+      "index": 15,
+      "label": "trmemo_01_14",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Naive{VAR:FF00:0000}."
+    },
+    {
+      "index": 16,
+      "label": "trmemo_01_15",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Modest{VAR:FF00:0000}."
+    },
+    {
+      "index": 17,
+      "label": "trmemo_01_16",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Mild{VAR:FF00:0000}."
+    },
+    {
+      "index": 18,
+      "label": "trmemo_01_17",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Quiet{VAR:FF00:0000}."
+    },
+    {
+      "index": 19,
+      "label": "trmemo_01_18",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Bashful{VAR:FF00:0000}."
+    },
+    {
+      "index": 20,
+      "label": "trmemo_01_19",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Rash{VAR:FF00:0000}."
+    },
+    {
+      "index": 21,
+      "label": "trmemo_01_20",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Calm{VAR:FF00:0000}."
+    },
+    {
+      "index": 22,
+      "label": "trmemo_01_21",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Gentle{VAR:FF00:0000}."
+    },
+    {
+      "index": 23,
+      "label": "trmemo_01_22",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Sassy{VAR:FF00:0000}."
+    },
+    {
+      "index": 24,
+      "label": "trmemo_01_23",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Careful{VAR:FF00:0000}."
+    },
+    {
+      "index": 25,
+      "label": "trmemo_01_24",
+      "flags": 0,
+      "text": "Pokémon ini punya sifat {VAR:FF00:0008}Quirky{VAR:FF00:0000}."
+    },
+    {
+      "index": 26,
+      "label": "trmemo_02_01_01",
+      "flags": 0,
+      "text": "Kami pertama kali bertemu pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000}.\nLokasi: {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000}\n\nSaat itu, Pokémon ini Lv. {VAR:0202:0003}."
+    },
+    {
+      "index": 27,
+      "label": "trmemo_02_01_02",
+      "flags": 4,
+      "text": "Sepertinya pertama bertemu pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000}.\nLokasi: {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000}\n\nSejauh yang aku tahu, Pokémon ini\nLv. {VAR:0202:0003} saat itu."
+    },
+    {
+      "index": 28,
+      "label": "trmemo_02_02_01",
+      "flags": 4,
+      "text": "Aku dapat Pokémon ini pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000},\ndari {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000}.\n\nSaat kudapat, Pokémon ini Lv. {VAR:0202:0003}."
+    },
+    {
+      "index": 29,
+      "label": "trmemo_02_02_02",
+      "flags": 4,
+      "text": "Sepertinya datang ke Trainer aslinya pada\n{VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000} dari {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000}.\n\nSejauh yang aku tahu, Pokémon ini\nLv. {VAR:0202:0003} saat itu."
+    },
+    {
+      "index": 30,
+      "label": "trmemo_02_03_01",
+      "flags": 4,
+      "text": "Pertama bertemu saat menetas dari Telur.\nAku sempat menerima Telur ini pada {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005}\ndari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nTelur menetas pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000} saat aku\n{VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 31,
+      "label": "trmemo_02_03_02",
+      "flags": 4,
+      "text": "Sepertinya menetas dari Telur yang\nditerima pada {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005}, yang didapat\nTrainer aslinya dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nRupanya Telur menetas pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000},\nsaat {VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 32,
+      "label": "trmemo_02_04_01",
+      "flags": 4,
+      "text": "Pertama bertemu saat menetas dari Telur.\nAku menerima Telur ini pada {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005}\ndari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nTelur menetas pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000} saat aku\n{VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 33,
+      "label": "trmemo_02_04_02",
+      "flags": 4,
+      "text": "Sepertinya menetas dari Telur yang\nditemukan pada {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005}, yang didapat\nTrainer aslinya dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nRupanya Telur menetas pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000},\nsaat {VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 34,
+      "label": "trmemo_02_05_01",
+      "flags": 0,
+      "text": "Kami bertemu dalam pertemuan takdir saat\nmasih Lv. {VAR:0202:0003}.\n\nAsalnya dari {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000},\npada tanggal {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000}."
+    },
+    {
+      "index": 35,
+      "label": "trmemo_02_05_02",
+      "flags": 4,
+      "text": "Sepertinya bertemu Trainer aslinya dalam\npertemuan takdir saat masih Lv. {VAR:0202:0003}.\n\nTanggalnya {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000}, dan sepertinya\nberasal dari {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000}."
+    },
+    {
+      "index": 36,
+      "label": "trmemo_02_06_01",
+      "flags": 0,
+      "text": "Kami bertemu dalam pertemuan takdir saat\nmenetas dari Telur yang kudapat {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005},\ndari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nTelur menetas pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000}, saat aku\n{VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 37,
+      "label": "trmemo_02_06_02",
+      "flags": 4,
+      "text": "Rupanya bertemu Trainer aslinya dalam\npertemuan takdir saat menetas dari Telur\nyang diterima pada {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005},\ndari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nSepertinya Telur menetas {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000}\n{VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 38,
+      "label": "trmemo_02_07_01",
+      "flags": 4,
+      "text": "Ia melintasi ruang dan waktu untuk kembali\npadaku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}."
+    },
+    {
+      "index": 39,
+      "label": "trmemo_02_07_02",
+      "flags": 4,
+      "text": "Sepertinya ia melintasi ruang dan waktu\nuntuk menemuiku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}."
+    },
+    {
+      "index": 40,
+      "label": "trmemo_02_08_01",
+      "flags": 4,
+      "text": "Ia melintasi ruang dan waktu untuk kembali\npadaku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000},\ntempat kami bertemu dalam pertemuan takdir!"
+    },
+    {
+      "index": 41,
+      "label": "trmemo_02_08_02",
+      "flags": 4,
+      "text": "Sepertinya ia melintasi ruang dan waktu\nuntuk menemuiku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000},\ntempatnya bertemu Trainer asli dalam pertemuan takdir."
+    },
+    {
+      "index": 42,
+      "label": "trmemo_02_09_01",
+      "flags": 4,
+      "text": "Ia melintasi ruang dan waktu untuk kembali\npadaku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nBikin nostalgia saja!"
+    },
+    {
+      "index": 43,
+      "label": "trmemo_02_09_02",
+      "flags": 4,
+      "text": "Sepertinya ia melintasi ruang dan waktu\nuntuk menemuiku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nBikin nostalgia saja!"
+    },
+    {
+      "index": 44,
+      "label": "trmemo_02_10_01",
+      "flags": 4,
+      "text": "Ia melintasi ruang dan waktu untuk kembali\npadaku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000},\ntempat kami bertemu dalam pertemuan takdir!\nBikin nostalgia saja!"
+    },
+    {
+      "index": 45,
+      "label": "trmemo_02_10_02",
+      "flags": 4,
+      "text": "Sepertinya ia melintasi ruang dan waktu\nuntuk menemuiku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000},\ntempatnya bertemu Trainer asli dalam pertemuan takdir.\nBikin nostalgia saja!"
+    },
+    {
+      "index": 46,
+      "label": "trmemo_02_11_01",
+      "flags": 4,
+      "text": "Aku dapat Pokémon ini pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000},\ndari {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000}.\n\nSaat kudapat, Pokémon ini Lv. {VAR:0202:0003}."
+    },
+    {
+      "index": 47,
+      "label": "trmemo_02_11_02",
+      "flags": 4,
+      "text": "Sepertinya datang ke Trainer aslinya pada\n{VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000} dari {VAR:FF00:0008}{VAR:0105:0004}{VAR:FF00:0000}.\n\nSejauh yang aku tahu, Pokémon ini\nLv. {VAR:0202:0003} saat itu."
+    },
+    {
+      "index": 48,
+      "label": "trmemo_02_12_01",
+      "flags": 4,
+      "text": "Pertama bertemu saat menetas dari Telur.\nAku sempat menerima Telur ini pada {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005}\ndari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nTelur menetas pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000} saat aku\n{VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 49,
+      "label": "trmemo_02_12_02",
+      "flags": 4,
+      "text": "Sepertinya menetas dari Telur yang\nditerima pada {VAR:0201:0006}/{VAR:0201:0007}/20{VAR:0201:0005}, yang didapat\nTrainer aslinya dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}.\nRupanya Telur menetas pada {VAR:0201:0001}/{VAR:0201:0002}/20{VAR:0201:0000},\nsaat {VAR:FF00:0008}{VAR:01D3:0004}{VAR:FF00:0000}!"
+    },
+    {
+      "index": 50,
+      "label": "trmemo_02_13_01",
+      "flags": 4,
+      "text": "Ia melintasi ruang dan waktu untuk kembali\npadaku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}."
+    },
+    {
+      "index": 51,
+      "label": "trmemo_02_13_02",
+      "flags": 4,
+      "text": "Ia melintasi ruang dan waktu untuk kembali\npadaku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}, tempat kami\nbertemu dalam pertemuan takdir!"
+    },
+    {
+      "index": 52,
+      "label": "trmemo_02_13_03",
+      "flags": 4,
+      "text": "Sepertinya ia melintasi ruang dan waktu\nuntuk menemuiku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000}."
+    },
+    {
+      "index": 53,
+      "label": "trmemo_02_13_04",
+      "flags": 4,
+      "text": "Sepertinya ia melintasi ruang dan waktu\nuntuk menemuiku dari {VAR:FF00:0008}{VAR:0105:0008}{VAR:FF00:0000},\ntempatnya bertemu Trainer asli dalam pertemuan takdir."
+    },
+    {
+      "index": 54,
+      "label": "trmemo_03_01_00",
+      "flags": 4,
+      "text": "Suka sekali makan!"
+    },
+    {
+      "index": 55,
+      "label": "trmemo_03_01_01",
+      "flags": 4,
+      "text": "Sering tidur siang!"
+    },
+    {
+      "index": 56,
+      "label": "trmemo_03_01_02",
+      "flags": 4,
+      "text": "Sering ketiduran!"
+    },
+    {
+      "index": 57,
+      "label": "trmemo_03_01_03",
+      "flags": 4,
+      "text": "Sering memberantakkan barang!"
+    },
+    {
+      "index": 58,
+      "label": "trmemo_03_01_04",
+      "flags": 4,
+      "text": "Suka bersantai!"
+    },
+    {
+      "index": 59,
+      "label": "trmemo_03_02_00",
+      "flags": 4,
+      "text": "Bangga dengan kekuatannya!"
+    },
+    {
+      "index": 60,
+      "label": "trmemo_03_02_01",
+      "flags": 4,
+      "text": "Suka mengamuk!"
+    },
+    {
+      "index": 61,
+      "label": "trmemo_03_02_02",
+      "flags": 4,
+      "text": "Agak mudah naik darah!"
+    },
+    {
+      "index": 62,
+      "label": "trmemo_03_02_03",
+      "flags": 4,
+      "text": "Suka bertarung!"
+    },
+    {
+      "index": 63,
+      "label": "trmemo_03_02_04",
+      "flags": 4,
+      "text": "Mudah naik darah!"
+    },
+    {
+      "index": 64,
+      "label": "trmemo_03_03_00",
+      "flags": 4,
+      "text": "Punya tubuh yang kokoh!"
+    },
+    {
+      "index": 65,
+      "label": "trmemo_03_03_01",
+      "flags": 4,
+      "text": "Tahan banting menerima serangan!"
+    },
+    {
+      "index": 66,
+      "label": "trmemo_03_03_02",
+      "flags": 4,
+      "text": "Sangat gigih!"
+    },
+    {
+      "index": 67,
+      "label": "trmemo_03_03_03",
+      "flags": 4,
+      "text": "Punya daya tahan yang bagus!"
+    },
+    {
+      "index": 68,
+      "label": "trmemo_03_03_04",
+      "flags": 4,
+      "text": "Punya ketekunan yang tinggi!"
+    },
+    {
+      "index": 69,
+      "label": "trmemo_03_04_00",
+      "flags": 4,
+      "text": "Suka berlari!"
+    },
+    {
+      "index": 70,
+      "label": "trmemo_03_04_01",
+      "flags": 4,
+      "text": "Peka terhadap suara!"
+    },
+    {
+      "index": 71,
+      "label": "trmemo_03_04_02",
+      "flags": 4,
+      "text": "Ceroboh dan konyol!"
+    },
+    {
+      "index": 72,
+      "label": "trmemo_03_04_03",
+      "flags": 4,
+      "text": "Agak suka melucu!"
+    },
+    {
+      "index": 73,
+      "label": "trmemo_03_04_04",
+      "flags": 4,
+      "text": "Cepat kabur!"
+    },
+    {
+      "index": 74,
+      "label": "trmemo_03_05_00",
+      "flags": 4,
+      "text": "Rasa ingin tahunya tinggi!"
+    },
+    {
+      "index": 75,
+      "label": "trmemo_03_05_01",
+      "flags": 4,
+      "text": "Suka usil!"
+    },
+    {
+      "index": 76,
+      "label": "trmemo_03_05_02",
+      "flags": 4,
+      "text": "Dia benar-benar licik!"
+    },
+    {
+      "index": 77,
+      "label": "trmemo_03_05_03",
+      "flags": 4,
+      "text": "Dia sering melamun!"
+    },
+    {
+      "index": 78,
+      "label": "trmemo_03_05_04",
+      "flags": 4,
+      "text": "Dia sangat pemilih!"
+    },
+    {
+      "index": 79,
+      "label": "trmemo_03_06_00",
+      "flags": 4,
+      "text": "Dia berkemauan keras!"
+    },
+    {
+      "index": 80,
+      "label": "trmemo_03_06_01",
+      "flags": 4,
+      "text": "Dia agak suka pamer!"
+    },
+    {
+      "index": 81,
+      "label": "trmemo_03_06_02",
+      "flags": 4,
+      "text": "Dia sangat pembangkang!"
+    },
+    {
+      "index": 82,
+      "label": "trmemo_03_06_03",
+      "flags": 4,
+      "text": "Dia tidak mau kalah!"
+    },
+    {
+      "index": 83,
+      "label": "trmemo_03_06_04",
+      "flags": 4,
+      "text": "Dia agak keras kepala!"
+    },
+    {
+      "index": 84,
+      "label": "msg_c04e3078eb2ac4ed63c9e4d571765ec9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0054}"
+    },
+    {
+      "index": 85,
+      "label": "msg_ae39644c441038ad2a5f197118419b0c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0055}"
+    },
+    {
+      "index": 86,
+      "label": "msg_8c47781bb01c4e67efc15679ab3ebc49",
+      "flags": 0,
+      "text": "{VAR:BDFF:0056}"
+    },
+    {
+      "index": 87,
+      "label": "msg_dc121854d3c56cf6c48c045844091926",
+      "flags": 0,
+      "text": "{VAR:BDFF:0057}"
+    },
+    {
+      "index": 88,
+      "label": "msg_092676d9ca3b54f2d746c48f760a5e49",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_90289aae41b4ad9508b46fa4abdbf632",
+      "flags": 0,
+      "text": "{VAR:BDFF:0059}"
+    },
+    {
+      "index": 90,
+      "label": "msg_a7e8e5ac4bfc1035c3aa1dfdd9ca3738",
+      "flags": 0,
+      "text": "{VAR:BDFF:005A}"
+    },
+    {
+      "index": 91,
+      "label": "msg_dfb0588804314b04bc895564c727b764",
+      "flags": 0,
+      "text": "{VAR:BDFF:005B}"
+    },
+    {
+      "index": 92,
+      "label": "msg_c12db0428fe759087b7846320e35dd4f",
+      "flags": 0,
+      "text": "{VAR:BDFF:005C}"
+    }
+  ]
+}

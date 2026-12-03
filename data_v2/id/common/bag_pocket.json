@@ -1,0 +1,61 @@
+{
+  "category": "common",
+  "stem": "bag_pocket",
+  "rel_dat_path": "ik_message/dat/English/common/bag_pocket.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "str_pocketname_001",
+      "flags": 0,
+      "text": "Obat-obatan"
+    },
+    {
+      "index": 1,
+      "label": "str_pocketname_002",
+      "flags": 0,
+      "text": "Poké Ball"
+    },
+    {
+      "index": 2,
+      "label": "str_pocketname_003",
+      "flags": 0,
+      "text": "Item Battle"
+    },
+    {
+      "index": 3,
+      "label": "str_pocketname_004",
+      "flags": 0,
+      "text": "Berry"
+    },
+    {
+      "index": 4,
+      "label": "str_pocketname_005",
+      "flags": 4,
+      "text": "Item Lainnya"
+    },
+    {
+      "index": 5,
+      "label": "str_pocketname_006",
+      "flags": 0,
+      "text": "TM"
+    },
+    {
+      "index": 6,
+      "label": "str_pocketname_007",
+      "flags": 0,
+      "text": "Harta Karun"
+    },
+    {
+      "index": 7,
+      "label": "str_pocketname_009",
+      "flags": 0,
+      "text": "Item Penting"
+    },
+    {
+      "index": 8,
+      "label": "str_pocketname_010",
+      "flags": 0,
+      "text": "Mega Stone"
+    }
+  ]
+}

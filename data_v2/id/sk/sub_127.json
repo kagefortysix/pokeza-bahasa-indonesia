@@ -1,0 +1,433 @@
+{
+  "category": "sk",
+  "stem": "sub_127",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_127.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_127_001_talk_01",
+      "flags": 0,
+      "text": "Hanya ada satu Pokémon dengan tubuh plasma\nyang bisa menyusup ke peralatan rumah tangga...{VAR:0114:01A8}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_127_001_talk_02",
+      "flags": 0,
+      "text": "Tentu saja kita bicara soal Rotom!{VAR:0114:01A9}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_127_001_talk_03",
+      "flags": 4,
+      "text": "Kulihat kamu punya Rotom Phone!{VAR:0114:01A8}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_127_001_talk_04",
+      "flags": 0,
+      "text": "Rotom Phone itu berharga banget! Jumlahnya\ngak mungkin tak terbatas. Gak cukup banyak{VAR:BE00}\nRotom di dunia ini buat itu!{VAR:0114:01A9}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_127_001_talk_05",
+      "flags": 0,
+      "text": "Rotom Phone memang hebat, tapi Rotom baru\nbenar-benar bersinar saat masuk ke perabotan!{VAR:0114:01A8}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_127_001_talk_06",
+      "flags": 0,
+      "text": "Mau bertarung lawan berbagai wujud Rotom\nsaat merasuki macam-macam peralatan?{VAR:0114:01A8}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_127_001_talk_07",
+      "flags": 4,
+      "text": "Kalau mau, bilang saja padaku!{VAR:0114:01A8}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_127_001_talk_08",
+      "flags": 4,
+      "text": "Penasaran perabotan apa yang akan dimasuki\nRotom!{VAR:0114:01A9}"
+    },
+    {
+      "index": 8,
+      "label": "msg_01246973bc4b625a9fc84d59720ecc23",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_127_010_talk_01",
+      "flags": 4,
+      "text": "Sudah siap bertarung melawan berbagai wujud\nRotom?{VAR:0114:01A8}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_127_010_select_01",
+      "flags": 0,
+      "text": "Ya!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_127_010_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_127_010_talk_02",
+      "flags": 0,
+      "text": "Jangan bikin kami penasaran! Ayo lawan Rotom!{VAR:0114:01A8}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_127_010_talk_03",
+      "flags": 0,
+      "text": "Inilah Rotom yang memukau dan luar biasa!\nSaksikan saat ia merasuki aneka peralatan!{VAR:BE00}\nMemperkenalkan Rotom pertama kita...{VAR:0114:01A8}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_127_010_wait_01",
+      "flags": 4,
+      "text": "Penasaran perabotan apa yang akan dimasuki\nRotom!{VAR:0114:01A9}"
+    },
+    {
+      "index": 15,
+      "label": "msg_87c23282e505fc80a6f7047ed1d5f34c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_127_010_btl_01",
+      "flags": 0,
+      "text": "Heat Rotom! Itu nama Rotom saat ia\nmerasuki oven microwave seperti ini!{VAR:0114:01A8}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_127_010_btl_02",
+      "flags": 0,
+      "text": "Heat Rotom adalah Pokémon tipe Electric dan\nFire! Dan lihat—ia bukan tipe Ghost lagi!{VAR:0114:01A9}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_127_010_btl_03",
+      "flags": 4,
+      "text": "Dalam wujud ini, ia bisa mempelajari jurus\nOverheat!{VAR:0114:01A8}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_127_010_btl_04",
+      "flags": 4,
+      "text": "Kalau Heat Rotom senang, masakanmu renyah\ndan juicy. Kalau tidak... selamat makan gosong!{VAR:0114:01A9}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_127_010_btl_05",
+      "flags": 4,
+      "text": "Di pertarungan Pokémon ini, aku akan pamerkan\nkehebatan terbaik dari Rotom!{VAR:0114:01A8}"
+    },
+    {
+      "index": 21,
+      "label": "msg_67e5fb4d6ee6f836d25729f2d24762d3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_127_011_talk_01",
+      "flags": 0,
+      "text": "Bisa rasakan PANASNYA Heat Rotom tadi?!{VAR:0114:01A8}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_127_011_talk_02",
+      "flags": 0,
+      "text": "Berikutnya—Wash Rotom! Itu sebutan untuk\nRotom yang merasuki mesin cuci!{VAR:0114:01A8}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_127_011_talk_03",
+      "flags": 4,
+      "text": "Aku kebanjiran semangat!{VAR:0114:01A9}"
+    },
+    {
+      "index": 25,
+      "label": "msg_f27440cffaab921212628be15917e1ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_127_011_btl_01",
+      "flags": 0,
+      "text": "Wash Rotom adalah Pokémon tipe Electric\ndan Water!{VAR:0114:01A8}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_127_011_btl_02",
+      "flags": 4,
+      "text": "Dalam wujud ini, ia bisa belajar jurus\nHydro Pump! Mikirinnya aja MEMOMPA semangat!{VAR:0114:01A9}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_127_011_btl_03",
+      "flags": 4,
+      "text": "Ia penuh perhatian—baru mau mulai mencuci\ncucian kalau kamu sudah kasih deterjen!{VAR:0114:01A8}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_127_011_btl_04",
+      "flags": 0,
+      "text": "Tapi selalu ada risiko rumahmu kebanjiran!{VAR:0114:01A9}"
+    },
+    {
+      "index": 30,
+      "label": "msg_66ff07199f2d91cef361c6dcf25a989c",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_127_012_talk_01",
+      "flags": 4,
+      "text": "Pasti Wash Rotom sudah membilas bersih\nsemua keraguanmu padanya!{VAR:0114:01A8}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_127_012_talk_02",
+      "flags": 0,
+      "text": "Selanjutnya, ada Rotom yang mengambil alih\nmesin pemotong rumput... Mow Rotom!{VAR:0114:01A8}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_127_012_talk_03",
+      "flags": 0,
+      "text": "Ini dia mo-men yang kita tunggu-tunggu!{VAR:0114:01A9}"
+    },
+    {
+      "index": 34,
+      "label": "msg_c4a39fc941053b9b8d1a46f54e8fd7f6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_127_012_btl_01",
+      "flags": 0,
+      "text": "Mow Rotom adalah Pokémon tipe Electric\ndan Grass!{VAR:0114:01A8}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_127_012_btl_02",
+      "flags": 4,
+      "text": "Dalam wujud ini, ia bisa mempelajari jurus\nLeaf Storm!{VAR:0114:01A9}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_127_012_btl_03",
+      "flags": 0,
+      "text": "Pertanyaannya cuma apakah halamanmu cukup\nluas untuk ia pangkas.{VAR:0114:01A8}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_127_012_btl_04",
+      "flags": 4,
+      "text": "Ia melenggang sombong sambil sebar potongan\nrumput ke mana-mana... Dasar biang onar!{VAR:0114:01A9}"
+    },
+    {
+      "index": 39,
+      "label": "msg_c5e5408cc467e498e6d43f9fc33eaafc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_127_013_talk_01",
+      "flags": 0,
+      "text": "Tenaga babat Mow Rotom memang memukau,\nkan?{VAR:0114:01A8}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_127_013_talk_02",
+      "flags": 0,
+      "text": "Berikutnya adalah Fan Rotom! Itu nama untuk\nRotom yang merasuki kipas angin!{VAR:0114:01A8}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_127_013_talk_03",
+      "flags": 0,
+      "text": "Sungguh fan-tastis!{VAR:0114:01A9}"
+    },
+    {
+      "index": 43,
+      "label": "msg_ed286ffcfd738d3aa24b6d56463450ed",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_127_013_btl_01",
+      "flags": 0,
+      "text": "Fan Rotom adalah Pokémon tipe Electric\ndan Flying!{VAR:0114:01A8}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_127_013_btl_02",
+      "flags": 4,
+      "text": "Dalam wujud ini, ia bisa mempelajari jurus\nAir Slash!{VAR:0114:01A9}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_127_013_btl_03",
+      "flags": 4,
+      "text": "Dan karena Rotom mengerti perintah suara,\nmenyuruhnya pakai jurus itu semudah angin!{VAR:0114:01A8}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_127_013_btl_04",
+      "flags": 0,
+      "text": "Tapi ia juga lumayan usil... Tak pernah tahu\nkapan ia bakal meniup terbang dokumen pentingmu!{VAR:0114:01A9}"
+    },
+    {
+      "index": 48,
+      "label": "msg_03ebfface99338245d7783fa251e8851",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_127_014_talk_01",
+      "flags": 4,
+      "text": "Aku yakin Fan Rotom juga bikin kamu\nterhempas kagum!{VAR:0114:01A8}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_127_014_talk_02",
+      "flags": 4,
+      "text": "Dan yang terakhir, Frost Rotom! Itu sebutan\nuntuk Rotom saat merasuki kulkas.{VAR:0114:01A8}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_127_014_talk_03",
+      "flags": 0,
+      "text": "Saking kerennya sampai bikin menggigil!{VAR:0114:01A9}"
+    },
+    {
+      "index": 52,
+      "label": "msg_665e4a7f5ef5fd0d53f169a50ad87025",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_127_014_btl_01",
+      "flags": 0,
+      "text": "Frost Rotom adalah Pokémon tipe Electric\ndan Ice!{VAR:0114:01A8}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_127_014_btl_02",
+      "flags": 4,
+      "text": "Dalam wujud ini, ia bisa mempelajari\njurus Blizzard!{VAR:0114:01A9}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_127_014_btl_03",
+      "flags": 4,
+      "text": "Ia bikin ulah dengan membekukan sekelilingnya!\nHmm, kayaknya itu kurang menarik ya...{VAR:0114:01A8}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_127_014_btl_04",
+      "flags": 0,
+      "text": "Ngomong-ngomong, kudengar perubahan wujud\nRotom ada hubungannya sama motor khususnya!{VAR:0114:01A9}"
+    },
+    {
+      "index": 57,
+      "label": "msg_6cdffffe6b6d101981cf34c2e66fa4d6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0039}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_127_015_talk_01",
+      "flags": 4,
+      "text": "Aku keasyikan nyerocos soal Rotom sampai\ngak sadar pertarungannya sudah selesai!{VAR:0114:01A8}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_127_015_talk_02",
+      "flags": 4,
+      "text": "Di wilayah Galar, kamu bisa lihat Rotom sibuk\nbekerja sebagai Drone Rotom dan Rotom Bike.{VAR:0114:01A8}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_127_015_talk_03",
+      "flags": 0,
+      "text": "Tapi ingat: Rotom itu jahilnya luar biasa!{VAR:0114:01A9}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_127_015_talk_04",
+      "flags": 0,
+      "text": "Tingkah Rotom saat merasuki peralatan listrik\nmemang kadang susah dikendalikan.{VAR:0114:01A8}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_127_015_talk_05",
+      "flags": 4,
+      "text": "Tapi Trainer sepertimu pasti gak kesulitan\nmenguasai semua wujudnya dalam bertarung!{VAR:0114:01A9}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_127_015_talk_06",
+      "flags": 0,
+      "text": "Karena itu, kami senang memberimu katalog\nyang bisa dipakai mengubah wujud Rotom!{VAR:0114:01A8}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_127_015_talk_07",
+      "flags": 0,
+      "text": "Coba pakai katalog itu kalau kamu berhasil\nmenangkap Rotom liar di suatu tempat.{VAR:0114:01A8}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_127_015_talk_08",
+      "flags": 4,
+      "text": "Aku yakin Rotom akan punya lebih banyak wujud\nseiring ditemukannya alat dan perangkat baru.{VAR:0114:01A8}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_127_015_talk_09",
+      "flags": 4,
+      "text": "Dengan kata lain, potensi Rotom tak terbatas!\nInfinite Rotom... Ide yang sangat menggugah!{VAR:0114:01A9}"
+    },
+    {
+      "index": 67,
+      "label": "msg_44b389687250ea3eda0b1c22e19cf506",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_127_255_talk_01",
+      "flags": 0,
+      "text": "Sudahkah kamu memakai Rotom Catalog untuk\nmengubah wujud Rotom?{VAR:0114:01A8}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_127_255_talk_02",
+      "flags": 0,
+      "text": "Siapa tahu... Suatu hari nanti kamu bakal lihat\nRotom bikin ulah di peralatan rumahmu!{VAR:0114:01A9}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_127_255_talk_03",
+      "flags": 0,
+      "text": "Bzzz-zzzrt!"
+    }
+  ]
+}

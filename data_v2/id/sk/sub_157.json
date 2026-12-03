@@ -1,0 +1,109 @@
+{
+  "category": "sk",
+  "stem": "sub_157",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_157.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_157_01_talk_01",
+      "flags": 0,
+      "text": "Kak {VAR:0100:0000}.{VAR:0114:01C4}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_157_01_talk_02",
+      "flags": 4,
+      "text": "Saya pegawai Quasartico Inc. yang bertugas\nmengelola Wild Zone di kota ini.{VAR:0114:01C4}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_157_01_talk_03",
+      "flags": 4,
+      "text": "Sayangnya, kami menerima laporan Pokémon\nliar bertingkah aneh di Wild Zone 8.{VAR:0114:01C4}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_157_01_talk_04",
+      "flags": 4,
+      "text": "Maaf merepotkanmu, tapi saya ingin minta\nbantuanmu untuk menyelidiki situasi ini.{VAR:0114:01C4}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_157_01_talk_05",
+      "flags": 4,
+      "text": "Jika kamu bersedia membantu, tolong cari\ntahu apa yang terjadi di Wild Zone 8.{VAR:0114:01C4}"
+    },
+    {
+      "index": 5,
+      "label": "msg_a8465c1bd6d1e20f8ab6d775983913cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_157_10_talk_01",
+      "flags": 0,
+      "text": "Saaa..."
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_157_10_talk_02",
+      "flags": 0,
+      "text": "GAST!"
+    },
+    {
+      "index": 8,
+      "label": "msg_7448a0ba4fe1da4b213a96877064f01e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_157_11_talk_01",
+      "flags": 0,
+      "text": "Sand?"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_157_11_talk_02",
+      "flags": 0,
+      "text": "Burrr?"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_157_11_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Selalu bisa diandalkan, Kak {VAR:0100:0000}.\nKamu tidak hanya menilai situasinya—tapi\nlangsung menyelesaikannya!{VAR:0114:01C4}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_157_11_talk_04",
+      "flags": 4,
+      "text": "Dugaan saya, para Sandygast itu datang dari\nHyperspace Lumiose dan langsung merasa{VAR:BE00}\nnyaman di sini.{VAR:BE01}\nSandile dan Pokémon lokal lainnya pasti\nsangat ketakutan karena mereka.{VAR:0114:01C4}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_157_11_talk_05",
+      "flags": 0,
+      "text": "Pernahkah kamu membaca entri Pokédex\nSandygast?{VAR:0114:01C4}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_157_11_talk_06",
+      "flags": 0,
+      "text": "“Dendam orang mati merasuki gundukan pasir\ndan menjadi Pokémon,” begitu tertulis...{VAR:BE01}\n“Sandygast menyukai sekop di kepalanya.”{VAR:0114:01C4}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_157_11_talk_07",
+      "flags": 4,
+      "text": "Makhluk yang lahir dari dendam mereka yang\ntelah tiada... Sungguh mengerikan.{VAR:0114:01C4}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_157_11_talk_08",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Baiklah, Kak {VAR:0100:0000}, saya harus\npergi dulu. Permisi.{VAR:0114:01C4}"
+    }
+  ]
+}

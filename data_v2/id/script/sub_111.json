@@ -1,0 +1,217 @@
+{
+  "category": "script",
+  "stem": "sub_111",
+  "rel_dat_path": "ik_message/dat/English/script/sub_111.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_9b1df47aa4fc418189b1f6dd3b96a5af",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_111_001_talk_02",
+      "flags": 0,
+      "text": "Chespin ini lagi... Selalu aja ngehadang\ntaksiku!{VAR:0114:0187}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_111_001_talk_03",
+      "flags": 0,
+      "text": "CHEEEH!!!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_111_001_talk_05",
+      "flags": 0,
+      "text": "Kenapa sih kamu ngajak ribut taksiku? Sana\nbertarung lawan Pokémon lain kayak yang lain!{VAR:0114:0187}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_111_001_talk_06",
+      "flags": 0,
+      "text": "Kamu Trainer, kan? Bisa tolong lawan Chespin\nyang agresif ini enggak?{VAR:BE01}\nKalau Pokémon lawan taksi, kayaknya bakal\nberakhir buruk buat dua-duanya...{VAR:0114:0187}"
+    },
+    {
+      "index": 5,
+      "label": "msg_e8dda565d3213781837f7cc3e44907f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_111_002_talk_01",
+      "flags": 0,
+      "text": "Bisa tolong kasih Chespin ini pertarungan\nPokémon yang layak sebagai Trainer?{VAR:0114:0187}"
+    },
+    {
+      "index": 7,
+      "label": "msg_5c40a4b7595b93113b75b8af743921c9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_111_010_sys_01",
+      "flags": 0,
+      "text": "Mau bertarung melawan Chespin?"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_111_010_select_01",
+      "flags": 4,
+      "text": "Boleh, ayo!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_111_010_select_02",
+      "flags": 0,
+      "text": "Enggak dulu"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_111_010_talk_01",
+      "flags": 0,
+      "text": "Cheeeh?!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_111_010_talk_02",
+      "flags": 0,
+      "text": "SPIN SPIN!"
+    },
+    {
+      "index": 13,
+      "label": "msg_908a7d4aac8e31769a78b62e68876866",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_111_011_talk_01",
+      "flags": 0,
+      "text": "CHEEEAAAH!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_111_011_sys_01",
+      "flags": 4,
+      "text": "Sepertinya Chespin belum mau mengakui\nkekalahannya!"
+    },
+    {
+      "index": 16,
+      "label": "msg_d73357b1053119970cf84acf732311ea",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_111_012_talk_01",
+      "flags": 0,
+      "text": "CHEAHHH!!!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_111_012_sys_01",
+      "flags": 4,
+      "text": "Sepertinya Chespin masih ingin bertarung\nlebih banyak lagi!"
+    },
+    {
+      "index": 19,
+      "label": "msg_10ecd85fd2c661ba5fd6158b282d3052",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_111_020_talk_01",
+      "flags": 0,
+      "text": "Cheah!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_111_020_sys_01",
+      "flags": 4,
+      "text": "Sepertinya Chespin masih ingin bertarung\nLEBIH banyak lagi..."
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_111_020_talk_02",
+      "flags": 0,
+      "text": "Pelan-pelan, Chespin!\nKamu terlalu menggebu-gebu!{VAR:0114:0187}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_111_020_talk_03",
+      "flags": 0,
+      "text": "Jujur ya, cara jadi lebih kuat itu kerja sama\nsama Trainer, bukan ngelawan mereka. Ya kan?{VAR:0114:0187}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_111_020_select_01",
+      "flags": 4,
+      "text": "Kurasa memang begitu"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_111_020_select_02",
+      "flags": 4,
+      "text": "Aku bisa bikin dia lebih kuat"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_111_020_talk_04",
+      "flags": 0,
+      "text": "Tuh, Trainer baik ini aja bilang gitu.\nMending kamu ikut dengannya saja, Chespin?{VAR:0114:0187}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_111_020_talk_05",
+      "flags": 0,
+      "text": "Cheah!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_111_020_talk_06",
+      "flags": 0,
+      "text": "Bagus deh! Sekarang kamu bisa minta bantuan\nTrainer ini biar makin kuat!{VAR:0114:0187}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_111_020_sys_02",
+      "flags": 0,
+      "text": "Kamu mendapatkan Chespin!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_111_020_talk_07",
+      "flags": 4,
+      "text": "Satu pesan terakhir dariku sebelum pergi...{VAR:BE01}\nIngat ya, Chespin: taksi itu buat dinaiki,\nbukan buat diajak bertarung!{VAR:0114:0187}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_111_020_talk_08",
+      "flags": 4,
+      "text": "Kalau sudah ada tempat kosong, kamu bisa bawa\nChespin ini. Jadi rapikan dulu Box-mu!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_111_020_talk_09",
+      "flags": 0,
+      "text": "Mantap! Sekarang kamu bisa bawa Chespin\nbersamamu, ya?{VAR:0114:0187}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_111_020_talk_10",
+      "flags": 0,
+      "text": "Cheh!"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_111_020_talk_11",
+      "flags": 0,
+      "text": "Jangan-jangan Chespin sengaja ngajak ribut\ntaksiku supaya bisa ketemu orang kayak kamu!{VAR:0114:0187}"
+    }
+  ]
+}

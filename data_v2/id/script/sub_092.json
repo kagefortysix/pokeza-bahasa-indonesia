@@ -1,0 +1,199 @@
+{
+  "category": "script",
+  "stem": "sub_092",
+  "rel_dat_path": "ik_message/dat/English/script/sub_092.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_fe723a5a31023171f1004ecb97edd3c3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_092_001_talk_01",
+      "flags": 0,
+      "text": "Komunitas penggemar Pumpkaboo lagi heboh banget\nsoal penemuan terbaru ini...{VAR:0114:0175}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_092_001_select_01",
+      "flags": 0,
+      "text": "“Penemuan terbaru”?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_092_001_select_02",
+      "flags": 0,
+      "text": "Heboh kenapa?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_092_001_talk_02",
+      "flags": 0,
+      "text": "Dulu Pumpkaboo dikelompokkan berdasar ukurannya:\nUkuran Kecil, Sedang, Besar, atau Super.{VAR:0114:0175}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_092_001_talk_03",
+      "flags": 0,
+      "text": "Namun!{VAR:0114:0175}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_092_001_talk_04",
+      "flags": 4,
+      "text": "Ternyata perbedaan di antara mereka bukan cuma\nsoal ukuran saja!{VAR:0114:0175}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_092_001_talk_05",
+      "flags": 0,
+      "text": "Jadi sekarang disebut Varietas Kecil, Varietas\nSedang, Varietas Besar, dan Varietas Jumbo.{VAR:0114:0175}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_092_001_talk_06",
+      "flags": 0,
+      "text": "Tidakkah menurutmu nama barunya terdengar\nseperti ras yang berbeda? Menurutku sih iya!{VAR:0114:0175}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_092_001_talk_07",
+      "flags": 4,
+      "text": "Aku ingin lihat apa mereka memang sebeda itu,\njadi aku mengoleksi berbagai varietas Pumpkaboo.{VAR:0114:0175}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_092_001_talk_08",
+      "flags": 0,
+      "text": "Tapi aku belum beruntung menemukan yang paling\nbesar, si Varietas Jumbo.{VAR:0114:0175}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_092_001_talk_09",
+      "flags": 0,
+      "text": "Katanya mereka muncul saat malam hari di\nWild Zone 15.{VAR:0114:0175}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_092_001_talk_10",
+      "flags": 0,
+      "text": "Tolong tangkapkan Pumpkaboo Varietas Jumbo\nuntukku ya!{VAR:0114:0175}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_092_001_talk_11",
+      "flags": 4,
+      "text": "Ukurannya bakal JAUH lebih besar dari Pumpkaboo\nyang kupunya ini, percaya atau tidak!{VAR:0114:0175}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_092_001_talk_12",
+      "flags": 4,
+      "text": "Oh, satu hal lagi! Tolong jangan bawa Pokémon\nalpha, ya.{VAR:BE01}\nSusah menentukan varietasnya kalau ukurannya\nsebesar alpha.{VAR:0114:0175}"
+    },
+    {
+      "index": 15,
+      "label": "msg_d72a5e6ac763e1dc655b45b10d2280ce",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_092_010_talk_01",
+      "flags": 0,
+      "text": "Kamu membawakan Pumpkaboo Varietas Jumbo\nuntukku?{VAR:0114:0175}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_092_010_select_01",
+      "flags": 0,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_092_010_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_092_010_talk_02",
+      "flags": 0,
+      "text": "Varietas Jumbo pun takkan cukup menampung\nantusiasku! Ayo, serahkan padaku sekarang!{VAR:0114:0175}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_092_010_talk_03",
+      "flags": 0,
+      "text": "Tolong bantu aku mencari Pumpkaboo\nVarietas Jumbo.{VAR:BE01}\nKatanya, mereka muncul di Wild Zone 15\nsaat malam hari.{VAR:0114:0175}"
+    },
+    {
+      "index": 21,
+      "label": "msg_a21469cf4c7327db1f2ce5c673e5e62a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_092_010_talk_05",
+      "flags": 4,
+      "text": "Alpha Varietas Jumbo!{VAR:BE01}\nJangan deh! Maksudku, bagus sih, tapi entah\nberapa banyak roh yang akan dibawa Pumpkaboo{VAR:BE00}\nsebesar ini ke alam baka.{VAR:0114:0175}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_092_010_talk_06",
+      "flags": 0,
+      "text": "Varietas Jumbo pun takkan cukup menampung\nkekecewaanku! Jangan Pokémon alpha lagi, ya.{VAR:0114:0175}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_092_010_talk_07",
+      "flags": 4,
+      "text": "Pumpkaboo Varietas Jumbo!{VAR:0114:0175}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_092_010_talk_08",
+      "flags": 0,
+      "text": "Jadi varietas ini membawa roh berukuran jumbo\nke alam baka dalam tubuh besarnya? Misterius!{VAR:0114:0175}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_092_010_talk_09",
+      "flags": 4,
+      "text": "Walau terlihat mirip, sekarang jelas kalau\nvarietas ini memang bentuk yang berbeda!{VAR:0114:0175}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_092_010_talk_10",
+      "flags": 0,
+      "text": "...Maafkan aku.{VAR:BE01}\nJujur aku tidak terlalu paham, tapi mana bisa\naku TAK yakin melihat ukuran Pokémon itu?!{VAR:0114:0175}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_092_010_talk_11",
+      "flags": 0,
+      "text": "Mulai sekarang, aku akan menempa jiwaku agar\nsuatu hari cukup besar bagi Varietas Jumbo!{VAR:0114:0175}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_092_010_talk_12",
+      "flags": 0,
+      "text": "Dari lubuk hatiku yang terdalam, terima kasih\nsudah membawakanku Pumpkaboo Varietas Jumbo.{VAR:0114:0175}"
+    },
+    {
+      "index": 30,
+      "label": "msg_05034c6e1da6e9dfc78b3766e1ec0865",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_092_255_talk_01",
+      "flags": 0,
+      "text": "Sekarang keempat varietas Pumpkaboo sudah ada,\nroh ukuran apa pun bisa diantar ke alam baka.{VAR:BE00}\nKalau butuh bantuan mereka, kabari aku ya!{VAR:0114:0175}"
+    }
+  ]
+}

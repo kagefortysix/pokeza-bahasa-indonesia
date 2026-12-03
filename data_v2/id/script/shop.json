@@ -1,0 +1,751 @@
+{
+  "category": "script",
+  "stem": "shop",
+  "rel_dat_path": "ik_message/dat/English/script/shop.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "shop_00",
+      "flags": 4,
+      "text": "Aku mau beli"
+    },
+    {
+      "index": 1,
+      "label": "shop_01",
+      "flags": 4,
+      "text": "Aku mau jual"
+    },
+    {
+      "index": 2,
+      "label": "shop_02",
+      "flags": 4,
+      "text": "Sudah cukup, terima kasih"
+    },
+    {
+      "index": 3,
+      "label": "msg_friendly_00",
+      "flags": 0,
+      "text": "Selamat datang di Poké Mart! Ada yang bisa\nkubantu?"
+    },
+    {
+      "index": 4,
+      "label": "msg_friendly_09",
+      "flags": 4,
+      "text": "Ada lagi yang bisa kubantu?"
+    },
+    {
+      "index": 5,
+      "label": "msg_friendly_10",
+      "flags": 0,
+      "text": "Silakan datang lagi!"
+    },
+    {
+      "index": 6,
+      "label": "msg_88fae4de9d692ab17f146fc4d8a894ac",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "shop_03",
+      "flags": 0,
+      "text": "UANGMU"
+    },
+    {
+      "index": 8,
+      "label": "msg_fde2196575905202b5af42d7656c278a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "shop_04",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 10,
+      "label": "shop_05",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0203:0000,002C}"
+    },
+    {
+      "index": 11,
+      "label": "shop_06",
+      "flags": 0,
+      "text": "+{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 12,
+      "label": "shop_07",
+      "flags": 0,
+      "text": "−{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 13,
+      "label": "shop_08",
+      "flags": 0,
+      "text": "+{VAR:0202:0000}"
+    },
+    {
+      "index": 14,
+      "label": "shop_10",
+      "flags": 0,
+      "text": "−{VAR:0202:0000}"
+    },
+    {
+      "index": 15,
+      "label": "msg_a3ef6ff861500421d2f117279f30e235",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "shop_13",
+      "flags": 0,
+      "text": "{VAR:0112:0000}"
+    },
+    {
+      "index": 17,
+      "label": "shop_14",
+      "flags": 4,
+      "text": "Tambah ke Daftar"
+    },
+    {
+      "index": 18,
+      "label": "shop_limit_01",
+      "flags": 4,
+      "text": "Stok:"
+    },
+    {
+      "index": 19,
+      "label": "shop_limit_02",
+      "flags": 0,
+      "text": "Habis"
+    },
+    {
+      "index": 20,
+      "label": "shop_limit_03",
+      "flags": 0,
+      "text": "Ringkasan Tukar Massal"
+    },
+    {
+      "index": 21,
+      "label": "shop_limit_04",
+      "flags": 0,
+      "text": "Tukar"
+    },
+    {
+      "index": 22,
+      "label": "shop_item_01",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 23,
+      "label": "shop_item_02",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 24,
+      "label": "shop_item_03",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 25,
+      "label": "shop_total_01",
+      "flags": 0,
+      "text": "Total"
+    },
+    {
+      "index": 26,
+      "label": "shop_title_01",
+      "flags": 0,
+      "text": "Ringkasan Beli Massal"
+    },
+    {
+      "index": 27,
+      "label": "shop_title_02",
+      "flags": 0,
+      "text": "Ringkasan Jual Massal"
+    },
+    {
+      "index": 28,
+      "label": "msg_7ef9dacce5b99849f6dfa561d4bce8ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_e853c0ef787fb60667376ec8aeb194a0",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_b9e894d01908b71701b5025e2034a5c1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_600ec7581a2056c33af3e68ef2390e52",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_5faf3086228dbf667791ded6a21e7fdc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_df48df60a57873edbb194c0dc8d9cc6e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_c786cc467789cdf275739841a7eb0dff",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "shop_talk_09",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu membeli {VAR:010A:0000}\ndan memasukkannya ke Tasmu.{VAR:BE01}"
+    },
+    {
+      "index": 36,
+      "label": "shop_talk_10",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu membeli {VAR:0202:0001} {VAR:010A:0000}\ndan memasukkannya ke Tasmu.{VAR:BE01}"
+    },
+    {
+      "index": 37,
+      "label": "shop_talk_11",
+      "flags": 0,
+      "text": "Kamu memasukkan semua belanjaanmu ke Tas!{VAR:BE01}"
+    },
+    {
+      "index": 38,
+      "label": "shop_talk_31",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapat {VAR:010A:0000}\ndan memasukkannya ke Tasmu.{VAR:BE01}"
+    },
+    {
+      "index": 39,
+      "label": "shop_talk_32",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapat {VAR:0202:0001} {VAR:010A:0000}\ndan memasukkannya ke Tasmu.{VAR:BE01}"
+    },
+    {
+      "index": 40,
+      "label": "shop_talk_33",
+      "flags": 0,
+      "text": "Kamu memasukkan item barumu ke Tas!{VAR:BE01}"
+    },
+    {
+      "index": 41,
+      "label": "shop_talk_34",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kamu mendapat TM {VAR:0107:0000} dan menyimpannya\ndi Tas.{VAR:BE01}"
+    },
+    {
+      "index": 42,
+      "label": "msg_bf2cac14ed1904d110d249c63020bfb5",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_b8ea6546764ac59a5d06db121a6c7fd7",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_8b31b3fba7e2c2853211a508661a344c",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_3b600c207c62e1d16bf0e6907578ab99",
+      "flags": 0,
+      "text": "{VAR:BDFF:002D}"
+    },
+    {
+      "index": 46,
+      "label": "msg_abc9810f530c3c75c1515f38f803003c",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_b180ae393c83baeac420455f6635bb37",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_b34288f372adffe152102fa599dfe1e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_226c73a56257c13ac07235600da10540",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_196591bde6e55e7e1b9e3f593259c566",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "msg_ee816afc992923492f24ab13056bb5f4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0033}"
+    },
+    {
+      "index": 52,
+      "label": "msg_19615a7d51256dc61ab0bf5b899fc389",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_3b8c2bc46e2125653940d8365b5aa3ae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0035}"
+    },
+    {
+      "index": 54,
+      "label": "msg_e4676c6ab44dccecc6d856a6c951f962",
+      "flags": 0,
+      "text": "{VAR:BDFF:0036}"
+    },
+    {
+      "index": 55,
+      "label": "shop_select_00",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 56,
+      "label": "shop_select_01",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 57,
+      "label": "shop_select_02",
+      "flags": 0,
+      "text": "Lanjut belanja"
+    },
+    {
+      "index": 58,
+      "label": "shop_select_03",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 59,
+      "label": "shop_guide_01",
+      "flags": 0,
+      "text": "Beli"
+    },
+    {
+      "index": 60,
+      "label": "shop_guide_02",
+      "flags": 0,
+      "text": "Jual"
+    },
+    {
+      "index": 61,
+      "label": "shop_guide_03",
+      "flags": 0,
+      "text": "Beli Massal"
+    },
+    {
+      "index": 62,
+      "label": "shop_guide_04",
+      "flags": 0,
+      "text": "Jual Massal"
+    },
+    {
+      "index": 63,
+      "label": "shop_guide_05",
+      "flags": 0,
+      "text": "Tentukan Jumlah"
+    },
+    {
+      "index": 64,
+      "label": "shop_guide_06",
+      "flags": 0,
+      "text": "Batal Pilih"
+    },
+    {
+      "index": 65,
+      "label": "shop_guide_07",
+      "flags": 0,
+      "text": "Konfirmasi"
+    },
+    {
+      "index": 66,
+      "label": "shop_guide_08",
+      "flags": 0,
+      "text": "Urutkan"
+    },
+    {
+      "index": 67,
+      "label": "shop_guide_09",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 68,
+      "label": "shop_guide_10",
+      "flags": 0,
+      "text": "Keluar"
+    },
+    {
+      "index": 69,
+      "label": "shop_guide_11",
+      "flags": 0,
+      "text": "Tukar Massal"
+    },
+    {
+      "index": 70,
+      "label": "shop_12",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 71,
+      "label": "shop_waza_00",
+      "flags": 0,
+      "text": "Kekuatan"
+    },
+    {
+      "index": 72,
+      "label": "msg_1b502394d18b87fa7f77d2c03def1297",
+      "flags": 0,
+      "text": "{VAR:BDFF:0048}"
+    },
+    {
+      "index": 73,
+      "label": "msg_75adc89e363280cde603c4260a65cbd1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0049}"
+    },
+    {
+      "index": 74,
+      "label": "msg_2e189db60863b03b9f41cd943574254d",
+      "flags": 0,
+      "text": "{VAR:BDFF:004A}"
+    },
+    {
+      "index": 75,
+      "label": "shop_waza_04",
+      "flags": 0,
+      "text": "{VAR:0107:0000}"
+    },
+    {
+      "index": 76,
+      "label": "shop_waza_id",
+      "flags": 0,
+      "text": "TM{VAR:0202:0000}"
+    },
+    {
+      "index": 77,
+      "label": "shop_waza_power",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 78,
+      "label": "shop_waza_power_nodeta",
+      "flags": 0,
+      "text": "—"
+    },
+    {
+      "index": 79,
+      "label": "shop_17",
+      "flags": 0,
+      "text": "——"
+    },
+    {
+      "index": 80,
+      "label": "msg_e957f4fface96b8f4102324e9afe7f9d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0050}"
+    },
+    {
+      "index": 81,
+      "label": "shop_33",
+      "flags": 0,
+      "text": "Habis"
+    },
+    {
+      "index": 82,
+      "label": "shop_34",
+      "flags": 0,
+      "text": "—"
+    },
+    {
+      "index": 83,
+      "label": "shop_35",
+      "flags": 0,
+      "text": "Stok Toko"
+    },
+    {
+      "index": 84,
+      "label": "msg_shop_knr_01",
+      "flags": 0,
+      "text": "Penukaran Colorful Screw"
+    },
+    {
+      "index": 85,
+      "label": "msg_shop_knr_02",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 86,
+      "label": "msg_shop_knr_03",
+      "flags": 0,
+      "text": "Lv. {VAR:0200:0000}"
+    },
+    {
+      "index": 87,
+      "label": "msg_shop_knr_04",
+      "flags": 0,
+      "text": "Lv. MAX"
+    },
+    {
+      "index": 88,
+      "label": "shop_a02_stoneshop_01",
+      "flags": 0,
+      "text": "Stone Emporium"
+    },
+    {
+      "index": 89,
+      "label": "shop_a04_ballshop_01",
+      "flags": 0,
+      "text": "Poké Ball Boutique"
+    },
+    {
+      "index": 90,
+      "label": "shop_megakakerashop_01",
+      "flags": 0,
+      "text": "Penukaran Mega Shard"
+    },
+    {
+      "index": 91,
+      "label": "shop_friendlyshop_01",
+      "flags": 0,
+      "text": "Pokémon Center"
+    },
+    {
+      "index": 92,
+      "label": "msg_shop_friendly_01",
+      "flags": 0,
+      "text": "Maaf, sepertinya uangmu belum cukup untuk itu.{VAR:BE01}"
+    },
+    {
+      "index": 93,
+      "label": "msg_shop_friendly_02",
+      "flags": 4,
+      "text": "Maaf, sepertinya kamu sudah tidak bisa\nmembawa lebih banyak lagi.{VAR:BE01}"
+    },
+    {
+      "index": 94,
+      "label": "msg_shop_friendly_61",
+      "flags": 4,
+      "text": "Aku bisa menawarmu {SYM:E300}{VAR:0207:0000,002C}. Oke?"
+    },
+    {
+      "index": 95,
+      "label": "msg_shop_friendly_62",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Yah, aku bisa menawarmu {SYM:E300}{VAR:0206:0000,002C}, tapi itu\ntidak akan muat di dompetmu!{VAR:BE01}\nUang yang tidak bisa diterima akan hilang.\nTetap mau lanjut?"
+    },
+    {
+      "index": 96,
+      "label": "msg_shop_friendly_71",
+      "flags": 0,
+      "text": "Makasih—ini bonus {VAR:0201:0000} Premier Ball gratis!{VAR:BE01}"
+    },
+    {
+      "index": 97,
+      "label": "msg_shop_friendly_81",
+      "flags": 0,
+      "text": "Jadi, mau kembalikan barang yang kamu pilih ke\nrak?"
+    },
+    {
+      "index": 98,
+      "label": "msg_shop_friendly_82",
+      "flags": 0,
+      "text": "Mau kembalikan barang yang kamu pilih dan jual\nsesuatu saja?"
+    },
+    {
+      "index": 99,
+      "label": "msg_shop_friendly_91",
+      "flags": 0,
+      "text": "Mau tunda dulu jualannya sekarang?"
+    },
+    {
+      "index": 100,
+      "label": "msg_shop_friendly_92",
+      "flags": 0,
+      "text": "Mau tunda jualannya sekarang dan belanja saja?"
+    },
+    {
+      "index": 101,
+      "label": "msg_shop_stone_01",
+      "flags": 0,
+      "text": "Mohon maaf sekali, sepertinya uangmu belum\ncukup untuk membeli itu.{VAR:BE01}"
+    },
+    {
+      "index": 102,
+      "label": "msg_shop_stone_02",
+      "flags": 0,
+      "text": "Mohon maaf sekali, sepertinya kamu tidak bisa\nmembawa item itu lagi.{VAR:BE01}"
+    },
+    {
+      "index": 103,
+      "label": "msg_shop_stone_11",
+      "flags": 0,
+      "text": "Selamat datang, pelanggan yang terhormat.{VAR:BE01}"
+    },
+    {
+      "index": 104,
+      "label": "msg_shop_stone_12",
+      "flags": 0,
+      "text": "Apakah ingin lanjut melihat-lihat?{VAR:BE01}"
+    },
+    {
+      "index": 105,
+      "label": "msg_shop_stone_13",
+      "flags": 0,
+      "text": "Terima kasih sudah mengunjungi toko kami.{VAR:BE01}"
+    },
+    {
+      "index": 106,
+      "label": "msg_shop_stone_21",
+      "flags": 4,
+      "text": "Mohon maaf, stok item tersebut sedang habis\ntotal.{VAR:BE01}"
+    },
+    {
+      "index": 107,
+      "label": "msg_shop_stone_81",
+      "flags": 0,
+      "text": "Apakah ingin mengembalikan barang yang sudah\nmasuk ke keranjangmu?{VAR:BE01}"
+    },
+    {
+      "index": 108,
+      "label": "msg_shop_ball_01",
+      "flags": 0,
+      "text": "Uangmu tidak cukup untuk itu.{VAR:BE01}"
+    },
+    {
+      "index": 109,
+      "label": "msg_shop_ball_02",
+      "flags": 0,
+      "text": "Hei, kamu tidak bisa bawa itu lagi!{VAR:BE01}"
+    },
+    {
+      "index": 110,
+      "label": "msg_shop_ball_11",
+      "flags": 0,
+      "text": "Selamat datang! Silakan lihat-lihat dulu.{VAR:BE01}"
+    },
+    {
+      "index": 111,
+      "label": "msg_shop_ball_12",
+      "flags": 0,
+      "text": "Mau lihat-lihat lebih lama lagi?{VAR:BE01}"
+    },
+    {
+      "index": 112,
+      "label": "msg_shop_ball_13",
+      "flags": 0,
+      "text": "Makasih sudah mampir!{VAR:BE01}"
+    },
+    {
+      "index": 113,
+      "label": "msg_shop_ball_71",
+      "flags": 0,
+      "text": "Makasih—ini {VAR:0201:0000} Premier Ball gratis dari kami!"
+    },
+    {
+      "index": 114,
+      "label": "msg_shop_ball_81",
+      "flags": 0,
+      "text": "Mau kembalikan barang yang sudah kamu pilih?{VAR:BE01}"
+    },
+    {
+      "index": 115,
+      "label": "msg_shop_megakakera_01",
+      "flags": 0,
+      "text": "Maaf, Mega Shard milikmu tidak cukup.{VAR:BE01}"
+    },
+    {
+      "index": 116,
+      "label": "msg_shop_megakakera_02",
+      "flags": 4,
+      "text": "Sepertinya kamu sudah tidak bisa membawa itu\nlagi.{VAR:BE01}"
+    },
+    {
+      "index": 117,
+      "label": "msg_shop_megakakera_21",
+      "flags": 4,
+      "text": "Maaf, yang itu sudah habis terjual.{VAR:BE01}"
+    },
+    {
+      "index": 118,
+      "label": "msg_shop_megakakera_81",
+      "flags": 0,
+      "text": "Mau kembalikan barang yang sudah kamu pilih?{VAR:BE01}"
+    },
+    {
+      "index": 119,
+      "label": "msg_shop_screw_01",
+      "flags": 0,
+      "text": "Kayaknya Colorful Screw milikmu belum cukup,\nNak.{VAR:BE01}"
+    },
+    {
+      "index": 120,
+      "label": "msg_shop_screw_02",
+      "flags": 0,
+      "text": "Wah, yang itu jelas tidak muat lagi di Tas-mu,\nNak.{VAR:BE01}"
+    },
+    {
+      "index": 121,
+      "label": "msg_shop_screw_21",
+      "flags": 0,
+      "text": "Kamu sudah punya yang itu, Nak.{VAR:BE01}"
+    },
+    {
+      "index": 122,
+      "label": "msg_shop_screw_81",
+      "flags": 0,
+      "text": "Mau taruh balik boneka yang sudah kamu ambil?{VAR:BE01}"
+    },
+    {
+      "index": 123,
+      "label": "shop_item_04",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C}"
+    }
+  ]
+}

@@ -1,0 +1,1291 @@
+{
+  "category": "common",
+  "stem": "information",
+  "rel_dat_path": "ik_message/dat/English/common/information.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "info_direction_01",
+      "flags": 0,
+      "text": "Distrik Jaune"
+    },
+    {
+      "index": 1,
+      "label": "info_direction_02",
+      "flags": 0,
+      "text": "Distrik Bleu"
+    },
+    {
+      "index": 2,
+      "label": "info_direction_03",
+      "flags": 0,
+      "text": "Distrik Vert"
+    },
+    {
+      "index": 3,
+      "label": "info_direction_04",
+      "flags": 0,
+      "text": "Distrik Magenta"
+    },
+    {
+      "index": 4,
+      "label": "info_direction_05",
+      "flags": 0,
+      "text": "Distrik Bleu"
+    },
+    {
+      "index": 5,
+      "label": "info_direction_06",
+      "flags": 0,
+      "text": "Distrik Rouge"
+    },
+    {
+      "index": 6,
+      "label": "info_direction_07",
+      "flags": 0,
+      "text": "Distrik Magenta"
+    },
+    {
+      "index": 7,
+      "label": "info_direction_08",
+      "flags": 0,
+      "text": "Distrik Jaune"
+    },
+    {
+      "index": 8,
+      "label": "info_direction_09",
+      "flags": 0,
+      "text": "Distrik Rouge"
+    },
+    {
+      "index": 9,
+      "label": "info_direction_10",
+      "flags": 0,
+      "text": "Distrik Vert"
+    },
+    {
+      "index": 10,
+      "label": "info_direction_11",
+      "flags": 0,
+      "text": "Vernal Avenue"
+    },
+    {
+      "index": 11,
+      "label": "info_direction_12",
+      "flags": 4,
+      "text": "Estival Avenue"
+    },
+    {
+      "index": 12,
+      "label": "info_direction_13",
+      "flags": 4,
+      "text": "Autumnal Avenue"
+    },
+    {
+      "index": 13,
+      "label": "info_direction_14",
+      "flags": 0,
+      "text": "Hibernal Avenue"
+    },
+    {
+      "index": 14,
+      "label": "info_direction_15",
+      "flags": 0,
+      "text": "Distrik Vert"
+    },
+    {
+      "index": 15,
+      "label": "info_direction_16",
+      "flags": 0,
+      "text": "Vernal Avenue"
+    },
+    {
+      "index": 16,
+      "label": "info_direction_17",
+      "flags": 0,
+      "text": "Distrik Bleu"
+    },
+    {
+      "index": 17,
+      "label": "info_direction_18",
+      "flags": 4,
+      "text": "Estival Avenue"
+    },
+    {
+      "index": 18,
+      "label": "info_direction_19",
+      "flags": 0,
+      "text": "Distrik Magenta"
+    },
+    {
+      "index": 19,
+      "label": "info_direction_20",
+      "flags": 4,
+      "text": "Autumnal Avenue"
+    },
+    {
+      "index": 20,
+      "label": "info_direction_21",
+      "flags": 0,
+      "text": "Distrik Rouge"
+    },
+    {
+      "index": 21,
+      "label": "info_direction_22",
+      "flags": 0,
+      "text": "Hibernal Avenue"
+    },
+    {
+      "index": 22,
+      "label": "info_direction_23",
+      "flags": 0,
+      "text": "Distrik Jaune"
+    },
+    {
+      "index": 23,
+      "label": "msg_0dded8f6b52e8c7b67f266de3c7838e9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "info_pole_01_01",
+      "flags": 0,
+      "text": "Bantu Riset Mable!"
+    },
+    {
+      "index": 25,
+      "label": "info_pole_01_02",
+      "flags": 0,
+      "text": "Dicari asisten riset! Selesaikan\ntugas ringan seperti menangkap Pokémon\ndan dapatkan hadiah fantastis!"
+    },
+    {
+      "index": 26,
+      "label": "info_pole_02_01",
+      "flags": 0,
+      "text": "Mempercantik Lumiose City"
+    },
+    {
+      "index": 27,
+      "label": "info_pole_02_02",
+      "flags": 0,
+      "text": "Ayo jaga kebersihan Lumiose dengan\nmemungut item atau sampah di jalan."
+    },
+    {
+      "index": 28,
+      "label": "info_pole_03_01",
+      "flags": 0,
+      "text": "Prism Tower"
+    },
+    {
+      "index": 29,
+      "label": "info_pole_03_02",
+      "flags": 0,
+      "text": "Simbol kota ini berdiri megah\nmenaungi seluruh Lumiose dan sudah lama\ndicintai oleh warganya."
+    },
+    {
+      "index": 30,
+      "label": "info_pole_04_01",
+      "flags": 0,
+      "text": "Seni Pokémon di Lumiose City"
+    },
+    {
+      "index": 31,
+      "label": "info_pole_04_02",
+      "flags": 0,
+      "text": "Lumiose City dipenuhi karya seni,\npatung, dan air mancur bergambar Pokémon\nyang dicintai dan dihormati warga kami."
+    },
+    {
+      "index": 32,
+      "label": "info_pole_05_01",
+      "flags": 0,
+      "text": "Racine Construction"
+    },
+    {
+      "index": 33,
+      "label": "info_pole_05_02",
+      "flags": 0,
+      "text": "Mulai dari proyek perancah, penataan\nkota, hingga renovasi rumah—Racine siap\nmembuat seisi kota tersenyum!"
+    },
+    {
+      "index": 34,
+      "label": "info_pole_06_01",
+      "flags": 0,
+      "text": "Derita Sang Anyelir"
+    },
+    {
+      "index": 35,
+      "label": "info_pole_06_02",
+      "flags": 0,
+      "text": "Aktris terhebat Kalos, Diantha,\nkembali membintangi film baru—segera\ntayang di bioskop terdekat!"
+    },
+    {
+      "index": 36,
+      "label": "info_pole_07_01",
+      "flags": 0,
+      "text": "Hisui: Pameran Agung"
+    },
+    {
+      "index": 37,
+      "label": "info_pole_07_02",
+      "flags": 0,
+      "text": "Kenali kehidupan orang-orang pertama\nyang hidup berdampingan dengan Pokémon\ndi pameran keliling Lumiose Museum ini!"
+    },
+    {
+      "index": 38,
+      "label": "info_pole_08_01",
+      "flags": 0,
+      "text": "Sushi High Roller"
+    },
+    {
+      "index": 39,
+      "label": "info_pole_08_02",
+      "flags": 0,
+      "text": "Cicipi sensasi rasa lezat yang sudah\nmendunia! Kami sajikan tangkapan\ntersegar dari Azure Bay langsung untukmu."
+    },
+    {
+      "index": 40,
+      "label": "info_pole_09_01",
+      "flags": 0,
+      "text": "Pembersihan Mega Crystal"
+    },
+    {
+      "index": 41,
+      "label": "info_pole_09_02",
+      "flags": 0,
+      "text": "Kerahkan jurus Pokémon-mu untuk\nmenghancurkan bongkahan Mega Crystal\ndan bersihkan kota indah kita!"
+    },
+    {
+      "index": 42,
+      "label": "info_pole_10_01",
+      "flags": 0,
+      "text": "Lumiose City Gym"
+    },
+    {
+      "index": 43,
+      "label": "info_pole_10_02",
+      "flags": 0,
+      "text": "Lumiose City Gym saat ini tutup\nkarena ada pekerjaan renovasi di\nPrism Tower."
+    },
+    {
+      "index": 44,
+      "label": "info_pole_11_01",
+      "flags": 0,
+      "text": "Perhimpunan Ahli Pertarungan"
+    },
+    {
+      "index": 45,
+      "label": "info_pole_11_02",
+      "flags": 0,
+      "text": "Bagi yang mendambakan gaya hidup indah\nbersama Pokémon, Perhimpunan Ahli\nPertarungan Lumiose siap menyambutmu."
+    },
+    {
+      "index": 46,
+      "label": "info_pole_12_01",
+      "flags": 0,
+      "text": "Asosiasi Kafe Lumiose"
+    },
+    {
+      "index": 47,
+      "label": "info_pole_12_02",
+      "flags": 4,
+      "text": "Setiap kafe di Lumiose City bangga\nmenyajikan menu minuman khasnya sendiri.\nNikmati bersama Pokémon-mu, ya!"
+    },
+    {
+      "index": 48,
+      "label": "info_pole_13_01",
+      "flags": 4,
+      "text": "Rencana Penataan Ulang Kota Kami"
+    },
+    {
+      "index": 49,
+      "label": "info_pole_13_02",
+      "flags": 0,
+      "text": "Kami terus giat menata ulang Lumiose City\ndemi menyambut populasi Pokémon liar\nyang semakin banyak di sekitar kita."
+    },
+    {
+      "index": 50,
+      "label": "msg_f6d64cfc5b6e6355aad26516323d6ead",
+      "flags": 0,
+      "text": "{VAR:BDFF:0032}"
+    },
+    {
+      "index": 51,
+      "label": "info_shop_01",
+      "flags": 0,
+      "text": "Papan Nama Fasilitas (28 karakter)"
+    },
+    {
+      "index": 52,
+      "label": "info_facility_01_01",
+      "flags": 0,
+      "text": "Gare de Lumiose"
+    },
+    {
+      "index": 53,
+      "label": "info_facility_02_01",
+      "flags": 0,
+      "text": "Lab Riset Pokémon"
+    },
+    {
+      "index": 54,
+      "label": "info_facility_03_01",
+      "flags": 0,
+      "text": "Kantor Polisi"
+    },
+    {
+      "index": 55,
+      "label": "info_facility_04_01",
+      "flags": 4,
+      "text": "Gardu Listrik"
+    },
+    {
+      "index": 56,
+      "label": "info_facility_05_01",
+      "flags": 0,
+      "text": "Kanal Saison"
+    },
+    {
+      "index": 57,
+      "label": "info_facility_06_01",
+      "flags": 0,
+      "text": "Bank Kalos"
+    },
+    {
+      "index": 58,
+      "label": "info_facility_07_01",
+      "flags": 4,
+      "text": "Académie Étoile"
+    },
+    {
+      "index": 59,
+      "label": "info_facility_08_01",
+      "flags": 0,
+      "text": "Lumiose Museum"
+    },
+    {
+      "index": 60,
+      "label": "info_facility_09_01",
+      "flags": 0,
+      "text": "Balai Kota Lumiose"
+    },
+    {
+      "index": 61,
+      "label": "info_facility_10_01",
+      "flags": 0,
+      "text": "Kanal Saison"
+    },
+    {
+      "index": 62,
+      "label": "msg_ebc2fe46c5645d1eb22edb0c0503af4d",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "info_restaurant_01_01",
+      "flags": 0,
+      "text": "Restaurant Le Nah"
+    },
+    {
+      "index": 64,
+      "label": "info_restaurant_01_02",
+      "flags": 4,
+      "text": "Restoran bintang satu tempat kamu bisa\nbersantai menikmati hidangan Kalos dalam\nsuasana yang kasual."
+    },
+    {
+      "index": 65,
+      "label": "info_restaurant_02_01",
+      "flags": 0,
+      "text": "Restaurant Le Yeah"
+    },
+    {
+      "index": 66,
+      "label": "info_restaurant_02_02",
+      "flags": 4,
+      "text": "Restoran bintang dua yang dikenal luas\nkarena berambisi menyajikan pengalaman\nbersantap kelas satu."
+    },
+    {
+      "index": 67,
+      "label": "info_restaurant_03_01",
+      "flags": 0,
+      "text": "Restaurant Le Wow"
+    },
+    {
+      "index": 68,
+      "label": "info_restaurant_03_02",
+      "flags": 4,
+      "text": "Restoran bintang tiga bergengsi yang\nterkenal dengan hidangan lengkapnya dan\ndisanjung sebagai tempat wajib dikunjungi."
+    },
+    {
+      "index": 69,
+      "label": "info_restaurant_04_01",
+      "flags": 0,
+      "text": "Sushi High Roller"
+    },
+    {
+      "index": 70,
+      "label": "info_restaurant_04_02",
+      "flags": 0,
+      "text": "Restoran yang juga beroperasi di region\nlain ini secara resmi bernama\nSushi High Roller Bistro."
+    },
+    {
+      "index": 71,
+      "label": "msg_bcbac991c188aa40132d3c4e73600b9b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0047}"
+    },
+    {
+      "index": 72,
+      "label": "info_board_title_01",
+      "flags": 0,
+      "text": "Tips Trainer"
+    },
+    {
+      "index": 73,
+      "label": "info_board_01",
+      "flags": 0,
+      "text": "Pokémon yang dirawat manusia cenderung\ntumbuh lebih kuat dibandingkan yang\nhidup di alam liar."
+    },
+    {
+      "index": 74,
+      "label": "info_board_02",
+      "flags": 4,
+      "text": "Pokémon dari spesies yang sama pun\nbisa memiliki perbedaan kekuatan\nantara satu individu dan yang lainnya."
+    },
+    {
+      "index": 75,
+      "label": "info_board_03",
+      "flags": 0,
+      "text": "Mengambil Pokémon milik Trainer lain\nitu mencuri. Lempar Poké Ball hanya ke\nPokémon liar yang ingin kamu tangkap!"
+    },
+    {
+      "index": 76,
+      "label": "info_board_04",
+      "flags": 0,
+      "text": "Jika ingin memastikan jurusmu tepat\nsasaran atau Poké Ball mengenai target,\ngunakan {ICON:ZL} untuk mengunci fokus!"
+    },
+    {
+      "index": 77,
+      "label": "info_board_05",
+      "flags": 0,
+      "text": "Pokémon liar berkeliaran di kota, bahkan\ndi luar Wild Zone. Jika ada yang\nmenyerang, tekan {ICON:Sp_2} untuk menghindar!"
+    },
+    {
+      "index": 78,
+      "label": "info_board_06",
+      "flags": 4,
+      "text": "Ingin mengganti pakaian? Gunakan\n{ICON:Sp_1} untuk membuka menu utama, lalu\ntekan {ICON:Minus} untuk berganti gaya!"
+    },
+    {
+      "index": 79,
+      "label": "info_board_07",
+      "flags": 0,
+      "text": "Jangan buang masa depanmu—mending\nlempar Poké Ball! Untuk melempar\nPoké Ball ke target, pakai {ICON:ZR}!"
+    },
+    {
+      "index": 80,
+      "label": "info_board_08",
+      "flags": 4,
+      "text": "Jika seranganmu membuat Pokémon liar\njadi linglung, itulah kesempatanmu!\nSegera lempar Poké Ball!"
+    },
+    {
+      "index": 81,
+      "label": "info_board_09",
+      "flags": 0,
+      "text": "Tekan {ICON:Plus} untuk membuka peta.\nDari situ, kamu bisa pilih tujuan dan\nlangsung melesat ke sana dalam sekejap!"
+    },
+    {
+      "index": 82,
+      "label": "info_board_10",
+      "flags": 4,
+      "text": "Untuk berlari cepat, tekan {ICON:Cancel}!\nKamu akan terus melaju kencang\nselama tidak berhenti bergerak."
+    },
+    {
+      "index": 83,
+      "label": "info_board_11",
+      "flags": 0,
+      "text": "Tidak semua Pokémon berevolusi dengan\nnaik level—ada yang butuh item khusus\nuntuk bisa berevolusi."
+    },
+    {
+      "index": 84,
+      "label": "info_board_12",
+      "flags": 0,
+      "text": "Pokémon dengan stat Speed tinggi\ntidak perlu menunggu lama di sela\npenggunaan jurusnya saat bertarung."
+    },
+    {
+      "index": 85,
+      "label": "info_board_13",
+      "flags": 0,
+      "text": "Pokémon bisa mempelajari jurus dengan\nnaik level atau memakai TM—singkatan\ndari Technical Machine!"
+    },
+    {
+      "index": 86,
+      "label": "info_board_14",
+      "flags": 0,
+      "text": "Saat Pokémon memakai jurusnya sebagai\nPlus Move, ia tidak perlu menunggu\nselama biasanya untuk menggunakannya!"
+    },
+    {
+      "index": 87,
+      "label": "info_board_15",
+      "flags": 0,
+      "text": "Saat mengunci fokus ke target, gerakkan\n{ICON:Stick_R} ke atas, bawah, kiri, atau\nkanan untuk pindah ke target lain."
+    },
+    {
+      "index": 88,
+      "label": "info_board_16",
+      "flags": 0,
+      "text": "Pokémon Center, kafe, dan tempat serupa\nakan terdaftar sebagai titik perjalanan\nsetelah pertama kali kamu kunjungi."
+    },
+    {
+      "index": 89,
+      "label": "info_board_17",
+      "flags": 0,
+      "text": "Beberapa jurus dipengaruhi oleh cuaca.\nMisalnya, hujan melemahkan jurus tipe\nFire tapi sedikit memperkuat tipe Water."
+    },
+    {
+      "index": 90,
+      "label": "info_board_18",
+      "flags": 0,
+      "text": "Lumiose dipenuhi oleh banyak kafe!\nKatanya, Pokémon juga suka bersantai\ndi kafe sama seperti manusia."
+    },
+    {
+      "index": 91,
+      "label": "info_board_19",
+      "flags": 0,
+      "text": "Jika merasa tak ada harapan menang di\npertarungan Z-A Royale, pilih menyerah.\nKamu selalu bisa cari medali lagi nanti."
+    },
+    {
+      "index": 92,
+      "label": "info_board_20",
+      "flags": 4,
+      "text": "Pokémon yang didapat dari tukar dengan\nTrainer lain akan menerima sedikit bonus\nExp. Points saat bertumbuh."
+    },
+    {
+      "index": 93,
+      "label": "info_board_21",
+      "flags": 4,
+      "text": "Sedang mencari Mega Stone? Coba mampir\nke Stone Emporium atau Quasartico Inc.\nuntuk memenuhi semua kebutuhanmu!"
+    },
+    {
+      "index": 94,
+      "label": "info_board_22",
+      "flags": 4,
+      "text": "Gunakan {ICON:Stick_L_Push} untuk berjongkok,\nlalu bersembunyi di semak atau balik\nbenda agar tak mudah dilihat Pokémon!"
+    },
+    {
+      "index": 95,
+      "label": "info_board_23",
+      "flags": 0,
+      "text": "Pokémon-mu akan makin akrab denganmu\njika kalian sering meluangkan waktu\nbersantai bersama di kafe."
+    },
+    {
+      "index": 96,
+      "label": "info_board_24",
+      "flags": 0,
+      "text": "Kerahkan jurus Pokémon-mu sebanyak\nmungkin—itu akan mengisi Mega Power\nmilik Pokémon tersebut!"
+    },
+    {
+      "index": 97,
+      "label": "info_board_25",
+      "flags": 0,
+      "text": "Beberapa Pokémon hanya bisa berevolusi\npada waktu tertentu dalam sehari."
+    },
+    {
+      "index": 98,
+      "label": "info_board_26",
+      "flags": 4,
+      "text": "Pokémon yang dekat dengan Trainer-nya\nakan mengumpulkan lebih banyak Mega Power\ndari jurus daripada yang berjauhan!"
+    },
+    {
+      "index": 99,
+      "label": "info_board_27",
+      "flags": 0,
+      "text": "Jurus yang sangat efektif menghasilkan\ndamage lebih besar lagi jika digunakan\nsebagai Plus Move!"
+    },
+    {
+      "index": 100,
+      "label": "info_board_28",
+      "flags": 0,
+      "text": "Saat jurus dipakai sebagai Plus Move,\nkekuatannya meningkat dan area serangnya\njuga menjadi lebih luas dari biasanya."
+    },
+    {
+      "index": 101,
+      "label": "info_board_29",
+      "flags": 0,
+      "text": "Kunjungi resepsionis di Quasartico Inc.\nuntuk menukar Mega Shard milikmu\ndengan item lainnya!"
+    },
+    {
+      "index": 102,
+      "label": "info_board_30",
+      "flags": 0,
+      "text": "Mampir ke Racine Construction untuk\nmenukar Colorful Screw milikmu dengan\nitem lainnya!"
+    },
+    {
+      "index": 103,
+      "label": "info_board_31",
+      "flags": 0,
+      "text": "Saat bertarung melawan Pokémon liar,\nada hal yang tak bisa kamu lakukan—\nseperti berpindah ke titik perjalanan."
+    },
+    {
+      "index": 104,
+      "label": "info_board_32",
+      "flags": 4,
+      "text": "Jika kamu tak mengeluarkan Pokémon-mu\nsaat menghadapi Pokémon liar, serangan\nmereka akan mengarah langsung ke kamu!"
+    },
+    {
+      "index": 105,
+      "label": "info_board_33",
+      "flags": 0,
+      "text": "Ingin mengevolusikan Pokémon? Kamu bisa\nmelakukannya langsung saat melihat\nparty-mu saat ini!"
+    },
+    {
+      "index": 106,
+      "label": "info_board_34",
+      "flags": 0,
+      "text": "Ingin memberi nama panggilan untuk\nPokémon-mu? Kamu bisa melakukannya\nlangsung dari Box!"
+    },
+    {
+      "index": 107,
+      "label": "info_board_35",
+      "flags": 0,
+      "text": "Pokémon dengan stat Speed tinggi tak\nperlu menunggu lama untuk melancarkan\njurusnya saat bertarung."
+    },
+    {
+      "index": 108,
+      "label": "info_board_36",
+      "flags": 4,
+      "text": "Jika menemukan Tiny Mushroom atau\nPretty Feather, silakan jual saja di\nPokémon Center terdekat!"
+    },
+    {
+      "index": 109,
+      "label": "info_board_37",
+      "flags": 4,
+      "text": "Jika Pokémon-mu keracunan, HP-nya akan\nterus berkurang! Segera sembuhkan\nsecepat mungkin."
+    },
+    {
+      "index": 110,
+      "label": "info_board_38",
+      "flags": 4,
+      "text": "Bahkan jurus seperti Protect atau Detect\ntak akan sanggup menahan Plus Move!"
+    },
+    {
+      "index": 111,
+      "label": "info_board_39",
+      "flags": 0,
+      "text": "Makin berat seekor Pokémon, makin sulit\ndidorong mundur oleh sebuah Move."
+    },
+    {
+      "index": 112,
+      "label": "info_board_40",
+      "flags": 0,
+      "text": "Move baru yang dipelajari Pokémon muncul\ndi daftar Available Moves. Kamu bisa ganti\nMove dari tim atau Box milikmu."
+    },
+    {
+      "index": 113,
+      "label": "info_board_41",
+      "flags": 0,
+      "text": "Pokémon yang didapat dari tukar dengan\nTrainer lain mendapat EXP sedikit lebih\ncepat, jadi lebih mudah dilatih."
+    },
+    {
+      "index": 114,
+      "label": "info_board_42",
+      "flags": 0,
+      "text": "Sebenarnya ini bukan tips sih, tapi kamu\nsudah hitung belum ada berapa banyak papan\nTrainer Tips di seluruh Lumiose City?"
+    },
+    {
+      "index": 115,
+      "label": "info_board_43",
+      "flags": 0,
+      "text": "Memanfaatkan Roto-Glide saat melewati\nperancah bisa membantumu naik ke tempat\nyang sulit dijangkau."
+    },
+    {
+      "index": 116,
+      "label": "info_board_44",
+      "flags": 0,
+      "text": "Beli 10 Poké Ball jenis yang sama dalam\nsekali transaksi untuk dapat bonus satu\nPremier Ball gratis!"
+    },
+    {
+      "index": 117,
+      "label": "info_board_45",
+      "flags": 0,
+      "text": "Kabarnya ada beberapa tempat di Lumiose\nyang cuma bisa kamu capai lewat atap\nbangunan."
+    },
+    {
+      "index": 118,
+      "label": "info_board_46",
+      "flags": 0,
+      "text": "Konon katanya, makin banyak Canari plush\nyang kamu kumpulkan, makin banyak manfaat\nmisterius yang bakal kamu dapat!"
+    },
+    {
+      "index": 119,
+      "label": "info_board_47",
+      "flags": 0,
+      "text": "Orang-orang bilang ada Pokémon alpha\nyang mulai bersarang di atap-atap\nbangunan kota kita tercinta ini."
+    },
+    {
+      "index": 120,
+      "label": "info_board_48",
+      "flags": 0,
+      "text": "Kamu bakal sering menemukan Pokémon tipe\nFlying di atas atap bangunan."
+    },
+    {
+      "index": 121,
+      "label": "info_board_49",
+      "flags": 0,
+      "text": "Mega Crystal berukuran besar terkadang\ntumbuh bergerombol di atap bangunan.\nSelalu perhatikan sekitarmu!"
+    },
+    {
+      "index": 122,
+      "label": "info_board_50",
+      "flags": 0,
+      "text": "Kamu tidak bisa berpindah cepat ke titik\ntujuan mana pun saat berada di bawah tanah."
+    },
+    {
+      "index": 123,
+      "label": "info_board_51",
+      "flags": 0,
+      "text": "Ada beberapa spesies Pokémon yang tak\npernah menampakkan diri di siang hari.\nCoba cari mereka di waktu yang berbeda!"
+    },
+    {
+      "index": 124,
+      "label": "msg_5bde3e8316cdb5902d3e391c970349f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:007C}"
+    },
+    {
+      "index": 125,
+      "label": "info_wild_01",
+      "flags": 0,
+      "text": "Wild Zone 1"
+    },
+    {
+      "index": 126,
+      "label": "info_wild_02",
+      "flags": 0,
+      "text": "Wild Zone 2"
+    },
+    {
+      "index": 127,
+      "label": "info_wild_03",
+      "flags": 0,
+      "text": "Wild Zone 3"
+    },
+    {
+      "index": 128,
+      "label": "info_wild_04",
+      "flags": 0,
+      "text": "Wild Zone 4"
+    },
+    {
+      "index": 129,
+      "label": "info_wild_05",
+      "flags": 0,
+      "text": "Wild Zone 5"
+    },
+    {
+      "index": 130,
+      "label": "info_wild_06",
+      "flags": 0,
+      "text": "Wild Zone 6"
+    },
+    {
+      "index": 131,
+      "label": "info_wild_07",
+      "flags": 0,
+      "text": "Wild Zone 7"
+    },
+    {
+      "index": 132,
+      "label": "info_wild_08",
+      "flags": 0,
+      "text": "Wild Zone 8"
+    },
+    {
+      "index": 133,
+      "label": "info_wild_09",
+      "flags": 0,
+      "text": "Wild Zone 9"
+    },
+    {
+      "index": 134,
+      "label": "info_wild_10",
+      "flags": 0,
+      "text": "Wild Zone 10"
+    },
+    {
+      "index": 135,
+      "label": "info_wild_11",
+      "flags": 0,
+      "text": "Wild Zone 11"
+    },
+    {
+      "index": 136,
+      "label": "info_wild_12",
+      "flags": 0,
+      "text": "Wild Zone 12"
+    },
+    {
+      "index": 137,
+      "label": "info_wild_13",
+      "flags": 0,
+      "text": "Wild Zone 13"
+    },
+    {
+      "index": 138,
+      "label": "info_wild_14",
+      "flags": 0,
+      "text": "Wild Zone 14"
+    },
+    {
+      "index": 139,
+      "label": "info_wild_15",
+      "flags": 0,
+      "text": "Wild Zone 15"
+    },
+    {
+      "index": 140,
+      "label": "info_wild_16",
+      "flags": 0,
+      "text": "Wild Zone 16"
+    },
+    {
+      "index": 141,
+      "label": "info_wild_17",
+      "flags": 0,
+      "text": "Wild Zone 17"
+    },
+    {
+      "index": 142,
+      "label": "info_wild_18",
+      "flags": 0,
+      "text": "Wild Zone 18"
+    },
+    {
+      "index": 143,
+      "label": "info_wild_19",
+      "flags": 0,
+      "text": "Wild Zone 19"
+    },
+    {
+      "index": 144,
+      "label": "info_wild_20",
+      "flags": 0,
+      "text": "Wild Zone 20"
+    },
+    {
+      "index": 145,
+      "label": "msg_e83cc02e53be673d59609fb80e32168b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0091}"
+    },
+    {
+      "index": 146,
+      "label": "info_battle_01",
+      "flags": 0,
+      "text": "Di sini banyak tikungan dan belokan, jadi\nbanyak sudut buta. Hati-hati jangan\nsampai posisimu ketahuan."
+    },
+    {
+      "index": 147,
+      "label": "info_battle_02",
+      "flags": 0,
+      "text": "Perairan di sini bisa membatasi gerakmu.\nHati-hati jangan sampai jadi sasaran empuk\nsaat menyeberangi jembatan kecil itu!"
+    },
+    {
+      "index": 148,
+      "label": "info_battle_03",
+      "flags": 0,
+      "text": "Waspadai benda-benda di sekitar area\nsederhana ini kalau tak mau disergap—\nbisa saja ada lawan bersembunyi di balik itu."
+    },
+    {
+      "index": 149,
+      "label": "info_battle_04",
+      "flags": 0,
+      "text": "Saluran air membuat perbedaan ketinggian\ndi zona ini. Ingat hal itu saat menyusun\nstrategi dan menjelajahi medannya."
+    },
+    {
+      "index": 150,
+      "label": "info_battle_05",
+      "flags": 0,
+      "text": "Pandanganmu cukup leluasa di sepanjang\nEstival Avenue di zona ini. Manfaatkan\nhal itu sebagai kunci kemenanganmu."
+    },
+    {
+      "index": 151,
+      "label": "info_battle_06",
+      "flags": 4,
+      "text": "Kalau ingin naik ke atap, kamu harus\nmelewati perancah yang rumit di Battle\nZone yang sulit dijelajahi ini."
+    },
+    {
+      "index": 152,
+      "label": "info_battle_07",
+      "flags": 0,
+      "text": "Jalanan seperti labirin di zona ini butuh\nkehati-hatian ekstra kalau kamu ingin\ntetap tak terlihat oleh lawan."
+    },
+    {
+      "index": 153,
+      "label": "info_battle_08",
+      "flags": 0,
+      "text": "Jalanan yang panjang dan sempit di sini\nmembuatmu sebaiknya memanfaatkan benda\nyang bisa melindungimu agar tak terlihat."
+    },
+    {
+      "index": 154,
+      "label": "info_battle_09",
+      "flags": 0,
+      "text": "Bangunan tinggi mendominasi sebagian\nbesar zona ini. Jalanannya pun terbuka\nlebar, jadi sulit dilewati tanpa ketahuan."
+    },
+    {
+      "index": 155,
+      "label": "info_battle_10",
+      "flags": 0,
+      "text": "Banyak area terbuka lebar di zona yang\nluas ini, membuatmu jadi sasaran empuk\nbagi Trainer lain peserta Royale."
+    },
+    {
+      "index": 156,
+      "label": "info_battle_11",
+      "flags": 0,
+      "text": "Tangga dan jalan kecil yang mungkin tak\nkamu sadari saat siang hari butuh strategi\nkhusus di Battle Zone ini."
+    },
+    {
+      "index": 157,
+      "label": "msg_a7a5e5846a039cb79e447223d8f581fc",
+      "flags": 0,
+      "text": "{VAR:BDFF:009D}"
+    },
+    {
+      "index": 158,
+      "label": "info_wild_reco_01",
+      "flags": 0,
+      "text": "Level Rekomendasi"
+    },
+    {
+      "index": 159,
+      "label": "info_wild_level_01",
+      "flags": 0,
+      "text": "Lv. 5 ke atas"
+    },
+    {
+      "index": 160,
+      "label": "info_wild_info_01",
+      "flags": 0,
+      "text": "Bersiaplah menghadapi serangan Pokémon\nliar kalau mau masuk ke Wild Zone ini!"
+    },
+    {
+      "index": 161,
+      "label": "info_wild_level_02",
+      "flags": 0,
+      "text": "Lv. 6 ke atas"
+    },
+    {
+      "index": 162,
+      "label": "info_wild_info_02",
+      "flags": 0,
+      "text": "Selalu waspadai Pokémon saat melewati\njembatan atau mendekati air di sini."
+    },
+    {
+      "index": 163,
+      "label": "info_wild_level_03",
+      "flags": 0,
+      "text": "Lv. 8 ke atas"
+    },
+    {
+      "index": 164,
+      "label": "info_wild_info_03",
+      "flags": 0,
+      "text": "Pagar di sini bikin susah berlari bebas.\nJangan lupa jelajahi bangunannya juga!"
+    },
+    {
+      "index": 165,
+      "label": "info_wild_level_04",
+      "flags": 0,
+      "text": "Lv. 9 ke atas"
+    },
+    {
+      "index": 166,
+      "label": "info_wild_info_04",
+      "flags": 0,
+      "text": "Pemakaman ini punya banyak tempat\npersembunyian, jadi manfaatkan itu untuk\nmengendap-endap."
+    },
+    {
+      "index": 167,
+      "label": "info_wild_level_05",
+      "flags": 0,
+      "text": "Lv. 13 ke atas"
+    },
+    {
+      "index": 168,
+      "label": "info_wild_info_05",
+      "flags": 0,
+      "text": "Zona ini luas tapi minim tempat sembunyi,\nbahkan di saluran air. Bergeraklah dengan\nhati-hati!"
+    },
+    {
+      "index": 169,
+      "label": "info_wild_level_06",
+      "flags": 0,
+      "text": "Lv. 15 ke atas"
+    },
+    {
+      "index": 170,
+      "label": "info_wild_info_06",
+      "flags": 0,
+      "text": "Zona ini punya banyak ketinggian untuk\ndijelajahi, dari atap hingga ke kanal."
+    },
+    {
+      "index": 171,
+      "label": "info_wild_level_07",
+      "flags": 0,
+      "text": "Lv. 18 ke atas"
+    },
+    {
+      "index": 172,
+      "label": "info_wild_info_07",
+      "flags": 0,
+      "text": "Rumput tinggi adalah sekutumu di alun-alun\nterbuka ini. Obelisk di tengah layak dilihat."
+    },
+    {
+      "index": 173,
+      "label": "info_wild_level_08",
+      "flags": 0,
+      "text": "Lv. 21 ke atas"
+    },
+    {
+      "index": 174,
+      "label": "info_wild_info_08",
+      "flags": 0,
+      "text": "Banyak Pokémon tipe Ground hidup di sini.\nHati-hati sama gundukan tanahnya!"
+    },
+    {
+      "index": 175,
+      "label": "info_wild_level_09",
+      "flags": 0,
+      "text": "Lv. 25 ke atas"
+    },
+    {
+      "index": 176,
+      "label": "info_wild_info_09",
+      "flags": 0,
+      "text": "Perancah bikin zona ini cukup menantang.\nJangan lupa jelajahi bagian atapnya!"
+    },
+    {
+      "index": 177,
+      "label": "info_wild_level_10",
+      "flags": 0,
+      "text": "Lv. 29 ke atas"
+    },
+    {
+      "index": 178,
+      "label": "info_wild_info_10",
+      "flags": 4,
+      "text": "Jelajahi area atap dan perairan di sini.\nPokémon bisa saja melompat dari air!"
+    },
+    {
+      "index": 179,
+      "label": "info_wild_level_11",
+      "flags": 0,
+      "text": "Lv. 32 ke atas"
+    },
+    {
+      "index": 180,
+      "label": "info_wild_info_11",
+      "flags": 0,
+      "text": "Saison Canal membelah zona ini jadi dua.\nMenyeberang ke sisi lain mungkin agak sulit."
+    },
+    {
+      "index": 181,
+      "label": "info_wild_level_12",
+      "flags": 0,
+      "text": "Lv. 34 ke atas"
+    },
+    {
+      "index": 182,
+      "label": "info_wild_info_12",
+      "flags": 0,
+      "text": "Hawa dingin yang menusuk terasa di zona\nini. Hati-hati jangan sampai membeku!"
+    },
+    {
+      "index": 183,
+      "label": "info_wild_level_13",
+      "flags": 0,
+      "text": "Lv. 36 ke atas"
+    },
+    {
+      "index": 184,
+      "label": "info_wild_info_13",
+      "flags": 0,
+      "text": "Pokémon tipe Bug di zona ini bakal terus\nmenyerang penyusup tanpa ampun."
+    },
+    {
+      "index": 185,
+      "label": "info_wild_level_14",
+      "flags": 0,
+      "text": "Lv. 38 ke atas"
+    },
+    {
+      "index": 186,
+      "label": "info_wild_info_14",
+      "flags": 4,
+      "text": "Manfaatkan bangunan dan peralatan gardu\ninduk untuk mengendap-endap sebaik mungkin."
+    },
+    {
+      "index": 187,
+      "label": "info_wild_level_15",
+      "flags": 0,
+      "text": "Lv. 40 ke atas"
+    },
+    {
+      "index": 188,
+      "label": "info_wild_info_15",
+      "flags": 0,
+      "text": "Zona sempit ini tak punya banyak tempat\nsembunyi. Pokémon siang dan malam berbeda."
+    },
+    {
+      "index": 189,
+      "label": "info_wild_level_16",
+      "flags": 0,
+      "text": "Lv. 42 ke atas"
+    },
+    {
+      "index": 190,
+      "label": "info_wild_info_16",
+      "flags": 0,
+      "text": "Waspadai rintangan saat melempar Poké Ball\ndi zona dengan medan yang beragam ini."
+    },
+    {
+      "index": 191,
+      "label": "info_wild_level_17",
+      "flags": 0,
+      "text": "Lv. 44 ke atas"
+    },
+    {
+      "index": 192,
+      "label": "info_wild_info_17",
+      "flags": 0,
+      "text": "Tak banyak tempat berlindung. Kamu bisa\ndikepung Pokémon liar di sini."
+    },
+    {
+      "index": 193,
+      "label": "info_wild_level_18",
+      "flags": 0,
+      "text": "Lv. 46 ke atas"
+    },
+    {
+      "index": 194,
+      "label": "info_wild_info_18",
+      "flags": 4,
+      "text": "Manfaatkan gang dan perancah dengan cerdas\nuntuk menyusuri gedung-gedung tinggi di sini."
+    },
+    {
+      "index": 195,
+      "label": "info_wild_level_19",
+      "flags": 0,
+      "text": "Lv. 48 ke atas"
+    },
+    {
+      "index": 196,
+      "label": "info_wild_info_19",
+      "flags": 0,
+      "text": "Coba bersembunyi di balik dedaunan untuk\nmendekati Pokémon liar tanpa ketahuan."
+    },
+    {
+      "index": 197,
+      "label": "info_wild_level_20",
+      "flags": 0,
+      "text": "Lv. 55 ke atas"
+    },
+    {
+      "index": 198,
+      "label": "info_wild_info_20",
+      "flags": 0,
+      "text": "Wild Zone dengan level tertinggi di seluruh\nLumiose City!"
+    },
+    {
+      "index": 199,
+      "label": "msg_8787479c49fbf4c4c10f212430cde854",
+      "flags": 0,
+      "text": "{VAR:BDFF:00C7}"
+    },
+    {
+      "index": 200,
+      "label": "info_dummy_01_01",
+      "flags": 0,
+      "text": "Papan dummy satu arah"
+    },
+    {
+      "index": 201,
+      "label": "info_dummy_01_02",
+      "flags": 0,
+      "text": "Papan dummy menghadap kiri"
+    },
+    {
+      "index": 202,
+      "label": "info_dummy_01_03",
+      "flags": 0,
+      "text": "Papan dummy menghadap kanan"
+    },
+    {
+      "index": 203,
+      "label": "info_dummy_02_01",
+      "flags": 4,
+      "text": "Tiang Iklan"
+    },
+    {
+      "index": 204,
+      "label": "info_dummy_02_02",
+      "flags": 4,
+      "text": "Teks isi iklan"
+    },
+    {
+      "index": 205,
+      "label": "info_dummy_03_01",
+      "flags": 0,
+      "text": "Papan nama fasilitas (28 karakter)"
+    },
+    {
+      "index": 206,
+      "label": "info_dummy_04_01",
+      "flags": 0,
+      "text": "Papan nama restoran"
+    },
+    {
+      "index": 207,
+      "label": "info_dummy_04_02",
+      "flags": 0,
+      "text": "Teks isi restoran"
+    },
+    {
+      "index": 208,
+      "label": "info_dummy_05_01",
+      "flags": 0,
+      "text": "Tips Trainer"
+    },
+    {
+      "index": 209,
+      "label": "info_dummy_05_02",
+      "flags": 0,
+      "text": "Pesan tips Trainer\nPesan tips Trainer\nPesan tips Trainer"
+    },
+    {
+      "index": 210,
+      "label": "info_dummy_06_01",
+      "flags": 0,
+      "text": "Nama Wild Zone"
+    },
+    {
+      "index": 211,
+      "label": "info_board_san_183_01",
+      "flags": 0,
+      "text": "Donat dengan Sparkling Power akan\nmembuatmu lebih mudah menemukan Shiny\nPokémon saat di Hyperspace Lumiose."
+    },
+    {
+      "index": 212,
+      "label": "info_board_san_183_03",
+      "flags": 0,
+      "text": "Makin tinggi Skor Rasa donatmu, makin\nbesar juga Level Boost untuk Pokémon\nmilikmu di Hyperspace Lumiose."
+    },
+    {
+      "index": 213,
+      "label": "info_board_san_183_02",
+      "flags": 4,
+      "text": "Jika kamu menyelesaikan tiga tugas\nhyperspace di Hyperspace Lumiose, Poké\nBall emas penuh item akan muncul!"
+    }
+  ]
+}

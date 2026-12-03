@@ -1,0 +1,259 @@
+{
+  "category": "common",
+  "stem": "hud_ryl",
+  "rel_dat_path": "ik_message/dat/English/common/hud_ryl.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "hud_ryl_04_07",
+      "flags": 0,
+      "text": "Pilih kartu yang ingin dibuang."
+    },
+    {
+      "index": 1,
+      "label": "hud_ryl_04_08",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C} poin"
+    },
+    {
+      "index": 2,
+      "label": "hud_ryl_04_09",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C}"
+    },
+    {
+      "index": 3,
+      "label": "hud_ryl_04_10",
+      "flags": 0,
+      "text": "+{VAR:0204:0000,002C} poin"
+    },
+    {
+      "index": 4,
+      "label": "hud_ryl_04_11",
+      "flags": 0,
+      "text": "+{VAR:0203:0000,002C}"
+    },
+    {
+      "index": 5,
+      "label": "hud_ryl_05_02",
+      "flags": 0,
+      "text": "{VAR:010E:0000}"
+    },
+    {
+      "index": 6,
+      "label": "hud_ryl_05_03",
+      "flags": 0,
+      "text": "{VAR:0100:0000}"
+    },
+    {
+      "index": 7,
+      "label": "hud_ryl_06_04",
+      "flags": 0,
+      "text": "{VAR:0203:0000,002C}"
+    },
+    {
+      "index": 8,
+      "label": "hud_ryl_06_05",
+      "flags": 0,
+      "text": "×{VAR:0201:0000}.{VAR:0200:0001}"
+    },
+    {
+      "index": 9,
+      "label": "hud_ryl_06_06",
+      "flags": 0,
+      "text": "Tidak ada medali hadiah yang didapat"
+    },
+    {
+      "index": 10,
+      "label": "hud_ryl_06_07",
+      "flags": 0,
+      "text": "Berikutnya"
+    },
+    {
+      "index": 11,
+      "label": "hud_ryl_06_08",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 12,
+      "label": "msg_75159dc7c8cb8f0dd6a243b23660a70c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_146b7c66269045597f456c48bd9ff878",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "hud_ryl_10_01",
+      "flags": 0,
+      "text": "Lawan Rank Z dikalahkan"
+    },
+    {
+      "index": 15,
+      "label": "hud_ryl_10_02",
+      "flags": 0,
+      "text": "Lawan Rank Y dikalahkan"
+    },
+    {
+      "index": 16,
+      "label": "hud_ryl_10_03",
+      "flags": 0,
+      "text": "Lawan Rank X dikalahkan"
+    },
+    {
+      "index": 17,
+      "label": "hud_ryl_10_04",
+      "flags": 0,
+      "text": "Lawan Rank W dikalahkan"
+    },
+    {
+      "index": 18,
+      "label": "hud_ryl_10_05",
+      "flags": 0,
+      "text": "Lawan Rank V dikalahkan"
+    },
+    {
+      "index": 19,
+      "label": "hud_ryl_10_06",
+      "flags": 4,
+      "text": "Lawan Rank U dikalahkan"
+    },
+    {
+      "index": 20,
+      "label": "hud_ryl_10_07",
+      "flags": 0,
+      "text": "Lawan Rank T dikalahkan"
+    },
+    {
+      "index": 21,
+      "label": "hud_ryl_10_08",
+      "flags": 0,
+      "text": "Lawan Rank S dikalahkan"
+    },
+    {
+      "index": 22,
+      "label": "hud_ryl_10_09",
+      "flags": 0,
+      "text": "Lawan Rank R dikalahkan"
+    },
+    {
+      "index": 23,
+      "label": "hud_ryl_10_10",
+      "flags": 0,
+      "text": "Lawan Rank Q dikalahkan"
+    },
+    {
+      "index": 24,
+      "label": "hud_ryl_10_11",
+      "flags": 0,
+      "text": "Lawan Rank P dikalahkan"
+    },
+    {
+      "index": 25,
+      "label": "hud_ryl_10_12",
+      "flags": 4,
+      "text": "Lawan Rank O dikalahkan"
+    },
+    {
+      "index": 26,
+      "label": "hud_ryl_10_13",
+      "flags": 0,
+      "text": "Lawan Rank N dikalahkan"
+    },
+    {
+      "index": 27,
+      "label": "hud_ryl_10_14",
+      "flags": 0,
+      "text": "Lawan Rank M dikalahkan"
+    },
+    {
+      "index": 28,
+      "label": "hud_ryl_10_15",
+      "flags": 0,
+      "text": "Lawan Rank L dikalahkan"
+    },
+    {
+      "index": 29,
+      "label": "hud_ryl_10_16",
+      "flags": 0,
+      "text": "Lawan Rank K dikalahkan"
+    },
+    {
+      "index": 30,
+      "label": "hud_ryl_10_17",
+      "flags": 0,
+      "text": "Lawan Rank J dikalahkan"
+    },
+    {
+      "index": 31,
+      "label": "hud_ryl_10_18",
+      "flags": 4,
+      "text": "Lawan Rank I dikalahkan"
+    },
+    {
+      "index": 32,
+      "label": "hud_ryl_10_19",
+      "flags": 0,
+      "text": "Lawan Rank H dikalahkan"
+    },
+    {
+      "index": 33,
+      "label": "hud_ryl_10_20",
+      "flags": 0,
+      "text": "Lawan Rank G dikalahkan"
+    },
+    {
+      "index": 34,
+      "label": "hud_ryl_10_21",
+      "flags": 0,
+      "text": "Lawan Rank F dikalahkan"
+    },
+    {
+      "index": 35,
+      "label": "hud_ryl_10_22",
+      "flags": 4,
+      "text": "Lawan Rank E dikalahkan"
+    },
+    {
+      "index": 36,
+      "label": "hud_ryl_10_23",
+      "flags": 0,
+      "text": "Lawan Rank D dikalahkan"
+    },
+    {
+      "index": 37,
+      "label": "hud_ryl_10_24",
+      "flags": 0,
+      "text": "Lawan Rank C dikalahkan"
+    },
+    {
+      "index": 38,
+      "label": "hud_ryl_10_25",
+      "flags": 0,
+      "text": "Lawan Rank B dikalahkan"
+    },
+    {
+      "index": 39,
+      "label": "hud_ryl_10_26",
+      "flags": 4,
+      "text": "Lawan Rank A dikalahkan"
+    },
+    {
+      "index": 40,
+      "label": "hud_ryl_10_27",
+      "flags": 0,
+      "text": "Lawan Rank ∞ dikalahkan"
+    },
+    {
+      "index": 41,
+      "label": "hud_ryl_11_01",
+      "flags": 0,
+      "text": "+{VAR:0206:0000,002C}"
+    }
+  ]
+}

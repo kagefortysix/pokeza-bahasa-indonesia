@@ -1,0 +1,19 @@
+{
+  "category": "common",
+  "stem": "waza_wasure",
+  "rel_dat_path": "ik_message/dat/English/common/waza_wasure.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_waza_wasure_01_01",
+      "flags": 0,
+      "text": "Lupakan jurus ini"
+    },
+    {
+      "index": 1,
+      "label": "msg_waza_wasure_01_02",
+      "flags": 0,
+      "text": "Kembali ke layar pilih jurus"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "category": "script",
+  "stem": "sub_060",
+  "rel_dat_path": "ik_message/dat/English/script/sub_060.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_9e2c0269d7a3a5862c52e8e3d05c8c81",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_060_000_talk_01",
+      "flags": 4,
+      "text": "Wah, aku baru kepikiran ide bisnis baru yang\nkeren banget! Heheh. Tunggu saja nanti!"
+    },
+    {
+      "index": 2,
+      "label": "msg_227fb74bf9a40e7f190adba2ecb9dc10",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_060_001_talk_01",
+      "flags": 0,
+      "text": "Heheh. Tahu nggak, dari sini kamu bisa masuk\nke saluran air, lho?{VAR:0114:015B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_060_001_talk_02",
+      "flags": 4,
+      "text": "Sebenarnya aku lagi kepikiran ide bisnis baru\nyang keren buat dimulai di bawah sana.{VAR:0114:015B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_060_001_talk_05",
+      "flags": 0,
+      "text": "Lihat saja nanti—bareng Camerupt di sisiku,\nrencana ini bakal panas banget!{VAR:0114:015B}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_060_001_talk_06",
+      "flags": 0,
+      "text": "Fwaaaf!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_060_001_talk_03",
+      "flags": 0,
+      "text": "Tapi aku butuh bantuan orang sepertimu. Tenang,\naku bakal kasih imbalan kok.{VAR:0114:015B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_060_001_talk_04",
+      "flags": 4,
+      "text": "Gerbangnya kubiarkan tidak terkunci buat kamu.{VAR:BE01}\nAyo masuk dan temui aku... tapi pastikan kamu\nsiap menghadapi apa pun!{VAR:0114:015B}"
+    },
+    {
+      "index": 9,
+      "label": "msg_6e95588a94ca301c34f8546beb377b0d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_060_010_talk_01",
+      "flags": 0,
+      "text": "Heheh. Jadi kamu datang juga.{VAR:0114:015B}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_060_010_talk_02",
+      "flags": 0,
+      "text": "Gimana? Tempat ini pas banget, kan?\nGelap, lembap, dan tersembunyi.{VAR:0114:015B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_060_010_talk_03",
+      "flags": 4,
+      "text": "Aku sudah peringatkan buat siap menghadapi\napa pun, jadi... kuharap kamu siap bertarung!{VAR:0114:015B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_060_010_talk_04",
+      "flags": 4,
+      "text": "Aku mau lihat kamu bikin Camerupt-ku\nberkobar semangat!{VAR:0114:015B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_060_010_talk_05",
+      "flags": 0,
+      "text": "Bilang saja kalau kamu sudah siap.{VAR:0114:015B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_05f3a42d23dbf344abdf7f19ffa2e29d",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_060_020_talk_01",
+      "flags": 4,
+      "text": "Aku mau lihat kamu bikin Camerupt-ku\nberkobar semangat!{VAR:0114:015B}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_060_020_select_01",
+      "flags": 0,
+      "text": "Oke, ayo bertarung"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_060_020_select_02",
+      "flags": 4,
+      "text": "Jangan dulu deh"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_060_020_talk_02",
+      "flags": 0,
+      "text": "Sayang sekali... Kukira semangatmu\nlebih membara.{VAR:0114:015B}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_060_020_talk_03",
+      "flags": 0,
+      "text": "Nah, itu yang mau kudengar! Semangat membaramu\nbakal kuladeni dengan pertarungan sengit!{VAR:0114:015B}"
+    },
+    {
+      "index": 21,
+      "label": "msg_c4120aaae7dadc09fbe6c5073267a5b6",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_060_030_talk_01",
+      "flags": 0,
+      "text": "Bagus... Walau tidak menang, suasana di sini\nsudah mulai hangat dan mantap.{VAR:BE01}\nIni pas banget buat memulai usahaku sendiri...{VAR:0114:015B}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_060_030_talk_03",
+      "flags": 0,
+      "text": "SAUNA CAMERUPT!{VAR:0114:015B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_060_030_talk_04",
+      "flags": 4,
+      "text": "Magma 18.000 derajat di punuk Camerupt bakal\nkupakai buat menghangatkan seluruh ruangan ini.{VAR:0114:015B}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_060_030_talk_05",
+      "flags": 4,
+      "text": "Uap air hangatnya bakal sempurna buat sauna uap\nterbaik sepanjang masa: Sauna Camerupt!{VAR:BE01}\nIde bisnis yang jenius banget, kan!{VAR:0114:015B}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_060_030_select_03",
+      "flags": 0,
+      "text": "Kamu mau bikin itu... di bawah sini?"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_060_030_select_04",
+      "flags": 0,
+      "text": "Jauh di dalam saluran air begini?"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_060_030_talk_06",
+      "flags": 0,
+      "text": "Kamu... ada benarnya juga.{VAR:0114:015B}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_060_030_talk_07",
+      "flags": 0,
+      "text": "Memang sih ruangan ini cocok banget buat\nbikin sauna uap, tapi pelanggan mungkin{VAR:BE00}\nbakal kesusahan buat turun sampai ke sini.{VAR:0114:015B}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_060_030_talk_08",
+      "flags": 0,
+      "text": "Scraaahhh!"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_060_030_talk_09",
+      "flags": 0,
+      "text": "Masa sih, ada Pokémon liar juga di bawah sini?{VAR:0114:015B}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_060_030_talk_10",
+      "flags": 0,
+      "text": "Skreek! Skreek!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_060_030_talk_11",
+      "flags": 0,
+      "text": "Mereka kelihatan senang—bahkan nyaman—di hawa\nhangat dan lembap ini...{VAR:0114:015B}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_060_030_talk_12",
+      "flags": 0,
+      "text": "Tunggu. Jangan-jangan MEREKA yang butuh\nSauna Camerupt?!{VAR:0114:015B}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_060_030_talk_13",
+      "flags": 0,
+      "text": "Oke deh, kalau begitu!{VAR:0114:015B}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_060_030_talk_14",
+      "flags": 4,
+      "text": "Kubikin ini jadi Sauna Camerupt yang seru buat\ndinikmati semua Pokémon liar di bawah sini!{VAR:0114:015B}"
+    }
+  ]
+}

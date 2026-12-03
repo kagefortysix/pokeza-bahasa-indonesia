@@ -1,0 +1,24 @@
+{
+  "stage": "s2a",
+  "description": "Tahap 2A - Cerita Utama & Cutscene (main_01_01..main_10_01, demo_*, main_hud)",
+  "llm_files": [
+    "script/demo_01",
+    "script/demo_03",
+    "script/demo_04",
+    "script/demo_30",
+    "script/demo_31",
+    "script/demo_35",
+    "script/demo_37",
+    "script/main_hud",
+    "script/main_01_01",
+    "script/main_02_01",
+    "script/main_03_01",
+    "script/main_04_01",
+    "script/main_05_01",
+    "script/main_06_01",
+    "script/main_07_01",
+    "script/main_08_01",
+    "script/main_09_01",
+    "script/main_10_01"
+  ]
+}

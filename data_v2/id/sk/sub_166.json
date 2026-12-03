@@ -1,0 +1,295 @@
+{
+  "category": "sk",
+  "stem": "sub_166",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_166.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_166_01_talk_01",
+      "flags": 0,
+      "text": "Setrum terus, sobat! Mau jadi Canatic?\nAyo gabung ke gengku!{VAR:0114:000F}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_166_01_talk_02",
+      "flags": 0,
+      "text": "Gabung dong, gabung, gabung yuuuuk!{VAR:0114:000F}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_166_01_talk_03",
+      "flags": 0,
+      "text": "Kepalsuan yang murahan.{VAR:0114:0012}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_166_01_talk_04",
+      "flags": 0,
+      "text": "Canari yang asli takkan mengemis tanpa\nrasa malu begitu.{VAR:0114:0012}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_166_01_talk_05",
+      "flags": 0,
+      "text": "Sudah kuduga kamu takkan tertipu, Gwynn.{VAR:0114:0010}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_166_01_talk_06",
+      "flags": 0,
+      "text": "Tapi akui saja hologramku lumayan oke buat\nmempromosikan cucu kesayanganku yang keren!{VAR:0114:0010}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_166_01_talk_07",
+      "flags": 0,
+      "text": "Canari tak butuh penggemar musiman lagi.{VAR:0114:0012}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_166_01_talk_08",
+      "flags": 0,
+      "text": "Canari layak dapat fans yang memujanya\nsepenuh hati—bukan yang tertipu hologram.{VAR:0114:0012}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_166_01_talk_09",
+      "flags": 0,
+      "text": "Tunggu dulu!{VAR:0114:0010}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_166_01_talk_10",
+      "flags": 0,
+      "text": "Maksudmu cuma orang yang mendedikasikan\nsemuanya untuk Canari yang dihitung fans?{VAR:BE01}\nBagaimana dengan yang sekadar suka saja?\nMenurutku mereka juga termasuk fans!{VAR:0114:0010}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_166_01_talk_11",
+      "flags": 0,
+      "text": "Kamu pikir kita harus menerima fans\nmusiman? Cih...{VAR:0114:0012}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_166_01_talk_12",
+      "flags": 0,
+      "text": "KAKEK!{VAR:0114:000F}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_166_01_talk_13",
+      "flags": 0,
+      "text": "Kamu juga, G-Volt. Aku paham maksud kalian,\ntapi berhenti berdebat. Aku nggak suka.{VAR:0114:000F}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_166_01_talk_14",
+      "flags": 4,
+      "text": "Begini saja—kita selesaikan ala Trainer:\ndengan pertarungan Pokémon!{VAR:0114:0010}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_166_01_select_01",
+      "flags": 0,
+      "text": "Boleh ikut gabung?"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_166_01_select_02",
+      "flags": 4,
+      "text": "Aku cabut dulu, dadah"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_166_01_talk_15",
+      "flags": 0,
+      "text": "Tidak. Bantu aku melawan mereka.{VAR:0114:0012}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_166_01_talk_16",
+      "flags": 4,
+      "text": "Aku Canatic sejati, dan akan kubuktikan.{VAR:0114:0012}"
+    },
+    {
+      "index": 18,
+      "label": "msg_304f8c8a7b65b9cc04d55ea36109900e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_166_10_talk_01",
+      "flags": 4,
+      "text": "Aku nggak mau biarin Kakek seenaknya saja,\ntapi melawan Gwynn kedengarannya seru juga...{VAR:0114:000F}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_166_10_talk_02",
+      "flags": 4,
+      "text": "Aku sering menggantikan Canari sampai nyaris\njadi yang asli! Jadi anggap aja kamu lawan\nDUA Canari sekaligus!{VAR:BE00}\nBeruntung banget kamu, Nak!{VAR:0114:0010}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_166_10_select_01",
+      "flags": 0,
+      "text": "Ayo bertarung!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_166_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_166_10_talk_03",
+      "flags": 0,
+      "text": "Ayo, lawan aku! Kamu beneran mau buang\nkesempatan ini? Cih...{VAR:0114:000F}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_166_10_talk_04",
+      "flags": 4,
+      "text": "Aku bakal lawan kamu, tapi nggak akan kubiarkan\nkamu menang!{VAR:0114:000F}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_166_10_talk_05",
+      "flags": 0,
+      "text": "Ngapain sih kamu datang ke sini, Nak?{VAR:0114:0010}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_166_10_talk_06",
+      "flags": 4,
+      "text": "Kalau kami menang, semua teman kecilmu akan\nkujadikan Canatic!{VAR:0114:0010}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_166_10_talk_07",
+      "flags": 4,
+      "text": "Kubuktikan cintaku layaknya Canatic sejati.{VAR:0114:0012}"
+    },
+    {
+      "index": 28,
+      "label": "msg_1bd5881fd8f0558899fcdf166732bb0c",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_166_10_talk_btl_01",
+      "flags": 4,
+      "text": "Cukup main-mainnya! Eelektross, ayo naikkan\ntegangannya pakai Mega Evolution!{VAR:0114:000F}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_166_10_talk_btl_02",
+      "flags": 4,
+      "text": "Excadrill, ayo Mega Evolve! Kita tunjukkan\nkemampuan kita pada anak-anak ini!{VAR:0114:0010}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_166_10_talk_btl_03",
+      "flags": 0,
+      "text": "Chandelure... Mega Evolve dan tunjukkan\ncinta kita...{VAR:0114:0012}"
+    },
+    {
+      "index": 32,
+      "label": "msg_84e6c610804acc191d46972431290c1c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_166_11_talk_01",
+      "flags": 0,
+      "text": "Canari, kamu tahu aku Canatic paling sejati!{VAR:0114:0012}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_166_11_talk_02",
+      "flags": 4,
+      "text": "Wah, G-Volt...{VAR:0114:000F}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_166_11_talk_03",
+      "flags": 0,
+      "text": "Tapi... aku paham pesonamu memang layak\ndisebarkan ke seluruh penjuru.{VAR:0114:0012}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_166_11_talk_04",
+      "flags": 0,
+      "text": "Ingat saja: Fansku memang penting buatku,\ntapi nggak sepenting kamu, G-Volt!{VAR:0114:000F}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_166_11_talk_05",
+      "flags": 0,
+      "text": "Iya... ♥{VAR:0114:0012}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_166_11_talk_06",
+      "flags": 0,
+      "text": "Tapi, kita nggak boleh menipu orang jadi fans\npakai holo-Canari.{VAR:0114:0012}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_166_11_talk_07",
+      "flags": 0,
+      "text": "Dengar itu, Kek?{VAR:0114:000F}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_166_11_talk_08",
+      "flags": 0,
+      "text": "Nih. Kalian berdua dapat hadiah keren.{VAR:0114:000F}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_166_11_talk_09",
+      "flags": 0,
+      "text": "Kamu mendapat pilihan warna tambahan\nuntuk Set Tracksuit Canari!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_166_11_talk_10",
+      "flags": 4,
+      "text": "Katanya ada yang ke salon buat meniru gaya\nrambutku. Kalau kamu suka sih, silakan.{VAR:0114:000F}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_166_11_talk_11",
+      "flags": 0,
+      "text": "I-itu bisa ya...?{VAR:0114:0012}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_166_11_talk_12",
+      "flags": 4,
+      "text": "Jelas aku dan G-Volt itu akrab banget, tapi\nsemoga kita berdua juga bisa akrab ya!{VAR:0114:000F}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_166_11_talk_13",
+      "flags": 4,
+      "text": "Nggak nyangka aku dan timku masih belum bisa\nmengalahkanmu padahal udah latihan keras...{VAR:0114:000F}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_166_11_talk_14",
+      "flags": 4,
+      "text": "Kalau mau tambah fans, kita perlu rilis merch\nbaru lagi nih. Enaknya bikin apa ya...{VAR:0114:0010}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_166_11_talk_15",
+      "flags": 4,
+      "text": "Oh, Canari...{VAR:0114:0012}"
+    }
+  ]
+}

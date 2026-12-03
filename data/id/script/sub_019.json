@@ -1,0 +1,289 @@
+{
+  "category": "script",
+  "stem": "sub_019",
+  "rel_dat_path": "ik_message/dat/English/script/sub_019.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_7a20736e4cd8761380118a6194603f42",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_019_001_talk_01",
+      "flags": 4,
+      "text": "Wah, pas sekali! Kelihatan kamu seorang\nTrainer—dan berbakat pula!{VAR:0114:0138}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_019_001_talk_02",
+      "flags": 0,
+      "text": "Kami sendiri juga jago bertarung, lho.{VAR:BE01}\nApalagi sejak kami mengganti taktik tarung.\nKami terus menang beruntun gila-gilaan!{VAR:0114:0137}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_019_001_talk_03",
+      "flags": 0,
+      "text": "Tanya apa rahasia kesuksesan kami?{VAR:BE01}\nJelas Status Move, dong!{VAR:0114:0138}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_019_001_talk_04",
+      "flags": 0,
+      "text": "Status Move bisa meningkatkan kekuatan Pokémon!{VAR:0114:0137}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_019_001_talk_05",
+      "flags": 4,
+      "text": "Dan bisa melemahkan lawan juga, lho!{VAR:0114:0138}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_019_001_talk_06",
+      "flags": 4,
+      "text": "Petarung ahli seperti kami tahu betul tidak\nboleh cuma asal menyerang tanpa henti!{VAR:0114:0137}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_019_001_talk_07",
+      "flags": 0,
+      "text": "Sebentar lagi kamu bakal lihat maksud kami!{VAR:0114:0138}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_019_001_talk_08",
+      "flags": 4,
+      "text": "Kalau kamu nekat—eh maksudku, berani menghadapi\nStatus Move kami, kami siap bertarung!{VAR:0114:0137}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_019_001_talk_09",
+      "flags": 0,
+      "text": "Beri tahu kalau kamu sudah siap.{VAR:0114:0137}"
+    },
+    {
+      "index": 10,
+      "label": "msg_deb51c981dcb1f3998f945ad72a2fb53",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_019_010_talk_01",
+      "flags": 4,
+      "text": "Sudah pemanasan dan siap kabur—eh, maksudku,\nsiap bertarung?{VAR:0114:0137}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_019_010_select_01",
+      "flags": 0,
+      "text": "Ayo, maju, maju!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_019_010_select_02",
+      "flags": 4,
+      "text": "Sebentar, aku siap-siap dulu"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_019_010_talk_02",
+      "flags": 0,
+      "text": "Tenang saja—master jurus status seperti kami\ntahu ritmenya. Kami tunggu saat yang tepat.{VAR:0114:0137}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_019_010_talk_03",
+      "flags": 0,
+      "text": "Pokémon-ku jago memakai jurus status untuk\nmeningkatkan stat mereka!{VAR:0114:0137}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_019_010_talk_04",
+      "flags": 0,
+      "text": "Makin lama pertarungan ini, makin tersudut\ntim kamu nanti!{VAR:0114:0137}"
+    },
+    {
+      "index": 17,
+      "label": "msg_4bfe46baab5c1985223658019591a2f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_019_011_talk_01",
+      "flags": 0,
+      "text": "Kami lagi berjaya nih! Baik banget deh kalau\nkamu bantu perpanjang rekor kemenangan kami!{VAR:0114:0138}"
+    },
+    {
+      "index": 19,
+      "label": "msg_f36d888407f59a3151d37d122d6a0843",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_019_020_talk_01",
+      "flags": 4,
+      "text": "Argh! Kamu merusak rekor kemenangan kami!{VAR:0114:0137}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_019_020_talk_02",
+      "flags": 0,
+      "text": "Tunggu—kami belum kalah! Kalau aku menang,\nrekor kami masih tetap berlanjut!{VAR:0114:0138}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_019_020_talk_04",
+      "flags": 4,
+      "text": "Sekarang giliranku. Takkan kubiarkan kamu\nmemutus rentetan kemenangan sempurna kami!{VAR:0114:0138}"
+    },
+    {
+      "index": 23,
+      "label": "msg_0352eabf6296a5dc32043ef4f60f25e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_019_030_talk_01",
+      "flags": 4,
+      "text": "Kalau aku menang, rekor kami terus lanjut!\nKamu sudah siap bertarung?{VAR:0114:0138}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_019_030_select_01",
+      "flags": 0,
+      "text": "Ayo, maju, maju!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_019_030_select_02",
+      "flags": 4,
+      "text": "Sebentar, aku siap-siap dulu"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_019_030_talk_02",
+      "flags": 0,
+      "text": "Benarkah? Atau kamu gugup karena Pokémon-mu\nbakal dilemahkan oleh Pokémon-ku?{VAR:0114:0138}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_019_030_talk_03",
+      "flags": 0,
+      "text": "Pokémon-ku ahli dalam jurus status yang\nmenurunkan stat lawan!{VAR:0114:0138}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_019_030_talk_04",
+      "flags": 0,
+      "text": "Betul—siap-siap lihat kekuatan Pokémon-mu\nmenguap begitu saja!{VAR:0114:0138}"
+    },
+    {
+      "index": 30,
+      "label": "msg_32411699be805f77000c6a2abe8ccc3d",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_019_031_talk_01",
+      "flags": 4,
+      "text": "Rekor kami belum berakhir sebelum kami berdua\nkalah. Cuma mengalahkan satu tidak dihitung!{VAR:0114:0137}"
+    },
+    {
+      "index": 32,
+      "label": "msg_cb8720efa58f7815d39bd8aab86fc68e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_019_040_talk_01",
+      "flags": 4,
+      "text": "Aku... tak percaya jurus status kami masih\nbelum cukup untuk mengalahkanmu...{VAR:0114:0138}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_019_040_talk_02",
+      "flags": 0,
+      "text": "Padahal Pokémon-ku sudah meningkatkan\nkekuatannya dan segalanya...{VAR:0114:0137}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_019_040_talk_03",
+      "flags": 4,
+      "text": "Dan Pokémon-ku sudah melemahkan milikmu...{VAR:0114:0138}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_019_040_talk_04",
+      "flags": 0,
+      "text": "Kenapa masih belum cukup buat menang?!{VAR:0114:0137}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_019_040_talk_05",
+      "flags": 0,
+      "text": "Bisa beri kami saran? Apa yang harus kami\nlakukan agar jadi Trainer yang lebih baik?{VAR:0114:0138}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_019_040_select_01",
+      "flags": 0,
+      "text": "Percayai Pokémon kalian"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_019_040_select_02",
+      "flags": 0,
+      "text": "Latih Pokémon kalian dengan baik"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_019_040_talk_06",
+      "flags": 0,
+      "text": "Hmph. Bagus sekali!{VAR:0114:0137}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_019_040_talk_07",
+      "flags": 0,
+      "text": "Menaikturunkan stat itu strategi yang bagus,\ntapi bukan jaminan pasti menang, kurasa.{VAR:0114:0138}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_019_040_talk_08",
+      "flags": 0,
+      "text": "Terima kasih atas pelajaran berharganya. Kami\nmasih harus banyak belajar soal pertarungan.{VAR:0114:0137}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_019_040_talk_09",
+      "flags": 4,
+      "text": "Setuju! Terima kasih banyak, Trainer misterius.\nSenang sekali bisa bertarung denganmu!{VAR:0114:0138}"
+    },
+    {
+      "index": 44,
+      "label": "msg_c1b80d43728654bc3297600ff9d078c7",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_019_255_talk_01",
+      "flags": 0,
+      "text": "Terima kasih atas pelajaran berharganya. Kami\nmasih harus banyak belajar soal pertarungan.{VAR:0114:0137}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_019_255_talk_02",
+      "flags": 0,
+      "text": "Terima kasih banyak, Trainer misterius.\nSenang sekali bisa bertarung denganmu!{VAR:0114:0138}"
+    }
+  ]
+}

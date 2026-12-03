@@ -1,0 +1,553 @@
+{
+  "category": "script",
+  "stem": "sub_119",
+  "rel_dat_path": "ik_message/dat/English/script/sub_119.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_b529ce7f24ad4dcb058a5f2ca899d296",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_119_001_talk_01",
+      "flags": 0,
+      "text": "Mimi sepertinya tertarik dengan Diancite\nmilikmu..."
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_119_001_talk_02",
+      "flags": 0,
+      "text": "Mrrr-mrrauw?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_119_001_talk_03",
+      "flags": 0,
+      "text": "Mraup!"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_119_001_talk_04",
+      "flags": 0,
+      "text": "Mimi pasti merasakan semacam energi\npsikis.{VAR:0114:0008}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_119_001_talk_05",
+      "flags": 4,
+      "text": "Dia bisa menangkap pikiran dan perasaan secara\ntelepati, lalu menyampaikannya ke orang lain.{VAR:0114:0008}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_119_001_talk_06",
+      "flags": 4,
+      "text": "Pakai telepati bikin Mimi cepat lelah, jadi\naku memintanya untuk menahannya.{VAR:BE01}\nTapi tetap saja, kadang dia menangkap\nsesuatu secara tak sengaja—seperti barusan.{VAR:0114:0008}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_119_001_talk_07",
+      "flags": 4,
+      "text": "Kira-kira apa yang dia rasakan, ya?{VAR:BE01}\nMungkin Diancite yang kamu bawa itu menyimpan\nsemacam emosi yang kuat?{VAR:0114:0008}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_119_001_talk_08",
+      "flags": 0,
+      "text": "Bagaimana kalau kita ikuti Mimi dan lihat\nke mana dia pergi, {VAR:0100:0000}?{VAR:0114:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_d28ff333fde2c1be4c9d6f4cf904111e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_119_010_talk_01",
+      "flags": 4,
+      "text": "Kurasa Mimi menangkap sesuatu.{VAR:0114:0008}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_119_010_talk_02",
+      "flags": 0,
+      "text": "Tunggu sebentar, ya.{VAR:0114:0008}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_119_010_talk_03",
+      "flags": 0,
+      "text": "Halo, Sedna?{VAR:0114:0008}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_119_010_talk_04",
+      "flags": 0,
+      "text": "Aku dan Mimi lagi menangani kasus, mungkin\nkami butuh bantuanmu.{VAR:0114:0008}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_119_010_talk_05",
+      "flags": 0,
+      "text": "Iya, kalau bisa kabari Eris dan Nix juga,\nakan sangat membantu.{VAR:0114:0008}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_119_010_talk_06",
+      "flags": 0,
+      "text": "Maaf ya. Aku baru saja mengabari\nteman-teman lamaku.{VAR:0114:0008}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_119_010_select_01",
+      "flags": 0,
+      "text": "Teman lama?"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_119_010_select_02",
+      "flags": 4,
+      "text": "Teman lama, nih?"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_119_010_talk_09",
+      "flags": 0,
+      "text": "Iya. Sekarang aku yang memimpin biro ini,\ntapi pendirinya detektif bernama Looker.{VAR:0114:0008}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_119_010_select_03",
+      "flags": 4,
+      "text": "Itu sebabnya namanya Looker Bureau?"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_119_010_select_04",
+      "flags": 4,
+      "text": "Oh, nama kantormu diambil dari namanya?"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_119_010_talk_10",
+      "flags": 4,
+      "text": "Betul! Dia orang yang sangat baik dan banyak\nmengajariku macam-macam hal...{VAR:0114:0008}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_119_010_talk_11",
+      "flags": 0,
+      "text": "Tapi ternyata dia bukan detektif swasta biasa—\ndia anggota Polisi Internasional!{VAR:BE01}\nJadi akhirnya dia harus pergi memecahkan kasus\nlain di tempat yang mungkin jauh sekali.{VAR:0114:0008}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_119_010_talk_12",
+      "flags": 4,
+      "text": "Aku menggantikannya sebagai kepala biro, dan\nberusaha mengelolanya dengan bantuan Mimi{VAR:BE00}\ndan teman-teman yang baru kuhubungi tadi.{VAR:0114:0008}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_119_010_talk_13",
+      "flags": 0,
+      "text": "Mimi sangat membantu. Berkat telepatinya,\nsudah banyak sekali kasus yang terpecahkan!{VAR:0114:0008}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_119_010_talk_14",
+      "flags": 0,
+      "text": "Tapi seperti yang kubilang, dia jadi kecapekan\nkalau terlalu sering pakai kekuatannya.{VAR:0114:0008}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_119_010_talk_15",
+      "flags": 0,
+      "text": "Mrrr-mrrauw?"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_119_010_talk_16",
+      "flags": 0,
+      "text": "Mraup!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_119_010_talk_17",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ayo, {VAR:0100:0000}. Kita ikuti\nMimi!{VAR:0114:0008}"
+    },
+    {
+      "index": 29,
+      "label": "msg_6bdd70f94a015121c274637465a3086c",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_119_020_talk_01",
+      "flags": 0,
+      "text": "Ada apa, Mimi? Tunggu—apa kamu barusan\nmenangkap perasaanku sendiri?{VAR:0114:0008}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_119_020_talk_02",
+      "flags": 4,
+      "text": "Ini kekuatan mistisnya Mimi?"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_119_020_talk_03",
+      "flags": 0,
+      "text": "Entah bagaimana, kamu bisa mendengar isi\npikiran Emma di kepalamu...{VAR:BE01}\n... ... ...{VAR:BE01}\n“Mimi kenapa ya? Apa dia lapar? Aku sendiri\njuga mulai lapar nih...”{VAR:BE01}\n... ... ..."
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_119_020_select_01",
+      "flags": 4,
+      "text": "Kamu baik-baik saja, Emma?"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_119_020_select_02",
+      "flags": 4,
+      "text": "Kamu lapar?"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_119_020_talk_04",
+      "flags": 4,
+      "text": "Oh, iya! Aku baru saja kepikiran pengin\ncamilan sedikit.{VAR:0114:0008}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_119_020_talk_05",
+      "flags": 0,
+      "text": "Mrrauw."
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_119_020_talk_06",
+      "flags": 0,
+      "text": "Makasih sudah perhatian padaku, Mimi.{VAR:0114:0008}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_119_020_talk_07",
+      "flags": 0,
+      "text": "Bagaimana kalau kita mampir sebentar buat\nmengisi tenaga?{VAR:0114:0008}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_119_020_talk_08",
+      "flags": 0,
+      "text": "Enak banget, kan?{VAR:0114:0008}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_119_020_talk_09",
+      "flags": 0,
+      "text": "Nah, Mimi, sekarang tunjukkan ke mana kamu\nmau membawa kami.{VAR:0114:0008}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_119_020_talk_10",
+      "flags": 0,
+      "text": "Mrrr-mrrauw?"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_119_020_talk_11",
+      "flags": 0,
+      "text": "Mraup!"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_119_020_talk_12",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ayo, {VAR:0100:0000}. Kita ikuti!{VAR:0114:0008}"
+    },
+    {
+      "index": 44,
+      "label": "msg_38501bdfc88d171ef7f883b7bf01d604",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_119_025_talk_01",
+      "flags": 0,
+      "text": "Ada apa, Mimi? Ngapain kamu di depan\nHolovator itu?{VAR:0114:0008}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_119_025_talk_02",
+      "flags": 0,
+      "text": "Mrrrauuurar..."
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_119_025_talk_03",
+      "flags": 0,
+      "text": "Mraup!"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_119_025_talk_04",
+      "flags": 0,
+      "text": "Kamu mau naik ke atas, ya?{VAR:0114:0008}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_119_025_talk_05",
+      "flags": 0,
+      "text": "Mrauw!"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_119_025_talk_06",
+      "flags": 4,
+      "text": "Kurasa kita sebentar lagi mengungkap\nkebenarannya.{VAR:0114:0008}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_119_025_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kami duluan ya. Sampai ketemu di atas,\n{VAR:0100:0000}!{VAR:0114:0008}"
+    },
+    {
+      "index": 52,
+      "label": "msg_15ca88d2f06e14285b5d0bc8f5a6e757",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_119_030_talk_01",
+      "flags": 0,
+      "text": "Apa pun yang kamu rasakan ada di sekitar sini,\nkan, Mimi?{VAR:0114:0008}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_119_030_talk_02",
+      "flags": 0,
+      "text": "Mrauw!"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_119_030_talk_03",
+      "flags": 0,
+      "text": "Banyak sekali Mega Crystal di sini... Terlalu\nbanyak. Ini tidak normal.{VAR:0114:0008}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_119_030_talk_05",
+      "flags": 0,
+      "text": "Mrrr-mrrrauuurrr!"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_119_030_talk_06",
+      "flags": 0,
+      "text": "Carbink...{VAR:0114:0008}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_119_030_talk_07",
+      "flags": 4,
+      "text": "Lalu Pokémon yang satunya itu apa?{VAR:0114:0008}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_119_030_talk_08",
+      "flags": 0,
+      "text": "Mungkin ada hubungannya dengan Mega Stone\nmilikmu?{VAR:0114:0008}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_119_030_talk_09",
+      "flags": 0,
+      "text": "Mrauw!"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_119_030_talk_10",
+      "flags": 0,
+      "text": "Satu-satunya cara memastikan hubungannya dengan\nMega Stone milikmu adalah menangkapnya!{VAR:0114:0008}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_119_030_talk_04",
+      "flags": 0,
+      "text": "Mrrraaauuur!"
+    },
+    {
+      "index": 63,
+      "label": "msg_9109815f51076c4bab2d5372673cdaf2",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_119_040_talk_01",
+      "flags": 0,
+      "text": "Diiiaaa!"
+    },
+    {
+      "index": 65,
+      "label": "msg_36330df13e7fb9d81420f42181d02bfa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0041}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_119_050_talk_01",
+      "flags": 0,
+      "text": "Kamu harus menangkapnya!{VAR:0114:0008}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_119_060_talk_01",
+      "flags": 0,
+      "text": "Jangan kalahkan dia—kamu harus menangkapnya!{VAR:0114:0008}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_119_070_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kerja bagus! Sudah kuduga kamu pasti\nbisa mengatasinya, {VAR:0100:0000}.{VAR:0114:0008}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_119_070_talk_02",
+      "flags": 0,
+      "text": "Hei, boleh aku lihat Pokémon yang baru kamu\ntangkap itu?{VAR:0114:0008}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_119_070_talk_03",
+      "flags": 4,
+      "text": "Cantik sekali...{VAR:0114:0008}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_119_070_talk_04",
+      "flags": 4,
+      "text": "Kilauannya mengingatkanku pada\nAnistar Sundial.{VAR:0114:0008}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_119_070_select_01",
+      "flags": 4,
+      "text": "Anistar?"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_119_070_select_02",
+      "flags": 0,
+      "text": "Sundial?"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_119_070_talk_05",
+      "flags": 0,
+      "text": "Iya, ada jam matahari aneh di Anistar City\nyang konon terkait dengan Mega Stone.{VAR:0114:0008}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_119_070_talk_06",
+      "flags": 0,
+      "text": "Ini mengingatkanku pada banyak hal...{VAR:0114:0008}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_sub_119_070_talk_07",
+      "flags": 4,
+      "text": "Terutama pada dua orang yang kutemui sejak\nberpisah dengan Looker.{VAR:0114:0008}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_119_070_talk_08",
+      "flags": 0,
+      "text": "Yaitu AZ dan Professor Sycamore.{VAR:0114:0008}"
+    },
+    {
+      "index": 78,
+      "label": "msg_Ev_sub_119_070_talk_09",
+      "flags": 0,
+      "text": "Profesor pernah berbincang dengan AZ sebagai\nbagian dari risetnya soal Mega Evolution.{VAR:0114:0008}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_sub_119_070_talk_10",
+      "flags": 0,
+      "text": "Teori Professor Sycamore menyebut Mega Stone\nterbentuk tiga ribu tahun yang lalu...{VAR:BE01}\nsaat batu tertentu terkena sinar—energi dari\nLegendary Pokémon—yang ditembakkan{VAR:BE00}\ndari senjata pamungkas.{VAR:0114:0008}"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_sub_119_070_talk_11",
+      "flags": 4,
+      "text": "AZ mengangguk saat mendengarnya.{VAR:BE01}\nMenurutnya, itulah sebabnya belakangan ini\nkita menemukan jenis Mega Stone baru.{VAR:0114:0008}"
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_sub_119_070_talk_12",
+      "flags": 4,
+      "text": "Bagaimanapun, senjata pamungkas itu sempat\nditembakkan lagi lima tahun lalu...{VAR:0114:0008}"
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_sub_119_070_talk_13",
+      "flags": 0,
+      "text": "Mrrrauurrr..."
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_sub_119_070_talk_14",
+      "flags": 4,
+      "text": "Tenang saja, Mimi. Aku ada di sini untuk\nmenjaga Lumiose. {VAR:0100:0000} juga siap bantu!{VAR:0114:0008}"
+    },
+    {
+      "index": 84,
+      "label": "msg_Ev_sub_119_070_talk_15",
+      "flags": 0,
+      "text": "Pastikan kamu merawat Pokémon ini dengan baik,\nya, {VAR:0100:0000}?{VAR:0114:0008}"
+    },
+    {
+      "index": 85,
+      "label": "msg_Ev_sub_119_070_talk_16",
+      "flags": 0,
+      "text": "Lumiose butuh orang sepertimu. Orang yang bisa\nmenjalin ikatan erat dengan berbagai Pokémon.{VAR:0114:0008}"
+    },
+    {
+      "index": 86,
+      "label": "msg_Ev_sub_119_070_talk_17",
+      "flags": 4,
+      "text": "Kalau begitu kami balik ke Looker Bureau dulu.\nJaga diri baik-baik, ya!{VAR:0114:0008}"
+    },
+    {
+      "index": 87,
+      "label": "msg_Ev_sub_119_070_talk_18",
+      "flags": 4,
+      "text": "Ah! Aku baru ingat, AZ sempat menyinggung\nsesuatu yang lain.{VAR:0114:0008}"
+    },
+    {
+      "index": 88,
+      "label": "msg_Ev_sub_119_070_talk_19",
+      "flags": 0,
+      "text": "Katanya, dalam perjalanan panjangnya mencari\nFloette, dia melihat fenomena di Hoenn yang{VAR:BE00}\nmungkin jadi awal mula semua Mega Evolution!{VAR:0114:0008}"
+    },
+    {
+      "index": 89,
+      "label": "msg_Ev_sub_119_070_talk_20",
+      "flags": 0,
+      "text": "Hal itulah yang membuatnya selalu memikirkan\nikatan antara manusia dan Pokémon.{VAR:0114:0008}"
+    },
+    {
+      "index": 90,
+      "label": "msg_Ev_sub_119_070_talk_21",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Pokoknya, makasih sudah membantu kami,\n{VAR:0100:0000}. Sampai ketemu lagi!{VAR:0114:0008}"
+    }
+  ]
+}

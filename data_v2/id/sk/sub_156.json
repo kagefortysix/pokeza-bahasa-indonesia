@@ -1,0 +1,385 @@
+{
+  "category": "sk",
+  "stem": "sub_156",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_156.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_156_01_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Hei! Kamu {VAR:0100:0000} dari Team MZ,\nkan? Aku mau minta tolong nih!{VAR:0114:01C3}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_156_01_talk_02",
+      "flags": 0,
+      "text": "Bisa tolong ajak Fidough-ku jalan-jalan?{VAR:0114:01C3}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_156_01_talk_03",
+      "flags": 0,
+      "text": "Fidough perlu jalan-jalan biar tetap sehat, tapi\nhari ini aku lagi agak sibuk...{VAR:0114:01C3}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_156_01_talk_04",
+      "flags": 0,
+      "text": "D-dough!"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_156_01_talk_05",
+      "flags": 4,
+      "text": "Kalau kamu bisa bantu ajak Fidough jalan-jalan,\naku bakal berterima kasih banget!{VAR:0114:01C3}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_156_01_talk_06",
+      "flags": 0,
+      "text": "Kabari aku kalau sudah siap jalan-jalan, ya!{VAR:0114:01C3}"
+    },
+    {
+      "index": 6,
+      "label": "msg_f08e7b2d2efc49844587b3c588d2aee5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_156_10_talk_01",
+      "flags": 4,
+      "text": "Sudah siap mengajak Fidough jalan-jalan?{VAR:0114:01C3}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_156_10_select_01",
+      "flags": 0,
+      "text": "Ayo berangkat!"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_156_10_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_156_10_talk_02",
+      "flags": 0,
+      "text": "Jangan bikin Fidough menunggu terlalu lama!{VAR:0114:01C3}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_156_10_talk_03",
+      "flags": 0,
+      "text": "Ada rute jalan-jalan favoritku dan Fidough.{VAR:0114:01C3}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_156_10_talk_04",
+      "flags": 0,
+      "text": "Naik tangga ini lalu masuk gang di kanan,\nyang di dekat kotak pos kuning.{VAR:0114:01C3}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_156_10_talk_09",
+      "flags": 0,
+      "text": "Fidough suka muter satu putaran di Wild Zone.{VAR:0114:01C3}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_156_10_talk_05",
+      "flags": 4,
+      "text": "Oke, Fidough, sampai ketemu nanti ya!{VAR:0114:01C3}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_156_10_talk_06",
+      "flags": 0,
+      "text": "D-dough!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_156_10_talk_07",
+      "flags": 0,
+      "text": "Fidough nggak sabar jalan-jalan! Kalau sudah\nselesai, balik ke sini lagi ya.{VAR:0114:01C3}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_156_10_talk_08",
+      "flags": 0,
+      "text": "...F-fi!"
+    },
+    {
+      "index": 18,
+      "label": "msg_b929ada761de2a5fda05f6d997cab548",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_156_20_talk_01",
+      "flags": 4,
+      "text": "Oh! Ini kan Fidough punya tukang roti! Lagi\njalan-jalan sama anak muda ini ya?{VAR:0114:0024}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_156_20_talk_02",
+      "flags": 0,
+      "text": "D-dough! ♪"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_156_20_talk_03",
+      "flags": 0,
+      "text": "Wah, senangnya! Selamat jalan-jalan ya!{VAR:0114:0024}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_156_20_talk_04",
+      "flags": 0,
+      "text": "...Fide!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_156_20_wait_01",
+      "flags": 4,
+      "text": "Aku sering ketemu Fidough punya tukang roti\npas lagi jalan-jalan!{VAR:0114:0024}"
+    },
+    {
+      "index": 24,
+      "label": "msg_0ea6bc3793414a9d34c5ebaae7507577",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_156_lost_01",
+      "flags": 0,
+      "text": "Kamu terpisah dari Fidough..."
+    },
+    {
+      "index": 26,
+      "label": "msg_01f12b91214196bf6f646a991b0259b1",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_156_30_talk_01",
+      "flags": 0,
+      "text": "Grrr!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_156_30_talk_02",
+      "flags": 0,
+      "text": "Tenang, Maschiff. Nggak usah menggeram gitu.{VAR:0114:0020}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_156_30_talk_03",
+      "flags": 0,
+      "text": "Maaf ya. Maschiff-ku memang agak besar\nkepala...{VAR:0114:0020}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_156_30_select_01",
+      "flags": 0,
+      "text": "Jangan dipikirin"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_156_30_select_02",
+      "flags": 0,
+      "text": "Maschiff-nya semangat banget ya!"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_156_30_talk_04",
+      "flags": 4,
+      "text": "Andai aja dia nggak suka bikin onar... Omong-\nomong, Fidough-mu lucu banget!{VAR:0114:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_156_30_talk_05",
+      "flags": 4,
+      "text": "Oh begitu! Kamu diminta ngajak dia jalan-jalan?{VAR:0114:0020}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_156_30_talk_06",
+      "flags": 0,
+      "text": "Grrr?"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_156_30_talk_07",
+      "flags": 0,
+      "text": "Dough! Dough!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_156_30_talk_08",
+      "flags": 0,
+      "text": "Ha! Kayaknya kalau para Trainer udah ngobrol,\nPokémon juga ikut akrab ya!{VAR:0114:0020}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_156_30_talk_09",
+      "flags": 4,
+      "text": "Oke, Fidough, sampai ketemu lagi ya!{VAR:0114:0020}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_156_30_talk_10",
+      "flags": 0,
+      "text": "Fi!"
+    },
+    {
+      "index": 39,
+      "label": "msg_9d60bdcd4044eb4be14128bacb63dd84",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_156_40_talk_01",
+      "flags": 0,
+      "text": "D-dough!"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_156_40_talk_02",
+      "flags": 4,
+      "text": "Uwaaah... Lucunya!{VAR:0114:0021}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_156_40_talk_03",
+      "flags": 4,
+      "text": "Aku tahu Pokémon itu! Namanya Fidough!{VAR:0114:0022}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_156_40_talk_04",
+      "flags": 0,
+      "text": "Fi-fi!"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_156_40_talk_05",
+      "flags": 0,
+      "text": "Boleh nggak aku main sama dia?{VAR:0114:0021}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_156_40_talk_06",
+      "flags": 0,
+      "text": "D-dough!!!"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_156_40_talk_07",
+      "flags": 0,
+      "text": "Fidough kelihatan senang bisa main sebentar\npas jalan-jalan! Saatnya kembali ke pemiliknya."
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_156_40_talk_09",
+      "flags": 0,
+      "text": "Dough!"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_156_40_talk_08",
+      "flags": 0,
+      "text": "...Dough!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_156_40_wait_01",
+      "flags": 0,
+      "text": "Fidough berevolusi menjadi Dachsbun!"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_156_40_wait_02",
+      "flags": 0,
+      "text": "Fidough-nya lucuuu banget!"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_156_40_wait_03",
+      "flags": 4,
+      "text": "Kayaknya Fidough itu Pokémon-nya tukang roti..."
+    },
+    {
+      "index": 52,
+      "label": "msg_9319ec256202eb84b7c77f078abd1465",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_156_50_talk_01",
+      "flags": 0,
+      "text": "Sepertinya kamu senang jalan-jalan,\nFidough!{VAR:0114:01C3}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_156_50_talk_02",
+      "flags": 0,
+      "text": "D-dough!"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_156_50_talk_03",
+      "flags": 0,
+      "text": "Makasih, {VAR:0100:0000}!{VAR:0114:01C3}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_156_50_talk_04",
+      "flags": 0,
+      "text": "Ragi dari napas Fidough bisa memfermentasi\nbenda di sekitarnya. Aku pakai itu buat roti!{VAR:BE01}\nRotinya laris banget sampai akhir-akhir ini\naku nggak sempat ajak Fidough jalan-jalan...{VAR:0114:01C3}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_156_50_talk_05",
+      "flags": 0,
+      "text": "Tapi mulai sekarang, aku bakal luangin waktu\nuntuk Fidough DAN bikin rotiku!{VAR:0114:01C3}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_156_50_talk_06",
+      "flags": 4,
+      "text": "Lagian, mana boleh orang lain lihat Fidough\nimutku lebih sering daripada aku sendiri!{VAR:0114:01C3}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_156_50_talk_07",
+      "flags": 0,
+      "text": "Dough! Dough!"
+    },
+    {
+      "index": 60,
+      "label": "msg_491a8f5887fbad25f6cb65ab7a05245a",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_156_255_talk_01",
+      "flags": 4,
+      "text": "Aku mau lihat setiap tingkah imut Fidough\npunyaku ini!{VAR:0114:01C3}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_156_255_talk_02",
+      "flags": 0,
+      "text": "D-dough!"
+    }
+  ]
+}

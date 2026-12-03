@@ -1,0 +1,415 @@
+{
+  "category": "script",
+  "stem": "sub_077",
+  "rel_dat_path": "ik_message/dat/English/script/sub_077.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_8392b266225bd6ea12a57746e2f699d7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_077_001_talk_01",
+      "flags": 0,
+      "text": "Hei, itu Mega Ring, ya? Kamu bisa Mega Evolve\nPokémon-mu?!{VAR:0114:016F}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_077_001_select_01",
+      "flags": 4,
+      "text": "Tentu saja bisa!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_077_001_select_02",
+      "flags": 0,
+      "text": "Keren, kan?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_077_001_talk_02",
+      "flags": 0,
+      "text": "Waaah, KEREN BANGET!{VAR:0114:016F}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_077_001_talk_03",
+      "flags": 4,
+      "text": "Kamu pasti tahu banyak soal Mega Evolution!{VAR:0114:019A}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_077_001_talk_04",
+      "flags": 0,
+      "text": "Hei, mungkin dia mau ngajarin kita!{VAR:0114:016F}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_077_001_talk_05",
+      "flags": 0,
+      "text": "Soalnya dia bukan Pokémon Trainer biasa—\ndia pengguna Mega Evolution yang super keren!{VAR:0114:019C}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_077_001_talk_06",
+      "flags": 0,
+      "text": "Tolooong! Ajarin kami soal Mega Evolution!!!{VAR:0114:016F}"
+    },
+    {
+      "index": 9,
+      "label": "msg_499adf35c8d62fb581cd82b1eab2f03d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_077_002_talk_01",
+      "flags": 0,
+      "text": "Ayahku kerja di Quasartico, tapi tetap aja\naku nggak dibolehin punya Mega Ring...{VAR:0114:0199}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_077_002_talk_02",
+      "flags": 0,
+      "text": "Mega Evolution lagi populer banget!{VAR:0114:019A}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_077_002_talk_03",
+      "flags": 4,
+      "text": "Guru-guru di sekolah aja belum bisa\nMega Evolve Pokémon mereka...{VAR:0114:019B}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_077_002_talk_04",
+      "flags": 4,
+      "text": "Aku mau punya Mega Ring sendiri, terus aku\nbakal Mega Evolve partner-ku!{VAR:0114:019C}"
+    },
+    {
+      "index": 14,
+      "label": "msg_5c56d62e2408374bbe321c2cedbde99d",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_077_010_talk_01",
+      "flags": 0,
+      "text": "Boleh ada kelas khusus soal Mega Evolution,\nnggak? Tolooong?{VAR:0114:016F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_077_010_select_01",
+      "flags": 0,
+      "text": "Boleh! Ayo kumpul, semuanya"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_077_010_select_02",
+      "flags": 4,
+      "text": "Aku balik lagi lain kali..."
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_077_010_talk_02",
+      "flags": 0,
+      "text": "Kami bisa tunggu! Kami sabar kok!{VAR:0114:016F}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_077_010_talk_03",
+      "flags": 0,
+      "text": "Asiiik! Kami tanya gantian, ya!\nAku duluan!{VAR:0114:016F}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_077_010_talk_04",
+      "flags": 0,
+      "text": "Tahu bola kecil yang dipakai buat Mega Evolve\nPokémon, kan? Itu namanya apa?{VAR:0114:016F}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_077_010_select_11",
+      "flags": 0,
+      "text": "Mega Pebble"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_077_010_select_12",
+      "flags": 0,
+      "text": "Mega Stone"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_077_010_select_13",
+      "flags": 0,
+      "text": "Mega Boulder"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_077_010_talk_05",
+      "flags": 4,
+      "text": "Kayaknya aku pernah dengar namanya beda lagi...{VAR:0114:016F}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_077_010_talk_06",
+      "flags": 4,
+      "text": "Ohhh! Batu buat Mega Evolve, jadi namanya\nMega Stone! Masuk akal banget!{VAR:0114:016F}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_077_010_talk_07",
+      "flags": 0,
+      "text": "Boulder? Bukannya boulder biasanya gede, ya?{VAR:0114:016F}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_077_010_talk_08",
+      "flags": 4,
+      "text": "Aku mau tanya! Nama Mega Stone itu ikut nama\nPokémon pasangannya, kan?{VAR:0114:019B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_077_010_talk_09",
+      "flags": 0,
+      "text": "Mega Stone apa yang dipakai Canari buat\nMega Evolve Eelektross miliknya?{VAR:0114:019B}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_077_010_select_21",
+      "flags": 4,
+      "text": "Eelektrossite"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_077_010_select_22",
+      "flags": 4,
+      "text": "Eelektrite"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_077_010_select_23",
+      "flags": 4,
+      "text": "Eelektross-nya-ite"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_077_010_talk_10",
+      "flags": 0,
+      "text": "Iya, kayaknya bener! Apa semua Mega Stone ada\nakhiran “-ite”-nya? Lucu banget!{VAR:0114:019B}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_077_010_talk_11",
+      "flags": 0,
+      "text": "Jawaban yang benar itu Eelektrossite...{VAR:BE01}\nMemang ada Mega Stone yang nggak pakai nama\nlengkap Pokémon-nya, tapi yang ini pakai.{VAR:0114:019B}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_077_010_talk_12",
+      "flags": 0,
+      "text": "Kayaknya... nggak mungkin gitu, deh.{VAR:0114:019B}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_077_010_talk_13",
+      "flags": 0,
+      "text": "Sekarang giliranku!{VAR:0114:019A}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_077_010_talk_14",
+      "flags": 0,
+      "text": "Waktu Pokémon Mega Evolve, jurusnya jadi\nmakin kuat. Apa sebutannya buat jurus itu?{VAR:0114:019A}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_077_010_select_31",
+      "flags": 0,
+      "text": "Max Moves"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_077_010_select_32",
+      "flags": 0,
+      "text": "Surplus Moves"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_077_010_select_33",
+      "flags": 0,
+      "text": "Plus Moves"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_077_010_talk_15",
+      "flags": 4,
+      "text": "Kayaknya kamu ketukar sama Dynamax, deh.{VAR:0114:019A}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_077_010_talk_16",
+      "flags": 0,
+      "text": "Hmm... Kamu serius nggak sih jawabnya?{VAR:0114:019A}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_077_010_talk_17",
+      "flags": 4,
+      "text": "Oh, ngerti! Jurusnya memang nilai plus banget!{VAR:0114:019A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_077_010_talk_18",
+      "flags": 4,
+      "text": "Dengar-dengar ada Pokémon yang berubah tipe\npas Mega Evolve! Bisa sebutin satu?{VAR:0114:0199}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_077_010_select_41",
+      "flags": 0,
+      "text": "Mega Lucario"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_077_010_select_42",
+      "flags": 0,
+      "text": "Mega Ampharos"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_077_010_select_43",
+      "flags": 0,
+      "text": "Mega Manectric"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_077_010_talk_20",
+      "flags": 4,
+      "text": "Umm... Mega Lucario tetap punya tipe Fighting\ndan Steel.{VAR:0114:0199}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_077_010_talk_21",
+      "flags": 0,
+      "text": "Betul! Mega Ampharos dapat tambahan tipe\nDragon!{VAR:0114:0199}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_077_010_talk_22",
+      "flags": 4,
+      "text": "Umm... Mega Manectric tetap bertipe Electric.{VAR:0114:0199}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_077_010_talk_23",
+      "flags": 0,
+      "text": "Kalian kutu buku semua, ah. Aku mau tanya\nyang seru aja!{VAR:0114:019C}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_077_010_talk_24",
+      "flags": 0,
+      "text": "Banyak Pokémon yang bisa Mega Evolve, kan?\nMenurutmu Mega Evolution mana yang paling kuat?{VAR:0114:019C}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_077_010_select_51",
+      "flags": 0,
+      "text": "Mega Emboar"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_077_010_select_52",
+      "flags": 0,
+      "text": "Mega Meganium"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_077_010_select_53",
+      "flags": 0,
+      "text": "Mega Feraligatr"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_077_010_talk_25",
+      "flags": 0,
+      "text": "Iya juga ya, nggak ada jawaban yang pasti!\nMasing-masing punya kelebihan dan kelemahan.{VAR:0114:019C}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_077_010_talk_26",
+      "flags": 4,
+      "text": "Semua sudah kebagian giliran tanya, kan?\nKalau gitu kelasnya selesai!{VAR:0114:016F}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_077_010_talk_27",
+      "flags": 0,
+      "text": "Kamu tahu banyak banget soal Mega Evolution!\nKamu beneran Guru Mega!{VAR:0114:016F}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_077_010_talk_28",
+      "flags": 4,
+      "text": "Tapi aku agak ragu sama beberapa jawabanmu\ntadi, sih...{VAR:0114:016F}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_077_010_talk_29",
+      "flags": 0,
+      "text": "Kamu sengaja kasih jawaban ngawur biar kami\nriset sendiri, ya? Kejam banget...{VAR:0114:016F}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_077_010_talk_30",
+      "flags": 4,
+      "text": "Habis kelas ini, aku jadi pengin belajar\nlebih banyak lagi soal Mega Evolution!{VAR:0114:019A}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_077_010_talk_31",
+      "flags": 0,
+      "text": "Aku juga!{VAR:0114:019C}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_077_010_talk_32",
+      "flags": 0,
+      "text": "Kamu sudah dengar gosip yang lagi beredar,\nbelum?{VAR:BE01}\nKatanya, pengguna Mega Evolution terkuat\nbakal menyelamatkan Lumiose!{VAR:0114:016F}"
+    },
+    {
+      "index": 63,
+      "label": "msg_19b703e56d0b550bef080bf9e027de47",
+      "flags": 0,
+      "text": "{VAR:BDFF:003F}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_077_255_talk_01",
+      "flags": 0,
+      "text": "Mega Evolution memang keren banget!{VAR:0114:0199}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_077_255_talk_02",
+      "flags": 4,
+      "text": "Ini bikin aku makin pengin cari tahu lebih\nbanyak soal Mega Evolution.{VAR:0114:019A}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_077_255_talk_03",
+      "flags": 0,
+      "text": "Ini JAUH lebih seru daripada pelajaran apa\npun di sekolah!{VAR:0114:019B}"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_077_255_talk_04",
+      "flags": 0,
+      "text": "Makasih sudah ngajarin kami!{VAR:0114:019C}"
+    }
+  ]
+}

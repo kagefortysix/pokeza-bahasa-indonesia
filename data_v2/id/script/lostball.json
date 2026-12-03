@@ -1,0 +1,91 @@
+{
+  "category": "script",
+  "stem": "lostball",
+  "rel_dat_path": "ik_message/dat/English/script/lostball.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_lostball_speech_01",
+      "flags": 0,
+      "text": "Poké Ball yang hilang... {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_lostball_01",
+      "flags": 0,
+      "text": "Hei, kawan! Pernah kepikiran ke mana perginya\nPoké Ball-mu saat meleset dari Pokémon liar?{VAR:BE01}\nNah, jangan bingung lagi—aku yang kumpulin!"
+    },
+    {
+      "index": 2,
+      "label": "msg_lostball_02",
+      "flags": 0,
+      "text": "Kami para pengumpul Poké Ball hilang melakukan\nsesuai namanya—mengumpulkan semua Poké Ball{VAR:BE00}\nyang meleset dari Pokémon!"
+    },
+    {
+      "index": 3,
+      "label": "msg_lostball_03",
+      "flags": 0,
+      "text": "Jadi, setelah semuanya jelas..."
+    },
+    {
+      "index": 4,
+      "label": "msg_lostball_04",
+      "flags": 4,
+      "text": "Aku sudah mengumpulkan {VAR:0204:0000,002C} Poké Ball untukmu!"
+    },
+    {
+      "index": 5,
+      "label": "msg_lostball_select_01",
+      "flags": 4,
+      "text": "Aku ambil yang kamu kumpulkan"
+    },
+    {
+      "index": 6,
+      "label": "msg_lostball_select_02",
+      "flags": 0,
+      "text": "Ceritakan tugasmu"
+    },
+    {
+      "index": 7,
+      "label": "msg_lostball_select_03",
+      "flags": 4,
+      "text": "Aku kembali lagi nanti"
+    },
+    {
+      "index": 8,
+      "label": "msg_lostball_09",
+      "flags": 4,
+      "text": "Sepertinya Tas-mu penuh. Kamu bisa kembali\nuntuk mengambil Poké Ball-mu kapan saja!"
+    },
+    {
+      "index": 9,
+      "label": "msg_lostball_05",
+      "flags": 0,
+      "text": "Mau kujelaskan apa yang dilakukan para\npengumpul Poké Ball yang hilang?"
+    },
+    {
+      "index": 10,
+      "label": "msg_lostball_06",
+      "flags": 0,
+      "text": "Kamu menerima {VAR:0202:0000} {VAR:0109:0001}!"
+    },
+    {
+      "index": 11,
+      "label": "msg_lostball_07",
+      "flags": 0,
+      "text": "Kamu menerima {VAR:0204:0000,002C} Poké Ball\ndari berbagai jenis!"
+    },
+    {
+      "index": 12,
+      "label": "msg_lostball_10",
+      "flags": 4,
+      "text": "Aku akan simpan Poké Ball yang tak muat kamu\nbawa. Kembali saja saat masih ada ruang{VAR:BE00}\ndi Tas-mu!"
+    },
+    {
+      "index": 13,
+      "label": "msg_lostball_08",
+      "flags": 0,
+      "text": "Kapan pun kamu kehilangan Poké Ball-mu,\ntemui saja aku. Serahkan padaku!"
+    }
+  ]
+}

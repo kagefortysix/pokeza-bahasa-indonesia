@@ -1,0 +1,355 @@
+{
+  "category": "sk",
+  "stem": "sub_201",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_201.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_201_01_talk_01",
+      "flags": 4,
+      "text": "Saatnya berita buruk!{VAR:0114:0007}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_201_01_talk_02",
+      "flags": 0,
+      "text": "Dengar, kamu pasti nggak bakal percaya—aku\nmenemukan Poké Ball yang diretas.{VAR:0114:0007}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_201_01_select_01",
+      "flags": 0,
+      "text": "Poké Ball bisa diretas?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_201_01_select_02",
+      "flags": 0,
+      "text": "Kamu ngomongin apa sih?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_201_01_talk_03",
+      "flags": 4,
+      "text": "Oh. Wajar sih kalau kamu nggak tahu.\nPeretasan Poké Ball itu dulu sempat diteliti{VAR:BE00}\noleh Team Flare.{VAR:BE01}\nIlmuwan kami bikin cara menginfeksi Poké Ball\ndengan virus komputer untuk mengutak-atiknya—{VAR:BE00}\nbahkan membuatnya tak terpakai lagi.{VAR:0114:0007}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_201_01_talk_04",
+      "flags": 4,
+      "text": "Parah, kan?{VAR:BE01}\nBayangkan betapa mengerikannya bagi Kalos\nkalau teknologi ini sampai bocor keluar.{VAR:0114:0007}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_201_01_talk_05",
+      "flags": 4,
+      "text": "Dan sekarang saatnya kasih tugas buat kamu!{VAR:0114:0007}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_201_01_talk_06",
+      "flags": 0,
+      "text": "Itu Poké Ball yang diretas tadi. Percaya\nnggak kalau di dalamnya ada {VAR:FF00:0006}Volcanion{VAR:FF00:0000}?{VAR:0114:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_201_01_talk_07",
+      "flags": 4,
+      "text": "Aku penasaran bagaimana Mythical Pokémon\nselangka itu bisa tertangkap, tapi ya sudahlah.{VAR:0114:0007}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_201_01_talk_08",
+      "flags": 0,
+      "text": "Karena Poké Ball ini diretas, sudah tak bisa\ndipakai. Mau kukeluarkan, tapi begitu bebas...{VAR:BE00}\nVolcanion bakal di luar. Saatnya bertarung deh.{VAR:0114:0007}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_201_01_talk_09",
+      "flags": 4,
+      "text": "Nah, itu giliranmu beraksi, pesuruhku!{VAR:BE01}\nBegitu Volcanion kulepas, tangkap lagi dia—\ntapi pakai bola yang beneran berfungsi!{VAR:0114:0007}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_201_01_talk_10",
+      "flags": 0,
+      "text": "Kasih tahu aku kalau kamu sudah siap\nmelawan dan menangkap Volcanion!{VAR:0114:0007}"
+    },
+    {
+      "index": 12,
+      "label": "msg_7ef5109c6513380f5bf38388f2d4266a",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_201_10_talk_01",
+      "flags": 0,
+      "text": "Siap menghadapi Volcanion? Sudah bawa Pokémon\ndan item yang tepat? Sudah punya nyali?{VAR:0114:0007}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_201_10_select_01",
+      "flags": 0,
+      "text": "Ya, sudah siap"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_201_10_select_02",
+      "flags": 0,
+      "text": "Belum sih..."
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_201_10_talk_02",
+      "flags": 0,
+      "text": "Ya sudah, siapkan sana. Jangan bikin\nVolcanion kelamaan menunggu!{VAR:0114:0007}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_201_10_talk_03",
+      "flags": 0,
+      "text": "Bagus deh, anak kesayangan pemberaniku.\nSekarang ayo kita mulai!{VAR:0114:0007}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_201_10_talk_04",
+      "flags": 0,
+      "text": "Cuma ada satu masalah kecil.{VAR:BE01}\nAku merakit alat untuk membasmi virusnya,\njadi kita bisa buka Poké Ball itu tanpa{VAR:BE00}\nmenghancurkannya. Tapi...{VAR:0114:0007}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_201_10_select_03",
+      "flags": 0,
+      "text": "“Tapi”?"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_201_10_select_04",
+      "flags": 4,
+      "text": "Waduh"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_201_10_talk_05",
+      "flags": 0,
+      "text": "Yah, karena Poké Ball itu berisi Pokémon\nyang sangat kuat, aku harus pakai...cara{VAR:BE00}\nkreatif supaya bisa membukanya.{VAR:BE01}\nBisa kupastikan, begitu Volcanion bebas,\nkamu bakal berhadapan dengan lawan yang{VAR:BE00}\nsangat marah dan tangguh.{VAR:0114:0007}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_201_10_talk_06",
+      "flags": 0,
+      "text": "Tapi kamu tak perlu khawatir, soalnya aku\nsudah memanggil pakar Volcanion buat bantu.{VAR:0114:0007}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_201_10_select_05",
+      "flags": 0,
+      "text": "Memangnya ada pakar Volcanion?"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_201_10_select_06",
+      "flags": 0,
+      "text": "Kamu nemu orang seperti itu?"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_201_10_talk_07",
+      "flags": 4,
+      "text": "Akulah pakar Volcanion itu!{VAR:0114:0030}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_201_10_talk_08",
+      "flags": 4,
+      "text": "Aku sudah joging keliling tiap jalan kota ini,\njadi tahu rute tercepat dari Lumiose Press!{VAR:0114:0030}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_201_10_talk_09",
+      "flags": 0,
+      "text": "Kamu ingat Bu Yvon dari Z-A Royale, kan?\nBeliau itu asisten editor di Lumiose Press.{VAR:BE00}\nDia menemukan memo rahasia soal Volcanion!{VAR:0114:0007}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_201_10_talk_10",
+      "flags": 0,
+      "text": "Orang yang menulis memo tentang rahasia\nkekuatan Volcanion ini menuliskan begini:{VAR:BE01}\n“Untuk memicu ledakan uap yang cukup kuat\nuntuk meledakkan gunung, Pokémon itu harus{VAR:BE00}\npunya organ bersuhu sangat tinggi yang bisa{VAR:BE00}\nlangsung mengubah air menjadi uap.”{VAR:0114:0030}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_201_10_talk_11",
+      "flags": 0,
+      "text": "Di situ juga dibahas betapa besarnya daya\nledaknya—cukup untuk mengubah geografi Kalos!{VAR:BE01}\n“Di wilayah selatan Kalos, konon ada tradisi\nyang memuja Volcanion sebagai Pokémon{VAR:BE00}\npembangun negeri.”{VAR:BE01}\nSelain itu, “Orang-orang percaya ledakan uap\nakibat Volcanion telah menciptakan dataran{VAR:BE00}\ntempat mereka tinggal.”{VAR:0114:0030}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_201_10_talk_12",
+      "flags": 4,
+      "text": "Kedengarannya kuatnya kelewat batas!{VAR:0114:0007}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_201_10_talk_13",
+      "flags": 4,
+      "text": "Memang benar dulu ada pegunungan besar di\nKalos selatan...sampai akhirnya lenyap{VAR:BE00}\ndalam ledakan dahsyat yang tak jelas asalnya.{VAR:0114:0030}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_201_10_talk_14",
+      "flags": 0,
+      "text": "Bau-baunya sih kerjaan Volcanion.{VAR:0114:0007}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_201_10_talk_15",
+      "flags": 0,
+      "text": "Ini bikin aku cemas soal apa yang terjadi\nnanti saat dia keluar...tapi bagaimanapun,{VAR:BE00}\ntak mungkin dibiarkan di Poké Ball retasan.{VAR:0114:0007}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_201_10_talk_16",
+      "flags": 0,
+      "text": "Kalau begitu, kurasa sudah waktunya aku\nmengenalkanmu ke ruang bawah tanah lab ini!{VAR:0114:0007}"
+    },
+    {
+      "index": 35,
+      "label": "msg_8e1bc719a3e4f80dbb9ad8ed1e63ea63",
+      "flags": 0,
+      "text": "{VAR:BDFF:0023}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_201_11_talk_01",
+      "flags": 0,
+      "text": "Hei, {VAR:0100:0000}. Masuk nggak suaraku?{VAR:0114:0007}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_201_11_talk_02",
+      "flags": 0,
+      "text": "Aku dan Yvon bakal menyemangatimu dari\nluar ruangan ini!{VAR:0114:0007}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_201_11_talk_03",
+      "flags": 0,
+      "text": "Sebenarnya kami mau ikut masuk, tapi...\nyah, kami masih sayang nyawa.{VAR:0114:0007}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_201_11_talk_04",
+      "flags": 0,
+      "text": "Sekarang lempar Poké Ball berisi Volcanion\nitu keluar!{VAR:0114:0007}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_201_11_talk_05",
+      "flags": 0,
+      "text": "Wah, kelihatannya lawan yang sangat buas!\nSemoga berhasil di dalam sana!{VAR:0114:0007}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_201_11_talk_06",
+      "flags": 0,
+      "text": "VwwoooOOOAAARRR!"
+    },
+    {
+      "index": 42,
+      "label": "msg_014c8237aadabb4d89f1ea4615fb6804",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_201_12_talk_01",
+      "flags": 0,
+      "text": "Apa kamu nggak dengar pas aku bilang\nTANGKAP DIA?!{VAR:0114:0007}"
+    },
+    {
+      "index": 44,
+      "label": "msg_c1ab8917ca1454abfb1e0da0dfeec3b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_201_13_talk_01",
+      "flags": 0,
+      "text": "Ting-ting-ting! Yap, kamu berhasil!\nPemenangnya berhak atas... Volcanion!{VAR:0114:0007}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_201_13_talk_02",
+      "flags": 0,
+      "text": "Aneh ya, Pokémon yang paling mengamuk\nsekali pun langsung kalem begitu ditangkap?{VAR:0114:0007}"
+    },
+    {
+      "index": 47,
+      "label": "msg_cdea1d5d8c2ba135cd310e5f11a192c3",
+      "flags": 0,
+      "text": "{VAR:BDFF:002F}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_201_14_talk_01",
+      "flags": 0,
+      "text": "Jantungku masih berdebar kencang lihat kamu\nberadu kekuatan lawan Pokémon Mythical!{VAR:0114:0030}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_201_14_talk_02",
+      "flags": 4,
+      "text": "Kalau aku boleh minta satu bantuan kecil\nsebagai balasan atas infoku...{VAR:BE01}\nBoleh tidak Volcanion meratakan sebagian\nLumiose? Cukup buat buka trek panjang{VAR:BE00}\nyang asyik untuk marat—{VAR:0114:0030}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_201_14_talk_03",
+      "flags": 0,
+      "text": "Ya, nggaklah. Nggak bakal kejadian.{VAR:0114:0007}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_201_14_talk_04",
+      "flags": 4,
+      "text": "Tentu saja aku cuma bercanda!{VAR:BE01}\nNgomong-ngomong, ini bakal jadi artikel\nkeren. Pemimpin redaksiku pasti melongo!{VAR:0114:0030}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_201_14_talk_05",
+      "flags": 4,
+      "text": "Kalau begitu, saatnya lari balik kerja.\nLumiose Press nggak bakal menungguku!{VAR:0114:0030}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_201_14_talk_06",
+      "flags": 4,
+      "text": "Aku agak paham perasaan Volcanion, kehilangan\nkebebasannya gara-gara ulah Team Flare...{VAR:BE01}\nWalau sangkar emasku nggak sama persis dengan\nterkurung di Poké Ball modifikasi.{VAR:0114:0007}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_201_14_talk_07",
+      "flags": 4,
+      "text": "Setidaknya kini Volcanion punya rekan baru!{VAR:0114:0007}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_201_14_talk_08",
+      "flags": 0,
+      "text": "Kamu bisa ajak dia lihat dan lakukan banyak\nhal seru—dengan cara khas Pokémon Trainer.{VAR:0114:0007}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_201_14_talk_09",
+      "flags": 4,
+      "text": "Aku juga jadi lihat hal-hal keren berkat\nkamu dan teman-temanmu. Pengalaman yang seru.{VAR:0114:0007}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_201_14_talk_10",
+      "flags": 0,
+      "text": "Sana pergi, bocah! Sampai lain waktu, mungkin!{VAR:0114:0007}"
+    }
+  ]
+}

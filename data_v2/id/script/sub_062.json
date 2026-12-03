@@ -1,0 +1,151 @@
+{
+  "category": "script",
+  "stem": "sub_062",
+  "rel_dat_path": "ik_message/dat/English/script/sub_062.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_19a0897867df3983f3b9ef6c9b46601c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_062_001_talk_01",
+      "flags": 4,
+      "text": "Di Society of Battle Connoisseurs, kebanyakan\nTrainer memakai Pokémon tipe Fairy.{VAR:0114:0161}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_062_001_talk_02",
+      "flags": 0,
+      "text": "Tapi sebagian dari kami di perkumpulan ini\njuga menyukai tipe Dragon!{VAR:0114:0161}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_062_001_talk_03",
+      "flags": 4,
+      "text": "Seperti yang kamu tahu, Pokémon tipe Dragon\nlemah terhadap Move tipe Dragon, Ice, dan Fairy.{VAR:0114:0161}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_062_001_talk_04",
+      "flags": 0,
+      "text": "Bertarung memakai tipe Dragon di SBC yang cinta\ntipe Fairy selalu membuatmu dalam posisi sulit.{VAR:0114:0161}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_062_001_talk_05",
+      "flags": 4,
+      "text": "Agak mirip dengan hubungan antara Jacinthe\ndan Lebanne...{VAR:0114:0161}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_062_001_talk_06",
+      "flags": 4,
+      "text": "Oh, tapi mereka berdua cocok sekali sih, jadi...\ntolong lupakan saja ucapanku barusan.{VAR:0114:0161}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_062_001_talk_07",
+      "flags": 4,
+      "text": "Maaf aku agak melantur. Mari langsung saja\nke inti pembicaraanku.{VAR:0114:0161}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_062_001_talk_08",
+      "flags": 4,
+      "text": "Aku ingin kamu bertarung melawan Pokémon tipe\nDragon kesayanganku agar mereka makin kuat!{VAR:0114:0161}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_062_001_talk_09",
+      "flags": 0,
+      "text": "Beri tahu saja kapan pun kamu memutuskan\ningin bertarung denganku.{VAR:0114:0161}"
+    },
+    {
+      "index": 10,
+      "label": "msg_428e3afeba02140494641bc99eb21f3c",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_062_010_talk_01",
+      "flags": 0,
+      "text": "Kamu mau kan bertarung melawan Pokémon\ntipe Dragon milikku?{VAR:0114:0161}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_062_010_select_01",
+      "flags": 4,
+      "text": "Tentu saja!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_062_010_select_02",
+      "flags": 4,
+      "text": "Tidak dulu, deh"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_062_010_talk_02",
+      "flags": 0,
+      "text": "K-kenapa tidak mau?!{VAR:0114:0161}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_062_010_talk_03",
+      "flags": 0,
+      "text": "Hati-hati—Pokémon milikku membawa Dragon\nFang, jadi serangannya bakal terasa menggigit!{VAR:0114:0161}"
+    },
+    {
+      "index": 16,
+      "label": "msg_161e9c0ef8166df10cdbcd0b58363d5f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_062_020_talk_01",
+      "flags": 0,
+      "text": "Yah... Pokémon milikku masih bisa berevolusi.{VAR:BE01}\nSeperti kataku tadi, tak mudah melatih\ntipe Dragon di SBC.{VAR:0114:0161}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_062_020_talk_02",
+      "flags": 4,
+      "text": "Kuberi mereka Dragon Fang untuk memperkuat\nserangannya, tapi perjuangan tetap berat.{VAR:0114:0161}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_062_020_talk_03",
+      "flags": 4,
+      "text": "Seharusnya aku sadar pemenang Le Super-\nTournoi de Jacinthe memang sekuat ini.{VAR:0114:0161}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_062_020_talk_04",
+      "flags": 0,
+      "text": "Karena Pokémon-ku belum berevolusi penuh,\nmungkin sebaiknya kuberi Eviolite saja ya.{VAR:0114:0161}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_062_020_talk_05",
+      "flags": 0,
+      "text": "Tapi aku terbujuk oleh moto Lebanne:\n“Pertahanan terbaik adalah serangan yang bagus.”{VAR:0114:0161}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_062_020_talk_06",
+      "flags": 0,
+      "text": "Padahal Lebanne sendiri tak pernah terlihat\nbisa menang melawan Jacinthe.{VAR:BE01}\nMungkin dia perlu memikirkan ulang motonya...{VAR:0114:0161}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_062_020_talk_07",
+      "flags": 4,
+      "text": "Apa pun itu, terimalah Dragon Fang ini.\nTerima kasih banyak untuk hari ini.{VAR:0114:0161}"
+    }
+  ]
+}

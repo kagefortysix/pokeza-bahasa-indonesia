@@ -1,0 +1,67 @@
+{
+  "category": "common",
+  "stem": "shinka_demo",
+  "rel_dat_path": "ik_message/dat/English/common/shinka_demo.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_shinka_01_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Wah! Sepertinya {VAR:0102:0000}\nakan segera berevolusi!"
+    },
+    {
+      "index": 1,
+      "label": "msg_shinka_02_01",
+      "flags": 0,
+      "text": "Hah? {VAR:0102:0000} berhenti berevolusi!"
+    },
+    {
+      "index": 2,
+      "label": "msg_shinka_03_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Selamat! {VAR:0102:0000} kamu\nberevolusi menjadi {VAR:0101:0001}!{VAR:BE01}"
+    },
+    {
+      "index": 3,
+      "label": "msg_shinka_04_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0000} mempelajari\n{VAR:0107:0001}!{VAR:BE05:0004}{VAR:BE05:0001}"
+    },
+    {
+      "index": 4,
+      "label": "msg_shinka_05_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0000} mendapat ide jurus baru:\n{VAR:0107:0001}!{VAR:BE01}"
+    },
+    {
+      "index": 5,
+      "label": "msg_67040f5027b175385b6c538c98b25b88",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_0da9cf270ec98fd03a7941d94ceeb668",
+      "flags": 0,
+      "text": "{VAR:BDFF:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_d8f038dcbea4f4c55ee24aeea6ad7054",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_0ba7f6af2ba8ed346a3506541db5f46a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_bbc93b26e8928b28697d8c3aed4f8bfb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    }
+  ]
+}

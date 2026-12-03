@@ -1,0 +1,145 @@
+{
+  "category": "script",
+  "stem": "sub_030",
+  "rel_dat_path": "ik_message/dat/English/script/sub_030.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_858cd57b4dcc9ba0890f7b59723f4bfa",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_030_001_talk_01",
+      "flags": 0,
+      "text": "Halo! Aku ahli restorasi fosil Pokémon.{VAR:0114:0141}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_030_001_talk_02",
+      "flags": 0,
+      "text": "Tahukah kamu kalau {VAR:FF00:0006}Stone Emporium{VAR:FF00:0000} di Lumiose\nmenjual dua jenis fosil?{VAR:0114:0141}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_030_001_talk_04",
+      "flags": 0,
+      "text": "Fosilnya adalah Jaw Fossil dan Sail Fossil.{VAR:BE01}\nAku sudah mengincarnya cukup lama, tapi\nbingung mau pilih yang mana!{VAR:0114:0141}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_030_001_talk_05",
+      "flags": 0,
+      "text": "Bisa tolong pilihkan satu untukku biar tidak\nbingung lagi? Pilih saja sesukamu!{VAR:0114:0141}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_030_001_sys_01",
+      "flags": 0,
+      "text": "Kamu menerima {SYM:E300}20.000 dari Reg!"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_030_001_talk_06",
+      "flags": 4,
+      "text": "Setelah membeli {VAR:FF00:0006}Jaw Fossil {VAR:FF00:0000}atau {VAR:FF00:0006}Sail{VAR:FF00:0000}\n{VAR:FF00:0006}Fossil{VAR:FF00:0000}, tolong bawa ke sini lagi.{VAR:BE01}\nSebagai info, Stone Emporium ada di\nVernal Avenue!{VAR:0114:0141}"
+    },
+    {
+      "index": 7,
+      "label": "msg_c9860eab0d86a5c40f27be0d1e2412e3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_030_002_talk_01",
+      "flags": 0,
+      "text": "Tolong belikan {VAR:FF00:0006}Jaw Fossil {VAR:FF00:0000}atau {VAR:FF00:0006}Sail{VAR:FF00:0000}\n{VAR:FF00:0006}Fossil{VAR:FF00:0000} untukku, lalu bawa ke sini lagi.{VAR:BE01}\nIngat, Stone Emporium ada di Vernal\nAvenue!{VAR:0114:0141}"
+    },
+    {
+      "index": 9,
+      "label": "msg_d6f8d3dc0891f9b0006d5ab2e765e0a9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_030_010_talk_01",
+      "flags": 0,
+      "text": "Selamat datang kembali! Apa kamu sudah beli\nsalah satu fosil yang kuminta?{VAR:0114:0141}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_030_010_talk_02",
+      "flags": 0,
+      "text": "Lho...? Kan sudah kukasih uang. Kamu JADI\nbelikan salah satu fosil yang kuminta, kan?{VAR:0114:0141}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_030_010_talk_14",
+      "flags": 4,
+      "text": "Oh! Kamu membawakanku Old Amber?{VAR:BE01}\nBagus juga sih, tapi aku mau merestorasi\nsalah satu fosil yang kusebut tadi.{VAR:0114:0141}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_030_010_talk_15",
+      "flags": 4,
+      "text": "Ah, sebelumnya, pastikan ada ruang kosong di\nBox milikmu! Jangan merestorasi kalau penuh.{VAR:0114:0141}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_030_010_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Jadi kamu pilih {VAR:0109:0002}! Makasih\nbanyak ya!{VAR:0114:0141}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_030_010_talk_04",
+      "flags": 4,
+      "text": "Langsung kurestorasi—tunggu sebentar ya.{VAR:0114:0141}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_030_010_talk_05",
+      "flags": 0,
+      "text": "Voilà! Pokémon hasil restorasi Jaw Fossil\nadalah... Tyrunt!{VAR:0114:0141}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_030_010_talk_06",
+      "flags": 0,
+      "text": "Voilà! Pokémon hasil restorasi Sail Fossil\nadalah... Amaura!{VAR:0114:0141}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_030_010_talk_07",
+      "flags": 0,
+      "text": "Tyrah!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_030_010_talk_08",
+      "flags": 4,
+      "text": "Amaaa!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_030_010_talk_10",
+      "flags": 4,
+      "text": "Setelah kupikir-pikir, sebaiknya kamu saja\nyang merawat {VAR:0101:0003} ini.{VAR:BE01}\nKamu baik sekali mau memenuhi permintaan\nanehku—kamu Trainer yang bisa kupercaya!{VAR:0114:0141}"
+    },
+    {
+      "index": 21,
+      "label": "msg_fossil_10",
+      "flags": 0,
+      "text": "Kamu menerima {VAR:0101:0003}!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_030_010_talk_12",
+      "flags": 4,
+      "text": "Kalau kamu bawa fosil lagi, atau amber,\naku siap merestorasinya kapan saja!{VAR:0114:0141}"
+    }
+  ]
+}

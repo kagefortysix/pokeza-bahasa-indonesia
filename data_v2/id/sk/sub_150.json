@@ -1,0 +1,187 @@
+{
+  "category": "sk",
+  "stem": "sub_150",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_150.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_150_01_talk_01",
+      "flags": 0,
+      "text": "Hei, kamu! Anak muda! Tolong, ada waktu\nsebentar nggak?{VAR:0114:01BB}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_150_01_talk_02",
+      "flags": 4,
+      "text": "Aku baru merintis usaha baru di sini,\ntapi harus kuakui jalannya kurang mulus.{VAR:0114:01BB}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_150_01_talk_03",
+      "flags": 0,
+      "text": "Begini, aku ingin membantu yang sering\nmimpi buruk biar bisa tidur nyenyak...{VAR:BE00}\ndengan kekuatan hipnosis!{VAR:0114:01BB}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_150_01_talk_04",
+      "flags": 4,
+      "text": "Belakangan ini banyak dari kita yang\ndiganggu mimpi buruk, iya kan?{VAR:0114:01BB}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_150_01_talk_05",
+      "flags": 0,
+      "text": "Tapi aku malah ketemu kendala besar!{VAR:0114:01BB}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_150_01_talk_06",
+      "flags": 0,
+      "text": "Flamigo milik pelanggan pertamaku sama\nsekali nggak mau tidur!{VAR:0114:01BB}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_150_01_talk_07",
+      "flags": 0,
+      "text": "Flam?"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_150_01_talk_08",
+      "flags": 0,
+      "text": "Flamigo milikku benar-benar nggak mau\nmerem. Mungkin kebanyakan energi di perutnya?{VAR:0114:01BC}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_150_01_talk_09",
+      "flags": 0,
+      "text": "Muuu..."
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_150_01_talk_10",
+      "flags": 4,
+      "text": "Kayaknya Musharna juga lagi agak grogi\ndi hadapan pelanggan pertama kami.{VAR:0114:01BB}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_150_01_talk_11",
+      "flags": 0,
+      "text": "Tolong! Bisakah kamu beri contoh ke Musharna?\nTunjukkan betapa mudahnya itu?{VAR:0114:01BB}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_150_01_talk_12",
+      "flags": 4,
+      "text": "Kamu tinggal pakai {VAR:FF00:0006}Hypnosis{VAR:FF00:0000} lalu lanjut\n{VAR:FF00:0006}Dream Eater{VAR:FF00:0000} ke Flamigo!{VAR:0114:01BB}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_150_01_talk_13",
+      "flags": 0,
+      "text": "Tolong, pakai jurus {VAR:FF00:0006}Hypnosis{VAR:FF00:0000} dan\n{VAR:FF00:0006}Dream Eater{VAR:FF00:0000} ke Flamigo di sini!{VAR:0114:01BB}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_150_01_talk_14",
+      "flags": 0,
+      "text": "Muuu..."
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_150_01_talk_15",
+      "flags": 4,
+      "text": "Aku cuma mau Flamigo-ku bisa tidur...\nKasihan, sudah melek tiga hari tiga malam!{VAR:0114:01BC}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_150_01_talk_16",
+      "flags": 0,
+      "text": "Flam."
+    },
+    {
+      "index": 16,
+      "label": "msg_e35854f06518f64cd020d93341e5fbde",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_150_10_talk_01",
+      "flags": 0,
+      "text": "Pertama, kenakan {VAR:FF00:0006}Hypnosis{VAR:FF00:0000} dulu!{VAR:0114:01BB}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_150_10_talk_02",
+      "flags": 4,
+      "text": "Oh! Berhasil—Flamigo sudah tidur! Sekarang\ntinggal pakai {VAR:FF00:0006}Dream Eater{VAR:FF00:0000}.{VAR:0114:01BB}"
+    },
+    {
+      "index": 19,
+      "label": "msg_59b67a7367d0998582c544ca36c6b62f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_150_20_talk_01",
+      "flags": 0,
+      "text": "Selanjutnya, tolong pakai jurus\n{VAR:FF00:0006}Dream Eater{VAR:FF00:0000} ke Flamigo!{VAR:0114:01BB}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_150_20_talk_02",
+      "flags": 0,
+      "text": "Mantap! Dream Eater yang bagus sekali!{VAR:0114:01BB}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_150_20_talk_03",
+      "flags": 0,
+      "text": "Flamigo tidur pulas kayak bayi..."
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_150_20_talk_04",
+      "flags": 0,
+      "text": "Terima kasih banyak sudah membantu\nFlamigo-ku yang insomnia bisa istirahat!{VAR:0114:01BC}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_150_20_talk_05",
+      "flags": 0,
+      "text": "Flam. ♪"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_150_20_talk_06",
+      "flags": 4,
+      "text": "Kayaknya dia merasa lebih segar setelah\ntidur secukupnya.{VAR:BE01}\nLain kali kalau Flamigo susah tidur lagi,\nkami pasti balik ke sini!{VAR:0114:01BC}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_150_20_talk_07",
+      "flags": 0,
+      "text": "Peragaan yang bagus sekali. Pasti Musharna\nsudah siap melayani pelanggan berikutnya!{VAR:0114:01BB}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_150_20_talk_08",
+      "flags": 0,
+      "text": "Shashasha! ♪"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_150_20_talk_09",
+      "flags": 0,
+      "text": "Terima kasih bantuannya! Kini usaha mimpiku,\nRêve de Musharna, pasti bakal sukses besar!{VAR:0114:01BB}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_150_20_talk_10",
+      "flags": 4,
+      "text": "Kalau kamu rasa ada Pokémon-mu yang perlu\ntidur nyenyak, bawa aja ke tempatku ya.{VAR:0114:01BB}"
+    }
+  ]
+}

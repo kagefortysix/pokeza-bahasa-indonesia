@@ -1,0 +1,247 @@
+{
+  "category": "script",
+  "stem": "sub_079",
+  "rel_dat_path": "ik_message/dat/English/script/sub_079.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_b199f90b3db5620eef1e40787ba26d86",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_079_001_talk_01",
+      "flags": 4,
+      "text": "Oh, halo! Kamu Trainer yang membantu kami\nsyuting waktu itu, kan? Nah, kami sedang{VAR:BE00}\nsyuting adegan untuk film lain sekarang.{VAR:0114:0170}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_079_001_talk_02",
+      "flags": 0,
+      "text": "Kali ini, kami sedang membuat film horor!{VAR:0114:0170}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_079_001_talk_03",
+      "flags": 4,
+      "text": "Lebih tepatnya, aku mau merekam hantu\nhutan yang menyeramkan, Trevenant!{VAR:0114:0170}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_079_001_talk_04",
+      "flags": 0,
+      "text": "Tapi ada kendala... Pokémon liar itu\nmenyeramkan! Apalagi tipe Ghost!{VAR:0114:0170}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_079_001_talk_05",
+      "flags": 4,
+      "text": "Tapi kurasa kamu bisa bantu kami soal itu.{VAR:0114:0170}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_079_001_talk_06",
+      "flags": 4,
+      "text": "Kudengar Trevenant agak sulit ditemukan\ndi alam liar.{VAR:0114:0170}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_079_001_talk_07",
+      "flags": 0,
+      "text": "Walau ada rumor kadang mereka terlihat\ndi Wild Zone 13. Atau 15 ya?{VAR:0114:0170}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_079_001_talk_08",
+      "flags": 4,
+      "text": "Atau kamu bisa mengevolusikan Phantump.\nItu juga bisa.{VAR:0114:0170}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_079_001_talk_09",
+      "flags": 0,
+      "text": "Pokoknya, bawakan aku Trevenant di malam\nhari. Caranya terserah kamu!{VAR:0114:0170}"
+    },
+    {
+      "index": 10,
+      "label": "msg_ea4c0a783f55f3cfa86d3686c5be39ee",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_079_002_talk_01",
+      "flags": 4,
+      "text": "Kalau mau bantu syuting, bawakan aku\nTrevenant di malam hari!{VAR:0114:0170}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_079_002_talk_04",
+      "flags": 4,
+      "text": "Wah, kamu punya Trevenant! Aku sangat\nmenghargai niatmu membantu syuting. Balik{VAR:BE00}\nlagi pas malam biar bisa langsung mulai!{VAR:0114:0170}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_079_002_talk_02",
+      "flags": 0,
+      "text": "Syutingnya ditunda lagi, ya?{VAR:0114:0195}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_079_002_talk_03",
+      "flags": 0,
+      "text": "Syuting adegan horor bikin aku gugup...{VAR:0114:0196}"
+    },
+    {
+      "index": 15,
+      "label": "msg_30663ac0727b5460f72d1c8b58f651b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_079_010_talk_01",
+      "flags": 0,
+      "text": "Akhirnya datang! Kamu bawa Trevenant-nya,\nkan? Mau bantu syuting kami sekarang?{VAR:0114:0170}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_079_010_select_01",
+      "flags": 0,
+      "text": "Tentu, ayo!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_079_010_select_02",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_079_010_talk_02",
+      "flags": 0,
+      "text": "Tapi aku butuh yang asli! Cuma Pokémon\nasli yang bisa beri ketegangan yang kumau!{VAR:0114:0170}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_079_010_talk_03",
+      "flags": 4,
+      "text": "Oh, kutahu aku bisa mengandalkanmu!\nKalau begitu, ayo mulai syutingnya!{VAR:0114:0170}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_079_010_talk_04",
+      "flags": 4,
+      "text": "Semua siap? Kalau begitu...\nLampu! Kamera! Aksi!{VAR:0114:0170}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_079_010_talk_05",
+      "flags": 0,
+      "text": "Yakin tempat ini tidak berhantu...?{VAR:0114:0196}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_079_010_talk_06",
+      "flags": 4,
+      "text": "Ah, ayolah! Aman kok!{VAR:0114:0195}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_079_010_talk_17",
+      "flags": 0,
+      "text": "Sebentar... Kamu dengar itu?{VAR:0114:0196}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_079_010_talk_18",
+      "flags": 0,
+      "text": "Apa?{VAR:0114:0195}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_079_010_talk_07",
+      "flags": 0,
+      "text": "Veve!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_079_010_talk_08",
+      "flags": 4,
+      "text": "Iiik!!!{VAR:0114:0196}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_079_010_talk_09",
+      "flags": 0,
+      "text": "Eh, tunggu dulu. Tidak seram sama sekali.{VAR:0114:0196}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_079_010_talk_10",
+      "flags": 0,
+      "text": "CUUUT!{VAR:0114:0170}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_079_010_talk_11",
+      "flags": 0,
+      "text": "“Hantu hutan” macam apa itu? Ramah banget\nsih dia!{VAR:0114:0170}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_079_010_talk_12",
+      "flags": 0,
+      "text": "Asal tahu saja, kudengar Trevenant itu\nbaik ke semua makhluk penghuni hutannya.{VAR:0114:0195}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_079_010_talk_13",
+      "flags": 0,
+      "text": "Mungkin dikiranya kita makhluk hutan juga?{VAR:0114:0196}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_079_010_talk_14",
+      "flags": 0,
+      "text": "Apa?! Dia tipe Ghost, tapi menunjukkan\nkasih sayang seperti itu...{VAR:0114:0170}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_079_010_talk_15",
+      "flags": 0,
+      "text": "Namun itu juga sisi asli Pokémon ini!\nLayak sekali diabadikan dalam film!{VAR:0114:0170}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_079_010_talk_16",
+      "flags": 4,
+      "text": "Yang penting rekamannya! Rekaman yang\nmembekas di hati penonton, walau tanpa{VAR:BE00}\nalur cerita utuh! Naskah bisa diubah!{VAR:0114:0170}"
+    },
+    {
+      "index": 36,
+      "label": "msg_c2eef141bce5c4c8fd096bc45575c359",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_079_255_talk_01",
+      "flags": 4,
+      "text": "Aku sendiri yang akan menatap jurang\nmisteri Trevenant dan mengungkapnya!{VAR:0114:0170}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_079_255_talk_02",
+      "flags": 0,
+      "text": "Naskah kan cetak biru film kita... Apa\nmemang boleh diubah-ubah seenaknya gini?{VAR:0114:0195}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_079_255_talk_03",
+      "flags": 0,
+      "text": "Baru sadar sekarang, tapi tatapan mata\nTrevenant ternyata lembut sekali...{VAR:0114:0196}"
+    }
+  ]
+}

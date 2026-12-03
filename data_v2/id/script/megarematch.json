@@ -1,0 +1,481 @@
+{
+  "category": "script",
+  "stem": "megarematch",
+  "rel_dat_path": "ik_message/dat/English/script/megarematch.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_megarematch_talk_01",
+      "flags": 0,
+      "text": "Simulasi Rogue Mega Evolution mana yang ingin\nkamu lawan?{VAR:0114:000E}"
+    },
+    {
+      "index": 1,
+      "label": "msg_megarematch_select_00",
+      "flags": 4,
+      "text": "Absol"
+    },
+    {
+      "index": 2,
+      "label": "msg_megarematch_select_01",
+      "flags": 0,
+      "text": "Slowbro"
+    },
+    {
+      "index": 3,
+      "label": "msg_megarematch_select_02",
+      "flags": 0,
+      "text": "Camerupt"
+    },
+    {
+      "index": 4,
+      "label": "msg_megarematch_select_03",
+      "flags": 0,
+      "text": "Victreebel"
+    },
+    {
+      "index": 5,
+      "label": "msg_megarematch_select_05",
+      "flags": 0,
+      "text": "Beedrill"
+    },
+    {
+      "index": 6,
+      "label": "msg_megarematch_select_06",
+      "flags": 0,
+      "text": "Hawlucha"
+    },
+    {
+      "index": 7,
+      "label": "msg_megarematch_select_07",
+      "flags": 0,
+      "text": "Banette"
+    },
+    {
+      "index": 8,
+      "label": "msg_megarematch_select_08",
+      "flags": 4,
+      "text": "Ampharos"
+    },
+    {
+      "index": 9,
+      "label": "msg_megarematch_select_09",
+      "flags": 0,
+      "text": "Barbaracle"
+    },
+    {
+      "index": 10,
+      "label": "msg_megarematch_select_10",
+      "flags": 0,
+      "text": "Mawile"
+    },
+    {
+      "index": 11,
+      "label": "msg_megarematch_select_11",
+      "flags": 0,
+      "text": "Froslass"
+    },
+    {
+      "index": 12,
+      "label": "msg_megarematch_select_12",
+      "flags": 4,
+      "text": "Altaria"
+    },
+    {
+      "index": 13,
+      "label": "msg_megarematch_select_13",
+      "flags": 0,
+      "text": "Venusaur"
+    },
+    {
+      "index": 14,
+      "label": "msg_megarematch_select_14",
+      "flags": 0,
+      "text": "Dragonite"
+    },
+    {
+      "index": 15,
+      "label": "msg_megarematch_select_15",
+      "flags": 0,
+      "text": "Tyranitar"
+    },
+    {
+      "index": 16,
+      "label": "msg_megarematch_select_16",
+      "flags": 0,
+      "text": "Starmie"
+    },
+    {
+      "index": 17,
+      "label": "msg_megarematch_select_04",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 18,
+      "label": "msg_megarematch_talk_02",
+      "flags": 0,
+      "text": "Simulasi Rogue Mega Evolution mana yang ingin\nkamu lawan?{VAR:0114:000E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_megarematch_talk_03",
+      "flags": 0,
+      "text": "Baiklah, {VAR:0101:0002}. Kamu sudah siap?{VAR:0114:000E}"
+    },
+    {
+      "index": 20,
+      "label": "msg_megarematch_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Rekor waktumu mengalahkan {VAR:0101:0002}\nadalah {VAR:0201:0003}:{VAR:0201:0004}.{VAR:0201:0005}. Siap untuk ronde\nberikutnya?{VAR:0114:000E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_megarematch_select_17",
+      "flags": 0,
+      "text": "Ya!"
+    },
+    {
+      "index": 22,
+      "label": "msg_megarematch_select_18",
+      "flags": 4,
+      "text": "Eh, tidak jadi"
+    },
+    {
+      "index": 23,
+      "label": "msg_megarematch_talk_05",
+      "flags": 0,
+      "text": "Luar biasa! Waktumu {VAR:0201:0003}:{VAR:0201:0004}.{VAR:0201:0005}.{VAR:0114:000E}"
+    },
+    {
+      "index": 24,
+      "label": "msg_megarematch_talk_06",
+      "flags": 4,
+      "text": "Dan kamu berhasil mencetak rekor baru!\nHasil yang sungguh mengesankan.{VAR:0114:000E}"
+    },
+    {
+      "index": 25,
+      "label": "msg_megarematch_talk_07",
+      "flags": 0,
+      "text": "Silakan terima hadiah ini. Kamu pantas\nmendapatkannya.{VAR:0114:000E}"
+    },
+    {
+      "index": 26,
+      "label": "msg_megarematch_talk_08",
+      "flags": 0,
+      "text": "Setidaknya simulasi melindungimu dari cedera\nfisik parah akibat kekalahan.{VAR:BE01}\nKamu hanya perlu memulihkan luka batinnya.{VAR:0114:000E}"
+    },
+    {
+      "index": 27,
+      "label": "msg_megarematch_talk_09",
+      "flags": 4,
+      "text": "Sampai jumpa di tantangan simulasi berikutnya.{VAR:0114:000E}"
+    },
+    {
+      "index": 28,
+      "label": "msg_megarematch_select_19",
+      "flags": 4,
+      "text": "Absol (Z)"
+    },
+    {
+      "index": 29,
+      "label": "msg_megarematch_select_20",
+      "flags": 0,
+      "text": "Staraptor"
+    },
+    {
+      "index": 30,
+      "label": "msg_megarematch_select_21",
+      "flags": 0,
+      "text": "Tatsugiri"
+    },
+    {
+      "index": 31,
+      "label": "msg_megarematch_select_22",
+      "flags": 0,
+      "text": "Meowstic"
+    },
+    {
+      "index": 32,
+      "label": "msg_megarematch_select_23",
+      "flags": 0,
+      "text": "Heatran"
+    },
+    {
+      "index": 33,
+      "label": "msg_megarematch_select_24",
+      "flags": 0,
+      "text": "Darkrai"
+    },
+    {
+      "index": 34,
+      "label": "msg_megarematch_select_25",
+      "flags": 0,
+      "text": "Groudon"
+    },
+    {
+      "index": 35,
+      "label": "msg_megarematch_select_26",
+      "flags": 0,
+      "text": "Kyogre"
+    },
+    {
+      "index": 36,
+      "label": "msg_megarematch_select_27",
+      "flags": 0,
+      "text": "Rayquaza"
+    },
+    {
+      "index": 37,
+      "label": "msg_megarematch_select_29",
+      "flags": 0,
+      "text": "Zygarde"
+    },
+    {
+      "index": 38,
+      "label": "msg_megarematch_select_28",
+      "flags": 0,
+      "text": "Zeraora"
+    },
+    {
+      "index": 39,
+      "label": "msg_megarematch_talk_19",
+      "flags": 4,
+      "text": "Aku cuma mampir buat mengantar kopi ke Vinnie,\ntapi dia sibuk banget, jadi aku disuruh jaga!{VAR:BE01}\nJadi, um, sekarang aku yang mengoperasikan\nRogue Mega Evolution Simulator 3000, ya?"
+    },
+    {
+      "index": 40,
+      "label": "msg_megarematch_talk_10",
+      "flags": 0,
+      "text": "Simulasi Rogue Mega Evolution mana yang\nmau kamu lawan?"
+    },
+    {
+      "index": 41,
+      "label": "msg_megarematch_talk_11",
+      "flags": 0,
+      "text": "Mau coba lagi? Rogue Mega Evolution mana\nyang mau kamu lawan berikutnya?"
+    },
+    {
+      "index": 42,
+      "label": "msg_megarematch_talk_12",
+      "flags": 0,
+      "text": "{VAR:0101:0002}, ya? Kamu sudah siap?"
+    },
+    {
+      "index": 43,
+      "label": "msg_megarematch_talk_13",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Rekor tercepatmu mengalahkan {VAR:0101:0002}\nadalah {VAR:0201:0003}:{VAR:0201:0004}.{VAR:0201:0005}.\nSiap mencoba lagi?"
+    },
+    {
+      "index": 44,
+      "label": "msg_megarematch_talk_14",
+      "flags": 0,
+      "text": "Wah! Keren banget! Kamu mengalahkannya\ndalam {VAR:0201:0003}:{VAR:0201:0004}.{VAR:0201:0005}."
+    },
+    {
+      "index": 45,
+      "label": "msg_megarematch_talk_15",
+      "flags": 0,
+      "text": "Itu rekor baru!"
+    },
+    {
+      "index": 46,
+      "label": "msg_megarematch_talk_16",
+      "flags": 0,
+      "text": "Ini hadiahmu. Semoga kamu suka."
+    },
+    {
+      "index": 47,
+      "label": "msg_megarematch_talk_17",
+      "flags": 4,
+      "text": "Setidaknya kalah pun nggak masalah. Ini cuma\nsimulasi, jadi nggak ada yang terluka."
+    },
+    {
+      "index": 48,
+      "label": "msg_megarematch_talk_18",
+      "flags": 0,
+      "text": "Mampir saja kapan pun kamu mau coba lagi."
+    },
+    {
+      "index": 49,
+      "label": "msg_megarematch_talk_30",
+      "flags": 0,
+      "text": "Simulasi Rogue Mega-Evolved Pokémon baru\ntelah ditambahkan."
+    },
+    {
+      "index": 50,
+      "label": "msg_megarematch_talk_20",
+      "flags": 0,
+      "text": "Selamat! Kamu berhasil membuka Rogue\nMega Rush, mode tantangan baru yang spesial!"
+    },
+    {
+      "index": 51,
+      "label": "msg_megarematch_talk_34",
+      "flags": 0,
+      "text": "Apa yang ingin kamu lakukan?"
+    },
+    {
+      "index": 52,
+      "label": "msg_megarematch_select_30",
+      "flags": 0,
+      "text": "Lawan simulasi Rogue Mega Evolution"
+    },
+    {
+      "index": 53,
+      "label": "msg_megarematch_select_31",
+      "flags": 0,
+      "text": "Coba tantangan Rogue Mega Rush"
+    },
+    {
+      "index": 54,
+      "label": "msg_megarematch_select_32",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 55,
+      "label": "msg_megarematch_talk_21",
+      "flags": 0,
+      "text": "Merasa sudah siap mencoba Rogue Mega Rush?"
+    },
+    {
+      "index": 56,
+      "label": "msg_megarematch_select_33",
+      "flags": 0,
+      "text": "Ya, aku siap"
+    },
+    {
+      "index": 57,
+      "label": "msg_megarematch_select_34",
+      "flags": 0,
+      "text": "Bisa jelaskan dulu?"
+    },
+    {
+      "index": 58,
+      "label": "msg_megarematch_select_35",
+      "flags": 0,
+      "text": "Apa rekorku?"
+    },
+    {
+      "index": 59,
+      "label": "msg_megarematch_select_36",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 60,
+      "label": "msg_megarematch_talk_22",
+      "flags": 4,
+      "text": "Di {VAR:FF00:0006}Rogue Mega Rush{VAR:FF00:0000}, kamu akan melawan semua\nRogue Mega-Evolved Pokémon secara beruntun.{VAR:BE01}\nKamu nggak bisa ganti tim Pokémon. Kalau\nkalah, tantangannya langsung berakhir.{VAR:BE01}\nKamu bisa minta pemulihan di sela pertarungan!\nTapi maksimal cuma tiga kali.{VAR:BE01}\nKami akan catat berapa yang kamu kalahkan.\nKalau menang semua, waktumu akan dicatat."
+    },
+    {
+      "index": 61,
+      "label": "msg_megarematch_talk_31",
+      "flags": 4,
+      "text": "Jujur saja—tantangan ini benar-benar\nberat. Kamu yakin sudah siap?"
+    },
+    {
+      "index": 62,
+      "label": "msg_megarematch_select_42",
+      "flags": 0,
+      "text": "Ya!"
+    },
+    {
+      "index": 63,
+      "label": "msg_megarematch_select_43",
+      "flags": 0,
+      "text": "Tidak..."
+    },
+    {
+      "index": 64,
+      "label": "msg_megarematch_talk_23",
+      "flags": 0,
+      "text": "Siap menghadapi Pokémon berikutnya?"
+    },
+    {
+      "index": 65,
+      "label": "msg_megarematch_select_37",
+      "flags": 4,
+      "text": "Aku siap bertarung"
+    },
+    {
+      "index": 66,
+      "label": "msg_megarematch_select_38",
+      "flags": 4,
+      "text": "Tolong pulihkan Pokémon-ku!"
+    },
+    {
+      "index": 67,
+      "label": "msg_megarematch_select_39",
+      "flags": 4,
+      "text": "Aku sudah tidak kuat lagi..."
+    },
+    {
+      "index": 68,
+      "label": "msg_megarematch_talk_24",
+      "flags": 0,
+      "text": "Kamu punya sisa {VAR:0200:0003} kali pemulihan. Yakin\ningin memulihkan Pokémon-mu sekarang?"
+    },
+    {
+      "index": 69,
+      "label": "msg_megarematch_select_40",
+      "flags": 0,
+      "text": "Ya, mau"
+    },
+    {
+      "index": 70,
+      "label": "msg_megarematch_select_41",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 71,
+      "label": "msg_megarematch_select_44",
+      "flags": 4,
+      "text": "Kalau berhenti, pencapaianmu sejauh ini akan\ndicatat sebagai rekor percobaan ini—tapi kamu{VAR:BE00}\nharus mengulang dari awal nanti. Yakin menyerah?"
+    },
+    {
+      "index": 72,
+      "label": "msg_megarematch_talk_25",
+      "flags": 0,
+      "text": "Sayang sekali. Semoga lain kali mau coba lagi!"
+    },
+    {
+      "index": 73,
+      "label": "msg_megarematch_talk_26",
+      "flags": 0,
+      "text": "Kamu mengalahkan {VAR:0201:0004} Pokémon! Aku tak sabar\nmelihat rekor barumu nanti."
+    },
+    {
+      "index": 74,
+      "label": "msg_megarematch_talk_27",
+      "flags": 0,
+      "text": "Kamu menuntaskan tantangan dalam {VAR:0201:0005}:{VAR:0201:0006}:{VAR:0201:0007}.{VAR:0201:0008}!"
+    },
+    {
+      "index": 75,
+      "label": "msg_megarematch_talk_28",
+      "flags": 0,
+      "text": "Kamu mengalahkan {VAR:0201:0004} Pokémon."
+    },
+    {
+      "index": 76,
+      "label": "msg_megarematch_talk_32",
+      "flags": 0,
+      "text": "Wah, tunggu sebentar—berarti kamu kalahkan\nSEMUANYA! Luar biasa. Kerja bagus!"
+    },
+    {
+      "index": 77,
+      "label": "msg_megarematch_talk_29",
+      "flags": 0,
+      "text": "Kamu menuntaskan tantangan dalam {VAR:0201:0005}:{VAR:0201:0006}:{VAR:0201:0007}.{VAR:0201:0008}!"
+    },
+    {
+      "index": 78,
+      "label": "msg_megarematch_talk_33",
+      "flags": 0,
+      "text": "Mampir lagi kapan saja kalau mau coba!"
+    }
+  ]
+}

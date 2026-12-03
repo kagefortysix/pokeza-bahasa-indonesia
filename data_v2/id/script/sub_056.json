@@ -1,0 +1,157 @@
+{
+  "category": "script",
+  "stem": "sub_056",
+  "rel_dat_path": "ik_message/dat/English/script/sub_056.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_f30f15d016d3222377fdc8a88f2c4696",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_056_000_talk_01",
+      "flags": 0,
+      "text": "Holovator ini masih dalam perbaikan.\nMaaf atas ketidaknyamanannya!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_056_000_talk_02",
+      "flags": 0,
+      "text": "Hei, hati-hati! Makhluk itu berbahaya!"
+    },
+    {
+      "index": 3,
+      "label": "msg_c3ae77d12f6668589757da34c249a001",
+      "flags": 0,
+      "text": "{VAR:BDFF:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_056_001_talk_01",
+      "flags": 0,
+      "text": "Ssst! Pelan-pelan! Nanti kita ketahuan!{VAR:0114:0157}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_056_001_talk_02",
+      "flags": 0,
+      "text": "Kamu tidak lihat? Watchog raksasa itu!{VAR:0114:0157}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_056_001_talk_03",
+      "flags": 4,
+      "text": "Sudah kutungguin biar dia pergi ke tempat lain,\ntapi tidak bergeming sedikit pun...{VAR:0114:0157}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_056_001_talk_04",
+      "flags": 0,
+      "text": "Mana mungkin Pokémon-ku bisa mengalahkan\nmakhluk sebesar itu...{VAR:0114:0157}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_056_001_talk_05",
+      "flags": 4,
+      "text": "Andai saja ada Trainer di sekitar sini yang\nbisa mengalahkannya!{VAR:0114:0157}"
+    },
+    {
+      "index": 9,
+      "label": "msg_d0236b94b97c4875001bb3d816d6a173",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_056_002_talk_01",
+      "flags": 4,
+      "text": "Andai saja ada Trainer di sekitar sini yang\nbisa mengalahkan Watchog itu!{VAR:0114:0157}"
+    },
+    {
+      "index": 11,
+      "label": "msg_83f78251a5d47304549a3584d6db98e1",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_056_010_talk_01",
+      "flags": 4,
+      "text": "Seekor Pokémon alpha liar menduduki area\nHolovator.{VAR:BE01}\nLawan dan usir Pokémon itu?"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_056_010_select_01",
+      "flags": 4,
+      "text": "Aku akan mengusirnya"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_056_010_select_02",
+      "flags": 4,
+      "text": "Jangan ganggu"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_056_010_talk_02",
+      "flags": 0,
+      "text": "KIII KIIIIII!!!"
+    },
+    {
+      "index": 16,
+      "label": "msg_c6516d4564979a546e9ac92812c779c8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_056_020_talk_01",
+      "flags": 0,
+      "text": "Wah, hebat sekali! Kamu pasti Trainer yang\nkuat sampai bisa mengalahkan makhluk besar itu!{VAR:0114:0157}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_056_020_talk_02",
+      "flags": 4,
+      "text": "Kamu juga mau naik pakai Holovator ini,\nya?{VAR:0114:0157}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_056_020_talk_03",
+      "flags": 4,
+      "text": "Seru banget menjelajahi atap gedung, kan?\nBanyak jalur antarbangunan yang terhubung!{VAR:0114:0157}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_056_020_talk_04",
+      "flags": 0,
+      "text": "Belum lagi di atas sana bisa ketemu item dan\nPokémon langka juga!{VAR:0114:0157}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_056_020_talk_05",
+      "flags": 0,
+      "text": "Biasanya sih aku suka ambil semuanya sendiri,\ntapi kali ini kamu naik duluan saja.{VAR:0114:0157}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_056_020_talk_06",
+      "flags": 0,
+      "text": "Soalnya sekarang kita bisa pakai Holovator\nberkat kamu, sih!{VAR:0114:0157}"
+    },
+    {
+      "index": 23,
+      "label": "msg_6e715ce745020d40a0ffc5331d77e392",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_056_255_talk_01",
+      "flags": 0,
+      "text": "Pakai saja Holovator-nya! Kan kamu yang\nmengusir Watchog itu!{VAR:0114:0157}"
+    }
+  ]
+}

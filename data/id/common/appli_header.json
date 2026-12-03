@@ -1,0 +1,73 @@
+{
+  "category": "common",
+  "stem": "appli_header",
+  "rel_dat_path": "ik_message/dat/English/common/appli_header.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "appli_header_00_01",
+      "flags": 0,
+      "text": "TAS"
+    },
+    {
+      "index": 1,
+      "label": "appli_header_00_04",
+      "flags": 0,
+      "text": "GAYA RAMBUT"
+    },
+    {
+      "index": 2,
+      "label": "appli_header_00_05",
+      "flags": 4,
+      "text": "PAKAIAN"
+    },
+    {
+      "index": 3,
+      "label": "appli_header_00_06",
+      "flags": 0,
+      "text": "PRATINJAU"
+    },
+    {
+      "index": 4,
+      "label": "appli_header_00_07",
+      "flags": 0,
+      "text": "PENAMPILAN"
+    },
+    {
+      "index": 5,
+      "label": "appli_header_00_10",
+      "flags": 0,
+      "text": "{VAR:01D2:0000} | Beli"
+    },
+    {
+      "index": 6,
+      "label": "appli_header_00_11",
+      "flags": 0,
+      "text": "{VAR:01D2:0000} | Jual"
+    },
+    {
+      "index": 7,
+      "label": "appli_header_00_12",
+      "flags": 0,
+      "text": "RINGKASAN STATUS POKÉMON"
+    },
+    {
+      "index": 8,
+      "label": "appli_header_00_15",
+      "flags": 4,
+      "text": "PENGATURAN"
+    },
+    {
+      "index": 9,
+      "label": "appli_header_restaurant04",
+      "flags": 0,
+      "text": "SUSHI HIGH ROLLER"
+    },
+    {
+      "index": 10,
+      "label": "appli_header_restaurant05",
+      "flags": 0,
+      "text": "SUSHI HIGH ROLLER"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "category": "common",
+  "stem": "net_topmenu",
+  "rel_dat_path": "ik_message/dat/English/common/net_topmenu.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_35b107c7a8b1978e7aca539c8d4e5457",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "net_topmenu_guide_00_02",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 2,
+      "label": "net_topmenu_guide_00_03",
+      "flags": 0,
+      "text": "Cek Berita"
+    },
+    {
+      "index": 3,
+      "label": "net_topmenu_menu_00",
+      "flags": 0,
+      "text": "Pertarungan Peringkat"
+    },
+    {
+      "index": 4,
+      "label": "net_topmenu_menu_01",
+      "flags": 0,
+      "text": "Pertarungan Privat"
+    },
+    {
+      "index": 5,
+      "label": "net_topmenu_menu_03",
+      "flags": 0,
+      "text": "Link Trade"
+    },
+    {
+      "index": 6,
+      "label": "net_topmenu_menu_04",
+      "flags": 0,
+      "text": "Mystery Gift"
+    },
+    {
+      "index": 7,
+      "label": "net_topmenu_menu_05",
+      "flags": 0,
+      "text": "Cek Berita Terbaru"
+    },
+    {
+      "index": 8,
+      "label": "net_topmenu_menu_06",
+      "flags": 0,
+      "text": "Gelar"
+    },
+    {
+      "index": 9,
+      "label": "net_topmenu_info_00",
+      "flags": 0,
+      "text": "Naikkan peringkatmu dengan ikut pertarungan online dan raih poin!"
+    },
+    {
+      "index": 10,
+      "label": "net_topmenu_info_01",
+      "flags": 0,
+      "text": "Kumpulkan teman-temanmu dan bertarunglah satu sama lain!"
+    },
+    {
+      "index": 11,
+      "label": "net_topmenu_info_03",
+      "flags": 0,
+      "text": "Tukar Pokémon dengan sesama Trainer!"
+    },
+    {
+      "index": 12,
+      "label": "net_topmenu_info_04",
+      "flags": 0,
+      "text": "Terima berbagai hadiah yang dibagikan secara online!"
+    },
+    {
+      "index": 13,
+      "label": "net_topmenu_info_05",
+      "flags": 0,
+      "text": "Dapatkan berita terbaru."
+    },
+    {
+      "index": 14,
+      "label": "net_topmenu_info_06",
+      "flags": 0,
+      "text": "Pilih gelarmu biar lawan tahu siapa yang mereka hadapi!"
+    },
+    {
+      "index": 15,
+      "label": "net_topmenu_select_03",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 16,
+      "label": "net_topmenu_select_04",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 17,
+      "label": "net_topmenu_trade_00_01",
+      "flags": 0,
+      "text": "Pemain di Sekitar"
+    },
+    {
+      "index": 18,
+      "label": "net_topmenu_trade_00_02",
+      "flags": 0,
+      "text": "Cari lewat komunikasi lokal"
+    },
+    {
+      "index": 19,
+      "label": "net_topmenu_trade_00_03",
+      "flags": 0,
+      "text": "Pemain Jarak Jauh"
+    },
+    {
+      "index": 20,
+      "label": "net_topmenu_trade_00_04",
+      "flags": 0,
+      "text": "Cari lewat internet"
+    },
+    {
+      "index": 21,
+      "label": "net_topmenu_trade_00_05",
+      "flags": 0,
+      "text": "Kumpulkan teman di sekitar untuk main bareng!"
+    },
+    {
+      "index": 22,
+      "label": "net_topmenu_trade_00_06",
+      "flags": 0,
+      "text": "Terhubung dengan teman secara online untuk main bareng!"
+    },
+    {
+      "index": 23,
+      "label": "net_topmenu_trade_01_01",
+      "flags": 0,
+      "text": "Link Code"
+    },
+    {
+      "index": 24,
+      "label": "net_topmenu_trade_01_02",
+      "flags": 0,
+      "text": "{VAR:0203:0000,0000} {VAR:0203:0001,0000}"
+    },
+    {
+      "index": 25,
+      "label": "net_topmenu_trade_02_01",
+      "flags": 0,
+      "text": "Bantuan"
+    },
+    {
+      "index": 26,
+      "label": "net_topmenu_trade_10_01",
+      "flags": 0,
+      "text": "Kembali"
+    },
+    {
+      "index": 27,
+      "label": "net_topmenu_trade_10_02",
+      "flags": 4,
+      "text": "Jika terjadi error komunikasi atau konsolmu\nmati saat bermain online, kamu mungkin tidak\nbisa terhubung ke internet lagi untuk sementara\nwaktu.\n\nPastikan baterai konsolmu terisi cukup dan\nkoneksi internetmu stabil."
+    },
+    {
+      "index": 28,
+      "label": "net_topmenu_trade_10_03",
+      "flags": 0,
+      "text": "Menghubungkan...\nMohon tunggu sebentar."
+    },
+    {
+      "index": 29,
+      "label": "net_topmenu_trade_10_04",
+      "flags": 0,
+      "text": "Berhasil terhubung!"
+    },
+    {
+      "index": 30,
+      "label": "net_topmenu_trade_10_05",
+      "flags": 0,
+      "text": "Mencari rekan tukar..."
+    },
+    {
+      "index": 31,
+      "label": "net_topmenu_trade_10_06",
+      "flags": 0,
+      "text": "Mau berhenti mencari?"
+    },
+    {
+      "index": 32,
+      "label": "net_topmenu_trade_10_07",
+      "flags": 0,
+      "text": "Kamu membatalkan pencarian."
+    },
+    {
+      "index": 33,
+      "label": "net_topmenu_trade_10_08",
+      "flags": 4,
+      "text": "Rekan tukar telah ditemukan!"
+    },
+    {
+      "index": 34,
+      "label": "net_topmenu_trade_10_09",
+      "flags": 0,
+      "text": "Tidak ada siapa pun yang ditemukan!"
+    },
+    {
+      "index": 35,
+      "label": "net_topmenu_local_01_01",
+      "flags": 0,
+      "text": "Kamu memutuskan untuk tidak bertarung sekarang."
+    }
+  ]
+}

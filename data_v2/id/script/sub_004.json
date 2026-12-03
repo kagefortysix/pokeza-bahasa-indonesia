@@ -1,0 +1,145 @@
+{
+  "category": "script",
+  "stem": "sub_004",
+  "rel_dat_path": "ik_message/dat/English/script/sub_004.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_afed51240078906794ac1c2a3c00a9f5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_004_001_talk_01",
+      "flags": 0,
+      "text": "Hm? Ada perlu apa denganku?{VAR:BE01}\nKalau kamu mencari pertarungan Pokémon,\ndengan senang hati kulayani.{VAR:0114:0128}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_004_001_talk_02",
+      "flags": 0,
+      "text": "Heh. Pasti kamu tipe Trainer kasar yang\npakai serangan jarak dekat, kan?{VAR:0114:0128}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_004_001_talk_03",
+      "flags": 4,
+      "text": "Aku suka melawan Trainer sepertimu. Jurus\njarak jauhku selalu menang dengan gaya.{VAR:0114:0128}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_004_001_talk_04",
+      "flags": 4,
+      "text": "Aku tinggal arahkan Pokémon-ku ke posisi\npas, lalu hajar lawan dari jarak aman.{VAR:0114:0128}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_004_001_talk_05",
+      "flags": 0,
+      "text": "Sayang saja waktu cooldown untuk serangan\njarak jauh itu lumayan... Ups!{VAR:0114:0128}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_004_001_talk_06",
+      "flags": 0,
+      "text": "Duh, keceplosan. Cukup sampai situ biar tak\nbocor. Cari tahu sendiri di pertarungan!{VAR:0114:0128}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_004_001_talk_07",
+      "flags": 0,
+      "text": "Kabari saja kalau kamu sudah siap dapat\npelajaran penting soal taktik.{VAR:0114:0128}"
+    },
+    {
+      "index": 8,
+      "label": "msg_930e690728739d15e4f8fd52225fa831",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_004_010_talk_01",
+      "flags": 0,
+      "text": "Jadi, gimana? Sudah siap kalah?{VAR:0114:0128}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_004_010_select_01",
+      "flags": 4,
+      "text": "Aku siap... untuk menang!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_004_010_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_004_010_talk_02",
+      "flags": 4,
+      "text": "Waktuku tidak banyak, lho...{VAR:0114:0128}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_004_010_talk_03",
+      "flags": 0,
+      "text": "Hobiku itu melancarkan serangan dari jauh.\nBenar-benar kemenangan yang berkelas!{VAR:0114:0128}"
+    },
+    {
+      "index": 14,
+      "label": "msg_7432a656d920619ae3cff3852a239216",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_004_020_talk_01",
+      "flags": 0,
+      "text": "K-kamu jago juga ternyata.{VAR:0114:0128}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_004_020_talk_02",
+      "flags": 0,
+      "text": "Mungkin kamu sadar kalau serangan jarak\njauh butuh waktu eksekusi lebih lama...{VAR:0114:0128}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_004_020_talk_03",
+      "flags": 0,
+      "text": "Tapi serangan jarak dekat juga tak sempurna.\nKamu harus merapat tepat ke depan lawan{VAR:BE00}\nsebelum bisa melancarkannya.{VAR:0114:0128}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_004_020_talk_04",
+      "flags": 4,
+      "text": "Tapi kalau sudah di dekat lawan, serangan\njarak dekat jelas pilihan yang cerdas.{VAR:0114:0128}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_004_020_talk_05",
+      "flags": 0,
+      "text": "Bukan berarti aku bakal beralih dari\nserangan jarak jauh andalanku, sih.{VAR:0114:0128}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_004_020_talk_06",
+      "flags": 4,
+      "text": "Habisnya, pertarungan itu mengerikan!\nSiapa juga yang mau maju ke tengah-tengah?{VAR:0114:0128}"
+    },
+    {
+      "index": 21,
+      "label": "msg_94f79c7a57d1bffb8d43902a5796b85d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_004_255_talk_01",
+      "flags": 0,
+      "text": "Serangan jarak jauh butuh waktu untuk dilepas,\nsedangkan serangan jarak dekat bisa cepat.{VAR:BE01}\nIntinya, gunakan jenis Move yang tepat\ndi waktu yang tepat.{VAR:0114:0128}"
+    }
+  ]
+}

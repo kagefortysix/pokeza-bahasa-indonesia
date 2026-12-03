@@ -1,0 +1,421 @@
+{
+  "category": "sk",
+  "stem": "sub_138",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_138.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_138_01_talk_01",
+      "flags": 4,
+      "text": "Ah, kamu kembali! Sekali lagi terima kasih atas\nbantuanmu kemarin, sobat baikku.{VAR:BE01}\nNaskah yang kubuat berkat bantuanmu sukses\nbesar! Sebentar lagi bakal masuk toko buku.{VAR:0114:01B5}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_138_01_select_01",
+      "flags": 0,
+      "text": "Serius?!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_138_01_select_02",
+      "flags": 4,
+      "text": "Eh, selamat ya!"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_138_01_talk_02",
+      "flags": 4,
+      "text": "Selanjutnya aku mau coba menulis genre romansa,\nnih. Aku butuh bantuanmu lagi, dong.{VAR:0114:01B5}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_138_01_talk_03",
+      "flags": 0,
+      "text": "Lebih tepatnya, aku mau minta kamu membawa\nPokémon berikut di timmu lalu tunjukkan padaku.{VAR:0114:01B5}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_138_01_talk_04",
+      "flags": 0,
+      "text": "Pertama, kita butuh Pokémon tipe Fairy.\nKedua, Pokémon tipe Dragon.{VAR:BE01}\nKetiga, harus Pokémon alpha.\nLalu yang keempat... Pokémon alpha kedua.{VAR:BE01}\nKira-kira kamu bisa tunjukkan semuanya?{VAR:0114:01B5}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_138_01_talk_05",
+      "flags": 4,
+      "text": "Aku mengandalkanmu—iya, kamu, sang pahlawan\ndalam kisah pribadiku.{VAR:BE01}\nBawa keempatnya di timmu lalu temui aku, ya?\nAku bisa ulangi daftarnya kapan pun kamu mau.{VAR:0114:01B5}"
+    },
+    {
+      "index": 7,
+      "label": "msg_ea1a2ce9a48e9f68abb92961388ec3bb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_138_10_talk_01",
+      "flags": 0,
+      "text": "Apakah kamu sudah membawa empat Pokémon untuk\nnovelku berikutnya?{VAR:0114:01B5}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_138_10_select_01",
+      "flags": 4,
+      "text": "Sudah kubawa"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_138_10_select_03",
+      "flags": 0,
+      "text": "Sebutkan lagi daftarnya"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_138_10_select_02",
+      "flags": 0,
+      "text": "Belum lengkap..."
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_138_10_talk_02",
+      "flags": 0,
+      "text": "Keempat Pokémon yang harus kamu bawa adalah\nsebagai berikut.{VAR:0114:01B5}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_138_10_talk_30",
+      "flags": 0,
+      "text": "Pertama, Pokémon tipe Fairy.{VAR:0114:01B5}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_138_10_talk_31",
+      "flags": 0,
+      "text": "Kedua, Pokémon tipe Dragon.{VAR:0114:01B5}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_138_10_talk_32",
+      "flags": 0,
+      "text": "Ketiga, Pokémon alpha.{VAR:0114:01B5}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_138_10_talk_33",
+      "flags": 4,
+      "text": "Dan keempat... Pokémon alpha kedua.{VAR:0114:01B5}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_138_10_talk_03",
+      "flags": 4,
+      "text": "Kumohon, bawalah keempatnya.{VAR:BE01}\nMasukkan mereka ke timmu lalu temui aku, ya?\nAku bisa ulangi daftarnya kapan pun kamu mau.{VAR:0114:01B5}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_138_10_talk_04",
+      "flags": 0,
+      "text": "Jumlahnya saja belum empat! Aku tak bisa\nmenulis tanpa melihat keempat Pokémon yang pas.{VAR:BE00}\nPenulis harus “menulis yang nyata”, anak muda!{VAR:0114:01B5}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_138_10_talk_21",
+      "flags": 4,
+      "text": "Setidaknya jumlah Pokémon-mu sudah cukup.\nTapi apakah mereka memenuhi syaratku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_138_10_talk_22",
+      "flags": 0,
+      "text": "Yang pertama dulu. Mana Pokémon tipe Fairy\nmilikmu?{VAR:0114:01B5}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_138_10_select_10",
+      "flags": 0,
+      "text": "{VAR:0102:0002}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_138_10_select_11",
+      "flags": 0,
+      "text": "{VAR:0102:0003}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_138_10_select_12",
+      "flags": 0,
+      "text": "{VAR:0102:0004}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_138_10_select_13",
+      "flags": 0,
+      "text": "{VAR:0102:0005}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_138_10_select_14",
+      "flags": 0,
+      "text": "{VAR:0102:0006}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_138_10_select_15",
+      "flags": 0,
+      "text": "{VAR:0102:0007}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_138_10_select_16",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_138_10_talk_23",
+      "flags": 4,
+      "text": "Aku minta Pokémon tipe Fairy.\nRasanya penjelasanku sudah cukup “peri”-nci!{VAR:0114:01B5}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_138_10_talk_24",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:0008}! Pilihan yang menarik.\nOh ya, ide-ide mulai bermunculan...{VAR:0114:01B5}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_138_10_talk_40",
+      "flags": 0,
+      "text": "Lanjut ke karakter berikutnya. Pokémon tipe\nDragon mana yang akan tampil di kisah ini?{VAR:0114:01B5}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_138_10_talk_25",
+      "flags": 0,
+      "text": "Ceritaku wajib ada Pokémon tipe Dragon.\nKalau tidak, alurnya hambar dan tak menggigit!{VAR:0114:01B5}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_138_10_talk_26",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ya! {VAR:0101:0009}! Adegan-adegannya\nmulai terbayang jelas sekarang!{VAR:0114:01B5}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_138_10_talk_41",
+      "flags": 4,
+      "text": "Lalu karakter ketiga? Pokémon alpha mana yang\nkamu bawa untukku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_138_10_talk_27",
+      "flags": 0,
+      "text": "Kumohon, harus Pokémon alpha. Aku bersikeras!{VAR:0114:01B5}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_138_10_talk_28",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0101:000A}! Mantap!\nDialognya seolah mengalir begitu saja!{VAR:0114:01B5}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_138_10_talk_42",
+      "flags": 4,
+      "text": "Dan karakter keempat! Siapa yang jadi Pokémon\nalpha kedua?{VAR:0114:01B5}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_138_10_talk_29",
+      "flags": 0,
+      "text": "Kumohon! Kita wajib punya dua Pokémon alpha!{VAR:0114:01B5}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_138_10_talk_05",
+      "flags": 4,
+      "text": "Dan {VAR:0101:000B}! Sempurna!{VAR:BE01}\nKamu berhasil mengumpulkan jajaran pemeran yang\nsempurna untukku! Terima kasih banyak, ya!{VAR:0114:01B5}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_138_10_talk_06",
+      "flags": 0,
+      "text": "Nah, mari kita bahas romansanya.{VAR:0114:01B5}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_138_10_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0002} jatuh cinta pada\n{VAR:0102:0003}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_138_10_talk_15",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0003} jatuh cinta pada\n{VAR:0102:0004}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_138_10_talk_43",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0004} jatuh cinta pada\n{VAR:0102:0005}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_138_10_talk_44",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Dan tentu saja {VAR:0102:0005} jatuh cinta\npada {VAR:0102:0002}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_138_10_talk_45",
+      "flags": 4,
+      "text": "Ini bukan sekadar cinta segitiga—tapi lingkaran\ncinta abadi! Gimana? Brilian, bukan?{VAR:0114:01B5}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_138_01_select_03",
+      "flags": 0,
+      "text": "Romantis banget!{VAR:0114:01B5}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_138_01_select_04",
+      "flags": 4,
+      "text": "Eh... Serius nih?{VAR:0114:01B5}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_138_10_talk_08",
+      "flags": 4,
+      "text": "Ah, tunggu—tidak jadi deh. Lingkaran cinta abadi\ntidak punya akhir cerita!{VAR:0114:01B5}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_138_10_talk_09",
+      "flags": 4,
+      "text": "Aku sih punya satu ide lain. Agak lebih rumit\nsedikit... tapi kamu mau dengar, kan?{VAR:0114:01B5}"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_138_01_select_05",
+      "flags": 0,
+      "text": "Tentu saja"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_138_01_select_06",
+      "flags": 0,
+      "text": "Enggak, makasih"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_138_10_talk_10",
+      "flags": 4,
+      "text": "Yah, nggak asyik banget sih! Sudah capek-capek\ntunjukkan Pokémon tapi nggak mau dengar ideku?{VAR:0114:01B5}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_138_10_talk_11",
+      "flags": 0,
+      "text": "Simak baik-baik ya, sobatku.{VAR:0114:01B5}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_138_10_talk_12",
+      "flags": 4,
+      "text": "Dahulu kala di Lumiose City, berdiri dua\nperguruan seni bela diri yang saling bersaing.{VAR:0114:01B5}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_138_10_talk_34",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Yang satu didirikan {VAR:0102:0004}, dengan\nciri khas serangan keras tak tergoyahkan.{VAR:BE01}\nGaya ini dikenal sebagai Jalan {VAR:018B:0001}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_138_10_talk_35",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Satunya lagi didirikan {VAR:0102:0005}, ahli\ndalam gerakan lincah yang mengalir bebas.{VAR:BE01}\nGaya ini dikenal sebagai Aliran {VAR:0100:0000}.{VAR:0114:01B5}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_138_10_talk_13",
+      "flags": 0,
+      "text": "Kedua perguruan menomorsatukan ambisi menjadi\nyang terkuat di atas segalanya.{VAR:BE01}\nAnggotanya bersumpah takkan berurusan dengan\npihak lawan—kecuali di arena tarung.{VAR:0114:01B5}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_138_10_talk_36",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Para pengikut Jalan {VAR:018B:0001} wajib\nmenganggap pengikut Aliran {VAR:0100:0000} sebagai\nmusuh bebuyutan. Begitu pula sebaliknya.{VAR:BE01}\nDiikat aturan mutlak itu, kerasnya hidup di\nperguruan bela diri pun kian terasa...{VAR:0114:01B5}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_138_10_talk_14",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Hingga tibalah laga penentuan:\n{VAR:0102:0002} dari gaya {VAR:018B:0001} melawan\n{VAR:0102:0003} dari gaya {VAR:0100:0000}.{VAR:BE01}\nPertarungan ini akan menentukan untuk selamanya\nperguruan mana yang terkuat.{VAR:0114:01B5}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_138_10_talk_16",
+      "flags": 4,
+      "text": "Segalanya dipertaruhkan. Perguruan yang kalah\nharus rela membubarkan diri demi kehormatan.{VAR:BE01}\nNamun, dua Pokémon terpilih yang menjadi wakil\nmasing-masing perguruan punya satu masalah...{VAR:0114:01B5}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_138_10_talk_39",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:0102:0002} dan {VAR:0102:0003}\nsaling mencintai dengan sepenuh hati.{VAR:BE01}\nMereka melanggar pantangan terbesar perguruan,\ndiam-diam bertemu di luar arena tarung.{VAR:0114:01B5}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_138_10_talk_17",
+      "flags": 4,
+      "text": "Pada malam sebelum duel penentuan itu\ndigelar...{VAR:0114:01B5}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_138_10_talk_37",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tatapan {VAR:0102:0002} dan {VAR:0102:0003}\nbertemu—mereka tahu hanya ada satu jalan!\nBersama, mereka kabur menembus gelapnya malam!{VAR:0114:01B5}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_138_10_talk_38",
+      "flags": 0,
+      "text": "Dimulailah kisah cinta penuh pelarian,\nbertaruh nyawa demi lolos dari kejaran!{VAR:0114:01B5}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_138_10_talk_18",
+      "flags": 4,
+      "text": "Jujur saja pengalaman asmaraku memang terbatas,\njadi mungkin novelku agak kurang realistis...{VAR:BE00}\nTapi ini bakal jadi kisah abadi, iya kan?{VAR:0114:01B5}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_138_01_select_07",
+      "flags": 4,
+      "text": "Pasti dong!"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_138_01_select_08",
+      "flags": 0,
+      "text": "Iya... pasti kok..."
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_138_10_talk_19",
+      "flags": 0,
+      "text": "Sekarang aku harus segera menuliskannya biar\nbisa kukirim ke Lumiose Press!{VAR:0114:01B5}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_138_10_talk_20",
+      "flags": 4,
+      "text": "Terima kasih banyak atas bantuanmu! Nanti kalau\nsudah meledak, jadi bikin ulasan singkatnya, kan?{VAR:0114:01B5}"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "category": "sk",
+  "stem": "sub_133",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_133.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_133_001_talk_01",
+      "flags": 0,
+      "text": "Hai. Aku developer game indie. Namaku Trian.{VAR:0114:01AF}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_133_001_talk_02",
+      "flags": 4,
+      "text": "Dan aku benar-benar jago soal poligon yang\nhebat ini.{VAR:0114:01AF}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_133_001_talk_03",
+      "flags": 0,
+      "text": "Kamu tahu Porygon yang hebat itu?{VAR:0114:01AF}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_133_001_select_01",
+      "flags": 0,
+      "text": "Tunggu, Porygon atau poligon nih?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_133_001_select_02",
+      "flags": 0,
+      "text": "Lidahmu barusan nge-glitch, ya?"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_133_001_talk_04",
+      "flags": 0,
+      "text": "Dua-duanya, Nak! Aku paham Pokémon-nya DAN\nbangun datar tertutup dari garis lurusnya!{VAR:0114:01AF}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_133_001_talk_05",
+      "flags": 0,
+      "text": "Bukan! Aku lagi bahas poligon! Tahu kan,\nbangun datar tertutup dari garis lurus?{VAR:BE01}\nItu dipakai di grafis komputer 3D, dan\nPorygon pada dasarnya kumpulan dari itu!{VAR:0114:01AF}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_133_001_talk_06",
+      "flags": 0,
+      "text": "Begini, game yang kamu mainkan penuh dengan\nkarakter 3D yang di industri kami sebut model.{VAR:0114:01AF}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_133_001_talk_07",
+      "flags": 0,
+      "text": "Model itu dibuat lewat proses yang disebut\npolygonal modeling.{VAR:0114:01AF}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_133_001_talk_08",
+      "flags": 0,
+      "text": "Model poligon dibuat dengan menggabungkan\nbanyak poligon kecil jadi gambar 3D!{VAR:0114:01AF}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_133_001_talk_09",
+      "flags": 0,
+      "text": "Makin banyak dan makin kecil poligonnya,\nmakin mulus dan bulat hasil modelnya nanti.{VAR:0114:01AF}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_133_001_talk_10",
+      "flags": 4,
+      "text": "Dulu, butuh daya proses besar untuk memakai\nbanyak poligon, jadi kebanyakan model tampak{VAR:BE00}\nkotak-kotak lucu dengan banyak sudut.{VAR:0114:01AF}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_133_001_talk_11",
+      "flags": 0,
+      "text": "Konon, Pokémon Porygon dibuat memakai\nteknnologi tercanggih di zamannya, kan?{VAR:BE00}\nTapi teknologi selalu berkembang.{VAR:0114:01AF}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_133_001_talk_12",
+      "flags": 0,
+      "text": "Nah, ini membawaku ke maksud utamaku.{VAR:0114:01AF}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_133_001_talk_13",
+      "flags": 0,
+      "text": "Tukar salah satu Porygon-mu dengan milikku!{VAR:0114:01AF}"
+    },
+    {
+      "index": 15,
+      "label": "msg_13b22fe33c07356dcdc976cfa5a54dc1",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_133_010_talk_01",
+      "flags": 0,
+      "text": "Mau tukar salah satu Porygon-mu dengan milikku?{VAR:0114:01AF}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_133_010_select_01",
+      "flags": 0,
+      "text": "Boleh, ayo tukar"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_133_010_select_02",
+      "flags": 0,
+      "text": "Nanti dulu"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_133_010_talk_02",
+      "flags": 4,
+      "text": "Kuharap kamu berubah pikiran. Menukar Porygon\nbisa jadi pengalaman yang seru banget!{VAR:0114:01AF}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_133_010_talk_03",
+      "flags": 0,
+      "text": "Sip! Ayo kita tukar Porygon!{VAR:0114:01AF}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_133_010_talk_04",
+      "flags": 0,
+      "text": "Ayolah, tolong! Tukar Porygon-mu\ndengan milikku!{VAR:0114:01AF}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_133_010_talk_05",
+      "flags": 0,
+      "text": "Bukan, maksudku PORYGON! Rasanya tadi aku\nsudah bicara cukup jelas.{VAR:0114:01AF}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_133_010_talk_15",
+      "flags": 4,
+      "text": "Oh! Sepertinya ia bakal jadi... lebih mulus?!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_133_010_talk_06",
+      "flags": 0,
+      "text": "Gimana kejutan kecil dariku?{VAR:0114:01AF}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_133_010_talk_07",
+      "flags": 0,
+      "text": "Ya, Porygon yang kukirim tadi kuberi\nUpgrade untuk dipegang.{VAR:0114:01AF}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_133_010_talk_08",
+      "flags": 0,
+      "text": "Makanya ia berevolusi jadi Porygon2!{VAR:0114:01AF}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_133_010_talk_09",
+      "flags": 0,
+      "text": "Lihat kan betapa mulus dan bulatnya sekarang?\nIni contoh sempurna betapa game berubah drastis{VAR:BE00}\nsaat daya prosesnya meningkat!{VAR:0114:01AF}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_133_010_talk_10",
+      "flags": 0,
+      "text": "Pembaruan Porygon2 mencakup AI, bahkan ia\ndiprogram untuk proyek pengembangan planet.{VAR:0114:01AF}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_133_010_talk_11",
+      "flags": 0,
+      "text": "Porygon dan evolusinya memang agak merepotkan,\ntapi tetap saja aku menyukainya.{VAR:0114:01AF}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_133_010_talk_12",
+      "flags": 0,
+      "text": "Hm? Tunggu, kilatan cahaya barusan...{VAR:0114:01AF}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_133_010_talk_13",
+      "flags": 0,
+      "text": "Kamu juga memakaikan Upgrade ke Porygon-mu?{VAR:0114:01AF}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_133_010_talk_14",
+      "flags": 4,
+      "text": "Niatnya mau mengagetkanmu, eh aku yang kaget!\nTukar menukar yang luar biasa! Makasih!{VAR:0114:01AF}"
+    },
+    {
+      "index": 33,
+      "label": "msg_d8f84d2b50f8a8a070e8af1a3c659f4c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_133_255_talk_01",
+      "flags": 0,
+      "text": "Mungkin Porygon2 siap untuk upgrade lagi...{VAR:0114:01AF}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_133_255_talk_02",
+      "flags": 0,
+      "text": "Pory?"
+    }
+  ]
+}

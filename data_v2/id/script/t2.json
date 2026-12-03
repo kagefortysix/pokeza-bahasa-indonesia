@@ -1,0 +1,25 @@
+{
+  "category": "script",
+  "stem": "t2",
+  "rel_dat_path": "ik_message/dat/English/script/t2.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_t2_bg_01",
+      "flags": 4,
+      "text": "Ini salah satu batu tegak yang berjajar di Route 10\nhingga ke reruntuhan di Geosenge Town.{VAR:BE01}\nBatu-batu ini rupanya berperilaku dengan cara\nyang misterius.{VAR:BE01}\nBiasanya batu ini memancarkan energi, tapi saat\nsenjata pamungkas diaktifkan, arahnya berbalik.{VAR:BE01}\nBatu ini lalu mulai menyerap energi dari Pokémon\nyang terikat padanya."
+    },
+    {
+      "index": 1,
+      "label": "msg_t2_bg_02",
+      "flags": 0,
+      "text": "Mesin untuk mengendalikan energi dalam jumlah\nbesar ditempatkan di sekeliling sebuah batu.{VAR:BE01}\nTeam Flare jelas menguasai teknologi mutakhir\nsaat mereka masih beroperasi dulu."
+    },
+    {
+      "index": 2,
+      "label": "msg_t2_bg_03",
+      "flags": 0,
+      "text": "“Dengan senjata pamungkas, kita akan melepas\nkekuatan Legendary Pokémon milik Kalos.{VAR:BE01}\n“Senjata ini ditenagai oleh Pokémon hidup—\natau tepatnya oleh energi kehidupan di dalamnya.{VAR:BE01}\n“Untuk meraih energi hidup ini, kita harus mengikat\nPokémon ke batu tegak yang berjajar di Route 10.”{VAR:BE01}\nMasih ada rincian dan rencana lain tentang\nsenjata pamungkas yang tertulis di sini..."
+    }
+  ]
+}

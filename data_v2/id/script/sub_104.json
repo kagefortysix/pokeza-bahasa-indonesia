@@ -1,0 +1,409 @@
+{
+  "category": "script",
+  "stem": "sub_104",
+  "rel_dat_path": "ik_message/dat/English/script/sub_104.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_1966ddc1b291b030b0de1caea7c6cd7a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_104_001_talk_01",
+      "flags": 0,
+      "text": "Ini gawat...{VAR:0114:0197}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_104_001_talk_02",
+      "flags": 0,
+      "text": "BENAR-BENAR gawat...{VAR:0114:0198}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_104_001_talk_03",
+      "flags": 0,
+      "text": "Hei, kamu kelihatan seperti Trainer tangguh.{VAR:0114:0197}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_104_001_talk_04",
+      "flags": 0,
+      "text": "Mau bantu kami sebentar, nggak?{VAR:0114:0198}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_104_001_talk_05",
+      "flags": 0,
+      "text": "Begini, kami berdua fans berat Spewpa.{VAR:0114:0197}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_104_001_talk_06",
+      "flags": 0,
+      "text": "Tapi koleksi Spewpa kami... tidak sengaja\nterlepas di dalam museum ini.{VAR:0114:0198}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_104_001_talk_07",
+      "flags": 0,
+      "text": "Di sinilah kami butuh bantuanmu.{VAR:0114:0197}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_104_001_talk_08",
+      "flags": 0,
+      "text": "Tolong, temukan Spewpa kami yang hilang!{VAR:0114:0198}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_104_001_talk_09",
+      "flags": 0,
+      "text": "Semuanya ada {VAR:FF00:0006}12{VAR:FF00:0000} ekor.{VAR:0114:0197}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_104_001_talk_10",
+      "flags": 0,
+      "text": "Tolong temukan mereka! Rasa cinta kami pada\nSpewpa yang mempertemukan kami berdua!{VAR:0114:0198}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_104_001_talk_11",
+      "flags": 0,
+      "text": "Tapi kamu harus tahu, Spewpa menyemburkan\nbubuk hitam kalau merasa terancam.{VAR:0114:0197}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_104_001_talk_12",
+      "flags": 0,
+      "text": "Jadi tolong jangan diajak bertarung—ini\nmuseum, bukan Wild Zone! Karyanya bisa rusak!{VAR:0114:0198}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_104_001_talk_13",
+      "flags": 4,
+      "text": "Cukup temukan dan dekati mereka biasa saja,\nmereka pasti mau kembali ke kami.{VAR:0114:0197}"
+    },
+    {
+      "index": 14,
+      "label": "msg_4b09f082f7a08ef00f36dd790ef3ddb1",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_104_002_talk_01",
+      "flags": 0,
+      "text": "Tolong temukan ke-12 Spewpa kami yang hilang\ndi dalam museum ini!{VAR:0114:0197}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_104_002_talk_02",
+      "flags": 4,
+      "text": "Kalau kamu mendekati Spewpa kami tanpa bikin\nmereka kaget, mereka pasti mau kembali.{VAR:0114:0198}"
+    },
+    {
+      "index": 17,
+      "label": "msg_60cb3eeec2f132bb340ba230b28fbb10",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_104_010_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat duduk di\npegangan tangga, seolah memandu ke lantai atas!"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_104_010_sys_01",
+      "flags": 0,
+      "text": "Spew."
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_104_010_sys_02",
+      "flags": 0,
+      "text": "Masih ada {VAR:0201:0002} Spewpa lagi yang harus\nditemukan!"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_104_010_sys_03",
+      "flags": 0,
+      "text": "Kamu berhasil menemukan ke-12 Spewpa yang\ntersesat di museum!"
+    },
+    {
+      "index": 22,
+      "label": "msg_3bb242fa7c7d5152f819ebfcf3002452",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_104_011_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat tampak\nnyaman di celah empuk di antara sofa ini!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_104_011_talk_02",
+      "flags": 0,
+      "text": "Speeew..."
+    },
+    {
+      "index": 25,
+      "label": "msg_7a2bec065eeeacfb2058651dd228df1d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_104_012_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat dan\nsepertinya mengira dirinya Poké Ball!"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_104_012_talk_02",
+      "flags": 0,
+      "text": "Pew."
+    },
+    {
+      "index": 28,
+      "label": "msg_170e0ba3b862b1105a299d7ef57b0bb4",
+      "flags": 0,
+      "text": "{VAR:BDFF:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_104_013_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat sedang\nberpura-pura jadi monster raksasa penyerang\nLumiose City!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_104_013_talk_02",
+      "flags": 0,
+      "text": "SPEWPAAAH!!!"
+    },
+    {
+      "index": 31,
+      "label": "msg_252f1ce05a7549d85c76d4c1531d51d0",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_104_014_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat sedang\nsantai-santai di atas sofa!"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_104_014_talk_02",
+      "flags": 0,
+      "text": "Spew spew."
+    },
+    {
+      "index": 34,
+      "label": "msg_1d610a38f90b1c1fc427325271b5b0a5",
+      "flags": 0,
+      "text": "{VAR:BDFF:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_104_015_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat dan tampak\nseperti baru saja dibuat di meja kerajinan ini!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_104_015_talk_02",
+      "flags": 0,
+      "text": "Pew pew!"
+    },
+    {
+      "index": 37,
+      "label": "msg_bebfc1311554293dbd003bf62595ee03",
+      "flags": 0,
+      "text": "{VAR:BDFF:0025}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_104_016_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat dan\nmerasa dirinya partner anggota Survey Corps!"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_104_016_talk_02",
+      "flags": 0,
+      "text": "Spew po po!"
+    },
+    {
+      "index": 40,
+      "label": "msg_f40787a605789af47ca383df6f093509",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_104_017_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat dan tampak\nseolah sedang menjaga toko kelontong tua!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_104_017_talk_02",
+      "flags": 0,
+      "text": "Spew pew!"
+    },
+    {
+      "index": 43,
+      "label": "msg_7da6f5018f1c8b027b8c6ba3b61b507b",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_104_018_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat dan berpose\nkeren memamerkan potongan rambut pajangan!"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_104_018_talk_02",
+      "flags": 0,
+      "text": "Spew pew."
+    },
+    {
+      "index": 46,
+      "label": "msg_635132f2cf10fa7ec89fc4e4c9009754",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_104_019_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat sedang\nasyik mengamati ukiran kuno Sinnoh!"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_104_019_talk_02",
+      "flags": 0,
+      "text": "Pew pa."
+    },
+    {
+      "index": 49,
+      "label": "msg_6a55f96227483d4765e705810f5c100f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_104_021_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat tampak\ngagah bersama zirah komandan Galaxy Team!"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_104_021_talk_02",
+      "flags": 0,
+      "text": "Spew!"
+    },
+    {
+      "index": 52,
+      "label": "msg_5fca8fc3b1263faed44ddc27f57eac15",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_104_022_talk_01",
+      "flags": 0,
+      "text": "Kamu menemukan Spewpa yang tersesat bersembunyi\ndi sudut tersembunyi museum yang nyaman."
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_104_022_talk_02",
+      "flags": 0,
+      "text": "Spewww..."
+    },
+    {
+      "index": 55,
+      "label": "msg_4ec4a2e23f414bcdb580a2286d785f3a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0037}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_104_030_talk_01",
+      "flags": 0,
+      "text": "Terima kasih sudah menemukan semua Spewpa\nkami!{VAR:0114:0197}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_104_030_talk_02",
+      "flags": 0,
+      "text": "Mereka sangat berharga buat kami... Sebaiknya\nkami hitung sekali lagi sebelum pergi.{VAR:0114:0198}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_104_030_talk_03",
+      "flags": 4,
+      "text": "Satu... dua... tiga... empat... lima... enam...{VAR:0114:0197}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_104_030_talk_04",
+      "flags": 0,
+      "text": "Tujuh... delapan... sembilan... sepuluh...\nsebelas... dua belas...{VAR:0114:0198}"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_104_030_talk_11",
+      "flags": 0,
+      "text": "Tiga... belas?{VAR:0114:0197}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_104_030_talk_05",
+      "flags": 0,
+      "text": "Apa?! Dari mana datangnya yang ketiga belas?!{VAR:0114:0197}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_104_030_talk_06",
+      "flags": 4,
+      "text": "Entahlah, tapi kami berdua cuma sanggup\nmembawa dua belas ekor saja...{VAR:0114:0198}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_104_030_talk_07",
+      "flags": 4,
+      "text": "Kurasa jalan terbaiknya, bolehkah Trainer baik\nhati ini merawat si pendatang baru ini?{VAR:BE01}\nKami tak bisa meninggalkannya sendirian—nanti\nkarya seni rusak dan jadi masalah besar...{VAR:0114:0197}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_104_030_talk_08",
+      "flags": 4,
+      "text": "Oh! Tapi Box milikmu penuh semua, ya?{VAR:BE01}\nKalau begitu, kami jaga dulu Spewpa ini sampai\nkamu kosongkan tempat. Cepat kembali, ya!{VAR:0114:0197}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_104_030_talk_09",
+      "flags": 4,
+      "text": "Jangan-jangan ke-12 Spewpa kami keluyuran\nkarena mau mencari Spewpa ke-13 itu, ya...{VAR:0114:0198}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_104_030_talk_10",
+      "flags": 0,
+      "text": "Kami takkan pernah cukup berterima kasih\nsudah dibantu mencari Spewpa kesayangan kami!{VAR:0114:0197}"
+    }
+  ]
+}

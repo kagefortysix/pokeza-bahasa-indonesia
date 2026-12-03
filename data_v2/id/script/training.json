@@ -1,0 +1,151 @@
+{
+  "category": "script",
+  "stem": "training",
+  "rel_dat_path": "ik_message/dat/English/script/training.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_training_speech_01",
+      "flags": 0,
+      "text": "Hyper Training... {ICON:Text_icon1}"
+    },
+    {
+      "index": 1,
+      "label": "msg_training_talk_01",
+      "flags": 4,
+      "text": "Serahkan Pokémon-mu padaku... Kalau\nminimal Lv. 50, akan kulatih Hyper Training."
+    },
+    {
+      "index": 2,
+      "label": "msg_training_talk_02",
+      "flags": 0,
+      "text": "Jadi... ada Pokémon yang mau\nikut Hyper Training?"
+    },
+    {
+      "index": 3,
+      "label": "msg_training_talk_03",
+      "flags": 4,
+      "text": "Oh... Kamu tidak punya Gold Bottle Cap,\nmaupun Bottle Cap biasa."
+    },
+    {
+      "index": 4,
+      "label": "msg_training_select_01",
+      "flags": 0,
+      "text": "Ayo lakukan"
+    },
+    {
+      "index": 5,
+      "label": "msg_training_select_02",
+      "flags": 0,
+      "text": "Nggak, makasih"
+    },
+    {
+      "index": 6,
+      "label": "msg_training_talk_04",
+      "flags": 0,
+      "text": "Pokémon mana yang mau kita ikutkan\nHyper Training...?"
+    },
+    {
+      "index": 7,
+      "label": "msg_training_talk_05",
+      "flags": 0,
+      "text": "Hm. Datang lagi lain kali..."
+    },
+    {
+      "index": 8,
+      "label": "msg_training_talk_06",
+      "flags": 0,
+      "text": "Pokémon yang belum sampai Lv. 50 takkan\nkuat menahan beratnya Hyper Training..."
+    },
+    {
+      "index": 9,
+      "label": "msg_training_talk_07",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sepertinya stat {VAR:0102:0002} sudah sangat\nbagus, jadi tidak perlu latihan khusus lagi..."
+    },
+    {
+      "index": 10,
+      "label": "msg_training_talk_08",
+      "flags": 0,
+      "text": "Kamu mau pakai Gold Bottle Cap? Atau\nmungkin... Bottle Cap biasa saja?"
+    },
+    {
+      "index": 11,
+      "label": "msg_training_select_03",
+      "flags": 0,
+      "text": "Gold Bottle Cap (Dimiliki: {VAR:0201:0003})"
+    },
+    {
+      "index": 12,
+      "label": "msg_training_select_04",
+      "flags": 0,
+      "text": "Bottle Cap (Dimiliki: {VAR:0201:0004})"
+    },
+    {
+      "index": 13,
+      "label": "msg_training_select_05",
+      "flags": 4,
+      "text": "Aku berubah pikiran"
+    },
+    {
+      "index": 14,
+      "label": "msg_training_talk_18",
+      "flags": 0,
+      "text": "Tapi kamu tidak punya itu..."
+    },
+    {
+      "index": 15,
+      "label": "msg_training_talk_09",
+      "flags": 0,
+      "text": "Jadi kamu mau melatih... semua stat\nPokémon-mu..."
+    },
+    {
+      "index": 16,
+      "label": "msg_training_talk_10",
+      "flags": 0,
+      "text": "Stat mana... yang mau kamu tingkatkan?"
+    },
+    {
+      "index": 17,
+      "label": "msg_training_talk_11",
+      "flags": 0,
+      "text": "Menurutmu... kamu sudah siap?\nAku akan mulai sekarang."
+    },
+    {
+      "index": 18,
+      "label": "msg_training_talk_12",
+      "flags": 0,
+      "text": "Sepertinya stat itu sudah... sangat tinggi...\nhingga tak perlu latihan khusus lagi."
+    },
+    {
+      "index": 19,
+      "label": "msg_training_talk_13",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Sudah selesai... Berkat Hyper Training\ndariku, {VAR:0102:0002} kini jadi makin kuat..."
+    },
+    {
+      "index": 20,
+      "label": "msg_training_talk_14",
+      "flags": 0,
+      "text": "Kamu mau melakukan... Hyper Training lagi?"
+    },
+    {
+      "index": 21,
+      "label": "msg_training_talk_16",
+      "flags": 0,
+      "text": "Kamu tidak punya Bottle Cap..."
+    },
+    {
+      "index": 22,
+      "label": "msg_training_talk_15",
+      "flags": 0,
+      "text": "Kamu... tidak punya Gold Bottle Cap."
+    },
+    {
+      "index": 23,
+      "label": "msg_training_talk_17",
+      "flags": 0,
+      "text": "Mau... mengikutkan Pokémon lain\ndalam Hyper Training?"
+    }
+  ]
+}

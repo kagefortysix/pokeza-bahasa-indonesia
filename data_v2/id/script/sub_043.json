@@ -1,0 +1,157 @@
+{
+  "category": "script",
+  "stem": "sub_043",
+  "rel_dat_path": "ik_message/dat/English/script/sub_043.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_b299981c199ec2c55b68cb0bf4044aae",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_043_001_talk_01",
+      "flags": 0,
+      "text": "K-kamu harus bantu aku!{VAR:0114:014C}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_043_001_talk_02",
+      "flags": 4,
+      "text": "Salah satu Stunfisk-ku menghilang!{VAR:0114:014C}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_043_001_talk_03",
+      "flags": 4,
+      "text": "Oh, dia bukan Stunfisk biasa! Wujudnya seperti\nini, soalnya kutangkap di region Galar!{VAR:0114:014C}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_043_001_talk_04",
+      "flags": 0,
+      "text": "Mereka mengubur diri di tanah sampai mirip\nsekali dengan Poké Ball yang terjatuh.{VAR:0114:014C}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_043_001_talk_05",
+      "flags": 0,
+      "text": "Tolong bantu cari Stunfisk-ku di Wild Zone 11\nya? Aku yakin dia sedang menyamar{VAR:BE00}\nsebagai Poké Ball.{VAR:0114:014C}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_043_001_talk_06",
+      "flags": 0,
+      "text": "Tolong kabari aku kalau ketemu ya!{VAR:0114:014C}"
+    },
+    {
+      "index": 7,
+      "label": "msg_6daa4c95659f31fb9c3500b641803604",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_043_002_talk_01",
+      "flags": 0,
+      "text": "Tolong cari Stunfisk-ku di Wild Zone 11 ya?\nAku yakin dia sedang menyamar jadi Poké Ball.{VAR:0114:014C}"
+    },
+    {
+      "index": 9,
+      "label": "msg_1eb939aada4b373c90cad87bf9013fce",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_043_010_talk_01",
+      "flags": 0,
+      "text": "Fiiis fis!"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_043_010_talk_02",
+      "flags": 4,
+      "text": "Oh! Itu Stunfisk-ku!{VAR:0114:014C}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_043_010_talk_03",
+      "flags": 4,
+      "text": "Kamu baik-baik saja? Kakimu tidak tergigit\natau semacamnya, kan?{VAR:0114:014C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_043_010_talk_06",
+      "flags": 4,
+      "text": "Syukurlah... Kamu kelihatan baik-baik saja.{VAR:0114:014C}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_043_010_talk_07",
+      "flags": 0,
+      "text": "Hmm? Oh... Akhirnya kamu menemukan orang\nyang kamu cari ya, Stunfisk?{VAR:0114:014C}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_043_010_talk_08",
+      "flags": 0,
+      "text": "Begini, Stunfisk-ku ini memang sedang\nmencari Trainer yang sangat kuat.{VAR:0114:014C}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_043_010_talk_09",
+      "flags": 0,
+      "text": "Fiiis fis!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_043_010_talk_10",
+      "flags": 4,
+      "text": "Sepertinya dia mau kamu jadi Trainer-nya!\nTolong latih Stunfisk biar makin kuat ya!{VAR:0114:014C}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_043_010_talk_11",
+      "flags": 4,
+      "text": "Oh, tapi Box-mu penuh semua... Kalau bisa,\ntolong kosongkan tempat untuk Stunfisk-ku!{VAR:0114:014C}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_043_010_talk_12",
+      "flags": 0,
+      "text": "Bagus! Mulai sekarang Stunfisk ini milikmu.{VAR:0114:014C}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_043_010_talk_13",
+      "flags": 0,
+      "text": "Kamu menerima Galarian Stunfisk!"
+    },
+    {
+      "index": 21,
+      "label": "msg_69e10754f066179bc1ce50b23389d784",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_043_020_talk_01",
+      "flags": 0,
+      "text": "Bagus! Mulai sekarang Stunfisk ini milikmu.{VAR:0114:014C}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_043_020_talk_03",
+      "flags": 0,
+      "text": "Kamu menerima Galarian Stunfisk!"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_043_020_talk_02",
+      "flags": 0,
+      "text": "Jangan-jangan Box-mu masih penuh? Kalau bisa,\ntolong kosongkan tempat untuk Stunfisk-ku!{VAR:0114:014C}"
+    }
+  ]
+}

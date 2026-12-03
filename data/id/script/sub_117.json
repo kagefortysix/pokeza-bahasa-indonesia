@@ -1,0 +1,511 @@
+{
+  "category": "script",
+  "stem": "sub_117",
+  "rel_dat_path": "ik_message/dat/English/script/sub_117.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_815780468e243032d1edfaad42dd5b8c",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_117_001_talk_01",
+      "flags": 0,
+      "text": "Sekali lagi terima kasih buat kamu dan Rust\nSyndicate atas bantuannya waktu itu.{VAR:0114:018C}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_117_001_talk_02",
+      "flags": 0,
+      "text": "Ingat Gengar yang kubilang bakal kurawat?\nNah... aku sudah agak lama tak melihatnya.{VAR:0114:018C}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_117_001_talk_03",
+      "flags": 4,
+      "text": "Dia kan Pokémon liar, jadi aku tahu dia bakal\ndatang dan pergi sesuka hatinya...{VAR:0114:018C}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_117_001_talk_04",
+      "flags": 0,
+      "text": "Tapi aku sudah terbiasa ditemani dia. Dan jujur\nsaja, aku agak khawatir sama keadaannya.{VAR:0114:018C}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_117_001_talk_05",
+      "flags": 4,
+      "text": "Aku tahu permintaanku aneh, tapi bisa bantu cari\nGengar? Bantuanmu sangat berarti buatku.{VAR:0114:018C}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_117_001_talk_06",
+      "flags": 0,
+      "text": "Kita juga butuh bantuan ahli tipe Ghost.{VAR:BE01}\nYuk temui Gwynn dari Fist of Justice, siapa tahu\ndia mau bantu! Dia mestinya ada di dojo.{VAR:0114:018C}"
+    },
+    {
+      "index": 7,
+      "label": "msg_29f864ace361e0ad671b2f0e6c715319",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_117_010_talk_01",
+      "flags": 0,
+      "text": "...Jadi kalian butuh bantuanku.{VAR:0114:0012}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_117_010_talk_02",
+      "flags": 4,
+      "text": "Aku mau bantu dengan satu syarat.{VAR:0114:0012}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_117_010_talk_03",
+      "flags": 0,
+      "text": "Lawan aku.{VAR:0114:0012}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_117_010_select_01",
+      "flags": 0,
+      "text": "Akan kukalahkan!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_117_010_select_02",
+      "flags": 4,
+      "text": "Lagi malas ah..."
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_117_010_talk_04",
+      "flags": 0,
+      "text": "Kalau begitu, tanggung sendiri saja.{VAR:0114:0012}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_117_010_talk_05",
+      "flags": 0,
+      "text": "Aku pasti akan membalasnya.{VAR:0114:0012}"
+    },
+    {
+      "index": 15,
+      "label": "msg_60139de0f68572b16fd662cfa3042447",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_244a14a712c42b2b5dd6bc25c0b8ad1e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_117_015_talk_01",
+      "flags": 0,
+      "text": "Kamu memang kuat...{VAR:0114:0012}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_117_015_talk_02",
+      "flags": 0,
+      "text": "Kamu. Jelaskan kenapa butuh bantuanku.\nSingkat saja.{VAR:0114:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_117_015_talk_03",
+      "flags": 0,
+      "text": "Hm... Aku mengerti kenapa kamu khawatir.{VAR:0114:0012}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_117_015_talk_04",
+      "flags": 0,
+      "text": "Setidaknya, sekarang kita tahu Gengar seperti apa\nyang sedang kita cari.{VAR:0114:0012}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_117_015_talk_05",
+      "flags": 0,
+      "text": "Chandelure pasti bisa merasakan keberadaannya.{VAR:0114:0012}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_117_015_talk_06",
+      "flags": 0,
+      "text": "Tapi ingat—ada Pokémon tipe Ghost yang suka\nmenetap... ada juga yang lebih suka berkelana.{VAR:0114:0012}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_117_015_talk_07",
+      "flags": 0,
+      "text": "Jadi jangan berharap terlalu tinggi.{VAR:0114:0012}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_117_015_talk_08",
+      "flags": 0,
+      "text": "Sudah kuperingatkan.{VAR:0114:0012}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_117_015_talk_09",
+      "flags": 4,
+      "text": "Aku paham. Aku cuma ingin memastikan Gengar\nbaik-baik saja.{VAR:0114:018C}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_117_015_talk_10",
+      "flags": 0,
+      "text": "Apa kamu merasakan sesuatu, Chandelure?{VAR:0114:0012}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_117_015_talk_11",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_117_015_talk_12",
+      "flags": 0,
+      "text": "Tempat ini?{VAR:0114:0012}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_117_015_talk_13",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_117_015_talk_14",
+      "flags": 0,
+      "text": "Chandelure rasa Gengar mungkin ada di Hotel\nRichissime.{VAR:0114:0012}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_117_015_talk_15",
+      "flags": 0,
+      "text": "Masuk akal sih. Bangunan setua itu pasti punya\nbanyak cerita hantu.{VAR:0114:018C}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_117_015_talk_16",
+      "flags": 4,
+      "text": "Kalau begitu, kutunggu di sana.{VAR:0114:0012}"
+    },
+    {
+      "index": 33,
+      "label": "msg_6926be6d02ab6ac3c07a048a83257d3f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_117_020_talk_01",
+      "flags": 0,
+      "text": "Apa kamu merasakan sesuatu, Chandelure?{VAR:0114:0012}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_117_020_talk_02",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_117_020_talk_03",
+      "flags": 0,
+      "text": "Ge?!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_117_020_talk_04",
+      "flags": 4,
+      "text": "Memang tipe Ghost... tapi bukan yang kita cari.{VAR:0114:0012}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_117_020_talk_05",
+      "flags": 4,
+      "text": "Ada petunjuk lain, Chandelure?{VAR:0114:0012}"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_117_020_talk_06",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_117_020_talk_07",
+      "flags": 0,
+      "text": "Tempat ini?{VAR:0114:0012}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_117_020_talk_08",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_117_020_talk_09",
+      "flags": 0,
+      "text": "Chandelure menunjuk ke arah saluran air\nyang terpencil.{VAR:0114:0012}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_117_020_talk_10",
+      "flags": 0,
+      "text": "Hmm. Katanya hantu memang suka berkumpul di dekat\nair mengalir. Masuk akal juga!{VAR:0114:018C}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_117_020_talk_11",
+      "flags": 4,
+      "text": "Kalau begitu, kutunggu di sana.{VAR:0114:0012}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_117_020_talk_12",
+      "flags": 0,
+      "text": "Hmm. Gengar kelihatannya bukan tipe yang tertarik\nsama Hotel Richissime sih...{VAR:0114:018C}"
+    },
+    {
+      "index": 46,
+      "label": "msg_5a544053ba5e61369134df4d261cc1bc",
+      "flags": 0,
+      "text": "{VAR:BDFF:002E}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_117_030_talk_01",
+      "flags": 0,
+      "text": "Coba rasakan lagi, Chandelure.{VAR:0114:0012}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_117_030_talk_02",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_117_030_talk_03",
+      "flags": 0,
+      "text": "Shuuu!"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_117_030_talk_04",
+      "flags": 0,
+      "text": "Cuma Shuppet, ya...{VAR:0114:0012}"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_117_030_talk_05",
+      "flags": 4,
+      "text": "Ada petunjuk lain, Chandelure?{VAR:0114:0012}"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_117_030_talk_06",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_117_030_talk_07",
+      "flags": 0,
+      "text": "Tempat ini?{VAR:0114:0012}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_117_030_talk_08",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_117_030_talk_09",
+      "flags": 0,
+      "text": "Galerie de la Lune? Aneh sekali...{VAR:0114:0012}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_117_030_talk_10",
+      "flags": 0,
+      "text": "Jadi Gengar sekarang punya selera fesyen kelas\natas, gitu?{VAR:0114:018C}"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_117_030_talk_11",
+      "flags": 4,
+      "text": "Kalau begitu, harusnya dia ke Passage Ombragé.\nToko baju favoritku, Wisp, ada di sana.{VAR:0114:0012}"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_117_030_talk_12",
+      "flags": 0,
+      "text": "Ya sudah... kalau begitu kita ke\nGalerie de la Lune!{VAR:0114:018C}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_117_030_talk_13",
+      "flags": 0,
+      "text": "Tempat ini memang terasa cocok buat Gengar\nbersembunyi...{VAR:0114:018C}"
+    },
+    {
+      "index": 60,
+      "label": "msg_1c26a2c5b67da195c1c871ba161021c6",
+      "flags": 0,
+      "text": "{VAR:BDFF:003C}"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_117_040_talk_01",
+      "flags": 0,
+      "text": "Kamu tahu harus apa, Chandelure.{VAR:0114:0012}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_117_040_talk_02",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_117_040_talk_03",
+      "flags": 0,
+      "text": "Gehe?"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_117_040_talk_04",
+      "flags": 4,
+      "text": "Apa ini Gengar-mu?{VAR:0114:0012}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_117_040_talk_05",
+      "flags": 0,
+      "text": "Bukan... Suaranya beda.{VAR:0114:018C}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_117_040_talk_06",
+      "flags": 0,
+      "text": "Ketemu juga kamu, Gengar!"
+    },
+    {
+      "index": 67,
+      "label": "msg_Ev_sub_117_040_talk_07",
+      "flags": 0,
+      "text": "Ayo kita pulang! Malam ini kayaknya aku mau\nmasak sup kesukaanmu!"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_117_040_talk_08",
+      "flags": 0,
+      "text": "Gehehe!"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_117_040_talk_09",
+      "flags": 0,
+      "text": "Ayo coba lagi, Chandelure. Mereka mengandalkan\nbantuan kita.{VAR:0114:0012}"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_117_040_talk_10",
+      "flags": 0,
+      "text": "Sudahlah... Kita hentikan saja pencariannya.{VAR:0114:018C}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_117_040_talk_11",
+      "flags": 4,
+      "text": "Kalau kamu dan Chandelure saja kesulitan cari\nGengar, sepertinya memang tak ada harapan.{VAR:0114:018C}"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_117_040_talk_12",
+      "flags": 0,
+      "text": "Tapi...{VAR:0114:0012}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_117_040_talk_13",
+      "flags": 4,
+      "text": "Harusnya waktu itu aku ajak Gengar jadi partner\nselagi sempat... sekarang sudah terlambat.{VAR:0114:018C}"
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_117_040_talk_14",
+      "flags": 4,
+      "text": "Aku baru sadar betapa senangnya ditemani Gengar\nsetelah dia pergi.{VAR:0114:018C}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_117_040_talk_15",
+      "flags": 0,
+      "text": "Tapi... begitulah hidup.{VAR:BE01}\nMakasih banyak sudah bantu aku mencari Gengar.\nAku sangat menghargainya.{VAR:0114:018C}"
+    },
+    {
+      "index": 76,
+      "label": "msg_Ev_sub_117_040_talk_16",
+      "flags": 4,
+      "text": "Sudah sejauh ini... kami tetap tak bisa\nmembantunya...{VAR:0114:0012}"
+    },
+    {
+      "index": 77,
+      "label": "msg_Ev_sub_117_040_talk_17",
+      "flags": 0,
+      "text": "Heh. Lucu juga membayangkan Gengar asyik belanja\ndan mencoba baju-baju...{VAR:0114:018C}"
+    },
+    {
+      "index": 78,
+      "label": "msg_1ed0f8124b50f5f8c556e7bf19eee512",
+      "flags": 0,
+      "text": "{VAR:BDFF:004E}"
+    },
+    {
+      "index": 79,
+      "label": "msg_Ev_sub_117_255_talk_01",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Lihat, {VAR:0100:0000}! Gengar\nkembali!{VAR:0114:018C}"
+    },
+    {
+      "index": 80,
+      "label": "msg_Ev_sub_117_255_talk_02",
+      "flags": 0,
+      "text": "Geh..."
+    },
+    {
+      "index": 81,
+      "label": "msg_Ev_sub_117_255_talk_03",
+      "flags": 4,
+      "text": "Aku tahu dia mungkin pergi lagi. Dan mungkin itu\nakan jadi terakhir kalinya aku melihatnya...{VAR:BE01}\nTapi untuk sekarang, aku mau benar-benar\nmenghargai waktu berhargaku bersama Gengar.{VAR:0114:018C}"
+    },
+    {
+      "index": 82,
+      "label": "msg_Ev_sub_117_255_talk_04",
+      "flags": 0,
+      "text": "Tenang saja—aku sudah kabari Gwynn kalau\nGengar kembali dengan selamat.{VAR:0114:018C}"
+    },
+    {
+      "index": 83,
+      "label": "msg_Ev_sub_117_255_talk_05",
+      "flags": 0,
+      "text": "Gegeh..."
+    }
+  ]
+}

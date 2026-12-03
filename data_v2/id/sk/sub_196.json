@@ -1,0 +1,127 @@
+{
+  "category": "sk",
+  "stem": "sub_196",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_196.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_196_01_talk_01",
+      "flags": 4,
+      "text": "Kamu pasti pernah dengar, kan? Soal\nsesosok Pokémon tertentu?{VAR:BE01}\nPokémon yang bernama... Genesect?"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_196_01_select_01",
+      "flags": 0,
+      "text": "Ya, pernah"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_196_01_select_02",
+      "flags": 0,
+      "text": "Belum pernah"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_196_01_talk_02",
+      "flags": 0,
+      "text": "Baguslah kamu jujur mengakuinya."
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_196_01_talk_03",
+      "flags": 0,
+      "text": "Hm. Aku percaya kok... tapi aku gatal\ningin cerita ke orang, jadi dengarkan ya."
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_196_01_talk_04",
+      "flags": 0,
+      "text": "Genesect itu Pokémon serangga purba.\nKonon ia dimodifikasi organisasi tertentu.{VAR:BE01}\nKatanya ia juga bisa dipasangi empat\njenis Drive yang berbeda... begitu sih."
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_196_01_talk_05",
+      "flags": 0,
+      "text": "Empat Drive yang kebetulan baru kudapat."
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_196_01_talk_06",
+      "flags": 0,
+      "text": "Gimana kalau kamu beli dariku? Aku punya\ninfo menarik kalau kamu punya keempatnya."
+    },
+    {
+      "index": 8,
+      "label": "msg_ff1c33566e6ae966a83bfd11f14553cc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_196_10_talk_01",
+      "flags": 0,
+      "text": "Kamu nggak dengar ya? Ambil keempat Drive.\nSemuanya milikmu kalau bawa Mega Shard.{VAR:BE01}\nKalau ada Shard yang dipegang Pokémon,\ncepat masukkan lagi ke dalam Tas milikmu."
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_196_10_talk_02",
+      "flags": 0,
+      "text": "Lihat tuh. Keempat Drive sudah di tangan.{VAR:BE01}\nUsaha yang mantap. Ini dia info spesialku\nyang sudah jadi hakmu."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_196_10_talk_03",
+      "flags": 0,
+      "text": "Siap-siap dengar bunyi Rotom Phone kamu...\nAda info menarik yang sebentar lagi masuk!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_196_10_talk_04",
+      "flags": 0,
+      "text": "Sana, cek lokasi yang sudah kukirimkan."
+    },
+    {
+      "index": 13,
+      "label": "msg_6e534022dcccf7b4e946533a6626b902",
+      "flags": 0,
+      "text": "{VAR:BDFF:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_196_30_talk_01",
+      "flags": 0,
+      "text": "Itu dia! Itu Genesect!{VAR:BE01}\nTangkap dia! Dengar nggak? TANGKAP!"
+    },
+    {
+      "index": 15,
+      "label": "msg_a93ef681165106a08f6cd1f844756641",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_196_31_talk_01",
+      "flags": 4,
+      "text": "Ku. Bilang. TANGKAP DIA!"
+    },
+    {
+      "index": 17,
+      "label": "msg_a3e9838ee0f6591404441b865c68cfff",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_196_32_talk_01",
+      "flags": 0,
+      "text": "Lihat dirimu! Pencapaian yang hebat."
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_196_32_talk_02",
+      "flags": 0,
+      "text": "Seru banget, kan, pengalaman tadi?{VAR:BE01}\nAku masih di sini kalau mau tukar lagi.\nJangan sungkan mampir!"
+    }
+  ]
+}

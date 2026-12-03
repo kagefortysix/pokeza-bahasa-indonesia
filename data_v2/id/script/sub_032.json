@@ -1,0 +1,127 @@
+{
+  "category": "script",
+  "stem": "sub_032",
+  "rel_dat_path": "ik_message/dat/English/script/sub_032.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_16f4f04297ed326b4e140a18300f623d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_032_001_talk_01",
+      "flags": 0,
+      "text": "Ada satu bantuan lagi yang mau kuminta untuk\nmemoles hasil pangkasan Scyther.{VAR:0114:0142}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_032_001_talk_02",
+      "flags": 4,
+      "text": "Salon kami memang sudah punya beberapa gaya,\ntapi masih banyak model yang perlu dipelajari.{VAR:0114:0142}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_032_001_talk_03",
+      "flags": 4,
+      "text": "Kalau Scyther mau menguasai gaya baru, dia\nperlu Move selain Slash...{VAR:0114:0142}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_032_001_talk_07",
+      "flags": 0,
+      "text": "Bisa tolong tunjukkan teknik {VAR:FF00:0006}Razor Leaf{VAR:FF00:0000}—\nMove yang memotong dengan daun?{VAR:BE01}\nBegitu lihat caranya, Scyther pasti bisa\nmemahami prinsip Move itu.{VAR:0114:0142}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_032_001_talk_08",
+      "flags": 0,
+      "text": "Seperti kemarin, coba minta Pokémon-mu pakai\n{VAR:FF00:0006}Razor Leaf{VAR:FF00:0000} ke boneka Substitute di sana!{VAR:0114:0142}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_032_001_talk_09",
+      "flags": 0,
+      "text": "Nah, kamu sudah dengar permintaanku. Mau\npangkas bulu Furfrou-mu sekarang?{VAR:0114:0142}"
+    },
+    {
+      "index": 7,
+      "label": "msg_e0951d8132d0d1a594dc5fccbf973c50",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_032_002_talk_01",
+      "flags": 0,
+      "text": "Bisa tolong tunjukkan teknik {VAR:FF00:0006}Razor Leaf{VAR:FF00:0000}—\nMove yang memotong dengan daun?{VAR:BE01}\nBegitu lihat caranya, Scyther pasti bisa\nmemahami prinsip Move itu.{VAR:0114:0142}"
+    },
+    {
+      "index": 9,
+      "label": "msg_3ba0857dd8ae43149dc8a75809be12f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_032_010_talk_01",
+      "flags": 4,
+      "text": "Ehm, bisa gunakan Move yang kuminta tadi?\nItu lho—yang pakai daun tajam?{VAR:0114:0142}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_032_010_talk_02",
+      "flags": 0,
+      "text": "Wah! Daunnya benar-benar tajam sekali!{VAR:0114:0142}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_032_010_talk_03",
+      "flags": 4,
+      "text": "Oke, Scyther! Pelajari Move tadi biar bisa\nbikin potongan yang rapi dan presisi...{VAR:0114:0142}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_032_010_talk_04",
+      "flags": 0,
+      "text": "Scythaaa!!!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_032_010_talk_05",
+      "flags": 4,
+      "text": "Wah, lihat presisinya! Kemampuan sabitanmu\nmeningkat pesat sekali!{VAR:0114:0142}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_032_010_talk_06",
+      "flags": 0,
+      "text": "Sekarang kami pasti sanggup memangkas bulu\nFurfrou jadi gaya yang lebih rumit!{VAR:0114:0142}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_032_010_talk_07",
+      "flags": 0,
+      "text": "Scytha!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_032_010_sys_01",
+      "flags": 0,
+      "text": "Scyther belajar mengayunkan sabitnya dengan\nlebih presisi!{VAR:BE01}\nPilihan pangkasan di salon Furfrou kini\nbertambah!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_032_010_talk_08",
+      "flags": 4,
+      "text": "Untung kami minta bantuanmu lagi! Terima\nkasih banyak ya!{VAR:0114:0142}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_032_010_talk_09",
+      "flags": 0,
+      "text": "Datanglah berkonsultasi kapan saja kalau mau\nmemberi Furfrou-mu gaya baru.{VAR:0114:0142}"
+    }
+  ]
+}

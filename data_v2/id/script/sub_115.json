@@ -1,0 +1,223 @@
+{
+  "category": "script",
+  "stem": "sub_115",
+  "rel_dat_path": "ik_message/dat/English/script/sub_115.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_72d1633033295549fe3a79ba74b39105",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_115_001_talk_02",
+      "flags": 0,
+      "text": "Hati-hati ya—ada Emolga liar di sekitar sini\nyang suka mencuri makanan orang.{VAR:BE01}\nMemang dia cuma mengincar Berry kesukaannya,\ntapi tetap saja sangat mengganggu!{VAR:0114:018A}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_115_001_talk_03",
+      "flags": 0,
+      "text": "Emolga ini gesit sekali lagi. Belum ada yang\nberhasil menangkapnya...{VAR:0114:018A}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_115_001_talk_04",
+      "flags": 0,
+      "text": "Tapi kamu Trainer jagoan di Z-A Royale,\nkan?{VAR:BE01}\nMau bantu lawan Emolga ini biar dia kapok\ndan jera?{VAR:0114:018A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_115_001_talk_05",
+      "flags": 4,
+      "text": "Mau kamu tangkap atau kalahkan, terserah—yang\npenting dia berhenti mengganggu makanan kami!{VAR:0114:018A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_115_001_talk_06",
+      "flags": 0,
+      "text": "Ngomong-ngomong, sepertinya Pecha Berry favorit\nEmolga ini. Nih—aku tunjukkan satu.{VAR:0114:018A}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_115_001_talk_08",
+      "flags": 0,
+      "text": "Molgaaa!"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_115_001_talk_09",
+      "flags": 0,
+      "text": "A-apa?! Si mungil nakal itu menyambar Pecha\nBerry milikku!{VAR:0114:018A}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_115_001_talk_07",
+      "flags": 0,
+      "text": "Tolong kejar Emolga itu! Kamu pasti bisa\nmenyusulnya pakai Roto-Glide!{VAR:0114:018A}"
+    },
+    {
+      "index": 9,
+      "label": "msg_b347325a01da5c79a2830638e4dd6fb9",
+      "flags": 0,
+      "text": "{VAR:BDFF:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_115_002_talk_01",
+      "flags": 0,
+      "text": "Cepat tangkap Emolga itu! Pakai Roto-Glide\nuntuk memperpendek jarak!{VAR:0114:018A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_74d0ab0d4af66aba63d321da2e42d580",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_115_010_talk_03",
+      "flags": 0,
+      "text": "Mogagaaa!"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_115_010_sys_03",
+      "flags": 0,
+      "text": "Emolga si pencuri kabur!"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_115_010_talk_04",
+      "flags": 0,
+      "text": "Ingat pakai Roto-Glide! Kamu butuh itu untuk\nbisa mengejar Emolga tersebut!{VAR:0114:018A}"
+    },
+    {
+      "index": 15,
+      "label": "msg_15d6b7e511ee5473c3b781143e9db23e",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_115_020_talk_01",
+      "flags": 0,
+      "text": "Mogagaaa!"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_115_020_sys_01",
+      "flags": 0,
+      "text": "Emolga si pencuri kabur!"
+    },
+    {
+      "index": 18,
+      "label": "msg_f49fbd7919fd8108132a2e9aa46325af",
+      "flags": 0,
+      "text": "{VAR:BDFF:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_115_025_talk_01",
+      "flags": 0,
+      "text": "Mogagaaa!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_115_025_talk_02",
+      "flags": 0,
+      "text": "Emolga si pencuri kabur!"
+    },
+    {
+      "index": 21,
+      "label": "msg_fa853b9dedbd7ee02eafab7a7346122f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_115_030_talk_01",
+      "flags": 0,
+      "text": "Mogagaaa!"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_115_030_sys_01",
+      "flags": 0,
+      "text": "Emolga si pencuri kabur... lagi!"
+    },
+    {
+      "index": 24,
+      "label": "msg_a073bde5b075b9ea7605ec8a26d08b99",
+      "flags": 0,
+      "text": "{VAR:BDFF:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_115_040_sys_01",
+      "flags": 0,
+      "text": "Emolga si pencuri tak bisa lari lagi!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_115_040_talk_01",
+      "flags": 0,
+      "text": "Mogagaaa!"
+    },
+    {
+      "index": 27,
+      "label": "msg_96b1cf4b8dd100706ec4a78ed20198e9",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_115_050_talk_01",
+      "flags": 0,
+      "text": "Heh! Sepertinya Emolga nakal itu bukan\ntandinganmu!{VAR:0114:018A}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_115_050_talk_03",
+      "flags": 4,
+      "text": "Semua Pecha Berry milikku juga ditinggal!\nAkhirnya nasib baik berpihak pada Urmand!{VAR:0114:018A}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_115_050_talk_04",
+      "flags": 0,
+      "text": "Walau kayaknya Emolga itu tetap bakal terus\nmencuri makanan di tempat lain di kota...{VAR:0114:018A}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_115_050_talk_05",
+      "flags": 4,
+      "text": "Tak bisa menyalahkannya juga sih. Pokémon dan\nmanusia sama-sama berjuang bertahan hidup, ya?{VAR:0114:018A}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_115_050_talk_06",
+      "flags": 0,
+      "text": "Boleh keluarkan Emolga dari Poké Ball-nya?\nAku mau lihat jelas si pencuri kecil kita.{VAR:0114:018A}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_115_050_talk_07",
+      "flags": 0,
+      "text": "Mol..."
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_115_050_talk_08",
+      "flags": 0,
+      "text": "Hm. Kuakui—kamu Emolga yang tangguh juga!\nPasti tak mudah bertahan hidup di kota ini.{VAR:0114:018A}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_115_050_talk_10",
+      "flags": 4,
+      "text": "Kurasa Emolga tak merasa melakukan kesalahan.\nDia cuma mengumpulkan makanan.{VAR:BE01}\nSoal itu, Pokémon dan manusia tak jauh beda.\nKita semua berjuang keras demi bertahan hidup.{VAR:0114:018A}"
+    }
+  ]
+}

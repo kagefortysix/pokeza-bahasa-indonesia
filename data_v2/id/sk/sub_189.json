@@ -1,0 +1,157 @@
+{
+  "category": "sk",
+  "stem": "sub_189",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_189.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_189_01_talk_01",
+      "flags": 0,
+      "text": "Hei. Kamu, Trainer. Gimana kalau—?{VAR:0114:01E4}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_189_01_talk_02",
+      "flags": 0,
+      "text": "Jah!"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_189_01_talk_03",
+      "flags": 0,
+      "text": "Tunggu, Jolteon! Aku belum sempat\njelas—!{VAR:0114:01E4}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_189_01_talk_04",
+      "flags": 4,
+      "text": "Yah, kabur deh dia.{VAR:0114:01E4}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_189_01_talk_05",
+      "flags": 0,
+      "text": "Jolteon milikku itu dasarnya memang\nterlalu terburu-buru.{VAR:0114:01E4}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_189_01_talk_06",
+      "flags": 4,
+      "text": "Begitu ada tanda-tanda bakal bertarung,\nPokémon-ku langsung lari secepat kilat{VAR:BE00}\nke battle court terdekat.{VAR:0114:01E4}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_189_01_talk_07",
+      "flags": 0,
+      "text": "Jolteon-ku sudah telanjur semangat, aku\nnggak tega bikin kecewa. Mau lawan kami?{VAR:BE00}\nAku tunggu kamu di battle court, ya!{VAR:0114:01E4}"
+    },
+    {
+      "index": 7,
+      "label": "msg_21e916bea188a561f496fe462a3d76ba",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_189_10_talk_01",
+      "flags": 0,
+      "text": "Hei! Kamu mau bertarung lawan kami, kan?{VAR:0114:01E4}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_189_10_talk_02",
+      "flags": 0,
+      "text": "Jah!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_189_10_talk_03",
+      "flags": 4,
+      "text": "Ayolah! Kamu bahkan belum kasih dia\nkesempatan buat jawab!{VAR:0114:01E4}"
+    },
+    {
+      "index": 11,
+      "label": "msg_36667d3c0d1b1980f32240414c70b041",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_189_11_talk_01",
+      "flags": 0,
+      "text": "Kekuatan yang sesuai dugaan dari Team MZ!\nKamu memang hebat.{VAR:0114:01E4}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_189_11_talk_02",
+      "flags": 0,
+      "text": "Tapi harus diakui—Jolteon dan timku cepat,\nkan? Nature Hasty mereka sangat membantu!{VAR:0114:01E4}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_189_11_talk_03",
+      "flags": 0,
+      "text": "Beberapa Nature Pokémon bisa bikin mereka\nlebih cepat saat bertarung.{VAR:0114:01E4}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_189_11_talk_04",
+      "flags": 4,
+      "text": "Nature Hasty tentu bisa begitu—tapi sama\njuga buat Nature Timid, Jolly, atau Naive!{VAR:0114:01E4}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_189_11_talk_05",
+      "flags": 0,
+      "text": "Lebih cepat itu membantu Pokémon karena\njeda antarjurusnya jadi lebih singkat.{VAR:0114:01E4}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_189_11_talk_06",
+      "flags": 0,
+      "text": "Tapi Pokémon tercepat di dunia pun tetap\nbutuh sekitar tiga detik buat ulang jurusnya.{VAR:0114:01E4}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_189_11_talk_07",
+      "flags": 4,
+      "text": "Oh, lalu kamu juga harus pertimbangkan—{VAR:0114:01E4}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_189_11_talk_08",
+      "flags": 0,
+      "text": "Jah!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_189_11_talk_09",
+      "flags": 0,
+      "text": "Hei, tunggu! Jangan lari ke Pokémon Center\ntanpa aku!{VAR:0114:01E4}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_189_11_talk_10",
+      "flags": 0,
+      "text": "Kayaknya aku harus ngebut nih! Makasih, ya!{VAR:0114:01E4}"
+    },
+    {
+      "index": 22,
+      "label": "msg_f5564dd55b4cc52dfc108a51f2ad9ea7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_189_255_talk_01",
+      "flags": 4,
+      "text": "Aku sering terseret kejadian tak terduga\nmengejar Jolteon ber-Nature Hasty-ku.{VAR:BE00}\nTapi setidaknya ujungnya selalu seru sih.{VAR:0114:01E4}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_189_255_talk_02",
+      "flags": 0,
+      "text": "Jah!"
+    }
+  ]
+}

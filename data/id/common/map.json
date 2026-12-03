@@ -1,0 +1,403 @@
+{
+  "category": "common",
+  "stem": "map",
+  "rel_dat_path": "ik_message/dat/English/common/map.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "map_01_01",
+      "flags": 0,
+      "text": "{VAR:0105:0000}"
+    },
+    {
+      "index": 1,
+      "label": "map_03_01",
+      "flags": 0,
+      "text": "Tutup"
+    },
+    {
+      "index": 2,
+      "label": "map_03_02",
+      "flags": 0,
+      "text": "Nyalakan Panduan"
+    },
+    {
+      "index": 3,
+      "label": "map_03_03",
+      "flags": 0,
+      "text": "Matikan Panduan"
+    },
+    {
+      "index": 4,
+      "label": "map_03_04",
+      "flags": 0,
+      "text": "Pergi ke Sini"
+    },
+    {
+      "index": 5,
+      "label": "map_03_05",
+      "flags": 0,
+      "text": "Pasang Pin"
+    },
+    {
+      "index": 6,
+      "label": "map_03_06",
+      "flags": 0,
+      "text": "Lokasi Sekarang"
+    },
+    {
+      "index": 7,
+      "label": "map_03_07",
+      "flags": 0,
+      "text": "Filter"
+    },
+    {
+      "index": 8,
+      "label": "map_03_08",
+      "flags": 0,
+      "text": "Batal"
+    },
+    {
+      "index": 9,
+      "label": "map_03_10",
+      "flags": 0,
+      "text": "Hapus Pin"
+    },
+    {
+      "index": 10,
+      "label": "map_04_01",
+      "flags": 0,
+      "text": "Tujuan & Misi"
+    },
+    {
+      "index": 11,
+      "label": "map_04_02",
+      "flags": 0,
+      "text": "Detail Misi"
+    },
+    {
+      "index": 12,
+      "label": "map_04_03",
+      "flags": 4,
+      "text": "Ringkasan"
+    },
+    {
+      "index": 13,
+      "label": "map_04_04",
+      "flags": 0,
+      "text": "Pemberi Misi"
+    },
+    {
+      "index": 14,
+      "label": "map_04_05",
+      "flags": 0,
+      "text": "Nama Dummy"
+    },
+    {
+      "index": 15,
+      "label": "map_04_06",
+      "flags": 0,
+      "text": "Targetmu"
+    },
+    {
+      "index": 16,
+      "label": "map_04_07",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0000}"
+    },
+    {
+      "index": 17,
+      "label": "map_04_08",
+      "flags": 0,
+      "text": "{VAR:0101:0000}"
+    },
+    {
+      "index": 18,
+      "label": "map_04_09",
+      "flags": 0,
+      "text": "{VAR:0204:0000,002C}/{VAR:0204:0001,002C}"
+    },
+    {
+      "index": 19,
+      "label": "map_04_10",
+      "flags": 0,
+      "text": "Deskripsi dummy"
+    },
+    {
+      "index": 20,
+      "label": "map_04_11",
+      "flags": 0,
+      "text": "Hadiah"
+    },
+    {
+      "index": 21,
+      "label": "map_04_12",
+      "flags": 0,
+      "text": "Hadiah dummy"
+    },
+    {
+      "index": 22,
+      "label": "map_04_13",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 23,
+      "label": "map_04_14",
+      "flags": 0,
+      "text": "{VAR:0202:0000}"
+    },
+    {
+      "index": 24,
+      "label": "map_04_15",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0206:0000,002C}"
+    },
+    {
+      "index": 25,
+      "label": "map_04_16",
+      "flags": 0,
+      "text": "Pokémon Rogue Mega-Evolved"
+    },
+    {
+      "index": 26,
+      "label": "map_04_20",
+      "flags": 0,
+      "text": "Teks dummy tujuan - 3 baris\nTeks dummy tujuan - 3 baris\nTeks dummy tujuan - 3 baris"
+    },
+    {
+      "index": 27,
+      "label": "map_04_21",
+      "flags": 0,
+      "text": "Teks dummy tujuan - 2 baris\nTeks dummy tujuan - 2 baris"
+    },
+    {
+      "index": 28,
+      "label": "map_04_22",
+      "flags": 0,
+      "text": "Teks dummy tujuan - 1 baris"
+    },
+    {
+      "index": 29,
+      "label": "msg_55d23631f19ac9cae7dc3b39e30d1557",
+      "flags": 0,
+      "text": "{VAR:BDFF:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_a1a6ca2ae22670de01238a81183d2dba",
+      "flags": 0,
+      "text": "{VAR:BDFF:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_d82a7ea5cce1c1239d1ffb573e06ee5e",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_062070fc91087b4d243e12a0aef4f0e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "map_04_28",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 34,
+      "label": "map_04_29",
+      "flags": 0,
+      "text": "Daftar Misi"
+    },
+    {
+      "index": 35,
+      "label": "map_04_30",
+      "flags": 4,
+      "text": "EX{VAR:0200:0000}"
+    },
+    {
+      "index": 36,
+      "label": "map_05_01",
+      "flags": 0,
+      "text": "Utama"
+    },
+    {
+      "index": 37,
+      "label": "map_05_02",
+      "flags": 0,
+      "text": "Sampingan"
+    },
+    {
+      "index": 38,
+      "label": "msg_ffad12a5b27623e042deab6e6507b3e8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 39,
+      "label": "map_05_04",
+      "flags": 0,
+      "text": "{VAR:0202:0000}/{VAR:0202:0001}"
+    },
+    {
+      "index": 40,
+      "label": "map_05_09",
+      "flags": 0,
+      "text": "Tidak ada misi yang sesuai."
+    },
+    {
+      "index": 41,
+      "label": "map_05_10",
+      "flags": 0,
+      "text": "Belum Selesai Dulu"
+    },
+    {
+      "index": 42,
+      "label": "map_05_11",
+      "flags": 0,
+      "text": "Urutan Nomor"
+    },
+    {
+      "index": 43,
+      "label": "msg_a068d676079f8d1268efb9fea66f6d28",
+      "flags": 0,
+      "text": "{VAR:BDFF:002B}"
+    },
+    {
+      "index": 44,
+      "label": "msg_e923cb6240e99dd6411c87aeef2e2161",
+      "flags": 0,
+      "text": "{VAR:BDFF:002C}"
+    },
+    {
+      "index": 45,
+      "label": "map_06_01",
+      "flags": 0,
+      "text": "Penjelasan fasilitas dummy\nBaris 2\nBaris 3"
+    },
+    {
+      "index": 46,
+      "label": "map_07_01",
+      "flags": 0,
+      "text": "Wild Zone"
+    },
+    {
+      "index": 47,
+      "label": "map_07_02",
+      "flags": 0,
+      "text": "Battle Zone"
+    },
+    {
+      "index": 48,
+      "label": "map_07_05",
+      "flags": 0,
+      "text": "{VAR:0202:0000}%"
+    },
+    {
+      "index": 49,
+      "label": "map_07_06",
+      "flags": 0,
+      "text": "{VAR:0201:0000}"
+    },
+    {
+      "index": 50,
+      "label": "map_10_01",
+      "flags": 0,
+      "text": "Lokasi tujuan tidak ditemukan"
+    },
+    {
+      "index": 51,
+      "label": "map_10_02",
+      "flags": 0,
+      "text": "Lokasi Tujuan"
+    },
+    {
+      "index": 52,
+      "label": "map_11_01",
+      "flags": 4,
+      "text": "Semua lokasi tujuan"
+    },
+    {
+      "index": 53,
+      "label": "map_11_02",
+      "flags": 0,
+      "text": "Fasilitas"
+    },
+    {
+      "index": 54,
+      "label": "map_11_03",
+      "flags": 0,
+      "text": "Pokémon Center"
+    },
+    {
+      "index": 55,
+      "label": "map_11_04",
+      "flags": 0,
+      "text": "Kafe"
+    },
+    {
+      "index": 56,
+      "label": "map_11_05",
+      "flags": 0,
+      "text": "Zona"
+    },
+    {
+      "index": 57,
+      "label": "map_12_01",
+      "flags": 0,
+      "text": "Habitat sedang diselidiki..."
+    },
+    {
+      "index": 58,
+      "label": "map_context_01",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 59,
+      "label": "map_context_02",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 60,
+      "label": "msg_map_fasttravel_00",
+      "flags": 0,
+      "text": "Mau pergi ke sini?"
+    },
+    {
+      "index": 61,
+      "label": "msg_map_fasttravel_01",
+      "flags": 0,
+      "text": "Kamu tidak bisa pergi ke tempat lain sekarang!"
+    },
+    {
+      "index": 62,
+      "label": "msg_map_fasttravel_91",
+      "flags": 0,
+      "text": "Kamu ketahuan oleh Pokémon!\nKamu tidak bisa pergi ke tempat lain sekarang!"
+    },
+    {
+      "index": 63,
+      "label": "msg_map_fasttravel_92",
+      "flags": 0,
+      "text": "Kamu sedang di tengah pertarungan!\nKamu tidak bisa pergi ke tempat lain sekarang!"
+    },
+    {
+      "index": 64,
+      "label": "msg_map_fasttravel_93",
+      "flags": 0,
+      "text": "Kamu tidak bisa pergi ke luar dari sini!"
+    },
+    {
+      "index": 65,
+      "label": "msg_map_fasttravel_99",
+      "flags": 0,
+      "text": "Kamu tidak bisa pergi ke tempat lain sekarang."
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "category": "common",
+  "stem": "btl_bgm_select",
+  "rel_dat_path": "ik_message/dat/English/common/btl_bgm_select.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "bgm_vs_select_random",
+      "flags": 0,
+      "text": "Acak"
+    },
+    {
+      "index": 1,
+      "label": "bgm_vs_select_01",
+      "flags": 0,
+      "text": "Trainer ♪"
+    },
+    {
+      "index": 2,
+      "label": "bgm_vs_select_02",
+      "flags": 0,
+      "text": "Pokémon Liar ♪"
+    },
+    {
+      "index": 3,
+      "label": "bgm_vs_select_03",
+      "flags": 0,
+      "text": "Team MZ ♪"
+    },
+    {
+      "index": 4,
+      "label": "bgm_vs_select_04",
+      "flags": 0,
+      "text": "Trainer Kuat ♪"
+    },
+    {
+      "index": 5,
+      "label": "bgm_vs_select_06",
+      "flags": 0,
+      "text": "Rogue Mega Evolution ♪"
+    },
+    {
+      "index": 6,
+      "label": "bgm_vs_select_07",
+      "flags": 4,
+      "text": "Alpha Pokémon ♪"
+    },
+    {
+      "index": 7,
+      "label": "bgm_vs_select_08",
+      "flags": 0,
+      "text": "Zygarde (10% Forme) ♪"
+    },
+    {
+      "index": 8,
+      "label": "bgm_vs_select_09",
+      "flags": 0,
+      "text": "Canari ♪"
+    },
+    {
+      "index": 9,
+      "label": "bgm_vs_select_10",
+      "flags": 0,
+      "text": "Saluran Bawah Tanah ♪"
+    },
+    {
+      "index": 10,
+      "label": "bgm_vs_select_11",
+      "flags": 4,
+      "text": "Ivor ♪"
+    },
+    {
+      "index": 11,
+      "label": "bgm_vs_select_12",
+      "flags": 0,
+      "text": "Corbeau ♪"
+    },
+    {
+      "index": 12,
+      "label": "bgm_vs_select_13",
+      "flags": 0,
+      "text": "Zygarde (50% Forme) ♪"
+    },
+    {
+      "index": 13,
+      "label": "bgm_vs_select_14",
+      "flags": 0,
+      "text": "Jacinthe ♪"
+    },
+    {
+      "index": 14,
+      "label": "bgm_vs_select_15",
+      "flags": 0,
+      "text": "Lysandre Labs ♪"
+    },
+    {
+      "index": 15,
+      "label": "bgm_vs_select_16",
+      "flags": 0,
+      "text": "Team Flare Nouveau ♪"
+    },
+    {
+      "index": 16,
+      "label": "bgm_vs_select_17",
+      "flags": 0,
+      "text": "Pertarungan Team MZ ♪"
+    },
+    {
+      "index": 17,
+      "label": "bgm_vs_select_18",
+      "flags": 0,
+      "text": "Krisis Lumiose City ♪"
+    },
+    {
+      "index": 18,
+      "label": "bgm_vs_select_19",
+      "flags": 4,
+      "text": "Ange Floette ♪"
+    },
+    {
+      "index": 19,
+      "label": "bgm_vs_select_20",
+      "flags": 0,
+      "text": "Saluran Bawah Tanah 2 ♪"
+    },
+    {
+      "index": 20,
+      "label": "bgm_vs_select_21",
+      "flags": 0,
+      "text": "Legends ♪"
+    },
+    {
+      "index": 21,
+      "label": "bgm_vs_select_22",
+      "flags": 0,
+      "text": "Lysandre ♪"
+    },
+    {
+      "index": 22,
+      "label": "bgm_vs_select_23",
+      "flags": 0,
+      "text": "Zygarde (Complete Forme) ♪"
+    },
+    {
+      "index": 23,
+      "label": "bgm_vs_select_24",
+      "flags": 0,
+      "text": "Lysandre Labs 2 ♪"
+    },
+    {
+      "index": 24,
+      "label": "bgm_vs_select_25",
+      "flags": 0,
+      "text": "Mewtwo ♪"
+    },
+    {
+      "index": 25,
+      "label": "msg_5d6e00af7e7afb3eef48f3940ee4ec5d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 26,
+      "label": "msg_6e977a10e9d60cb78c8f2209a4d74aab",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 27,
+      "label": "msg_8b537f051b5ffc2c2a7e13ffd9620063",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 28,
+      "label": "msg_ca9623732d0d97aace3a4472b5c1ee0a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 29,
+      "label": "msg_eee510c53591abb3594e74163af4efd8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 30,
+      "label": "msg_715c1e41be140d85754cf0ac4df2d48e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 31,
+      "label": "msg_bc8bb39ecae9fdff0cd62cb71a4de76a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 32,
+      "label": "msg_c65ceab99b7f90d754372b4464813e21",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

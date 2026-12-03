@@ -1,0 +1,157 @@
+{
+  "category": "script",
+  "stem": "sub_009",
+  "rel_dat_path": "ik_message/dat/English/script/sub_009.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_73ff9732bb243cb66ed417cb2c60521a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_009_001_talk_01",
+      "flags": 0,
+      "text": "Hei... Punya waktu sebentar?{VAR:0114:012D}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_009_001_talk_02",
+      "flags": 0,
+      "text": "Audino-ku belakangan agak aneh.{VAR:0114:012D}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_009_001_talk_04",
+      "flags": 0,
+      "text": "*hela napas*{VAR:BE01}\nDia terus mencemaskanku dan menyentuhku dengan\nsungutnya jauh lebih sering dari biasanya.{VAR:BE01}\nAudino memakai sungut untuk mendeteksi kondisi\ndan emosi, tapi sudah kubilang aku nggak{VAR:BE00}\nbutuh dicek terus-terusan. Aku BAIK-BAIK SAJA.{VAR:0114:012D}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_009_001_talk_05",
+      "flags": 4,
+      "text": "Audiii!"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_009_001_talk_06",
+      "flags": 0,
+      "text": "*hela napas*\n...Mau bertarung melawanku?{VAR:BE01}\nRasanya cuma itu cara biar Audino paham kalau\naku sehat, bugar, dan BAIK-BAIK SAJA.{VAR:0114:012D}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_009_001_talk_07",
+      "flags": 0,
+      "text": "Pokoknya... beri tahu kalau sudah siap.{VAR:0114:012D}"
+    },
+    {
+      "index": 7,
+      "label": "msg_0f7680052f5699fe887e1e6003bf8529",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_009_010_talk_01",
+      "flags": 0,
+      "text": "Mau bertarung melawan aku dan Audino?\nKami sudah siap kalau kamu siap...{VAR:0114:012D}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_009_010_select_01",
+      "flags": 4,
+      "text": "Aku siap!"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_009_010_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar..."
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_009_010_talk_02",
+      "flags": 0,
+      "text": "Kalau begitu, kabari saja kalau kamu sudah\nsiap...{VAR:0114:012D}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_009_010_talk_03",
+      "flags": 0,
+      "text": "Makasih... Ayo kita mulai.{VAR:0114:012D}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_009_010_talk_04",
+      "flags": 4,
+      "text": "Aku bakal menang dan membuktikan ke Audino\nkalau aku baik-baik saja.{VAR:0114:012D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_2c512a6903ace153285d88019e020965",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_009_020_talk_01",
+      "flags": 0,
+      "text": "Kami kalah, tapi aku senang banget bisa\nmelawanmu!{VAR:0114:012D}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_009_020_talk_02",
+      "flags": 4,
+      "text": "Sudah lama banget aku nggak bertarung Pokémon.\nRasanya pikiranku jadi segar lagi!{VAR:0114:012D}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_009_020_talk_03",
+      "flags": 4,
+      "text": "Audi diii! ♪"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_009_020_talk_06",
+      "flags": 4,
+      "text": "Kukira aku baik-baik saja, tapi mungkin aku\nmemang kelelahan tanpa kusadari.{VAR:0114:012D}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_009_020_talk_07",
+      "flags": 0,
+      "text": "Itu kan yang mau kamu bilang padaku, Audino?\nManis banget sih kamu.{VAR:0114:012D}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_009_020_talk_08",
+      "flags": 0,
+      "text": "Di di diii! ♪"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_009_020_talk_09",
+      "flags": 0,
+      "text": "Haha, iya, aku paham banget kok.{VAR:0114:012D}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_009_020_talk_11",
+      "flags": 0,
+      "text": "Ingatkan aku lagi kalau aku kelewatan, ya?\nLain kali pasti kudengarkan!{VAR:0114:012D}"
+    },
+    {
+      "index": 23,
+      "label": "msg_46e88cfed312e55bcb73121c3f38319a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_009_255_talk_01",
+      "flags": 0,
+      "text": "Lain kali, aku bakal mendengarkan Audino\nkalau dia menyuruhku menjaga diri!{VAR:0114:012D}"
+    }
+  ]
+}

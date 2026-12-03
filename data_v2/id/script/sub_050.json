@@ -1,0 +1,121 @@
+{
+  "category": "script",
+  "stem": "sub_050",
+  "rel_dat_path": "ik_message/dat/English/script/sub_050.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_db5e0feac2a9aa93916ede74bfa14f52",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_050_001_talk_01",
+      "flags": 0,
+      "text": "Halo! Pernah nggak sih kamu kepengin Pokémon-mu\nbisa memulihkan diri sambil menyerang lawan{VAR:BE00}\ndalam pertarungan Pokémon?{VAR:0114:0152}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_050_001_talk_02",
+      "flags": 0,
+      "text": "Nah, ada kabar bagus buat kamu—ada jurus yang\nbisa melakukan itu! Beberapa jurus beneran{VAR:BE00}\nmenyerap HP dari lawan lho!{VAR:0114:0152}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_050_001_talk_03",
+      "flags": 0,
+      "text": "Mau rasain sendiri efeknya? HP Pokémon-mu\nbakal tersedot sementara Pokémon-ku malah pulih!{VAR:BE00}\nBayangkan ngerinya!{VAR:0114:0152}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_050_001_talk_04",
+      "flags": 0,
+      "text": "Bilang saja kalau kamu sudah siap menghadapi\nteror HP tersedot dalam pertarungan!{VAR:0114:0152}"
+    },
+    {
+      "index": 5,
+      "label": "msg_e087d788ea1ee503192bc2bc96ae3fb4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_050_010_talk_01",
+      "flags": 0,
+      "text": "HP Pokémon-mu bakal tersedot sementara\nPokémon-ku pulih! Mau rasakan langsung{VAR:BE00}\nngerinya?{VAR:0114:0152}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_050_010_select_01",
+      "flags": 0,
+      "text": "Boleh, aku mau rasakan!"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_050_010_select_02",
+      "flags": 0,
+      "text": "Nggak usah deh, serem..."
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_050_010_talk_02",
+      "flags": 4,
+      "text": "Ayolah! Cuma sedikit HP kok! Nggak bakal\nkerasa kehilangan!{VAR:BE01}\nYah... mungkin kerasa dikit sih.{VAR:0114:0152}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_050_010_talk_03",
+      "flags": 0,
+      "text": "Heh heh! Waktunya sedot HP!{VAR:0114:0152}"
+    },
+    {
+      "index": 11,
+      "label": "msg_add754186c7646718b0c3b75acf96af4",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_050_020_talk_01",
+      "flags": 4,
+      "text": "Nggak gampang kan menang kalau lawanmu terus\npulih sambil menyerang?{VAR:0114:0152}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_050_020_talk_02",
+      "flags": 0,
+      "text": "Tapi ya, jelas itu nggak menghentikanmu buat\nmenang barusan!{VAR:0114:0152}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_050_020_talk_03",
+      "flags": 4,
+      "text": "Padahal semua Pokémon-ku sudah kubekali\nBig Root lho...{VAR:0114:0152}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_050_020_talk_04",
+      "flags": 0,
+      "text": "Big Root adalah item yang bikin Pokémon bisa\nmenyerap lebih banyak HP! Nih, aku kasih satu.{VAR:0114:0152}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_050_020_talk_05",
+      "flags": 4,
+      "text": "Sekali kamu rasain serunya pulih sambil\nmenyerang, kamu pasti bakal ketagihan!{VAR:0114:0152}"
+    },
+    {
+      "index": 17,
+      "label": "msg_4d5897e44c348724ae9285e6ea35aa98",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_050_255_talk_01",
+      "flags": 4,
+      "text": "Sekali kamu rasain serunya pulih sambil\nmenyerang, pasti bikin ketagihan!{VAR:BE01}\nJangan lupa kasih Big Root buat dipegang\nPokémon-mu juga ya!{VAR:0114:0152}"
+    }
+  ]
+}

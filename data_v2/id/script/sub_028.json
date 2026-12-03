@@ -1,0 +1,217 @@
+{
+  "category": "script",
+  "stem": "sub_028",
+  "rel_dat_path": "ik_message/dat/English/script/sub_028.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_df7d19d044bec0f79d5c4e735f236f05",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_028_001_talk_01",
+      "flags": 0,
+      "text": "Kamu seorang Trainer, kan? Aku punya\npermintaan untukmu, kalau boleh...{VAR:0114:013F}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_028_001_talk_02",
+      "flags": 0,
+      "text": "Ada kejadian yang sangat aneh di blok\napartemenku akhir-akhir ini.{VAR:0114:013F}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_028_001_talk_03",
+      "flags": 0,
+      "text": "Hal-hal yang mungkin bisa disebut\n“aktivitas paranormal”, kalau kamu percaya.{VAR:0114:013F}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_028_001_talk_04",
+      "flags": 0,
+      "text": "Speaker di kamar kosong tiba-tiba memutar\nmusik, gedung kami juga sering mati lampu...{VAR:0114:013F}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_028_001_talk_05",
+      "flags": 4,
+      "text": "Ditambah lagi, kami sering mendengar suara\nseram dari atas atap.{VAR:0114:013F}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_028_001_talk_07",
+      "flags": 4,
+      "text": "Aku ingin sekali tahu penyebabnya, tapi\njujur saja aku agak ngeri.{VAR:0114:013F}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_028_001_talk_08",
+      "flags": 0,
+      "text": "Bisakah kamu naik ke atap dan memeriksa\nkeadaan di sana untukku?{VAR:0114:013F}"
+    },
+    {
+      "index": 8,
+      "label": "msg_df4e063d1539be5ef6ed4f87e5e0b062",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_028_002_talk_01",
+      "flags": 0,
+      "text": "Bisakah kamu naik ke atap apartemen dan\nmemeriksa keadaan di sana untukku?{VAR:0114:013F}"
+    },
+    {
+      "index": 10,
+      "label": "msg_d87fdb1dbdddb4e1f1fccc8772bc05b1",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_028_010_talk_01",
+      "flags": 0,
+      "text": "De de!"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_028_010_talk_02",
+      "flags": 0,
+      "text": "Dedenne itu mungkin memakai ekornya untuk\nmenyerap listrik..."
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_028_010_talk_03",
+      "flags": 0,
+      "text": "Ikuti Dedenne untuk melihat ke mana perginya!"
+    },
+    {
+      "index": 14,
+      "label": "msg_beb5e3d063cf411b8c1ae49cc5242068",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_028_020_talk_01",
+      "flags": 0,
+      "text": "De de?!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_028_020_talk_02",
+      "flags": 0,
+      "text": "Denneee!!!"
+    },
+    {
+      "index": 17,
+      "label": "msg_394d2607c4faf6e015599ddb633cbe3a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_028_030_talk_01",
+      "flags": 0,
+      "text": "Denuuu..."
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_028_030_talk_02",
+      "flags": 0,
+      "text": "Itu dia kamu, Trainer muda!{VAR:0114:013F}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_028_030_talk_03",
+      "flags": 4,
+      "text": "Aku masih takut, tapi... aku harus tahu apa\npenyebab semua kejadian aneh ini.{VAR:0114:013F}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_028_030_talk_04",
+      "flags": 4,
+      "text": "Oh?{VAR:0114:013F}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_028_030_talk_05",
+      "flags": 0,
+      "text": "De de..."
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_028_030_talk_07",
+      "flags": 4,
+      "text": "Kurasa speaker rusak dan mati lampu itu\nmemang masalah kelistrikan, ya!{VAR:0114:013F}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_028_030_talk_08",
+      "flags": 0,
+      "text": "Jadi Dedenne nakal ini dalangnya! Jadi dia\nyang selama ini menyerap listrik kami?{VAR:0114:013F}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_028_030_talk_09",
+      "flags": 0,
+      "text": "De de..."
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_028_030_talk_10",
+      "flags": 0,
+      "text": "Syukurlah! Kalau beneran paranormal, aku\npasti harus pindah ke seberang kota!{VAR:0114:013F}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_028_030_talk_11",
+      "flags": 0,
+      "text": "Tapi kita tak bisa membiarkan Dedenne ini\nterus mengacaukan listrik... Bagaimana, ya?{VAR:0114:013F}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_028_030_talk_12",
+      "flags": 0,
+      "text": "Denneeeeee!"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_028_030_talk_13",
+      "flags": 4,
+      "text": "Oke, begini saja. Ayo kita carikan Trainer\nyang bisa merawatmu dengan baik, ya?{VAR:BE01}\nSementara itu, jangan mencuri listrik lagi.\nKalau melanggar, kamu kuusir—mengerti?{VAR:0114:013F}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_028_030_talk_14",
+      "flags": 0,
+      "text": "De..."
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_028_030_talk_15",
+      "flags": 0,
+      "text": "Akhirnya aku bisa tenang juga, berkat kamu!\nTerima kasih banyak atas bantuanmu!{VAR:0114:013F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_3a6be74e0d28c58927a031b56c7d1422",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_028_255_talk_01",
+      "flags": 0,
+      "text": "Mengambil barang orang lain itu namanya\nmencuri. Mengerti, Dedenne?{VAR:0114:013F}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_028_255_talk_02",
+      "flags": 0,
+      "text": "Denuuu."
+    }
+  ]
+}

@@ -1,0 +1,4189 @@
+{
+  "category": "common",
+  "stem": "questlist_sub",
+  "rel_dat_path": "ik_message/dat/English/common/questlist_sub.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_41199f643b470cbe44366026548317bb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_subquest_title_test",
+      "flags": 0,
+      "text": "[Teks uji: nama quest]"
+    },
+    {
+      "index": 2,
+      "label": "msg_subquest_title_001",
+      "flags": 4,
+      "text": "Kegunaan Evolution Stone!"
+    },
+    {
+      "index": 3,
+      "label": "msg_subquest_title_002",
+      "flags": 4,
+      "text": "Bunnelby Super Besar"
+    },
+    {
+      "index": 4,
+      "label": "msg_subquest_title_003",
+      "flags": 0,
+      "text": "Sableye di Pemakaman"
+    },
+    {
+      "index": 5,
+      "label": "msg_subquest_title_004",
+      "flags": 0,
+      "text": "Jurus Jarak Jauh Itu Keren"
+    },
+    {
+      "index": 6,
+      "label": "msg_subquest_title_005",
+      "flags": 4,
+      "text": "Penggemar Tipe Fairy"
+    },
+    {
+      "index": 7,
+      "label": "msg_subquest_title_006",
+      "flags": 4,
+      "text": "Aku Ingin Lihat Ekans!"
+    },
+    {
+      "index": 8,
+      "label": "msg_subquest_title_007",
+      "flags": 0,
+      "text": "Sang Master Kakuna"
+    },
+    {
+      "index": 9,
+      "label": "msg_subquest_title_008",
+      "flags": 0,
+      "text": "Kunjungan Kafe Slurpuff"
+    },
+    {
+      "index": 10,
+      "label": "msg_subquest_title_009",
+      "flags": 4,
+      "text": "Audino yang Peka"
+    },
+    {
+      "index": 11,
+      "label": "msg_subquest_title_010",
+      "flags": 0,
+      "text": "Strategi Racun dan Lumpuh"
+    },
+    {
+      "index": 12,
+      "label": "msg_subquest_title_011",
+      "flags": 0,
+      "text": "Pertunjukan Budew"
+    },
+    {
+      "index": 13,
+      "label": "msg_subquest_title_012",
+      "flags": 0,
+      "text": "Daun Harum Skiddo"
+    },
+    {
+      "index": 14,
+      "label": "msg_subquest_title_013",
+      "flags": 0,
+      "text": "Salju Harum Vanillite"
+    },
+    {
+      "index": 15,
+      "label": "msg_subquest_title_014",
+      "flags": 4,
+      "text": "Teman Bermain Abra"
+    },
+    {
+      "index": 16,
+      "label": "msg_subquest_title_015",
+      "flags": 4,
+      "text": "Gogoat Ukuran Ekstra Besar"
+    },
+    {
+      "index": 17,
+      "label": "msg_subquest_title_016",
+      "flags": 4,
+      "text": "Seteko Teh yang Pan-tastis"
+    },
+    {
+      "index": 18,
+      "label": "msg_subquest_title_017",
+      "flags": 0,
+      "text": "Cuma Beberapa Pertanyaan Buatmu..."
+    },
+    {
+      "index": 19,
+      "label": "msg_subquest_title_018",
+      "flags": 0,
+      "text": "Slowpoke Tukar Slowpoke"
+    },
+    {
+      "index": 20,
+      "label": "msg_subquest_title_019",
+      "flags": 0,
+      "text": "Mengejar Status"
+    },
+    {
+      "index": 21,
+      "label": "msg_subquest_title_020",
+      "flags": 0,
+      "text": "Kompetisi Akrab"
+    },
+    {
+      "index": 22,
+      "label": "msg_subquest_title_021",
+      "flags": 0,
+      "text": "Jurus Pemasang Dinding"
+    },
+    {
+      "index": 23,
+      "label": "msg_subquest_title_022",
+      "flags": 0,
+      "text": "Membara, Litleo, Membara"
+    },
+    {
+      "index": 24,
+      "label": "msg_subquest_title_023",
+      "flags": 4,
+      "text": "Masalah Besar Weedle"
+    },
+    {
+      "index": 25,
+      "label": "msg_subquest_title_024",
+      "flags": 0,
+      "text": "Magikarp Siapa yang Lebih Besar?"
+    },
+    {
+      "index": 26,
+      "label": "msg_subquest_title_025",
+      "flags": 0,
+      "text": "Siapa yang Paling Kuat, Hah?!"
+    },
+    {
+      "index": 27,
+      "label": "msg_subquest_title_026",
+      "flags": 0,
+      "text": "Tamu Bikin Repot"
+    },
+    {
+      "index": 28,
+      "label": "msg_subquest_title_027",
+      "flags": 0,
+      "text": "Delibird yang Kalang Kabut"
+    },
+    {
+      "index": 29,
+      "label": "msg_subquest_title_028",
+      "flags": 4,
+      "text": "Suasana Seram di Apartemen"
+    },
+    {
+      "index": 30,
+      "label": "msg_subquest_title_029",
+      "flags": 0,
+      "text": "Sylveon sang Penenang"
+    },
+    {
+      "index": 31,
+      "label": "msg_subquest_title_030",
+      "flags": 0,
+      "text": "Dipulihkan dari Fossil"
+    },
+    {
+      "index": 32,
+      "label": "msg_subquest_title_031",
+      "flags": 0,
+      "text": "Menjadi Penata Bulu Furfrou"
+    },
+    {
+      "index": 33,
+      "label": "msg_subquest_title_032",
+      "flags": 0,
+      "text": "Menjadi Penata Bulu Furfrou Pro"
+    },
+    {
+      "index": 34,
+      "label": "msg_subquest_title_033",
+      "flags": 0,
+      "text": "Menjadi Penata Bulu Furfrou Tak Tertandingi"
+    },
+    {
+      "index": 35,
+      "label": "msg_subquest_title_034",
+      "flags": 0,
+      "text": "Awas Ada Jebakan"
+    },
+    {
+      "index": 36,
+      "label": "msg_subquest_title_035",
+      "flags": 0,
+      "text": "Pidgeot Terbang Tinggi"
+    },
+    {
+      "index": 37,
+      "label": "msg_subquest_title_036",
+      "flags": 0,
+      "text": "Eelektrik Paling Menggemparkan"
+    },
+    {
+      "index": 38,
+      "label": "msg_subquest_title_037",
+      "flags": 0,
+      "text": "Ayo Penuh ENERGI!"
+    },
+    {
+      "index": 39,
+      "label": "msg_subquest_title_038",
+      "flags": 0,
+      "text": "Lebih Baik Detect daripada Protect"
+    },
+    {
+      "index": 40,
+      "label": "msg_subquest_title_039",
+      "flags": 4,
+      "text": "Sky Battle, Demi Kenangan Lama"
+    },
+    {
+      "index": 41,
+      "label": "msg_subquest_title_040",
+      "flags": 0,
+      "text": "Turunlah Hujan, Turun Deras"
+    },
+    {
+      "index": 42,
+      "label": "msg_subquest_title_041",
+      "flags": 0,
+      "text": "Mari Bertarung... Secara Artistik"
+    },
+    {
+      "index": 43,
+      "label": "msg_subquest_title_042",
+      "flags": 0,
+      "text": "Cara Terbaik Memakai Leftovers"
+    },
+    {
+      "index": 44,
+      "label": "msg_subquest_title_043",
+      "flags": 0,
+      "text": "Temukan Galarian Stunfisk-ku!"
+    },
+    {
+      "index": 45,
+      "label": "msg_subquest_title_044",
+      "flags": 4,
+      "text": "Tinta Harum Inkay"
+    },
+    {
+      "index": 46,
+      "label": "msg_subquest_title_045",
+      "flags": 0,
+      "text": "Memanjakan Selera Aron"
+    },
+    {
+      "index": 47,
+      "label": "msg_subquest_title_046",
+      "flags": 0,
+      "text": "Sopir Taksi Pemula yang Gugup"
+    },
+    {
+      "index": 48,
+      "label": "msg_subquest_title_047",
+      "flags": 0,
+      "text": "Serang Duluan Biar Lawan Gentar!"
+    },
+    {
+      "index": 49,
+      "label": "msg_subquest_title_048",
+      "flags": 4,
+      "text": "Ayunan Metronome Penentu Takdir"
+    },
+    {
+      "index": 50,
+      "label": "msg_subquest_title_049",
+      "flags": 0,
+      "text": "Beberapa Pokémon yang Tak Biasa"
+    },
+    {
+      "index": 51,
+      "label": "msg_subquest_title_050",
+      "flags": 0,
+      "text": "Serang dan Pulihkan"
+    },
+    {
+      "index": 52,
+      "label": "msg_subquest_title_051",
+      "flags": 4,
+      "text": "Sedang Tugas Pemeliharaan"
+    },
+    {
+      "index": 53,
+      "label": "msg_subquest_title_052",
+      "flags": 4,
+      "text": "Holovator yang Kehabisan Daya"
+    },
+    {
+      "index": 54,
+      "label": "msg_subquest_title_053",
+      "flags": 4,
+      "text": "Pertarungan di Waktu Istirahat"
+    },
+    {
+      "index": 55,
+      "label": "msg_subquest_title_054",
+      "flags": 0,
+      "text": "Holovator Favoritku"
+    },
+    {
+      "index": 56,
+      "label": "msg_subquest_title_055",
+      "flags": 4,
+      "text": "Di Bawah Holovator"
+    },
+    {
+      "index": 57,
+      "label": "msg_subquest_title_056",
+      "flags": 0,
+      "text": "Tatapan Tajam Watchog"
+    },
+    {
+      "index": 58,
+      "label": "msg_subquest_title_057",
+      "flags": 4,
+      "text": "Perebutan Wilayah yang Mengejutkan"
+    },
+    {
+      "index": 59,
+      "label": "msg_subquest_title_058",
+      "flags": 0,
+      "text": "Blokade Beldum"
+    },
+    {
+      "index": 60,
+      "label": "msg_subquest_title_059",
+      "flags": 0,
+      "text": "Terobos Saja Pakai Otot!"
+    },
+    {
+      "index": 61,
+      "label": "msg_subquest_title_060",
+      "flags": 0,
+      "text": "Pengusaha Camerupt"
+    },
+    {
+      "index": 62,
+      "label": "msg_subquest_title_061",
+      "flags": 0,
+      "text": "Menghadapi Liga Furfrou"
+    },
+    {
+      "index": 63,
+      "label": "msg_subquest_title_062",
+      "flags": 0,
+      "text": "Menyeretmu ke Pertarungan Dragon"
+    },
+    {
+      "index": 64,
+      "label": "msg_subquest_title_063",
+      "flags": 4,
+      "text": "Tantangan yang Membekukan"
+    },
+    {
+      "index": 65,
+      "label": "msg_subquest_title_064",
+      "flags": 4,
+      "text": "Heboh Membahas Tipe Bug"
+    },
+    {
+      "index": 66,
+      "label": "msg_subquest_title_065",
+      "flags": 0,
+      "text": "Siapa Bilang Tipe Normal Itu Lemah?"
+    },
+    {
+      "index": 67,
+      "label": "msg_subquest_title_066",
+      "flags": 4,
+      "text": "Pengalaman yang Menghantui"
+    },
+    {
+      "index": 68,
+      "label": "msg_subquest_title_067",
+      "flags": 0,
+      "text": "Sekokoh Tipe Steel"
+    },
+    {
+      "index": 69,
+      "label": "msg_subquest_title_068",
+      "flags": 0,
+      "text": "Ketajaman Pedang Honedge"
+    },
+    {
+      "index": 70,
+      "label": "msg_subquest_title_069",
+      "flags": 0,
+      "text": "Pokémon Penyembuh Diri yang Ajaib"
+    },
+    {
+      "index": 71,
+      "label": "msg_subquest_title_070",
+      "flags": 4,
+      "text": "Melodi Pengundang Petaka"
+    },
+    {
+      "index": 72,
+      "label": "msg_subquest_title_071",
+      "flags": 0,
+      "text": "Pikachu Terhebat di Dunia!"
+    },
+    {
+      "index": 73,
+      "label": "msg_subquest_title_072",
+      "flags": 4,
+      "text": "Alola, Raichu!"
+    },
+    {
+      "index": 74,
+      "label": "msg_subquest_title_073",
+      "flags": 0,
+      "text": "Bayi-Bayiku yang Sangat Menggemaskan"
+    },
+    {
+      "index": 75,
+      "label": "msg_subquest_title_074",
+      "flags": 4,
+      "text": "Mareep Shiny?"
+    },
+    {
+      "index": 76,
+      "label": "msg_subquest_title_075",
+      "flags": 4,
+      "text": "Terbelit Rapat"
+    },
+    {
+      "index": 77,
+      "label": "msg_subquest_title_076",
+      "flags": 4,
+      "text": "Menyelidiki Bersama Shuppet"
+    },
+    {
+      "index": 78,
+      "label": "msg_subquest_title_077",
+      "flags": 0,
+      "text": "Ayo Belajar Tentang Mega Evolution!"
+    },
+    {
+      "index": 79,
+      "label": "msg_subquest_title_078",
+      "flags": 0,
+      "text": "Carvanha, Ancaman dari Kedalaman!"
+    },
+    {
+      "index": 80,
+      "label": "msg_subquest_title_079",
+      "flags": 0,
+      "text": "Trevenant, Pohon Tua Berhantu!"
+    },
+    {
+      "index": 81,
+      "label": "msg_subquest_title_080",
+      "flags": 0,
+      "text": "Rahang Ganas Tyrantrum!"
+    },
+    {
+      "index": 82,
+      "label": "msg_subquest_title_081",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Bintang Satu"
+    },
+    {
+      "index": 83,
+      "label": "msg_subquest_title_082",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Bintang Dua"
+    },
+    {
+      "index": 84,
+      "label": "msg_subquest_title_083",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Bintang Tiga"
+    },
+    {
+      "index": 85,
+      "label": "msg_subquest_title_084",
+      "flags": 0,
+      "text": "Hidangan Lengkap Pertarungan: Kelas Atas"
+    },
+    {
+      "index": 86,
+      "label": "msg_subquest_title_085",
+      "flags": 0,
+      "text": "Tunjukkan Mega Camerupt Padaku!"
+    },
+    {
+      "index": 87,
+      "label": "msg_subquest_title_086",
+      "flags": 0,
+      "text": "Tunjukkan Mega Sableye Padaku!"
+    },
+    {
+      "index": 88,
+      "label": "msg_subquest_title_087",
+      "flags": 0,
+      "text": "Tunjukkan Mega Medicham Padaku!"
+    },
+    {
+      "index": 89,
+      "label": "msg_subquest_title_088",
+      "flags": 0,
+      "text": "Le Super-Tournoi de Jacinthe O"
+    },
+    {
+      "index": 90,
+      "label": "msg_subquest_title_089",
+      "flags": 0,
+      "text": "Beragam Bunga Milik Flabébé"
+    },
+    {
+      "index": 91,
+      "label": "msg_subquest_title_090",
+      "flags": 0,
+      "text": "Floette yang Bermain dengan Bunga"
+    },
+    {
+      "index": 92,
+      "label": "msg_subquest_title_091",
+      "flags": 0,
+      "text": "Siapa yang Mengacak-acak Taman?"
+    },
+    {
+      "index": 93,
+      "label": "msg_subquest_title_092",
+      "flags": 0,
+      "text": "Pumpkaboo Ukuran Jumbo"
+    },
+    {
+      "index": 94,
+      "label": "msg_subquest_title_093",
+      "flags": 4,
+      "text": "Pertarungan Ulang Melawan Hawlucha!"
+    },
+    {
+      "index": 95,
+      "label": "msg_subquest_title_094",
+      "flags": 0,
+      "text": "Kunci Klefki yang Hilang"
+    },
+    {
+      "index": 96,
+      "label": "msg_subquest_title_095",
+      "flags": 0,
+      "text": "Binacle yang Melimpah Ruah"
+    },
+    {
+      "index": 97,
+      "label": "msg_subquest_title_096",
+      "flags": 0,
+      "text": "Bimbingan dari Master Yoga"
+    },
+    {
+      "index": 98,
+      "label": "msg_subquest_title_097",
+      "flags": 0,
+      "text": "Hentikan Whirlipede yang Mengamuk!"
+    },
+    {
+      "index": 99,
+      "label": "msg_subquest_title_098",
+      "flags": 0,
+      "text": "Bingung di Dekat Air Mancur"
+    },
+    {
+      "index": 100,
+      "label": "msg_subquest_title_099",
+      "flags": 0,
+      "text": "Urusan Froslass yang Belum Selesai"
+    },
+    {
+      "index": 101,
+      "label": "msg_subquest_title_100",
+      "flags": 0,
+      "text": "Starmie di Ketinggian"
+    },
+    {
+      "index": 102,
+      "label": "msg_subquest_title_101",
+      "flags": 4,
+      "text": "Sehelai Bulu dari Skarmory"
+    },
+    {
+      "index": 103,
+      "label": "msg_subquest_title_102",
+      "flags": 4,
+      "text": "Menjelajahi Aroma Spritzee"
+    },
+    {
+      "index": 104,
+      "label": "msg_subquest_title_103",
+      "flags": 0,
+      "text": "Pancham si Kurir"
+    },
+    {
+      "index": 105,
+      "label": "msg_subquest_title_104",
+      "flags": 0,
+      "text": "Spewpa di dalam Museum"
+    },
+    {
+      "index": 106,
+      "label": "msg_subquest_title_105",
+      "flags": 0,
+      "text": "Numel yang Membeku Keras"
+    },
+    {
+      "index": 107,
+      "label": "msg_subquest_title_106",
+      "flags": 0,
+      "text": "Tunjukkan Kekuatan Aurorus!"
+    },
+    {
+      "index": 108,
+      "label": "msg_subquest_title_107",
+      "flags": 0,
+      "text": "Tangkap Mawile Kalau Bisa"
+    },
+    {
+      "index": 109,
+      "label": "msg_subquest_title_108",
+      "flags": 0,
+      "text": "Mencari Tempat untuk Heliolisk"
+    },
+    {
+      "index": 110,
+      "label": "msg_subquest_title_109",
+      "flags": 0,
+      "text": "Ikuti Litwick!"
+    },
+    {
+      "index": 111,
+      "label": "msg_subquest_title_110",
+      "flags": 0,
+      "text": "Clauncher Menembakkan Water Gun"
+    },
+    {
+      "index": 112,
+      "label": "msg_subquest_title_111",
+      "flags": 4,
+      "text": "Chespin yang Berapi-api"
+    },
+    {
+      "index": 113,
+      "label": "msg_subquest_title_112",
+      "flags": 0,
+      "text": "Cepat Sembuh, Fennekin"
+    },
+    {
+      "index": 114,
+      "label": "msg_subquest_title_113",
+      "flags": 4,
+      "text": "Tantangan dari Froakie"
+    },
+    {
+      "index": 115,
+      "label": "msg_subquest_title_114",
+      "flags": 0,
+      "text": "Latihan Josée"
+    },
+    {
+      "index": 116,
+      "label": "msg_subquest_title_115",
+      "flags": 4,
+      "text": "Terbang Tinggi Mengejar Emolga!"
+    },
+    {
+      "index": 117,
+      "label": "msg_subquest_title_116",
+      "flags": 0,
+      "text": "Bergmite di Atas Avalugg"
+    },
+    {
+      "index": 118,
+      "label": "msg_subquest_title_117",
+      "flags": 0,
+      "text": "Selamat Tinggal, Gengar"
+    },
+    {
+      "index": 119,
+      "label": "msg_subquest_title_118",
+      "flags": 4,
+      "text": "Panggilan dari Mable"
+    },
+    {
+      "index": 120,
+      "label": "msg_subquest_title_119",
+      "flags": 0,
+      "text": "Berkilau Bak Batu Permata"
+    },
+    {
+      "index": 121,
+      "label": "msg_subquest_title_120",
+      "flags": 0,
+      "text": "Proyek M"
+    },
+    {
+      "index": 122,
+      "label": "msg_subquest_title_121",
+      "flags": 4,
+      "text": "Rencana yang Berry Cerdik"
+    },
+    {
+      "index": 123,
+      "label": "msg_ecdf02c9d0a7733541034992c169f8f8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 124,
+      "label": "msg_bdfc2d38f5d2fa38cbad11e1e3159f68",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 125,
+      "label": "msg_ec9b4c3216a7902119ffa09fdb4d9c17",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 126,
+      "label": "msg_e97cc1d0426df8fe2fe0a12b55b404b1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 127,
+      "label": "msg_8c296188af7d625639e5dd91197cb129",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 128,
+      "label": "msg_65e64fc2406f29592deaceb400293287",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 129,
+      "label": "msg_c437cb141dfd63de87fdef63d99bddcd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 130,
+      "label": "msg_65e5b7eb3520ffe6079736a1498c3d9d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 131,
+      "label": "msg_9a63ee1c41c22aa6ae48ad122e12889e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 132,
+      "label": "msg_f2356020c822daebe351f30c3da9cb9d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 133,
+      "label": "msg_4e3bae56d66531cb459905aab75648fc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 134,
+      "label": "msg_0252876b6b76a57ff7761df567a1d03e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 135,
+      "label": "msg_5089001fb6a6fd4aea3350405365df34",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 136,
+      "label": "msg_fb605930dc79d3a3b2f4b3e8723e5e9e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 137,
+      "label": "msg_8d84fc56d273f7af33253f63c86836f5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 138,
+      "label": "msg_08b0f1e05a064f692867e83a844fda0e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 139,
+      "label": "msg_5a622ef31c8f2791ff399c994a5a04e5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 140,
+      "label": "msg_64cc7a5cec0fa53070e4ca4fa10053cd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 141,
+      "label": "msg_c0c233859bc98d02a578830b9f3658d3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 142,
+      "label": "msg_bbf9970ef7612c71adeacf061569b042",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 143,
+      "label": "msg_f200227fad1e54f6afaad852c22f7c85",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 144,
+      "label": "msg_d3f3304f0d404a7562d919b091352fa2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 145,
+      "label": "msg_8d39fe1bce2bdb5c008703637ab1f987",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 146,
+      "label": "msg_f646a8ddc58e215b4728e696843bde97",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 147,
+      "label": "msg_f36a80250f018e7e6471d99388868f96",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 148,
+      "label": "msg_291668f17424c29161f8781f3e5d54d2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 149,
+      "label": "msg_201532290351e806da818ac4ae6c7914",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 150,
+      "label": "msg_730d4ae8c6d54cd1492845a4a55c047f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 151,
+      "label": "msg_91c3bf6afee911847825cbd7511fd65b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 152,
+      "label": "msg_f1fec746037fe8941299624d3f64bf54",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 153,
+      "label": "msg_7d82790b406f40153d7e59218b7f9506",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 154,
+      "label": "msg_257f3ae3c514bea1dd758ade070c6661",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 155,
+      "label": "msg_de13106976f13d0af9900006bc3d8261",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 156,
+      "label": "msg_46a9855b308f560e8ffe9868be4925c2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 157,
+      "label": "msg_8e8bda32ccf0f8581213101fab55ea73",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 158,
+      "label": "msg_2523a87ee117f7b347d110364d9df379",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 159,
+      "label": "msg_6bde22f930445bc1d7bd7f339534eaa5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 160,
+      "label": "msg_0946c7f3dc7ffabea32d5a30e7688f39",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 161,
+      "label": "msg_e1e364773c24b85484bc781d69ca6277",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 162,
+      "label": "msg_587724d04962fd742dbfbb8df04ead10",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 163,
+      "label": "msg_7bf97682bfdff6f55caddbf2f96d48cf",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 164,
+      "label": "msg_c4d20be902e658813bec6b56148abe96",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 165,
+      "label": "msg_33030cb01d5065247e0a6d84d6366e42",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 166,
+      "label": "msg_794d07068575f5bf10b1c2541573da49",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 167,
+      "label": "msg_339f2cdb96c01a9de1bc57900429b35d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 168,
+      "label": "msg_80ad09c2a999d1c2df54d606170eed35",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 169,
+      "label": "msg_ddbfc88abd394f29f3035e56b08ace34",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 170,
+      "label": "msg_b88ee920d9183c345347e0278f8c5ead",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 171,
+      "label": "msg_13be4ed3b7033d5c9f2fda20b3422ba2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 172,
+      "label": "msg_a4531fa965e75de099f4da004a875f56",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 173,
+      "label": "msg_69eb5c0429b4e0234cdd830c21a6d4fa",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 174,
+      "label": "msg_98af050bc9528f41f3ff5092aedca43f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 175,
+      "label": "msg_f5d3b3193c749200bf8cfe7498a21654",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 176,
+      "label": "msg_a18a1386e582d0af4067cd78004a9042",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 177,
+      "label": "msg_f8571eb194083f656a98bbd800747159",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 178,
+      "label": "msg_732f25ef06f220bf74b6d021f6519924",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 179,
+      "label": "msg_4086084e0e1c993dbe8887096f062372",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 180,
+      "label": "msg_daac937c56c1dcd1f907e6a2c69fb75b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 181,
+      "label": "msg_247e07b492e22c77bd012792b2b75de9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 182,
+      "label": "msg_767992f6b180fe11146ed048688575d4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 183,
+      "label": "msg_991b2f67192e26fa633522548e3b9df0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 184,
+      "label": "msg_017e3628bb680950c78a628f36516f3a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 185,
+      "label": "msg_94f70d90dd4b1726520ac6279a4bc3e9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 186,
+      "label": "msg_4945309eefa05a8ee7e05b96a2bb8527",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 187,
+      "label": "msg_039c87cd49bd67b3109e5edd8626f284",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 188,
+      "label": "msg_960467216b670eaa53f9d796dabcb52b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 189,
+      "label": "msg_b28adc9b67b69b944af306e69bc2009d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 190,
+      "label": "msg_31cc8a7152f65e037da37988490f8945",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 191,
+      "label": "msg_8812d783962cb5b230eb2452087c27ac",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 192,
+      "label": "msg_970c33a7d5ff4c9e50a8df634a59a4d0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 193,
+      "label": "msg_406f74c89e8d8fe6920c241eb84fa921",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 194,
+      "label": "msg_b119cb69bb6d4c298b3406249d6fd2a8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 195,
+      "label": "msg_6c694ec2279583df5628c9118c441ca5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 196,
+      "label": "msg_45558967e005751c232c9601f2c34c33",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 197,
+      "label": "msg_4e2771f70c382c7a4abccd3b655870b2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 198,
+      "label": "msg_5428158fa60fdbe277289240ce8e1df9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 199,
+      "label": "msg_16a36704c4405982d433f9dd6a1d18bd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 200,
+      "label": "msg_e7404f602b3d42ec10b8abc8e470bab9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 201,
+      "label": "msg_752a46934fea479b02f2baa5898316fd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 202,
+      "label": "msg_15441ff7a960a5013451d99c4269a806",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 203,
+      "label": "msg_92c9230369cefc102874abbb43ad1f8e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 204,
+      "label": "msg_16e7f4476dd39cd3d1aefe2f8b0d9f8d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 205,
+      "label": "msg_63e01702a00f1cfa0c346e6bbd8a38fe",
+      "flags": 0,
+      "text": "{VAR:BDFF:00CD}"
+    },
+    {
+      "index": 206,
+      "label": "msg_subquest_outline_test",
+      "flags": 0,
+      "text": "Teks Sementara: Gambaran Kasar"
+    },
+    {
+      "index": 207,
+      "label": "msg_subquest_outline_001",
+      "flags": 4,
+      "text": "Seorang Trainer ingin Pikachu untuk diberi\nThunder Stone. Dia menawarimu untuk\nmenukarnya dengan Heracross miliknya."
+    },
+    {
+      "index": 208,
+      "label": "msg_subquest_outline_002",
+      "flags": 0,
+      "text": "Pemohon bilang dia melihat Bunnelby raksasa\ndi gang di luar Wild Zone. Temui pemohon\ndi lokasi tersebut."
+    },
+    {
+      "index": 209,
+      "label": "msg_subquest_outline_003",
+      "flags": 0,
+      "text": "Pemohon menjatuhkan benda berharga di\npemakaman, yang kini berubah menjadi\nWild Zone. Tugasmu adalah mengambilnya."
+    },
+    {
+      "index": 210,
+      "label": "msg_subquest_outline_004",
+      "flags": 0,
+      "text": "Distan menganggap menyerang dari kejauhan\ndengan jurus jarak jauh adalah strategi\npaling keren. Hadapi dia dalam pertarungan\nPokémon untuk melihat apakah dia benar."
+    },
+    {
+      "index": 211,
+      "label": "msg_subquest_outline_005",
+      "flags": 0,
+      "text": "Pemohon bilang Pokémon tipe Fairy adalah\nfavoritnya. Hadapi dia dalam pertarungan\nmenggunakan Pokémon favoritmu sendiri."
+    },
+    {
+      "index": 212,
+      "label": "msg_subquest_outline_006",
+      "flags": 4,
+      "text": "Seorang gadis kecil ingin melihat Pokémon\nular, Ekans, dari dekat. Tangkap satu Ekans\ndan tunjukkan padanya."
+    },
+    {
+      "index": 213,
+      "label": "msg_subquest_outline_007",
+      "flags": 4,
+      "text": "Seorang gadis kecil berlatih keras untuk\njadi pengguna Kakuna terkuat. Biarkan dia\nmemamerkan Kakuna miliknya dalam pertarungan."
+    },
+    {
+      "index": 214,
+      "label": "msg_subquest_outline_008",
+      "flags": 0,
+      "text": "Kamu terjebak harus menemani Slurpuff yang\nrewel. Bawa dia ke Café Soleil dan bersantai\ndi sana sampai Slurpuff merasa puas."
+    },
+    {
+      "index": 215,
+      "label": "msg_subquest_outline_009",
+      "flags": 0,
+      "text": "Pemohon bilang dia khawatir dengan Audino\nmiliknya yang bertingkah aneh. Mungkin\npertarungan Pokémon bisa menenangkannya..."
+    },
+    {
+      "index": 216,
+      "label": "msg_subquest_outline_010",
+      "flags": 0,
+      "text": "Lumpuh akan memperlambat Pokémon-mu,\nsedangkan racun perlahan menguras HP-nya.\nMana yang lebih kuat? Buktikan sendiri!"
+    },
+    {
+      "index": 217,
+      "label": "msg_subquest_outline_011",
+      "flags": 4,
+      "text": "Seorang kakek mengundangmu untuk ikut\nacara yang sepertinya memamerkan Budew.\nBawalah Budew bersamamu untuk\nberpartisipasi."
+    },
+    {
+      "index": 218,
+      "label": "msg_subquest_outline_012",
+      "flags": 0,
+      "text": "Pemohon bilang dia ingin membuat parfum\ndari daun Skiddo. Seperti apa ya aroma\nparfum yang satu ini?"
+    },
+    {
+      "index": 219,
+      "label": "msg_subquest_outline_013",
+      "flags": 0,
+      "text": "Pemohon bilang kali ini dia ingin membuat\nparfum dari salju Vanillite. Seperti apa\nya aroma parfumnya kali ini?"
+    },
+    {
+      "index": 220,
+      "label": "msg_subquest_outline_014",
+      "flags": 0,
+      "text": "Pemohon minta dicarikan Abra untuk diajak\nmain kejar-kejaran. Sebagai gantinya, dia\nmenawarkan Riolu miliknya untuk ditukar."
+    },
+    {
+      "index": 221,
+      "label": "msg_subquest_outline_015",
+      "flags": 0,
+      "text": "Pemohon baru saja memulai bisnis kurir.\nKatanya, dia butuh Gogoat berukuran ekstra\nbesar supaya bisa angkut muatan lebih\nbanyak. Coba cari satu untuknya."
+    },
+    {
+      "index": 222,
+      "label": "msg_subquest_outline_016",
+      "flags": 0,
+      "text": "Pemohon bilang dia butuh Pansage, Pansear,\ndan Panpour untuk meracik teh yang\nsempurna. Temukan ketiga Pokémon itu dan\nbawa ke pemohon."
+    },
+    {
+      "index": 223,
+      "label": "msg_subquest_outline_017",
+      "flags": 0,
+      "text": "Kamu berpapasan dengan Goomy di malam hari.\nTak lama, ada yang memanggilmu—seorang\npolisi wanita. Sepertinya dia punya\nbeberapa pertanyaan untukmu..."
+    },
+    {
+      "index": 224,
+      "label": "msg_subquest_outline_018",
+      "flags": 0,
+      "text": "Katanya, penampilan Galarian Slowpoke beda\ndari Slowpoke di wilayah lain. Tukarkan\nSlowpoke milikmu dengan Galarian Slowpoke\nmilik pemohon."
+    },
+    {
+      "index": 225,
+      "label": "msg_subquest_outline_019",
+      "flags": 0,
+      "text": "Move status bisa memperkuat Pokémon-mu atau\nmenghambat lawan. Dua Trainer yang ahli\nmenggunakan kedua jenis move status itu\nmenantangmu bertarung."
+    },
+    {
+      "index": 226,
+      "label": "msg_subquest_outline_020",
+      "flags": 0,
+      "text": "Ada Pokémon yang baru berevolusi kalau\nsudah sangat akrab denganmu. Lawan Pokémon\nyang dibesarkan pemohon dengan penuh\nkasih sayang!"
+    },
+    {
+      "index": 227,
+      "label": "msg_subquest_outline_021",
+      "flags": 0,
+      "text": "Ada move yang mengurangi damage ke Pokémon\ndengan membuat pelindung di sekitarnya.\nPemohon ingin bertarung untuk pamer\nstrategi yang berpusat pada move ini."
+    },
+    {
+      "index": 228,
+      "label": "msg_subquest_outline_022",
+      "flags": 0,
+      "text": "Api Litleo sangat penting untuk kelezatan\nmasakan restoran ini. Bantu Litleo\nbersemangat memasak lewat pertarungan."
+    },
+    {
+      "index": 229,
+      "label": "msg_subquest_outline_023",
+      "flags": 4,
+      "text": "Seekor Alpha Weedle merusak taman pemohon\ndengan menggigiti semua tanamannya. Dia\nselalu kembali meski diusir, jadi coba\ntangkap saja pakai Poké Ball."
+    },
+    {
+      "index": 230,
+      "label": "msg_subquest_outline_024",
+      "flags": 0,
+      "text": "Pemohon bangga sekali dengan Magikarp\nraksasa tangkapannya. Cari Magikarp yang\nlebih besar dari ukuran XL untuk\nmenunjukkan masih ada yang lebih besar!"
+    },
+    {
+      "index": 231,
+      "label": "msg_subquest_outline_025",
+      "flags": 0,
+      "text": "Beberapa anggota Rust Syndicate sedang\nberdebat soal Pokémon siapa yang paling\nkuat. Bantu mereka cari tahu jawabannya."
+    },
+    {
+      "index": 232,
+      "label": "msg_subquest_outline_026",
+      "flags": 0,
+      "text": "Trubbish liar berkumpul di Café\nPokémon-Amie hingga kafe jadi sepi\npelanggan! Selamatkan kafe dengan\nmemindahkan Trubbish ke tempat lain."
+    },
+    {
+      "index": 233,
+      "label": "msg_subquest_outline_027",
+      "flags": 4,
+      "text": "Seekor Delibird berlarian dengan panik.\nTernyata, ada Garbodor liar yang sedang\nmengancamnya..."
+    },
+    {
+      "index": 234,
+      "label": "msg_subquest_outline_028",
+      "flags": 4,
+      "text": "Sepertinya ada gedung apartemen yang jadi\nberhantu. Pemohon mendengar suara aneh\ndari atap dan memintamu pergi\nmengeceknya."
+    },
+    {
+      "index": 235,
+      "label": "msg_subquest_outline_029",
+      "flags": 0,
+      "text": "Kekuatan menenangkan Sylveon pasti bisa\nmenghentikan pertikaian! Setidaknya itu\nmenurut pemohon. Bantu dia mendamaikan\nkeributan di sekitar sini."
+    },
+    {
+      "index": 236,
+      "label": "msg_subquest_outline_030",
+      "flags": 4,
+      "text": "Peneliti pemilik mesin pemulih fosil\nmemberimu uang untuk membeli fosil. Beli\nJaw Fossil atau Sail Fossil di\nStone Emporium."
+    },
+    {
+      "index": 237,
+      "label": "msg_subquest_outline_031",
+      "flags": 0,
+      "text": "Pemohon ingin membuka salon Pokémon khusus\nmerapikan bulu Furfrou. Bantu dia mengasah\nkeahlian dengan menunjukkan sebuah move ke\nScyther miliknya!"
+    },
+    {
+      "index": 238,
+      "label": "msg_subquest_outline_032",
+      "flags": 0,
+      "text": "Pemohon ingin menambah variasi gaya\npotongan Furfrou. Bantu dia dengan\nmenunjukkan move lain ke Scyther miliknya!"
+    },
+    {
+      "index": 239,
+      "label": "msg_subquest_outline_033",
+      "flags": 0,
+      "text": "Pemohon ingin menambah lebih banyak lagi\ngaya potongan Furfrou. Bantu dia dengan\nmenunjukkan move baru ke Scyther miliknya!"
+    },
+    {
+      "index": 240,
+      "label": "msg_subquest_outline_034",
+      "flags": 0,
+      "text": "Move yang meninggalkan efek di arena\ndisebut jebakan. Rasakan sendiri efek\nmenyebalkannya dalam pertarungan Pokémon."
+    },
+    {
+      "index": 241,
+      "label": "msg_subquest_outline_035",
+      "flags": 0,
+      "text": "Kurir Colis adalah penggemar berat Pokémon\nBurung, Pidgeot. Dia paling suka move Fly\ndan ingin berbagi semangatnya denganmu."
+    },
+    {
+      "index": 242,
+      "label": "msg_subquest_outline_036",
+      "flags": 4,
+      "text": "Terinspirasi Canari, pemohon merawat banyak\nEelektrik. Katanya, yang terkuat bakal\ndievolusikan menjadi Eelektross, tapi\napakah rencananya akan berhasil?"
+    },
+    {
+      "index": 243,
+      "label": "msg_subquest_outline_037",
+      "flags": 0,
+      "text": "Move Focus Energy membuat serangan Pokémon\nlebih mudah jadi serangan kritis. Hadapi\npemohon yang tak ragu memakai move\nmenyeramkan ini!"
+    },
+    {
+      "index": 244,
+      "label": "msg_subquest_outline_038",
+      "flags": 0,
+      "text": "Protect dan Detect sama-sama melindungi\npenggunanya dari damage, tapi ternyata\nada sedikit perbedaan di antara keduanya."
+    },
+    {
+      "index": 245,
+      "label": "msg_subquest_outline_039",
+      "flags": 4,
+      "text": "Katanya, Sky Battle sempat jadi tren di\nKalos beberapa tahun lalu. Coba bertarung\nhanya memakai Pokémon tipe Flying."
+    },
+    {
+      "index": 246,
+      "label": "msg_subquest_outline_040",
+      "flags": 0,
+      "text": "Pemohon mengklaim Pokémon-nya lebih kuat\nsaat hujan. Bertarunglah di tengah hujan\nagar kamu bisa melihat kehebatannya."
+    },
+    {
+      "index": 247,
+      "label": "msg_subquest_outline_041",
+      "flags": 0,
+      "text": "Pemohon bilang dia ingin bertarung secara\n“artistik”. Memangnya bisa ya? Hadapi dia,\nsiapa tahu kamu jadi mengerti..."
+    },
+    {
+      "index": 248,
+      "label": "msg_subquest_outline_042",
+      "flags": 0,
+      "text": "Apa jadinya kalau Pokémon memegang\nLeftovers? Bertarunglah melawan pelayan\nyang pekerja keras ini dan lihat sendiri."
+    },
+    {
+      "index": 249,
+      "label": "msg_subquest_outline_043",
+      "flags": 0,
+      "text": "Galarian Stunfisk milik pemohon hilang.\nPergi ke Wild Zone 11 dan cari Stunfisk\nyang menyamar sebagai Poké Ball."
+    },
+    {
+      "index": 250,
+      "label": "msg_subquest_outline_044",
+      "flags": 0,
+      "text": "Pemohon ingin membuat parfum dari tinta\nInkay. Kira-kira seperti apa aroma parfum\nyang terbuat dari tinta?"
+    },
+    {
+      "index": 251,
+      "label": "msg_subquest_outline_045",
+      "flags": 0,
+      "text": "Beberapa Aron liar bosan makan besi tua\nyang itu-itu saja tiap hari. Mungkin kamu\nbisa cari bumbu agar makanan mereka lebih\nmenggugah selera?"
+    },
+    {
+      "index": 252,
+      "label": "msg_subquest_outline_046",
+      "flags": 0,
+      "text": "Pemohon adalah sopir taksi pemula. Dia\nminta tolong agar kamu jadi penumpang\npertamanya supaya dia terbiasa."
+    },
+    {
+      "index": 253,
+      "label": "msg_subquest_outline_047",
+      "flags": 4,
+      "text": "Jika Pokémon gentar, dia tak akan bisa\nmengeluarkan move-nya. Flynn suka memakai\nmove yang memicu gentar, dan dia ingin\nmelawanmu bertarung."
+    },
+    {
+      "index": 254,
+      "label": "msg_subquest_outline_048",
+      "flags": 0,
+      "text": "Move Metronome membuat Pokémon memakai\nmove lain secara acak. Bisa membalikkan\nkeadaan... atau malah cuma keluar Splash.\nAyo uji keberuntunganmu!"
+    },
+    {
+      "index": 255,
+      "label": "msg_subquest_outline_049",
+      "flags": 4,
+      "text": "Seorang gadis mengaku punya Pokémon unik\ndi timnya yang tak dimiliki orang lain,\ndan ingin memamerkannya lewat pertarungan.\nPokémon seperti apa yang dia punya?"
+    },
+    {
+      "index": 256,
+      "label": "msg_subquest_outline_050",
+      "flags": 0,
+      "text": "Ada move yang melukai lawan sekaligus\nmemulihkan HP penggunanya. Lawan pemohon\nuntuk melihat langsung aksi move tersebut."
+    },
+    {
+      "index": 257,
+      "label": "msg_subquest_outline_051",
+      "flags": 0,
+      "text": "Durstin adalah petugas perawatan yang\nserius bekerja, tapi sekarang dia haus\nsekali sampai tak bisa fokus. Mungkin\nminuman bisa mengembalikan semangatnya?"
+    },
+    {
+      "index": 258,
+      "label": "msg_subquest_outline_052",
+      "flags": 0,
+      "text": "Pemohon kesulitan menyalakan Holovator\nkarena daya listriknya kurang. Mungkin\nkamu bisa memberinya sedikit setruman?"
+    },
+    {
+      "index": 259,
+      "label": "msg_subquest_outline_053",
+      "flags": 0,
+      "text": "Pekerja ini sedang istirahat, tapi katanya\ndia siap langsung kembali bekerja dan\nmenyalakan Holovator asalkan kamu mau\nbertarung Pokémon melawannya."
+    },
+    {
+      "index": 260,
+      "label": "msg_subquest_outline_054",
+      "flags": 4,
+      "text": "Entah kenapa, seorang anggota Rust\nSyndicate menjadikan satu Holovator ini\nfavoritnya. Kalahkan dia dalam pertarungan\nagar dia minggir."
+    },
+    {
+      "index": 261,
+      "label": "msg_subquest_outline_055",
+      "flags": 4,
+      "text": "Ada Pokémon bersarang di tanah bawah\nHolovator sehingga mesinnya rusak. Maaf\nsaja buat Pokémon itu, kamu harus\nmembuatnya pindah..."
+    },
+    {
+      "index": 262,
+      "label": "msg_subquest_outline_056",
+      "flags": 0,
+      "text": "Alpha Watchog ini meresahkan, menatap\nsiapa pun yang mendekat dengan mata merah\nmenyala. Kalahkan dia agar Holovator aman\nuntuk didekati."
+    },
+    {
+      "index": 263,
+      "label": "msg_subquest_outline_057",
+      "flags": 4,
+      "text": "Pokémon tipe Electric sedang bersitegang\ntepat di depan Holovator. Bagusnya sih\nmereka bertengkar di tempat lain saja."
+    },
+    {
+      "index": 264,
+      "label": "msg_subquest_outline_058",
+      "flags": 0,
+      "text": "Entah kenapa Beldum liar berkumpul di\nHolovator, membuat tak ada yang bisa\nmemakainya padahal baru saja diperbaiki..."
+    },
+    {
+      "index": 265,
+      "label": "msg_subquest_outline_059",
+      "flags": 4,
+      "text": "Sepertinya sambungan listrik Holovator\nini kurang beres. Kata pemohon, memukulnya\nkeras-keras bakal membuatnya jalan. Hantam\ndengan move fisik tipe Fighting."
+    },
+    {
+      "index": 266,
+      "label": "msg_subquest_outline_060",
+      "flags": 0,
+      "text": "Pemohon bilang dia akan memulai bisnis\nbaru dengan bantuan Camerupt miliknya.\nApa sih yang dia rencanakan?"
+    },
+    {
+      "index": 267,
+      "label": "msg_subquest_outline_061",
+      "flags": 4,
+      "text": "Ternyata ada Furfrou League di Lumiose,\nlengkap dengan para anggota Elite Four\nyang menanti penantang. Kalahkan mereka\nuntuk jadi Trainer Furfrou terkuat!"
+    },
+    {
+      "index": 268,
+      "label": "msg_subquest_outline_062",
+      "flags": 0,
+      "text": "Pemohon, seorang anggota SBC yang sangat\nmenyukai tipe Dragon, ingin bertarung\ndenganmu. Manfaatkan keunggulan tipe."
+    },
+    {
+      "index": 269,
+      "label": "msg_subquest_outline_063",
+      "flags": 4,
+      "text": "Move tipe Ice berpeluang membekukan lawan.\nWaspadai Pokémon tipe Ice milik Glace saat\nbertarung melawannya."
+    },
+    {
+      "index": 270,
+      "label": "msg_subquest_outline_064",
+      "flags": 0,
+      "text": "Constance bertarung hanya memakai tipe\nfavoritnya: tipe Bug. Kita tampil maksimal\nsaat memakai yang kita sukai, jadi hadapi\ndia dengan Pokémon favoritmu juga!"
+    },
+    {
+      "index": 271,
+      "label": "msg_subquest_outline_065",
+      "flags": 4,
+      "text": "Biasa saja, standar—itulah ciri khas tipe\nNormal. Tapi biasa bukan berarti lemah!\nLihat sendiri apa yang bisa dilakukan\nPokémon tipe Normal."
+    },
+    {
+      "index": 272,
+      "label": "msg_subquest_outline_066",
+      "flags": 0,
+      "text": "Pokémon tipe Ghost lemah terhadap move\ntipe Ghost. Pemohon ingin bertarung hanya\nmemakai tipe Ghost untuk menentukan siapa\nyang lebih jago."
+    },
+    {
+      "index": 273,
+      "label": "msg_subquest_outline_067",
+      "flags": 4,
+      "text": "Seorang anggota Rust Syndicate\nmenantangmu bertarung. Sepertinya dia\nsangat menyukai Pokémon tipe Steel."
+    },
+    {
+      "index": 274,
+      "label": "msg_subquest_outline_068",
+      "flags": 0,
+      "text": "Rahasia membuat Honedge merasa lebih baik\nadalah melawankan dia dengan Pupitar...?\nBagaimana cara kerjanya, ya?"
+    },
+    {
+      "index": 275,
+      "label": "msg_subquest_outline_069",
+      "flags": 0,
+      "text": "Staf Pokémon Center adalah ahli pemulihan\nPokémon. Bagi pemohon ini, keahlian itu\nterbawa sampai menyuruh Pokémon-nya pakai\nmove pemulih dalam pertarungan."
+    },
+    {
+      "index": 276,
+      "label": "msg_subquest_outline_070",
+      "flags": 0,
+      "text": "Apa maksud wanita itu saat menggumam\n“dalam 30 detik”? Kalau mau tahu, kamu\nharus menghadapinya dalam pertarungan."
+    },
+    {
+      "index": 277,
+      "label": "msg_subquest_outline_071",
+      "flags": 4,
+      "text": "Seorang Trainer mengaku punya Pikachu\nterkuat—dan dia ingin membuktikannya.\nLawan dia hanya dengan satu Pikachu,\ndan lihat milik siapa yang lebih hebat!"
+    },
+    {
+      "index": 278,
+      "label": "msg_subquest_outline_072",
+      "flags": 4,
+      "text": "Katanya, Alolan Raichu terlihat beda dari\nRaichu region lain. Tukarkan Raichu milikmu\ndengan Alolan Raichu milik si pemohon."
+    },
+    {
+      "index": 279,
+      "label": "msg_subquest_outline_073",
+      "flags": 4,
+      "text": "Dalam pertarungan, penampilan bisa menipu.\nLawan si pemohon dan Pokémon tangguhnya."
+    },
+    {
+      "index": 280,
+      "label": "msg_subquest_outline_074",
+      "flags": 0,
+      "text": "Si pemohon bilang dia melihat Shiny Mareep\ndi Wild Zone 1! Atau sepertinya begitu,\ntapi dia tidak yakin. Bantu dia cari tahu\nkebenarannya."
+    },
+    {
+      "index": 281,
+      "label": "msg_subquest_outline_075",
+      "flags": 4,
+      "text": "Seorang pria terjerat jaring Pokémon dan\nbergelantungan di pohon. Kok bisa begitu,\nya? Suruh Pokémon-mu memakai jurus untuk\nmenurunkannya."
+    },
+    {
+      "index": 282,
+      "label": "msg_subquest_outline_076",
+      "flags": 4,
+      "text": "Seorang polisi butuh Shuppet untuk\nmembantu penyelidikannya. Jaga kedamaian\nLumiose dengan membawakannya seekor\nShuppet."
+    },
+    {
+      "index": 283,
+      "label": "msg_subquest_outline_077",
+      "flags": 0,
+      "text": "Anak-anak di halaman sekolah ingin kamu\nmengajari mereka tentang Mega Evolution.\nKelas pun dimulai!"
+    },
+    {
+      "index": 284,
+      "label": "msg_subquest_outline_078",
+      "flags": 4,
+      "text": "Seorang sutradara sedang membuat film\nthriller. Dia butuh Carvanha untuk adegan\npenting—pinjami dia satu agar karyanya\nbisa rampung."
+    },
+    {
+      "index": 285,
+      "label": "msg_subquest_outline_079",
+      "flags": 4,
+      "text": "Seorang sutradara sedang membuat film\nhoror. Dia butuh Trevenant untuk adegan\npenting—pinjami dia satu agar karyanya\nbisa rampung."
+    },
+    {
+      "index": 286,
+      "label": "msg_subquest_outline_080",
+      "flags": 4,
+      "text": "Seorang sutradara sedang membuat film\nkaiju. Dia butuh Tyrantrum untuk adegan\npenting—pinjami dia satu agar karyanya\nbisa rampung."
+    },
+    {
+      "index": 287,
+      "label": "msg_subquest_outline_081",
+      "flags": 4,
+      "text": "Nikmati sajian lengkap pertarungan santai\ndi Restaurant Le Nah. Ingat, menyembuhkan\nPokémon saat hidangan masih disajikan\ndianggap tidak sopan."
+    },
+    {
+      "index": 288,
+      "label": "msg_subquest_outline_082",
+      "flags": 4,
+      "text": "Nikmati sajian lengkap pertarungan mantap\ndi Restaurant Le Yeah. Ingat, menyembuhkan\nPokémon saat hidangan masih disajikan\ndianggap tidak sopan."
+    },
+    {
+      "index": 289,
+      "label": "msg_subquest_outline_083",
+      "flags": 4,
+      "text": "Nikmati sajian lengkap pertarungan istimewa\ndi Restaurant Le Wow. Ingat, menyembuhkan\nPokémon saat hidangan masih disajikan\ndianggap tidak sopan."
+    },
+    {
+      "index": 290,
+      "label": "msg_subquest_outline_084",
+      "flags": 0,
+      "text": "Rasakan serunya pertarungan Pokémon\nspektakuler yang cuma ada di Sushi High\nRoller! Tapi ingat, jangan sembuhkan\nPokémon-mu di tengah pertarungan!"
+    },
+    {
+      "index": 291,
+      "label": "msg_subquest_outline_085",
+      "flags": 4,
+      "text": "Seorang desainer lensa kontak warna ingin\nmelihat Mega Camerupt untuk mencari\ninspirasi. Mega Evolve-kan Camerupt saat\nbertarung melawannya."
+    },
+    {
+      "index": 292,
+      "label": "msg_subquest_outline_086",
+      "flags": 4,
+      "text": "Seorang desainer lensa kontak warna ingin\nmelihat Mega Sableye untuk mencari\ninspirasi. Mega Evolve-kan Sableye saat\nbertarung melawannya."
+    },
+    {
+      "index": 293,
+      "label": "msg_subquest_outline_087",
+      "flags": 4,
+      "text": "Seorang desainer lensa kontak warna ingin\nmelihat Mega Medicham untuk mencari\ninspirasi. Mega Evolve-kan Medicham saat\nbertarung melawannya."
+    },
+    {
+      "index": 294,
+      "label": "msg_subquest_outline_088",
+      "flags": 0,
+      "text": "Le Super-Tournoi de Jacinthe kembali dan\nlebih meriah dari sebelumnya! Kali ini kamu\nakan melawan Jacinthe—CUMA Jacinthe!"
+    },
+    {
+      "index": 295,
+      "label": "msg_subquest_outline_089",
+      "flags": 4,
+      "text": "Seorang penata rambut ingin menambah\npalet warna rambutnya dengan melihat semua\nwarna bunga yang bisa dibawa Flabébé."
+    },
+    {
+      "index": 296,
+      "label": "msg_subquest_outline_090",
+      "flags": 4,
+      "text": "Seorang penata rambut ingin kamu melawan\nkelima Floette miliknya sekaligus agar dia\ndapat ide baru untuk warna rambut."
+    },
+    {
+      "index": 297,
+      "label": "msg_subquest_outline_091",
+      "flags": 0,
+      "text": "Kamu menemukan lubang besar di taman kantor\nRust Syndicate. Temukan pelaku sebenarnya\nkalau kamu tidak mau jadi kambing hitam."
+    },
+    {
+      "index": 298,
+      "label": "msg_subquest_outline_092",
+      "flags": 4,
+      "text": "Ternyata Pumpkaboo punya beragam jenis\nyang menentukan ukurannya. Si pemohon\nmenginginkan Pumpkaboo Jumbo Variety."
+    },
+    {
+      "index": 299,
+      "label": "msg_subquest_outline_093",
+      "flags": 0,
+      "text": "Hawlucha menatap kota, mendambakan\npertarungan sengit. Penuhi keinginannya\ndengan melawannya sekali lagi."
+    },
+    {
+      "index": 300,
+      "label": "msg_subquest_outline_094",
+      "flags": 0,
+      "text": "Klefki milik si pemohon menghilangkan kunci.\nSi pemohon sudah memberitahu ke mana saja\nmereka pergi hari itu, jadi coba lacak\nkuncinya berbekal info tersebut."
+    },
+    {
+      "index": 301,
+      "label": "msg_subquest_outline_095",
+      "flags": 0,
+      "text": "Perahu kesayangan si pemohon dikerumuni\nBinacle sampai tak bisa dipakai berlayar.\nUsir Binacle itu untuknya."
+    },
+    {
+      "index": 302,
+      "label": "msg_subquest_outline_096",
+      "flags": 0,
+      "text": "Meditite milik si pemohon katanya susah\nfokus. Temui sang master yoga legendaris\nuntuk melihat apakah dia bisa membantu."
+    },
+    {
+      "index": 303,
+      "label": "msg_subquest_outline_097",
+      "flags": 0,
+      "text": "Si pemohon memintamu menghentikan\nWhirlipede-nya yang kabur. Kejar dan lawan\nWhirlipede itu agar mau berhenti."
+    },
+    {
+      "index": 304,
+      "label": "msg_subquest_outline_098",
+      "flags": 0,
+      "text": "Si pemohon adalah pelukis yang menyiapkan\nkarya untuk lomba. Sayangnya, saat dia\nmembuat sketsa, semak berduri muncul dan\nmerusak pemandangannya."
+    },
+    {
+      "index": 305,
+      "label": "msg_subquest_outline_099",
+      "flags": 4,
+      "text": "Seekor Froslass muncul dan menatapmu lekat,\nseolah memintamu untuk mengikutinya."
+    },
+    {
+      "index": 306,
+      "label": "msg_subquest_outline_100",
+      "flags": 0,
+      "text": "Kamu diundang ke perkumpulan orang-orang\nyang mengirim pesan ke luar angkasa lewat\nStarmie. Tak enak kalau menolak, jadi\nikutlah dengan membawa Starmie-mu sendiri."
+    },
+    {
+      "index": 307,
+      "label": "msg_subquest_outline_101",
+      "flags": 0,
+      "text": "Si pemohon butuh bulu Skarmory untuk\nmembuat pisau koki. Kamu seharusnya bisa\nmenemukan bulu Skarmory di Wild Zone 17."
+    },
+    {
+      "index": 308,
+      "label": "msg_subquest_outline_102",
+      "flags": 0,
+      "text": "Aroma Spritzee berubah sesuai makanan yang\ndisantapnya. Si pemohon butuh banyak Berry\nuntuk mencari aroma baru."
+    },
+    {
+      "index": 309,
+      "label": "msg_subquest_outline_103",
+      "flags": 4,
+      "text": "Seorang Trainer yang familier bersama\npartner Pancham-nya tampak kerepotan\nmenghadapi pelanggan. Coba bantu mereka."
+    },
+    {
+      "index": 310,
+      "label": "msg_subquest_outline_104",
+      "flags": 0,
+      "text": "Temukan semua Spewpa yang bersembunyi di\nseluruh museum. Katanya ada 12 ekor."
+    },
+    {
+      "index": 311,
+      "label": "msg_subquest_outline_105",
+      "flags": 0,
+      "text": "Si pemohon memintamu menolong Numel-nya\nyang membeku keras. Serang dengan jurus\ntipe Fire yang kuat untuk mencairkannya!"
+    },
+    {
+      "index": 312,
+      "label": "msg_subquest_outline_106",
+      "flags": 0,
+      "text": "Dua anak berdebat soal fosil yang mau\ndibeli pakai uang saku. Anak perempuan\ningin Sail Fossil, tapi saudara laki-lakinya\nngotot mau membeli Jaw Fossil."
+    },
+    {
+      "index": 313,
+      "label": "msg_subquest_outline_107",
+      "flags": 4,
+      "text": "Konon ada Mawile yang tak bisa ditangkap,\ntak peduli jenis Poké Ball apa yang dipakai\natau sebanyak apa pun kamu melemparnya."
+    },
+    {
+      "index": 314,
+      "label": "msg_subquest_outline_108",
+      "flags": 0,
+      "text": "Si pemohon mencari tempat yang cocok untuk\ndia dan Heliolisk-nya. Bantu dia mencari\nlokasi ideal sesuai syarat ketatnya."
+    },
+    {
+      "index": 315,
+      "label": "msg_subquest_outline_109",
+      "flags": 0,
+      "text": "Si pemohon bilang adiknya hilang setelah\nmengikuti Litwick liar. Baru saja kamu mau\nmendengar ceritanya, ada Litwick yang\nterlihat menatapmu..."
+    },
+    {
+      "index": 316,
+      "label": "msg_subquest_outline_110",
+      "flags": 0,
+      "text": "Si pemohon ingin berbisnis membersihkan\nlumpur di sekitar Lumiose memakai Water Gun\nClauncher. Tapi Clauncher tampak tak niat."
+    },
+    {
+      "index": 317,
+      "label": "msg_subquest_outline_111",
+      "flags": 4,
+      "text": "Chespin liar mendadak mencari gara-gara\ndengan taksi. Sopirnya tak bisa jalan\nkarena Chespin menghalangi—coba bantu dia."
+    },
+    {
+      "index": 318,
+      "label": "msg_subquest_outline_112",
+      "flags": 0,
+      "text": "Kamu bertemu Fennekin liar yang tampak\nlemas dan lesu. Katanya dia tidak mau makan,\nbahkan dibawa ke Pokémon Center pun percuma.\nApa lagi yang bisa kamu lakukan?"
+    },
+    {
+      "index": 319,
+      "label": "msg_subquest_outline_113",
+      "flags": 4,
+      "text": "Seekor Froakie saat ini memegang rekor\ntercepat di lintasan perancah. Kalahkan\nwaktunya untuk membuktikan kecepatan manusia."
+    },
+    {
+      "index": 320,
+      "label": "msg_subquest_outline_114",
+      "flags": 0,
+      "text": "Josée dari Fist of Justice menantangmu\nbertarung. Sepertinya ada yang membebani\npikirannya—pertarungan habis-habisan mungkin\nbisa menjernihkan pikirannya."
+    },
+    {
+      "index": 321,
+      "label": "msg_subquest_outline_115",
+      "flags": 4,
+      "text": "Seekor Emolga liar katanya sering berulah\nmencuri barang orang. Kejar dia dengan\nRoto-Glide dan ambil kembali Berry milik\nsi pemohon."
+    },
+    {
+      "index": 322,
+      "label": "msg_subquest_outline_116",
+      "flags": 0,
+      "text": "Si pemohon ingin menaruh empat Bergmite di\npunggung Avalugg raksasa untuk berfoto. Kamu\nbutuh Avalugg berukuran ekstra besar."
+    },
+    {
+      "index": 323,
+      "label": "msg_subquest_outline_117",
+      "flags": 0,
+      "text": "Si pemohon memintamu mencari Gengar yang\nhilang. Mungkin Gwynn bisa membantumu, karena\ndia sangat paham soal Pokémon tipe Ghost."
+    },
+    {
+      "index": 324,
+      "label": "msg_subquest_outline_118",
+      "flags": 0,
+      "text": "Mable menelepon dan memintamu datang ke\nPokémon Research Lab. Ada rencana apa lagi\ndia kali ini?"
+    },
+    {
+      "index": 325,
+      "label": "msg_subquest_outline_119",
+      "flags": 4,
+      "text": "Setelah merasakan semacam energi psikis\ndari salah satu Mega Stone milikmu, Mimi\nlangsung pergi keluar. Ke mana perginya?"
+    },
+    {
+      "index": 326,
+      "label": "msg_subquest_outline_120",
+      "flags": 0,
+      "text": "Sistem di bekas Lysandre Labs aktif lagi,\nmelepaskan Pokémon berbahaya yang dulu jadi\nsubjek penelitian. Ini darurat—tangkap\nMewtwo!"
+    },
+    {
+      "index": 327,
+      "label": "msg_subquest_outline_121",
+      "flags": 0,
+      "text": "Si pemohon punya strategi bertarung dengan\nmemberi Pokémon-nya Berry untuk dipegang.\nDia tampak sangat percaya diri, tapi apakah\nkemampuannya sepadan?"
+    },
+    {
+      "index": 328,
+      "label": "msg_194d1a7ee156543eb121afadb08b4cac",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 329,
+      "label": "msg_47ac2159d05cf0c3d4fd9661ee357269",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 330,
+      "label": "msg_c710dcd10f38f3a25c07afd55d044227",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 331,
+      "label": "msg_92e77c837828b6f7698574c384ac2a79",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 332,
+      "label": "msg_e8a483f5f15161bc3bf21dd2ea1cf103",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 333,
+      "label": "msg_2ce3f951888e9eb07b1130af7a35035f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 334,
+      "label": "msg_092d4d8a69204e55c73e6499cd343f78",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 335,
+      "label": "msg_2bef979b82a6bb986e15dc0c03d49c2a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 336,
+      "label": "msg_d13141e98534d93420f0b1436d20cc17",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 337,
+      "label": "msg_4d2916137714d1815c3cff112950c6bc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 338,
+      "label": "msg_c293008b03d74466d7ba26d9e0e30c00",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 339,
+      "label": "msg_0daad70ab8100de95f9075c19b99bda1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 340,
+      "label": "msg_6c0f7247a2509da55edf696ec756e478",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 341,
+      "label": "msg_d36fae5fc2de1bd20189969355a7bed8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 342,
+      "label": "msg_7f89fc009ec0f877aed78f870f0e36a3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 343,
+      "label": "msg_c2ca09559b5b33bc9329989c0afb3688",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 344,
+      "label": "msg_59814f00f9445f82f832732cf3f182a9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 345,
+      "label": "msg_236916566eabecd622f2ddff4a659124",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 346,
+      "label": "msg_fd1748cfb4dddcb9d20ea657464d4a6c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 347,
+      "label": "msg_00745ec7a11ff348be2bba6c185e7233",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 348,
+      "label": "msg_cfcac54756adc3461ca606e789da345d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 349,
+      "label": "msg_34df41cd33233b76776424e3e0d8b689",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 350,
+      "label": "msg_295b8a3569a9193df6e648fcaa2f78a4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 351,
+      "label": "msg_c74df50d929b559aac5f52897310e752",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 352,
+      "label": "msg_07d94faf40ae5a8b44a05d3b17d66567",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 353,
+      "label": "msg_adefc850ba2b0ad29930ff5298bd633a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 354,
+      "label": "msg_0292e37cc6d4916011d5b4b2d6088b7b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 355,
+      "label": "msg_1beef12d64c91ad86425967d0ffcd198",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 356,
+      "label": "msg_fdcf950c5b00559d3d0d536c87616f55",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 357,
+      "label": "msg_56aa0effb4cf430e37fc84409a718b69",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 358,
+      "label": "msg_de9323d478966454ba155fd22edb4a77",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 359,
+      "label": "msg_d20dd261fea32a18790e476afd36e06e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 360,
+      "label": "msg_596141bdc2f4bd997c3fe604f4c514f3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 361,
+      "label": "msg_d78a1525b3dca5cd6740a234eee19cba",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 362,
+      "label": "msg_c40fe2278861332cadd796bcab252ed0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 363,
+      "label": "msg_7ab6f130b4bbc91243a7da86ad900c9d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 364,
+      "label": "msg_12136d6f5d4976d677550bbfbe3a4cd4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 365,
+      "label": "msg_d4ce52181e01315b9a7b0a4d300067ee",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 366,
+      "label": "msg_fcce848efbefe9c6b85679c1ce4713ef",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 367,
+      "label": "msg_e8291804ebfbfe9e0ed91b9229024f93",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 368,
+      "label": "msg_224ab4751af4ab904cfe080ac03c61bc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 369,
+      "label": "msg_bd35f0609a702b9e620ef84dc46818cb",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 370,
+      "label": "msg_84c97fbd93c869c4f6fd6eade7214b9d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 371,
+      "label": "msg_88f230259eecff4ebb9b3e2e26d6a50a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 372,
+      "label": "msg_00819efaf4376b4f84a8dacca4158aec",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 373,
+      "label": "msg_f7c6eb70f328577453964b08cf19c228",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 374,
+      "label": "msg_873507a7d22728ca10e183329292b904",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 375,
+      "label": "msg_a1e4b3eb6d9146fe39eee0eedd010367",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 376,
+      "label": "msg_45524fa7215e6c592da6e85e3125d4f3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 377,
+      "label": "msg_af77ba2cb535958996c1666d51fb9af6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 378,
+      "label": "msg_a1d896fdf436c84bd63d01611daedbbe",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 379,
+      "label": "msg_20db6a44a27bd89b8028958328f8fb9a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 380,
+      "label": "msg_4be8b3aa9d5a5dce74079e5f36f1bbe6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 381,
+      "label": "msg_a9b6b26cdaa4fc5b1f628147e1413cfb",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 382,
+      "label": "msg_2e10ca023ca9ed78812d4a1bd59458d1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 383,
+      "label": "msg_6a97ec38d9e03fb1e06658f723b4736b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 384,
+      "label": "msg_68a70ff09139ab43cf91c2d286eb56fb",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 385,
+      "label": "msg_b314cfb9eee78a823f32f6d780f80db3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 386,
+      "label": "msg_09d2f313c20f379b61ba3ee781935aec",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 387,
+      "label": "msg_a3cba35611b1657b413171ff4520030f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 388,
+      "label": "msg_6786e5e6409fae0512e6c39bef4460b2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 389,
+      "label": "msg_47cca0d59b8c1fffb2c52ef05ec81b4d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 390,
+      "label": "msg_4946189ae1a30c1edfb433b44b939593",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 391,
+      "label": "msg_760c8b3a671d24fead6c0af0ec208acd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 392,
+      "label": "msg_38a868e69bb82f744cd4b2d343f240bd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 393,
+      "label": "msg_1e4165284369592954d80c2e15951537",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 394,
+      "label": "msg_4685e60f6ef7dde325884ef142cf2905",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 395,
+      "label": "msg_c3b1b7c4f4d5fe4a5edd6166c7ba56b8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 396,
+      "label": "msg_ba65bb385ca85340f8006c7fb7487bfd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 397,
+      "label": "msg_8fe0c592b47b06d3608337cf6f081d2c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 398,
+      "label": "msg_74a07e6e210c7a94dccfa303310c71e0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 399,
+      "label": "msg_fe82720c9cfa8777a999a5df76c8e2c6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 400,
+      "label": "msg_dcaa0fd8e3430a90f10841d7070847a4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 401,
+      "label": "msg_59ac8e5ab0ba7e19a51f070219817126",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 402,
+      "label": "msg_50704f4d24e8a545bb31e808c334761b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 403,
+      "label": "msg_3e329710666336e5060fdd889eacd221",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 404,
+      "label": "msg_d7daf0385d111c15748bb0a1f278d860",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 405,
+      "label": "msg_6a8e844aebbf5df8e4671a16bdc6b658",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 406,
+      "label": "msg_a8714279af563ae4aca5877a88c474ee",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 407,
+      "label": "msg_f0c33034e9b7c9fa9f469b84137b6899",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 408,
+      "label": "msg_db3424866780cd621ef0e480212bfb36",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 409,
+      "label": "msg_d2ef53031a26de58fac08e2d41b50063",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 410,
+      "label": "msg_4d216788162d3357ef27a27f851eb583",
+      "flags": 0,
+      "text": "{VAR:BDFF:019A}"
+    },
+    {
+      "index": 411,
+      "label": "msg_subquest_purpose_test_01",
+      "flags": 0,
+      "text": "Temp text, no need to translate"
+    },
+    {
+      "index": 412,
+      "label": "msg_subquest_purpose_test_02",
+      "flags": 0,
+      "text": "Temp text, no need to translate"
+    },
+    {
+      "index": 413,
+      "label": "msg_subquest_purpose_001_10",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Pikachu{VAR:FF00:0000} dengan Heracross milik si pemohon."
+    },
+    {
+      "index": 414,
+      "label": "msg_subquest_purpose_002_10",
+      "flags": 0,
+      "text": "Pergi ke gang tempat si pemohon mengaku\nmelihat Bunnelby raksasa."
+    },
+    {
+      "index": 415,
+      "label": "msg_subquest_purpose_003_10",
+      "flags": 0,
+      "text": "Pergi ke Dormez Bien Cemetery untuk mencari\ncincin milik si pemohon."
+    },
+    {
+      "index": 416,
+      "label": "msg_subquest_purpose_003_20",
+      "flags": 0,
+      "text": "Antarkan {VAR:FF00:0005}Cherished Ring{VAR:FF00:0000} kepada si pemohon."
+    },
+    {
+      "index": 417,
+      "label": "msg_subquest_purpose_004_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 418,
+      "label": "msg_subquest_purpose_005_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 419,
+      "label": "msg_subquest_purpose_006_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Ekans{VAR:FF00:0000} ke timmu dan tunjukkan\npada si pemohon."
+    },
+    {
+      "index": 420,
+      "label": "msg_subquest_purpose_007_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 421,
+      "label": "msg_subquest_purpose_008_10",
+      "flags": 0,
+      "text": "Bawa Slurpuff milik si pemohon ke Café Soleil."
+    },
+    {
+      "index": 422,
+      "label": "msg_subquest_purpose_009_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 423,
+      "label": "msg_subquest_purpose_010_10",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 424,
+      "label": "msg_subquest_purpose_010_20",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 425,
+      "label": "msg_subquest_purpose_011_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Budew{VAR:FF00:0000} ke timmu dan ikuti\npertunjukan Budew."
+    },
+    {
+      "index": 426,
+      "label": "msg_subquest_purpose_012_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Skiddo{VAR:FF00:0000} ke timmu dan tunjukkan\npada si pemohon."
+    },
+    {
+      "index": 427,
+      "label": "msg_subquest_purpose_013_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Vanillite{VAR:FF00:0000} ke timmu dan tunjukkan\npada si pemohon."
+    },
+    {
+      "index": 428,
+      "label": "msg_subquest_purpose_014_10",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Abra{VAR:FF00:0000} dengan Riolu milik si pemohon."
+    },
+    {
+      "index": 429,
+      "label": "msg_subquest_purpose_015_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Gogoat dengan klasifikasi{VAR:FF00:0000}\n{VAR:FF00:0005}ukuran XL{VAR:FF00:0000} kepada si pemohon."
+    },
+    {
+      "index": 430,
+      "label": "msg_subquest_purpose_016_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Pansage{VAR:FF00:0000}, {VAR:FF00:0005}Pansear{VAR:FF00:0000}, dan {VAR:FF00:0005}Panpour{VAR:FF00:0000}\nke timmu lalu bantu pemberi tugas."
+    },
+    {
+      "index": 431,
+      "label": "msg_subquest_purpose_017_10",
+      "flags": 4,
+      "text": "Jawab pertanyaan petugas."
+    },
+    {
+      "index": 432,
+      "label": "msg_subquest_purpose_018_10",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Slowpoke{VAR:FF00:0000} dengan Slowpoke\nmilik pemberi tugas."
+    },
+    {
+      "index": 433,
+      "label": "msg_subquest_purpose_019_10",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 434,
+      "label": "msg_subquest_purpose_019_20",
+      "flags": 0,
+      "text": "Kalahkan setiap pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 435,
+      "label": "msg_subquest_purpose_020_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 436,
+      "label": "msg_subquest_purpose_021_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 437,
+      "label": "msg_subquest_purpose_022_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 438,
+      "label": "msg_subquest_purpose_023_10",
+      "flags": 0,
+      "text": "Tangkap Alpha Weedle yang muncul di siang\nhari dan mengacak-acak taman."
+    },
+    {
+      "index": 439,
+      "label": "msg_subquest_purpose_024_10",
+      "flags": 0,
+      "text": "Cari Magikarp yang {VAR:FF00:0005}lebih besar dari{VAR:FF00:0000}\n{VAR:FF00:0005}klasifikasi ukuran XL{VAR:FF00:0000} lalu tunjukkan\nke pemberi tugas."
+    },
+    {
+      "index": 440,
+      "label": "msg_subquest_purpose_025_10",
+      "flags": 0,
+      "text": "Kalahkan tiap pemberi tugas di pertarungan\nPokémon hanya dengan satu Pokémon."
+    },
+    {
+      "index": 441,
+      "label": "msg_subquest_purpose_025_20",
+      "flags": 0,
+      "text": "Kalahkan tiap pemberi tugas di pertarungan\nPokémon hanya dengan satu Pokémon."
+    },
+    {
+      "index": 442,
+      "label": "msg_subquest_purpose_026_10",
+      "flags": 0,
+      "text": "Bicara dengan pemberi tugas untuk\nmendapatkan sekantong {VAR:FF00:0005}Tasty Trash{VAR:FF00:0000}."
+    },
+    {
+      "index": 443,
+      "label": "msg_subquest_purpose_026_20",
+      "flags": 0,
+      "text": "Bawa Trubbish ke tempat pembuangan\nsampah."
+    },
+    {
+      "index": 444,
+      "label": "msg_subquest_purpose_027_10",
+      "flags": 0,
+      "text": "Usir Garbodor yang sedang mengincar\nDelibird."
+    },
+    {
+      "index": 445,
+      "label": "msg_subquest_purpose_028_05",
+      "flags": 0,
+      "text": "Pergi ke atap gedung apartemen dan\nselidiki kejadian aneh di sana."
+    },
+    {
+      "index": 446,
+      "label": "msg_subquest_purpose_028_10",
+      "flags": 0,
+      "text": "Cari tahu ulah Dedenne yang mencurigakan."
+    },
+    {
+      "index": 447,
+      "label": "msg_subquest_purpose_028_20",
+      "flags": 0,
+      "text": "Kejar Dedenne yang kabur."
+    },
+    {
+      "index": 448,
+      "label": "msg_subquest_purpose_029_10",
+      "flags": 0,
+      "text": "Selesaikan kelima perkelahian yang terjadi\ndi sekitar Coulant Waterway."
+    },
+    {
+      "index": 449,
+      "label": "msg_subquest_purpose_030_10",
+      "flags": 0,
+      "text": "Beli {VAR:FF00:0005}Sail Fossil{VAR:FF00:0000} atau {VAR:FF00:0005}Jaw Fossil{VAR:FF00:0000} di Stone\nEmporium di Vernal Avenue lalu berikan\nkepada pemberi tugas."
+    },
+    {
+      "index": 450,
+      "label": "msg_subquest_purpose_031_10",
+      "flags": 0,
+      "text": "Serang boneka Substitute dengan jurus {VAR:FF00:0005}Slash{VAR:FF00:0000}."
+    },
+    {
+      "index": 451,
+      "label": "msg_subquest_purpose_032_10",
+      "flags": 0,
+      "text": "Serang boneka Substitute dengan jurus\n{VAR:FF00:0005}Razor{VAR:FF00:0000} {VAR:FF00:0005}Leaf{VAR:FF00:0000}."
+    },
+    {
+      "index": 452,
+      "label": "msg_subquest_purpose_033_10",
+      "flags": 0,
+      "text": "Serang boneka Substitute dengan jurus\n{VAR:FF00:0005}Psycho{VAR:FF00:0000} {VAR:FF00:0005}Cut{VAR:FF00:0000}."
+    },
+    {
+      "index": 453,
+      "label": "msg_subquest_purpose_034_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 454,
+      "label": "msg_subquest_purpose_035_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 455,
+      "label": "msg_subquest_purpose_036_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 456,
+      "label": "msg_subquest_purpose_037_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 457,
+      "label": "msg_subquest_purpose_038_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 458,
+      "label": "msg_subquest_purpose_039_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}Pokémon tipe Flying{VAR:FF00:0000}."
+    },
+    {
+      "index": 459,
+      "label": "msg_subquest_purpose_040_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 460,
+      "label": "msg_subquest_purpose_041_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 461,
+      "label": "msg_subquest_purpose_042_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 462,
+      "label": "msg_subquest_purpose_043_10",
+      "flags": 0,
+      "text": "Cari Galarian Stunfisk yang menyamar jadi\nPoké Ball di Wild Zone 11."
+    },
+    {
+      "index": 463,
+      "label": "msg_subquest_purpose_043_20",
+      "flags": 4,
+      "text": "Terima Galarian Stunfisk dari pemberi\ntugas."
+    },
+    {
+      "index": 464,
+      "label": "msg_subquest_purpose_044_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Inkay{VAR:FF00:0000} ke timmu lalu tunjukkan\nkepada pemberi tugas."
+    },
+    {
+      "index": 465,
+      "label": "msg_subquest_purpose_045_10",
+      "flags": 0,
+      "text": "Serang besi tua dengan jurus\n{VAR:FF00:0005}Sludge{VAR:FF00:0000} {VAR:FF00:0005}Bomb{VAR:FF00:0000}."
+    },
+    {
+      "index": 466,
+      "label": "msg_subquest_purpose_046_10",
+      "flags": 0,
+      "text": "Bicara dengan pemberi tugas dan jadilah\npenumpang pertamanya."
+    },
+    {
+      "index": 467,
+      "label": "msg_subquest_purpose_046_20",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 468,
+      "label": "msg_subquest_purpose_047_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 469,
+      "label": "msg_subquest_purpose_048_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 470,
+      "label": "msg_subquest_purpose_049_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 471,
+      "label": "msg_subquest_purpose_050_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 472,
+      "label": "msg_subquest_purpose_051_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}minuman{VAR:FF00:0000} kepada pemberi tugas."
+    },
+    {
+      "index": 473,
+      "label": "msg_subquest_purpose_052_10",
+      "flags": 0,
+      "text": "Daya Holovator sedang lemah. Serang dengan\n{VAR:FF00:0005}jurus yang ekstra menyengat{VAR:FF00:0000}."
+    },
+    {
+      "index": 474,
+      "label": "msg_subquest_purpose_053_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 475,
+      "label": "msg_subquest_purpose_054_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 476,
+      "label": "msg_subquest_purpose_055_10",
+      "flags": 0,
+      "text": "Usir Pokémon yang menggali sarang di\ndepan Holovator."
+    },
+    {
+      "index": 477,
+      "label": "msg_subquest_purpose_056_10",
+      "flags": 0,
+      "text": "Usir Alpha Watchog."
+    },
+    {
+      "index": 478,
+      "label": "msg_subquest_purpose_057_10",
+      "flags": 0,
+      "text": "Usir dua Pokémon yang sedang berebut\nwilayah di depan Holovator."
+    },
+    {
+      "index": 479,
+      "label": "msg_subquest_purpose_058_10",
+      "flags": 0,
+      "text": "Usir empat Beldum yang mengerumuni\nHolovator."
+    },
+    {
+      "index": 480,
+      "label": "msg_subquest_purpose_059_10",
+      "flags": 0,
+      "text": "Serang Holovator yang rusak dengan\n{VAR:FF00:0005}jurus fisik tipe Fighting{VAR:FF00:0000}."
+    },
+    {
+      "index": 481,
+      "label": "msg_subquest_purpose_060_10",
+      "flags": 0,
+      "text": "Temui pemberi tugas di saluran pembuangan."
+    },
+    {
+      "index": 482,
+      "label": "msg_subquest_purpose_060_20",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 483,
+      "label": "msg_subquest_purpose_061_10",
+      "flags": 0,
+      "text": "Kalahkan semua anggota Furfrou League\nElite Four di pertarungan Pokémon dengan\n{VAR:FF00:0005}hanya{VAR:FF00:0000} memakai {VAR:FF00:0005}Furfrou{VAR:FF00:0000}."
+    },
+    {
+      "index": 484,
+      "label": "msg_subquest_purpose_061_20",
+      "flags": 0,
+      "text": "Kalahkan Furfrou League Champion dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 485,
+      "label": "msg_subquest_purpose_062_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 486,
+      "label": "msg_subquest_purpose_063_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 487,
+      "label": "msg_subquest_purpose_064_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 488,
+      "label": "msg_subquest_purpose_065_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 489,
+      "label": "msg_subquest_purpose_066_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}Pokémon tipe Ghost{VAR:FF00:0000}."
+    },
+    {
+      "index": 490,
+      "label": "msg_subquest_purpose_067_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 491,
+      "label": "msg_subquest_purpose_068_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}seekor Pupitar{VAR:FF00:0000}."
+    },
+    {
+      "index": 492,
+      "label": "msg_subquest_purpose_069_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 493,
+      "label": "msg_subquest_purpose_070_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 494,
+      "label": "msg_subquest_purpose_071_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}seekor Pikachu{VAR:FF00:0000}."
+    },
+    {
+      "index": 495,
+      "label": "msg_subquest_purpose_072_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon hanya dengan {VAR:FF00:0005}seekor Raichu{VAR:FF00:0000}."
+    },
+    {
+      "index": 496,
+      "label": "msg_subquest_purpose_072_20",
+      "flags": 0,
+      "text": "Tukarkan {VAR:FF00:0005}Raichu{VAR:FF00:0000} dengan Raichu milik\npemberi tugas."
+    },
+    {
+      "index": 497,
+      "label": "msg_subquest_purpose_073_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 498,
+      "label": "msg_subquest_purpose_074_10",
+      "flags": 0,
+      "text": "Temukan Shiny Mareep di Wild Zone 1."
+    },
+    {
+      "index": 499,
+      "label": "msg_subquest_purpose_075_10",
+      "flags": 0,
+      "text": "Serang benang yang membungkus pemberi\ntugas dengan {VAR:FF00:0005}jurus berdaya tinggi{VAR:FF00:0000}."
+    },
+    {
+      "index": 500,
+      "label": "msg_subquest_purpose_076_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Shuppet{VAR:FF00:0000} kepada pemberi tugas."
+    },
+    {
+      "index": 501,
+      "label": "msg_subquest_purpose_076_20",
+      "flags": 0,
+      "text": "Ikuti pemberi tugas."
+    },
+    {
+      "index": 502,
+      "label": "msg_subquest_purpose_077_10",
+      "flags": 0,
+      "text": "Ajari anak-anak tentang Mega Evolution."
+    },
+    {
+      "index": 503,
+      "label": "msg_subquest_purpose_078_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Carvanha{VAR:FF00:0000} ke timmu lalu bantu\nsyuting film."
+    },
+    {
+      "index": 504,
+      "label": "msg_subquest_purpose_079_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Trevenant{VAR:FF00:0000} ke timmu lalu bantu\nsyuting film di malam hari."
+    },
+    {
+      "index": 505,
+      "label": "msg_subquest_purpose_080_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Tyrantrum{VAR:FF00:0000} ke timmu lalu bantu\nsyuting film."
+    },
+    {
+      "index": 506,
+      "label": "msg_subquest_purpose_081_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan di\nRestaurant Le Nah."
+    },
+    {
+      "index": 507,
+      "label": "msg_subquest_purpose_082_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan di\nRestaurant Le Yeah."
+    },
+    {
+      "index": 508,
+      "label": "msg_subquest_purpose_083_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan di\nRestaurant Le Wow."
+    },
+    {
+      "index": 509,
+      "label": "msg_subquest_purpose_084_10",
+      "flags": 0,
+      "text": "Selesaikan paket lengkap pertarungan\nistimewa di Sushi High Roller."
+    },
+    {
+      "index": 510,
+      "label": "msg_subquest_purpose_085_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon sambil {VAR:FF00:0005}Mega Evolve Camerupt{VAR:FF00:0000}."
+    },
+    {
+      "index": 511,
+      "label": "msg_subquest_purpose_086_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon sambil {VAR:FF00:0005}Mega Evolve Sableye{VAR:FF00:0000}."
+    },
+    {
+      "index": 512,
+      "label": "msg_subquest_purpose_087_10",
+      "flags": 0,
+      "text": "Kalahkan pemberi tugas dalam pertarungan\nPokémon sambil {VAR:FF00:0005}Mega Evolve Medicham{VAR:FF00:0000}."
+    },
+    {
+      "index": 513,
+      "label": "msg_subquest_purpose_088_10",
+      "flags": 0,
+      "text": "Pergi ke aula acara Hotel Richissime."
+    },
+    {
+      "index": 514,
+      "label": "msg_subquest_purpose_088_20",
+      "flags": 0,
+      "text": "Menangkan semua babak Le Super-Tournoi de\nJacinthe O dan jadilah juaranya."
+    },
+    {
+      "index": 515,
+      "label": "msg_subquest_purpose_089_10",
+      "flags": 0,
+      "text": "Tunjukkan {VAR:FF00:0005}kelima wujud Flabébé{VAR:FF00:0000} kepada\npemberi tugas."
+    },
+    {
+      "index": 516,
+      "label": "msg_subquest_purpose_090_10",
+      "flags": 0,
+      "text": "Lawan kelima Floette sekaligus."
+    },
+    {
+      "index": 517,
+      "label": "msg_subquest_purpose_091_10",
+      "flags": 0,
+      "text": "Ikuti jejak lubang untuk menemukan pelaku\nyang merusak taman Rust Syndicate."
+    },
+    {
+      "index": 518,
+      "label": "msg_subquest_purpose_091_20",
+      "flags": 0,
+      "text": "Kembali ke kantor Rust Syndicate dan\nbicara dengan pemberi tugas."
+    },
+    {
+      "index": 519,
+      "label": "msg_subquest_purpose_092_10",
+      "flags": 0,
+      "text": "Berikan {VAR:FF00:0005}Pumpkaboo{VAR:FF00:0000} {VAR:FF00:0005}Jumbo Variety{VAR:FF00:0000}\nkepada pemberi tugas."
+    },
+    {
+      "index": 520,
+      "label": "msg_subquest_purpose_093_10",
+      "flags": 0,
+      "text": "Menangkan tanding ulang melawan Hawlucha."
+    },
+    {
+      "index": 521,
+      "label": "msg_subquest_purpose_094_10",
+      "flags": 0,
+      "text": "{VAR:FF00:0005}Telusuri kembali jejak pemberi tugas{VAR:FF00:0000}\nuntuk menemukan kunci yang hilang."
+    },
+    {
+      "index": 522,
+      "label": "msg_subquest_purpose_095_10",
+      "flags": 0,
+      "text": "Usir para Binacle yang mengerumuni\nperahu."
+    },
+    {
+      "index": 523,
+      "label": "msg_subquest_purpose_096_10",
+      "flags": 4,
+      "text": "Gunakan {VAR:FF00:0005}info dari pemberi tugas{VAR:FF00:0000} untuk\nmenemukan master yoga."
+    },
+    {
+      "index": 524,
+      "label": "msg_subquest_purpose_097_10",
+      "flags": 0,
+      "text": "Hentikan Whirlipede yang lepas kendali."
+    },
+    {
+      "index": 525,
+      "label": "msg_subquest_purpose_098_10",
+      "flags": 0,
+      "text": "Hancurkan semak berduri di dekat air\nmancur dengan {VAR:FF00:0005}jurus Pokémon{VAR:FF00:0000}."
+    },
+    {
+      "index": 526,
+      "label": "msg_subquest_purpose_099_10",
+      "flags": 0,
+      "text": "Ikuti Froslass untuk melihat ke mana ia\nmembawamu."
+    },
+    {
+      "index": 527,
+      "label": "msg_subquest_purpose_099_20",
+      "flags": 0,
+      "text": "Ikuti Froslass untuk melihat ke mana ia\nmembawamu."
+    },
+    {
+      "index": 528,
+      "label": "msg_subquest_purpose_099_30",
+      "flags": 0,
+      "text": "Ikuti Froslass untuk melihat ke mana ia\nmembawamu."
+    },
+    {
+      "index": 529,
+      "label": "msg_subquest_purpose_100_10",
+      "flags": 4,
+      "text": "Masukkan {VAR:FF00:0005}Starmie{VAR:FF00:0000} ke timmu lalu temui\npemberi tugas di malam hari."
+    },
+    {
+      "index": 530,
+      "label": "msg_subquest_purpose_101_10",
+      "flags": 0,
+      "text": "Cari {VAR:FF00:0005}bulu Skarmory{VAR:FF00:0000} di Wild Zone 17."
+    },
+    {
+      "index": 531,
+      "label": "msg_subquest_purpose_102_10",
+      "flags": 0,
+      "text": "Berikan 20 Cheri Berry, 5 Tamato Berry,\ndan 5 Occa Berry kepada pemberi tugas."
+    },
+    {
+      "index": 532,
+      "label": "msg_subquest_purpose_103_10",
+      "flags": 0,
+      "text": "Kalahkan turis yang kasar itu dalam\npertarungan Pokémon."
+    },
+    {
+      "index": 533,
+      "label": "msg_subquest_purpose_104_10",
+      "flags": 0,
+      "text": "Temukan semua 12 Spewpa yang tersesat\ndi museum."
+    },
+    {
+      "index": 534,
+      "label": "msg_subquest_purpose_104_20",
+      "flags": 0,
+      "text": "Terima Spewpa dari pemberi tugas."
+    },
+    {
+      "index": 535,
+      "label": "msg_subquest_purpose_105_10",
+      "flags": 0,
+      "text": "Serang Numel yang membeku dengan {VAR:FF00:0005}jurus{VAR:FF00:0000}\n{VAR:FF00:0005}tipe Fire yang ekstra panas{VAR:FF00:0000}."
+    },
+    {
+      "index": 536,
+      "label": "msg_subquest_purpose_106_10",
+      "flags": 0,
+      "text": "Kalahkan saudara laki-laki pemberi tugas\nhanya dengan {VAR:FF00:0005}seekor Aurorus{VAR:FF00:0000}."
+    },
+    {
+      "index": 537,
+      "label": "msg_subquest_purpose_107_10",
+      "flags": 0,
+      "text": "Tangkap Mawile yang katanya tidak bisa\nditangkap."
+    },
+    {
+      "index": 538,
+      "label": "msg_subquest_purpose_108_10",
+      "flags": 0,
+      "text": "Temukan tempat yang memenuhi {VAR:FF00:0005}syarat{VAR:FF00:0000}\n{VAR:FF00:0005}pemberi tugas.{VAR:FF00:0000}"
+    },
+    {
+      "index": 539,
+      "label": "msg_subquest_purpose_109_02",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 540,
+      "label": "msg_subquest_purpose_109_03",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 541,
+      "label": "msg_subquest_purpose_109_04",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 542,
+      "label": "msg_subquest_purpose_109_05",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 543,
+      "label": "msg_subquest_purpose_109_10",
+      "flags": 0,
+      "text": "Ikuti Litwick dan cari saudara perempuan\npemberi tugas."
+    },
+    {
+      "index": 544,
+      "label": "msg_subquest_purpose_109_20",
+      "flags": 0,
+      "text": "Cari saudara perempuan pemberi tugas di\nsaluran pembuangan yang dimasuki Litwick."
+    },
+    {
+      "index": 545,
+      "label": "msg_subquest_purpose_110_10",
+      "flags": 4,
+      "text": "Gunakan jurus {VAR:FF00:0005}Water Gun{VAR:FF00:0000} untuk membilas\ntumpukan lumpur temuan pemberi tugas."
+    },
+    {
+      "index": 546,
+      "label": "msg_subquest_purpose_111_10",
+      "flags": 0,
+      "text": "Kalahkan Chespin."
+    },
+    {
+      "index": 547,
+      "label": "msg_subquest_purpose_111_20",
+      "flags": 0,
+      "text": "Terima Chespin."
+    },
+    {
+      "index": 548,
+      "label": "msg_subquest_purpose_112_10",
+      "flags": 0,
+      "text": "Bicara dengan ahli herbal di Café Classe\ndi Vernal Avenue."
+    },
+    {
+      "index": 549,
+      "label": "msg_subquest_purpose_112_20",
+      "flags": 0,
+      "text": "Cari {VAR:FF00:0005}Revitalizing Twig{VAR:FF00:0000} di Wild Zone 5."
+    },
+    {
+      "index": 550,
+      "label": "msg_subquest_purpose_112_30",
+      "flags": 0,
+      "text": "Beri Fennekin {VAR:FF00:0005}Revitalizing Twig{VAR:FF00:0000}."
+    },
+    {
+      "index": 551,
+      "label": "msg_subquest_purpose_112_40",
+      "flags": 0,
+      "text": "Terima Fennekin."
+    },
+    {
+      "index": 552,
+      "label": "msg_subquest_purpose_113_10",
+      "flags": 0,
+      "text": "Capai ujung lintasan perancah\ndalam 30 detik."
+    },
+    {
+      "index": 553,
+      "label": "msg_subquest_purpose_113_20",
+      "flags": 0,
+      "text": "Capai ujung lintasan perancah\ndalam 40 detik."
+    },
+    {
+      "index": 554,
+      "label": "msg_subquest_purpose_113_30",
+      "flags": 0,
+      "text": "Ikuti pemohon dan Froakie."
+    },
+    {
+      "index": 555,
+      "label": "msg_subquest_purpose_113_40",
+      "flags": 0,
+      "text": "Capai ujung lintasan perancah\ndalam 50 detik."
+    },
+    {
+      "index": 556,
+      "label": "msg_subquest_purpose_113_50",
+      "flags": 0,
+      "text": "Terima Froakie."
+    },
+    {
+      "index": 557,
+      "label": "msg_subquest_purpose_114_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 558,
+      "label": "msg_subquest_purpose_114_20",
+      "flags": 0,
+      "text": "Kalahkan Duo Pangoro."
+    },
+    {
+      "index": 559,
+      "label": "msg_subquest_purpose_115_10",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 560,
+      "label": "msg_subquest_purpose_115_20",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 561,
+      "label": "msg_subquest_purpose_115_25",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 562,
+      "label": "msg_subquest_purpose_115_30",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 563,
+      "label": "msg_subquest_purpose_115_40",
+      "flags": 0,
+      "text": "Kejar Emolga."
+    },
+    {
+      "index": 564,
+      "label": "msg_subquest_purpose_116_10",
+      "flags": 0,
+      "text": "Tunjukkan {VAR:FF00:0005}Avalugg dengan{VAR:FF00:0000}\n{VAR:FF00:0005}klasifikasi ukuran XL{VAR:FF00:0000} kepada pemohon."
+    },
+    {
+      "index": 565,
+      "label": "msg_subquest_purpose_117_10",
+      "flags": 0,
+      "text": "Minta bantuan Gwynn untuk mencari\nGengar yang hilang."
+    },
+    {
+      "index": 566,
+      "label": "msg_subquest_purpose_117_20",
+      "flags": 0,
+      "text": "Cari Gengar yang hilang di Hotel\nRichissime."
+    },
+    {
+      "index": 567,
+      "label": "msg_subquest_purpose_117_30",
+      "flags": 0,
+      "text": "Cari Gengar yang hilang di jalur air\nVert Sector 9."
+    },
+    {
+      "index": 568,
+      "label": "msg_subquest_purpose_117_40",
+      "flags": 0,
+      "text": "Cari Gengar yang hilang di arkade\nbelanja Rouge Sector 2."
+    },
+    {
+      "index": 569,
+      "label": "msg_subquest_purpose_118_10",
+      "flags": 0,
+      "text": "Pergi ke Pokémon Research Lab dan cari\ntahu apa yang Mable inginkan."
+    },
+    {
+      "index": 570,
+      "label": "msg_subquest_purpose_118_20",
+      "flags": 0,
+      "text": "Pilih salah satu dari tiga Pokémon."
+    },
+    {
+      "index": 571,
+      "label": "msg_subquest_purpose_119_10",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 572,
+      "label": "msg_subquest_purpose_119_20",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 573,
+      "label": "msg_subquest_purpose_119_30",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 574,
+      "label": "msg_subquest_purpose_119_40",
+      "flags": 0,
+      "text": "Mimi merasakan semacam energi psikis.\nIkuti dan lihat ke mana Mimi pergi."
+    },
+    {
+      "index": 575,
+      "label": "msg_subquest_purpose_119_50",
+      "flags": 0,
+      "text": "Tangkap Diancie."
+    },
+    {
+      "index": 576,
+      "label": "msg_subquest_purpose_120_10",
+      "flags": 0,
+      "text": "Tangkap Mewtwo."
+    },
+    {
+      "index": 577,
+      "label": "msg_subquest_purpose_121_10",
+      "flags": 0,
+      "text": "Kalahkan si pemohon dalam pertarungan Pokémon."
+    },
+    {
+      "index": 578,
+      "label": "msg_82a35f547ea98b0910ccbd9a93162170",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 579,
+      "label": "msg_8607ae3cbb135a155f30225300087f25",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 580,
+      "label": "msg_bc6a1daa9bcdb75adf4aa7e807321bbb",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 581,
+      "label": "msg_4598a02ab1df6beaea784030c2f6708b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 582,
+      "label": "msg_c8168edf9e2e2c14944d47f0fb4f25e7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 583,
+      "label": "msg_4f56d61f3b80d168783bfaa03685f6d1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 584,
+      "label": "msg_9682a07cd8f2dfa92186881e3ec1ffed",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 585,
+      "label": "msg_fdb64dad9e470c18cd32ce978eadc5c7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 586,
+      "label": "msg_08701056a1f8eb15e874607efd1ad8b5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 587,
+      "label": "msg_9609f0de4bc88a7d539d66ad6a55dc82",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 588,
+      "label": "msg_1a686f183e5cbcb8f72d2b9322e02d04",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 589,
+      "label": "msg_f063cc75f223d4adcfcd08dbe3cd456f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 590,
+      "label": "msg_4ec2184b899db437008072bdf1a98180",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 591,
+      "label": "msg_d54a59feab417e4153887be2a34edcd6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 592,
+      "label": "msg_b91a1f0d3e85c6f34f3257d4252eb6e9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 593,
+      "label": "msg_fea90ab95e2d67512f2fb9de206e43ab",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 594,
+      "label": "msg_e34f2c5480b64c2929324d95de857d0e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 595,
+      "label": "msg_9157792a355357ea2effca7f7ae72fde",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 596,
+      "label": "msg_1dccd2f680d55d2e690bb8af614f2af2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 597,
+      "label": "msg_8eaace8cdefa1380911805c4b28d18e9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 598,
+      "label": "msg_417fbeb23415bbb8fdef496be7c3d53c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 599,
+      "label": "msg_1c36b9e103df785431075276353267d6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 600,
+      "label": "msg_58a964bbb5bbed5769e4c874602fc850",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 601,
+      "label": "msg_2d7bc0dd91beb5468e72172c29b95c4f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 602,
+      "label": "msg_cebf296bbeb816ebba2627606768ea25",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 603,
+      "label": "msg_97db2b2d2a815da97ed26064795fba65",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 604,
+      "label": "msg_defbe4d349262cd5debce6e264b27c17",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 605,
+      "label": "msg_1afd3f62373cdb56b5bc983029c160d3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 606,
+      "label": "msg_92117bc5d1fd647ff403f475dbf371b7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 607,
+      "label": "msg_043d7756b8f2bf77485e6eeac7d50a58",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 608,
+      "label": "msg_bb7b8a1089526c2e9e29740f79e80dae",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 609,
+      "label": "msg_35d0698326dc2a1a4c58d082332a1f39",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 610,
+      "label": "msg_66d748f42a1f0e5e04aa80646cf79f92",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 611,
+      "label": "msg_16dd5b03cccb2dce9f994e1c20b0f6a9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 612,
+      "label": "msg_9a0e40403d8894e7399b27bfccede0fa",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 613,
+      "label": "msg_450c5611f20f204a685e84d6799b12c4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 614,
+      "label": "msg_b04fa60297de1c62acef3384f0c02748",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 615,
+      "label": "msg_f2f8db705a60079bc1290023428c0954",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 616,
+      "label": "msg_9df2c6a6b58477aa09cacb42b3f7b1ac",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 617,
+      "label": "msg_b9e7007a44bd06e2a1f10688ff3093bc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 618,
+      "label": "msg_34967a919d85be637cefc27f95427b7b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 619,
+      "label": "msg_a8161c9764263000a94811e96447568d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 620,
+      "label": "msg_44b3327f5bddf726fb7867d88ad08112",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 621,
+      "label": "msg_eede064b54f899400a553148c1fbe7f3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 622,
+      "label": "msg_5950cd2fb0cf427df8292ed22430e1fe",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 623,
+      "label": "msg_b48df2a4c8c199edb6132d92f523540e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 624,
+      "label": "msg_f9616614ad14e55d19121a0b68220a4e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 625,
+      "label": "msg_62e1b14f9de3932dc4bcc2fc361892e9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 626,
+      "label": "msg_b47f6b1414dbcaa2f9624de52255e9b3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 627,
+      "label": "msg_08b602afc0d607a184f86867d28bafe5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 628,
+      "label": "msg_1c261df7839a9b4b3c328fdc497d2134",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 629,
+      "label": "msg_2d220ec5ced0e5b0ba5b30ad4d36e09c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 630,
+      "label": "msg_1eb43389b7dd6a486c7aebfbd6c7e76b",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 631,
+      "label": "msg_09ddce833a46efc61d1591a6b6a62a1f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 632,
+      "label": "msg_0c4fb75683c60acd9890a3390bd89170",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 633,
+      "label": "msg_af15e36250cbe99ab95496096dadab83",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 634,
+      "label": "msg_ff446af835401107afaf8c66a50baed0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 635,
+      "label": "msg_309ad0312dd1845f5e1b59aa4de81781",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 636,
+      "label": "msg_3717c575ad6b3779b34fc04fe6d88596",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 637,
+      "label": "msg_c46bd161fc50d811f024fbd6ab3e10d0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 638,
+      "label": "msg_a9a440a1237bdcd5ed7ae901b43ffc47",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 639,
+      "label": "msg_b819f35841334f21b10842f3898b9618",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 640,
+      "label": "msg_94880682a7ca4ee2b58c09c699c785a1",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 641,
+      "label": "msg_fdbb9bc5536e757d86901ee6f280035a",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 642,
+      "label": "msg_9ab1c50f3e0c1894819549a8e17550c6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 643,
+      "label": "msg_e34f30715ec98de4e0b0ecaadaf48dc6",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 644,
+      "label": "msg_4b27ca9464d078d5ce3aae682025f88d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 645,
+      "label": "msg_d580c72dfbd998fd846aeacba6a9b7fd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 646,
+      "label": "msg_ff1244cced267dcdfdc0d459275529b9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 647,
+      "label": "msg_a09079e0d30ff05ba77dddc200315e01",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 648,
+      "label": "msg_1d18b660d6c2739fc7b246084c89f0a8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 649,
+      "label": "msg_c314015f44b64942d0bf330e7a31527f",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 650,
+      "label": "msg_febca66a3309769b607660e7fd7a25be",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 651,
+      "label": "msg_1de2dccf9964c18beae279f7377017c5",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 652,
+      "label": "msg_59c0fda2e980f22412cc4b38cd60d2b7",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 653,
+      "label": "msg_b68a11f861d70dc9877c152599c6dbb4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 654,
+      "label": "msg_09bbf1c1e432d6a7959fcb4abaf808ca",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 655,
+      "label": "msg_97888d15614ed5b058378f20d824b638",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 656,
+      "label": "msg_a55fd628e7a6fdfe2c76cba2f599f287",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 657,
+      "label": "msg_73df1f4903d586790e72356543ec9c1d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 658,
+      "label": "msg_77b31c767318743a796fdc17b0e0ba83",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 659,
+      "label": "msg_4925215435e56e92e2db117b78205a56",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 660,
+      "label": "msg_f4057d2ef3c9f47855cefd76f12ae1a9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 661,
+      "label": "msg_1e69cdd17805280da65a6ba92b752e90",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 662,
+      "label": "msg_d999f1403bbf3b865c24dbf93b5a95f2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 663,
+      "label": "msg_23596dfb543e6650dc5b5dc004ae4f93",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 664,
+      "label": "msg_b64c54c6b856dfbd7d83daa478313c14",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 665,
+      "label": "msg_9151ce85456a53ce57a4396a695d5ad8",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 666,
+      "label": "msg_4379555ee3bf39c72f0dbbd5358b6575",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 667,
+      "label": "msg_56a43326e68f4f70891b9d06d22ed693",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 668,
+      "label": "msg_3c625bc0cbf5c649bae0b0124047fce2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 669,
+      "label": "msg_002be8a22e18edc2fbfdaa3ad5fb1a62",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 670,
+      "label": "msg_94c98ae49eac89344c6f0425744fe2c0",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 671,
+      "label": "msg_7d6caafa7cd7315fcb3ff2b279c61de9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 672,
+      "label": "msg_ccd102ee3da406c9b6b33bace8e93698",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 673,
+      "label": "msg_32e3e118f0ebc4e0ebab1e7c1203d0ee",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 674,
+      "label": "msg_673b7bf0ad829bd816841c7501edeac4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 675,
+      "label": "msg_27603f4ae8b5a71b40710bab0325c152",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 676,
+      "label": "msg_34dbc44c56b4f3621bce2eae62423ddd",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 677,
+      "label": "msg_a0230930221fa60bbcbfe55f5af14dcc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 678,
+      "label": "msg_a087ea1550ee8f765c0fde1a199f6fdc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 679,
+      "label": "msg_539379aad79a8f4182fa09652e9e927e",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 680,
+      "label": "msg_c902b4319671582ab52756712257d68c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 681,
+      "label": "msg_15992e4c9dcd7423a6ffe13b9620e7df",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 682,
+      "label": "msg_3ec06b4235a6ed4c0832292f2ba0da00",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 683,
+      "label": "msg_50f30243ca748b11a137af91b8f465d2",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 684,
+      "label": "msg_706a1ebbf8da8ce18720301a391200d4",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 685,
+      "label": "msg_47feb3fc204073c466458fbb7d28dd6d",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 686,
+      "label": "msg_165482dee23d4fbfe486703bff1dbaad",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 687,
+      "label": "msg_81984fcc485a60228294c51ad4a170c9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 688,
+      "label": "msg_6d3bf135a5889fccfa61887ef2df3385",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 689,
+      "label": "msg_3f51e467289f77805c1c8e6c1ef3f78c",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 690,
+      "label": "msg_fb546fb199d96e8481ce9ed12d1fd3f3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 691,
+      "label": "msg_4b576f7bf67dd51c70e8860f8df3d970",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 692,
+      "label": "msg_1a2bc0525d82a2ac97090511b2617a12",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 693,
+      "label": "msg_9bbb54f4a8e5a79b3018e8d60d5da612",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 694,
+      "label": "msg_a95fabdb913e9e87e422db9ba12168b3",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 695,
+      "label": "msg_7cfbb5fd0f84d9d8403ab09d00c3a208",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 696,
+      "label": "msg_60358b7466796237728a5d6192cba5df",
+      "flags": 0,
+      "text": ""
+    }
+  ]
+}

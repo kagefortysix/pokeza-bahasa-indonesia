@@ -1,0 +1,247 @@
+{
+  "category": "script",
+  "stem": "sub_076",
+  "rel_dat_path": "ik_message/dat/English/script/sub_076.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_9d6e767839348f3e0b80abf626113501",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_076_001_talk_01",
+      "flags": 0,
+      "text": "Petugas polisi di Lumiose biasa dibantu\nPokémon dalam penyelidikan, tahu.{VAR:0114:016E}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_076_001_talk_02",
+      "flags": 0,
+      "text": "Kalau aku, udah lama pengin punya partner\nPokémon bernama Shuppet.{VAR:0114:016E}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_076_001_talk_03",
+      "flags": 4,
+      "text": "Katanya dia suka emosi negatif manusia—\nseperti iri hati, dendam, dan semacamnya.{VAR:0114:016E}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_076_001_talk_04",
+      "flags": 0,
+      "text": "Jadi kupikir dengan bantuan Shuppet, aku\nbisa melacak orang beremosi negatif kuat...{VAR:0114:016E}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_076_001_talk_05",
+      "flags": 0,
+      "text": "Itu bakal mempermudah pelacakan penjahat,\nbahkan mencegah kejahatan sebelum terjadi!{VAR:0114:016E}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_076_001_talk_07",
+      "flags": 0,
+      "text": "Di sinilah aku butuh bantuanmu.{VAR:BE01}\nKalau kamu punya Shuppet, apakah kamu mau\nmemberikannya padaku?{VAR:0114:016E}"
+    },
+    {
+      "index": 7,
+      "label": "msg_433004f4909aa7e6833f4a2fc1d8a384",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_076_010_talk_01",
+      "flags": 0,
+      "text": "Apakah kamu punya Shuppet yang rela kamu\nberikan padaku?{VAR:0114:016E}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_076_010_select_01",
+      "flags": 0,
+      "text": "Ya, aku punya"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_076_010_select_02",
+      "flags": 0,
+      "text": "Maaf, belum ada"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_076_010_talk_02",
+      "flags": 0,
+      "text": "Hebat! Shuppet mana yang boleh kuambil?{VAR:0114:016E}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_076_010_talk_03",
+      "flags": 0,
+      "text": "Punya Shuppet pasti ngebantu banget...\nYap, hidupku bakal jauh lebih mudah...{VAR:0114:016E}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_076_010_talk_04",
+      "flags": 0,
+      "text": "Salam kenal ya, Shuppet!{VAR:0114:016E}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_076_010_talk_05",
+      "flags": 0,
+      "text": "Kedamaian Lumiose bergantung padamu!\nAyo tunjukkan kemampuanmu!{VAR:0114:016E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_076_010_talk_06",
+      "flags": 0,
+      "text": "Wah... Ukuranmu besar juga, ya? Kamu pasti\ngampang jaga kedamaian di Lumiose sini!{VAR:0114:016E}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_076_010_talk_07",
+      "flags": 0,
+      "text": "Meski begitu, tentu saja aku nggak berharap\nkamu langsung meringkus penjahat sekarang.{VAR:0114:016E}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_076_010_talk_08",
+      "flags": 0,
+      "text": "Shooop!"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_076_010_talk_10",
+      "flags": 0,
+      "text": "Lho? Apa dia sudah mencium perasaan negatif?\nAyo kita ikuti dia!{VAR:0114:016E}"
+    },
+    {
+      "index": 19,
+      "label": "msg_32f55046d1ffdc52304679fb6ab31129",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_076_020_talk_01",
+      "flags": 0,
+      "text": "A-ada apa ini? Ini... ini kan rumahku!{VAR:0114:016E}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_076_020_talk_04",
+      "flags": 0,
+      "text": "Shooo!"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_076_020_talk_05",
+      "flags": 4,
+      "text": "Oh! Kamu sudah selesai kerja, sayang?"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_076_020_talk_06",
+      "flags": 0,
+      "text": "Belum, kok, aku masih bertugas... Kamu nggak\nlihat ada yang mencurigakan di sini, kan?{VAR:0114:016E}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_076_020_talk_07",
+      "flags": 4,
+      "text": "Sepertinya sih nggak ada...{VAR:BE01}\nYah, kamu masih sibuk kerja, ya...\nSemangat terus penyelidikannya."
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_076_020_talk_10",
+      "flags": 0,
+      "text": "Shup!"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_076_020_talk_11",
+      "flags": 0,
+      "text": "Shuppet? Kenapa kamu bereaksi ke dia?{VAR:0114:016E}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_076_020_talk_12",
+      "flags": 4,
+      "text": "Duh, Shuppet ini usil sekali, ya.{VAR:BE01}\nDia pasti bereaksi sama perasaan buruk yang\nkupendam ini... Aku nggak mau kamu tahu..."
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_076_020_talk_13",
+      "flags": 0,
+      "text": "Maksudmu apa... J-jangan-jangan?!{VAR:0114:016E}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_076_020_talk_16",
+      "flags": 4,
+      "text": "Kayaknya aku terlalu tenggelam dalam kerjaan...{VAR:BE01}\nIstriku selalu mendukungku, tapi dia kesal\nkarena aku hampir nggak pernah ada di rumah.{VAR:BE01}\nPerasaan terpendam itu hampir berubah jadi\ndendam beneran...{VAR:0114:016E}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_076_020_talk_17",
+      "flags": 4,
+      "text": "Dan itulah yang menuntun Shuppet ke sini.{VAR:0114:016E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_076_020_talk_18",
+      "flags": 0,
+      "text": "Shuuup."
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_076_020_talk_19",
+      "flags": 0,
+      "text": "Kami sudah lama hidup bersama... Aku kira\nkami sudah saling tahu isi hati masing-masing.{VAR:0114:016E}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_076_020_talk_20",
+      "flags": 0,
+      "text": "Tapi aku keasikan kerja sampai nggak sadar\nkalau dia lagi nggak bahagia...{VAR:BE01}\nSuami macam apa aku ini.{VAR:0114:016E}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_076_020_talk_22",
+      "flags": 4,
+      "text": "Kayaknya ke depannya aku bakal makin butuh\nbantuanmu, Shuppet.{VAR:0114:016E}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_076_020_talk_23",
+      "flags": 4,
+      "text": "Aku akan berusaha jadi pasangan yang lebih baik\nbiar istriku nggak perlu memendam perasaannya.{VAR:BE00}\nJadi kasih tahu aku kalau aku kurang peka, ya?{VAR:0114:016E}"
+    },
+    {
+      "index": 36,
+      "label": "msg_97664d1db0ced680396a29b97abe2ffd",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_076_020_talk_24",
+      "flags": 4,
+      "text": "Aku nggak suka pikiranku kadang melayang ke\nhal-hal yang suram..."
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_076_020_talk_25",
+      "flags": 0,
+      "text": "Shuuu."
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_076_020_talk_26",
+      "flags": 4,
+      "text": "Aku bakal berusaha biar istriku nggak punya\nalasan buat memendam perasaan negatif ke aku...{VAR:BE00}\nWalau mungkin Shuppet lebih suka kalau ada, ya?{VAR:0114:016E}"
+    }
+  ]
+}

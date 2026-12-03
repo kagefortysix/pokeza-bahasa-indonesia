@@ -1,0 +1,91 @@
+{
+  "category": "script",
+  "stem": "staffrollreplay",
+  "rel_dat_path": "ik_message/dat/English/script/staffrollreplay.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_staffrollreplay_talk_01",
+      "flags": 4,
+      "text": "Ingatanku super hebat, lho. Aku hafal semua nama\nyang PERNAH kulihat, walau cuma sekali.{VAR:BE00}\nMau lihat buktinya?"
+    },
+    {
+      "index": 1,
+      "label": "msg_ae696a36dd9605d0f2a119106503aaf9",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 2,
+      "label": "msg_staffrollreplay_select_01",
+      "flags": 0,
+      "text": "Boleh, coba lihat"
+    },
+    {
+      "index": 3,
+      "label": "msg_3f9cb1ff8ba9c93d4ea1a00341a4f929",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 4,
+      "label": "msg_e0315dee1e08da146a617fbc93312135",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 5,
+      "label": "msg_628a2401d5530b80841fef8b6de2e833",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 6,
+      "label": "msg_62f711a7aaa57ab843d022284a2adffc",
+      "flags": 0,
+      "text": ""
+    },
+    {
+      "index": 7,
+      "label": "msg_staffrollreplay_select_02",
+      "flags": 4,
+      "text": "Nggak usah, deh"
+    },
+    {
+      "index": 8,
+      "label": "msg_staffrollreplay_talk_05",
+      "flags": 4,
+      "text": "Butuh sekitar enam menit untuk membacakan\nsemuanya. Kamu siap?"
+    },
+    {
+      "index": 9,
+      "label": "msg_staffrollreplay_select_03",
+      "flags": 4,
+      "text": "Kan tadi sudah kubilang mau!"
+    },
+    {
+      "index": 10,
+      "label": "msg_staffrollreplay_select_04",
+      "flags": 0,
+      "text": "Selama itu? Nggak jadi, deh"
+    },
+    {
+      "index": 11,
+      "label": "msg_staffrollreplay_talk_02",
+      "flags": 4,
+      "text": "Memang butuh sekitar enam menit, tapi lihat\nsaja nanti! Aku bisa membacakan semuanya!"
+    },
+    {
+      "index": 12,
+      "label": "msg_staffrollreplay_talk_03",
+      "flags": 4,
+      "text": "Yah! Memang butuh enam menit sih, tapi kapan-kapan\nkamu wajib lihat kemampuanku!"
+    },
+    {
+      "index": 13,
+      "label": "msg_staffrollreplay_talk_04",
+      "flags": 0,
+      "text": "Hah! Capek juga menyebut semua nama yang\nkuhafal, tapi aku siap ulangi kapan saja buatmu!"
+    }
+  ]
+}

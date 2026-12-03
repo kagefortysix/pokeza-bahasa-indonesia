@@ -1,0 +1,31 @@
+{
+  "category": "script",
+  "stem": "megashards",
+  "rel_dat_path": "ik_message/dat/English/script/megashards.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "megashards_talk_01",
+      "flags": 0,
+      "text": "Mau menukarkan Mega Shard milikmu\ndengan item?"
+    },
+    {
+      "index": 1,
+      "label": "megashards_seelct_01",
+      "flags": 0,
+      "text": "Ya, mau"
+    },
+    {
+      "index": 2,
+      "label": "megashards_seelct_02",
+      "flags": 0,
+      "text": "Tidak, terima kasih"
+    },
+    {
+      "index": 3,
+      "label": "megashards_talk_02",
+      "flags": 0,
+      "text": "Silakan datang lagi kapan saja."
+    }
+  ]
+}

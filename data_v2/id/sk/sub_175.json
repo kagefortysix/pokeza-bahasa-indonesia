@@ -1,0 +1,463 @@
+{
+  "category": "sk",
+  "stem": "sub_175",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_175.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_175_001_talk_01",
+      "flags": 4,
+      "text": "AAAAAAHHH!!!{VAR:0114:01CF}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_175_001_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Tunggu, aku kenal kamu! Kamu\n{VAR:0100:0000}, kan?{VAR:BE01}\nMau apa kamu? Ngapain ngajak aku ngobrol?!{VAR:0114:01CF}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_175_001_select_01",
+      "flags": 0,
+      "text": "Ada permintaan buatku?"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_175_001_select_02",
+      "flags": 0,
+      "text": "Butuh bantuan?"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_175_001_talk_03",
+      "flags": 0,
+      "text": "A-apa? Ah, maaf... Bener sih, memang ada\nsesuatu yang bisa kamu bantu...{VAR:0114:01CF}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_175_001_talk_04",
+      "flags": 0,
+      "text": "Ini permintaanku... Aku mau kamu cariin\nteman buat Frigibax.{VAR:0114:01CF}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_175_001_talk_05",
+      "flags": 0,
+      "text": "Bax..."
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_175_001_talk_06",
+      "flags": 0,
+      "text": "*huh*{VAR:BE01}\nAku dapat Frigibax ini dari kakakku yang\nkuliah di Paldea, tapi dia pemalu banget...{VAR:0114:01CF}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_175_001_talk_07",
+      "flags": 4,
+      "text": "Pengennya sih kubantu biar lebih supel, tapi\naku juga nggak ramah kayak Butterfree...{VAR:0114:01CF}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_175_001_talk_08",
+      "flags": 4,
+      "text": "Singkatnya, aku... aku mau kamu ngobrol sama\nTrainer lain di Wild Zone 10 buat aku.{VAR:0114:01CF}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_175_001_talk_09",
+      "flags": 0,
+      "text": "Bisa... bisa kamu ajak ngobrol Trainer lain\ndi Wild Zone 10 biar Frigibax punya teman?{VAR:0114:01CF}"
+    },
+    {
+      "index": 11,
+      "label": "msg_4fa6b3785114c5646243f8dc542b923b",
+      "flags": 0,
+      "text": "{VAR:BDFF:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_175_010_talk_01",
+      "flags": 0,
+      "text": "Ada apa?{VAR:0114:01D0}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_175_010_talk_02",
+      "flags": 0,
+      "text": "Kamu mau Bergmite dan Frigibax temenan?{VAR:0114:01D0}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_175_010_talk_03",
+      "flags": 0,
+      "text": "Shiiink!"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_175_010_talk_04",
+      "flags": 4,
+      "text": "Dengar-dengar Bergmite dan Frigibax nggak\nterlalu akur di Paldea...{VAR:0114:01D0}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_175_010_talk_05",
+      "flags": 0,
+      "text": "Bax! ♪"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_175_010_talk_06",
+      "flags": 0,
+      "text": "Tapi kelihatannya Frigibax dan Bergmite ini\nakur-akur aja tuh!{VAR:0114:01D0}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_175_010_talk_07",
+      "flags": 0,
+      "text": "Bergmite dan Frigibax sama-sama tipe Ice,\njadi pertemanan mereka pasti cocok!{VAR:0114:01D0}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_175_010_sys_01",
+      "flags": 0,
+      "text": "Waktunya ngobrol sama Trainer lainnya!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_175_010_sys_02",
+      "flags": 0,
+      "text": "Semua Trainer di Wild Zone 10 sudah diajak.\nSaatnya kembali ke pemberi tugas!"
+    },
+    {
+      "index": 21,
+      "label": "msg_40d76ee3471775a24f278a50ab04e47b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_175_011_talk_01",
+      "flags": 0,
+      "text": "Ada apa nih?{VAR:0114:01D1}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_175_011_talk_02",
+      "flags": 4,
+      "text": "Oh begitu! Jadi kamu mau Frigibax dan Torchic\ntemenan ya!{VAR:0114:01D1}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_175_011_talk_03",
+      "flags": 0,
+      "text": "Torrr..."
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_175_011_talk_04",
+      "flags": 0,
+      "text": "Kami suka kegiatan luar ruang. Torchic yang\nnyalain api selalu ngebantu banget.{VAR:0114:01D1}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_175_011_talk_05",
+      "flags": 0,
+      "text": "Kamu punya trik berguna gitu nggak, Frigibax?{VAR:0114:01D1}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_175_011_talk_06",
+      "flags": 0,
+      "text": "Bax!"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_175_011_talk_07",
+      "flags": 0,
+      "text": "Wah, kamu semangat banget ya!{VAR:BE01}\nPasti Frigibax bisa dinginin minuman kami pas\npetualangan outdoor. Kayaknya seru tuh!{VAR:0114:01D1}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_175_011_sys_01",
+      "flags": 0,
+      "text": "Waktunya ngobrol sama Trainer lainnya!"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_175_011_sys_02",
+      "flags": 0,
+      "text": "Semua Trainer di Wild Zone 10 sudah diajak.\nSaatnya kembali ke pemberi tugas!"
+    },
+    {
+      "index": 31,
+      "label": "msg_87b2075845c302019a2d993e036eed13",
+      "flags": 0,
+      "text": "{VAR:BDFF:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_175_012_talk_01",
+      "flags": 0,
+      "text": "Hah? Kamu ngomong sama aku?{VAR:0114:01D2}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_175_012_talk_02",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_175_012_talk_03",
+      "flags": 0,
+      "text": "Wah! Kamu lagi nyari teman buat Frigibax\nyang pemberani ini, ya?{VAR:0114:01D2}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_175_012_talk_04",
+      "flags": 0,
+      "text": "Kebetulan banget! Zangoose-ku juga butuh\nteman sesama Pokémon.{VAR:0114:01D2}"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_175_012_talk_05",
+      "flags": 0,
+      "text": "Bax!"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_175_012_talk_06",
+      "flags": 4,
+      "text": "Kalau kamu nggak keberatan, aku seneng\nbanget kalau Frigibax temenan sama Zangoose.{VAR:0114:01D2}"
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_175_012_sys_01",
+      "flags": 0,
+      "text": "Waktunya ngobrol sama Trainer lainnya!"
+    },
+    {
+      "index": 39,
+      "label": "msg_Ev_sub_175_012_sys_02",
+      "flags": 0,
+      "text": "Semua Trainer di Wild Zone 10 sudah diajak.\nSaatnya kembali ke pemberi tugas!"
+    },
+    {
+      "index": 40,
+      "label": "msg_2d33eebc0c109b474e5eb63a46ef7607",
+      "flags": 0,
+      "text": "{VAR:BDFF:0028}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_175_020_talk_01",
+      "flags": 0,
+      "text": "Jadi, gimana... gimana para Trainer itu?{VAR:0114:01CF}"
+    },
+    {
+      "index": 42,
+      "label": "msg_Ev_sub_175_020_talk_02",
+      "flags": 0,
+      "text": "Kedengarannya... menarik... tapi aku ragu.{VAR:0114:01CF}"
+    },
+    {
+      "index": 43,
+      "label": "msg_Ev_sub_175_020_talk_03",
+      "flags": 0,
+      "text": "Kakakku yang kuliah di Paldea bilang\nkatanya Bergmite suka berantem sama Frigibax...{VAR:0114:01CF}"
+    },
+    {
+      "index": 44,
+      "label": "msg_Ev_sub_175_020_talk_04",
+      "flags": 4,
+      "text": "Terus di alam terbuka? Bikin api unggun?\nKedengarannya bahaya banget!{VAR:0114:01CF}"
+    },
+    {
+      "index": 45,
+      "label": "msg_Ev_sub_175_020_talk_05",
+      "flags": 4,
+      "text": "Lagian, bukannya Zangoose itu Pokémon\nserem yang selalu ribut sama Seviper?{VAR:0114:01CF}"
+    },
+    {
+      "index": 46,
+      "label": "msg_Ev_sub_175_020_talk_06",
+      "flags": 0,
+      "text": "Maaf, tapi kayaknya aku nyerah aja nyari\nteman buat Frigibax...{VAR:0114:01CF}"
+    },
+    {
+      "index": 47,
+      "label": "msg_Ev_sub_175_020_talk_07",
+      "flags": 0,
+      "text": "Makasih udah ngobrol sama semua Trainer itu—\nhal yang nggak mungkin bisa kulakukan.{VAR:0114:01CF}"
+    },
+    {
+      "index": 48,
+      "label": "msg_Ev_sub_175_020_talk_08",
+      "flags": 0,
+      "text": "BABAX!!!"
+    },
+    {
+      "index": 49,
+      "label": "msg_Ev_sub_175_020_talk_09",
+      "flags": 0,
+      "text": "Frigibax! Kenapa? Kok kamu teriak-teriak?{VAR:0114:01CF}"
+    },
+    {
+      "index": 50,
+      "label": "msg_Ev_sub_175_020_select_01",
+      "flags": 4,
+      "text": "Kayaknya dia nggak senang"
+    },
+    {
+      "index": 51,
+      "label": "msg_Ev_sub_175_020_select_02",
+      "flags": 0,
+      "text": "Coba pikirin perasaan Frigibax"
+    },
+    {
+      "index": 52,
+      "label": "msg_Ev_sub_175_020_talk_10",
+      "flags": 0,
+      "text": "Tapi aku... maksudku, aku emang nggak\njago bergaul...{VAR:0114:01CF}"
+    },
+    {
+      "index": 53,
+      "label": "msg_Ev_sub_175_020_talk_11",
+      "flags": 0,
+      "text": "Kamu pasti Trainer-nya Frigibax! Mau main\nsama Bergmite?{VAR:0114:01D0}"
+    },
+    {
+      "index": 54,
+      "label": "msg_Ev_sub_175_020_talk_12",
+      "flags": 4,
+      "text": "Aku semangat banget mau berkemah sama\nFrigibax, jadi kuajak langsung ke sini!{VAR:0114:01D1}"
+    },
+    {
+      "index": 55,
+      "label": "msg_Ev_sub_175_020_talk_13",
+      "flags": 0,
+      "text": "Wah, lihat deh—Zangoose-ku juga kelihatan\nseneng banget!{VAR:0114:01D2}"
+    },
+    {
+      "index": 56,
+      "label": "msg_Ev_sub_175_020_talk_14",
+      "flags": 0,
+      "text": "Shaaa!"
+    },
+    {
+      "index": 57,
+      "label": "msg_Ev_sub_175_020_talk_16",
+      "flags": 0,
+      "text": "Bax!"
+    },
+    {
+      "index": 58,
+      "label": "msg_Ev_sub_175_020_talk_15",
+      "flags": 0,
+      "text": "{VAR:0100:0000}... A-aku harus gimana...?{VAR:0114:01CF}"
+    },
+    {
+      "index": 59,
+      "label": "msg_Ev_sub_175_020_select_03",
+      "flags": 0,
+      "text": "Frigibax kelihatan senang!"
+    },
+    {
+      "index": 60,
+      "label": "msg_Ev_sub_175_020_select_04",
+      "flags": 0,
+      "text": "Frigibax kelihatan semangat!"
+    },
+    {
+      "index": 61,
+      "label": "msg_Ev_sub_175_020_talk_17",
+      "flags": 4,
+      "text": "A-aku tahu... tapi ketemu banyak orang itu...\nBikin tertekan banget... Aku nggak bisa...{VAR:0114:01CF}"
+    },
+    {
+      "index": 62,
+      "label": "msg_Ev_sub_175_020_talk_18",
+      "flags": 0,
+      "text": "Nggak masalah! Kalau gitu, gimana kalau kita\nsantai aja sambil ngobrolin Pokémon?{VAR:0114:01D0}"
+    },
+    {
+      "index": 63,
+      "label": "msg_Ev_sub_175_020_talk_19",
+      "flags": 4,
+      "text": "Kalaupun kita nggak banyak ngomong, yang\npenting Pokémon kita senang, kan?{VAR:0114:01D1}"
+    },
+    {
+      "index": 64,
+      "label": "msg_Ev_sub_175_020_talk_20",
+      "flags": 4,
+      "text": "Aku bakal pamer soal Zangoose, jadi ceritain\njuga kehebatan Frigibax!{VAR:0114:01D2}"
+    },
+    {
+      "index": 65,
+      "label": "msg_Ev_sub_175_020_talk_21",
+      "flags": 4,
+      "text": "Ah... Baiklah. Kayaknya... boleh juga.{VAR:0114:01CF}"
+    },
+    {
+      "index": 66,
+      "label": "msg_Ev_sub_175_020_talk_22",
+      "flags": 0,
+      "text": "Bax!"
+    },
+    {
+      "index": 67,
+      "label": "msg_33d6c7fe001cd45c0a16467a33260584",
+      "flags": 0,
+      "text": "{VAR:BDFF:0043}"
+    },
+    {
+      "index": 68,
+      "label": "msg_Ev_sub_175_255_talk_01",
+      "flags": 4,
+      "text": "Aku masih introvert banget sih, tapi aku\nbakal usaha semampuku...{VAR:0114:01CF}"
+    },
+    {
+      "index": 69,
+      "label": "msg_Ev_sub_175_255_talk_02",
+      "flags": 0,
+      "text": "Bax!"
+    },
+    {
+      "index": 70,
+      "label": "msg_Ev_sub_175_255_talk_03",
+      "flags": 0,
+      "text": "Ayo kita saling kenal sambil ngobrolin\nPokémon!{VAR:0114:01D0}"
+    },
+    {
+      "index": 71,
+      "label": "msg_Ev_sub_175_255_talk_04",
+      "flags": 0,
+      "text": "Shiiink!"
+    },
+    {
+      "index": 72,
+      "label": "msg_Ev_sub_175_255_talk_05",
+      "flags": 4,
+      "text": "Kalaupun kita nggak banyak ngomong, yang\npenting Pokémon kita senang, kan?{VAR:0114:01D1}"
+    },
+    {
+      "index": 73,
+      "label": "msg_Ev_sub_175_255_talk_06",
+      "flags": 0,
+      "text": "Torrr..."
+    },
+    {
+      "index": 74,
+      "label": "msg_Ev_sub_175_255_talk_07",
+      "flags": 4,
+      "text": "Aku bakal pamer soal Zangoose, jadi ceritain\njuga kehebatan Frigibax!{VAR:0114:01D2}"
+    },
+    {
+      "index": 75,
+      "label": "msg_Ev_sub_175_255_talk_08",
+      "flags": 0,
+      "text": "Shaaa!"
+    }
+  ]
+}

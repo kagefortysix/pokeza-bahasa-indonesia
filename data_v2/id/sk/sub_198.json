@@ -1,0 +1,181 @@
+{
+  "category": "sk",
+  "stem": "sub_198",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_198.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_198_01_talk_01",
+      "flags": 0,
+      "text": "Selamat datang, {VAR:0100:0000}.{VAR:0114:01ED}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_198_01_talk_02",
+      "flags": 0,
+      "text": "Selamat datang, {VAR:0100:0000}.{VAR:0114:01EE}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_198_01_talk_03",
+      "flags": 0,
+      "text": "Kamu sudah bertemu banyak jenis Pokémon\nselama perjalananmu.{VAR:0114:01ED}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_198_01_talk_04",
+      "flags": 0,
+      "text": "Kamu sudah bertemu banyak jenis Pokémon\nselama perjalananmu.{VAR:0114:01EE}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_198_01_talk_05",
+      "flags": 4,
+      "text": "Apakah kamu mengenal Pokémon ini?{VAR:0114:01ED}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_198_01_talk_06",
+      "flags": 4,
+      "text": "Apakah kamu mengenal Pokémon ini?{VAR:0114:01EE}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_198_01_talk_07",
+      "flags": 0,
+      "text": "Ini adalah Latios.{VAR:0114:01ED}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_198_01_talk_08",
+      "flags": 0,
+      "text": "Ini adalah Latias.{VAR:0114:01EE}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_198_01_talk_09",
+      "flags": 4,
+      "text": "Ia sangat cerdas dan mampu memahami\nucapan manusia.{VAR:0114:01ED}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_198_01_talk_10",
+      "flags": 4,
+      "text": "Ia sangat cerdas dan mampu memahami\nucapan manusia.{VAR:0114:01EE}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_198_01_talk_11",
+      "flags": 4,
+      "text": "Ia bisa memakai telepati untuk mengetahui\nlokasi dan perasaan orang yang disayanginya.{VAR:0114:01ED}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_198_01_talk_12",
+      "flags": 4,
+      "text": "Ia bisa memakai telepati untuk mengetahui\nlokasi dan perasaan orang yang disayanginya.{VAR:0114:01EE}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_198_01_talk_13",
+      "flags": 0,
+      "text": "Kami ingin mengajakmu bertarung.{VAR:0114:01ED}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_198_01_talk_14",
+      "flags": 0,
+      "text": "Kami ingin mengajakmu bertarung.{VAR:0114:01EE}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_198_01_talk_15",
+      "flags": 4,
+      "text": "Apakah kamu sudah siap memulai?"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_198_01_select_01",
+      "flags": 0,
+      "text": "Siap banget!"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_198_01_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 17,
+      "label": "msg_b65b4d516e31a7a0a462d3b763d6abf8",
+      "flags": 0,
+      "text": "{VAR:BDFF:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_198_10_talk_01",
+      "flags": 4,
+      "text": "Apakah kamu sudah siap memulai?"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_198_10_select_01",
+      "flags": 0,
+      "text": "Siap banget!"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_198_10_select_02",
+      "flags": 0,
+      "text": "Tunggu sebentar"
+    },
+    {
+      "index": 21,
+      "label": "msg_bc8448915b8a8d77018458fb449c7973",
+      "flags": 0,
+      "text": "{VAR:BDFF:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_198_11_talk_01",
+      "flags": 0,
+      "text": "Luar biasa!{VAR:BE01}\nTerimalah Mega Stone ini.{VAR:0114:01ED}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_198_11_talk_02",
+      "flags": 0,
+      "text": "Luar biasa!{VAR:BE01}\nTerimalah Mega Stone ini.{VAR:0114:01EE}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_198_11_talk_03",
+      "flags": 4,
+      "text": "Semoga kita bertemu lagi—di suatu tempat,\nsuatu waktu.{VAR:0114:01ED}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_198_11_talk_04",
+      "flags": 4,
+      "text": "Semoga kita bertemu lagi—di suatu tempat,\nsuatu waktu.{VAR:0114:01EE}"
+    },
+    {
+      "index": 26,
+      "label": "msg_471033d5df95a9dd607e0a4fa702437b",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_198_255_talk_01",
+      "flags": 4,
+      "text": "Semoga kita bertemu lagi—di suatu tempat,\nsuatu waktu.{VAR:0114:01ED}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_198_255_talk_02",
+      "flags": 4,
+      "text": "Semoga kita bertemu lagi—di suatu tempat,\nsuatu waktu.{VAR:0114:01EE}"
+    }
+  ]
+}

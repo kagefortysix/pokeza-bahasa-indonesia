@@ -1,0 +1,853 @@
+{
+  "category": "script",
+  "stem": "taxi",
+  "rel_dat_path": "ik_message/dat/English/script/taxi.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_taxi_01",
+      "flags": 0,
+      "text": "Terima kasih telah memilih Lumi Cab! Tarifnya\ncuma {SYM:E300}710 ke mana pun di kota. Mau ke mana?"
+    },
+    {
+      "index": 1,
+      "label": "msg_taxi_01_nomaney",
+      "flags": 0,
+      "text": "Maaf, tidak bisa naik kalau tidak bawa uang!{VAR:BE01}\nAturan baru. Dulu kami tagih ongkos setelah\nsampai, tapi kadang malah pecah pertarungan..."
+    },
+    {
+      "index": 2,
+      "label": "msg_taxi_07",
+      "flags": 0,
+      "text": "Terima kasih telah memilih Lumi Cab! Tarifnya\ncuma {SYM:E300}710 ke mana pun di kota. Mau ke mana?"
+    },
+    {
+      "index": 3,
+      "label": "msg_taxi_07_nomaney",
+      "flags": 0,
+      "text": "Maaf, kamu tidak bisa naik taksi kami kalau\ntidak punya uangnya.{VAR:BE01}\nDulu sering ada masalah pertarungan pecah\nsaat penumpang tidak punya ongkosnya..."
+    },
+    {
+      "index": 4,
+      "label": "msg_taxi_08",
+      "flags": 0,
+      "text": "Terima kasih sudah pilih Lumi Cab! Cuma {SYM:E300}710\nke mana pun di kota ini. Mau ke mana?{VAR:0114:002F}"
+    },
+    {
+      "index": 5,
+      "label": "msg_taxi_09_nomaney",
+      "flags": 4,
+      "text": "Oh... Maaf sekali, tapi kami tidak bisa antar\nkecuali kamu punya uangnya.{VAR:BE01}\nAturan perusahaan, soalnya. Demi menghindari\nmasalah dengan pelanggan.{VAR:0114:002F}"
+    },
+    {
+      "index": 6,
+      "label": "msg_taxi_select_01",
+      "flags": 0,
+      "text": "Ya, mau!"
+    },
+    {
+      "index": 7,
+      "label": "msg_taxi_select_02",
+      "flags": 4,
+      "text": "Tidak usah, terima kasih"
+    },
+    {
+      "index": 8,
+      "label": "msg_taxi_select_01_01",
+      "flags": 4,
+      "text": "Lokasi utama"
+    },
+    {
+      "index": 9,
+      "label": "msg_taxi_select_01_02",
+      "flags": 4,
+      "text": "Plaza"
+    },
+    {
+      "index": 10,
+      "label": "msg_taxi_select_01_03",
+      "flags": 4,
+      "text": "Pokémon Center"
+    },
+    {
+      "index": 11,
+      "label": "msg_taxi_select_01_04",
+      "flags": 4,
+      "text": "Kafe"
+    },
+    {
+      "index": 12,
+      "label": "msg_taxi_select_01_05",
+      "flags": 4,
+      "text": "Restoran"
+    },
+    {
+      "index": 13,
+      "label": "msg_taxi_select_01_06",
+      "flags": 4,
+      "text": "Tujuan lain"
+    },
+    {
+      "index": 14,
+      "label": "msg_taxi_select_01_check_01",
+      "flags": 0,
+      "text": "Tepatnya ke mana?{VAR:0114:002F}"
+    },
+    {
+      "index": 15,
+      "label": "msg_taxi_select_01_check_02",
+      "flags": 0,
+      "text": "Tepatnya ke mana?"
+    },
+    {
+      "index": 16,
+      "label": "msg_taxi_select_01_check_03",
+      "flags": 0,
+      "text": "Tepatnya ke mana?"
+    },
+    {
+      "index": 17,
+      "label": "msg_taxi_select_01_01_01",
+      "flags": 0,
+      "text": "Gare de Lumiose"
+    },
+    {
+      "index": 18,
+      "label": "msg_taxi_select_01_01_02",
+      "flags": 0,
+      "text": "Pokémon Research Lab"
+    },
+    {
+      "index": 19,
+      "label": "msg_taxi_select_01_01_03",
+      "flags": 0,
+      "text": "Quasartico Inc."
+    },
+    {
+      "index": 20,
+      "label": "msg_taxi_select_01_01_04",
+      "flags": 0,
+      "text": "Lumiose Museum"
+    },
+    {
+      "index": 21,
+      "label": "msg_taxi_select_01_01_05",
+      "flags": 0,
+      "text": "Hotel Richissime"
+    },
+    {
+      "index": 22,
+      "label": "msg_taxi_select_01_01_06",
+      "flags": 0,
+      "text": "Hotel Z"
+    },
+    {
+      "index": 23,
+      "label": "msg_taxi_select_01_01_07",
+      "flags": 0,
+      "text": "Tempat lain"
+    },
+    {
+      "index": 24,
+      "label": "msg_taxi_select_01_02_01",
+      "flags": 0,
+      "text": "Centrico Plaza"
+    },
+    {
+      "index": 25,
+      "label": "msg_taxi_select_01_02_02",
+      "flags": 0,
+      "text": "Vert Plaza"
+    },
+    {
+      "index": 26,
+      "label": "msg_taxi_select_01_02_03",
+      "flags": 0,
+      "text": "Bleu Plaza"
+    },
+    {
+      "index": 27,
+      "label": "msg_taxi_select_01_02_04",
+      "flags": 0,
+      "text": "Jaune Plaza"
+    },
+    {
+      "index": 28,
+      "label": "msg_taxi_select_01_02_05",
+      "flags": 0,
+      "text": "Magenta Plaza"
+    },
+    {
+      "index": 29,
+      "label": "msg_taxi_select_01_02_06",
+      "flags": 0,
+      "text": "Rouge Plaza"
+    },
+    {
+      "index": 30,
+      "label": "msg_taxi_select_01_02_07",
+      "flags": 0,
+      "text": "Tempat lain"
+    },
+    {
+      "index": 31,
+      "label": "msg_taxi_select_01_03_01",
+      "flags": 0,
+      "text": "Vert Pokémon Center"
+    },
+    {
+      "index": 32,
+      "label": "msg_taxi_select_01_03_02",
+      "flags": 0,
+      "text": "Bleu Pokémon Center"
+    },
+    {
+      "index": 33,
+      "label": "msg_taxi_select_01_03_03",
+      "flags": 0,
+      "text": "Jaune Pokémon Center"
+    },
+    {
+      "index": 34,
+      "label": "msg_taxi_select_01_03_04",
+      "flags": 0,
+      "text": "Magenta Pokémon Center"
+    },
+    {
+      "index": 35,
+      "label": "msg_taxi_select_01_03_05",
+      "flags": 0,
+      "text": "Rouge Pokémon Center"
+    },
+    {
+      "index": 36,
+      "label": "msg_taxi_select_01_03_06",
+      "flags": 0,
+      "text": "Vernal Pokémon Center"
+    },
+    {
+      "index": 37,
+      "label": "msg_taxi_select_01_03_07",
+      "flags": 0,
+      "text": "Hibernal Pokémon Center"
+    },
+    {
+      "index": 38,
+      "label": "msg_taxi_select_01_03_08",
+      "flags": 0,
+      "text": "Magenta Plaza Pokémon Center"
+    },
+    {
+      "index": 39,
+      "label": "msg_taxi_select_01_03_09",
+      "flags": 0,
+      "text": "Centrico Pokémon Center"
+    },
+    {
+      "index": 40,
+      "label": "msg_taxi_select_01_03_10",
+      "flags": 0,
+      "text": "Tempat lain"
+    },
+    {
+      "index": 41,
+      "label": "msg_taxi_select_01_04_01",
+      "flags": 0,
+      "text": "Café Introversion"
+    },
+    {
+      "index": 42,
+      "label": "msg_taxi_select_01_04_02",
+      "flags": 0,
+      "text": "Café Cyclone"
+    },
+    {
+      "index": 43,
+      "label": "msg_taxi_select_01_04_03",
+      "flags": 0,
+      "text": "Café Classe"
+    },
+    {
+      "index": 44,
+      "label": "msg_taxi_select_01_04_04",
+      "flags": 0,
+      "text": "Café Woof"
+    },
+    {
+      "index": 45,
+      "label": "msg_taxi_select_01_04_05",
+      "flags": 0,
+      "text": "Café Soleil"
+    },
+    {
+      "index": 46,
+      "label": "msg_taxi_select_01_04_06",
+      "flags": 0,
+      "text": "Shutterbug Café"
+    },
+    {
+      "index": 47,
+      "label": "msg_taxi_select_01_04_07",
+      "flags": 0,
+      "text": "Café Rouleau"
+    },
+    {
+      "index": 48,
+      "label": "msg_taxi_select_01_04_08",
+      "flags": 0,
+      "text": "Café Gallant"
+    },
+    {
+      "index": 49,
+      "label": "msg_taxi_select_01_04_09",
+      "flags": 0,
+      "text": "Café Pokémon-Amie"
+    },
+    {
+      "index": 50,
+      "label": "msg_taxi_select_01_04_10",
+      "flags": 0,
+      "text": "Café Triste"
+    },
+    {
+      "index": 51,
+      "label": "msg_taxi_select_01_04_11",
+      "flags": 0,
+      "text": "Café Kizuna"
+    },
+    {
+      "index": 52,
+      "label": "msg_taxi_select_01_04_12",
+      "flags": 0,
+      "text": "Café Ultimo"
+    },
+    {
+      "index": 53,
+      "label": "msg_taxi_select_01_04_13",
+      "flags": 0,
+      "text": "Café Action!"
+    },
+    {
+      "index": 54,
+      "label": "msg_taxi_select_01_04_14",
+      "flags": 0,
+      "text": "Café Bataille"
+    },
+    {
+      "index": 55,
+      "label": "msg_taxi_select_01_04_15",
+      "flags": 0,
+      "text": "Nouveau Café"
+    },
+    {
+      "index": 56,
+      "label": "msg_taxi_select_01_04_16",
+      "flags": 512,
+      "text": "Nouveau Café (Truk No. 2)"
+    },
+    {
+      "index": 57,
+      "label": "msg_taxi_select_01_04_17",
+      "flags": 512,
+      "text": "Nouveau Café (Truk No. 3)"
+    },
+    {
+      "index": 58,
+      "label": "msg_taxi_select_01_04_18",
+      "flags": 0,
+      "text": "Tempat lain"
+    },
+    {
+      "index": 59,
+      "label": "msg_taxi_select_01_05_01",
+      "flags": 0,
+      "text": "Restaurant Le Nah"
+    },
+    {
+      "index": 60,
+      "label": "msg_taxi_select_01_05_02",
+      "flags": 0,
+      "text": "Restaurant Le Yeah"
+    },
+    {
+      "index": 61,
+      "label": "msg_taxi_select_01_05_03",
+      "flags": 0,
+      "text": "Restaurant Le Wow"
+    },
+    {
+      "index": 62,
+      "label": "msg_taxi_select_01_05_04",
+      "flags": 0,
+      "text": "Sushi High Roller"
+    },
+    {
+      "index": 63,
+      "label": "msg_taxi_select_01_05_05",
+      "flags": 0,
+      "text": "Tempat lain"
+    },
+    {
+      "index": 64,
+      "label": "msg_taxi_02",
+      "flags": 0,
+      "text": "Kalau begitu, kita berangkat!"
+    },
+    {
+      "index": 65,
+      "label": "msg_taxi_speech_01",
+      "flags": 0,
+      "text": "Seperti Z yang jadi huruf pamungkas,\nakulah sopir taksi terhebat! {ICON:Text_icon1}"
+    },
+    {
+      "index": 66,
+      "label": "msg_taxi_speech_02",
+      "flags": 0,
+      "text": "Mau pergi ke suatu tempat?\nLumi Cab siap mengantar! {ICON:Text_icon1}"
+    },
+    {
+      "index": 67,
+      "label": "msg_taxi_speech_03",
+      "flags": 0,
+      "text": "Kenapa tidak hemat waktu\nperjalananmu? Naik Lumi Cab! {ICON:Text_icon1}"
+    },
+    {
+      "index": 68,
+      "label": "msg_b31908b50848d23087be3ec57add1f62",
+      "flags": 0,
+      "text": "{VAR:BDFF:0044}"
+    },
+    {
+      "index": 69,
+      "label": "msg_taxi_z_01_start",
+      "flags": 4,
+      "text": "Kita berangkat.{VAR:0114:002F}"
+    },
+    {
+      "index": 70,
+      "label": "msg_taxi_z_01_01",
+      "flags": 0,
+      "text": "Wah, kamu beruntung, kawan. Aku punya catatan\nnol kecelakaan dan pelanggaran selama jadi sopir!{VAR:BE01}\nTentu bukan berarti selamanya bebas celaka,\ntapi aku bakal nyetir ekstra hati-hati.{VAR:BE01}\nAku tak boleh cedera kalau masih mau terus\nbertarung di Z-A Royale!{VAR:0114:002F}"
+    },
+    {
+      "index": 71,
+      "label": "msg_taxi_z_02_01",
+      "flags": 0,
+      "text": "Pernah kuberi tahu bagaimana aku bisa terus\nbebas kecelakaan, kawan?{VAR:BE01}\nJujur agak susah menjelaskannya... Saat menyetir,\nrasanya seperti aku melihat diriku dari atas,{VAR:BE00}\ntahu kan? Aku bisa melihat taksiku dari atas{VAR:BE00}\ndan semua hal yang terjadi di sekitarnya.{VAR:BE01}\nJadi aku aman di dekat kendaraan lain, bahkan\ntahu kalau ada Pokémon yang mau melompat keluar.{VAR:BE00}\nItu sebabnya aku jadi pengemudi yang aman.{VAR:0114:002F}"
+    },
+    {
+      "index": 72,
+      "label": "msg_taxi_z_03_01",
+      "flags": 0,
+      "text": "Eh, pernah kubilang aku dulu pembalap?{VAR:BE01}\nSerius! Aku dulu sering ikut balapan 24 jam.\nKamu tahu kan balapan seperti apa itu?{VAR:BE01}\nKami memutari trek yang sama berulang-ulang\nbuat menguji stabilitas mobil dan semacamnya.{VAR:BE01}\nSeru sih sebenarnya—memastikan mobil tetap\naman di situasi ekstrem, sambil berusaha{VAR:BE00}\nmemangkas waktu 0,1 detik lagi.{VAR:BE01}\nTapi kupikir lebih seru mengantar pelanggan\nke mana pun mereka mau, jadi aku pun{VAR:BE00}\npindah kerja dan jadi sopir taksi.{VAR:0114:002F}"
+    },
+    {
+      "index": 73,
+      "label": "msg_taxi_z_04_01",
+      "flags": 0,
+      "text": "Eh, kawan, pernah kuberi tahu apa hal paling\npenting bagi kami para sopir taksi?{VAR:BE01}\nJangan salah, banyak hal yang penting, tapi\nmemantau lalu lintas Lumiose itu jadi{VAR:BE00}\nprioritas utama bagi kami.{VAR:BE01}\nAku? Sudah hafal luar kepala—jalan mana yang\npadat dan jam berapa, semuanya. Lalu semua{VAR:BE00}\nberubah kalau turun hujan, misalnya—iya kan?{VAR:BE01}\nYa iyalah, jelas berubah. Soalnya ada Pokémon\nyang suka hujan dan ada yang tidak.{VAR:0114:002F}"
+    },
+    {
+      "index": 74,
+      "label": "msg_taxi_z_05_01",
+      "flags": 0,
+      "text": "Tahu nggak, aku pernah punya pengalaman keren\npas lagi narik. Mau dengar ceritanya?{VAR:BE01}\nCeritanya waktu orang masih bisa naik Gogoat\nShuttle buat keliling Lumiose.{VAR:BE01}\nTentu layanan itu harus dihentikan, gara-gara\nbanyak Pokémon baru tinggal di kota ini.{VAR:BE01}\nPokoknya, ada penumpangku yang bilang dia\npetugas dari International Police!{VAR:BE01}\nEh tahu nggak, dia masuk taksiku lalu bilang\n“ikuti mobil itu!”{VAR:BE01}\nKutahu itu saatnya aku unjuk gigi, kan? Soalnya\naku hafal Lumiose luar kepala.{VAR:BE01}\nJadinya gimana? Ya jelas kami berhasil menangkap\npenjahat yang kabur itu! Aku bahkan dapat{VAR:BE00}\npenghargaan atas peranku di kejadian itu!{VAR:0114:002F}"
+    },
+    {
+      "index": 75,
+      "label": "msg_taxi_z_06_01",
+      "flags": 0,
+      "text": "Eh, kawan, kamu tahu kecepatan terbang seekor\nSkarmory tanpa beban nggak?{VAR:BE01}\nMaaf, pertanyaannya random banget ya? Tapi\nmereka memang ngebut—di atas 180 mil per jam.{VAR:BE00}\nTerlalu cepat bahkan untuk dikejar taksiku.{VAR:BE01}\nTapi aku beneran pernah harus mengejar satu...\nYa, benar, aku kejar-kejaran sama Pokémon!{VAR:BE01}\nSkarmory itu coba kabur, tapi kupakai hafalan\nkota Lumiose serta keahlian menyetirku buat{VAR:BE00}\nmenghentikannya.{VAR:BE01}\nKupikir kalau dia terbang, aku ikut terbang!\nKuprediksi rutenya, kulompati tanjakan, dan{VAR:BE00}\nberhasil kudapat tangkapan yang mantap.{VAR:0114:002F}"
+    },
+    {
+      "index": 76,
+      "label": "msg_taxi_z_07_01",
+      "flags": 0,
+      "text": "Ngomong-ngomong, kamu tahu siapa yang menjaga\ntaksi kami tetap dalam kondisi prima?{VAR:BE01}\nMontir perusahaan, tentu saja! Ya, kebanyakan\nbegitu. Soalnya aku ini sopir independen,{VAR:BE00}\njadi aku harus merawat mobilku sendiri.{VAR:BE01}\nAku bukan cuma pengemudi andal—walau kelihatan\ntidak meyakinkan, aku juga montir yang lumayan!{VAR:BE01}\nMobilku belum pernah mogok karena rusak mesin.\nTeman-teman montirku sangat menghormatiku,{VAR:BE00}\nasal kamu tahu saja!{VAR:0114:002F}"
+    },
+    {
+      "index": 77,
+      "label": "msg_taxi_z_08_01",
+      "flags": 0,
+      "text": "Semoga tak keberatan dengar aku mengoceh,\nkawan, tapi sudah kubilang pertama kali aku{VAR:BE00}\nmenyetir mobil itu waktu umurku tiga tahun?{VAR:BE01}\nNah, balap Rhyhorn kan populer banget di Kalos?\nAyahku juga penggemar berat. Beliau ingin{VAR:BE00}\naku jadi pembalap Rhyhorn!{VAR:BE01}\nJadi aku dibolehkan keliling naik go-kart\nbiar aku terbiasa dengan kecepatannya.{VAR:BE01}\nItulah yang membentuk hidupku! Aku bisa ngedrift\ndan macam-macam tanpa diajari siapa pun.{VAR:BE01}\nBoleh dibilang aku berbakat di balik kemudi,\ntapi jadi sopir taksi cuma hal favorit keduaku{VAR:BE00}\ndalam hidup saat ini.{VAR:0114:002F}"
+    },
+    {
+      "index": 78,
+      "label": "msg_taxi_z_09_01",
+      "flags": 0,
+      "text": "Eh, kawan, kamu kenal sama Pokémon Trainer\nbernama Leon?{VAR:BE01}\nDia pelanggan yang unik, serius deh. Semua\ntahu dia gampang tersesat, tapi tak kusangka{VAR:BE00}\nitu terjadi saat dia naik taksiku!{VAR:BE01}\nPadahal kuanggap diriku salah satu sopir top\ndi Lumiose, dan aku hafal kota ini luar dalam.{VAR:BE01}\nTapi entah kenapa, pas Leon jadi penumpangku,\nada saja kejadian yang bikin kami makin jauh{VAR:BE00}\ndari tempat yang mau dituju!{VAR:BE01}\nAkhirnya Leon berhasil kuantar ke tujuannya,\ntapi astaga, pengalaman yang aneh banget...{VAR:0114:002F}"
+    },
+    {
+      "index": 79,
+      "label": "msg_taxi_z_10_01",
+      "flags": 0,
+      "text": "Pernah lihat taksi mengangkut Pokémon?{VAR:BE01}\nOh—kalau di dalam Poké Ball sih, taksi\nbisa muat banyak. Maksudku ini{VAR:BE00}\nPangoro liar.{VAR:BE01}\nWaktu itu aku nemu satu yang terluka parah—\npasti habis bertarung sama Pokémon lain.{VAR:BE01}\nAku tak tega meninggalkannya, jadi kunaikkan\nke atap taksi untuk dibawa ke Pokémon Center.{VAR:BE01}\nTapi lampu di atap mobil kayaknya bikin dia\nkesakitan, soalnya Pangoro itu mulai{VAR:BE00}\nmeronta-ronta.{VAR:BE01}\nKupakai kemampuan menyetirku ke Pokémon\nCenter secepat mungkin, dengan kecepatan{VAR:BE00}\npas batas maksimal sepanjang jalan!{VAR:BE01}\nLumayan jago juga aku nyetir, kalau boleh\nmemuji diri sendiri.{VAR:BE01}\nTapi semua Pokémon liar di kota ini...\nBenar-benar mengubah cara hidup kita di sini.{VAR:0114:002F}"
+    },
+    {
+      "index": 80,
+      "label": "msg_taxi_z_11_01",
+      "flags": 0,
+      "text": "Ngomong-ngomong, Sobat—rasanya kamu salah\nsatu Trainer di Z-A Royale, ya?{VAR:BE01}\nSeru banget, kan? Aku juga ikutan, tapi\nsusah setengah mati menang di laga{VAR:BE00}\npromosi. Sekarang aku dijuluki Le Z Éternel.{VAR:BE01}\nTetap saja, pengalamannya seru luar biasa.\nTakkan kulewatkan demi apa pun.{VAR:0114:002F}"
+    },
+    {
+      "index": 81,
+      "label": "msg_taxi_z_12_01",
+      "flags": 4,
+      "text": "Kamu Pokémon Trainer, Sobat? Kebetulan aku\njuga Trainer, tapi jujur aku kurang jago.{VAR:BE01}\nPas menyetir, aku bisa lihat semuanya—mobil\nlain, sekitarku—seolah melihat dari atas.{VAR:BE01}\nTapi pas pertarungan Pokémon, di kepalaku\ncuma ada cara mengalahkan Pokémon di depanku.{VAR:BE00}\nMenurutmu aku harus gimana?{VAR:0114:002F}"
+    },
+    {
+      "index": 82,
+      "label": "msg_taxi_z_13_01",
+      "flags": 4,
+      "text": "Kamu Pokémon Trainer, Sobat? Kebetulan aku\njuga seorang Trainer.{VAR:BE01}\nAku sudah hafal semua kecocokan tipe, tapi\nitu ribet banget! Langsung buyar dari{VAR:BE00}\nkepalaku begitu pertarungan dimulai.{VAR:0114:002F}"
+    },
+    {
+      "index": 83,
+      "label": "msg_taxi_z_14_01",
+      "flags": 4,
+      "text": "Kamu ikutan Z-A Royale? Gimana hasil laga\npromosimu sejauh ini?{VAR:BE01}\nKalau aku sih nggak pernah menang. Kelamaan\ndi Rank Z sampai dijuluki Le Z Éternel.{VAR:BE01}\nSebenarnya aku nggak masalah diledek sedikit,\ntapi aku nggak terima kalau mereka mengejek{VAR:BE00}\nPokémon-ku. Mereka selalu berusaha maksimal!{VAR:0114:002F}"
+    },
+    {
+      "index": 84,
+      "label": "msg_taxi_z_15_01",
+      "flags": 4,
+      "text": "Kamu ikutan Z-A Royale? Aku sendiri lagi\nkecanduan banget sama ajang itu.{VAR:BE01}\nDulu kerjaan yang bikin aku semangat, tapi\nsekarang pikiranku cuma Z-A Royale.{VAR:BE00}\nRasanya kayak mengkhianati orang tersayang.{VAR:BE01}\nSudah lama banget taksiku nggak kucuci...\nSemoga dia nggak marah sama aku.{VAR:0114:002F}"
+    },
+    {
+      "index": 85,
+      "label": "msg_taxi_z_16_01",
+      "flags": 0,
+      "text": "Hei, Sobat, kamu tahu detektif yang namanya\nEmma?{VAR:BE01}\nDia masih muda, tapi detektif yang brilian.\nWalau dia lebih mengandalkan kekuatan fisik{VAR:BE00}\ndan keahlian Trainer daripada deduksi{VAR:BE00}\nuntuk memecahkan kasus.{VAR:BE01}\nAksinya melawan pencuri seni yang mencoba\nmerampok Lumiose Museum masih sering dibahas!{VAR:BE01}\nJadi, ada komplotan pencuri yang memakai\nPokémon untuk menyusup ke museum dan{VAR:BE00}\nmerampok tempat itu. Tapi pas mau kabur,{VAR:BE00}\nEmma sudah berdiri menunggu mereka.{VAR:BE01}\nSeolah-olah dia habis memakai Future Sight!{VAR:BE01}\nAkhirnya para pencuri tertangkap semua, dan\nsejak itu tak ada yang berani merampok lagi—{VAR:BE00}\nwalau Pokémon kadang masih menyelinap masuk.{VAR:0114:002F}"
+    },
+    {
+      "index": 86,
+      "label": "msg_taxi_z_17_01",
+      "flags": 0,
+      "text": "Kamu sudah di sini pas ada parade besar itu,\nSobat?{VAR:BE01}\nDulu banyak kejadian di Lumiose—malah di\nseluruh region Kalos.{VAR:BE01}\nAda kelompok bernama Team Flare, dan mereka\nmengaktifkan sesuatu bernama ultimate weapon...{VAR:BE01}\nSampai ada yang mengira dunia mau kiamat.\nLalu seorang Profesor Pokémon merencanakan{VAR:BE00}\nparade besar untuk menghibur warga, tapi...{VAR:BE01}\nYah, nggak terlalu mempan. Orang-orang masih\ntakut, dan mulai meninggalkan Lumiose.{VAR:BE01}\nSalah satu alasan ada rencana tata ulang\nadalah menghentikan kepergian warga. Rencana itu{VAR:BE00}\nawal perubahan besar bagi kota ini.{VAR:0114:002F}"
+    },
+    {
+      "index": 87,
+      "label": "msg_taxi_z_18_01",
+      "flags": 0,
+      "text": "Hei, kamu pernah dengar soal hantu di\nLumiose?{VAR:BE01}\nKatanya ada lift di sebuah gedung...\nNaiklah ke lantai dua, dan begitu kamu{VAR:BE00}\nkeluar, tiba-tiba ada gadis muncul di{VAR:BE00}\nbelakangmu dan berkata, \"Bukan, bukan kamu...\"{VAR:BE00}\nLalu dia lenyap!{VAR:BE01}\nDulu aku sering banget dengar cerita itu,\ntapi aku dan teman-teman sopir taksi bilang{VAR:BE00}\nkami tak pernah dengar lagi sejak semua{VAR:BE00}\nPokémon mulai tinggal di sini.{VAR:BE01}\nTapi belakangan ini ada cerita baru...\nTentang gadis yang entah bagaimana naik{VAR:BE00}\ntaksimu tanpa pernah kamu persilakan.{VAR:BE01}\nKatanya dia cuma bilang, \"Kamu juga bukan...\"{VAR:0114:002F}"
+    },
+    {
+      "index": 88,
+      "label": "msg_taxi_z_19_01",
+      "flags": 0,
+      "text": "Pernah dengar kisah tentang Mega Evolution\npertama di Kalos?{VAR:BE01}\nKonon, dulu sekali, ada Trainer bersama\nLucario berkunjung ke Tower of Mastery.{VAR:BE01}\nSaat berada di sekitar sana, mereka\nmenemukan dua batu aneh.{VAR:BE01}\nTernyata, yang satu itu Key Stone, sama\nseperti yang ada di Mega Ring.{VAR:BE01}\nSatunya lagi Mega Stone, sama seperti yang\nbisa kamu berikan ke Pokémon-mu!{VAR:0114:002F}"
+    },
+    {
+      "index": 89,
+      "label": "msg_taxi_z_20_01",
+      "flags": 0,
+      "text": "Tahu nggak, Sobat, dulu aku pernah bertemu\npengembara penyair, dan dia bercerita begini.{VAR:BE01}\n“Region Kalos, yang kini dipuja indah,\nDari masa silam menyimpan kisah kelam.{VAR:BE01}\nDuka perang mengetuk tiap pintu rumah,\nHingga manusia dan Pokémon tak lagi tahan,{VAR:BE00}\nTiga ribu tahun silam, di tanah ini.{VAR:BE01}\nBegitu banyak nyawa gugur—insan maupun ’mon.\nSeakan malam takkan pernah menjemput fajar.{VAR:BE01}\nTiada indah, tiada suka di masa lampau;\nHanya perih perpisahan yang tersisa{VAR:BE00}\nBagi para korban perang Kalos purba.{VAR:BE01}\nDuka manusia bawa akhir, bumi pun terbelah,\nPerang berakhir dalam kilatan cahaya.{VAR:BE01}\nMurka ’mon bawa akhir, auman penuh amarah,\nPetir menyambar mengakhiri peperangan—{VAR:BE00}\nDerita panjang Kalos akhirnya sirna.{VAR:BE01}\nSeorang pria, melewati semua, hidup terus.\nPada Pokémon yang hilang, hatinya terus terpaut.{VAR:BE01}\nSeorang pria, melewati semua, hidup terus.\nMencari hatinya yang lama sirna dan pergi.{VAR:BE01}\nAkhirnya jerih payahnya menuntaskan tugas.\nKebaikan melimpah mengalir dari hatinya,{VAR:BE00}\nBersama Pokémon-nya, takkan terpisah lagi.”{VAR:BE01}\nKebayang nggak berkelana tiga ribu tahun?\nKayaknya aku sih nggak bakal sanggup...{VAR:BE00}\nYah, mungkin bisa kalau naik taksiku.{VAR:0114:002F}"
+    },
+    {
+      "index": 90,
+      "label": "msg_taxi_z_stop_01",
+      "flags": 4,
+      "text": "Oh, hei, ini tempat tujuanmu!{VAR:0114:002F}"
+    },
+    {
+      "index": 91,
+      "label": "msg_taxi_z_stop_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kita sudah sampai {VAR:01D3:0002},\nsesuai permintaan.{VAR:BE01}\nOngkosnya jadi {SYM:E300}710, ya!{VAR:0114:002F}"
+    },
+    {
+      "index": 92,
+      "label": "msg_taxi_z_stop_04",
+      "flags": 0,
+      "text": "Eh, sebentar... Nggak nyangka peserta yang cari\nduit di Z-A Royale bisa kekurangan uang.{VAR:0114:002F}"
+    },
+    {
+      "index": 93,
+      "label": "msg_taxi_z_stop_03",
+      "flags": 0,
+      "text": "Sampai jumpa lagi nanti, ya!{VAR:0114:002F}"
+    },
+    {
+      "index": 94,
+      "label": "msg_4f4af86928ba53e2b847e19fa63fbc99",
+      "flags": 0,
+      "text": "{VAR:BDFF:005E}"
+    },
+    {
+      "index": 95,
+      "label": "msg_taxi_01_start",
+      "flags": 0,
+      "text": "Kalau begitu, kita berangkat!"
+    },
+    {
+      "index": 96,
+      "label": "msg_taxi_01_01",
+      "flags": 0,
+      "text": "Eh, Bos, tahu nggak kalau Prism Tower sudah\nbeberapa kali direnovasi dan dipugar?{VAR:BE01}\nKudengar... kerangkanya? Strukturnya? Bagian\ndalamnya, apa pun sebutannya, itu tua banget."
+    },
+    {
+      "index": 97,
+      "label": "msg_taxi_01_02",
+      "flags": 0,
+      "text": "Tahu nggak, Gare de Lumiose itu dibangun\nempat tahun lalu sebagai bagian jalur kereta{VAR:BE00}\nyang menghubungkan Lumiose ke bandara?{VAR:BE01}\nLucunya, cuma Pokémon yang datang ke acara\nperesmiannya! Senang sih mereka suka kereta,{VAR:BE00}\ntapi Pokémon kan nggak bayar ongkos..."
+    },
+    {
+      "index": 98,
+      "label": "msg_taxi_01_03",
+      "flags": 0,
+      "text": "Tahu nggak kalau tiap jurus Pokémon punya\narea serangannya sendiri, Bos?{VAR:BE01}\nKatanya, jurus dengan area serangan luas bisa\nmenyerang banyak lawan sekaligus!"
+    },
+    {
+      "index": 99,
+      "label": "msg_taxi_01_04",
+      "flags": 0,
+      "text": "Kamu tahu kan Mega Power terisi setiap kali\nPokémon pakai jurus, Bos?{VAR:BE01}\nNah, begini... Kata orang-orang, Pokémon tidak\nmendapat banyak Mega Power kalau posisi{VAR:BE00}\nTrainer-nya jauh!"
+    },
+    {
+      "index": 100,
+      "label": "msg_taxi_01_05",
+      "flags": 0,
+      "text": "Hei, Bos, kamu sudah pernah ketemu sopir\nbernama Zach belum?{VAR:BE01}\nDia temanku yang juga kerja sebagai sopir\ntaksi, tapi sekarang obrolannya cuma Z-A Royale.{VAR:BE00}\nJarang banget narik sekarang, tahu nggak?{VAR:BE01}\nMalah orang-orang bilang hoki banget kalau\nbisa naik taksinya, saking langkanya.{VAR:BE01}\nApalagi, kudengar dia juga nggak jago-jago\namat di Z-A Royale. Memang suka sesuatu{VAR:BE00}\nbelum tentu bikin jago, ya kan?{VAR:BE01}\nMungkin kamu bakal ketemu dia nanti pas\nbertarung di Z-A Royale."
+    },
+    {
+      "index": 101,
+      "label": "msg_taxi_01_06",
+      "flags": 0,
+      "text": "Ngomong-ngomong, Bos, kamu tahu restoran\nenak di sekitar Lumiose sini?{VAR:BE01}\nIya, aku tahu, pasti dikira sopir taksi tuh\ntahu segala soal tempat makan begitu.{VAR:BE01}\nTapi masalahnya aku bisa ke mana aja naik\nmobil, jadi ujung-ujungnya selalu mampir ke{VAR:BE00}\ntempat terpencil yang sepi.{VAR:BE01}\nPenumpangku sering tanya tempat makan hits\ndi sekitar sini, padahal sebenarnya aku{VAR:BE00}\nsendiri yang pengin tahu!{VAR:BE01}\nNgomong-ngomong—mau tahu apa yang paling\ndicari sopir taksi pas milih tempat makan?{VAR:BE01}\nParkiran yang aman supaya mobil nggak\ndirusak Pokémon liar, itu jawabannya!"
+    },
+    {
+      "index": 102,
+      "label": "msg_taxi_01_07",
+      "flags": 0,
+      "text": "... ... ...\n... ... ...{VAR:BE01}\n... ... ...\n... ... ...{VAR:BE01}\n... ... ...\n... ... ...{VAR:BE01}\n... ... ...\n... ... ..."
+    },
+    {
+      "index": 103,
+      "label": "msg_taxi_01_08",
+      "flags": 0,
+      "text": "Hei, anu, Bos, apa kamu...{VAR:BE01}\nAh, nggak jadi deh. Pasti bukan apa-apa."
+    },
+    {
+      "index": 104,
+      "label": "msg_taxi_01_09",
+      "flags": 0,
+      "text": "Sudah kubilang belum aku hobi bikin kari, Bos?\nHobi beneran lho. Aku bahkan pesan semua{VAR:BE00}\nrempah-rempahnya langsung dari region Galar."
+    },
+    {
+      "index": 105,
+      "label": "msg_taxi_01_10",
+      "flags": 0,
+      "text": "Pernah lihat Shiny Pokémon, Bos? Aku pernah\nlihat satu pas lagi antar penumpang.{VAR:BE01}\nTapi orangnya lagi buru-buru—aku nggak bisa\nminggir buat tangkap Pokémon. Sebel banget{VAR:BE00}\nnggak sih kalau kejadian kayak gitu?"
+    },
+    {
+      "index": 106,
+      "label": "msg_taxi_01_stop_01",
+      "flags": 4,
+      "text": "Wah, kita hampir sampai! Waktu cepat berlalu\nkalau sambil ngobrol, ya nggak?"
+    },
+    {
+      "index": 107,
+      "label": "msg_taxi_01_stop_02",
+      "flags": 4,
+      "text": "Oke deh, kita sudah sampai, Bos! Selamat\nsampai {VAR:01D3:0002}!{VAR:BE01}\nOngkosnya jadi, eeem... {SYM:E300}710."
+    },
+    {
+      "index": 108,
+      "label": "msg_taxi_01_stop_04",
+      "flags": 0,
+      "text": "Hei, gimana sih?! Uangmu nggak cukup nih!"
+    },
+    {
+      "index": 109,
+      "label": "msg_taxi_01_stop_03",
+      "flags": 4,
+      "text": "Sampai ketemu lagi nanti, ya!"
+    },
+    {
+      "index": 110,
+      "label": "msg_362ee673dfad4db7e16d7eea222374f0",
+      "flags": 0,
+      "text": "{VAR:BDFF:006E}"
+    },
+    {
+      "index": 111,
+      "label": "msg_taxi_02_start",
+      "flags": 0,
+      "text": "Pastikan sabuk pengamanmu terpasang."
+    },
+    {
+      "index": 112,
+      "label": "msg_taxi_02_01",
+      "flags": 0,
+      "text": "Ngomong-ngomong, suka Sushi High Roller?{VAR:BE01}\nAku kadang makan di sana, tapi selalu tergoda\npesan paket menu lengkapnya. Pertarungan{VAR:BE00}\nPokémon-nya menyita seluruh jam istirahatku!{VAR:BE01}\nKudengar Sushi High Roller punya cabang di\nregion lain juga, lho."
+    },
+    {
+      "index": 113,
+      "label": "msg_taxi_02_02",
+      "flags": 0,
+      "text": "Tahu nggak kalau Gare de Lumiose pernah\ndipakai syuting film? Bintangnya aktor top juga.{VAR:BE01}\nOrang-orang berdatangan dari mana-mana demi\nmelihatnya. Ramai banget suasana di sini!"
+    },
+    {
+      "index": 114,
+      "label": "msg_taxi_02_03",
+      "flags": 0,
+      "text": "Kamu tahu nggak kalau tiap jurus Pokémon\npunya jarak serangannya masing-masing?{VAR:BE01}\nArtinya, jurus bisa meleset nggak mengenai\nlawan kalau jarak mereka cukup jauh!{VAR:BE01}\nJadi hal penting saat memilih jurus adalah\nmemastikan lawanmu berada dalam jangkauan."
+    },
+    {
+      "index": 115,
+      "label": "msg_taxi_02_04",
+      "flags": 0,
+      "text": "Kamu tahu kan Pokémon butuh sedikit waktu\nsebelum bisa memakai jurus yang sama lagi?{VAR:BE01}\nNah, kudengar kalau Pokémon punya stat Speed\ntinggi, waktu tunggu itu jadi agak berkurang!"
+    },
+    {
+      "index": 116,
+      "label": "msg_taxi_02_05",
+      "flags": 0,
+      "text": "Kamu pasti tahu ada banyak cara bagi Pokémon\nuntuk berevolusi, tapi tahu nggak kalau ada{VAR:BE00}\nPokémon yang tak mau berevolusi kecuali{VAR:BE00}\nkamu sangat akrab dengan mereka?{VAR:BE01}\nKalau ingin lebih akrab dengan Pokémon-mu,\ncara terbaiknya adalah nongkrong bareng di kafe!"
+    },
+    {
+      "index": 117,
+      "label": "msg_taxi_02_06",
+      "flags": 0,
+      "text": "Hei, pernah dengar soal secangkir kopi yang\nharganya {SYM:E300}100.000?{VAR:BE01}\nAku sih jelas belum pernah coba, tapi jadi\npenasaran juga gimana rasanya..."
+    },
+    {
+      "index": 118,
+      "label": "msg_taxi_02_07",
+      "flags": 0,
+      "text": "Sudah pakai Box untuk menyimpan Pokémon-mu?\nSatu Box bisa menampung sampai 30 Pokémon!{VAR:BE01}\nAwalnya kamu cuma punya delapan Box, tapi\njangan khawatir—makin banyak Pokémon yang{VAR:BE00}\nkamu simpan, makin banyak Box yang terbuka.{VAR:BE01}\nOh ya, kamu juga bisa menukar posisi\nseluruh isi Box sekaligus!"
+    },
+    {
+      "index": 119,
+      "label": "msg_taxi_02_08",
+      "flags": 0,
+      "text": "Eh, sudah kubilang belum aku jago banget\nbikin sandwich? Semua bahannya bahkan aku{VAR:BE00}\ndatangkan langsung dari region Paldea!"
+    },
+    {
+      "index": 120,
+      "label": "msg_taxi_02_09",
+      "flags": 0,
+      "text": "Agak tiba-tiba nih, tapi tahu kan beberapa\norang suka canggung kalau terlalu hening?{VAR:BE01}\nNah, aku dapat penumpang begitu, jadi kuajak\nmain tebak-tebakan nama Pokémon.{VAR:BE01}\n\"Ayo sebutkan semua Pokémon yang nggak\nbisa berevolusi!\" kataku.{VAR:BE01}\nCoba tebak Pokémon apa yang pertama disebut?\nEevee.{VAR:BE01}\n...Iya, suasananya langsung canggung banget."
+    },
+    {
+      "index": 121,
+      "label": "msg_taxi_02_10",
+      "flags": 0,
+      "text": "Jadi, kamu naik sendirian hari ini, kan?\n...Nggak, nggak ada apa-apa kok.{VAR:BE01}\nEh, maaf ya nanya terus soal ini, tapi kamu\nMEMANG naik taksi ini sendirian, kan?{VAR:BE01}\nOh... jangan dipikirkan. Mungkin aku cuma\nsalah lihat..."
+    },
+    {
+      "index": 122,
+      "label": "msg_taxi_02_stop_01",
+      "flags": 4,
+      "text": "Nah, tempat tujuanmu sudah di depan."
+    },
+    {
+      "index": 123,
+      "label": "msg_taxi_02_stop_02",
+      "flags": 4,
+      "text": "Semoga perjalananmu menyenangkan!\nKita sudah sampai {VAR:01D3:0002}!{VAR:BE01}\nOngkosnya {SYM:E300}710, terima kasih."
+    },
+    {
+      "index": 124,
+      "label": "msg_taxi_02_stop_04",
+      "flags": 0,
+      "text": "Hei, tunggu dulu! Uangmu tidak cukup\nuntuk bayar ongkosnya! Aduh, gimana sih..."
+    },
+    {
+      "index": 125,
+      "label": "msg_taxi_02_stop_03",
+      "flags": 0,
+      "text": "Sampai jumpa lagi!"
+    },
+    {
+      "index": 126,
+      "label": "msg_aeeaefef3dd85028234f70984d692f96",
+      "flags": 0,
+      "text": "{VAR:BDFF:007E}"
+    },
+    {
+      "index": 127,
+      "label": "msg_829b92e4ac8d07a852ce40de199bcff2",
+      "flags": 0,
+      "text": "{VAR:BDFF:007F}"
+    },
+    {
+      "index": 128,
+      "label": "msg_569213af1aa11820a69aabbdf8329e9b",
+      "flags": 0,
+      "text": "{VAR:BDFF:0080}"
+    },
+    {
+      "index": 129,
+      "label": "msg_fd832d5d4d3fdcbcd31c3b61100a3833",
+      "flags": 0,
+      "text": "{VAR:BDFF:0081}"
+    },
+    {
+      "index": 130,
+      "label": "msg_7c2b560fa2b0083bee994450e909dc0e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0082}"
+    },
+    {
+      "index": 131,
+      "label": "msg_9def04546398e0942320843cee96400e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0083}"
+    },
+    {
+      "index": 132,
+      "label": "msg_2f9920b22036c638047c1e8a2f17cc5e",
+      "flags": 0,
+      "text": "{VAR:BDFF:0084}"
+    },
+    {
+      "index": 133,
+      "label": "msg_b43b073f10193f959e52116c65bfd6ce",
+      "flags": 0,
+      "text": "{VAR:BDFF:0085}"
+    },
+    {
+      "index": 134,
+      "label": "msg_aa67413a34ae67eb8e2c0599e2295d19",
+      "flags": 0,
+      "text": "{VAR:BDFF:0086}"
+    },
+    {
+      "index": 135,
+      "label": "msg_a2d8f9368d323d8335261c625f748f99",
+      "flags": 0,
+      "text": "{VAR:BDFF:0087}"
+    },
+    {
+      "index": 136,
+      "label": "msg_0553079e7fd0ea083a1a529217a1b1f1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0088}"
+    },
+    {
+      "index": 137,
+      "label": "msg_ca4e8b39b627b1e50369dc6deafdbcbe",
+      "flags": 0,
+      "text": "{VAR:BDFF:0089}"
+    },
+    {
+      "index": 138,
+      "label": "msg_42f5ecd358b77b70d5293ed346dcd4da",
+      "flags": 0,
+      "text": "{VAR:BDFF:008A}"
+    },
+    {
+      "index": 139,
+      "label": "msg_1de938dc1eedead2c21a83119ebadd9e",
+      "flags": 0,
+      "text": "{VAR:BDFF:008B}"
+    },
+    {
+      "index": 140,
+      "label": "msg_78d8c2d306ab503d33a50499d8493574",
+      "flags": 0,
+      "text": "{VAR:BDFF:008C}"
+    }
+  ]
+}

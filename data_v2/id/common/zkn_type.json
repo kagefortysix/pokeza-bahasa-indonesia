@@ -1,0 +1,6499 @@
+{
+  "category": "common",
+  "stem": "zkn_type",
+  "rel_dat_path": "ik_message/dat/English/common/zkn_type.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "ZKN_TYPE_000",
+      "flags": 0,
+      "text": "Pokémon ?????"
+    },
+    {
+      "index": 1,
+      "label": "ZKN_TYPE_001",
+      "flags": 0,
+      "text": "Pokémon Biji"
+    },
+    {
+      "index": 2,
+      "label": "ZKN_TYPE_002",
+      "flags": 0,
+      "text": "Pokémon Biji"
+    },
+    {
+      "index": 3,
+      "label": "ZKN_TYPE_003",
+      "flags": 0,
+      "text": "Pokémon Biji"
+    },
+    {
+      "index": 4,
+      "label": "ZKN_TYPE_004",
+      "flags": 0,
+      "text": "Pokémon Kadal"
+    },
+    {
+      "index": 5,
+      "label": "ZKN_TYPE_005",
+      "flags": 0,
+      "text": "Pokémon Api"
+    },
+    {
+      "index": 6,
+      "label": "ZKN_TYPE_006",
+      "flags": 0,
+      "text": "Pokémon Api"
+    },
+    {
+      "index": 7,
+      "label": "ZKN_TYPE_007",
+      "flags": 0,
+      "text": "Pokémon Kura-kura Kecil"
+    },
+    {
+      "index": 8,
+      "label": "ZKN_TYPE_008",
+      "flags": 0,
+      "text": "Pokémon Kura-kura"
+    },
+    {
+      "index": 9,
+      "label": "ZKN_TYPE_009",
+      "flags": 0,
+      "text": "Pokémon Kerang"
+    },
+    {
+      "index": 10,
+      "label": "ZKN_TYPE_010",
+      "flags": 0,
+      "text": "Pokémon Ulat"
+    },
+    {
+      "index": 11,
+      "label": "ZKN_TYPE_011",
+      "flags": 0,
+      "text": "Pokémon Kepompong"
+    },
+    {
+      "index": 12,
+      "label": "ZKN_TYPE_012",
+      "flags": 0,
+      "text": "Pokémon Kupu-kupu"
+    },
+    {
+      "index": 13,
+      "label": "ZKN_TYPE_013",
+      "flags": 0,
+      "text": "Pokémon Ulat Berbulu"
+    },
+    {
+      "index": 14,
+      "label": "ZKN_TYPE_014",
+      "flags": 0,
+      "text": "Pokémon Kepompong"
+    },
+    {
+      "index": 15,
+      "label": "ZKN_TYPE_015",
+      "flags": 0,
+      "text": "Pokémon Lebah Racun"
+    },
+    {
+      "index": 16,
+      "label": "ZKN_TYPE_016",
+      "flags": 0,
+      "text": "Pokémon Burung Kecil"
+    },
+    {
+      "index": 17,
+      "label": "ZKN_TYPE_017",
+      "flags": 0,
+      "text": "Pokémon Burung"
+    },
+    {
+      "index": 18,
+      "label": "ZKN_TYPE_018",
+      "flags": 0,
+      "text": "Pokémon Burung"
+    },
+    {
+      "index": 19,
+      "label": "ZKN_TYPE_019",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 20,
+      "label": "ZKN_TYPE_020",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 21,
+      "label": "ZKN_TYPE_021",
+      "flags": 0,
+      "text": "Pokémon Burung Kecil"
+    },
+    {
+      "index": 22,
+      "label": "ZKN_TYPE_022",
+      "flags": 0,
+      "text": "Pokémon Paruh"
+    },
+    {
+      "index": 23,
+      "label": "ZKN_TYPE_023",
+      "flags": 0,
+      "text": "Pokémon Ular"
+    },
+    {
+      "index": 24,
+      "label": "ZKN_TYPE_024",
+      "flags": 0,
+      "text": "Pokémon Kobra"
+    },
+    {
+      "index": 25,
+      "label": "ZKN_TYPE_025",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 26,
+      "label": "ZKN_TYPE_026",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 27,
+      "label": "ZKN_TYPE_027",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 28,
+      "label": "ZKN_TYPE_028",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 29,
+      "label": "ZKN_TYPE_029",
+      "flags": 0,
+      "text": "Pokémon Jarum Racun"
+    },
+    {
+      "index": 30,
+      "label": "ZKN_TYPE_030",
+      "flags": 0,
+      "text": "Pokémon Jarum Racun"
+    },
+    {
+      "index": 31,
+      "label": "ZKN_TYPE_031",
+      "flags": 0,
+      "text": "Pokémon Bor"
+    },
+    {
+      "index": 32,
+      "label": "ZKN_TYPE_032",
+      "flags": 0,
+      "text": "Pokémon Jarum Racun"
+    },
+    {
+      "index": 33,
+      "label": "ZKN_TYPE_033",
+      "flags": 0,
+      "text": "Pokémon Jarum Racun"
+    },
+    {
+      "index": 34,
+      "label": "ZKN_TYPE_034",
+      "flags": 0,
+      "text": "Pokémon Bor"
+    },
+    {
+      "index": 35,
+      "label": "ZKN_TYPE_035",
+      "flags": 0,
+      "text": "Pokémon Peri"
+    },
+    {
+      "index": 36,
+      "label": "ZKN_TYPE_036",
+      "flags": 0,
+      "text": "Pokémon Peri"
+    },
+    {
+      "index": 37,
+      "label": "ZKN_TYPE_037",
+      "flags": 0,
+      "text": "Pokémon Rubah"
+    },
+    {
+      "index": 38,
+      "label": "ZKN_TYPE_038",
+      "flags": 0,
+      "text": "Pokémon Rubah"
+    },
+    {
+      "index": 39,
+      "label": "ZKN_TYPE_039",
+      "flags": 0,
+      "text": "Pokémon Balon"
+    },
+    {
+      "index": 40,
+      "label": "ZKN_TYPE_040",
+      "flags": 0,
+      "text": "Pokémon Balon"
+    },
+    {
+      "index": 41,
+      "label": "ZKN_TYPE_041",
+      "flags": 0,
+      "text": "Pokémon Kelelawar"
+    },
+    {
+      "index": 42,
+      "label": "ZKN_TYPE_042",
+      "flags": 0,
+      "text": "Pokémon Kelelawar"
+    },
+    {
+      "index": 43,
+      "label": "ZKN_TYPE_043",
+      "flags": 0,
+      "text": "Pokémon Gulma"
+    },
+    {
+      "index": 44,
+      "label": "ZKN_TYPE_044",
+      "flags": 0,
+      "text": "Pokémon Gulma"
+    },
+    {
+      "index": 45,
+      "label": "ZKN_TYPE_045",
+      "flags": 0,
+      "text": "Pokémon Bunga"
+    },
+    {
+      "index": 46,
+      "label": "ZKN_TYPE_046",
+      "flags": 0,
+      "text": "Pokémon Jamur"
+    },
+    {
+      "index": 47,
+      "label": "ZKN_TYPE_047",
+      "flags": 0,
+      "text": "Pokémon Jamur"
+    },
+    {
+      "index": 48,
+      "label": "ZKN_TYPE_048",
+      "flags": 4,
+      "text": "Pokémon Serangga"
+    },
+    {
+      "index": 49,
+      "label": "ZKN_TYPE_049",
+      "flags": 0,
+      "text": "Pokémon Ngengat Racun"
+    },
+    {
+      "index": 50,
+      "label": "ZKN_TYPE_050",
+      "flags": 0,
+      "text": "Pokémon Tikus Tanah"
+    },
+    {
+      "index": 51,
+      "label": "ZKN_TYPE_051",
+      "flags": 0,
+      "text": "Pokémon Tikus Tanah"
+    },
+    {
+      "index": 52,
+      "label": "ZKN_TYPE_052",
+      "flags": 0,
+      "text": "Pokémon Kucing Cakar"
+    },
+    {
+      "index": 53,
+      "label": "ZKN_TYPE_053",
+      "flags": 0,
+      "text": "Pokémon Kucing Anggun"
+    },
+    {
+      "index": 54,
+      "label": "ZKN_TYPE_054",
+      "flags": 0,
+      "text": "Pokémon Bebek"
+    },
+    {
+      "index": 55,
+      "label": "ZKN_TYPE_055",
+      "flags": 0,
+      "text": "Pokémon Bebek"
+    },
+    {
+      "index": 56,
+      "label": "ZKN_TYPE_056",
+      "flags": 0,
+      "text": "Pokémon Monyet Babi"
+    },
+    {
+      "index": 57,
+      "label": "ZKN_TYPE_057",
+      "flags": 0,
+      "text": "Pokémon Monyet Babi"
+    },
+    {
+      "index": 58,
+      "label": "ZKN_TYPE_058",
+      "flags": 0,
+      "text": "Pokémon Anak Anjing"
+    },
+    {
+      "index": 59,
+      "label": "ZKN_TYPE_059",
+      "flags": 0,
+      "text": "Pokémon Legendaris"
+    },
+    {
+      "index": 60,
+      "label": "ZKN_TYPE_060",
+      "flags": 0,
+      "text": "Pokémon Kecebong"
+    },
+    {
+      "index": 61,
+      "label": "ZKN_TYPE_061",
+      "flags": 0,
+      "text": "Pokémon Kecebong"
+    },
+    {
+      "index": 62,
+      "label": "ZKN_TYPE_062",
+      "flags": 0,
+      "text": "Pokémon Kecebong"
+    },
+    {
+      "index": 63,
+      "label": "ZKN_TYPE_063",
+      "flags": 0,
+      "text": "Pokémon Psi"
+    },
+    {
+      "index": 64,
+      "label": "ZKN_TYPE_064",
+      "flags": 0,
+      "text": "Pokémon Psi"
+    },
+    {
+      "index": 65,
+      "label": "ZKN_TYPE_065",
+      "flags": 0,
+      "text": "Pokémon Psi"
+    },
+    {
+      "index": 66,
+      "label": "ZKN_TYPE_066",
+      "flags": 0,
+      "text": "Pokémon Kekuatan Super"
+    },
+    {
+      "index": 67,
+      "label": "ZKN_TYPE_067",
+      "flags": 0,
+      "text": "Pokémon Kekuatan Super"
+    },
+    {
+      "index": 68,
+      "label": "ZKN_TYPE_068",
+      "flags": 0,
+      "text": "Pokémon Kekuatan Super"
+    },
+    {
+      "index": 69,
+      "label": "ZKN_TYPE_069",
+      "flags": 0,
+      "text": "Pokémon Bunga"
+    },
+    {
+      "index": 70,
+      "label": "ZKN_TYPE_070",
+      "flags": 0,
+      "text": "Pokémon Penangkap Lalat"
+    },
+    {
+      "index": 71,
+      "label": "ZKN_TYPE_071",
+      "flags": 0,
+      "text": "Pokémon Penangkap Lalat"
+    },
+    {
+      "index": 72,
+      "label": "ZKN_TYPE_072",
+      "flags": 0,
+      "text": "Pokémon Ubur-ubur"
+    },
+    {
+      "index": 73,
+      "label": "ZKN_TYPE_073",
+      "flags": 0,
+      "text": "Pokémon Ubur-ubur"
+    },
+    {
+      "index": 74,
+      "label": "ZKN_TYPE_074",
+      "flags": 0,
+      "text": "Pokémon Batu"
+    },
+    {
+      "index": 75,
+      "label": "ZKN_TYPE_075",
+      "flags": 0,
+      "text": "Pokémon Batu"
+    },
+    {
+      "index": 76,
+      "label": "ZKN_TYPE_076",
+      "flags": 0,
+      "text": "Pokémon Megaton"
+    },
+    {
+      "index": 77,
+      "label": "ZKN_TYPE_077",
+      "flags": 0,
+      "text": "Pokémon Kuda Api"
+    },
+    {
+      "index": 78,
+      "label": "ZKN_TYPE_078",
+      "flags": 0,
+      "text": "Pokémon Kuda Api"
+    },
+    {
+      "index": 79,
+      "label": "ZKN_TYPE_079",
+      "flags": 0,
+      "text": "Pokémon Linglung"
+    },
+    {
+      "index": 80,
+      "label": "ZKN_TYPE_080",
+      "flags": 0,
+      "text": "Pokémon Kelomang"
+    },
+    {
+      "index": 81,
+      "label": "ZKN_TYPE_081",
+      "flags": 0,
+      "text": "Pokémon Magnet"
+    },
+    {
+      "index": 82,
+      "label": "ZKN_TYPE_082",
+      "flags": 0,
+      "text": "Pokémon Magnet"
+    },
+    {
+      "index": 83,
+      "label": "ZKN_TYPE_083",
+      "flags": 0,
+      "text": "Pokémon Bebek Liar"
+    },
+    {
+      "index": 84,
+      "label": "ZKN_TYPE_084",
+      "flags": 0,
+      "text": "Pokémon Burung Kembar"
+    },
+    {
+      "index": 85,
+      "label": "ZKN_TYPE_085",
+      "flags": 0,
+      "text": "Pokémon Burung Kembar Tiga"
+    },
+    {
+      "index": 86,
+      "label": "ZKN_TYPE_086",
+      "flags": 0,
+      "text": "Pokémon Singa Laut"
+    },
+    {
+      "index": 87,
+      "label": "ZKN_TYPE_087",
+      "flags": 0,
+      "text": "Pokémon Singa Laut"
+    },
+    {
+      "index": 88,
+      "label": "ZKN_TYPE_088",
+      "flags": 0,
+      "text": "Pokémon Lumpur"
+    },
+    {
+      "index": 89,
+      "label": "ZKN_TYPE_089",
+      "flags": 0,
+      "text": "Pokémon Lumpur"
+    },
+    {
+      "index": 90,
+      "label": "ZKN_TYPE_090",
+      "flags": 0,
+      "text": "Pokémon Bivalvia"
+    },
+    {
+      "index": 91,
+      "label": "ZKN_TYPE_091",
+      "flags": 0,
+      "text": "Pokémon Bivalvia"
+    },
+    {
+      "index": 92,
+      "label": "ZKN_TYPE_092",
+      "flags": 0,
+      "text": "Pokémon Gas"
+    },
+    {
+      "index": 93,
+      "label": "ZKN_TYPE_093",
+      "flags": 0,
+      "text": "Pokémon Gas"
+    },
+    {
+      "index": 94,
+      "label": "ZKN_TYPE_094",
+      "flags": 0,
+      "text": "Pokémon Bayangan"
+    },
+    {
+      "index": 95,
+      "label": "ZKN_TYPE_095",
+      "flags": 0,
+      "text": "Pokémon Ular Batu"
+    },
+    {
+      "index": 96,
+      "label": "ZKN_TYPE_096",
+      "flags": 0,
+      "text": "Pokémon Hipnosis"
+    },
+    {
+      "index": 97,
+      "label": "ZKN_TYPE_097",
+      "flags": 0,
+      "text": "Pokémon Hipnosis"
+    },
+    {
+      "index": 98,
+      "label": "ZKN_TYPE_098",
+      "flags": 0,
+      "text": "Pokémon Kepiting Sungai"
+    },
+    {
+      "index": 99,
+      "label": "ZKN_TYPE_099",
+      "flags": 0,
+      "text": "Pokémon Capit"
+    },
+    {
+      "index": 100,
+      "label": "ZKN_TYPE_100",
+      "flags": 0,
+      "text": "Pokémon Bola"
+    },
+    {
+      "index": 101,
+      "label": "ZKN_TYPE_101",
+      "flags": 0,
+      "text": "Pokémon Bola"
+    },
+    {
+      "index": 102,
+      "label": "ZKN_TYPE_102",
+      "flags": 4,
+      "text": "Pokémon Telur"
+    },
+    {
+      "index": 103,
+      "label": "ZKN_TYPE_103",
+      "flags": 0,
+      "text": "Pokémon Kelapa"
+    },
+    {
+      "index": 104,
+      "label": "ZKN_TYPE_104",
+      "flags": 0,
+      "text": "Pokémon Kesepian"
+    },
+    {
+      "index": 105,
+      "label": "ZKN_TYPE_105",
+      "flags": 0,
+      "text": "Pokémon Penjaga Tulang"
+    },
+    {
+      "index": 106,
+      "label": "ZKN_TYPE_106",
+      "flags": 0,
+      "text": "Pokémon Tendangan"
+    },
+    {
+      "index": 107,
+      "label": "ZKN_TYPE_107",
+      "flags": 0,
+      "text": "Pokémon Tinju"
+    },
+    {
+      "index": 108,
+      "label": "ZKN_TYPE_108",
+      "flags": 0,
+      "text": "Pokémon Penjilat"
+    },
+    {
+      "index": 109,
+      "label": "ZKN_TYPE_109",
+      "flags": 0,
+      "text": "Pokémon Gas Beracun"
+    },
+    {
+      "index": 110,
+      "label": "ZKN_TYPE_110",
+      "flags": 0,
+      "text": "Pokémon Gas Beracun"
+    },
+    {
+      "index": 111,
+      "label": "ZKN_TYPE_111",
+      "flags": 0,
+      "text": "Pokémon Duri"
+    },
+    {
+      "index": 112,
+      "label": "ZKN_TYPE_112",
+      "flags": 0,
+      "text": "Pokémon Bor"
+    },
+    {
+      "index": 113,
+      "label": "ZKN_TYPE_113",
+      "flags": 4,
+      "text": "Pokémon Telur"
+    },
+    {
+      "index": 114,
+      "label": "ZKN_TYPE_114",
+      "flags": 0,
+      "text": "Pokémon Sulur"
+    },
+    {
+      "index": 115,
+      "label": "ZKN_TYPE_115",
+      "flags": 0,
+      "text": "Pokémon Induk"
+    },
+    {
+      "index": 116,
+      "label": "ZKN_TYPE_116",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 117,
+      "label": "ZKN_TYPE_117",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 118,
+      "label": "ZKN_TYPE_118",
+      "flags": 0,
+      "text": "Pokémon Ikan Mas"
+    },
+    {
+      "index": 119,
+      "label": "ZKN_TYPE_119",
+      "flags": 0,
+      "text": "Pokémon Ikan Mas"
+    },
+    {
+      "index": 120,
+      "label": "ZKN_TYPE_120",
+      "flags": 0,
+      "text": "Pokémon Bentuk Bintang"
+    },
+    {
+      "index": 121,
+      "label": "ZKN_TYPE_121",
+      "flags": 0,
+      "text": "Pokémon Misterius"
+    },
+    {
+      "index": 122,
+      "label": "ZKN_TYPE_122",
+      "flags": 0,
+      "text": "Pokémon Penghalang"
+    },
+    {
+      "index": 123,
+      "label": "ZKN_TYPE_123",
+      "flags": 0,
+      "text": "Pokémon Belalang Sembah"
+    },
+    {
+      "index": 124,
+      "label": "ZKN_TYPE_124",
+      "flags": 0,
+      "text": "Pokémon Bentuk Manusia"
+    },
+    {
+      "index": 125,
+      "label": "ZKN_TYPE_125",
+      "flags": 4,
+      "text": "Pokémon Listrik"
+    },
+    {
+      "index": 126,
+      "label": "ZKN_TYPE_126",
+      "flags": 0,
+      "text": "Pokémon Semburan Api"
+    },
+    {
+      "index": 127,
+      "label": "ZKN_TYPE_127",
+      "flags": 0,
+      "text": "Pokémon Kumbang Tanduk"
+    },
+    {
+      "index": 128,
+      "label": "ZKN_TYPE_128",
+      "flags": 0,
+      "text": "Pokémon Banteng Liar"
+    },
+    {
+      "index": 129,
+      "label": "ZKN_TYPE_129",
+      "flags": 0,
+      "text": "Pokémon Ikan"
+    },
+    {
+      "index": 130,
+      "label": "ZKN_TYPE_130",
+      "flags": 4,
+      "text": "Pokémon Ganas"
+    },
+    {
+      "index": 131,
+      "label": "ZKN_TYPE_131",
+      "flags": 0,
+      "text": "Pokémon Transportasi"
+    },
+    {
+      "index": 132,
+      "label": "ZKN_TYPE_132",
+      "flags": 0,
+      "text": "Pokémon Transformasi"
+    },
+    {
+      "index": 133,
+      "label": "ZKN_TYPE_133",
+      "flags": 4,
+      "text": "Pokémon Evolusi"
+    },
+    {
+      "index": 134,
+      "label": "ZKN_TYPE_134",
+      "flags": 0,
+      "text": "Pokémon Semburan Gelembung"
+    },
+    {
+      "index": 135,
+      "label": "ZKN_TYPE_135",
+      "flags": 0,
+      "text": "Pokémon Petir"
+    },
+    {
+      "index": 136,
+      "label": "ZKN_TYPE_136",
+      "flags": 0,
+      "text": "Pokémon Api"
+    },
+    {
+      "index": 137,
+      "label": "ZKN_TYPE_137",
+      "flags": 0,
+      "text": "Pokémon Virtual"
+    },
+    {
+      "index": 138,
+      "label": "ZKN_TYPE_138",
+      "flags": 0,
+      "text": "Pokémon Spiral"
+    },
+    {
+      "index": 139,
+      "label": "ZKN_TYPE_139",
+      "flags": 0,
+      "text": "Pokémon Spiral"
+    },
+    {
+      "index": 140,
+      "label": "ZKN_TYPE_140",
+      "flags": 0,
+      "text": "Pokémon Kerang"
+    },
+    {
+      "index": 141,
+      "label": "ZKN_TYPE_141",
+      "flags": 0,
+      "text": "Pokémon Kerang"
+    },
+    {
+      "index": 142,
+      "label": "ZKN_TYPE_142",
+      "flags": 0,
+      "text": "Pokémon Fosil"
+    },
+    {
+      "index": 143,
+      "label": "ZKN_TYPE_143",
+      "flags": 0,
+      "text": "Pokémon Tidur"
+    },
+    {
+      "index": 144,
+      "label": "ZKN_TYPE_144",
+      "flags": 0,
+      "text": "Pokémon Pembeku"
+    },
+    {
+      "index": 145,
+      "label": "ZKN_TYPE_145",
+      "flags": 4,
+      "text": "Pokémon Listrik"
+    },
+    {
+      "index": 146,
+      "label": "ZKN_TYPE_146",
+      "flags": 0,
+      "text": "Pokémon Api"
+    },
+    {
+      "index": 147,
+      "label": "ZKN_TYPE_147",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 148,
+      "label": "ZKN_TYPE_148",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 149,
+      "label": "ZKN_TYPE_149",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 150,
+      "label": "ZKN_TYPE_150",
+      "flags": 0,
+      "text": "Pokémon Genetik"
+    },
+    {
+      "index": 151,
+      "label": "ZKN_TYPE_151",
+      "flags": 0,
+      "text": "Pokémon Spesies Baru"
+    },
+    {
+      "index": 152,
+      "label": "ZKN_TYPE_152",
+      "flags": 0,
+      "text": "Pokémon Daun"
+    },
+    {
+      "index": 153,
+      "label": "ZKN_TYPE_153",
+      "flags": 0,
+      "text": "Pokémon Daun"
+    },
+    {
+      "index": 154,
+      "label": "ZKN_TYPE_154",
+      "flags": 0,
+      "text": "Pokémon Herba"
+    },
+    {
+      "index": 155,
+      "label": "ZKN_TYPE_155",
+      "flags": 0,
+      "text": "Pokémon Tikus Api"
+    },
+    {
+      "index": 156,
+      "label": "ZKN_TYPE_156",
+      "flags": 0,
+      "text": "Pokémon Gunung Berapi"
+    },
+    {
+      "index": 157,
+      "label": "ZKN_TYPE_157",
+      "flags": 0,
+      "text": "Pokémon Gunung Berapi"
+    },
+    {
+      "index": 158,
+      "label": "ZKN_TYPE_158",
+      "flags": 0,
+      "text": "Pokémon Rahang Besar"
+    },
+    {
+      "index": 159,
+      "label": "ZKN_TYPE_159",
+      "flags": 0,
+      "text": "Pokémon Rahang Besar"
+    },
+    {
+      "index": 160,
+      "label": "ZKN_TYPE_160",
+      "flags": 0,
+      "text": "Pokémon Rahang Besar"
+    },
+    {
+      "index": 161,
+      "label": "ZKN_TYPE_161",
+      "flags": 0,
+      "text": "Pokémon Pengintai"
+    },
+    {
+      "index": 162,
+      "label": "ZKN_TYPE_162",
+      "flags": 0,
+      "text": "Pokémon Tubuh Panjang"
+    },
+    {
+      "index": 163,
+      "label": "ZKN_TYPE_163",
+      "flags": 4,
+      "text": "Pokémon Burung Hantu"
+    },
+    {
+      "index": 164,
+      "label": "ZKN_TYPE_164",
+      "flags": 4,
+      "text": "Pokémon Burung Hantu"
+    },
+    {
+      "index": 165,
+      "label": "ZKN_TYPE_165",
+      "flags": 0,
+      "text": "Pokémon Lima Bintang"
+    },
+    {
+      "index": 166,
+      "label": "ZKN_TYPE_166",
+      "flags": 0,
+      "text": "Pokémon Lima Bintang"
+    },
+    {
+      "index": 167,
+      "label": "ZKN_TYPE_167",
+      "flags": 0,
+      "text": "Pokémon Penyembur Benang"
+    },
+    {
+      "index": 168,
+      "label": "ZKN_TYPE_168",
+      "flags": 0,
+      "text": "Pokémon Kaki Panjang"
+    },
+    {
+      "index": 169,
+      "label": "ZKN_TYPE_169",
+      "flags": 0,
+      "text": "Pokémon Kelelawar"
+    },
+    {
+      "index": 170,
+      "label": "ZKN_TYPE_170",
+      "flags": 4,
+      "text": "Pokémon Pemancing"
+    },
+    {
+      "index": 171,
+      "label": "ZKN_TYPE_171",
+      "flags": 0,
+      "text": "Pokémon Cahaya"
+    },
+    {
+      "index": 172,
+      "label": "ZKN_TYPE_172",
+      "flags": 0,
+      "text": "Pokémon Tikus Mungil"
+    },
+    {
+      "index": 173,
+      "label": "ZKN_TYPE_173",
+      "flags": 0,
+      "text": "Pokémon Bentuk Bintang"
+    },
+    {
+      "index": 174,
+      "label": "ZKN_TYPE_174",
+      "flags": 0,
+      "text": "Pokémon Balon"
+    },
+    {
+      "index": 175,
+      "label": "ZKN_TYPE_175",
+      "flags": 0,
+      "text": "Pokémon Bola Duri"
+    },
+    {
+      "index": 176,
+      "label": "ZKN_TYPE_176",
+      "flags": 0,
+      "text": "Pokémon Kebahagiaan"
+    },
+    {
+      "index": 177,
+      "label": "ZKN_TYPE_177",
+      "flags": 0,
+      "text": "Pokémon Burung Kecil"
+    },
+    {
+      "index": 178,
+      "label": "ZKN_TYPE_178",
+      "flags": 0,
+      "text": "Pokémon Mistik"
+    },
+    {
+      "index": 179,
+      "label": "ZKN_TYPE_179",
+      "flags": 0,
+      "text": "Pokémon Wol"
+    },
+    {
+      "index": 180,
+      "label": "ZKN_TYPE_180",
+      "flags": 0,
+      "text": "Pokémon Wol"
+    },
+    {
+      "index": 181,
+      "label": "ZKN_TYPE_181",
+      "flags": 0,
+      "text": "Pokémon Cahaya"
+    },
+    {
+      "index": 182,
+      "label": "ZKN_TYPE_182",
+      "flags": 0,
+      "text": "Pokémon Bunga"
+    },
+    {
+      "index": 183,
+      "label": "ZKN_TYPE_183",
+      "flags": 4,
+      "text": "Pokémon Tikus Air"
+    },
+    {
+      "index": 184,
+      "label": "ZKN_TYPE_184",
+      "flags": 4,
+      "text": "Pokémon Kelinci Air"
+    },
+    {
+      "index": 185,
+      "label": "ZKN_TYPE_185",
+      "flags": 4,
+      "text": "Pokémon Tiruan"
+    },
+    {
+      "index": 186,
+      "label": "ZKN_TYPE_186",
+      "flags": 0,
+      "text": "Pokémon Katak"
+    },
+    {
+      "index": 187,
+      "label": "ZKN_TYPE_187",
+      "flags": 0,
+      "text": "Pokémon Rumput Kapas"
+    },
+    {
+      "index": 188,
+      "label": "ZKN_TYPE_188",
+      "flags": 0,
+      "text": "Pokémon Rumput Kapas"
+    },
+    {
+      "index": 189,
+      "label": "ZKN_TYPE_189",
+      "flags": 0,
+      "text": "Pokémon Rumput Kapas"
+    },
+    {
+      "index": 190,
+      "label": "ZKN_TYPE_190",
+      "flags": 0,
+      "text": "Pokémon Ekor Panjang"
+    },
+    {
+      "index": 191,
+      "label": "ZKN_TYPE_191",
+      "flags": 0,
+      "text": "Pokémon Biji"
+    },
+    {
+      "index": 192,
+      "label": "ZKN_TYPE_192",
+      "flags": 0,
+      "text": "Pokémon Matahari"
+    },
+    {
+      "index": 193,
+      "label": "ZKN_TYPE_193",
+      "flags": 0,
+      "text": "Pokémon Sayap Bening"
+    },
+    {
+      "index": 194,
+      "label": "ZKN_TYPE_194",
+      "flags": 0,
+      "text": "Pokémon Ikan Air"
+    },
+    {
+      "index": 195,
+      "label": "ZKN_TYPE_195",
+      "flags": 0,
+      "text": "Pokémon Ikan Air"
+    },
+    {
+      "index": 196,
+      "label": "ZKN_TYPE_196",
+      "flags": 0,
+      "text": "Pokémon Matahari"
+    },
+    {
+      "index": 197,
+      "label": "ZKN_TYPE_197",
+      "flags": 0,
+      "text": "Pokémon Cahaya Bulan"
+    },
+    {
+      "index": 198,
+      "label": "ZKN_TYPE_198",
+      "flags": 0,
+      "text": "Pokémon Kegelapan"
+    },
+    {
+      "index": 199,
+      "label": "ZKN_TYPE_199",
+      "flags": 0,
+      "text": "Pokémon Kerajaan"
+    },
+    {
+      "index": 200,
+      "label": "ZKN_TYPE_200",
+      "flags": 0,
+      "text": "Pokémon Pekikan"
+    },
+    {
+      "index": 201,
+      "label": "ZKN_TYPE_201",
+      "flags": 0,
+      "text": "Pokémon Simbol"
+    },
+    {
+      "index": 202,
+      "label": "ZKN_TYPE_202",
+      "flags": 0,
+      "text": "Pokémon Penyabar"
+    },
+    {
+      "index": 203,
+      "label": "ZKN_TYPE_203",
+      "flags": 0,
+      "text": "Pokémon Leher Panjang"
+    },
+    {
+      "index": 204,
+      "label": "ZKN_TYPE_204",
+      "flags": 0,
+      "text": "Pokémon Ulat Kantong"
+    },
+    {
+      "index": 205,
+      "label": "ZKN_TYPE_205",
+      "flags": 0,
+      "text": "Pokémon Ulat Kantong"
+    },
+    {
+      "index": 206,
+      "label": "ZKN_TYPE_206",
+      "flags": 0,
+      "text": "Pokémon Ular Darat"
+    },
+    {
+      "index": 207,
+      "label": "ZKN_TYPE_207",
+      "flags": 0,
+      "text": "Pokémon Kalajengking Terbang"
+    },
+    {
+      "index": 208,
+      "label": "ZKN_TYPE_208",
+      "flags": 4,
+      "text": "Pokémon Ular Besi"
+    },
+    {
+      "index": 209,
+      "label": "ZKN_TYPE_209",
+      "flags": 0,
+      "text": "Pokémon Peri"
+    },
+    {
+      "index": 210,
+      "label": "ZKN_TYPE_210",
+      "flags": 0,
+      "text": "Pokémon Peri"
+    },
+    {
+      "index": 211,
+      "label": "ZKN_TYPE_211",
+      "flags": 0,
+      "text": "Pokémon Balon"
+    },
+    {
+      "index": 212,
+      "label": "ZKN_TYPE_212",
+      "flags": 0,
+      "text": "Pokémon Capit"
+    },
+    {
+      "index": 213,
+      "label": "ZKN_TYPE_213",
+      "flags": 0,
+      "text": "Pokémon Jamur"
+    },
+    {
+      "index": 214,
+      "label": "ZKN_TYPE_214",
+      "flags": 0,
+      "text": "Pokémon Tanduk Tunggal"
+    },
+    {
+      "index": 215,
+      "label": "ZKN_TYPE_215",
+      "flags": 0,
+      "text": "Pokémon Cakar Tajam"
+    },
+    {
+      "index": 216,
+      "label": "ZKN_TYPE_216",
+      "flags": 0,
+      "text": "Pokémon Beruang Kecil"
+    },
+    {
+      "index": 217,
+      "label": "ZKN_TYPE_217",
+      "flags": 0,
+      "text": "Pokémon Hibernasi"
+    },
+    {
+      "index": 218,
+      "label": "ZKN_TYPE_218",
+      "flags": 0,
+      "text": "Pokémon Lava"
+    },
+    {
+      "index": 219,
+      "label": "ZKN_TYPE_219",
+      "flags": 0,
+      "text": "Pokémon Lava"
+    },
+    {
+      "index": 220,
+      "label": "ZKN_TYPE_220",
+      "flags": 0,
+      "text": "Pokémon Babi"
+    },
+    {
+      "index": 221,
+      "label": "ZKN_TYPE_221",
+      "flags": 0,
+      "text": "Pokémon Babi Hutan"
+    },
+    {
+      "index": 222,
+      "label": "ZKN_TYPE_222",
+      "flags": 0,
+      "text": "Pokémon Karang"
+    },
+    {
+      "index": 223,
+      "label": "ZKN_TYPE_223",
+      "flags": 0,
+      "text": "Pokémon Jet"
+    },
+    {
+      "index": 224,
+      "label": "ZKN_TYPE_224",
+      "flags": 0,
+      "text": "Pokémon Jet"
+    },
+    {
+      "index": 225,
+      "label": "ZKN_TYPE_225",
+      "flags": 0,
+      "text": "Pokémon Pengantar"
+    },
+    {
+      "index": 226,
+      "label": "ZKN_TYPE_226",
+      "flags": 0,
+      "text": "Pokémon Layang-Layang"
+    },
+    {
+      "index": 227,
+      "label": "ZKN_TYPE_227",
+      "flags": 4,
+      "text": "Pokémon Burung Zirah"
+    },
+    {
+      "index": 228,
+      "label": "ZKN_TYPE_228",
+      "flags": 0,
+      "text": "Pokémon Gelap"
+    },
+    {
+      "index": 229,
+      "label": "ZKN_TYPE_229",
+      "flags": 0,
+      "text": "Pokémon Gelap"
+    },
+    {
+      "index": 230,
+      "label": "ZKN_TYPE_230",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 231,
+      "label": "ZKN_TYPE_231",
+      "flags": 0,
+      "text": "Pokémon Hidung Panjang"
+    },
+    {
+      "index": 232,
+      "label": "ZKN_TYPE_232",
+      "flags": 4,
+      "text": "Pokémon Zirah"
+    },
+    {
+      "index": 233,
+      "label": "ZKN_TYPE_233",
+      "flags": 0,
+      "text": "Pokémon Virtual"
+    },
+    {
+      "index": 234,
+      "label": "ZKN_TYPE_234",
+      "flags": 0,
+      "text": "Pokémon Tanduk Besar"
+    },
+    {
+      "index": 235,
+      "label": "ZKN_TYPE_235",
+      "flags": 0,
+      "text": "Pokémon Pelukis"
+    },
+    {
+      "index": 236,
+      "label": "ZKN_TYPE_236",
+      "flags": 0,
+      "text": "Pokémon Pergelutan"
+    },
+    {
+      "index": 237,
+      "label": "ZKN_TYPE_237",
+      "flags": 0,
+      "text": "Pokémon Berdiri Tangan"
+    },
+    {
+      "index": 238,
+      "label": "ZKN_TYPE_238",
+      "flags": 0,
+      "text": "Pokémon Kecupan"
+    },
+    {
+      "index": 239,
+      "label": "ZKN_TYPE_239",
+      "flags": 4,
+      "text": "Pokémon Listrik"
+    },
+    {
+      "index": 240,
+      "label": "ZKN_TYPE_240",
+      "flags": 0,
+      "text": "Pokémon Bara Api"
+    },
+    {
+      "index": 241,
+      "label": "ZKN_TYPE_241",
+      "flags": 0,
+      "text": "Pokémon Sapi Perah"
+    },
+    {
+      "index": 242,
+      "label": "ZKN_TYPE_242",
+      "flags": 0,
+      "text": "Pokémon Kebahagiaan"
+    },
+    {
+      "index": 243,
+      "label": "ZKN_TYPE_243",
+      "flags": 0,
+      "text": "Pokémon Guntur"
+    },
+    {
+      "index": 244,
+      "label": "ZKN_TYPE_244",
+      "flags": 0,
+      "text": "Pokémon Gunung Berapi"
+    },
+    {
+      "index": 245,
+      "label": "ZKN_TYPE_245",
+      "flags": 4,
+      "text": "Pokémon Aurora"
+    },
+    {
+      "index": 246,
+      "label": "ZKN_TYPE_246",
+      "flags": 0,
+      "text": "Pokémon Kulit Batu"
+    },
+    {
+      "index": 247,
+      "label": "ZKN_TYPE_247",
+      "flags": 0,
+      "text": "Pokémon Cangkang Keras"
+    },
+    {
+      "index": 248,
+      "label": "ZKN_TYPE_248",
+      "flags": 4,
+      "text": "Pokémon Zirah"
+    },
+    {
+      "index": 249,
+      "label": "ZKN_TYPE_249",
+      "flags": 0,
+      "text": "Pokémon Penyelam"
+    },
+    {
+      "index": 250,
+      "label": "ZKN_TYPE_250",
+      "flags": 0,
+      "text": "Pokémon Pelangi"
+    },
+    {
+      "index": 251,
+      "label": "ZKN_TYPE_251",
+      "flags": 0,
+      "text": "Pokémon Penjelajah Waktu"
+    },
+    {
+      "index": 252,
+      "label": "ZKN_TYPE_252",
+      "flags": 0,
+      "text": "Pokémon Tokek Kayu"
+    },
+    {
+      "index": 253,
+      "label": "ZKN_TYPE_253",
+      "flags": 0,
+      "text": "Pokémon Tokek Kayu"
+    },
+    {
+      "index": 254,
+      "label": "ZKN_TYPE_254",
+      "flags": 0,
+      "text": "Pokémon Hutan"
+    },
+    {
+      "index": 255,
+      "label": "ZKN_TYPE_255",
+      "flags": 0,
+      "text": "Pokémon Anak Ayam"
+    },
+    {
+      "index": 256,
+      "label": "ZKN_TYPE_256",
+      "flags": 0,
+      "text": "Pokémon Ayam Muda"
+    },
+    {
+      "index": 257,
+      "label": "ZKN_TYPE_257",
+      "flags": 0,
+      "text": "Pokémon Kobaran Api"
+    },
+    {
+      "index": 258,
+      "label": "ZKN_TYPE_258",
+      "flags": 0,
+      "text": "Pokémon Ikan Lumpur"
+    },
+    {
+      "index": 259,
+      "label": "ZKN_TYPE_259",
+      "flags": 0,
+      "text": "Pokémon Ikan Lumpur"
+    },
+    {
+      "index": 260,
+      "label": "ZKN_TYPE_260",
+      "flags": 0,
+      "text": "Pokémon Ikan Lumpur"
+    },
+    {
+      "index": 261,
+      "label": "ZKN_TYPE_261",
+      "flags": 0,
+      "text": "Pokémon Penggigit"
+    },
+    {
+      "index": 262,
+      "label": "ZKN_TYPE_262",
+      "flags": 0,
+      "text": "Pokémon Penggigit"
+    },
+    {
+      "index": 263,
+      "label": "ZKN_TYPE_263",
+      "flags": 0,
+      "text": "Pokémon Rakun Mungil"
+    },
+    {
+      "index": 264,
+      "label": "ZKN_TYPE_264",
+      "flags": 0,
+      "text": "Pokémon Penerjang"
+    },
+    {
+      "index": 265,
+      "label": "ZKN_TYPE_265",
+      "flags": 0,
+      "text": "Pokémon Ulat"
+    },
+    {
+      "index": 266,
+      "label": "ZKN_TYPE_266",
+      "flags": 0,
+      "text": "Pokémon Kepompong"
+    },
+    {
+      "index": 267,
+      "label": "ZKN_TYPE_267",
+      "flags": 0,
+      "text": "Pokémon Kupu-kupu"
+    },
+    {
+      "index": 268,
+      "label": "ZKN_TYPE_268",
+      "flags": 0,
+      "text": "Pokémon Kepompong"
+    },
+    {
+      "index": 269,
+      "label": "ZKN_TYPE_269",
+      "flags": 0,
+      "text": "Pokémon Ngengat Racun"
+    },
+    {
+      "index": 270,
+      "label": "ZKN_TYPE_270",
+      "flags": 0,
+      "text": "Pokémon Gulma Air"
+    },
+    {
+      "index": 271,
+      "label": "ZKN_TYPE_271",
+      "flags": 0,
+      "text": "Pokémon Periang"
+    },
+    {
+      "index": 272,
+      "label": "ZKN_TYPE_272",
+      "flags": 0,
+      "text": "Pokémon Tanpa Beban"
+    },
+    {
+      "index": 273,
+      "label": "ZKN_TYPE_273",
+      "flags": 4,
+      "text": "Pokémon Biji Ek"
+    },
+    {
+      "index": 274,
+      "label": "ZKN_TYPE_274",
+      "flags": 0,
+      "text": "Pokémon Licik"
+    },
+    {
+      "index": 275,
+      "label": "ZKN_TYPE_275",
+      "flags": 0,
+      "text": "Pokémon Jahat"
+    },
+    {
+      "index": 276,
+      "label": "ZKN_TYPE_276",
+      "flags": 0,
+      "text": "Pokémon Walet Mungil"
+    },
+    {
+      "index": 277,
+      "label": "ZKN_TYPE_277",
+      "flags": 0,
+      "text": "Pokémon Walet"
+    },
+    {
+      "index": 278,
+      "label": "ZKN_TYPE_278",
+      "flags": 0,
+      "text": "Pokémon Burung Camar"
+    },
+    {
+      "index": 279,
+      "label": "ZKN_TYPE_279",
+      "flags": 0,
+      "text": "Pokémon Burung Air"
+    },
+    {
+      "index": 280,
+      "label": "ZKN_TYPE_280",
+      "flags": 0,
+      "text": "Pokémon Perasaan"
+    },
+    {
+      "index": 281,
+      "label": "ZKN_TYPE_281",
+      "flags": 4,
+      "text": "Pokémon Emosi"
+    },
+    {
+      "index": 282,
+      "label": "ZKN_TYPE_282",
+      "flags": 4,
+      "text": "Pokémon Pelukan"
+    },
+    {
+      "index": 283,
+      "label": "ZKN_TYPE_283",
+      "flags": 0,
+      "text": "Pokémon Anggang-Anggang"
+    },
+    {
+      "index": 284,
+      "label": "ZKN_TYPE_284",
+      "flags": 4,
+      "text": "Pokémon Bola Mata"
+    },
+    {
+      "index": 285,
+      "label": "ZKN_TYPE_285",
+      "flags": 0,
+      "text": "Pokémon Jamur"
+    },
+    {
+      "index": 286,
+      "label": "ZKN_TYPE_286",
+      "flags": 0,
+      "text": "Pokémon Jamur"
+    },
+    {
+      "index": 287,
+      "label": "ZKN_TYPE_287",
+      "flags": 0,
+      "text": "Pokémon Pemalas"
+    },
+    {
+      "index": 288,
+      "label": "ZKN_TYPE_288",
+      "flags": 0,
+      "text": "Pokémon Monyet Liar"
+    },
+    {
+      "index": 289,
+      "label": "ZKN_TYPE_289",
+      "flags": 0,
+      "text": "Pokémon Malas"
+    },
+    {
+      "index": 290,
+      "label": "ZKN_TYPE_290",
+      "flags": 0,
+      "text": "Pokémon Murid"
+    },
+    {
+      "index": 291,
+      "label": "ZKN_TYPE_291",
+      "flags": 0,
+      "text": "Pokémon Ninja"
+    },
+    {
+      "index": 292,
+      "label": "ZKN_TYPE_292",
+      "flags": 0,
+      "text": "Pokémon Kelongsong"
+    },
+    {
+      "index": 293,
+      "label": "ZKN_TYPE_293",
+      "flags": 0,
+      "text": "Pokémon Bisikan"
+    },
+    {
+      "index": 294,
+      "label": "ZKN_TYPE_294",
+      "flags": 0,
+      "text": "Pokémon Suara Besar"
+    },
+    {
+      "index": 295,
+      "label": "ZKN_TYPE_295",
+      "flags": 0,
+      "text": "Pokémon Suara Keras"
+    },
+    {
+      "index": 296,
+      "label": "ZKN_TYPE_296",
+      "flags": 0,
+      "text": "Pokémon Nyali"
+    },
+    {
+      "index": 297,
+      "label": "ZKN_TYPE_297",
+      "flags": 4,
+      "text": "Pokémon Dorongan Lengan"
+    },
+    {
+      "index": 298,
+      "label": "ZKN_TYPE_298",
+      "flags": 0,
+      "text": "Pokémon Polka Dot"
+    },
+    {
+      "index": 299,
+      "label": "ZKN_TYPE_299",
+      "flags": 0,
+      "text": "Pokémon Kompas"
+    },
+    {
+      "index": 300,
+      "label": "ZKN_TYPE_300",
+      "flags": 0,
+      "text": "Pokémon Anak Kucing"
+    },
+    {
+      "index": 301,
+      "label": "ZKN_TYPE_301",
+      "flags": 0,
+      "text": "Pokémon Anggun"
+    },
+    {
+      "index": 302,
+      "label": "ZKN_TYPE_302",
+      "flags": 0,
+      "text": "Pokémon Kegelapan"
+    },
+    {
+      "index": 303,
+      "label": "ZKN_TYPE_303",
+      "flags": 0,
+      "text": "Pokémon Penipu"
+    },
+    {
+      "index": 304,
+      "label": "ZKN_TYPE_304",
+      "flags": 4,
+      "text": "Pokémon Zirah Besi"
+    },
+    {
+      "index": 305,
+      "label": "ZKN_TYPE_305",
+      "flags": 4,
+      "text": "Pokémon Zirah Besi"
+    },
+    {
+      "index": 306,
+      "label": "ZKN_TYPE_306",
+      "flags": 4,
+      "text": "Pokémon Zirah Besi"
+    },
+    {
+      "index": 307,
+      "label": "ZKN_TYPE_307",
+      "flags": 0,
+      "text": "Pokémon Meditasi"
+    },
+    {
+      "index": 308,
+      "label": "ZKN_TYPE_308",
+      "flags": 0,
+      "text": "Pokémon Meditasi"
+    },
+    {
+      "index": 309,
+      "label": "ZKN_TYPE_309",
+      "flags": 0,
+      "text": "Pokémon Petir"
+    },
+    {
+      "index": 310,
+      "label": "ZKN_TYPE_310",
+      "flags": 0,
+      "text": "Pokémon Pelepasan Listrik"
+    },
+    {
+      "index": 311,
+      "label": "ZKN_TYPE_311",
+      "flags": 0,
+      "text": "Pokémon Penyemangat"
+    },
+    {
+      "index": 312,
+      "label": "ZKN_TYPE_312",
+      "flags": 0,
+      "text": "Pokémon Penyemangat"
+    },
+    {
+      "index": 313,
+      "label": "ZKN_TYPE_313",
+      "flags": 0,
+      "text": "Pokémon Kunang-Kunang"
+    },
+    {
+      "index": 314,
+      "label": "ZKN_TYPE_314",
+      "flags": 0,
+      "text": "Pokémon Kunang-Kunang"
+    },
+    {
+      "index": 315,
+      "label": "ZKN_TYPE_315",
+      "flags": 0,
+      "text": "Pokémon Duri"
+    },
+    {
+      "index": 316,
+      "label": "ZKN_TYPE_316",
+      "flags": 0,
+      "text": "Pokémon Perut"
+    },
+    {
+      "index": 317,
+      "label": "ZKN_TYPE_317",
+      "flags": 0,
+      "text": "Pokémon Kantong Racun"
+    },
+    {
+      "index": 318,
+      "label": "ZKN_TYPE_318",
+      "flags": 0,
+      "text": "Pokémon Buas"
+    },
+    {
+      "index": 319,
+      "label": "ZKN_TYPE_319",
+      "flags": 0,
+      "text": "Pokémon Brutal"
+    },
+    {
+      "index": 320,
+      "label": "ZKN_TYPE_320",
+      "flags": 0,
+      "text": "Pokémon Paus Bola"
+    },
+    {
+      "index": 321,
+      "label": "ZKN_TYPE_321",
+      "flags": 0,
+      "text": "Pokémon Paus Apung"
+    },
+    {
+      "index": 322,
+      "label": "ZKN_TYPE_322",
+      "flags": 0,
+      "text": "Pokémon Mati Rasa"
+    },
+    {
+      "index": 323,
+      "label": "ZKN_TYPE_323",
+      "flags": 4,
+      "text": "Pokémon Letusan"
+    },
+    {
+      "index": 324,
+      "label": "ZKN_TYPE_324",
+      "flags": 0,
+      "text": "Pokémon Batu Bara"
+    },
+    {
+      "index": 325,
+      "label": "ZKN_TYPE_325",
+      "flags": 0,
+      "text": "Pokémon Pantulan"
+    },
+    {
+      "index": 326,
+      "label": "ZKN_TYPE_326",
+      "flags": 0,
+      "text": "Pokémon Manipulasi"
+    },
+    {
+      "index": 327,
+      "label": "ZKN_TYPE_327",
+      "flags": 0,
+      "text": "Pokémon Panda Totol"
+    },
+    {
+      "index": 328,
+      "label": "ZKN_TYPE_328",
+      "flags": 4,
+      "text": "Pokémon Lubang Semut"
+    },
+    {
+      "index": 329,
+      "label": "ZKN_TYPE_329",
+      "flags": 0,
+      "text": "Pokémon Getaran"
+    },
+    {
+      "index": 330,
+      "label": "ZKN_TYPE_330",
+      "flags": 0,
+      "text": "Pokémon Mistik"
+    },
+    {
+      "index": 331,
+      "label": "ZKN_TYPE_331",
+      "flags": 0,
+      "text": "Pokémon Kaktus"
+    },
+    {
+      "index": 332,
+      "label": "ZKN_TYPE_332",
+      "flags": 0,
+      "text": "Pokémon Orang-Orangan Sawah"
+    },
+    {
+      "index": 333,
+      "label": "ZKN_TYPE_333",
+      "flags": 0,
+      "text": "Pokémon Burung Kapas"
+    },
+    {
+      "index": 334,
+      "label": "ZKN_TYPE_334",
+      "flags": 0,
+      "text": "Pokémon Senandung"
+    },
+    {
+      "index": 335,
+      "label": "ZKN_TYPE_335",
+      "flags": 0,
+      "text": "Pokémon Kucing Musang"
+    },
+    {
+      "index": 336,
+      "label": "ZKN_TYPE_336",
+      "flags": 0,
+      "text": "Pokémon Ular Bertaring"
+    },
+    {
+      "index": 337,
+      "label": "ZKN_TYPE_337",
+      "flags": 0,
+      "text": "Pokémon Meteorit"
+    },
+    {
+      "index": 338,
+      "label": "ZKN_TYPE_338",
+      "flags": 0,
+      "text": "Pokémon Meteorit"
+    },
+    {
+      "index": 339,
+      "label": "ZKN_TYPE_339",
+      "flags": 0,
+      "text": "Pokémon Kumis"
+    },
+    {
+      "index": 340,
+      "label": "ZKN_TYPE_340",
+      "flags": 0,
+      "text": "Pokémon Kumis"
+    },
+    {
+      "index": 341,
+      "label": "ZKN_TYPE_341",
+      "flags": 0,
+      "text": "Pokémon Berandalan"
+    },
+    {
+      "index": 342,
+      "label": "ZKN_TYPE_342",
+      "flags": 0,
+      "text": "Pokémon Preman"
+    },
+    {
+      "index": 343,
+      "label": "ZKN_TYPE_343",
+      "flags": 0,
+      "text": "Pokémon Boneka Tanah Liat"
+    },
+    {
+      "index": 344,
+      "label": "ZKN_TYPE_344",
+      "flags": 0,
+      "text": "Pokémon Boneka Tanah Liat"
+    },
+    {
+      "index": 345,
+      "label": "ZKN_TYPE_345",
+      "flags": 0,
+      "text": "Pokémon Lili Laut"
+    },
+    {
+      "index": 346,
+      "label": "ZKN_TYPE_346",
+      "flags": 0,
+      "text": "Pokémon Teritip"
+    },
+    {
+      "index": 347,
+      "label": "ZKN_TYPE_347",
+      "flags": 4,
+      "text": "Pokémon Udang Purba"
+    },
+    {
+      "index": 348,
+      "label": "ZKN_TYPE_348",
+      "flags": 0,
+      "text": "Pokémon Pelat"
+    },
+    {
+      "index": 349,
+      "label": "ZKN_TYPE_349",
+      "flags": 0,
+      "text": "Pokémon Ikan"
+    },
+    {
+      "index": 350,
+      "label": "ZKN_TYPE_350",
+      "flags": 0,
+      "text": "Pokémon Lembut"
+    },
+    {
+      "index": 351,
+      "label": "ZKN_TYPE_351",
+      "flags": 0,
+      "text": "Pokémon Cuaca"
+    },
+    {
+      "index": 352,
+      "label": "ZKN_TYPE_352",
+      "flags": 0,
+      "text": "Pokémon Tukar Warna"
+    },
+    {
+      "index": 353,
+      "label": "ZKN_TYPE_353",
+      "flags": 0,
+      "text": "Pokémon Boneka"
+    },
+    {
+      "index": 354,
+      "label": "ZKN_TYPE_354",
+      "flags": 0,
+      "text": "Pokémon Marionet"
+    },
+    {
+      "index": 355,
+      "label": "ZKN_TYPE_355",
+      "flags": 0,
+      "text": "Pokémon Rekuim"
+    },
+    {
+      "index": 356,
+      "label": "ZKN_TYPE_356",
+      "flags": 0,
+      "text": "Pokémon Pemanggil"
+    },
+    {
+      "index": 357,
+      "label": "ZKN_TYPE_357",
+      "flags": 0,
+      "text": "Pokémon Buah"
+    },
+    {
+      "index": 358,
+      "label": "ZKN_TYPE_358",
+      "flags": 0,
+      "text": "Pokémon Lonceng Angin"
+    },
+    {
+      "index": 359,
+      "label": "ZKN_TYPE_359",
+      "flags": 0,
+      "text": "Pokémon Bencana"
+    },
+    {
+      "index": 360,
+      "label": "ZKN_TYPE_360",
+      "flags": 0,
+      "text": "Pokémon Ceria"
+    },
+    {
+      "index": 361,
+      "label": "ZKN_TYPE_361",
+      "flags": 0,
+      "text": "Pokémon Topi Salju"
+    },
+    {
+      "index": 362,
+      "label": "ZKN_TYPE_362",
+      "flags": 0,
+      "text": "Pokémon Wajah"
+    },
+    {
+      "index": 363,
+      "label": "ZKN_TYPE_363",
+      "flags": 0,
+      "text": "Pokémon Tepuk Tangan"
+    },
+    {
+      "index": 364,
+      "label": "ZKN_TYPE_364",
+      "flags": 0,
+      "text": "Pokémon Penggelinding Bola"
+    },
+    {
+      "index": 365,
+      "label": "ZKN_TYPE_365",
+      "flags": 4,
+      "text": "Pokémon Pemecah Es"
+    },
+    {
+      "index": 366,
+      "label": "ZKN_TYPE_366",
+      "flags": 0,
+      "text": "Pokémon Bivalvia"
+    },
+    {
+      "index": 367,
+      "label": "ZKN_TYPE_367",
+      "flags": 0,
+      "text": "Pokémon Laut Dalam"
+    },
+    {
+      "index": 368,
+      "label": "ZKN_TYPE_368",
+      "flags": 0,
+      "text": "Pokémon Laut Selatan"
+    },
+    {
+      "index": 369,
+      "label": "ZKN_TYPE_369",
+      "flags": 0,
+      "text": "Pokémon Panjang Umur"
+    },
+    {
+      "index": 370,
+      "label": "ZKN_TYPE_370",
+      "flags": 0,
+      "text": "Pokémon Pertemuan"
+    },
+    {
+      "index": 371,
+      "label": "ZKN_TYPE_371",
+      "flags": 0,
+      "text": "Pokémon Kepala Batu"
+    },
+    {
+      "index": 372,
+      "label": "ZKN_TYPE_372",
+      "flags": 4,
+      "text": "Pokémon Ketahanan"
+    },
+    {
+      "index": 373,
+      "label": "ZKN_TYPE_373",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 374,
+      "label": "ZKN_TYPE_374",
+      "flags": 4,
+      "text": "Pokémon Bola Besi"
+    },
+    {
+      "index": 375,
+      "label": "ZKN_TYPE_375",
+      "flags": 4,
+      "text": "Pokémon Cakar Besi"
+    },
+    {
+      "index": 376,
+      "label": "ZKN_TYPE_376",
+      "flags": 4,
+      "text": "Pokémon Kaki Besi"
+    },
+    {
+      "index": 377,
+      "label": "ZKN_TYPE_377",
+      "flags": 0,
+      "text": "Pokémon Puncak Batu"
+    },
+    {
+      "index": 378,
+      "label": "ZKN_TYPE_378",
+      "flags": 4,
+      "text": "Pokémon Gunung Es"
+    },
+    {
+      "index": 379,
+      "label": "ZKN_TYPE_379",
+      "flags": 4,
+      "text": "Pokémon Besi"
+    },
+    {
+      "index": 380,
+      "label": "ZKN_TYPE_380",
+      "flags": 4,
+      "text": "Pokémon Eon"
+    },
+    {
+      "index": 381,
+      "label": "ZKN_TYPE_381",
+      "flags": 4,
+      "text": "Pokémon Eon"
+    },
+    {
+      "index": 382,
+      "label": "ZKN_TYPE_382",
+      "flags": 0,
+      "text": "Pokémon Cekungan Laut"
+    },
+    {
+      "index": 383,
+      "label": "ZKN_TYPE_383",
+      "flags": 0,
+      "text": "Pokémon Benua"
+    },
+    {
+      "index": 384,
+      "label": "ZKN_TYPE_384",
+      "flags": 0,
+      "text": "Pokémon Langit Tinggi"
+    },
+    {
+      "index": 385,
+      "label": "ZKN_TYPE_385",
+      "flags": 0,
+      "text": "Pokémon Harapan"
+    },
+    {
+      "index": 386,
+      "label": "ZKN_TYPE_386",
+      "flags": 0,
+      "text": "Pokémon DNA"
+    },
+    {
+      "index": 387,
+      "label": "ZKN_TYPE_387",
+      "flags": 0,
+      "text": "Pokémon Daun Mungil"
+    },
+    {
+      "index": 388,
+      "label": "ZKN_TYPE_388",
+      "flags": 0,
+      "text": "Pokémon Hutan Kecil"
+    },
+    {
+      "index": 389,
+      "label": "ZKN_TYPE_389",
+      "flags": 0,
+      "text": "Pokémon Benua"
+    },
+    {
+      "index": 390,
+      "label": "ZKN_TYPE_390",
+      "flags": 0,
+      "text": "Pokémon Simpanse"
+    },
+    {
+      "index": 391,
+      "label": "ZKN_TYPE_391",
+      "flags": 0,
+      "text": "Pokémon Suka Bermain"
+    },
+    {
+      "index": 392,
+      "label": "ZKN_TYPE_392",
+      "flags": 0,
+      "text": "Pokémon Api"
+    },
+    {
+      "index": 393,
+      "label": "ZKN_TYPE_393",
+      "flags": 0,
+      "text": "Pokémon Penguin"
+    },
+    {
+      "index": 394,
+      "label": "ZKN_TYPE_394",
+      "flags": 0,
+      "text": "Pokémon Penguin"
+    },
+    {
+      "index": 395,
+      "label": "ZKN_TYPE_395",
+      "flags": 4,
+      "text": "Pokémon Kaisar"
+    },
+    {
+      "index": 396,
+      "label": "ZKN_TYPE_396",
+      "flags": 0,
+      "text": "Pokémon Jalak"
+    },
+    {
+      "index": 397,
+      "label": "ZKN_TYPE_397",
+      "flags": 0,
+      "text": "Pokémon Jalak"
+    },
+    {
+      "index": 398,
+      "label": "ZKN_TYPE_398",
+      "flags": 0,
+      "text": "Pokémon Predator"
+    },
+    {
+      "index": 399,
+      "label": "ZKN_TYPE_399",
+      "flags": 0,
+      "text": "Pokémon Tikus Gemuk"
+    },
+    {
+      "index": 400,
+      "label": "ZKN_TYPE_400",
+      "flags": 0,
+      "text": "Pokémon Berang-Berang"
+    },
+    {
+      "index": 401,
+      "label": "ZKN_TYPE_401",
+      "flags": 0,
+      "text": "Pokémon Jangkrik"
+    },
+    {
+      "index": 402,
+      "label": "ZKN_TYPE_402",
+      "flags": 0,
+      "text": "Pokémon Jangkrik"
+    },
+    {
+      "index": 403,
+      "label": "ZKN_TYPE_403",
+      "flags": 0,
+      "text": "Pokémon Kilat"
+    },
+    {
+      "index": 404,
+      "label": "ZKN_TYPE_404",
+      "flags": 0,
+      "text": "Pokémon Percikan"
+    },
+    {
+      "index": 405,
+      "label": "ZKN_TYPE_405",
+      "flags": 0,
+      "text": "Pokémon Mata Berkilau"
+    },
+    {
+      "index": 406,
+      "label": "ZKN_TYPE_406",
+      "flags": 0,
+      "text": "Pokémon Kuncup"
+    },
+    {
+      "index": 407,
+      "label": "ZKN_TYPE_407",
+      "flags": 0,
+      "text": "Pokémon Buket"
+    },
+    {
+      "index": 408,
+      "label": "ZKN_TYPE_408",
+      "flags": 0,
+      "text": "Pokémon Sundulan"
+    },
+    {
+      "index": 409,
+      "label": "ZKN_TYPE_409",
+      "flags": 0,
+      "text": "Pokémon Sundulan"
+    },
+    {
+      "index": 410,
+      "label": "ZKN_TYPE_410",
+      "flags": 0,
+      "text": "Pokémon Perisai"
+    },
+    {
+      "index": 411,
+      "label": "ZKN_TYPE_411",
+      "flags": 0,
+      "text": "Pokémon Perisai"
+    },
+    {
+      "index": 412,
+      "label": "ZKN_TYPE_412",
+      "flags": 0,
+      "text": "Pokémon Ulat Kantong"
+    },
+    {
+      "index": 413,
+      "label": "ZKN_TYPE_413",
+      "flags": 0,
+      "text": "Pokémon Ulat Kantong"
+    },
+    {
+      "index": 414,
+      "label": "ZKN_TYPE_414",
+      "flags": 0,
+      "text": "Pokémon Ngengat"
+    },
+    {
+      "index": 415,
+      "label": "ZKN_TYPE_415",
+      "flags": 0,
+      "text": "Pokémon Lebah Mungil"
+    },
+    {
+      "index": 416,
+      "label": "ZKN_TYPE_416",
+      "flags": 0,
+      "text": "Pokémon Sarang Lebah"
+    },
+    {
+      "index": 417,
+      "label": "ZKN_TYPE_417",
+      "flags": 4,
+      "text": "Pokémon Tupai Listrik"
+    },
+    {
+      "index": 418,
+      "label": "ZKN_TYPE_418",
+      "flags": 0,
+      "text": "Pokémon Cerpelai Laut"
+    },
+    {
+      "index": 419,
+      "label": "ZKN_TYPE_419",
+      "flags": 0,
+      "text": "Pokémon Cerpelai Laut"
+    },
+    {
+      "index": 420,
+      "label": "ZKN_TYPE_420",
+      "flags": 0,
+      "text": "Pokémon Ceri"
+    },
+    {
+      "index": 421,
+      "label": "ZKN_TYPE_421",
+      "flags": 0,
+      "text": "Pokémon Mekar"
+    },
+    {
+      "index": 422,
+      "label": "ZKN_TYPE_422",
+      "flags": 0,
+      "text": "Pokémon Siput Laut"
+    },
+    {
+      "index": 423,
+      "label": "ZKN_TYPE_423",
+      "flags": 0,
+      "text": "Pokémon Siput Laut"
+    },
+    {
+      "index": 424,
+      "label": "ZKN_TYPE_424",
+      "flags": 0,
+      "text": "Pokémon Ekor Panjang"
+    },
+    {
+      "index": 425,
+      "label": "ZKN_TYPE_425",
+      "flags": 0,
+      "text": "Pokémon Balon"
+    },
+    {
+      "index": 426,
+      "label": "ZKN_TYPE_426",
+      "flags": 0,
+      "text": "Pokémon Balon Udara"
+    },
+    {
+      "index": 427,
+      "label": "ZKN_TYPE_427",
+      "flags": 0,
+      "text": "Pokémon Kelinci"
+    },
+    {
+      "index": 428,
+      "label": "ZKN_TYPE_428",
+      "flags": 0,
+      "text": "Pokémon Kelinci"
+    },
+    {
+      "index": 429,
+      "label": "ZKN_TYPE_429",
+      "flags": 0,
+      "text": "Pokémon Magis"
+    },
+    {
+      "index": 430,
+      "label": "ZKN_TYPE_430",
+      "flags": 0,
+      "text": "Pokémon Bos Besar"
+    },
+    {
+      "index": 431,
+      "label": "ZKN_TYPE_431",
+      "flags": 0,
+      "text": "Pokémon Kucing Ketus"
+    },
+    {
+      "index": 432,
+      "label": "ZKN_TYPE_432",
+      "flags": 0,
+      "text": "Pokémon Kucing Harimau"
+    },
+    {
+      "index": 433,
+      "label": "ZKN_TYPE_433",
+      "flags": 0,
+      "text": "Pokémon Lonceng"
+    },
+    {
+      "index": 434,
+      "label": "ZKN_TYPE_434",
+      "flags": 0,
+      "text": "Pokémon Sigung"
+    },
+    {
+      "index": 435,
+      "label": "ZKN_TYPE_435",
+      "flags": 0,
+      "text": "Pokémon Sigung"
+    },
+    {
+      "index": 436,
+      "label": "ZKN_TYPE_436",
+      "flags": 0,
+      "text": "Pokémon Perunggu"
+    },
+    {
+      "index": 437,
+      "label": "ZKN_TYPE_437",
+      "flags": 0,
+      "text": "Pokémon Lonceng Perunggu"
+    },
+    {
+      "index": 438,
+      "label": "ZKN_TYPE_438",
+      "flags": 0,
+      "text": "Pokémon Bonsai"
+    },
+    {
+      "index": 439,
+      "label": "ZKN_TYPE_439",
+      "flags": 0,
+      "text": "Pokémon Pantomim"
+    },
+    {
+      "index": 440,
+      "label": "ZKN_TYPE_440",
+      "flags": 0,
+      "text": "Pokémon Rumah-Rumahan"
+    },
+    {
+      "index": 441,
+      "label": "ZKN_TYPE_441",
+      "flags": 0,
+      "text": "Pokémon Not Musik"
+    },
+    {
+      "index": 442,
+      "label": "ZKN_TYPE_442",
+      "flags": 0,
+      "text": "Pokémon Terlarang"
+    },
+    {
+      "index": 443,
+      "label": "ZKN_TYPE_443",
+      "flags": 0,
+      "text": "Pokémon Hiu Darat"
+    },
+    {
+      "index": 444,
+      "label": "ZKN_TYPE_444",
+      "flags": 0,
+      "text": "Pokémon Gua"
+    },
+    {
+      "index": 445,
+      "label": "ZKN_TYPE_445",
+      "flags": 0,
+      "text": "Pokémon Mach"
+    },
+    {
+      "index": 446,
+      "label": "ZKN_TYPE_446",
+      "flags": 0,
+      "text": "Pokémon Lahap"
+    },
+    {
+      "index": 447,
+      "label": "ZKN_TYPE_447",
+      "flags": 4,
+      "text": "Pokémon Pancaran"
+    },
+    {
+      "index": 448,
+      "label": "ZKN_TYPE_448",
+      "flags": 4,
+      "text": "Pokémon Aura"
+    },
+    {
+      "index": 449,
+      "label": "ZKN_TYPE_449",
+      "flags": 0,
+      "text": "Pokémon Kuda Nil"
+    },
+    {
+      "index": 450,
+      "label": "ZKN_TYPE_450",
+      "flags": 0,
+      "text": "Pokémon Kelas Berat"
+    },
+    {
+      "index": 451,
+      "label": "ZKN_TYPE_451",
+      "flags": 0,
+      "text": "Pokémon Kalajengking"
+    },
+    {
+      "index": 452,
+      "label": "ZKN_TYPE_452",
+      "flags": 4,
+      "text": "Pokémon Kalajengking Ogre"
+    },
+    {
+      "index": 453,
+      "label": "ZKN_TYPE_453",
+      "flags": 0,
+      "text": "Pokémon Mulut Beracun"
+    },
+    {
+      "index": 454,
+      "label": "ZKN_TYPE_454",
+      "flags": 0,
+      "text": "Pokémon Mulut Beracun"
+    },
+    {
+      "index": 455,
+      "label": "ZKN_TYPE_455",
+      "flags": 0,
+      "text": "Pokémon Penangkap Serangga"
+    },
+    {
+      "index": 456,
+      "label": "ZKN_TYPE_456",
+      "flags": 0,
+      "text": "Pokémon Ikan Bersayap"
+    },
+    {
+      "index": 457,
+      "label": "ZKN_TYPE_457",
+      "flags": 0,
+      "text": "Pokémon Neon"
+    },
+    {
+      "index": 458,
+      "label": "ZKN_TYPE_458",
+      "flags": 0,
+      "text": "Pokémon Layang-Layang"
+    },
+    {
+      "index": 459,
+      "label": "ZKN_TYPE_459",
+      "flags": 0,
+      "text": "Pokémon Pohon Beku"
+    },
+    {
+      "index": 460,
+      "label": "ZKN_TYPE_460",
+      "flags": 0,
+      "text": "Pokémon Pohon Beku"
+    },
+    {
+      "index": 461,
+      "label": "ZKN_TYPE_461",
+      "flags": 0,
+      "text": "Pokémon Cakar Tajam"
+    },
+    {
+      "index": 462,
+      "label": "ZKN_TYPE_462",
+      "flags": 0,
+      "text": "Pokémon Medan Magnet"
+    },
+    {
+      "index": 463,
+      "label": "ZKN_TYPE_463",
+      "flags": 0,
+      "text": "Pokémon Penjilat"
+    },
+    {
+      "index": 464,
+      "label": "ZKN_TYPE_464",
+      "flags": 0,
+      "text": "Pokémon Bor"
+    },
+    {
+      "index": 465,
+      "label": "ZKN_TYPE_465",
+      "flags": 0,
+      "text": "Pokémon Sulur"
+    },
+    {
+      "index": 466,
+      "label": "ZKN_TYPE_466",
+      "flags": 0,
+      "text": "Pokémon Halintar"
+    },
+    {
+      "index": 467,
+      "label": "ZKN_TYPE_467",
+      "flags": 0,
+      "text": "Pokémon Ledakan"
+    },
+    {
+      "index": 468,
+      "label": "ZKN_TYPE_468",
+      "flags": 0,
+      "text": "Pokémon Sukacita"
+    },
+    {
+      "index": 469,
+      "label": "ZKN_TYPE_469",
+      "flags": 4,
+      "text": "Pokémon Capung Ogre"
+    },
+    {
+      "index": 470,
+      "label": "ZKN_TYPE_470",
+      "flags": 0,
+      "text": "Pokémon Rimbun"
+    },
+    {
+      "index": 471,
+      "label": "ZKN_TYPE_471",
+      "flags": 0,
+      "text": "Pokémon Salju Segar"
+    },
+    {
+      "index": 472,
+      "label": "ZKN_TYPE_472",
+      "flags": 0,
+      "text": "Pokémon Kalajengking Bertaring"
+    },
+    {
+      "index": 473,
+      "label": "ZKN_TYPE_473",
+      "flags": 0,
+      "text": "Pokémon Gading Kembar"
+    },
+    {
+      "index": 474,
+      "label": "ZKN_TYPE_474",
+      "flags": 0,
+      "text": "Pokémon Virtual"
+    },
+    {
+      "index": 475,
+      "label": "ZKN_TYPE_475",
+      "flags": 0,
+      "text": "Pokémon Bilah"
+    },
+    {
+      "index": 476,
+      "label": "ZKN_TYPE_476",
+      "flags": 0,
+      "text": "Pokémon Kompas"
+    },
+    {
+      "index": 477,
+      "label": "ZKN_TYPE_477",
+      "flags": 0,
+      "text": "Pokémon Pencengkeram"
+    },
+    {
+      "index": 478,
+      "label": "ZKN_TYPE_478",
+      "flags": 0,
+      "text": "Pokémon Negeri Salju"
+    },
+    {
+      "index": 479,
+      "label": "ZKN_TYPE_479",
+      "flags": 0,
+      "text": "Pokémon Plasma"
+    },
+    {
+      "index": 480,
+      "label": "ZKN_TYPE_480",
+      "flags": 0,
+      "text": "Pokémon Pengetahuan"
+    },
+    {
+      "index": 481,
+      "label": "ZKN_TYPE_481",
+      "flags": 4,
+      "text": "Pokémon Emosi"
+    },
+    {
+      "index": 482,
+      "label": "ZKN_TYPE_482",
+      "flags": 0,
+      "text": "Pokémon Tekad"
+    },
+    {
+      "index": 483,
+      "label": "ZKN_TYPE_483",
+      "flags": 0,
+      "text": "Pokémon Waktu"
+    },
+    {
+      "index": 484,
+      "label": "ZKN_TYPE_484",
+      "flags": 0,
+      "text": "Pokémon Ruang"
+    },
+    {
+      "index": 485,
+      "label": "ZKN_TYPE_485",
+      "flags": 0,
+      "text": "Pokémon Kubah Lava"
+    },
+    {
+      "index": 486,
+      "label": "ZKN_TYPE_486",
+      "flags": 0,
+      "text": "Pokémon Kolosal"
+    },
+    {
+      "index": 487,
+      "label": "ZKN_TYPE_487",
+      "flags": 0,
+      "text": "Pokémon Pembangkang"
+    },
+    {
+      "index": 488,
+      "label": "ZKN_TYPE_488",
+      "flags": 0,
+      "text": "Pokémon Bulan"
+    },
+    {
+      "index": 489,
+      "label": "ZKN_TYPE_489",
+      "flags": 0,
+      "text": "Pokémon Pengembara Laut"
+    },
+    {
+      "index": 490,
+      "label": "ZKN_TYPE_490",
+      "flags": 0,
+      "text": "Pokémon Pelaut"
+    },
+    {
+      "index": 491,
+      "label": "ZKN_TYPE_491",
+      "flags": 0,
+      "text": "Pokémon Gelap Gulita"
+    },
+    {
+      "index": 492,
+      "label": "ZKN_TYPE_492",
+      "flags": 0,
+      "text": "Pokémon Rasa Syukur"
+    },
+    {
+      "index": 493,
+      "label": "ZKN_TYPE_493",
+      "flags": 4,
+      "text": "Pokémon Alfa"
+    },
+    {
+      "index": 494,
+      "label": "ZKN_TYPE_494",
+      "flags": 0,
+      "text": "Pokémon Kemenangan"
+    },
+    {
+      "index": 495,
+      "label": "ZKN_TYPE_495",
+      "flags": 0,
+      "text": "Pokémon Ular Rumput"
+    },
+    {
+      "index": 496,
+      "label": "ZKN_TYPE_496",
+      "flags": 0,
+      "text": "Pokémon Ular Rumput"
+    },
+    {
+      "index": 497,
+      "label": "ZKN_TYPE_497",
+      "flags": 0,
+      "text": "Pokémon Agung"
+    },
+    {
+      "index": 498,
+      "label": "ZKN_TYPE_498",
+      "flags": 0,
+      "text": "Pokémon Babi Api"
+    },
+    {
+      "index": 499,
+      "label": "ZKN_TYPE_499",
+      "flags": 0,
+      "text": "Pokémon Babi Api"
+    },
+    {
+      "index": 500,
+      "label": "ZKN_TYPE_500",
+      "flags": 0,
+      "text": "Pokémon Babi Api Raksasa"
+    },
+    {
+      "index": 501,
+      "label": "ZKN_TYPE_501",
+      "flags": 0,
+      "text": "Pokémon Berang-Berang Laut"
+    },
+    {
+      "index": 502,
+      "label": "ZKN_TYPE_502",
+      "flags": 0,
+      "text": "Pokémon Disiplin"
+    },
+    {
+      "index": 503,
+      "label": "ZKN_TYPE_503",
+      "flags": 0,
+      "text": "Pokémon Tangguh"
+    },
+    {
+      "index": 504,
+      "label": "ZKN_TYPE_504",
+      "flags": 0,
+      "text": "Pokémon Pengintai"
+    },
+    {
+      "index": 505,
+      "label": "ZKN_TYPE_505",
+      "flags": 0,
+      "text": "Pokémon Pengintai"
+    },
+    {
+      "index": 506,
+      "label": "ZKN_TYPE_506",
+      "flags": 0,
+      "text": "Pokémon Anak Anjing"
+    },
+    {
+      "index": 507,
+      "label": "ZKN_TYPE_507",
+      "flags": 0,
+      "text": "Pokémon Anjing Setia"
+    },
+    {
+      "index": 508,
+      "label": "ZKN_TYPE_508",
+      "flags": 0,
+      "text": "Pokémon Berhati Besar"
+    },
+    {
+      "index": 509,
+      "label": "ZKN_TYPE_509",
+      "flags": 0,
+      "text": "Pokémon Licik"
+    },
+    {
+      "index": 510,
+      "label": "ZKN_TYPE_510",
+      "flags": 0,
+      "text": "Pokémon Kejam"
+    },
+    {
+      "index": 511,
+      "label": "ZKN_TYPE_511",
+      "flags": 0,
+      "text": "Pokémon Monyet Rumput"
+    },
+    {
+      "index": 512,
+      "label": "ZKN_TYPE_512",
+      "flags": 0,
+      "text": "Pokémon Monyet Duri"
+    },
+    {
+      "index": 513,
+      "label": "ZKN_TYPE_513",
+      "flags": 0,
+      "text": "Pokémon Suhu Tinggi"
+    },
+    {
+      "index": 514,
+      "label": "ZKN_TYPE_514",
+      "flags": 4,
+      "text": "Pokémon Bara Api"
+    },
+    {
+      "index": 515,
+      "label": "ZKN_TYPE_515",
+      "flags": 0,
+      "text": "Pokémon Semprotan"
+    },
+    {
+      "index": 516,
+      "label": "ZKN_TYPE_516",
+      "flags": 0,
+      "text": "Pokémon Geiser"
+    },
+    {
+      "index": 517,
+      "label": "ZKN_TYPE_517",
+      "flags": 0,
+      "text": "Pokémon Pemakan Mimpi"
+    },
+    {
+      "index": 518,
+      "label": "ZKN_TYPE_518",
+      "flags": 0,
+      "text": "Pokémon Mengantuk"
+    },
+    {
+      "index": 519,
+      "label": "ZKN_TYPE_519",
+      "flags": 0,
+      "text": "Pokémon Merpati Mungil"
+    },
+    {
+      "index": 520,
+      "label": "ZKN_TYPE_520",
+      "flags": 0,
+      "text": "Pokémon Merpati Liar"
+    },
+    {
+      "index": 521,
+      "label": "ZKN_TYPE_521",
+      "flags": 0,
+      "text": "Pokémon Bangga"
+    },
+    {
+      "index": 522,
+      "label": "ZKN_TYPE_522",
+      "flags": 4,
+      "text": "Pokémon Bermuatan Listrik"
+    },
+    {
+      "index": 523,
+      "label": "ZKN_TYPE_523",
+      "flags": 0,
+      "text": "Pokémon Halintar"
+    },
+    {
+      "index": 524,
+      "label": "ZKN_TYPE_524",
+      "flags": 0,
+      "text": "Pokémon Mantel"
+    },
+    {
+      "index": 525,
+      "label": "ZKN_TYPE_525",
+      "flags": 4,
+      "text": "Pokémon Bijih"
+    },
+    {
+      "index": 526,
+      "label": "ZKN_TYPE_526",
+      "flags": 0,
+      "text": "Pokémon Tekanan Tinggi"
+    },
+    {
+      "index": 527,
+      "label": "ZKN_TYPE_527",
+      "flags": 0,
+      "text": "Pokémon Kelelawar"
+    },
+    {
+      "index": 528,
+      "label": "ZKN_TYPE_528",
+      "flags": 0,
+      "text": "Pokémon Perayu"
+    },
+    {
+      "index": 529,
+      "label": "ZKN_TYPE_529",
+      "flags": 0,
+      "text": "Pokémon Tikus Tanah"
+    },
+    {
+      "index": 530,
+      "label": "ZKN_TYPE_530",
+      "flags": 0,
+      "text": "Pokémon Bawah Tanah"
+    },
+    {
+      "index": 531,
+      "label": "ZKN_TYPE_531",
+      "flags": 0,
+      "text": "Pokémon Pendengaran"
+    },
+    {
+      "index": 532,
+      "label": "ZKN_TYPE_532",
+      "flags": 0,
+      "text": "Pokémon Berotot"
+    },
+    {
+      "index": 533,
+      "label": "ZKN_TYPE_533",
+      "flags": 0,
+      "text": "Pokémon Berotot"
+    },
+    {
+      "index": 534,
+      "label": "ZKN_TYPE_534",
+      "flags": 0,
+      "text": "Pokémon Berotot"
+    },
+    {
+      "index": 535,
+      "label": "ZKN_TYPE_535",
+      "flags": 0,
+      "text": "Pokémon Kecebong"
+    },
+    {
+      "index": 536,
+      "label": "ZKN_TYPE_536",
+      "flags": 0,
+      "text": "Pokémon Getaran"
+    },
+    {
+      "index": 537,
+      "label": "ZKN_TYPE_537",
+      "flags": 0,
+      "text": "Pokémon Getaran"
+    },
+    {
+      "index": 538,
+      "label": "ZKN_TYPE_538",
+      "flags": 0,
+      "text": "Pokémon Judo"
+    },
+    {
+      "index": 539,
+      "label": "ZKN_TYPE_539",
+      "flags": 0,
+      "text": "Pokémon Karate"
+    },
+    {
+      "index": 540,
+      "label": "ZKN_TYPE_540",
+      "flags": 0,
+      "text": "Pokémon Penjahit"
+    },
+    {
+      "index": 541,
+      "label": "ZKN_TYPE_541",
+      "flags": 0,
+      "text": "Pokémon Berbalut Daun"
+    },
+    {
+      "index": 542,
+      "label": "ZKN_TYPE_542",
+      "flags": 0,
+      "text": "Pokémon Pengasuh"
+    },
+    {
+      "index": 543,
+      "label": "ZKN_TYPE_543",
+      "flags": 0,
+      "text": "Pokémon Kelabang"
+    },
+    {
+      "index": 544,
+      "label": "ZKN_TYPE_544",
+      "flags": 0,
+      "text": "Pokémon Kelabang Gulung"
+    },
+    {
+      "index": 545,
+      "label": "ZKN_TYPE_545",
+      "flags": 0,
+      "text": "Pokémon Kelabang Raksasa"
+    },
+    {
+      "index": 546,
+      "label": "ZKN_TYPE_546",
+      "flags": 0,
+      "text": "Pokémon Gumpalan Kapas"
+    },
+    {
+      "index": 547,
+      "label": "ZKN_TYPE_547",
+      "flags": 0,
+      "text": "Pokémon Selubung Angin"
+    },
+    {
+      "index": 548,
+      "label": "ZKN_TYPE_548",
+      "flags": 0,
+      "text": "Pokémon Umbi"
+    },
+    {
+      "index": 549,
+      "label": "ZKN_TYPE_549",
+      "flags": 0,
+      "text": "Pokémon Berbunga"
+    },
+    {
+      "index": 550,
+      "label": "ZKN_TYPE_550",
+      "flags": 0,
+      "text": "Pokémon Agresif"
+    },
+    {
+      "index": 551,
+      "label": "ZKN_TYPE_551",
+      "flags": 0,
+      "text": "Pokémon Buaya Gurun"
+    },
+    {
+      "index": 552,
+      "label": "ZKN_TYPE_552",
+      "flags": 0,
+      "text": "Pokémon Buaya Gurun"
+    },
+    {
+      "index": 553,
+      "label": "ZKN_TYPE_553",
+      "flags": 4,
+      "text": "Pokémon Intimidasi"
+    },
+    {
+      "index": 554,
+      "label": "ZKN_TYPE_554",
+      "flags": 0,
+      "text": "Pokémon Jimat Zen"
+    },
+    {
+      "index": 555,
+      "label": "ZKN_TYPE_555",
+      "flags": 0,
+      "text": "Pokémon Membara"
+    },
+    {
+      "index": 556,
+      "label": "ZKN_TYPE_556",
+      "flags": 0,
+      "text": "Pokémon Kaktus"
+    },
+    {
+      "index": 557,
+      "label": "ZKN_TYPE_557",
+      "flags": 0,
+      "text": "Pokémon Penginapan Batu"
+    },
+    {
+      "index": 558,
+      "label": "ZKN_TYPE_558",
+      "flags": 0,
+      "text": "Pokémon Rumah Batu"
+    },
+    {
+      "index": 559,
+      "label": "ZKN_TYPE_559",
+      "flags": 0,
+      "text": "Pokémon Ganti Kulit"
+    },
+    {
+      "index": 560,
+      "label": "ZKN_TYPE_560",
+      "flags": 0,
+      "text": "Pokémon Berandalan"
+    },
+    {
+      "index": 561,
+      "label": "ZKN_TYPE_561",
+      "flags": 4,
+      "text": "Pokémon Mirip Burung"
+    },
+    {
+      "index": 562,
+      "label": "ZKN_TYPE_562",
+      "flags": 0,
+      "text": "Pokémon Arwah"
+    },
+    {
+      "index": 563,
+      "label": "ZKN_TYPE_563",
+      "flags": 0,
+      "text": "Pokémon Peti Mati"
+    },
+    {
+      "index": 564,
+      "label": "ZKN_TYPE_564",
+      "flags": 0,
+      "text": "Pokémon Penyu Purba"
+    },
+    {
+      "index": 565,
+      "label": "ZKN_TYPE_565",
+      "flags": 0,
+      "text": "Pokémon Penyu Purba"
+    },
+    {
+      "index": 566,
+      "label": "ZKN_TYPE_566",
+      "flags": 0,
+      "text": "Pokémon Burung Pertama"
+    },
+    {
+      "index": 567,
+      "label": "ZKN_TYPE_567",
+      "flags": 0,
+      "text": "Pokémon Burung Pertama"
+    },
+    {
+      "index": 568,
+      "label": "ZKN_TYPE_568",
+      "flags": 0,
+      "text": "Pokémon Kantong Sampah"
+    },
+    {
+      "index": 569,
+      "label": "ZKN_TYPE_569",
+      "flags": 0,
+      "text": "Pokémon Tumpukan Sampah"
+    },
+    {
+      "index": 570,
+      "label": "ZKN_TYPE_570",
+      "flags": 0,
+      "text": "Pokémon Rubah Licik"
+    },
+    {
+      "index": 571,
+      "label": "ZKN_TYPE_571",
+      "flags": 4,
+      "text": "Pokémon Rubah Ilusi"
+    },
+    {
+      "index": 572,
+      "label": "ZKN_TYPE_572",
+      "flags": 0,
+      "text": "Pokémon Chinchilla"
+    },
+    {
+      "index": 573,
+      "label": "ZKN_TYPE_573",
+      "flags": 0,
+      "text": "Pokémon Syal"
+    },
+    {
+      "index": 574,
+      "label": "ZKN_TYPE_574",
+      "flags": 0,
+      "text": "Pokémon Terpaku"
+    },
+    {
+      "index": 575,
+      "label": "ZKN_TYPE_575",
+      "flags": 0,
+      "text": "Pokémon Manipulasi"
+    },
+    {
+      "index": 576,
+      "label": "ZKN_TYPE_576",
+      "flags": 4,
+      "text": "Pokémon Benda Langit"
+    },
+    {
+      "index": 577,
+      "label": "ZKN_TYPE_577",
+      "flags": 0,
+      "text": "Pokémon Sel"
+    },
+    {
+      "index": 578,
+      "label": "ZKN_TYPE_578",
+      "flags": 0,
+      "text": "Pokémon Mitosis"
+    },
+    {
+      "index": 579,
+      "label": "ZKN_TYPE_579",
+      "flags": 0,
+      "text": "Pokémon Pengganda"
+    },
+    {
+      "index": 580,
+      "label": "ZKN_TYPE_580",
+      "flags": 0,
+      "text": "Pokémon Burung Air"
+    },
+    {
+      "index": 581,
+      "label": "ZKN_TYPE_581",
+      "flags": 0,
+      "text": "Pokémon Burung Putih"
+    },
+    {
+      "index": 582,
+      "label": "ZKN_TYPE_582",
+      "flags": 0,
+      "text": "Pokémon Salju Segar"
+    },
+    {
+      "index": 583,
+      "label": "ZKN_TYPE_583",
+      "flags": 4,
+      "text": "Pokémon Salju Beku"
+    },
+    {
+      "index": 584,
+      "label": "ZKN_TYPE_584",
+      "flags": 0,
+      "text": "Pokémon Badai Salju"
+    },
+    {
+      "index": 585,
+      "label": "ZKN_TYPE_585",
+      "flags": 0,
+      "text": "Pokémon Musim"
+    },
+    {
+      "index": 586,
+      "label": "ZKN_TYPE_586",
+      "flags": 0,
+      "text": "Pokémon Musim"
+    },
+    {
+      "index": 587,
+      "label": "ZKN_TYPE_587",
+      "flags": 0,
+      "text": "Pokémon Tupai Langit"
+    },
+    {
+      "index": 588,
+      "label": "ZKN_TYPE_588",
+      "flags": 0,
+      "text": "Pokémon Penjepit"
+    },
+    {
+      "index": 589,
+      "label": "ZKN_TYPE_589",
+      "flags": 0,
+      "text": "Pokémon Kavaleri"
+    },
+    {
+      "index": 590,
+      "label": "ZKN_TYPE_590",
+      "flags": 0,
+      "text": "Pokémon Jamur"
+    },
+    {
+      "index": 591,
+      "label": "ZKN_TYPE_591",
+      "flags": 0,
+      "text": "Pokémon Jamur"
+    },
+    {
+      "index": 592,
+      "label": "ZKN_TYPE_592",
+      "flags": 0,
+      "text": "Pokémon Mengapung"
+    },
+    {
+      "index": 593,
+      "label": "ZKN_TYPE_593",
+      "flags": 0,
+      "text": "Pokémon Mengapung"
+    },
+    {
+      "index": 594,
+      "label": "ZKN_TYPE_594",
+      "flags": 0,
+      "text": "Pokémon Penyayang"
+    },
+    {
+      "index": 595,
+      "label": "ZKN_TYPE_595",
+      "flags": 4,
+      "text": "Pokémon Penempel"
+    },
+    {
+      "index": 596,
+      "label": "ZKN_TYPE_596",
+      "flags": 4,
+      "text": "Pokémon Laba-Laba Listrik"
+    },
+    {
+      "index": 597,
+      "label": "ZKN_TYPE_597",
+      "flags": 0,
+      "text": "Pokémon Biji Duri"
+    },
+    {
+      "index": 598,
+      "label": "ZKN_TYPE_598",
+      "flags": 0,
+      "text": "Pokémon Polong Duri"
+    },
+    {
+      "index": 599,
+      "label": "ZKN_TYPE_599",
+      "flags": 0,
+      "text": "Pokémon Roda Gigi"
+    },
+    {
+      "index": 600,
+      "label": "ZKN_TYPE_600",
+      "flags": 0,
+      "text": "Pokémon Roda Gigi"
+    },
+    {
+      "index": 601,
+      "label": "ZKN_TYPE_601",
+      "flags": 0,
+      "text": "Pokémon Roda Gigi"
+    },
+    {
+      "index": 602,
+      "label": "ZKN_TYPE_602",
+      "flags": 4,
+      "text": "Pokémon Ikan Listrik"
+    },
+    {
+      "index": 603,
+      "label": "ZKN_TYPE_603",
+      "flags": 4,
+      "text": "Pokémon Ikan Listrik"
+    },
+    {
+      "index": 604,
+      "label": "ZKN_TYPE_604",
+      "flags": 4,
+      "text": "Pokémon Ikan Listrik"
+    },
+    {
+      "index": 605,
+      "label": "ZKN_TYPE_605",
+      "flags": 0,
+      "text": "Pokémon Serebral"
+    },
+    {
+      "index": 606,
+      "label": "ZKN_TYPE_606",
+      "flags": 0,
+      "text": "Pokémon Serebral"
+    },
+    {
+      "index": 607,
+      "label": "ZKN_TYPE_607",
+      "flags": 0,
+      "text": "Pokémon Lilin"
+    },
+    {
+      "index": 608,
+      "label": "ZKN_TYPE_608",
+      "flags": 0,
+      "text": "Pokémon Lampu"
+    },
+    {
+      "index": 609,
+      "label": "ZKN_TYPE_609",
+      "flags": 0,
+      "text": "Pokémon Pemikat"
+    },
+    {
+      "index": 610,
+      "label": "ZKN_TYPE_610",
+      "flags": 0,
+      "text": "Pokémon Gading"
+    },
+    {
+      "index": 611,
+      "label": "ZKN_TYPE_611",
+      "flags": 4,
+      "text": "Pokémon Rahang Kapak"
+    },
+    {
+      "index": 612,
+      "label": "ZKN_TYPE_612",
+      "flags": 4,
+      "text": "Pokémon Rahang Kapak"
+    },
+    {
+      "index": 613,
+      "label": "ZKN_TYPE_613",
+      "flags": 0,
+      "text": "Pokémon Dingin"
+    },
+    {
+      "index": 614,
+      "label": "ZKN_TYPE_614",
+      "flags": 0,
+      "text": "Pokémon Pembeku"
+    },
+    {
+      "index": 615,
+      "label": "ZKN_TYPE_615",
+      "flags": 0,
+      "text": "Pokémon Pengkristal"
+    },
+    {
+      "index": 616,
+      "label": "ZKN_TYPE_616",
+      "flags": 0,
+      "text": "Pokémon Siput"
+    },
+    {
+      "index": 617,
+      "label": "ZKN_TYPE_617",
+      "flags": 0,
+      "text": "Pokémon Lepas Cangkang"
+    },
+    {
+      "index": 618,
+      "label": "ZKN_TYPE_618",
+      "flags": 0,
+      "text": "Pokémon Perangkap"
+    },
+    {
+      "index": 619,
+      "label": "ZKN_TYPE_619",
+      "flags": 0,
+      "text": "Pokémon Bela Diri"
+    },
+    {
+      "index": 620,
+      "label": "ZKN_TYPE_620",
+      "flags": 0,
+      "text": "Pokémon Bela Diri"
+    },
+    {
+      "index": 621,
+      "label": "ZKN_TYPE_621",
+      "flags": 0,
+      "text": "Pokémon Gua"
+    },
+    {
+      "index": 622,
+      "label": "ZKN_TYPE_622",
+      "flags": 4,
+      "text": "Pokémon Automaton"
+    },
+    {
+      "index": 623,
+      "label": "ZKN_TYPE_623",
+      "flags": 4,
+      "text": "Pokémon Automaton"
+    },
+    {
+      "index": 624,
+      "label": "ZKN_TYPE_624",
+      "flags": 0,
+      "text": "Pokémon Bilah Tajam"
+    },
+    {
+      "index": 625,
+      "label": "ZKN_TYPE_625",
+      "flags": 0,
+      "text": "Pokémon Bilah Pedang"
+    },
+    {
+      "index": 626,
+      "label": "ZKN_TYPE_626",
+      "flags": 0,
+      "text": "Pokémon Kerbau Penyeruduk"
+    },
+    {
+      "index": 627,
+      "label": "ZKN_TYPE_627",
+      "flags": 4,
+      "text": "Pokémon Anak Elang"
+    },
+    {
+      "index": 628,
+      "label": "ZKN_TYPE_628",
+      "flags": 0,
+      "text": "Pokémon Pemberani"
+    },
+    {
+      "index": 629,
+      "label": "ZKN_TYPE_629",
+      "flags": 0,
+      "text": "Pokémon Berpopok"
+    },
+    {
+      "index": 630,
+      "label": "ZKN_TYPE_630",
+      "flags": 0,
+      "text": "Pokémon Hering Tulang"
+    },
+    {
+      "index": 631,
+      "label": "ZKN_TYPE_631",
+      "flags": 4,
+      "text": "Pokémon Pemakan Semut"
+    },
+    {
+      "index": 632,
+      "label": "ZKN_TYPE_632",
+      "flags": 4,
+      "text": "Pokémon Semut Besi"
+    },
+    {
+      "index": 633,
+      "label": "ZKN_TYPE_633",
+      "flags": 4,
+      "text": "Pokémon Pemarah"
+    },
+    {
+      "index": 634,
+      "label": "ZKN_TYPE_634",
+      "flags": 0,
+      "text": "Pokémon Agresif"
+    },
+    {
+      "index": 635,
+      "label": "ZKN_TYPE_635",
+      "flags": 0,
+      "text": "Pokémon Brutal"
+    },
+    {
+      "index": 636,
+      "label": "ZKN_TYPE_636",
+      "flags": 0,
+      "text": "Pokémon Obor"
+    },
+    {
+      "index": 637,
+      "label": "ZKN_TYPE_637",
+      "flags": 0,
+      "text": "Pokémon Matahari"
+    },
+    {
+      "index": 638,
+      "label": "ZKN_TYPE_638",
+      "flags": 4,
+      "text": "Pokémon Tekad Baja"
+    },
+    {
+      "index": 639,
+      "label": "ZKN_TYPE_639",
+      "flags": 0,
+      "text": "Pokémon Gua"
+    },
+    {
+      "index": 640,
+      "label": "ZKN_TYPE_640",
+      "flags": 0,
+      "text": "Pokémon Padang Rumput"
+    },
+    {
+      "index": 641,
+      "label": "ZKN_TYPE_641",
+      "flags": 0,
+      "text": "Pokémon Siklon"
+    },
+    {
+      "index": 642,
+      "label": "ZKN_TYPE_642",
+      "flags": 0,
+      "text": "Pokémon Sambaran Petir"
+    },
+    {
+      "index": 643,
+      "label": "ZKN_TYPE_643",
+      "flags": 0,
+      "text": "Pokémon Putih Luas"
+    },
+    {
+      "index": 644,
+      "label": "ZKN_TYPE_644",
+      "flags": 0,
+      "text": "Pokémon Hitam Pekat"
+    },
+    {
+      "index": 645,
+      "label": "ZKN_TYPE_645",
+      "flags": 4,
+      "text": "Pokémon Kelimpahan"
+    },
+    {
+      "index": 646,
+      "label": "ZKN_TYPE_646",
+      "flags": 0,
+      "text": "Pokémon Perbatasan"
+    },
+    {
+      "index": 647,
+      "label": "ZKN_TYPE_647",
+      "flags": 0,
+      "text": "Pokémon Anak Kuda"
+    },
+    {
+      "index": 648,
+      "label": "ZKN_TYPE_648",
+      "flags": 0,
+      "text": "Pokémon Melodi"
+    },
+    {
+      "index": 649,
+      "label": "ZKN_TYPE_649",
+      "flags": 0,
+      "text": "Pokémon Paleozoikum"
+    },
+    {
+      "index": 650,
+      "label": "ZKN_TYPE_650",
+      "flags": 0,
+      "text": "Pokémon Kacang Berduri"
+    },
+    {
+      "index": 651,
+      "label": "ZKN_TYPE_651",
+      "flags": 0,
+      "text": "Pokémon Zirah Berduri"
+    },
+    {
+      "index": 652,
+      "label": "ZKN_TYPE_652",
+      "flags": 0,
+      "text": "Pokémon Zirah Berduri"
+    },
+    {
+      "index": 653,
+      "label": "ZKN_TYPE_653",
+      "flags": 0,
+      "text": "Pokémon Rubah"
+    },
+    {
+      "index": 654,
+      "label": "ZKN_TYPE_654",
+      "flags": 0,
+      "text": "Pokémon Rubah"
+    },
+    {
+      "index": 655,
+      "label": "ZKN_TYPE_655",
+      "flags": 0,
+      "text": "Pokémon Rubah"
+    },
+    {
+      "index": 656,
+      "label": "ZKN_TYPE_656",
+      "flags": 0,
+      "text": "Pokémon Katak Gelembung"
+    },
+    {
+      "index": 657,
+      "label": "ZKN_TYPE_657",
+      "flags": 0,
+      "text": "Pokémon Katak Gelembung"
+    },
+    {
+      "index": 658,
+      "label": "ZKN_TYPE_658",
+      "flags": 0,
+      "text": "Pokémon Ninja"
+    },
+    {
+      "index": 659,
+      "label": "ZKN_TYPE_659",
+      "flags": 0,
+      "text": "Pokémon Penggali"
+    },
+    {
+      "index": 660,
+      "label": "ZKN_TYPE_660",
+      "flags": 0,
+      "text": "Pokémon Penggali"
+    },
+    {
+      "index": 661,
+      "label": "ZKN_TYPE_661",
+      "flags": 0,
+      "text": "Pokémon Robin Kecil"
+    },
+    {
+      "index": 662,
+      "label": "ZKN_TYPE_662",
+      "flags": 4,
+      "text": "Pokémon Bara Api"
+    },
+    {
+      "index": 663,
+      "label": "ZKN_TYPE_663",
+      "flags": 0,
+      "text": "Pokémon Membara"
+    },
+    {
+      "index": 664,
+      "label": "ZKN_TYPE_664",
+      "flags": 0,
+      "text": "Pokémon Penabur Debu"
+    },
+    {
+      "index": 665,
+      "label": "ZKN_TYPE_665",
+      "flags": 0,
+      "text": "Pokémon Penabur Debu"
+    },
+    {
+      "index": 666,
+      "label": "ZKN_TYPE_666",
+      "flags": 0,
+      "text": "Pokémon Sisik"
+    },
+    {
+      "index": 667,
+      "label": "ZKN_TYPE_667",
+      "flags": 0,
+      "text": "Pokémon Anak Singa"
+    },
+    {
+      "index": 668,
+      "label": "ZKN_TYPE_668",
+      "flags": 0,
+      "text": "Pokémon Kerajaan"
+    },
+    {
+      "index": 669,
+      "label": "ZKN_TYPE_669",
+      "flags": 0,
+      "text": "Pokémon Bunga Tunggal"
+    },
+    {
+      "index": 670,
+      "label": "ZKN_TYPE_670",
+      "flags": 0,
+      "text": "Pokémon Bunga Tunggal"
+    },
+    {
+      "index": 671,
+      "label": "ZKN_TYPE_671",
+      "flags": 0,
+      "text": "Pokémon Taman"
+    },
+    {
+      "index": 672,
+      "label": "ZKN_TYPE_672",
+      "flags": 0,
+      "text": "Pokémon Tunggangan"
+    },
+    {
+      "index": 673,
+      "label": "ZKN_TYPE_673",
+      "flags": 0,
+      "text": "Pokémon Tunggangan"
+    },
+    {
+      "index": 674,
+      "label": "ZKN_TYPE_674",
+      "flags": 0,
+      "text": "Pokémon Suka Bermain"
+    },
+    {
+      "index": 675,
+      "label": "ZKN_TYPE_675",
+      "flags": 0,
+      "text": "Pokémon Penggentar"
+    },
+    {
+      "index": 676,
+      "label": "ZKN_TYPE_676",
+      "flags": 0,
+      "text": "Pokémon Pudel"
+    },
+    {
+      "index": 677,
+      "label": "ZKN_TYPE_677",
+      "flags": 0,
+      "text": "Pokémon Penahan"
+    },
+    {
+      "index": 678,
+      "label": "ZKN_TYPE_678",
+      "flags": 0,
+      "text": "Pokémon Pengekang"
+    },
+    {
+      "index": 679,
+      "label": "ZKN_TYPE_679",
+      "flags": 0,
+      "text": "Pokémon Pedang"
+    },
+    {
+      "index": 680,
+      "label": "ZKN_TYPE_680",
+      "flags": 0,
+      "text": "Pokémon Pedang"
+    },
+    {
+      "index": 681,
+      "label": "ZKN_TYPE_681",
+      "flags": 0,
+      "text": "Pokémon Pedang Kerajaan"
+    },
+    {
+      "index": 682,
+      "label": "ZKN_TYPE_682",
+      "flags": 0,
+      "text": "Pokémon Parfum"
+    },
+    {
+      "index": 683,
+      "label": "ZKN_TYPE_683",
+      "flags": 0,
+      "text": "Pokémon Wewangian"
+    },
+    {
+      "index": 684,
+      "label": "ZKN_TYPE_684",
+      "flags": 0,
+      "text": "Pokémon Gulali"
+    },
+    {
+      "index": 685,
+      "label": "ZKN_TYPE_685",
+      "flags": 0,
+      "text": "Pokémon Meringue"
+    },
+    {
+      "index": 686,
+      "label": "ZKN_TYPE_686",
+      "flags": 0,
+      "text": "Pokémon Berputar"
+    },
+    {
+      "index": 687,
+      "label": "ZKN_TYPE_687",
+      "flags": 4,
+      "text": "Pokémon Pembalik"
+    },
+    {
+      "index": 688,
+      "label": "ZKN_TYPE_688",
+      "flags": 0,
+      "text": "Pokémon Dua Tangan"
+    },
+    {
+      "index": 689,
+      "label": "ZKN_TYPE_689",
+      "flags": 0,
+      "text": "Pokémon Kolektif"
+    },
+    {
+      "index": 690,
+      "label": "ZKN_TYPE_690",
+      "flags": 0,
+      "text": "Pokémon Rumput Laut Tiruan"
+    },
+    {
+      "index": 691,
+      "label": "ZKN_TYPE_691",
+      "flags": 0,
+      "text": "Pokémon Rumput Laut Tiruan"
+    },
+    {
+      "index": 692,
+      "label": "ZKN_TYPE_692",
+      "flags": 0,
+      "text": "Pokémon Pistol Air"
+    },
+    {
+      "index": 693,
+      "label": "ZKN_TYPE_693",
+      "flags": 0,
+      "text": "Pokémon Howitzer"
+    },
+    {
+      "index": 694,
+      "label": "ZKN_TYPE_694",
+      "flags": 0,
+      "text": "Pokémon Generator"
+    },
+    {
+      "index": 695,
+      "label": "ZKN_TYPE_695",
+      "flags": 0,
+      "text": "Pokémon Generator"
+    },
+    {
+      "index": 696,
+      "label": "ZKN_TYPE_696",
+      "flags": 0,
+      "text": "Pokémon Pewaris Takhta"
+    },
+    {
+      "index": 697,
+      "label": "ZKN_TYPE_697",
+      "flags": 0,
+      "text": "Pokémon Tiran"
+    },
+    {
+      "index": 698,
+      "label": "ZKN_TYPE_698",
+      "flags": 0,
+      "text": "Pokémon Tundra"
+    },
+    {
+      "index": 699,
+      "label": "ZKN_TYPE_699",
+      "flags": 0,
+      "text": "Pokémon Tundra"
+    },
+    {
+      "index": 700,
+      "label": "ZKN_TYPE_700",
+      "flags": 4,
+      "text": "Pokémon Penjalin"
+    },
+    {
+      "index": 701,
+      "label": "ZKN_TYPE_701",
+      "flags": 0,
+      "text": "Pokémon Gulat"
+    },
+    {
+      "index": 702,
+      "label": "ZKN_TYPE_702",
+      "flags": 4,
+      "text": "Pokémon Antena"
+    },
+    {
+      "index": 703,
+      "label": "ZKN_TYPE_703",
+      "flags": 0,
+      "text": "Pokémon Permata"
+    },
+    {
+      "index": 704,
+      "label": "ZKN_TYPE_704",
+      "flags": 0,
+      "text": "Pokémon Jaringan Lunak"
+    },
+    {
+      "index": 705,
+      "label": "ZKN_TYPE_705",
+      "flags": 0,
+      "text": "Pokémon Jaringan Lunak"
+    },
+    {
+      "index": 706,
+      "label": "ZKN_TYPE_706",
+      "flags": 0,
+      "text": "Pokémon Naga"
+    },
+    {
+      "index": 707,
+      "label": "ZKN_TYPE_707",
+      "flags": 0,
+      "text": "Pokémon Gantungan Kunci"
+    },
+    {
+      "index": 708,
+      "label": "ZKN_TYPE_708",
+      "flags": 0,
+      "text": "Pokémon Tunggul"
+    },
+    {
+      "index": 709,
+      "label": "ZKN_TYPE_709",
+      "flags": 4,
+      "text": "Pokémon Pohon Tua"
+    },
+    {
+      "index": 710,
+      "label": "ZKN_TYPE_710",
+      "flags": 0,
+      "text": "Pokémon Labu"
+    },
+    {
+      "index": 711,
+      "label": "ZKN_TYPE_711",
+      "flags": 0,
+      "text": "Pokémon Labu"
+    },
+    {
+      "index": 712,
+      "label": "ZKN_TYPE_712",
+      "flags": 4,
+      "text": "Pokémon Bongkahan Es"
+    },
+    {
+      "index": 713,
+      "label": "ZKN_TYPE_713",
+      "flags": 4,
+      "text": "Pokémon Gunung Es"
+    },
+    {
+      "index": 714,
+      "label": "ZKN_TYPE_714",
+      "flags": 0,
+      "text": "Pokémon Gelombang Suara"
+    },
+    {
+      "index": 715,
+      "label": "ZKN_TYPE_715",
+      "flags": 0,
+      "text": "Pokémon Gelombang Suara"
+    },
+    {
+      "index": 716,
+      "label": "ZKN_TYPE_716",
+      "flags": 0,
+      "text": "Pokémon Kehidupan"
+    },
+    {
+      "index": 717,
+      "label": "ZKN_TYPE_717",
+      "flags": 0,
+      "text": "Pokémon Kehancuran"
+    },
+    {
+      "index": 718,
+      "label": "ZKN_TYPE_718",
+      "flags": 4,
+      "text": "Pokémon Keteraturan"
+    },
+    {
+      "index": 719,
+      "label": "ZKN_TYPE_719",
+      "flags": 0,
+      "text": "Pokémon Permata"
+    },
+    {
+      "index": 720,
+      "label": "ZKN_TYPE_720",
+      "flags": 0,
+      "text": "Pokémon Kejahilan"
+    },
+    {
+      "index": 721,
+      "label": "ZKN_TYPE_721",
+      "flags": 0,
+      "text": "Pokémon Uap"
+    },
+    {
+      "index": 722,
+      "label": "ZKN_TYPE_722",
+      "flags": 0,
+      "text": "Pokémon Bulu Rumput"
+    },
+    {
+      "index": 723,
+      "label": "ZKN_TYPE_723",
+      "flags": 0,
+      "text": "Pokémon Bulu Bilah"
+    },
+    {
+      "index": 724,
+      "label": "ZKN_TYPE_724",
+      "flags": 4,
+      "text": "Pokémon Bulu Panah"
+    },
+    {
+      "index": 725,
+      "label": "ZKN_TYPE_725",
+      "flags": 0,
+      "text": "Pokémon Kucing Api"
+    },
+    {
+      "index": 726,
+      "label": "ZKN_TYPE_726",
+      "flags": 0,
+      "text": "Pokémon Kucing Api"
+    },
+    {
+      "index": 727,
+      "label": "ZKN_TYPE_727",
+      "flags": 0,
+      "text": "Pokémon Heel"
+    },
+    {
+      "index": 728,
+      "label": "ZKN_TYPE_728",
+      "flags": 0,
+      "text": "Pokémon Singa Laut"
+    },
+    {
+      "index": 729,
+      "label": "ZKN_TYPE_729",
+      "flags": 0,
+      "text": "Pokémon Bintang Pop"
+    },
+    {
+      "index": 730,
+      "label": "ZKN_TYPE_730",
+      "flags": 0,
+      "text": "Pokémon Penyanyi Solo"
+    },
+    {
+      "index": 731,
+      "label": "ZKN_TYPE_731",
+      "flags": 0,
+      "text": "Pokémon Pelatuk"
+    },
+    {
+      "index": 732,
+      "label": "ZKN_TYPE_732",
+      "flags": 0,
+      "text": "Pokémon Paruh Terompet"
+    },
+    {
+      "index": 733,
+      "label": "ZKN_TYPE_733",
+      "flags": 0,
+      "text": "Pokémon Meriam"
+    },
+    {
+      "index": 734,
+      "label": "ZKN_TYPE_734",
+      "flags": 0,
+      "text": "Pokémon Berkeliaran"
+    },
+    {
+      "index": 735,
+      "label": "ZKN_TYPE_735",
+      "flags": 0,
+      "text": "Pokémon Pengintai"
+    },
+    {
+      "index": 736,
+      "label": "ZKN_TYPE_736",
+      "flags": 0,
+      "text": "Pokémon Larva"
+    },
+    {
+      "index": 737,
+      "label": "ZKN_TYPE_737",
+      "flags": 0,
+      "text": "Pokémon Baterai"
+    },
+    {
+      "index": 738,
+      "label": "ZKN_TYPE_738",
+      "flags": 0,
+      "text": "Pokémon Kumbang Tanduk"
+    },
+    {
+      "index": 739,
+      "label": "ZKN_TYPE_739",
+      "flags": 0,
+      "text": "Pokémon Tinju"
+    },
+    {
+      "index": 740,
+      "label": "ZKN_TYPE_740",
+      "flags": 0,
+      "text": "Pokémon Kepiting Berbulu"
+    },
+    {
+      "index": 741,
+      "label": "ZKN_TYPE_741",
+      "flags": 0,
+      "text": "Pokémon Penari"
+    },
+    {
+      "index": 742,
+      "label": "ZKN_TYPE_742",
+      "flags": 0,
+      "text": "Pokémon Lalat Lebah"
+    },
+    {
+      "index": 743,
+      "label": "ZKN_TYPE_743",
+      "flags": 0,
+      "text": "Pokémon Lalat Lebah"
+    },
+    {
+      "index": 744,
+      "label": "ZKN_TYPE_744",
+      "flags": 0,
+      "text": "Pokémon Anak Anjing"
+    },
+    {
+      "index": 745,
+      "label": "ZKN_TYPE_745",
+      "flags": 0,
+      "text": "Pokémon Serigala"
+    },
+    {
+      "index": 746,
+      "label": "ZKN_TYPE_746",
+      "flags": 0,
+      "text": "Pokémon Ikan Kecil"
+    },
+    {
+      "index": 747,
+      "label": "ZKN_TYPE_747",
+      "flags": 0,
+      "text": "Pokémon Bintang Brutal"
+    },
+    {
+      "index": 748,
+      "label": "ZKN_TYPE_748",
+      "flags": 0,
+      "text": "Pokémon Bintang Brutal"
+    },
+    {
+      "index": 749,
+      "label": "ZKN_TYPE_749",
+      "flags": 0,
+      "text": "Pokémon Keledai"
+    },
+    {
+      "index": 750,
+      "label": "ZKN_TYPE_750",
+      "flags": 0,
+      "text": "Pokémon Kuda Tarik"
+    },
+    {
+      "index": 751,
+      "label": "ZKN_TYPE_751",
+      "flags": 0,
+      "text": "Pokémon Gelembung Air"
+    },
+    {
+      "index": 752,
+      "label": "ZKN_TYPE_752",
+      "flags": 0,
+      "text": "Pokémon Gelembung Air"
+    },
+    {
+      "index": 753,
+      "label": "ZKN_TYPE_753",
+      "flags": 0,
+      "text": "Pokémon Rumput Sabit"
+    },
+    {
+      "index": 754,
+      "label": "ZKN_TYPE_754",
+      "flags": 0,
+      "text": "Pokémon Sabit Mekar"
+    },
+    {
+      "index": 755,
+      "label": "ZKN_TYPE_755",
+      "flags": 4,
+      "text": "Pokémon Penerang"
+    },
+    {
+      "index": 756,
+      "label": "ZKN_TYPE_756",
+      "flags": 4,
+      "text": "Pokémon Penerang"
+    },
+    {
+      "index": 757,
+      "label": "ZKN_TYPE_757",
+      "flags": 0,
+      "text": "Pokémon Kadal Beracun"
+    },
+    {
+      "index": 758,
+      "label": "ZKN_TYPE_758",
+      "flags": 0,
+      "text": "Pokémon Kadal Beracun"
+    },
+    {
+      "index": 759,
+      "label": "ZKN_TYPE_759",
+      "flags": 0,
+      "text": "Pokémon Meronta"
+    },
+    {
+      "index": 760,
+      "label": "ZKN_TYPE_760",
+      "flags": 0,
+      "text": "Pokémon Lengan Kuat"
+    },
+    {
+      "index": 761,
+      "label": "ZKN_TYPE_761",
+      "flags": 0,
+      "text": "Pokémon Buah"
+    },
+    {
+      "index": 762,
+      "label": "ZKN_TYPE_762",
+      "flags": 0,
+      "text": "Pokémon Buah"
+    },
+    {
+      "index": 763,
+      "label": "ZKN_TYPE_763",
+      "flags": 0,
+      "text": "Pokémon Buah"
+    },
+    {
+      "index": 764,
+      "label": "ZKN_TYPE_764",
+      "flags": 0,
+      "text": "Pokémon Pemetik Bunga"
+    },
+    {
+      "index": 765,
+      "label": "ZKN_TYPE_765",
+      "flags": 0,
+      "text": "Pokémon Bijak"
+    },
+    {
+      "index": 766,
+      "label": "ZKN_TYPE_766",
+      "flags": 0,
+      "text": "Pokémon Kerja Tim"
+    },
+    {
+      "index": 767,
+      "label": "ZKN_TYPE_767",
+      "flags": 0,
+      "text": "Pokémon Kabur"
+    },
+    {
+      "index": 768,
+      "label": "ZKN_TYPE_768",
+      "flags": 0,
+      "text": "Pokémon Sisik Keras"
+    },
+    {
+      "index": 769,
+      "label": "ZKN_TYPE_769",
+      "flags": 0,
+      "text": "Pokémon Gundukan Pasir"
+    },
+    {
+      "index": 770,
+      "label": "ZKN_TYPE_770",
+      "flags": 0,
+      "text": "Pokémon Kastel Pasir"
+    },
+    {
+      "index": 771,
+      "label": "ZKN_TYPE_771",
+      "flags": 0,
+      "text": "Pokémon Teripang"
+    },
+    {
+      "index": 772,
+      "label": "ZKN_TYPE_772",
+      "flags": 0,
+      "text": "Pokémon Sintetis"
+    },
+    {
+      "index": 773,
+      "label": "ZKN_TYPE_773",
+      "flags": 0,
+      "text": "Pokémon Sintetis"
+    },
+    {
+      "index": 774,
+      "label": "ZKN_TYPE_774",
+      "flags": 0,
+      "text": "Pokémon Meteor"
+    },
+    {
+      "index": 775,
+      "label": "ZKN_TYPE_775",
+      "flags": 0,
+      "text": "Pokémon Mengantuk"
+    },
+    {
+      "index": 776,
+      "label": "ZKN_TYPE_776",
+      "flags": 0,
+      "text": "Pokémon Kura-Kura Ledak"
+    },
+    {
+      "index": 777,
+      "label": "ZKN_TYPE_777",
+      "flags": 0,
+      "text": "Pokémon Menggelinding"
+    },
+    {
+      "index": 778,
+      "label": "ZKN_TYPE_778",
+      "flags": 0,
+      "text": "Pokémon Penyamaran"
+    },
+    {
+      "index": 779,
+      "label": "ZKN_TYPE_779",
+      "flags": 0,
+      "text": "Pokémon Gertak Gigi"
+    },
+    {
+      "index": 780,
+      "label": "ZKN_TYPE_780",
+      "flags": 0,
+      "text": "Pokémon Kalem"
+    },
+    {
+      "index": 781,
+      "label": "ZKN_TYPE_781",
+      "flags": 0,
+      "text": "Pokémon Perayap Laut"
+    },
+    {
+      "index": 782,
+      "label": "ZKN_TYPE_782",
+      "flags": 0,
+      "text": "Pokémon Bersisik"
+    },
+    {
+      "index": 783,
+      "label": "ZKN_TYPE_783",
+      "flags": 0,
+      "text": "Pokémon Bersisik"
+    },
+    {
+      "index": 784,
+      "label": "ZKN_TYPE_784",
+      "flags": 0,
+      "text": "Pokémon Bersisik"
+    },
+    {
+      "index": 785,
+      "label": "ZKN_TYPE_785",
+      "flags": 0,
+      "text": "Pokémon Roh Tanah"
+    },
+    {
+      "index": 786,
+      "label": "ZKN_TYPE_786",
+      "flags": 0,
+      "text": "Pokémon Roh Tanah"
+    },
+    {
+      "index": 787,
+      "label": "ZKN_TYPE_787",
+      "flags": 0,
+      "text": "Pokémon Roh Tanah"
+    },
+    {
+      "index": 788,
+      "label": "ZKN_TYPE_788",
+      "flags": 0,
+      "text": "Pokémon Roh Tanah"
+    },
+    {
+      "index": 789,
+      "label": "ZKN_TYPE_789",
+      "flags": 0,
+      "text": "Pokémon Nebula"
+    },
+    {
+      "index": 790,
+      "label": "ZKN_TYPE_790",
+      "flags": 0,
+      "text": "Pokémon Protobintang"
+    },
+    {
+      "index": 791,
+      "label": "ZKN_TYPE_791",
+      "flags": 0,
+      "text": "Pokémon Matahari"
+    },
+    {
+      "index": 792,
+      "label": "ZKN_TYPE_792",
+      "flags": 0,
+      "text": "Pokémon Bulan"
+    },
+    {
+      "index": 793,
+      "label": "ZKN_TYPE_793",
+      "flags": 0,
+      "text": "Pokémon Parasit"
+    },
+    {
+      "index": 794,
+      "label": "ZKN_TYPE_794",
+      "flags": 0,
+      "text": "Pokémon Mengembang"
+    },
+    {
+      "index": 795,
+      "label": "ZKN_TYPE_795",
+      "flags": 0,
+      "text": "Pokémon Gemulai"
+    },
+    {
+      "index": 796,
+      "label": "ZKN_TYPE_796",
+      "flags": 0,
+      "text": "Pokémon Berpijar"
+    },
+    {
+      "index": 797,
+      "label": "ZKN_TYPE_797",
+      "flags": 0,
+      "text": "Pokémon Peluncur"
+    },
+    {
+      "index": 798,
+      "label": "ZKN_TYPE_798",
+      "flags": 0,
+      "text": "Pokémon Pedang Terhunus"
+    },
+    {
+      "index": 799,
+      "label": "ZKN_TYPE_799",
+      "flags": 0,
+      "text": "Pokémon Pemakan Rongsokan"
+    },
+    {
+      "index": 800,
+      "label": "ZKN_TYPE_800",
+      "flags": 0,
+      "text": "Pokémon Prisma"
+    },
+    {
+      "index": 801,
+      "label": "ZKN_TYPE_801",
+      "flags": 4,
+      "text": "Pokémon Buatan"
+    },
+    {
+      "index": 802,
+      "label": "ZKN_TYPE_802",
+      "flags": 0,
+      "text": "Pokémon Penghuni Bayangan"
+    },
+    {
+      "index": 803,
+      "label": "ZKN_TYPE_803",
+      "flags": 0,
+      "text": "Pokémon Jarum Racun"
+    },
+    {
+      "index": 804,
+      "label": "ZKN_TYPE_804",
+      "flags": 0,
+      "text": "Pokémon Jarum Racun"
+    },
+    {
+      "index": 805,
+      "label": "ZKN_TYPE_805",
+      "flags": 0,
+      "text": "Pokémon Benteng"
+    },
+    {
+      "index": 806,
+      "label": "ZKN_TYPE_806",
+      "flags": 0,
+      "text": "Pokémon Kembang Api"
+    },
+    {
+      "index": 807,
+      "label": "ZKN_TYPE_807",
+      "flags": 0,
+      "text": "Pokémon Geledek"
+    },
+    {
+      "index": 808,
+      "label": "ZKN_TYPE_808",
+      "flags": 0,
+      "text": "Pokémon Mur Segi Enam"
+    },
+    {
+      "index": 809,
+      "label": "ZKN_TYPE_809",
+      "flags": 0,
+      "text": "Pokémon Mur Segi Enam"
+    },
+    {
+      "index": 810,
+      "label": "ZKN_TYPE_810",
+      "flags": 0,
+      "text": "Pokémon Simpanse"
+    },
+    {
+      "index": 811,
+      "label": "ZKN_TYPE_811",
+      "flags": 0,
+      "text": "Pokémon Ketukan"
+    },
+    {
+      "index": 812,
+      "label": "ZKN_TYPE_812",
+      "flags": 0,
+      "text": "Pokémon Penabuh Drum"
+    },
+    {
+      "index": 813,
+      "label": "ZKN_TYPE_813",
+      "flags": 0,
+      "text": "Pokémon Kelinci"
+    },
+    {
+      "index": 814,
+      "label": "ZKN_TYPE_814",
+      "flags": 0,
+      "text": "Pokémon Kelinci"
+    },
+    {
+      "index": 815,
+      "label": "ZKN_TYPE_815",
+      "flags": 0,
+      "text": "Pokémon Striker"
+    },
+    {
+      "index": 816,
+      "label": "ZKN_TYPE_816",
+      "flags": 0,
+      "text": "Pokémon Kadal Air"
+    },
+    {
+      "index": 817,
+      "label": "ZKN_TYPE_817",
+      "flags": 0,
+      "text": "Pokémon Kadal Air"
+    },
+    {
+      "index": 818,
+      "label": "ZKN_TYPE_818",
+      "flags": 0,
+      "text": "Pokémon Agen Rahasia"
+    },
+    {
+      "index": 819,
+      "label": "ZKN_TYPE_819",
+      "flags": 0,
+      "text": "Pokémon Usil"
+    },
+    {
+      "index": 820,
+      "label": "ZKN_TYPE_820",
+      "flags": 0,
+      "text": "Pokémon Rakus"
+    },
+    {
+      "index": 821,
+      "label": "ZKN_TYPE_821",
+      "flags": 0,
+      "text": "Pokémon Burung Kecil"
+    },
+    {
+      "index": 822,
+      "label": "ZKN_TYPE_822",
+      "flags": 0,
+      "text": "Pokémon Gagak"
+    },
+    {
+      "index": 823,
+      "label": "ZKN_TYPE_823",
+      "flags": 0,
+      "text": "Pokémon Gagak"
+    },
+    {
+      "index": 824,
+      "label": "ZKN_TYPE_824",
+      "flags": 0,
+      "text": "Pokémon Larva"
+    },
+    {
+      "index": 825,
+      "label": "ZKN_TYPE_825",
+      "flags": 0,
+      "text": "Pokémon Kubah Radar"
+    },
+    {
+      "index": 826,
+      "label": "ZKN_TYPE_826",
+      "flags": 0,
+      "text": "Pokémon Tujuh Bintik"
+    },
+    {
+      "index": 827,
+      "label": "ZKN_TYPE_827",
+      "flags": 0,
+      "text": "Pokémon Rubah"
+    },
+    {
+      "index": 828,
+      "label": "ZKN_TYPE_828",
+      "flags": 0,
+      "text": "Pokémon Rubah"
+    },
+    {
+      "index": 829,
+      "label": "ZKN_TYPE_829",
+      "flags": 0,
+      "text": "Pokémon Berbunga"
+    },
+    {
+      "index": 830,
+      "label": "ZKN_TYPE_830",
+      "flags": 0,
+      "text": "Pokémon Bunga Kapas"
+    },
+    {
+      "index": 831,
+      "label": "ZKN_TYPE_831",
+      "flags": 0,
+      "text": "Pokémon Domba"
+    },
+    {
+      "index": 832,
+      "label": "ZKN_TYPE_832",
+      "flags": 0,
+      "text": "Pokémon Domba"
+    },
+    {
+      "index": 833,
+      "label": "ZKN_TYPE_833",
+      "flags": 0,
+      "text": "Pokémon Penggigit"
+    },
+    {
+      "index": 834,
+      "label": "ZKN_TYPE_834",
+      "flags": 0,
+      "text": "Pokémon Penggigit"
+    },
+    {
+      "index": 835,
+      "label": "ZKN_TYPE_835",
+      "flags": 0,
+      "text": "Pokémon Anak Anjing"
+    },
+    {
+      "index": 836,
+      "label": "ZKN_TYPE_836",
+      "flags": 0,
+      "text": "Pokémon Anjing"
+    },
+    {
+      "index": 837,
+      "label": "ZKN_TYPE_837",
+      "flags": 0,
+      "text": "Pokémon Batu Bara"
+    },
+    {
+      "index": 838,
+      "label": "ZKN_TYPE_838",
+      "flags": 0,
+      "text": "Pokémon Batu Bara"
+    },
+    {
+      "index": 839,
+      "label": "ZKN_TYPE_839",
+      "flags": 0,
+      "text": "Pokémon Batu Bara"
+    },
+    {
+      "index": 840,
+      "label": "ZKN_TYPE_840",
+      "flags": 4,
+      "text": "Pokémon Inti Apel"
+    },
+    {
+      "index": 841,
+      "label": "ZKN_TYPE_841",
+      "flags": 4,
+      "text": "Pokémon Sayap Apel"
+    },
+    {
+      "index": 842,
+      "label": "ZKN_TYPE_842",
+      "flags": 4,
+      "text": "Pokémon Nektar Apel"
+    },
+    {
+      "index": 843,
+      "label": "ZKN_TYPE_843",
+      "flags": 0,
+      "text": "Pokémon Ular Pasir"
+    },
+    {
+      "index": 844,
+      "label": "ZKN_TYPE_844",
+      "flags": 0,
+      "text": "Pokémon Ular Pasir"
+    },
+    {
+      "index": 845,
+      "label": "ZKN_TYPE_845",
+      "flags": 0,
+      "text": "Pokémon Penelan"
+    },
+    {
+      "index": 846,
+      "label": "ZKN_TYPE_846",
+      "flags": 0,
+      "text": "Pokémon Terjang"
+    },
+    {
+      "index": 847,
+      "label": "ZKN_TYPE_847",
+      "flags": 0,
+      "text": "Pokémon Penusuk"
+    },
+    {
+      "index": 848,
+      "label": "ZKN_TYPE_848",
+      "flags": 0,
+      "text": "Pokémon Bayi"
+    },
+    {
+      "index": 849,
+      "label": "ZKN_TYPE_849",
+      "flags": 0,
+      "text": "Pokémon Punk"
+    },
+    {
+      "index": 850,
+      "label": "ZKN_TYPE_850",
+      "flags": 0,
+      "text": "Pokémon Radiator"
+    },
+    {
+      "index": 851,
+      "label": "ZKN_TYPE_851",
+      "flags": 0,
+      "text": "Pokémon Radiator"
+    },
+    {
+      "index": 852,
+      "label": "ZKN_TYPE_852",
+      "flags": 0,
+      "text": "Pokémon Tantrum"
+    },
+    {
+      "index": 853,
+      "label": "ZKN_TYPE_853",
+      "flags": 0,
+      "text": "Pokémon Jujitsu"
+    },
+    {
+      "index": 854,
+      "label": "ZKN_TYPE_854",
+      "flags": 0,
+      "text": "Pokémon Teh Hitam"
+    },
+    {
+      "index": 855,
+      "label": "ZKN_TYPE_855",
+      "flags": 0,
+      "text": "Pokémon Teh Hitam"
+    },
+    {
+      "index": 856,
+      "label": "ZKN_TYPE_856",
+      "flags": 0,
+      "text": "Pokémon Tenang"
+    },
+    {
+      "index": 857,
+      "label": "ZKN_TYPE_857",
+      "flags": 0,
+      "text": "Pokémon Tenteram"
+    },
+    {
+      "index": 858,
+      "label": "ZKN_TYPE_858",
+      "flags": 0,
+      "text": "Pokémon Senyap"
+    },
+    {
+      "index": 859,
+      "label": "ZKN_TYPE_859",
+      "flags": 0,
+      "text": "Pokémon Licik"
+    },
+    {
+      "index": 860,
+      "label": "ZKN_TYPE_860",
+      "flags": 0,
+      "text": "Pokémon Licik"
+    },
+    {
+      "index": 861,
+      "label": "ZKN_TYPE_861",
+      "flags": 0,
+      "text": "Pokémon Kekar"
+    },
+    {
+      "index": 862,
+      "label": "ZKN_TYPE_862",
+      "flags": 0,
+      "text": "Pokémon Penghadang"
+    },
+    {
+      "index": 863,
+      "label": "ZKN_TYPE_863",
+      "flags": 0,
+      "text": "Pokémon Viking"
+    },
+    {
+      "index": 864,
+      "label": "ZKN_TYPE_864",
+      "flags": 0,
+      "text": "Pokémon Karang"
+    },
+    {
+      "index": 865,
+      "label": "ZKN_TYPE_865",
+      "flags": 0,
+      "text": "Pokémon Bebek Liar"
+    },
+    {
+      "index": 866,
+      "label": "ZKN_TYPE_866",
+      "flags": 0,
+      "text": "Pokémon Komedian"
+    },
+    {
+      "index": 867,
+      "label": "ZKN_TYPE_867",
+      "flags": 0,
+      "text": "Pokémon Dendam"
+    },
+    {
+      "index": 868,
+      "label": "ZKN_TYPE_868",
+      "flags": 0,
+      "text": "Pokémon Krim"
+    },
+    {
+      "index": 869,
+      "label": "ZKN_TYPE_869",
+      "flags": 0,
+      "text": "Pokémon Krim"
+    },
+    {
+      "index": 870,
+      "label": "ZKN_TYPE_870",
+      "flags": 0,
+      "text": "Pokémon Formasi"
+    },
+    {
+      "index": 871,
+      "label": "ZKN_TYPE_871",
+      "flags": 0,
+      "text": "Pokémon Bulu Babi"
+    },
+    {
+      "index": 872,
+      "label": "ZKN_TYPE_872",
+      "flags": 0,
+      "text": "Pokémon Ulat"
+    },
+    {
+      "index": 873,
+      "label": "ZKN_TYPE_873",
+      "flags": 0,
+      "text": "Pokémon Ngengat Es"
+    },
+    {
+      "index": 874,
+      "label": "ZKN_TYPE_874",
+      "flags": 0,
+      "text": "Pokémon Batu Besar"
+    },
+    {
+      "index": 875,
+      "label": "ZKN_TYPE_875",
+      "flags": 0,
+      "text": "Pokémon Penguin"
+    },
+    {
+      "index": 876,
+      "label": "ZKN_TYPE_876",
+      "flags": 4,
+      "text": "Pokémon Emosi"
+    },
+    {
+      "index": 877,
+      "label": "ZKN_TYPE_877",
+      "flags": 0,
+      "text": "Pokémon Dua Sisi"
+    },
+    {
+      "index": 878,
+      "label": "ZKN_TYPE_878",
+      "flags": 0,
+      "text": "Pokémon Kulit Tembaga"
+    },
+    {
+      "index": 879,
+      "label": "ZKN_TYPE_879",
+      "flags": 0,
+      "text": "Pokémon Kulit Tembaga"
+    },
+    {
+      "index": 880,
+      "label": "ZKN_TYPE_880",
+      "flags": 0,
+      "text": "Pokémon Fosil"
+    },
+    {
+      "index": 881,
+      "label": "ZKN_TYPE_881",
+      "flags": 0,
+      "text": "Pokémon Fosil"
+    },
+    {
+      "index": 882,
+      "label": "ZKN_TYPE_882",
+      "flags": 0,
+      "text": "Pokémon Fosil"
+    },
+    {
+      "index": 883,
+      "label": "ZKN_TYPE_883",
+      "flags": 0,
+      "text": "Pokémon Fosil"
+    },
+    {
+      "index": 884,
+      "label": "ZKN_TYPE_884",
+      "flags": 4,
+      "text": "Pokémon Logam Campuran"
+    },
+    {
+      "index": 885,
+      "label": "ZKN_TYPE_885",
+      "flags": 0,
+      "text": "Pokémon Gentayangan"
+    },
+    {
+      "index": 886,
+      "label": "ZKN_TYPE_886",
+      "flags": 0,
+      "text": "Pokémon Pengasuh"
+    },
+    {
+      "index": 887,
+      "label": "ZKN_TYPE_887",
+      "flags": 0,
+      "text": "Pokémon Siluman"
+    },
+    {
+      "index": 888,
+      "label": "ZKN_TYPE_888",
+      "flags": 0,
+      "text": "Pokémon Pejuang"
+    },
+    {
+      "index": 889,
+      "label": "ZKN_TYPE_889",
+      "flags": 0,
+      "text": "Pokémon Pejuang"
+    },
+    {
+      "index": 890,
+      "label": "ZKN_TYPE_890",
+      "flags": 0,
+      "text": "Pokémon Raksasa"
+    },
+    {
+      "index": 891,
+      "label": "ZKN_TYPE_891",
+      "flags": 0,
+      "text": "Pokémon Wushu"
+    },
+    {
+      "index": 892,
+      "label": "ZKN_TYPE_892",
+      "flags": 0,
+      "text": "Pokémon Wushu"
+    },
+    {
+      "index": 893,
+      "label": "ZKN_TYPE_893",
+      "flags": 0,
+      "text": "Pokémon Monyet Liar"
+    },
+    {
+      "index": 894,
+      "label": "ZKN_TYPE_894",
+      "flags": 4,
+      "text": "Pokémon Elektron"
+    },
+    {
+      "index": 895,
+      "label": "ZKN_TYPE_895",
+      "flags": 0,
+      "text": "Pokémon Bola Naga"
+    },
+    {
+      "index": 896,
+      "label": "ZKN_TYPE_896",
+      "flags": 0,
+      "text": "Pokémon Kuda Liar"
+    },
+    {
+      "index": 897,
+      "label": "ZKN_TYPE_897",
+      "flags": 0,
+      "text": "Pokémon Kuda Gesit"
+    },
+    {
+      "index": 898,
+      "label": "ZKN_TYPE_898",
+      "flags": 0,
+      "text": "Pokémon Raja"
+    },
+    {
+      "index": 899,
+      "label": "ZKN_TYPE_899",
+      "flags": 0,
+      "text": "Pokémon Tanduk Besar"
+    },
+    {
+      "index": 900,
+      "label": "ZKN_TYPE_900",
+      "flags": 4,
+      "text": "Pokémon Kapak"
+    },
+    {
+      "index": 901,
+      "label": "ZKN_TYPE_901",
+      "flags": 0,
+      "text": "Pokémon Gambut"
+    },
+    {
+      "index": 902,
+      "label": "ZKN_TYPE_902",
+      "flags": 0,
+      "text": "Pokémon Ikan Besar"
+    },
+    {
+      "index": 903,
+      "label": "ZKN_TYPE_903",
+      "flags": 0,
+      "text": "Pokémon Pemanjat Bebas"
+    },
+    {
+      "index": 904,
+      "label": "ZKN_TYPE_904",
+      "flags": 0,
+      "text": "Pokémon Gugusan Duri"
+    },
+    {
+      "index": 905,
+      "label": "ZKN_TYPE_905",
+      "flags": 0,
+      "text": "Pokémon Cinta-Benci"
+    },
+    {
+      "index": 906,
+      "label": "ZKN_TYPE_906",
+      "flags": 0,
+      "text": "Pokémon Kucing Rumput"
+    },
+    {
+      "index": 907,
+      "label": "ZKN_TYPE_907",
+      "flags": 0,
+      "text": "Pokémon Kucing Rumput"
+    },
+    {
+      "index": 908,
+      "label": "ZKN_TYPE_908",
+      "flags": 0,
+      "text": "Pokémon Pesulap"
+    },
+    {
+      "index": 909,
+      "label": "ZKN_TYPE_909",
+      "flags": 0,
+      "text": "Pokémon Buaya Api"
+    },
+    {
+      "index": 910,
+      "label": "ZKN_TYPE_910",
+      "flags": 0,
+      "text": "Pokémon Buaya Api"
+    },
+    {
+      "index": 911,
+      "label": "ZKN_TYPE_911",
+      "flags": 0,
+      "text": "Pokémon Penyanyi"
+    },
+    {
+      "index": 912,
+      "label": "ZKN_TYPE_912",
+      "flags": 0,
+      "text": "Pokémon Anak Bebek"
+    },
+    {
+      "index": 913,
+      "label": "ZKN_TYPE_913",
+      "flags": 0,
+      "text": "Pokémon Berlatih"
+    },
+    {
+      "index": 914,
+      "label": "ZKN_TYPE_914",
+      "flags": 0,
+      "text": "Pokémon Penari"
+    },
+    {
+      "index": 915,
+      "label": "ZKN_TYPE_915",
+      "flags": 0,
+      "text": "Pokémon Babi"
+    },
+    {
+      "index": 916,
+      "label": "ZKN_TYPE_916",
+      "flags": 0,
+      "text": "Pokémon Babi"
+    },
+    {
+      "index": 917,
+      "label": "ZKN_TYPE_917",
+      "flags": 0,
+      "text": "Pokémon Ular Darat"
+    },
+    {
+      "index": 918,
+      "label": "ZKN_TYPE_918",
+      "flags": 0,
+      "text": "Pokémon Bola Benang"
+    },
+    {
+      "index": 919,
+      "label": "ZKN_TYPE_919",
+      "flags": 0,
+      "text": "Pokémon Perangkap"
+    },
+    {
+      "index": 920,
+      "label": "ZKN_TYPE_920",
+      "flags": 0,
+      "text": "Pokémon Belalang"
+    },
+    {
+      "index": 921,
+      "label": "ZKN_TYPE_921",
+      "flags": 0,
+      "text": "Pokémon Belalang"
+    },
+    {
+      "index": 922,
+      "label": "ZKN_TYPE_922",
+      "flags": 0,
+      "text": "Pokémon Penggelinding"
+    },
+    {
+      "index": 923,
+      "label": "ZKN_TYPE_923",
+      "flags": 0,
+      "text": "Pokémon Penggelinding"
+    },
+    {
+      "index": 924,
+      "label": "ZKN_TYPE_924",
+      "flags": 0,
+      "text": "Pokémon Anjing Hantu"
+    },
+    {
+      "index": 925,
+      "label": "ZKN_TYPE_925",
+      "flags": 0,
+      "text": "Pokémon Anjing Hantu"
+    },
+    {
+      "index": 926,
+      "label": "ZKN_TYPE_926",
+      "flags": 0,
+      "text": "Pokémon Rumbai"
+    },
+    {
+      "index": 927,
+      "label": "ZKN_TYPE_927",
+      "flags": 4,
+      "text": "Pokémon Burung Unta"
+    },
+    {
+      "index": 928,
+      "label": "ZKN_TYPE_928",
+      "flags": 0,
+      "text": "Pokémon Leher Panjang"
+    },
+    {
+      "index": 929,
+      "label": "ZKN_TYPE_929",
+      "flags": 0,
+      "text": "Pokémon Belut Taman"
+    },
+    {
+      "index": 930,
+      "label": "ZKN_TYPE_930",
+      "flags": 0,
+      "text": "Pokémon Belut Taman"
+    },
+    {
+      "index": 931,
+      "label": "ZKN_TYPE_931",
+      "flags": 0,
+      "text": "Pokémon Lele Besar"
+    },
+    {
+      "index": 932,
+      "label": "ZKN_TYPE_932",
+      "flags": 0,
+      "text": "Pokémon Pelepasan"
+    },
+    {
+      "index": 933,
+      "label": "ZKN_TYPE_933",
+      "flags": 0,
+      "text": "Pokémon Lumba-Lumba"
+    },
+    {
+      "index": 934,
+      "label": "ZKN_TYPE_934",
+      "flags": 0,
+      "text": "Pokémon Lumba-Lumba"
+    },
+    {
+      "index": 935,
+      "label": "ZKN_TYPE_935",
+      "flags": 4,
+      "text": "Pokémon Zaitun"
+    },
+    {
+      "index": 936,
+      "label": "ZKN_TYPE_936",
+      "flags": 4,
+      "text": "Pokémon Zaitun"
+    },
+    {
+      "index": 937,
+      "label": "ZKN_TYPE_937",
+      "flags": 4,
+      "text": "Pokémon Zaitun"
+    },
+    {
+      "index": 938,
+      "label": "ZKN_TYPE_938",
+      "flags": 0,
+      "text": "Pokémon Cabai Pedas"
+    },
+    {
+      "index": 939,
+      "label": "ZKN_TYPE_939",
+      "flags": 0,
+      "text": "Pokémon Cabai Pedas"
+    },
+    {
+      "index": 940,
+      "label": "ZKN_TYPE_940",
+      "flags": 4,
+      "text": "Pokémon Berudu Listrik"
+    },
+    {
+      "index": 941,
+      "label": "ZKN_TYPE_941",
+      "flags": 4,
+      "text": "Pokémon Katak Listrik"
+    },
+    {
+      "index": 942,
+      "label": "ZKN_TYPE_942",
+      "flags": 0,
+      "text": "Pokémon Silinder Tunggal"
+    },
+    {
+      "index": 943,
+      "label": "ZKN_TYPE_943",
+      "flags": 0,
+      "text": "Pokémon Multisilinder"
+    },
+    {
+      "index": 944,
+      "label": "ZKN_TYPE_944",
+      "flags": 4,
+      "text": "Pokémon Cacing Tanah"
+    },
+    {
+      "index": 945,
+      "label": "ZKN_TYPE_945",
+      "flags": 0,
+      "text": "Pokémon Pasangan"
+    },
+    {
+      "index": 946,
+      "label": "ZKN_TYPE_946",
+      "flags": 0,
+      "text": "Pokémon Keluarga"
+    },
+    {
+      "index": 947,
+      "label": "ZKN_TYPE_947",
+      "flags": 0,
+      "text": "Pokémon Paus Darat"
+    },
+    {
+      "index": 948,
+      "label": "ZKN_TYPE_948",
+      "flags": 0,
+      "text": "Pokémon Paus Darat"
+    },
+    {
+      "index": 949,
+      "label": "ZKN_TYPE_949",
+      "flags": 4,
+      "text": "Pokémon Sirip Es"
+    },
+    {
+      "index": 950,
+      "label": "ZKN_TYPE_950",
+      "flags": 4,
+      "text": "Pokémon Sirip Es"
+    },
+    {
+      "index": 951,
+      "label": "ZKN_TYPE_951",
+      "flags": 4,
+      "text": "Pokémon Naga Es"
+    },
+    {
+      "index": 952,
+      "label": "ZKN_TYPE_952",
+      "flags": 0,
+      "text": "Pokémon Mimikri"
+    },
+    {
+      "index": 953,
+      "label": "ZKN_TYPE_953",
+      "flags": 0,
+      "text": "Pokémon Tunggangan"
+    },
+    {
+      "index": 954,
+      "label": "ZKN_TYPE_954",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 955,
+      "label": "ZKN_TYPE_955",
+      "flags": 0,
+      "text": "Pokémon Tikus"
+    },
+    {
+      "index": 956,
+      "label": "ZKN_TYPE_956",
+      "flags": 0,
+      "text": "Pokémon Turun Tangan"
+    },
+    {
+      "index": 957,
+      "label": "ZKN_TYPE_957",
+      "flags": 0,
+      "text": "Pokémon Petrel Badai"
+    },
+    {
+      "index": 958,
+      "label": "ZKN_TYPE_958",
+      "flags": 0,
+      "text": "Pokémon Burung Cikalang"
+    },
+    {
+      "index": 959,
+      "label": "ZKN_TYPE_959",
+      "flags": 4,
+      "text": "Pokémon Penjatuh Barang"
+    },
+    {
+      "index": 960,
+      "label": "ZKN_TYPE_960",
+      "flags": 0,
+      "text": "Pokémon Burung Beo"
+    },
+    {
+      "index": 961,
+      "label": "ZKN_TYPE_961",
+      "flags": 0,
+      "text": "Pokémon Sinkronisasi"
+    },
+    {
+      "index": 962,
+      "label": "ZKN_TYPE_962",
+      "flags": 4,
+      "text": "Pokémon Penyergap"
+    },
+    {
+      "index": 963,
+      "label": "ZKN_TYPE_963",
+      "flags": 0,
+      "text": "Pokémon Garam Batu"
+    },
+    {
+      "index": 964,
+      "label": "ZKN_TYPE_964",
+      "flags": 0,
+      "text": "Pokémon Garam Batu"
+    },
+    {
+      "index": 965,
+      "label": "ZKN_TYPE_965",
+      "flags": 0,
+      "text": "Pokémon Garam Batu"
+    },
+    {
+      "index": 966,
+      "label": "ZKN_TYPE_966",
+      "flags": 4,
+      "text": "Pokémon Bijih"
+    },
+    {
+      "index": 967,
+      "label": "ZKN_TYPE_967",
+      "flags": 4,
+      "text": "Pokémon Bijih"
+    },
+    {
+      "index": 968,
+      "label": "ZKN_TYPE_968",
+      "flags": 0,
+      "text": "Pokémon Tikus Beracun"
+    },
+    {
+      "index": 969,
+      "label": "ZKN_TYPE_969",
+      "flags": 0,
+      "text": "Pokémon Monyet Beracun"
+    },
+    {
+      "index": 970,
+      "label": "ZKN_TYPE_970",
+      "flags": 0,
+      "text": "Pokémon Anak Anjing"
+    },
+    {
+      "index": 971,
+      "label": "ZKN_TYPE_971",
+      "flags": 0,
+      "text": "Pokémon Anjing"
+    },
+    {
+      "index": 972,
+      "label": "ZKN_TYPE_972",
+      "flags": 0,
+      "text": "Pokémon Berandal"
+    },
+    {
+      "index": 973,
+      "label": "ZKN_TYPE_973",
+      "flags": 0,
+      "text": "Pokémon Bos"
+    },
+    {
+      "index": 974,
+      "label": "ZKN_TYPE_974",
+      "flags": 0,
+      "text": "Pokémon Semak Bergulir"
+    },
+    {
+      "index": 975,
+      "label": "ZKN_TYPE_975",
+      "flags": 0,
+      "text": "Pokémon Semak Bergulir"
+    },
+    {
+      "index": 976,
+      "label": "ZKN_TYPE_976",
+      "flags": 0,
+      "text": "Pokémon Peti Koin"
+    },
+    {
+      "index": 977,
+      "label": "ZKN_TYPE_977",
+      "flags": 0,
+      "text": "Pokémon Entitas Koin"
+    },
+    {
+      "index": 978,
+      "label": "ZKN_TYPE_978",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 979,
+      "label": "ZKN_TYPE_979",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 980,
+      "label": "ZKN_TYPE_980",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 981,
+      "label": "ZKN_TYPE_981",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 982,
+      "label": "ZKN_TYPE_982",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 983,
+      "label": "ZKN_TYPE_983",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 984,
+      "label": "ZKN_TYPE_984",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 985,
+      "label": "ZKN_TYPE_985",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 986,
+      "label": "ZKN_TYPE_986",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 987,
+      "label": "ZKN_TYPE_987",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 988,
+      "label": "ZKN_TYPE_988",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 989,
+      "label": "ZKN_TYPE_989",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 990,
+      "label": "ZKN_TYPE_990",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 991,
+      "label": "ZKN_TYPE_991",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 992,
+      "label": "ZKN_TYPE_992",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 993,
+      "label": "ZKN_TYPE_993",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 994,
+      "label": "ZKN_TYPE_994",
+      "flags": 0,
+      "text": "Pokémon Petaka"
+    },
+    {
+      "index": 995,
+      "label": "ZKN_TYPE_995",
+      "flags": 0,
+      "text": "Pokémon Petaka"
+    },
+    {
+      "index": 996,
+      "label": "ZKN_TYPE_996",
+      "flags": 0,
+      "text": "Pokémon Petaka"
+    },
+    {
+      "index": 997,
+      "label": "ZKN_TYPE_997",
+      "flags": 0,
+      "text": "Pokémon Petaka"
+    },
+    {
+      "index": 998,
+      "label": "ZKN_TYPE_998",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 999,
+      "label": "ZKN_TYPE_999",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1000,
+      "label": "ZKN_TYPE_1000",
+      "flags": 0,
+      "text": "Pokémon Pandai Logam"
+    },
+    {
+      "index": 1001,
+      "label": "ZKN_TYPE_1001",
+      "flags": 0,
+      "text": "Pokémon Palu"
+    },
+    {
+      "index": 1002,
+      "label": "ZKN_TYPE_1002",
+      "flags": 0,
+      "text": "Pokémon Palu"
+    },
+    {
+      "index": 1003,
+      "label": "ZKN_TYPE_1003",
+      "flags": 0,
+      "text": "Pokémon Anak Api"
+    },
+    {
+      "index": 1004,
+      "label": "ZKN_TYPE_1004",
+      "flags": 0,
+      "text": "Pokémon Pejuang Api"
+    },
+    {
+      "index": 1005,
+      "label": "ZKN_TYPE_1005",
+      "flags": 0,
+      "text": "Pokémon Pedang Api"
+    },
+    {
+      "index": 1006,
+      "label": "ZKN_TYPE_1006",
+      "flags": 0,
+      "text": "Pokémon Jamur Kuping"
+    },
+    {
+      "index": 1007,
+      "label": "ZKN_TYPE_1007",
+      "flags": 0,
+      "text": "Pokémon Jamur Kuping"
+    },
+    {
+      "index": 1008,
+      "label": "ZKN_TYPE_1008",
+      "flags": 0,
+      "text": "Pokémon Pedang Besar"
+    },
+    {
+      "index": 1009,
+      "label": "ZKN_TYPE_1009",
+      "flags": 0,
+      "text": "Pokémon Ikan Berduri"
+    },
+    {
+      "index": 1010,
+      "label": "ZKN_TYPE_1010",
+      "flags": 0,
+      "text": "Pokémon Monyet Murka"
+    },
+    {
+      "index": 1011,
+      "label": "ZKN_TYPE_058_001",
+      "flags": 0,
+      "text": "Pokémon Pengintai"
+    },
+    {
+      "index": 1012,
+      "label": "ZKN_TYPE_077_001",
+      "flags": 4,
+      "text": "Pokémon Tanduk Unik"
+    },
+    {
+      "index": 1013,
+      "label": "ZKN_TYPE_078_001",
+      "flags": 4,
+      "text": "Pokémon Tanduk Unik"
+    },
+    {
+      "index": 1014,
+      "label": "ZKN_TYPE_100_001",
+      "flags": 0,
+      "text": "Pokémon Bola"
+    },
+    {
+      "index": 1015,
+      "label": "ZKN_TYPE_101_001",
+      "flags": 0,
+      "text": "Pokémon Bola"
+    },
+    {
+      "index": 1016,
+      "label": "ZKN_TYPE_122_001",
+      "flags": 0,
+      "text": "Pokémon Penari"
+    },
+    {
+      "index": 1017,
+      "label": "ZKN_TYPE_157_001",
+      "flags": 0,
+      "text": "Pokémon Api Hantu"
+    },
+    {
+      "index": 1018,
+      "label": "ZKN_TYPE_491_001",
+      "flags": 0,
+      "text": "Pokémon Mimpi Buruk"
+    },
+    {
+      "index": 1019,
+      "label": "ZKN_TYPE_549_001",
+      "flags": 0,
+      "text": "Pokémon Berputar"
+    },
+    {
+      "index": 1020,
+      "label": "ZKN_TYPE_550_002",
+      "flags": 0,
+      "text": "Pokémon Tenang"
+    },
+    {
+      "index": 1021,
+      "label": "ZKN_TYPE_128_004",
+      "flags": 0,
+      "text": "Pokémon Banteng Liar"
+    },
+    {
+      "index": 1022,
+      "label": "ZKN_TYPE_128_005",
+      "flags": 0,
+      "text": "Pokémon Banteng Liar"
+    },
+    {
+      "index": 1023,
+      "label": "ZKN_TYPE_128_006",
+      "flags": 0,
+      "text": "Pokémon Banteng Liar"
+    },
+    {
+      "index": 1024,
+      "label": "ZKN_TYPE_144_001",
+      "flags": 0,
+      "text": "Pokémon Kejam"
+    },
+    {
+      "index": 1025,
+      "label": "ZKN_TYPE_145_001",
+      "flags": 0,
+      "text": "Pokémon Kaki Kuat"
+    },
+    {
+      "index": 1026,
+      "label": "ZKN_TYPE_146_001",
+      "flags": 0,
+      "text": "Pokémon Dengki"
+    },
+    {
+      "index": 1027,
+      "label": "ZKN_TYPE_160_001",
+      "flags": 0,
+      "text": "Pokémon Rahang Ganda"
+    },
+    {
+      "index": 1028,
+      "label": "ZKN_TYPE_194_001",
+      "flags": 0,
+      "text": "Pokémon Ikan Beracun"
+    },
+    {
+      "index": 1029,
+      "label": "ZKN_TYPE_199_001",
+      "flags": 0,
+      "text": "Pokémon Ahli Kutukan"
+    },
+    {
+      "index": 1030,
+      "label": "ZKN_TYPE_555_002",
+      "flags": 0,
+      "text": "Pokémon Jimat Zen"
+    },
+    {
+      "index": 1031,
+      "label": "ZKN_TYPE_570_001",
+      "flags": 0,
+      "text": "Pokémon Rubah Pendendam"
+    },
+    {
+      "index": 1032,
+      "label": "ZKN_TYPE_571_001",
+      "flags": 0,
+      "text": "Pokémon Rubah Terkutuk"
+    },
+    {
+      "index": 1033,
+      "label": "ZKN_TYPE_628_001",
+      "flags": 0,
+      "text": "Pokémon Pekik Perang"
+    },
+    {
+      "index": 1034,
+      "label": "ZKN_TYPE_678_002",
+      "flags": 0,
+      "text": "Pokémon Indra Keenam"
+    },
+    {
+      "index": 1035,
+      "label": "ZKN_TYPE_705_001",
+      "flags": 0,
+      "text": "Pokémon Siput"
+    },
+    {
+      "index": 1036,
+      "label": "ZKN_TYPE_706_001",
+      "flags": 0,
+      "text": "Pokémon Bungker Cangkang"
+    },
+    {
+      "index": 1037,
+      "label": "ZKN_TYPE_720_001",
+      "flags": 0,
+      "text": "Pokémon Jin"
+    },
+    {
+      "index": 1038,
+      "label": "ZKN_TYPE_780_001",
+      "flags": 4,
+      "text": "Pokémon Berwibawa"
+    },
+    {
+      "index": 1039,
+      "label": "ZKN_TYPE_898_001",
+      "flags": 0,
+      "text": "Pokémon Raja Agung"
+    },
+    {
+      "index": 1040,
+      "label": "ZKN_TYPE_898_002",
+      "flags": 0,
+      "text": "Pokémon Raja Agung"
+    },
+    {
+      "index": 1041,
+      "label": "ZKN_TYPE_916_002",
+      "flags": 0,
+      "text": "Pokémon Babi"
+    },
+    {
+      "index": 1042,
+      "label": "ZKN_TYPE_917_002",
+      "flags": 0,
+      "text": "Pokémon Ular Darat"
+    },
+    {
+      "index": 1043,
+      "label": "ZKN_TYPE_934_001",
+      "flags": 0,
+      "text": "Pokémon Pahlawan"
+    },
+    {
+      "index": 1044,
+      "label": "ZKN_TYPE_946_001",
+      "flags": 0,
+      "text": "Pokémon Keluarga"
+    },
+    {
+      "index": 1045,
+      "label": "ZKN_TYPE_952_003",
+      "flags": 0,
+      "text": "Pokémon Mimikri"
+    },
+    {
+      "index": 1046,
+      "label": "ZKN_TYPE_952_001",
+      "flags": 0,
+      "text": "Pokémon Mimikri"
+    },
+    {
+      "index": 1047,
+      "label": "ZKN_TYPE_960_001",
+      "flags": 0,
+      "text": "Pokémon Burung Beo"
+    },
+    {
+      "index": 1048,
+      "label": "ZKN_TYPE_960_002",
+      "flags": 0,
+      "text": "Pokémon Burung Beo"
+    },
+    {
+      "index": 1049,
+      "label": "ZKN_TYPE_960_003",
+      "flags": 0,
+      "text": "Pokémon Burung Beo"
+    },
+    {
+      "index": 1050,
+      "label": "ZKN_TYPE_976_001",
+      "flags": 0,
+      "text": "Pokémon Pemburu Koin"
+    },
+    {
+      "index": 1051,
+      "label": "ZKN_TYPE_998_001",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1052,
+      "label": "ZKN_TYPE_998_002",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1053,
+      "label": "ZKN_TYPE_998_003",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1054,
+      "label": "ZKN_TYPE_998_004",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1055,
+      "label": "ZKN_TYPE_999_001",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1056,
+      "label": "ZKN_TYPE_999_002",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1057,
+      "label": "ZKN_TYPE_999_003",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1058,
+      "label": "ZKN_TYPE_999_004",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1059,
+      "label": "ZKN_TYPE_1011",
+      "flags": 0,
+      "text": "Pokémon Topeng"
+    },
+    {
+      "index": 1060,
+      "label": "ZKN_TYPE_1012",
+      "flags": 0,
+      "text": "Pokémon Apel Permen"
+    },
+    {
+      "index": 1061,
+      "label": "ZKN_TYPE_1013",
+      "flags": 4,
+      "text": "Pokémon Hidra Apel"
+    },
+    {
+      "index": 1062,
+      "label": "ZKN_TYPE_1014",
+      "flags": 0,
+      "text": "Pokémon Pengawal"
+    },
+    {
+      "index": 1063,
+      "label": "ZKN_TYPE_1015",
+      "flags": 0,
+      "text": "Pokémon Pengawal"
+    },
+    {
+      "index": 1064,
+      "label": "ZKN_TYPE_1016",
+      "flags": 0,
+      "text": "Pokémon Pengawal"
+    },
+    {
+      "index": 1065,
+      "label": "ZKN_TYPE_1017",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1066,
+      "label": "ZKN_TYPE_1018",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1067,
+      "label": "ZKN_TYPE_1019",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1068,
+      "label": "ZKN_TYPE_1020",
+      "flags": 0,
+      "text": "Pokémon Paradoks"
+    },
+    {
+      "index": 1069,
+      "label": "ZKN_TYPE_1021",
+      "flags": 0,
+      "text": "Pokémon Tera"
+    },
+    {
+      "index": 1070,
+      "label": "ZKN_TYPE_1022",
+      "flags": 0,
+      "text": "Pokémon Penakluk"
+    },
+    {
+      "index": 1071,
+      "label": "ZKN_TYPE_1023",
+      "flags": 4,
+      "text": "Pokémon Logam Campuran"
+    },
+    {
+      "index": 1072,
+      "label": "ZKN_TYPE_1024",
+      "flags": 0,
+      "text": "Pokémon Matcha"
+    },
+    {
+      "index": 1073,
+      "label": "ZKN_TYPE_1025",
+      "flags": 0,
+      "text": "Pokémon Matcha"
+    },
+    {
+      "index": 1074,
+      "label": "ZKN_TYPE_901_001",
+      "flags": 0,
+      "text": "Pokémon Gambut"
+    },
+    {
+      "index": 1075,
+      "label": "ZKN_TYPE_1011_001",
+      "flags": 0,
+      "text": "Pokémon Topeng"
+    },
+    {
+      "index": 1076,
+      "label": "ZKN_TYPE_1011_002",
+      "flags": 0,
+      "text": "Pokémon Topeng"
+    },
+    {
+      "index": 1077,
+      "label": "ZKN_TYPE_1011_003",
+      "flags": 0,
+      "text": "Pokémon Topeng"
+    },
+    {
+      "index": 1078,
+      "label": "ZKN_TYPE_1021_001",
+      "flags": 0,
+      "text": "Pokémon Tera"
+    },
+    {
+      "index": 1079,
+      "label": "ZKN_TYPE_1021_002",
+      "flags": 0,
+      "text": "Pokémon Tera"
+    },
+    {
+      "index": 1080,
+      "label": "ZKN_TYPE_1024_001",
+      "flags": 0,
+      "text": "Pokémon Matcha"
+    },
+    {
+      "index": 1081,
+      "label": "ZKN_TYPE_1025_001",
+      "flags": 0,
+      "text": "Pokémon Matcha"
+    }
+  ]
+}

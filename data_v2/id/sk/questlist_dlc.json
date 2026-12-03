@@ -1,0 +1,643 @@
+{
+  "category": "sk",
+  "stem": "questlist_dlc",
+  "rel_dat_path": "ik_message/dat/English/sk/questlist_dlc.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_0cf38035138fe5aeb2ffb858771f2807",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_dlcquest_title_1_1",
+      "flags": 0,
+      "text": "Survei Hyperspace Lumiose No. 1"
+    },
+    {
+      "index": 2,
+      "label": "msg_dlcquest_title_2_0",
+      "flags": 0,
+      "text": "Kedatangan Heboh Lebanne!"
+    },
+    {
+      "index": 3,
+      "label": "msg_dlcquest_title_2_1",
+      "flags": 0,
+      "text": "Survei Hyperspace Lumiose No. 2"
+    },
+    {
+      "index": 4,
+      "label": "msg_dlcquest_title_3_1",
+      "flags": 0,
+      "text": "Le Musée et le Café"
+    },
+    {
+      "index": 5,
+      "label": "msg_dlcquest_title_3_1_2",
+      "flags": 4,
+      "text": "Dentuman dari Ruang Strategi"
+    },
+    {
+      "index": 6,
+      "label": "msg_dlcquest_title_3_2",
+      "flags": 0,
+      "text": "Survei Hyperspace Lumiose No. 3"
+    },
+    {
+      "index": 7,
+      "label": "msg_dlcquest_title_4_0",
+      "flags": 0,
+      "text": "Naveen Lagi Tidak Baik-Baik Saja"
+    },
+    {
+      "index": 8,
+      "label": "msg_dlcquest_title_4_1",
+      "flags": 0,
+      "text": "Survei Hyperspace Lumiose No. 4"
+    },
+    {
+      "index": 9,
+      "label": "msg_dlcquest_title_5_1",
+      "flags": 0,
+      "text": "Survei Hyperspace Lumiose No. 5"
+    },
+    {
+      "index": 10,
+      "label": "msg_dlcquest_title_5_2",
+      "flags": 0,
+      "text": "Kericuhan Tengah Malam"
+    },
+    {
+      "index": 11,
+      "label": "msg_dlcquest_title_6_1",
+      "flags": 0,
+      "text": "Survei Hyperspace Lumiose No. 6"
+    },
+    {
+      "index": 12,
+      "label": "msg_dlcquest_title_7_1",
+      "flags": 0,
+      "text": "Hadiah Terindah"
+    },
+    {
+      "index": 13,
+      "label": "msg_dlcquest_title_7_2",
+      "flags": 4,
+      "text": "Legenda Merah Rubi"
+    },
+    {
+      "index": 14,
+      "label": "msg_dlcquest_title_7_3",
+      "flags": 4,
+      "text": "Legenda Biru Safir"
+    },
+    {
+      "index": 15,
+      "label": "msg_221307d2d7252fb5d10c33e289abc0a3",
+      "flags": 0,
+      "text": "{VAR:BDFF:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_dlcquest_outline_1_1_10",
+      "flags": 0,
+      "text": "Tempat aneh apa yang barusan kamu masuki saat\nmengejar Ansha? Kamu masih mencerna kejadian\nitu saat panggilan datang dari Corbeau yang\nmemintamu untuk mampir menemuinya..."
+    },
+    {
+      "index": 17,
+      "label": "msg_dlcquest_outline_1_1_20",
+      "flags": 4,
+      "text": "Sudah diputuskan! Kamu harus menyurvei\nHyperspace Lumiose untuk Rust Syndicate.\nTampaknya Hoopa—Pokémon yang selalu bersama\nAnsha—memegang kunci keberhasilanmu."
+    },
+    {
+      "index": 18,
+      "label": "msg_dlcquest_outline_2_0_10",
+      "flags": 0,
+      "text": "Pagimu yang tenang dikejutkan oleh pintu\ndepan yang terbanting keras—disusul Lebanne\nyang sama murkanya! Sepertinya kamu harus\nmenenangkannya dulu."
+    },
+    {
+      "index": 19,
+      "label": "msg_dlcquest_outline_2_1_10",
+      "flags": 0,
+      "text": "Hotel Z terasa semakin ramai dengan hadirnya\nAnsha dan Korrina. Sepertinya tugas surveimu\ndi Hyperspace Lumiose masih panjang sebelum\nbisa benar-benar tuntas."
+    },
+    {
+      "index": 20,
+      "label": "msg_dlcquest_outline_3_1_10",
+      "flags": 0,
+      "text": "Akhirnya—istirahat sejenak dari survei\nHyperspace Lumiose! Manfaatkan waktu ini\nuntuk jalan-jalan keliling kota bersama Ansha\ndan Korrina sebelum Corbeau meneleponmu lagi."
+    },
+    {
+      "index": 21,
+      "label": "msg_dlcquest_outline_3_1_2_10",
+      "flags": 0,
+      "text": "Suara keras apa yang terdengar dari ruang\nrapat strategi Team MZ? Jangan-jangan ada\npenyusup? Segera periksa ruangan itu untuk\nmencari tahu sumber suaranya!"
+    },
+    {
+      "index": 22,
+      "label": "msg_dlcquest_outline_3_2_10",
+      "flags": 0,
+      "text": "Penyelidikanmu di Hyperspace Lumiose mulai\nmenunjukkan hasil, membantu kalibrasi alat\npendeteksi distorsi dan membuka akses ke area\nyang jauh lebih berbahaya."
+    },
+    {
+      "index": 23,
+      "label": "msg_dlcquest_outline_4_0_10",
+      "flags": 0,
+      "text": "Waktu sarapan sudah lewat, tapi belum ada\ntanda-tanda Naveen—hanya Scrafty miliknya\nyang tampak ingin mencari perhatianmu. Ayo\ncek keadaan Naveen di kamarnya!"
+    },
+    {
+      "index": 24,
+      "label": "msg_dlcquest_outline_4_1_10",
+      "flags": 0,
+      "text": "Distorsi besar di atas menara tampaknya\nsemakin banyak menimbulkan masalah di Lumiose.\nMisteri ini harus segera dipecahkan sebelum\nhal buruk menimpa kota ini!"
+    },
+    {
+      "index": 25,
+      "label": "msg_dlcquest_outline_5_1_10",
+      "flags": 0,
+      "text": "Muncul kemungkinan mengerikan bahwa\nHyperspace Lumiose bisa menelan Lumiose yang\nasli. Adakah cara menghentikan perluasannya\nsebelum semuanya terlambat?"
+    },
+    {
+      "index": 26,
+      "label": "msg_dlcquest_outline_5_2_10",
+      "flags": 0,
+      "text": "Baru saja kamu mengira bisa beristirahat,\nteriakan Lida membangunkan seisi hotel!\nAda apa sebenarnya? Sebaiknya segera periksa!"
+    },
+    {
+      "index": 27,
+      "label": "msg_dlcquest_outline_6_1_10",
+      "flags": 4,
+      "text": "Sepertinya data yang kamu kumpulkan akhirnya\nmembuahkan terobosan. Kini kamu bisa\nmemecahkan misteri ini dan mencegah Hyperspace\nLumiose menyatu dengan kota!"
+    },
+    {
+      "index": 28,
+      "label": "msg_dlcquest_outline_7_1_10",
+      "flags": 0,
+      "text": "Misteri hyperspace sudah terungkap, tapi\ntujuan awal Ansha belum tercapai. Mungkin\nmasih butuh survei tambahan untuk menemukan\nLegendary Pokémon tersebut!"
+    },
+    {
+      "index": 29,
+      "label": "msg_dlcquest_outline_7_1_20",
+      "flags": 0,
+      "text": "Rayquaza, Legendary Pokémon yang dicari Ansha,\nmestinya menanti di balik distorsi zamrud yang\nmuncul. Buatlah donat spesial dan bersiaplah\nuntuk menangkapnya!"
+    },
+    {
+      "index": 30,
+      "label": "msg_dlcquest_outline_7_2_10",
+      "flags": 0,
+      "text": "Kamu tahu Groudon bersemayam di balik distorsi\nrubi. Buatlah donat spesial untuk memasuki\nruang hyperspace milik Groudon, lalu tangkap\nPokémon itu!"
+    },
+    {
+      "index": 31,
+      "label": "msg_dlcquest_outline_7_3_10",
+      "flags": 0,
+      "text": "Kamu tahu Kyogre bersemayam di balik distorsi\nsafir. Buatlah donat spesial untuk memasuki\nruang hyperspace milik Kyogre, lalu tangkap\nPokémon itu!"
+    },
+    {
+      "index": 32,
+      "label": "msg_4e139697a384e17d5ca999af01d3a325",
+      "flags": 0,
+      "text": "{VAR:BDFF:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_dlcquest_purpose_1_1_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate\natas permintaan Corbeau."
+    },
+    {
+      "index": 34,
+      "label": "msg_dlcquest_purpose_1_1_20",
+      "flags": 4,
+      "text": "Selidiki distorsi hyperspace dengan\nbantuan donat buatan Ansha."
+    },
+    {
+      "index": 35,
+      "label": "msg_dlcquest_purpose_1_1_30",
+      "flags": 4,
+      "text": "Selidiki distorsi hyperspace dengan\nbantuan donat buatan Ansha."
+    },
+    {
+      "index": 36,
+      "label": "msg_dlcquest_purpose_1_1_40",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 37,
+      "label": "msg_dlcquest_purpose_1_1_50",
+      "flags": 0,
+      "text": "Kembali ke markas Rust Syndicate untuk\nmengetahui hasil analisis data mereka."
+    },
+    {
+      "index": 38,
+      "label": "msg_dlcquest_purpose_1_1_60",
+      "flags": 0,
+      "text": "Kalahkan Korrina menggunakan Mega Evolution."
+    },
+    {
+      "index": 39,
+      "label": "msg_dlcquest_purpose_1_1_70",
+      "flags": 4,
+      "text": "Gunakan Hyperspace Berry untuk membuat donat\nberperingkat tinggi agar kamu bisa menjelajahi\nruang hyperspace yang cukup berbahaya."
+    },
+    {
+      "index": 40,
+      "label": "msg_dlcquest_purpose_1_1_80",
+      "flags": 0,
+      "text": "Tangkap Absol yang menunjukkan tanda-tanda\nRogue Mega Evolution."
+    },
+    {
+      "index": 41,
+      "label": "msg_dlcquest_purpose_1_1_90",
+      "flags": 0,
+      "text": "Serang Bonus Ball dengan Move Pokémon."
+    },
+    {
+      "index": 42,
+      "label": "msg_8c4590553b6a0f3efa13cd9b59b8bce3",
+      "flags": 0,
+      "text": "{VAR:BDFF:002A}"
+    },
+    {
+      "index": 43,
+      "label": "msg_dlcquest_purpose_2_0_10",
+      "flags": 0,
+      "text": "Bertarunglah melawan duet Lebanne dan Gwynn\ndi depan Hotel Z."
+    },
+    {
+      "index": 44,
+      "label": "msg_dlcquest_purpose_2_1_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate dan cari tahu\nhasil analisis data mereka."
+    },
+    {
+      "index": 45,
+      "label": "msg_dlcquest_purpose_2_1_20",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose lagi\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 46,
+      "label": "msg_dlcquest_purpose_2_1_30",
+      "flags": 4,
+      "text": "Gunakan Hyperspace Berry untuk membuat donat\nberperingkat tinggi agar kamu bisa menjelajahi\nruang hyperspace yang cukup berbahaya."
+    },
+    {
+      "index": 47,
+      "label": "msg_dlcquest_purpose_2_1_40",
+      "flags": 0,
+      "text": "Tangkap Staraptor yang menunjukkan tanda-tanda\nRogue Mega Evolution."
+    },
+    {
+      "index": 48,
+      "label": "msg_dlcquest_purpose_2_1_50",
+      "flags": 0,
+      "text": "Serang Bonus Ball dengan Move Pokémon."
+    },
+    {
+      "index": 49,
+      "label": "msg_efd1109e6bd51e3f1d58ca3b3e6371fc",
+      "flags": 0,
+      "text": "{VAR:BDFF:0031}"
+    },
+    {
+      "index": 50,
+      "label": "msg_dlcquest_purpose_3_1_10",
+      "flags": 0,
+      "text": "Pergi ke Lumiose Museum."
+    },
+    {
+      "index": 51,
+      "label": "msg_dlcquest_purpose_3_1_20",
+      "flags": 0,
+      "text": "Ikuti tur keliling Lumiose Museum\nbersama Ansha dan Korrina."
+    },
+    {
+      "index": 52,
+      "label": "msg_dlcquest_purpose_3_1_30",
+      "flags": 0,
+      "text": "Ikuti tur keliling Lumiose Museum\nbersama Ansha dan Korrina."
+    },
+    {
+      "index": 53,
+      "label": "msg_dlcquest_purpose_3_1_40",
+      "flags": 0,
+      "text": "Ikuti tur keliling Lumiose Museum\nbersama Ansha dan Korrina."
+    },
+    {
+      "index": 54,
+      "label": "msg_dlcquest_purpose_3_1_50",
+      "flags": 0,
+      "text": "Ikuti tur keliling Lumiose Museum\nbersama Ansha dan Korrina."
+    },
+    {
+      "index": 55,
+      "label": "msg_dlcquest_purpose_3_1_60",
+      "flags": 0,
+      "text": "Ikuti tur keliling Lumiose Museum\nbersama Ansha dan Korrina."
+    },
+    {
+      "index": 56,
+      "label": "msg_dlcquest_purpose_3_1_70",
+      "flags": 0,
+      "text": "Kunjungi Café Soleil bersama Ansha dan Korrina."
+    },
+    {
+      "index": 57,
+      "label": "msg_dlcquest_purpose_3_1_80",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 58,
+      "label": "msg_dlcquest_purpose_3_1_90",
+      "flags": 4,
+      "text": "Selidiki suara yang kamu dengar dari\nruang rapat strategi."
+    },
+    {
+      "index": 59,
+      "label": "msg_dlcquest_purpose_3_2_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate dan cari tahu\nhasil analisis data mereka."
+    },
+    {
+      "index": 60,
+      "label": "msg_dlcquest_purpose_3_2_20",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose lagi\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 61,
+      "label": "msg_dlcquest_purpose_3_2_30",
+      "flags": 4,
+      "text": "Gunakan Hyperspace Berry untuk membuat donat\nberperingkat tinggi agar kamu bisa menjelajahi\nruang hyperspace yang cukup berbahaya."
+    },
+    {
+      "index": 62,
+      "label": "msg_dlcquest_purpose_3_2_40",
+      "flags": 0,
+      "text": "Tangkap Tatsugiri yang menunjukkan tanda\nRogue Mega Evolution."
+    },
+    {
+      "index": 63,
+      "label": "msg_dlcquest_purpose_3_2_50",
+      "flags": 0,
+      "text": "Serang Bonus Ball dengan Move Pokémon."
+    },
+    {
+      "index": 64,
+      "label": "msg_bdd46920e358f1e71db90960f438378d",
+      "flags": 0,
+      "text": "{VAR:BDFF:0040}"
+    },
+    {
+      "index": 65,
+      "label": "msg_dlcquest_purpose_4_0_10",
+      "flags": 0,
+      "text": "Kunjungi Naveen di kamar 203 Hotel Z\nuntuk melihat keadaannya."
+    },
+    {
+      "index": 66,
+      "label": "msg_dlcquest_purpose_4_1_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate dan cari tahu\nhasil analisis data mereka."
+    },
+    {
+      "index": 67,
+      "label": "msg_dlcquest_purpose_4_1_20",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose lagi\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 68,
+      "label": "msg_dlcquest_purpose_4_1_30",
+      "flags": 0,
+      "text": "Pergi ke Hotel Richissime dan selidiki\ndugaan tanda Rogue Mega Evolution."
+    },
+    {
+      "index": 69,
+      "label": "msg_dlcquest_purpose_4_1_40",
+      "flags": 4,
+      "text": "Gunakan Hyperspace Berry untuk membuat donat\nberperingkat tinggi agar kamu bisa menjelajahi\nruang hyperspace yang cukup berbahaya."
+    },
+    {
+      "index": 70,
+      "label": "msg_dlcquest_purpose_4_1_50",
+      "flags": 0,
+      "text": "Tangkap Meowstic yang menunjukkan tanda\nRogue Mega Evolution."
+    },
+    {
+      "index": 71,
+      "label": "msg_dlcquest_purpose_4_1_60",
+      "flags": 0,
+      "text": "Serang Bonus Ball dengan Move Pokémon."
+    },
+    {
+      "index": 72,
+      "label": "msg_045abcc97eb4a53e43d431ae6998e0fb",
+      "flags": 0,
+      "text": "{VAR:BDFF:0048}"
+    },
+    {
+      "index": 73,
+      "label": "msg_dlcquest_purpose_5_1_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate dan cari tahu\nhasil analisis data mereka."
+    },
+    {
+      "index": 74,
+      "label": "msg_dlcquest_purpose_5_1_20",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose lagi\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 75,
+      "label": "msg_dlcquest_purpose_5_1_30",
+      "flags": 4,
+      "text": "Gunakan Hyperspace Berry untuk membuat donat\nberperingkat tinggi agar kamu bisa menjelajahi\nruang hyperspace yang cukup berbahaya."
+    },
+    {
+      "index": 76,
+      "label": "msg_dlcquest_purpose_5_1_40",
+      "flags": 0,
+      "text": "Tangkap Heatran yang menunjukkan tanda\nRogue Mega Evolution."
+    },
+    {
+      "index": 77,
+      "label": "msg_dlcquest_purpose_5_1_50",
+      "flags": 0,
+      "text": "Serang Bonus Ball dengan Move Pokémon."
+    },
+    {
+      "index": 78,
+      "label": "msg_dlcquest_purpose_5_2_10",
+      "flags": 0,
+      "text": "Kunjungi Lida di kamar 204 Hotel Z\nuntuk melihat keadaannya."
+    },
+    {
+      "index": 79,
+      "label": "msg_dlcquest_purpose_5_2_20",
+      "flags": 0,
+      "text": "Kunjungi Lida di kamar 204 Hotel Z\nuntuk melihat keadaannya."
+    },
+    {
+      "index": 80,
+      "label": "msg_36f9931c95d4f20c730877afece872ac",
+      "flags": 0,
+      "text": "{VAR:BDFF:0050}"
+    },
+    {
+      "index": 81,
+      "label": "msg_dlcquest_purpose_6_1_10",
+      "flags": 0,
+      "text": "Pergi ke markas Rust Syndicate dan cari tahu\nhasil analisis data mereka."
+    },
+    {
+      "index": 82,
+      "label": "msg_dlcquest_purpose_6_1_15",
+      "flags": 0,
+      "text": "Temukan Corbeau dan yang lainnya."
+    },
+    {
+      "index": 83,
+      "label": "msg_dlcquest_purpose_6_1_20",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose lagi\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 84,
+      "label": "msg_dlcquest_purpose_6_1_30",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z dan tunggu Corbeau."
+    },
+    {
+      "index": 85,
+      "label": "msg_dlcquest_purpose_6_1_40",
+      "flags": 0,
+      "text": "Buat {VAR:FF00:0005}Bad Dreams Cruller{VAR:FF00:0000}, lalu beri tahu\nCorbeau kalau kamu siap menghadapi\ndistorsi besar di atas menara."
+    },
+    {
+      "index": 86,
+      "label": "msg_dlcquest_purpose_6_1_45",
+      "flags": 0,
+      "text": "Tangkap Pokémon yang menyebabkan\nHyperspace Lumiose muncul."
+    },
+    {
+      "index": 87,
+      "label": "msg_dlcquest_purpose_6_1_50",
+      "flags": 0,
+      "text": "Tangkap Darkrai, Pokémon yang menyebabkan\nHyperspace Lumiose muncul."
+    },
+    {
+      "index": 88,
+      "label": "msg_b92c00e5bfc6bce281a9d7b65edc25a4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0058}"
+    },
+    {
+      "index": 89,
+      "label": "msg_dlcquest_purpose_7_1_10",
+      "flags": 0,
+      "text": "Tanyakan pada Corbeau tentang Pokémon\nyang dilihat Ansha di hyperspace."
+    },
+    {
+      "index": 90,
+      "label": "msg_dlcquest_purpose_7_1_20",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose lagi\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 91,
+      "label": "msg_dlcquest_purpose_7_1_30",
+      "flags": 0,
+      "text": "Temui Corbeau di Nouveau Café."
+    },
+    {
+      "index": 92,
+      "label": "msg_dlcquest_purpose_7_1_40",
+      "flags": 0,
+      "text": "Bawakan Hoennian Salt untuk Ansha."
+    },
+    {
+      "index": 93,
+      "label": "msg_dlcquest_purpose_7_1_50",
+      "flags": 0,
+      "text": "Tangkap Pokémon Legendaris {VAR:FF00:0005}Groudon{VAR:FF00:0000}\ndan {VAR:FF00:0005}Kyogre{VAR:FF00:0000} masing-masing dari\ndistorsi rubi dan distorsi safir."
+    },
+    {
+      "index": 94,
+      "label": "msg_dlcquest_purpose_7_1_60",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z dan bicara dengan Ansha."
+    },
+    {
+      "index": 95,
+      "label": "msg_dlcquest_purpose_7_1_70",
+      "flags": 0,
+      "text": "Selesaikan survei Hyperspace Lumiose lagi\ndengan bantuan donat buatan Ansha."
+    },
+    {
+      "index": 96,
+      "label": "msg_dlcquest_purpose_7_1_80",
+      "flags": 0,
+      "text": "Kembali ke Hotel Z."
+    },
+    {
+      "index": 97,
+      "label": "msg_dlcquest_purpose_7_1_90",
+      "flags": 0,
+      "text": "Buat {VAR:FF00:0005}Donat Old-Fashioned Delta{VAR:FF00:0000} yang\ndibutuhkan untuk masuk ke distorsi emerald,\nlalu temui Korrina dan Taunie/Urbain."
+    },
+    {
+      "index": 98,
+      "label": "msg_dlcquest_purpose_7_1_100",
+      "flags": 0,
+      "text": "Buat {VAR:FF00:0005}Donat Old-Fashioned Delta{VAR:FF00:0000} yang\ndibutuhkan untuk masuk ke distorsi emerald,\nlalu temui Korrina dan Taunie/Urbain."
+    },
+    {
+      "index": 99,
+      "label": "msg_dlcquest_purpose_7_1_110",
+      "flags": 0,
+      "text": "Tangkap Pokémon Legendaris Rayquaza!"
+    },
+    {
+      "index": 100,
+      "label": "msg_dlcquest_purpose_7_2_10",
+      "flags": 0,
+      "text": "Buat {VAR:FF00:0005}Donat Old-Fashioned Omega{VAR:FF00:0000} yang\ndibutuhkan untuk masuk ke distorsi ruby,\nlalu temui Korrina dan Taunie/Urbain."
+    },
+    {
+      "index": 101,
+      "label": "msg_dlcquest_purpose_7_2_20",
+      "flags": 0,
+      "text": "Buat {VAR:FF00:0005}Donat Old-Fashioned Omega{VAR:FF00:0000} yang\ndibutuhkan untuk masuk ke distorsi ruby,\nlalu temui Korrina dan Taunie/Urbain."
+    },
+    {
+      "index": 102,
+      "label": "msg_dlcquest_purpose_7_2_30",
+      "flags": 0,
+      "text": "Tangkap Pokémon Legendaris Groudon!"
+    },
+    {
+      "index": 103,
+      "label": "msg_dlcquest_purpose_7_3_10",
+      "flags": 0,
+      "text": "Buat {VAR:FF00:0005}Donat Old-Fashioned Alpha{VAR:FF00:0000} yang\ndibutuhkan untuk masuk ke distorsi sapphire,\nlalu temui Korrina dan Taunie/Urbain."
+    },
+    {
+      "index": 104,
+      "label": "msg_dlcquest_purpose_7_3_20",
+      "flags": 0,
+      "text": "Buat {VAR:FF00:0005}Donat Old-Fashioned Alpha{VAR:FF00:0000} yang\ndibutuhkan untuk masuk ke distorsi sapphire,\nlalu temui Korrina dan Taunie/Urbain."
+    },
+    {
+      "index": 105,
+      "label": "msg_dlcquest_purpose_7_3_30",
+      "flags": 0,
+      "text": "Tangkap Pokémon Legendaris Kyogre!"
+    }
+  ]
+}

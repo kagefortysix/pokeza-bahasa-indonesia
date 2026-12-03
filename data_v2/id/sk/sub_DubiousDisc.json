@@ -1,0 +1,37 @@
+{
+  "category": "sk",
+  "stem": "sub_DubiousDisc",
+  "rel_dat_path": "ik_message/dat/English/sk/sub_DubiousDisc.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_Ev_sub_DubiousDisc_talk_01",
+      "flags": 4,
+      "text": "Jika pemodelan poligon terus berkembang,\ndunia game takkan bisa dibedakan lagi dari{VAR:BE00}\ndunia nyata di sekitar kita.{VAR:0114:01AF}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_DubiousDisc_talk_02",
+      "flags": 0,
+      "text": "Mungkin kalau Porygon terus berevolusi,\nia juga bisa menembus batas dunia nyata dan{VAR:BE00}\ndunia video game. Menurutmu?{VAR:0114:01AF}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_DubiousDisc_talk_03",
+      "flags": 0,
+      "text": "Ini. Kuberikan perangkat yang agak\nmeragukan ini untukmu.{VAR:0114:01AF}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_DubiousDisc_talk_04",
+      "flags": 0,
+      "text": "Coba lakukan Link Trade dengan Porygon2\nyang memegang disc itu.{VAR:0114:01AF}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_DubiousDisc_talk_05",
+      "flags": 4,
+      "text": "Makin sulit membedakan mana yang nyata.\nJangan-jangan AKU juga tidak nyata...{VAR:0114:01AF}"
+    }
+  ]
+}

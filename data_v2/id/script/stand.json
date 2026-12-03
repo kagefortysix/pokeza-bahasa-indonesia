@@ -1,0 +1,691 @@
+{
+  "category": "script",
+  "stem": "stand",
+  "rel_dat_path": "ik_message/dat/English/script/stand.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_stand_00_talk_01",
+      "flags": 4,
+      "text": "Aku beli ini!"
+    },
+    {
+      "index": 1,
+      "label": "msg_stand_00_talk_02",
+      "flags": 0,
+      "text": "Tidak jadi"
+    },
+    {
+      "index": 2,
+      "label": "msg_stand_00_select_1",
+      "flags": 0,
+      "text": "{VAR:0109:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_stand_00_select_2",
+      "flags": 0,
+      "text": "{VAR:0109:0003}"
+    },
+    {
+      "index": 4,
+      "label": "msg_stand_00_select_3",
+      "flags": 0,
+      "text": "{VAR:0109:0004}"
+    },
+    {
+      "index": 5,
+      "label": "msg_stand_00_select_4",
+      "flags": 0,
+      "text": "{VAR:0109:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_stand_00_select_5",
+      "flags": 0,
+      "text": "{VAR:0109:0006}"
+    },
+    {
+      "index": 7,
+      "label": "msg_stand_00_select_6",
+      "flags": 0,
+      "text": "{VAR:0109:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_stand_00_select_7",
+      "flags": 0,
+      "text": "{VAR:0109:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_stand_00_select_8",
+      "flags": 0,
+      "text": "{VAR:0109:0009}"
+    },
+    {
+      "index": 10,
+      "label": "msg_stand_00_select_9",
+      "flags": 0,
+      "text": "{VAR:0109:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_stand_00_select_10",
+      "flags": 0,
+      "text": "{VAR:0109:000B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_stand_00_select_11",
+      "flags": 0,
+      "text": "{VAR:0109:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_stand_00_select_12",
+      "flags": 0,
+      "text": "{VAR:0109:000D}"
+    },
+    {
+      "index": 14,
+      "label": "msg_stand_00_select_13",
+      "flags": 0,
+      "text": "{VAR:0109:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_stand_00_select_14",
+      "flags": 0,
+      "text": "{VAR:0109:000F}"
+    },
+    {
+      "index": 16,
+      "label": "msg_stand_00_select_15",
+      "flags": 0,
+      "text": "{VAR:0109:0010}"
+    },
+    {
+      "index": 17,
+      "label": "msg_stand_00_select_16",
+      "flags": 0,
+      "text": "{VAR:0109:0011}"
+    },
+    {
+      "index": 18,
+      "label": "msg_stand_00_select_17",
+      "flags": 0,
+      "text": "{VAR:0109:0012}"
+    },
+    {
+      "index": 19,
+      "label": "msg_stand_00_select_18",
+      "flags": 0,
+      "text": "{VAR:0109:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_stand_00_select_19",
+      "flags": 0,
+      "text": "{VAR:0109:0014}"
+    },
+    {
+      "index": 21,
+      "label": "msg_stand_00_select_20",
+      "flags": 0,
+      "text": "{VAR:0109:0015}"
+    },
+    {
+      "index": 22,
+      "label": "msg_stand_00_select_21",
+      "flags": 0,
+      "text": "{VAR:0109:0016}"
+    },
+    {
+      "index": 23,
+      "label": "msg_stand_00_select_22",
+      "flags": 0,
+      "text": "{VAR:0109:0017}"
+    },
+    {
+      "index": 24,
+      "label": "msg_stand_00_select_23",
+      "flags": 0,
+      "text": "{VAR:0109:0018}"
+    },
+    {
+      "index": 25,
+      "label": "msg_stand_00_select_24",
+      "flags": 0,
+      "text": "{VAR:0109:0019}"
+    },
+    {
+      "index": 26,
+      "label": "msg_stand_00_select_25",
+      "flags": 0,
+      "text": "{VAR:0109:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_stand_00_select_26",
+      "flags": 0,
+      "text": "{VAR:0109:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_stand_00_select_27",
+      "flags": 0,
+      "text": "{VAR:0109:001C}"
+    },
+    {
+      "index": 29,
+      "label": "msg_stand_00_select_28",
+      "flags": 0,
+      "text": "{VAR:0109:001D}"
+    },
+    {
+      "index": 30,
+      "label": "msg_stand_00_select_29",
+      "flags": 0,
+      "text": "{VAR:0109:001E}"
+    },
+    {
+      "index": 31,
+      "label": "msg_stand_00_select_30",
+      "flags": 0,
+      "text": "{VAR:0109:001F}"
+    },
+    {
+      "index": 32,
+      "label": "msg_stand_00_select_31",
+      "flags": 0,
+      "text": "{VAR:0109:0020}"
+    },
+    {
+      "index": 33,
+      "label": "msg_stand_00_select_32",
+      "flags": 0,
+      "text": "{VAR:0109:0021}"
+    },
+    {
+      "index": 34,
+      "label": "msg_stand_00_select_33",
+      "flags": 0,
+      "text": "{VAR:0109:0022}"
+    },
+    {
+      "index": 35,
+      "label": "msg_stand_00_select_cancel",
+      "flags": 4,
+      "text": "Nggak usah, deh"
+    },
+    {
+      "index": 36,
+      "label": "msg_019f05e8bf1e325b9ff7453a967e4fa1",
+      "flags": 0,
+      "text": "{VAR:BDFF:0024}"
+    },
+    {
+      "index": 37,
+      "label": "msg_stand_01_talk_01",
+      "flags": 0,
+      "text": "Selamat datang! Aku jual berbagai Berry dengan\nefek luar biasa. Ada yang kamu cari?"
+    },
+    {
+      "index": 38,
+      "label": "msg_stand_01_talk_05",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Harga {VAR:010A:0002} itu {SYM:E300}{VAR:0204:0003,002C}.\nGimana, oke?"
+    },
+    {
+      "index": 39,
+      "label": "msg_stand_01_select_yes",
+      "flags": 4,
+      "text": "Aku beli ini!"
+    },
+    {
+      "index": 40,
+      "label": "msg_stand_01_select_no",
+      "flags": 4,
+      "text": "Nggak jadi, deh"
+    },
+    {
+      "index": 41,
+      "label": "msg_stand_01_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini {VAR:010A:0006} milikmu,\nterima kasih!{VAR:BE01}\nAda lagi yang kamu perlukan mumpung di sini?"
+    },
+    {
+      "index": 42,
+      "label": "msg_stand_01_talk_07",
+      "flags": 0,
+      "text": "Ada lagi yang kamu perlukan mumpung di sini?"
+    },
+    {
+      "index": 43,
+      "label": "msg_stand_01_talk_03",
+      "flags": 0,
+      "text": "Sepertinya uangmu belum cukup untuk itu."
+    },
+    {
+      "index": 44,
+      "label": "msg_stand_01_talk_04",
+      "flags": 0,
+      "text": "Silakan datang lagi!"
+    },
+    {
+      "index": 45,
+      "label": "msg_stand_01_talk_08",
+      "flags": 4,
+      "text": "Sepertinya kamu tak bisa membawa lebih banyak lagi."
+    },
+    {
+      "index": 46,
+      "label": "msg_stand_11_talk_01",
+      "flags": 0,
+      "text": "Halo, selamat datang! Mau cari apa?"
+    },
+    {
+      "index": 47,
+      "label": "msg_stand_11_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Terima kasih! Ini\n{VAR:010A:0006} milikmu.{VAR:BE01}\nAda lagi yang kamu mau sebelum pergi?"
+    },
+    {
+      "index": 48,
+      "label": "msg_stand_11_talk_03",
+      "flags": 4,
+      "text": "Wah, sayang sekali... Sepertinya uangmu belum\ncukup sekarang."
+    },
+    {
+      "index": 49,
+      "label": "msg_stand_11_talk_04",
+      "flags": 0,
+      "text": "Ditunggu kedatangannya lagi, ya!"
+    },
+    {
+      "index": 50,
+      "label": "msg_stand_11_talk_08",
+      "flags": 4,
+      "text": "Ups, sepertinya barang bawaanmu sudah penuh!"
+    },
+    {
+      "index": 51,
+      "label": "msg_stand_11_talk_07",
+      "flags": 0,
+      "text": "Ada lagi yang kamu mau sebelum pergi?"
+    },
+    {
+      "index": 52,
+      "label": "msg_7373a7e80513e824d9e2cb674b47e43a",
+      "flags": 0,
+      "text": "{VAR:BDFF:0034}"
+    },
+    {
+      "index": 53,
+      "label": "msg_stand_02_talk_01",
+      "flags": 0,
+      "text": "Cita rasa terkenal khas Kalos yang dipanggang di\nLumiose City! Kami punya Lumiose Galette!{VAR:BE00}\nMau pesan apa, Trainer muda?"
+    },
+    {
+      "index": 54,
+      "label": "msg_stand_02_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Harganya {SYM:E300}{VAR:0204:0003,002C} untuk\n{VAR:0109:0002}. Gimana, mau?"
+    },
+    {
+      "index": 55,
+      "label": "msg_stand_02_select_yes",
+      "flags": 4,
+      "text": "Aku beli satu!"
+    },
+    {
+      "index": 56,
+      "label": "msg_stand_02_select_no",
+      "flags": 4,
+      "text": "Enggak dulu"
+    },
+    {
+      "index": 57,
+      "label": "msg_stand_02_talk_02",
+      "flags": 0,
+      "text": "Makasih banyak sudah beli! Mau pesan\ncamilan segar lainnya hari ini?"
+    },
+    {
+      "index": 58,
+      "label": "msg_stand_02_talk_03",
+      "flags": 4,
+      "text": "Yah... Uangmu belum cukup, nih!"
+    },
+    {
+      "index": 59,
+      "label": "msg_stand_02_talk_04",
+      "flags": 0,
+      "text": "Cita rasa khas Kalos terkenal berkat\npelanggan sepertimu! Mampir lagi ya!"
+    },
+    {
+      "index": 60,
+      "label": "msg_stand_02_talk_08",
+      "flags": 4,
+      "text": "Yah... Sudah nggak muat bawa camilan lagi!"
+    },
+    {
+      "index": 61,
+      "label": "msg_stand_02_talk_07",
+      "flags": 0,
+      "text": "Masih mau beli camilan segar lagi hari ini?"
+    },
+    {
+      "index": 62,
+      "label": "msg_87886c6c6be25e6df40567091e56ef28",
+      "flags": 0,
+      "text": "{VAR:BDFF:003E}"
+    },
+    {
+      "index": 63,
+      "label": "msg_stand_03_talk_01",
+      "flags": 0,
+      "text": "Mau beli minuman?"
+    },
+    {
+      "index": 64,
+      "label": "msg_stand_03_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010A:0002} harganya\n{SYM:E300}{VAR:0204:0003,002C}. Oke?"
+    },
+    {
+      "index": 65,
+      "label": "msg_stand_03_select_yes",
+      "flags": 4,
+      "text": "Aku beli ini!"
+    },
+    {
+      "index": 66,
+      "label": "msg_stand_03_select_no",
+      "flags": 4,
+      "text": "Nggak jadi, deh"
+    },
+    {
+      "index": 67,
+      "label": "msg_stand_03_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini dia {VAR:010A:0002}\npesananmu. Ada lagi hari ini?"
+    },
+    {
+      "index": 68,
+      "label": "msg_stand_03_talk_03",
+      "flags": 4,
+      "text": "Maaf, sepertinya uangmu kurang untuk\nmembayar pesanan itu."
+    },
+    {
+      "index": 69,
+      "label": "msg_stand_03_talk_04",
+      "flags": 0,
+      "text": "Mampir lagi kapan saja."
+    },
+    {
+      "index": 70,
+      "label": "msg_stand_03_talk_08",
+      "flags": 0,
+      "text": "Kayaknya kamu nggak muat bawa itu, ya?"
+    },
+    {
+      "index": 71,
+      "label": "msg_stand_03_talk_07",
+      "flags": 4,
+      "text": "Ada lagi hari ini?"
+    },
+    {
+      "index": 72,
+      "label": "msg_356245c5d0670fe98c971def8bf70d46",
+      "flags": 0,
+      "text": "{VAR:BDFF:0048}"
+    },
+    {
+      "index": 73,
+      "label": "msg_stand_04_talk_01",
+      "flags": 0,
+      "text": "Apakah kamu tertarik membeli tangkai mint?"
+    },
+    {
+      "index": 74,
+      "label": "msg_stand_04_talk_06",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}{VAR:010A:0002} harganya\n{SYM:E300}{VAR:0204:0003,002C}. Bagaimana menurutmu?"
+    },
+    {
+      "index": 75,
+      "label": "msg_stand_04_select_yes",
+      "flags": 4,
+      "text": "Aku beli ini!"
+    },
+    {
+      "index": 76,
+      "label": "msg_stand_04_select_no",
+      "flags": 4,
+      "text": "Nggak jadi, deh"
+    },
+    {
+      "index": 77,
+      "label": "msg_stand_04_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Silakan, ini satu\n{VAR:010A:0002}. Ada hal lain yang\nkamu minati?"
+    },
+    {
+      "index": 78,
+      "label": "msg_stand_04_talk_03",
+      "flags": 0,
+      "text": "Uangmu belum cukup nih, Sayang."
+    },
+    {
+      "index": 79,
+      "label": "msg_stand_04_talk_04",
+      "flags": 0,
+      "text": "Silakan datang lagi, ya!"
+    },
+    {
+      "index": 80,
+      "label": "msg_stand_04_talk_08",
+      "flags": 4,
+      "text": "Sepertinya Tasmu sudah tidak muat lagi\nsaat ini."
+    },
+    {
+      "index": 81,
+      "label": "msg_stand_04_talk_07",
+      "flags": 4,
+      "text": "Ada lagi yang bisa kuambilkan untukmu?"
+    },
+    {
+      "index": 82,
+      "label": "msg_c8506c48c224fe818b536756f532ed55",
+      "flags": 0,
+      "text": "{VAR:BDFF:0052}"
+    },
+    {
+      "index": 83,
+      "label": "msg_stand_05_talk_01",
+      "flags": 4,
+      "text": "Aku nemu barang bekas berguna di garasi\nyang masih oke. Tertarik beli?"
+    },
+    {
+      "index": 84,
+      "label": "msg_stand_05_talk_11",
+      "flags": 0,
+      "text": "Mau beli rongsokan—eh, maksudku harta\nkarun—yang kutemukan di garasi?"
+    },
+    {
+      "index": 85,
+      "label": "msg_stand_05_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Kukasih {VAR:010A:0002} ini\nseharga {SYM:E300}{VAR:0204:0003,002C}. Gimana, oke?"
+    },
+    {
+      "index": 86,
+      "label": "msg_stand_05_select_yes",
+      "flags": 4,
+      "text": "Aku beli ini!"
+    },
+    {
+      "index": 87,
+      "label": "msg_stand_05_select_no",
+      "flags": 4,
+      "text": "Nggak jadi, deh"
+    },
+    {
+      "index": 88,
+      "label": "msg_stand_05_talk_03",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Oke, satu {VAR:010A:0002}\nbuatmu. Ada lagi yang kamu minati?"
+    },
+    {
+      "index": 89,
+      "label": "msg_stand_05_talk_04",
+      "flags": 0,
+      "text": "Kayaknya uangmu agak kurang, nih."
+    },
+    {
+      "index": 90,
+      "label": "msg_stand_05_talk_05",
+      "flags": 0,
+      "text": "Mampir lagi kalau lagi pengin belanja!"
+    },
+    {
+      "index": 91,
+      "label": "msg_stand_05_talk_06",
+      "flags": 4,
+      "text": "Sepertinya Tasmu sudah tidak muat lagi\nsaat ini."
+    },
+    {
+      "index": 92,
+      "label": "msg_stand_05_talk_07",
+      "flags": 4,
+      "text": "Ada barang lain yang kamu incar?"
+    },
+    {
+      "index": 93,
+      "label": "msg_03c3a7b1a4bb684e97bc50fea8c91b06",
+      "flags": 0,
+      "text": "{VAR:BDFF:005D}"
+    },
+    {
+      "index": 94,
+      "label": "msg_stand_06_talk_01",
+      "flags": 0,
+      "text": "Mau Leek berkualitas bagus? Farfetch’d suka\nsekali memegangnya. Mau beli yang mana?"
+    },
+    {
+      "index": 95,
+      "label": "msg_9eac3b921cb4a78da6cf17975a9aae04",
+      "flags": 0,
+      "text": "{VAR:BDFF:005F}"
+    },
+    {
+      "index": 96,
+      "label": "msg_stand_nuts_talk_01",
+      "flags": 0,
+      "text": "Selamat datang! Aku sedia berbagai macam Berry.\nAda yang kamu cari?"
+    },
+    {
+      "index": 97,
+      "label": "msg_stand_nuts_talk_02",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Harga {VAR:1003}{VAR:010A:0002} itu {SYM:E300}{VAR:0204:0003,002C}\nper buah."
+    },
+    {
+      "index": 98,
+      "label": "msg_stand_nuts_select_yes",
+      "flags": 0,
+      "text": "Ya, mau"
+    },
+    {
+      "index": 99,
+      "label": "msg_stand_nuts_select_others",
+      "flags": 0,
+      "text": "Punya Berry lain apa saja?"
+    },
+    {
+      "index": 100,
+      "label": "msg_stand_nuts_select_no",
+      "flags": 4,
+      "text": "Nggak jadi, deh"
+    },
+    {
+      "index": 101,
+      "label": "msg_stand_05_select_01",
+      "flags": 4,
+      "text": "Aku ambil satu"
+    },
+    {
+      "index": 102,
+      "label": "msg_stand_05_select_02",
+      "flags": 4,
+      "text": "Aku ambil 10"
+    },
+    {
+      "index": 103,
+      "label": "msg_stand_05_select_03",
+      "flags": 4,
+      "text": "Aku ambil 50"
+    },
+    {
+      "index": 104,
+      "label": "msg_stand_05_select_04",
+      "flags": 4,
+      "text": "Aku ambil 100"
+    },
+    {
+      "index": 105,
+      "label": "msg_stand_nuts_talk_03",
+      "flags": 4,
+      "text": "Sepertinya tidak ada cukup ruang untuk membawa\nBerry sebanyak itu!"
+    },
+    {
+      "index": 106,
+      "label": "msg_stand_nuts_talk_04",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Ini dia—{VAR:0202:0007} {VAR:010A:0006}.\nTerima kasih!{VAR:BE01}\nPerlu Berry lain selagi di sini?"
+    },
+    {
+      "index": 107,
+      "label": "msg_stand_nuts_talk_05",
+      "flags": 0,
+      "text": "Lagi cari Berry apa lagi?"
+    },
+    {
+      "index": 108,
+      "label": "msg_stand_nuts_talk_06",
+      "flags": 4,
+      "text": "Maaf, uangmu masih kurang sedikit."
+    },
+    {
+      "index": 109,
+      "label": "msg_stand_nuts_talk_07",
+      "flags": 0,
+      "text": "Silakan datang lagi!"
+    },
+    {
+      "index": 110,
+      "label": "msg_stand_nuts_talk_08",
+      "flags": 4,
+      "text": "Sepertinya kamu sudah tidak bisa membawa lebih\nbanyak lagi dari yang sekarang."
+    },
+    {
+      "index": 111,
+      "label": "msg_stand_nuts_talk_09",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Harga {VAR:1003}{VAR:010A:0002} itu {SYM:E300}{VAR:0204:0003,002C}\nper buah."
+    },
+    {
+      "index": 112,
+      "label": "msg_stand_nuts_talk_10",
+      "flags": 4,
+      "text": "Sepertinya tidak ada cukup ruang untuk membawa\nBerry sebanyak itu..."
+    },
+    {
+      "index": 113,
+      "label": "msg_stand_nuts_talk_11",
+      "flags": 0,
+      "text": "{VAR:BD06:0000}Silakan—{VAR:0202:0007} {VAR:010A:0006}.\nTerima kasih!{VAR:BE01}\nButuh Berry lain mumpung di sini?"
+    }
+  ]
+}

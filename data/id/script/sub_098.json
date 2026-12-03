@@ -1,0 +1,259 @@
+{
+  "category": "script",
+  "stem": "sub_098",
+  "rel_dat_path": "ik_message/dat/English/script/sub_098.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_95cbe5b841eacfd94e65c117c52fb47f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_098_100_talk_01",
+      "flags": 0,
+      "text": "Hei, kamu! Mungkin kamu bisa membebaskanku\ndari siksaan ini!{VAR:0114:017B}"
+    },
+    {
+      "index": 2,
+      "label": "msg_e5dd2c40a349e97cda26c7e37b4ff9ca",
+      "flags": 0,
+      "text": "{VAR:BDFF:0002}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_098_001_talk_01",
+      "flags": 4,
+      "text": "Seperti yang pasti terlihat jelas, aku adalah\nseorang seniman!{VAR:0114:017B}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_098_001_talk_02",
+      "flags": 4,
+      "text": "Aku kemari untuk membuat sketsa karya yang\npasti juara satu di kontes berikutnya...{VAR:0114:017B}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_098_001_talk_03",
+      "flags": 0,
+      "text": "Namun lihatlah!{VAR:0114:017B}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_098_001_talk_04",
+      "flags": 0,
+      "text": "Semak berduri itu menutupi pandanganku ke air\nmancur! Pemandangannya jadi rusak total!{VAR:0114:017B}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_098_001_talk_05",
+      "flags": 4,
+      "text": "Sayangnya, Pokémon milikku tak punya cara untuk\nmenyingkirkan tanaman pengganggu ini...{VAR:0114:017B}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_098_001_talk_06",
+      "flags": 4,
+      "text": "Aha! Kilatan inspirasi menyambar! Bagaimana\nkalau semak berduri itu dibakar saja?{VAR:0114:017B}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_098_001_talk_07",
+      "flags": 0,
+      "text": "Kumohon dengan sangat!{VAR:BE01}\nSemak itu harus lenyap agar karyaku selesai.\nSuruh Pokémon milikmu membakarnya habis!{VAR:0114:017B}"
+    },
+    {
+      "index": 10,
+      "label": "msg_a587a451809969258294b49af60833d8",
+      "flags": 0,
+      "text": "{VAR:BDFF:000A}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_098_002_talk_01",
+      "flags": 0,
+      "text": "Semak itu merusak pandanganku ke air mancur.\nTolong, suruh Pokémon milikmu membakarnya!{VAR:0114:017B}"
+    },
+    {
+      "index": 12,
+      "label": "msg_c34ca4b9db693c4d009de61e9fffc2e8",
+      "flags": 0,
+      "text": "{VAR:BDFF:000C}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_098_010_talk_01",
+      "flags": 4,
+      "text": "Oh, terima kasih—dari lubuk hatiku terdalam!{VAR:0114:017B}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_098_010_talk_02",
+      "flags": 0,
+      "text": "Akhirnya aku bisa lanjut membuat sketsaku.{VAR:0114:017B}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_098_010_talk_03",
+      "flags": 0,
+      "text": "Ap—?!{VAR:0114:017B}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_098_010_talk_04",
+      "flags": 0,
+      "text": "Semak berdurinya malah makin banyak! Bagaimana\nbisa begini?{VAR:0114:017B}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_098_010_talk_05",
+      "flags": 4,
+      "text": "Sepertinya aku harus minta bantuanmu lagi.{VAR:0114:017B}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_098_010_talk_06",
+      "flags": 0,
+      "text": "Semak itu merusak pandanganku ke air mancur.\nTolong, suruh Pokémon milikmu membakarnya!{VAR:0114:017B}"
+    },
+    {
+      "index": 19,
+      "label": "msg_6f3804ae92e00d233b6ff2d4879084f3",
+      "flags": 0,
+      "text": "{VAR:BDFF:0013}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_098_020_talk_01",
+      "flags": 0,
+      "text": "Terima kasih dari lubuk hatiku terdalam—lagi!{VAR:0114:017B}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_098_020_talk_02",
+      "flags": 4,
+      "text": "Kali ini aku yakin bisa lanjut mengerjakan\nsketsaku.{VAR:0114:017B}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_098_020_talk_03",
+      "flags": 0,
+      "text": "Ap—?!{VAR:0114:017B}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_098_020_talk_04",
+      "flags": 0,
+      "text": "Semak berdurinya sekarang MAKIN banyak lagi!\nB-bagaimana bisa begini?!{VAR:0114:017B}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_098_020_talk_05",
+      "flags": 4,
+      "text": "Aku tak punya pilihan selain minta bantuanmu\nsekali lagi!{VAR:0114:017B}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_098_020_talk_06",
+      "flags": 0,
+      "text": "Semak itu merusak pandanganku. Tolong, suruh\nPokémon milikmu membakar SEMUANYA!{VAR:0114:017B}"
+    },
+    {
+      "index": 26,
+      "label": "msg_16f2ea17ca54dd8a8a4440807b0cbd88",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_098_030_talk_01",
+      "flags": 0,
+      "text": "Hatiku rasanya meluap penuh rasa terima kasih!{VAR:0114:017B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_098_030_talk_02",
+      "flags": 0,
+      "text": "Akhirnya—AKHIRNYA—aku bisa lanjut menggambar.{VAR:0114:017B}"
+    },
+    {
+      "index": 29,
+      "label": "msg_Ev_sub_098_030_talk_03",
+      "flags": 4,
+      "text": "Tapi jujur saja aku masih bingung. Kok bisa\nsemak sebanyak itu muncul mendadak?{VAR:0114:017B}"
+    },
+    {
+      "index": 30,
+      "label": "msg_Ev_sub_098_030_talk_04",
+      "flags": 0,
+      "text": "Lihat! Itu Phantump! Jangan-jangan Pokémon ini\nyang menyabotaseku selama ini?{VAR:0114:017B}"
+    },
+    {
+      "index": 31,
+      "label": "msg_Ev_sub_098_030_talk_05",
+      "flags": 0,
+      "text": "Phan-ta-tump."
+    },
+    {
+      "index": 32,
+      "label": "msg_Ev_sub_098_030_talk_06",
+      "flags": 4,
+      "text": "Oh, Pokémon kejam! Kenapa kamu menyiksaku\nbegitu, padahal waktuku sudah mepet?{VAR:0114:017B}"
+    },
+    {
+      "index": 33,
+      "label": "msg_Ev_sub_098_030_talk_07",
+      "flags": 4,
+      "text": "Aha! Inspirasi menyambar lagi!{VAR:0114:017B}"
+    },
+    {
+      "index": 34,
+      "label": "msg_Ev_sub_098_030_talk_08",
+      "flags": 0,
+      "text": "Menggambar Phantump di dekat air mancur pasti\nsempurna menggambarkan kehidupan di Lumiose!{VAR:BE01}\nPeranmu sudah diputuskan, Phantump. Kamu akan\njadi modelku—sumber inspirasiku!{VAR:0114:017B}"
+    },
+    {
+      "index": 35,
+      "label": "msg_Ev_sub_098_030_talk_09",
+      "flags": 0,
+      "text": "T-tump?!"
+    },
+    {
+      "index": 36,
+      "label": "msg_Ev_sub_098_030_talk_10",
+      "flags": 0,
+      "text": "Kita akan ciptakan mahakarya—lukisan terbaik\nzaman ini, layak dipajang di Lumiose Museum!{VAR:BE01}\nJangan berani-berani bergerak, Phantump!\nDiam di situ sampai karyaku selesai!{VAR:0114:017B}"
+    },
+    {
+      "index": 37,
+      "label": "msg_Ev_sub_098_030_talk_11",
+      "flags": 0,
+      "text": "Phaaannn..."
+    },
+    {
+      "index": 38,
+      "label": "msg_Ev_sub_098_030_talk_12",
+      "flags": 0,
+      "text": "Sekarang kita pasti juara satu di kontes\nmendatang. Terima kasih banyak atas bantuanmu!{VAR:0114:017B}"
+    },
+    {
+      "index": 39,
+      "label": "msg_b8ec15803bb3ed874a71303cfe08c637",
+      "flags": 0,
+      "text": "{VAR:BDFF:0027}"
+    },
+    {
+      "index": 40,
+      "label": "msg_Ev_sub_098_255_talk_01",
+      "flags": 0,
+      "text": "Keisengan Phantump memicu gairah seniku\ndan memberiku inspirasi!{VAR:0114:017B}"
+    },
+    {
+      "index": 41,
+      "label": "msg_Ev_sub_098_255_talk_04",
+      "flags": 0,
+      "text": "Phan-ta-tump."
+    }
+  ]
+}

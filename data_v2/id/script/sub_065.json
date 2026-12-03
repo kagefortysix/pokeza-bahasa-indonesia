@@ -1,0 +1,175 @@
+{
+  "category": "script",
+  "stem": "sub_065",
+  "rel_dat_path": "ik_message/dat/English/script/sub_065.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_4f44ed57e30e9758264ba010455b336f",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_065_001_talk_01",
+      "flags": 0,
+      "text": "Begini, aku sudah sampai pada satu kesimpulan\nsoal tipe Pokémon.{VAR:0114:0164}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_065_001_talk_02",
+      "flags": 4,
+      "text": "Kesimpulannya, Normal adalah tipe terhebat!{VAR:0114:0164}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_065_001_talk_03",
+      "flags": 4,
+      "text": "Lagipula, Pokémon tipe Normal hampir tidak\npunya kelemahan.{VAR:0114:0164}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_065_001_talk_04",
+      "flags": 4,
+      "text": "Pakai tipe Normal pada dasarnya membuatmu\nunggul melawan lawan jenis apa pun!{VAR:0114:0164}"
+    },
+    {
+      "index": 5,
+      "label": "msg_Ev_sub_065_001_talk_05",
+      "flags": 4,
+      "text": "Aku sudah keliling dunia dan bertarung melawan\nsegala jenis Pokémon, jadi aku tahu betul.{VAR:0114:0164}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_065_001_talk_06",
+      "flags": 0,
+      "text": "Bagaimana kalau kubuktikan teoriku padamu\ndalam pertarungan?{VAR:0114:0164}"
+    },
+    {
+      "index": 7,
+      "label": "msg_Ev_sub_065_001_talk_07",
+      "flags": 0,
+      "text": "Kalau kamu siap membantuku membuktikan bahwa\naku benar, bilang saja.{VAR:0114:0164}"
+    },
+    {
+      "index": 8,
+      "label": "msg_20bad07ba21a54f2fff51003b4a79bc4",
+      "flags": 0,
+      "text": "{VAR:BDFF:0008}"
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_065_010_talk_01",
+      "flags": 4,
+      "text": "Akan kubuktikan padamu kalau tipe Normal itu\nyang terhebat. Kamu sudah siap?{VAR:0114:0164}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_065_010_select_01",
+      "flags": 4,
+      "text": "Aku siap"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_065_010_select_02",
+      "flags": 0,
+      "text": "Belum siap"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_065_010_talk_02",
+      "flags": 0,
+      "text": "Baiklah. Kamu memang perlu bersiap kalau\nberharap bisa menang.{VAR:0114:0164}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_065_010_talk_03",
+      "flags": 0,
+      "text": "Semua Pokémon-ku tipe Normal! Mereka pasti bisa\nmengalahkan tipe apa pun yang kamu kirim!{VAR:0114:0164}"
+    },
+    {
+      "index": 14,
+      "label": "msg_1764650d8533ceecee9399f2567c1ebb",
+      "flags": 0,
+      "text": "{VAR:BDFF:000E}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_065_020_talk_01",
+      "flags": 4,
+      "text": "Yah, sepertinya Trainer memang tak bisa lepas\ndari urusan kecocokan tipe...{VAR:0114:0164}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_065_020_talk_03",
+      "flags": 0,
+      "text": "Tapi masalahnya...{VAR:0114:0164}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_065_020_talk_04",
+      "flags": 4,
+      "text": "Aku tak sanggup menghafal semuanya! Terlalu\nbanyak tipe dan kombinasinya! Mustahil!{VAR:0114:0164}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_065_020_talk_07",
+      "flags": 0,
+      "text": "Ayolah, mengaku saja. Kamu juga belum hafal\nsemua kecocokan tipe yang ada, kan?{VAR:0114:0164}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_065_020_select_01",
+      "flags": 4,
+      "text": "Aku hafal semuanya di luar kepala"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_065_020_select_02",
+      "flags": 4,
+      "text": "Mmm, yah, tidak juga sih..."
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_065_020_talk_08",
+      "flags": 0,
+      "text": "Kalau begitu kamu memang Trainer yang hebat!{VAR:0114:0164}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_065_020_talk_09",
+      "flags": 0,
+      "text": "Sudah kuduga. Tak ada di antara kita yang hafal!{VAR:0114:0164}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_065_020_talk_10",
+      "flags": 0,
+      "text": "Tapi kurasa aku tetap setia pada tipe Normal.{VAR:BE01}\nMungkin bukan yang terhebat, tapi setidaknya\nmudah beradaptasi di segala situasi!{VAR:0114:0164}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_065_020_talk_11",
+      "flags": 0,
+      "text": "Meski ada satu tipe yang membuat Move tipe\nNormal sama sekali tak mempan...{VAR:BE01}\nTipe Ghost yang mengerikan itu!{VAR:0114:0164}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_065_020_talk_12",
+      "flags": 4,
+      "text": "Andai Move tipe Normal mempan ke tipe Ghost,\ntimku bakal siap menghadapi lawan mana pun!{VAR:0114:0164}"
+    },
+    {
+      "index": 26,
+      "label": "msg_9575813e2c6b7bc0737501e6f464e1b7",
+      "flags": 0,
+      "text": "{VAR:BDFF:001A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_Ev_sub_065_255_talk_01",
+      "flags": 4,
+      "text": "Andai Move tipe Normal mempan ke Pokémon\ntipe Ghost... *huft*{VAR:0114:0164}"
+    }
+  ]
+}

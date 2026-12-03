@@ -1,0 +1,91 @@
+{
+  "category": "script",
+  "stem": "common_scr",
+  "rel_dat_path": "ik_message/dat/English/script/common_scr.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_common_scr_yes",
+      "flags": 0,
+      "text": "Ya"
+    },
+    {
+      "index": 1,
+      "label": "msg_common_scr_no",
+      "flags": 0,
+      "text": "Tidak"
+    },
+    {
+      "index": 2,
+      "label": "msg_common_money",
+      "flags": 0,
+      "text": "{SYM:E300}{VAR:0206:0008,002C}"
+    },
+    {
+      "index": 3,
+      "label": "msg_common_report_01",
+      "flags": 0,
+      "text": "Mau simpan petualanganmu sejauh ini?"
+    },
+    {
+      "index": 4,
+      "label": "msg_common_report_02",
+      "flags": 0,
+      "text": "Sedang menyimpan petualanganmu...\nJangan matikan daya konsol."
+    },
+    {
+      "index": 5,
+      "label": "msg_common_report_03",
+      "flags": 0,
+      "text": "Progresmu berhasil disimpan!"
+    },
+    {
+      "index": 6,
+      "label": "msg_common_report_04",
+      "flags": 0,
+      "text": "Sudah ada data simpanan game,\njadi kamu tidak bisa menyimpan sekarang.{VAR:BE01}\nLihat panduan elektronik untuk detailnya."
+    },
+    {
+      "index": 7,
+      "label": "msg_common_report_05",
+      "flags": 0,
+      "text": "Gagal menyimpan."
+    },
+    {
+      "index": 8,
+      "label": "msg_common_getmoney_01",
+      "flags": 0,
+      "text": "Kamu menerima {SYM:E300}{VAR:0207:0002,002C}!"
+    },
+    {
+      "index": 9,
+      "label": "msg_common_pokeget_01",
+      "flags": 0,
+      "text": "Kamu menerima {VAR:0101:0001}!"
+    },
+    {
+      "index": 10,
+      "label": "msg_common_lpget_01",
+      "flags": 0,
+      "text": "Kamu menerima {VAR:0207:0002,002C} LP!"
+    },
+    {
+      "index": 11,
+      "label": "msg_yoroi_00",
+      "flags": 0,
+      "text": "{VAR:1000}{VAR:0109:0001}"
+    },
+    {
+      "index": 12,
+      "label": "msg_yoroi_01",
+      "flags": 0,
+      "text": "×"
+    },
+    {
+      "index": 13,
+      "label": "msg_yoroi_02",
+      "flags": 0,
+      "text": "{VAR:0202:0002}"
+    }
+  ]
+}

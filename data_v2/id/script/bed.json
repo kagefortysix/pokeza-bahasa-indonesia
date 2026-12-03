@@ -1,0 +1,37 @@
+{
+  "category": "script",
+  "stem": "bed",
+  "rel_dat_path": "ik_message/dat/English/script/bed.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_bed_01",
+      "flags": 4,
+      "text": "Itu tempat tidurmu!"
+    },
+    {
+      "index": 1,
+      "label": "msg_select_bed_01",
+      "flags": 0,
+      "text": "Istirahat sampai malam"
+    },
+    {
+      "index": 2,
+      "label": "msg_select_bed_02",
+      "flags": 0,
+      "text": "Istirahat sampai pagi"
+    },
+    {
+      "index": 3,
+      "label": "msg_select_bed_06",
+      "flags": 4,
+      "text": "Nggak jadi, tetap bangun saja"
+    },
+    {
+      "index": 4,
+      "label": "msg_bed_cannot_01",
+      "flags": 0,
+      "text": "Sekarang bukan waktunya tidur sebentar!"
+    }
+  ]
+}

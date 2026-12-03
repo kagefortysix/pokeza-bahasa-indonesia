@@ -1,0 +1,181 @@
+{
+  "category": "script",
+  "stem": "sub_097",
+  "rel_dat_path": "ik_message/dat/English/script/sub_097.dat",
+  "entries": [
+    {
+      "index": 0,
+      "label": "msg_e344c21dc07ab40ed0fa7b42a59d22a7",
+      "flags": 0,
+      "text": "{VAR:BDFF:0000}"
+    },
+    {
+      "index": 1,
+      "label": "msg_Ev_sub_097_001_talk_01",
+      "flags": 0,
+      "text": "Gawat sekali!{VAR:0114:017A}"
+    },
+    {
+      "index": 2,
+      "label": "msg_Ev_sub_097_001_talk_02",
+      "flags": 0,
+      "text": "Whirlipede milikku lepas kendali—dia berputar\nliar ke mana-mana!{VAR:0114:017A}"
+    },
+    {
+      "index": 3,
+      "label": "msg_Ev_sub_097_001_talk_04",
+      "flags": 4,
+      "text": "Dia bisa menabrak orang atau Pokémon mereka!\nMereka bisa terluka!{VAR:0114:017A}"
+    },
+    {
+      "index": 4,
+      "label": "msg_Ev_sub_097_001_talk_05",
+      "flags": 0,
+      "text": "Tolong, lawan Whirlipede milikku dan hentikan\ngelindingan liarnya!{VAR:0114:017A}"
+    },
+    {
+      "index": 5,
+      "label": "msg_b5a8d6e85f39b61d0685d89fab8fa5e0",
+      "flags": 0,
+      "text": "{VAR:BDFF:0005}"
+    },
+    {
+      "index": 6,
+      "label": "msg_Ev_sub_097_010_talk_02",
+      "flags": 0,
+      "text": "Hrrrm!"
+    },
+    {
+      "index": 7,
+      "label": "msg_2d6aab38412e96cdd0fcf18d1941fd21",
+      "flags": 0,
+      "text": "{VAR:BDFF:0007}"
+    },
+    {
+      "index": 8,
+      "label": "msg_Ev_sub_097_020_talk_01",
+      "flags": 0,
+      "text": "Hrm..."
+    },
+    {
+      "index": 9,
+      "label": "msg_Ev_sub_097_020_talk_02",
+      "flags": 0,
+      "text": "Syukurlah! Akhirnya dia berhenti.{VAR:0114:017A}"
+    },
+    {
+      "index": 10,
+      "label": "msg_Ev_sub_097_020_talk_03",
+      "flags": 0,
+      "text": "Apa yang kamu pikirkan, membiarkan Whirlipede\nmilikmu mengamuk di kota seperti itu?!{VAR:0114:01A2}"
+    },
+    {
+      "index": 11,
+      "label": "msg_Ev_sub_097_020_talk_04",
+      "flags": 4,
+      "text": "Aduh... Dia kelihatan marah.{VAR:0114:017A}"
+    },
+    {
+      "index": 12,
+      "label": "msg_Ev_sub_097_020_talk_05",
+      "flags": 4,
+      "text": "Aku dari Fist of Justice, kelompok yang ingin\nmenghapus Wild Zone agar Pokémon dan manusia{VAR:BE00}\nbisa benar-benar hidup rukun di Lumiose.{VAR:0114:01A2}"
+    },
+    {
+      "index": 13,
+      "label": "msg_Ev_sub_097_020_talk_06",
+      "flags": 0,
+      "text": "Membiarkan Whirlipede mengamuk begitu... Orang\nbisa mengira Pokémon itu menyeramkan!{VAR:BE01}\nApa kamu mau mencoreng nama Fist of Justice\natau bagaimana?!{VAR:0114:01A2}"
+    },
+    {
+      "index": 14,
+      "label": "msg_Ev_sub_097_020_talk_07",
+      "flags": 0,
+      "text": "Tidak, sama sekali tidak!{VAR:0114:017A}"
+    },
+    {
+      "index": 15,
+      "label": "msg_Ev_sub_097_020_talk_08",
+      "flags": 0,
+      "text": "Whirlipede mendadak langsung menggelinding dan\nmelesat pergi!{VAR:0114:017A}"
+    },
+    {
+      "index": 16,
+      "label": "msg_Ev_sub_097_020_talk_09",
+      "flags": 4,
+      "text": "Aku tak berniat bikin malu siapa pun! Sumpah!{VAR:0114:017A}"
+    },
+    {
+      "index": 17,
+      "label": "msg_Ev_sub_097_020_talk_11",
+      "flags": 0,
+      "text": "Sengaja atau tidak, kami tetap kerepotan kalau\nada Pokémon bertingkah bahaya di tempat umum!{VAR:0114:01A2}"
+    },
+    {
+      "index": 18,
+      "label": "msg_Ev_sub_097_020_talk_12",
+      "flags": 4,
+      "text": "Sepertinya Fist of Justice perlu memberimu\npelajaran!{VAR:0114:01A2}"
+    },
+    {
+      "index": 19,
+      "label": "msg_Ev_sub_097_020_talk_13",
+      "flags": 0,
+      "text": "Memberiku pelajaran? Eh, baiklah, tapi jangan\nyang sakit... atau menyeramkan ya...{VAR:0114:017A}"
+    },
+    {
+      "index": 20,
+      "label": "msg_Ev_sub_097_020_talk_20",
+      "flags": 0,
+      "text": "Pertama, kamu harus mempelajari segala hal\ntentang Pokémon milikmu!{VAR:0114:01A2}"
+    },
+    {
+      "index": 21,
+      "label": "msg_Ev_sub_097_020_talk_14",
+      "flags": 0,
+      "text": "Whirlipede itu ternyata cukup agresif—mereka\ntak ragu menabrak apa pun dengan cepat.{VAR:0114:01A2}"
+    },
+    {
+      "index": 22,
+      "label": "msg_Ev_sub_097_020_talk_15",
+      "flags": 0,
+      "text": "Pokémon akan patuh selama Royale Rank milikmu\ncukup tinggi. Tapi kalau belum begitu...{VAR:0114:01A2}"
+    },
+    {
+      "index": 23,
+      "label": "msg_Ev_sub_097_020_talk_16",
+      "flags": 0,
+      "text": "kamu harus berlatih bersama Fist of Justice agar\nbisa menghentikan Whirlipede sendiri!{VAR:BE01}\nSudah jelas?!{VAR:0114:01A2}"
+    },
+    {
+      "index": 24,
+      "label": "msg_Ev_sub_097_020_talk_17",
+      "flags": 0,
+      "text": "B-baik, mengerti!{VAR:0114:017A}"
+    },
+    {
+      "index": 25,
+      "label": "msg_Ev_sub_097_020_talk_18",
+      "flags": 0,
+      "text": "Tunggu, apa artinya aku dilatih oleh Ivor?\nIvor YANG ITU?{VAR:0114:017A}"
+    },
+    {
+      "index": 26,
+      "label": "msg_Ev_sub_097_020_talk_19",
+      "flags": 0,
+      "text": "Kedengarannya sama sakit dan seramnya seperti\nditabrak oleh Whirlipede milikku!{VAR:0114:017A}"
+    },
+    {
+      "index": 27,
+      "label": "msg_0c173f99090ba04fe00310f538639949",
+      "flags": 0,
+      "text": "{VAR:BDFF:001B}"
+    },
+    {
+      "index": 28,
+      "label": "msg_Ev_sub_097_255_talk_01",
+      "flags": 0,
+      "text": "Kurasa aku harus jadi Trainer yang lebih baik\nagar makin kompak dengan Pokémon rekanku.{VAR:0114:017A}"
+    }
+  ]
+}
